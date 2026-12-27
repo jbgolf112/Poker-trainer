@@ -1,0 +1,75 @@
+import { parseHandHistory, parseLiveDictation, splitHands, inferHeroDecision } from "../src/lib/poker/parser";
+import { malmuthHarville } from "../src/lib/poker/icm";
+import { facing3bet, mdaMeta, onlineLocks } from "../src/lib/poker/mda";
+import { defaultConfig, gradeDecision } from "../src/lib/poker/engine";
+import { parseHand } from "../src/lib/poker/hands";
+
+function assert(cond: unknown, msg: string) {
+  if (!cond) throw new Error(msg);
+}
+
+const meta = mdaMeta();
+assert((meta.counts as { hands_parsed_total: number }).hands_parsed_total === 835501, "MDA hand count");
+
+const f3 = facing3bet("15-40bb");
+assert(f3 && f3.n === 69020, `fold to 3bet n ${f3?.n}`);
+assert(f3 && Math.abs(f3.pct.fold - 51.81) < 0.02, `fold pct ${f3?.pct.fold}`);
+assert(f3 && Math.abs(f3.pct["4bet"] - 1.84) < 0.02, `4bet pct ${f3?.pct["4bet"]}`);
+
+const locks = onlineLocks(28);
+assert(Math.abs(locks.foldTo3bet - 51.81) < 0.05, "locks fold");
+assert(locks.nFoldTo3bet === 69020, "locks n");
+
+assert(parseHand("AhJd") === "AJo" || parseHand("Ah Jd") === "AJo", "parse cards");
+assert(parseHand("AJo") === "AJo", "parse AJo");
+
+const live = parseLiveDictation("25bb, tight HJ opens 3x, I'm BTN with AJo, called flop K72r");
+assert(live.stackBb === 25, "live stack");
+assert(live.heroSeat === "BTN", `hero seat ${live.heroSeat}`);
+assert(live.heroCards === "AJo", `cards ${live.heroCards}`);
+assert(live.villainSeat === "HJ", `villain ${live.villainSeat}`);
+
+const ps = `PokerStars Hand #1001: Tournament #55, $10+$1 USD Hold'em No Limit - Level I (50/100) - 2026/12/01 12:00:00 ET
+Table '55 1' 8-max Seat #1 is the button
+Seat 1: VillainBtn (2800 in chips)
+Seat 2: Hero (3000 in chips)
+Seat 3: VillainBB (2500 in chips)
+Seat 4: VillainUTG (3100 in chips)
+Hero: posts small blind 50
+VillainBB: posts big blind 100
+*** HOLE CARDS ***
+Dealt to Hero [Ah 5h]
+VillainUTG: folds
+VillainBtn: raises 150 to 250
+Hero: folds
+*** SUMMARY ***
+Total pot 400`;
+
+const wpn = ps.replace("PokerStars Hand", "Game Hand").replace("PokerStars", "Winning Poker Network");
+const coin = ps.replace("PokerStars Hand", "CoinPoker Hand");
+
+for (const raw of [ps, wpn, coin]) {
+  const parsed = parseHandHistory(raw, "Hero");
+  assert(parsed, "parsed hand");
+  assert(parsed!.heroCards === "A5s", `cards ${parsed!.heroCards}`);
+  assert(parsed!.blinds.bb === 100, "bb");
+  const d = inferHeroDecision(parsed!);
+  assert(d.heroAction === "fold", `action ${d.heroAction}`);
+}
+
+assert(splitHands(ps + "\n\n" + ps).length === 2, "split");
+
+const eq = malmuthHarville([50, 30, 20], [0.5, 0.3, 0.2]);
+assert(eq[0] > eq[1] && eq[1] > eq[2], "ICM order");
+assert(Math.abs(eq.reduce((a, b) => a + b, 0) - 1) < 1e-6, "ICM sum");
+
+const cfg = defaultConfig("online", 28, "chip_ev");
+const grade = gradeDecision(
+  { spotType: "facing_rfi", heroPos: "BTN", villainPos: "CO", heroHand: "A5s", stackBb: 28, format: "online", icmStage: "chip_ev" },
+  "fold",
+  cfg,
+);
+assert(grade.why.includes("n="), `why cites n: ${grade.why}`);
+assert(grade.why.includes("53.5") || grade.why.includes("folds"), `why cites fold freq: ${grade.why}`);
+
+console.log("all tests passed");
