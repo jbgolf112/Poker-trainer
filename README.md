@@ -1,6 +1,6 @@
 # MTT Exploit Trainer
 
-Private exploitative NLH MTT trainer for Jesse Burrell, Jesse Kertland, and Stephanie.
+Password-gated exploitative NLH MTT trainer for Jesse Burrell, Jesse Kertland, and Stephanie. The app stays locked until `TRAINER_APP_PASSWORD` is set.
 
 - Online pool frequencies come verbatim from the full-year 2026 Poker Hands MDA (6,800,807 parsed hands across 3,670 tournaments). Empirical readouts show `n`.
 - Verified GTO Wizard spots span 4bb–100bb, including ultra-short push/fold and 10bb final-table ICM.
