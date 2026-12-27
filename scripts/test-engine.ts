@@ -19,6 +19,8 @@ import { inRange, rangeComboPct, PREFLOP_RANGES } from "../src/lib/poker/ranges"
 import { MDA_25_35, PREFLOP_25_35 } from "../src/lib/poker/mdaStreets";
 import { startFullHand } from "../src/lib/poker/fullHand";
 import { JESSE_TOP_BLUNDERS, JESSE_TOTALS } from "../src/lib/poker/jesseLeaks";
+import { fastFoldHistory, walkStudyTree } from "../src/lib/poker/studyTree";
+import { buildStudyPayload, sliderBaselines } from "../src/lib/poker/studyNode";
 import { evaluateHand } from "../src/lib/poker/handStrength";
 
 function assert(cond: unknown, msg: string) {
@@ -213,5 +215,90 @@ assert(inRange(coOpen.heroHand, "co_call_vs_btn_3bet"), `full hand CO ${coOpen.h
 assert(full.foldedPositions.join(",") === "UTG,UTG+1,LJ,HJ", "BTN 3bp keeps BTN/SB/BB live");
 assert(JESSE_TOTALS.hands === 7548 && JESSE_TOTALS.evLossBb === 777.2, "Jesse totals");
 assert(JESSE_TOP_BLUNDERS[0].heroHand === "AA" && JESSE_TOP_BLUNDERS[0].evLossBb === 31.24, "top blunder AA");
+
+const openTree = walkStudyTree([], 10, "chip_ev");
+assert(openTree.current?.seat === "UTG", "study tree starts at UTG");
+const folded = fastFoldHistory([], 10, "chip_ev");
+assert(folded.length === 1 && folded[0].action === "fold", "fast-fold locks the current seat");
+const afterUtg = walkStudyTree(folded, 10, "chip_ev");
+assert(afterUtg.current?.seat === "UTG+1", "folding UTG opens UTG+1");
+const branched = walkStudyTree([{ seat: "UTG", action: "raise", street: "preflop" }], 10, "chip_ev");
+assert(branched.current?.seat === "UTG+1" && branched.current.spotType === "facing_rfi", "UTG raise opens UTG+1 facing the open");
+
+const utg10 = buildStudyPayload({ stackBb: 10, icm: "chip_ev", table: "gto", prune: false, history: [], texture: "all" });
+assert(utg10.columns[0]?.actions.some((a) => a.id === "fold" && a.freq === 83.1), "10bb UTG GTO fold 83.1");
+
+const line30 = [
+  { seat: "UTG", action: "fold", street: "preflop" as const },
+  { seat: "UTG+1", action: "fold", street: "preflop" as const },
+  { seat: "LJ", action: "fold", street: "preflop" as const },
+  { seat: "HJ", action: "fold", street: "preflop" as const },
+  { seat: "CO", action: "raise", street: "preflop" as const },
+  { seat: "BTN", action: "3bet", street: "preflop" as const },
+  { seat: "SB", action: "fold", street: "preflop" as const },
+  { seat: "BB", action: "fold", street: "preflop" as const },
+  { seat: "CO", action: "call", street: "preflop" as const },
+  { seat: "CO", action: "check", street: "flop" as const },
+];
+const flop30 = buildStudyPayload({ stackBb: 30, icm: "chip_ev", table: "gto", prune: false, history: line30, texture: "all" });
+assert(flop30.flopLine === "3bp", "30bb 3bp line reaches the flop");
+assert(flop30.current?.nodeId === "3bp_btn_cbet", "BTN c-bet column opens after CO check");
+assert(flop30.freqs["bet_3.4"] === 78.9, `3bp all-flops bet 3.4 ${flop30.freqs["bet_3.4"]}`);
+const flopAce = buildStudyPayload({ stackBb: 30, icm: "chip_ev", table: "gto", prune: false, history: line30, texture: "a_high" });
+assert(flopAce.freqs["bet_3.4"] === 79.2, `A-high 3bp bet 3.4 ${flopAce.freqs["bet_3.4"]}`);
+const flopPruned = buildStudyPayload({ stackBb: 30, icm: "chip_ev", table: "gto", prune: true, history: line30, texture: "monotone" });
+const bet34 = flopPruned.columns.at(-1)?.actions.find((a) => a.id === "bet_3.4");
+assert(bet34?.freq === 84, `pruned tree keeps exact 84.0 flop report ${bet34?.freq}`);
+const flopAdjust = buildStudyPayload({
+  stackBb: 30,
+  icm: "chip_ev",
+  table: "gto",
+  prune: false,
+  history: line30,
+  texture: "all",
+  locks: { bbFoldVsBtn: 70, foldTo3bet: 54.02, ipCbet: 78.22, foldToTurnBarrel: 43.47 },
+  baselineLocks: { bbFoldVsBtn: 36.82, foldTo3bet: 54.02, ipCbet: 78.22, foldToTurnBarrel: 43.47 },
+});
+assert(flopAdjust.adjusted && flopAdjust.rangeDelta.includes("no frequency change"), "unrelated slider still labels the adjustment");
+
+const pool = sliderBaselines(30, "chip_ev");
+assert(pool.pool.bbFoldVsBtn === 36.82 && pool.pool.nBbFold === 92705, "30bb pool BB fold vs BTN");
+assert(pool.pool.foldTo3bet === 54.02 && pool.pool.nFoldTo3bet === 11802, "30bb pool CO fold vs BTN 3-bet");
+assert(pool.gto.foldTo3bet === 33.2, "30bb GTO CO fold vs BTN 3-bet");
+
+const btnOpen = buildStudyPayload({
+  stackBb: 50,
+  icm: "chip_ev",
+  table: "gto",
+  prune: false,
+  history: [
+    { seat: "UTG", action: "fold", street: "preflop" },
+    { seat: "UTG+1", action: "fold", street: "preflop" },
+    { seat: "LJ", action: "fold", street: "preflop" },
+    { seat: "HJ", action: "fold", street: "preflop" },
+    { seat: "CO", action: "fold", street: "preflop" },
+  ],
+  texture: "all",
+});
+assert(btnOpen.current?.seat === "BTN", "fast path reaches BTN");
+const widened = buildStudyPayload({
+  stackBb: 50,
+  icm: "chip_ev",
+  table: "gto",
+  prune: false,
+  history: [
+    { seat: "UTG", action: "fold", street: "preflop" },
+    { seat: "UTG+1", action: "fold", street: "preflop" },
+    { seat: "LJ", action: "fold", street: "preflop" },
+    { seat: "HJ", action: "fold", street: "preflop" },
+    { seat: "CO", action: "fold", street: "preflop" },
+  ],
+  texture: "all",
+  locks: { bbFoldVsBtn: 70, foldTo3bet: 40, ipCbet: 70, foldToTurnBarrel: 40 },
+  baselineLocks: { bbFoldVsBtn: 11.3, foldTo3bet: 42.3, ipCbet: 88, foldToTurnBarrel: 41.31 },
+});
+assert(widened.adjusted && widened.adjustmentLabel === "Interactive Exploit Adjustment", "slider move is labeled exploit adjustment");
+assert(widened.flips.length > 0, "widened steal flips borderline hands");
+assert(btnOpen.drillHref?.includes("drill=1") && btnOpen.drillHref.includes("hero=BTN"), "drill this spot href");
 
 console.log("all tests passed");

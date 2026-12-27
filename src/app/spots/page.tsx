@@ -1,40 +1,88 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
+import { NodeLockPanel, type StudyLocks } from "@/components/NodeLockPanel";
 import { api } from "@/lib/client";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
+import {
+  STUDY_TEXTURES,
+  fastFoldHistory,
+  laterFoldTargets,
+  truncateHistory,
+  type StudyTexture,
+  type TreeStep,
+} from "@/lib/poker/studyTree";
+import { TABLE_KINDS, type TableKind } from "@/lib/poker/table";
 
-type SpotRow = {
+type StudyAction = {
   id: string;
   label: string;
-  sizes: string;
-  freqs: Record<string, number>;
-  rawFreqs: Record<string, number>;
-  prunedFreqs: Record<string, number>;
-  combos: number;
-  stackBb?: number;
-  heroPos?: string;
-  villainPos?: string;
-  spotType?: string;
+  freq: number | null;
+  rawFreq: number | null;
+  color: string;
 };
 
-const POSITIONS = ["UTG", "UTG+1", "LJ", "HJ", "CO", "BTN", "SB", "BB"];
+type StudyColumn = {
+  key: string;
+  seat: string;
+  street: "preflop" | "flop";
+  label: string;
+  lockedAction: string | null;
+  current: boolean;
+  actions: StudyAction[];
+  source: string;
+  n: number | null;
+  note: string;
+};
+
+type StudyPayload = {
+  columns: StudyColumn[];
+  current: { seat: string; label: string; street: string } | null;
+  closed: boolean;
+  flopLine: "3bp" | "srp" | null;
+  source: string;
+  note: string;
+  freqs: Record<string, number>;
+  matrix: MatrixCell[];
+  baselines: {
+    pool: StudyLocks & { nBbFold: number; nFoldTo3bet: number; nIpCbet: number; nTurnBarrel: number; checkRaise: number | null };
+    gto: { bbFoldVsBtn: number | null; foldTo3bet: number | null; ipCbet: number | null; ipCbet3bp: number | null; foldToTurnBarrel: number | null };
+  };
+  adjusted: boolean;
+  adjustmentLabel: string;
+  rangeDelta: string;
+  flips: string[];
+  drillHref: string | null;
+  playable: boolean;
+};
+
+const TABLE_LABEL: Record<TableKind, string> = {
+  gto: "GTO Baseline",
+  online_pool: "2026 Online Pool",
+  live_rec: "Live Passive Rec",
+};
 
 export default function SpotsPage() {
+  const router = useRouter();
   const [icm, setIcm] = useState<"chip_ev" | "final_table" | "bubble">("chip_ev");
   const [stackBb, setStackBb] = useState(10);
+  const [table, setTable] = useState<TableKind>("gto");
   const [prune, setPrune] = useState(true);
-  const [hero, setHero] = useState("BTN");
-  const [spots, setSpots] = useState<SpotRow[]>([]);
-  const [matrix, setMatrix] = useState<MatrixCell[]>([]);
+  const [history, setHistory] = useState<TreeStep[]>([]);
+  const [texture, setTexture] = useState<StudyTexture>("all");
+  const [data, setData] = useState<StudyPayload | null>(null);
   const [picked, setPicked] = useState<MatrixCell | null>(null);
-  const [count, setCount] = useState(0);
+  const [locks, setLocks] = useState<StudyLocks | null>(null);
+  const [baselineLocks, setBaselineLocks] = useState<StudyLocks | null>(null);
+  const [locksReady, setLocksReady] = useState(false);
 
   const available = useMemo(() => {
     const stacks = stacksForIcm(icm);
     return stacks.length ? stacks : [...VERIFIED_STACKS];
   }, [icm]);
+  const snapped = nearestVerifiedStack(stackBb, available);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -42,49 +90,46 @@ export default function SpotsPage() {
       setIcm(params.get("icm") as typeof icm);
     }
     if (params.get("stack")) setStackBb(Number(params.get("stack")));
-    if (params.get("hero")) setHero(params.get("hero") || "BTN");
     if (window.localStorage.getItem("jesse-prune") === "0") setPrune(false);
   }, []);
 
   useEffect(() => {
-    const snapped = nearestVerifiedStack(stackBb, available);
-    api<{ spots: SpotRow[]; count: number }>(`/api/spots?icm=${icm}&stack=${snapped}&prune=${prune ? "1" : "0"}`)
-      .then((d) => {
-        setSpots(d.spots);
-        setCount(d.count);
-      })
-      .catch(() => undefined);
-  }, [icm, stackBb, prune, available]);
-
-  const active = spots.find((s) => s.heroPos === hero) ?? spots[0];
+    setHistory([]);
+    setTexture("all");
+    setLocksReady(false);
+  }, [icm, snapped, table]);
 
   useEffect(() => {
-    if (!active) return;
-    const snapped = nearestVerifiedStack(stackBb, available);
-    api<{ matrix: MatrixCell[] }>("/api/strategy", {
+    api<StudyPayload>("/api/study", {
       method: "POST",
       body: JSON.stringify({
-        spot: {
-          spotType: active.spotType || "rfi",
-          heroPos: active.heroPos || hero,
-          villainPos: active.villainPos || "BB",
-          stackBb: snapped,
-          format: "online",
-          icmStage: icm,
-        },
-        view: "gto",
-        pruneBelow3: prune,
+        stackBb: snapped,
+        icm,
+        table,
+        prune,
+        history,
+        texture,
+        locks: locksReady ? locks : null,
+        baselineLocks: locksReady ? baselineLocks : null,
       }),
     })
-      .then((d) => {
-        setMatrix(d.matrix);
-        setPicked((cur) => (cur ? d.matrix.find((c) => c.hand === cur.hand) ?? cur : null));
+      .then((payload) => {
+        setData(payload);
+        setPicked((cur) => (cur ? payload.matrix.find((c) => c.hand === cur.hand) ?? cur : null));
+        if (!locksReady) {
+          const pool = {
+            bbFoldVsBtn: payload.baselines.pool.bbFoldVsBtn,
+            foldTo3bet: payload.baselines.pool.foldTo3bet,
+            ipCbet: payload.baselines.pool.ipCbet,
+            foldToTurnBarrel: payload.baselines.pool.foldToTurnBarrel,
+          };
+          setLocks(pool);
+          setBaselineLocks(pool);
+          setLocksReady(true);
+        }
       })
       .catch(() => undefined);
-  }, [active, hero, icm, stackBb, prune, available]);
-
-  const freqs = active ? (prune ? active.prunedFreqs : active.rawFreqs) : {};
-  const tiles = Object.entries(freqs).filter(([, v]) => Number(v) > 0);
+  }, [snapped, icm, table, prune, history, texture, locks, baselineLocks, locksReady]);
 
   function togglePrune(next: boolean) {
     setPrune(next);
@@ -92,114 +137,219 @@ export default function SpotsPage() {
     window.dispatchEvent(new Event("prune-changed"));
   }
 
+  function chooseAction(columnIndex: number, action: string) {
+    const column = data?.columns[columnIndex];
+    if (!column) return;
+    const kept = truncateHistory(history, columnIndex);
+    setHistory([...kept, { seat: column.seat, action, street: column.street }]);
+  }
+
+  function resetGto() {
+    if (!data) return;
+    const next: StudyLocks = {
+      bbFoldVsBtn: data.baselines.gto.bbFoldVsBtn ?? data.baselines.pool.bbFoldVsBtn,
+      foldTo3bet: data.baselines.gto.foldTo3bet ?? data.baselines.pool.foldTo3bet,
+      ipCbet: data.baselines.gto.ipCbet ?? data.baselines.pool.ipCbet,
+      foldToTurnBarrel: data.baselines.pool.foldToTurnBarrel,
+    };
+    setLocks(next);
+    setBaselineLocks(next);
+  }
+
+  function resetPool() {
+    if (!data) return;
+    const next: StudyLocks = {
+      bbFoldVsBtn: data.baselines.pool.bbFoldVsBtn,
+      foldTo3bet: data.baselines.pool.foldTo3bet,
+      ipCbet: data.baselines.pool.ipCbet,
+      foldToTurnBarrel: data.baselines.pool.foldToTurnBarrel,
+    };
+    setLocks(next);
+    setBaselineLocks(next);
+  }
+
+  const foldTargets = laterFoldTargets(history, snapped, icm);
+  const current = data?.columns.find((c) => c.current) ?? data?.columns[data.columns.length - 1];
+
   return (
-    <div className="stack">
+    <div className="stack study-tree-page">
       <div>
-        <p className="tiny">Study · {count} verified spots</p>
-        <h1 style={{ margin: "4px 0 0", fontSize: 28 }}>Range matrix</h1>
+        <p className="tiny">Study · Solution Browser</p>
+        <h1 style={{ margin: "4px 0 0", fontSize: 28 }}>Study Tree</h1>
       </div>
-      <div className="row">
-        {(["chip_ev", "final_table", "bubble"] as const).map((s) => (
-          <button key={s} className={`chip ${icm === s ? "active" : ""}`} onClick={() => setIcm(s)}>
-            {s === "chip_ev" ? "ChipEV" : s === "final_table" ? "FT ICM" : "Bubble ICM"}
+
+      <div className="study-strip">
+        <div className="row">
+          {available.map((depth) => (
+            <button key={depth} className={`chip ${snapped === depth ? "active" : ""}`} onClick={() => setStackBb(depth)}>
+              {depth}bb
+            </button>
+          ))}
+        </div>
+        <div className="row">
+          {(["chip_ev", "final_table", "bubble"] as const).map((stage) => (
+            <button key={stage} className={`chip ${icm === stage ? "active" : ""}`} onClick={() => setIcm(stage)}>
+              {stage === "chip_ev" ? "ChipEV" : stage === "final_table" ? "FT ICM" : "Bubble ICM"}
+            </button>
+          ))}
+        </div>
+        <div className="row">
+          {TABLE_KINDS.map((kind) => (
+            <button key={kind.id} className={`chip ${table === kind.id ? "active" : ""}`} onClick={() => setTable(kind.id)}>
+              {TABLE_LABEL[kind.id]}
+            </button>
+          ))}
+          <label className="row">
+            <input type="checkbox" checked={prune} onChange={(e) => togglePrune(e.target.checked)} />
+            Prune &lt;3% — Jesse K Rule
+          </label>
+        </div>
+      </div>
+
+      <div className="row study-actions">
+        <button className="btn" onClick={() => setHistory(fastFoldHistory(history, snapped, icm))}>
+          Fast-Fold
+        </button>
+        {foldTargets.slice(0, 4).map((seat) => (
+          <button key={seat} className="chip" onClick={() => setHistory(fastFoldHistory(history, snapped, icm, seat))}>
+            Fast-Fold to {seat}
           </button>
         ))}
-      </div>
-      <div className="row">
-        {available.map((depth) => (
-          <button
-            key={depth}
-            className={`chip ${nearestVerifiedStack(stackBb, available) === depth ? "active" : ""}`}
-            onClick={() => setStackBb(depth)}
-          >
-            {depth}bb
+        {data?.drillHref && data.playable && (
+          <button className="btn drill-cta" onClick={() => router.push(data.drillHref!)}>
+            Drill this spot
           </button>
+        )}
+      </div>
+
+      <div className="tree-scroll" role="list">
+        {(data?.columns ?? []).map((column, index) => (
+          <div key={column.key} className={`tree-col ${column.current ? "current" : ""} ${column.lockedAction ? "locked" : ""}`} role="listitem">
+            <button className="tree-seat" onClick={() => setHistory(truncateHistory(history, index))}>
+              <strong>{column.seat}</strong>
+              <span className="tiny">{column.street === "flop" ? "Flop" : column.label}</span>
+            </button>
+            {column.actions.map((action) => (
+              <button
+                key={action.id}
+                className={`tree-action ${column.lockedAction === action.id ? "picked" : ""}`}
+                style={{ borderColor: action.color }}
+                onClick={() => chooseAction(index, action.id)}
+              >
+                <span>{action.label}</span>
+                <strong>{action.freq == null ? "—" : `${action.freq.toFixed(1)}%`}</strong>
+              </button>
+            ))}
+            <p className="tiny">
+              {column.source}
+              {column.n ? ` · n=${column.n.toLocaleString()}` : ""}
+            </p>
+          </div>
         ))}
       </div>
-      <div className="row">
-        {POSITIONS.map((pos) => (
-          <button key={pos} className={`chip ${hero === pos ? "active" : ""}`} onClick={() => setHero(pos)}>
-            {pos}
-          </button>
-        ))}
-        <label className="row">
-          <input type="checkbox" checked={prune} onChange={(e) => togglePrune(e.target.checked)} />
-          Prune &lt;3% — Jesse K Rule
-        </label>
-      </div>
+
+      {data?.flopLine && (
+        <div className="row">
+          {STUDY_TEXTURES.map((item) => (
+            <button key={item.id} className={`chip ${texture === item.id ? "active" : ""}`} onClick={() => setTexture(item.id)}>
+              {item.label}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {locks && (
+        <NodeLockPanel
+          locks={locks}
+          baselines={data?.baselines ?? null}
+          adjusted={Boolean(data?.adjusted)}
+          rangeDelta={data?.rangeDelta ?? ""}
+          flips={data?.flips ?? []}
+          onChange={(next) => {
+            setLocks(next);
+          }}
+          onResetGto={resetGto}
+          onResetPool={resetPool}
+        />
+      )}
+
+      {data?.adjusted && <p className="adjust-banner">{data.adjustmentLabel}. {data.rangeDelta}</p>}
+
       <div className="study-layout">
         <div className="card">
           <HandMatrix
-            cells={matrix}
+            cells={data?.matrix ?? []}
             heroHand={picked?.hand}
             onPick={(hand) => {
-              const cell = matrix.find((c) => c.hand === hand) ?? { hand, primary: "fold" };
+              const cell = data?.matrix.find((c) => c.hand === hand) ?? { hand, primary: "fold" };
               setPicked(cell);
+            }}
+            onHover={(hand) => {
+              const cell = data?.matrix.find((c) => c.hand === hand);
+              if (cell) setPicked(cell);
             }}
           />
         </div>
         <div className="stack">
           <div className="action-tiles">
-            {tiles.map(([action, pct]) => (
-              <div
-                key={action}
-                className="action-tile"
-                style={{ background: action === "fold" ? "#2563eb" : action === "shove" ? "#7f1d1d" : action === "call" || action === "limp" ? "#16a34a" : "#dc2626" }}
-              >
-                <span>{action}</span>
-                <strong>{Number(pct).toFixed(1)}%</strong>
-                <span className="tiny" style={{ color: "white" }}>
-                  {Math.round((Number(pct) / 100) * 1326)} combos
-                </span>
-              </div>
-            ))}
+            {tileFreqs(data, current)
+              .filter(([, v]) => Number(v) > 0)
+              .map(([action, pct]) => (
+                <div
+                  key={action}
+                  className="action-tile"
+                  style={{
+                    background:
+                      action === "fold" ? "#2563eb" : action === "shove" || action === "4bet" ? "#7f1d1d" : action === "call" || action === "check" || action === "limp" ? "#16a34a" : "#dc2626",
+                  }}
+                >
+                  <span>{action}</span>
+                  <strong>{Number(pct).toFixed(1)}%</strong>
+                </div>
+              ))}
           </div>
-          {active && (
-            <div className="card">
-              <h3>GTO vs 6.8M Human Pool</h3>
-              <p className="tiny">{active.label}</p>
-              <p>
-                Raw GTO:{" "}
-                {Object.entries(active.rawFreqs)
-                  .map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`)
-                  .join(" · ")}
-              </p>
-            </div>
-          )}
-          <div className="card scroll-x">
-            <h3>Spots at this depth</h3>
-            {spots.map((s) => (
-              <p key={s.id} className="tiny">
-                {s.label} · {s.combos.toLocaleString()} combos
-              </p>
-            ))}
+          <div className="card">
+            <h3>{current?.label ?? "Select a node"}</h3>
+            <p className="tiny">{data?.source}</p>
+            <p className="tiny">{data?.note}</p>
+            {data?.closed && <p className="tiny">This line is closed. Tap an earlier column to branch.</p>}
           </div>
         </div>
       </div>
+
       <div className="study-readout">
         {picked ? (
           <>
             <strong>{picked.hand}</strong>
+            <span>Pruned {fmtMix(picked.prunedMix ?? picked.mix) || picked.primary}</span>
+            <span>Raw {fmtMix(picked.rawMix ?? picked.mix) || picked.primary}</span>
             <span>
-              Pruned{" "}
-              {fmtMix(picked.prunedMix ?? picked.mix) || picked.primary}
+              GTO vs 2026 Pool{" "}
+              {picked.gto && picked.exploit && picked.gto !== picked.exploit ? `${picked.gto} → ${picked.exploit}` : "same primary"}
             </span>
-            <span>
-              Raw {fmtMix(picked.rawMix ?? picked.mix) || picked.primary}
-            </span>
-            <span>
-              Exploit delta{" "}
-              {picked.gto && picked.exploit && picked.gto !== picked.exploit
-                ? `${picked.gto} → ${picked.exploit}`
-                : "none"}
-            </span>
+            <span>Jesse K &lt;3% {fmtMix(picked.prunedMix ?? picked.mix) || picked.primary}</span>
           </>
         ) : (
-          <span>Tap a hand to inspect pruned, raw, and exploit delta.</span>
+          <span>Tap or hover a hand for exact frequencies, GTO vs pool delta, and Jesse K pruned mixes.</span>
         )}
       </div>
     </div>
   );
+}
+
+function tileFreqs(data: StudyPayload | null, current?: StudyColumn) {
+  if (data?.adjusted && data.matrix.length) {
+    const totals: Record<string, number> = {};
+    let combos = 0;
+    for (const cell of data.matrix) {
+      const n = cell.hand.length === 2 ? 6 : cell.hand.endsWith("s") ? 4 : 12;
+      combos += n;
+      for (const [action, freq] of Object.entries(cell.mix ?? {})) totals[action] = (totals[action] ?? 0) + freq * n;
+    }
+    return Object.entries(totals).map(([action, value]) => [action, (value / (combos || 1)) * 100] as const);
+  }
+  if (current?.street === "flop") return current.actions.map((action) => [action.id, action.freq ?? 0] as const);
+  return Object.entries(data?.freqs ?? {});
 }
 
 function fmtMix(mix?: Record<string, number>) {

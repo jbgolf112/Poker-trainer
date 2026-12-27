@@ -326,6 +326,18 @@ export function textureLabel(board: Card[]): string {
   return t.high;
 }
 
+export function textureMatches(board: Card[], texture: string) {
+  if (!texture || texture === "all") return true;
+  const bucket = primaryBucket(board);
+  if (texture === "a_high") return bucket === "High A";
+  if (texture === "k_high") return bucket === "High K";
+  if (texture === "paired") return bucket === "Paired";
+  if (texture === "monotone") return bucket === "Monotone";
+  if (texture === "connected") return bucket === "Connected";
+  if (texture === "low") return bucket === "High 8" || bucket === "High 7" || bucket === "High 6" || bucket === "High 5" || bucket === "High 4" || bucket === "High 3" || bucket === "High 2";
+  return true;
+}
+
 export function primaryBucket(board: Card[]): TextureBucket {
   const t = classifyFlop(board);
   if (t.pairing === "Tripled") return "Tripled";
@@ -366,7 +378,10 @@ function dealRangeCards(nodeId: string): { hero: Card[]; villain: Card[]; rest: 
   return { hero: hero.cards, villain: villain.cards, rest: villain.rest };
 }
 
-export function dealPostflop(node: PostflopNode, keep?: { board?: string[]; heroCardsExact?: string[]; villainCardsExact?: string[] }) {
+export function dealPostflop(
+  node: PostflopNode,
+  keep?: { board?: string[]; heroCardsExact?: string[]; villainCardsExact?: string[]; texture?: string },
+) {
   if (keep?.board?.length === 3 && keep.heroCardsExact?.length === 2) {
     const board = keep.board.map(parseCard).filter((c): c is Card => Boolean(c));
     return {
@@ -377,13 +392,15 @@ export function dealPostflop(node: PostflopNode, keep?: { board?: string[]; hero
       bucket: primaryBucket(board),
     };
   }
-  for (let attempt = 0; attempt < 24; attempt++) {
+  const want = keep?.texture;
+  for (let attempt = 0; attempt < (want && want !== "all" ? 80 : 24); attempt++) {
     const ranged = dealRangeCards(node.id);
     const deck = ranged ? shuffle(ranged.rest) : shuffle(fullDeck());
     const hero = ranged?.hero ?? [deck.pop()!, deck.pop()!];
     const villain = ranged?.villain ?? [deck.pop()!, deck.pop()!];
     const board = [deck.pop()!, deck.pop()!, deck.pop()!];
     if (node.id === "srp_bb_vs_cbet" && primaryBucket(board) === "High 2") continue;
+    if (want && want !== "all" && !textureMatches(board, want)) continue;
     return {
       board: board.map(cardKey),
       heroCardsExact: hero.map(cardKey),

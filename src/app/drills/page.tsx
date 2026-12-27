@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
 import { FullHandTrainer } from "@/components/FullHandTrainer";
 import { PokerTable } from "@/components/PokerTable";
@@ -10,6 +10,7 @@ import { api } from "@/lib/client";
 import { availableActions, HANDS_169 } from "@/lib/poker/hands";
 import { actionLabel, dealPlayers, dealPostflop, handFromExact, postflopNode } from "@/lib/poker/postflop";
 import { rollHundred } from "@/lib/poker/rng";
+import type { StudyTexture } from "@/lib/poker/studyTree";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
 import { TABLE_KINDS, tableMeta, type TableKind } from "@/lib/poker/table";
 import { actionHistory, committedBets, contextLabel, potForSpot, remainForSpot } from "@/lib/poker/tableView";
@@ -76,6 +77,8 @@ export default function DrillsPage() {
   const [rngRoll, setRngRoll] = useState<number | null>(null);
   const [playMode, setPlayMode] = useState<"spot" | "full">("spot");
   const [replayRank, setReplayRank] = useState<number | null>(null);
+  const drillSpot = useRef<SpotSpec | null>(null);
+  const drillTexture = useRef<StudyTexture | "all">("all");
 
   const meta = tableMeta(table);
   const view = meta.view;
@@ -91,6 +94,10 @@ export default function DrillsPage() {
   async function loadQueue(nextStack = snappedStack) {
     const d = await api<{ queue: SpotSpec[] }>(`/api/drills?format=${meta.format}&icm=${icm}&stack=${nextStack}&table=${table}`);
     setQueue(d.queue);
+    if (drillSpot.current) {
+      await loadSpot(drillSpot.current);
+      return;
+    }
     const first = d.queue[0];
     if (first) await loadSpot(first);
   }
@@ -102,7 +109,12 @@ export default function DrillsPage() {
   async function loadSpot(next: SpotSpec, keepHand = false) {
     const node = postflopNode(next.nodeId);
     const dealtCards = node
-      ? dealPostflop(node, keepHand ? { board: next.board, heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact } : undefined)
+      ? dealPostflop(
+          node,
+          keepHand
+            ? { board: next.board, heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact }
+            : { texture: drillTexture.current },
+        )
       : { ...dealPlayers(keepHand ? { heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact } : undefined), board: undefined, texture: undefined };
     const dealt = {
       ...next,
@@ -141,6 +153,36 @@ export default function DrillsPage() {
     if (params.get("replay")) {
       setPlayMode("full");
       setReplayRank(Number(params.get("replay")));
+    }
+    if (params.get("drill") === "1") {
+      setPlayMode("spot");
+      setRevealed(false);
+      const stack = Number(params.get("stack"));
+      if (Number.isFinite(stack) && stack > 0) setStackBb(stack);
+      const stage = params.get("icm");
+      if (stage === "chip_ev" || stage === "final_table" || stage === "bubble") setIcm(stage);
+      const nextTable = params.get("table") as TableKind | null;
+      if (nextTable === "gto" || nextTable === "online_pool" || nextTable === "live_rec") {
+        setTable(nextTable);
+        window.localStorage.setItem("drill-table", nextTable);
+      }
+      const texture = params.get("texture") as StudyTexture | null;
+      if (texture) drillTexture.current = texture;
+      const hero = params.get("hero") || "BTN";
+      const villain = params.get("villain") || "BB";
+      const spotType = (params.get("type") || "rfi") as SpotSpec["spotType"];
+      const nodeId = params.get("nodeId") || undefined;
+      drillSpot.current = {
+        spotType: nodeId ? (spotType === "vs_cbet" ? "vs_cbet" : "cbet") : spotType,
+        heroPos: hero,
+        villainPos: villain,
+        heroHand: "AJo",
+        stackBb: Number.isFinite(stack) && stack > 0 ? stack : 10,
+        format: nextTable === "live_rec" ? "live" : "online",
+        icmStage: stage === "final_table" || stage === "bubble" ? stage : "chip_ev",
+        nodeId,
+        street: nodeId ? "flop" : "preflop",
+      };
     }
   }, []);
 

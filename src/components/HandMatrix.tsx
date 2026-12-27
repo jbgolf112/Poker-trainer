@@ -16,6 +16,7 @@ export type MatrixCell = {
 function actionClass(action: string) {
   if (action === "3bet") return "threebet";
   if (action === "4bet") return "fourbet";
+  if (action.startsWith("bet_") || action.startsWith("raise_")) return "raise";
   return action;
 }
 
@@ -32,6 +33,7 @@ function mixBackground(mix?: Record<string, number>) {
     "3bet": "#dc2626",
     "4bet": "#7f1d1d",
     shove: "#7f1d1d",
+    bet: "#dc2626",
   };
   const parts = Object.entries(mix).filter(([, v]) => v > 0);
   if (parts.length < 2) return undefined;
@@ -48,11 +50,13 @@ export function HandMatrix({
   cells,
   heroHand,
   onPick,
+  onHover,
   paint,
 }: {
   cells: MatrixCell[];
   heroHand?: string;
   onPick?: (hand: string) => void;
+  onHover?: (hand: string) => void;
   paint?: Record<string, string>;
 }) {
   const map = new Map(cells.map((c) => [c.hand, c]));
@@ -80,6 +84,7 @@ export function HandMatrix({
             title={`${hand} ${mixLabel}`}
             style={{ background: mixBackground(cell?.mix) }}
             onClick={() => onPick?.(hand)}
+            onMouseEnter={() => onHover?.(hand)}
           >
             {hand}
           </button>
