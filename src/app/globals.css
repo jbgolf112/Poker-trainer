@@ -477,6 +477,7 @@ textarea, input[type="text"], input[type="number"], select {
   .drill-canvas { display: flex; flex-direction: column; }
   .drill-table { order: -1; }
   .poker-table { min-height: 280px; }
+  .action-strip { flex-wrap: wrap; overflow-x: visible; }
 }
 
 @media (min-width: 1100px) {

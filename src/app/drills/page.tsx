@@ -63,6 +63,7 @@ export default function DrillsPage() {
   const [showRaw, setShowRaw] = useState(false);
   const [session, setSession] = useState<SessionStats | null>(null);
   const [history, setHistory] = useState<string[]>([]);
+  const [revealed, setRevealed] = useState(false);
 
   const benchIcm = icm === "final_table" || icm === "uneven_ft" ? "final_table" : icm === "bubble" ? "bubble" : "chip_ev";
   const availableStacks = stacksForIcm(benchIcm).length ? stacksForIcm(benchIcm) : [...VERIFIED_STACKS];
@@ -88,6 +89,8 @@ export default function DrillsPage() {
     const dealt = { ...next, heroHand: keepHand && next.heroHand ? next.heroHand : randomHand() };
     setSpot(dealt);
     setGrade(null);
+    setRevealed(false);
+    setShowRaw(false);
     next = dealt;
     const d = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
       method: "POST",
@@ -121,6 +124,7 @@ export default function DrillsPage() {
   }, [view, prune]);
 
   const actions = useMemo(() => (spot ? availableActions(spot.spotType) : []), [spot]);
+  const showSpoilers = Boolean(grade) || revealed;
   const freqs = benchmark
     ? showRaw || !prune
       ? benchmark.rawFreqs ?? benchmark.freqs
@@ -152,12 +156,12 @@ export default function DrillsPage() {
     function onKey(e: KeyboardEvent) {
       if (e.key === "e" || e.key === "E") nextHand();
       if ((e.key === "r" || e.key === "R") && spot) loadSpot(spot, true);
-      if (e.shiftKey && (e.key === "S" || e.key === "s")) studySpot();
+      if (e.shiftKey && (e.key === "S" || e.key === "s") && showSpoilers) studySpot();
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [queue, spot, benchIcm]);
+  }, [queue, spot, benchIcm, showSpoilers]);
 
   function togglePrune(next: boolean) {
     setPrune(next);
@@ -177,9 +181,16 @@ export default function DrillsPage() {
         {spot && <span>{spot.heroPos} {spot.spotType.replace("_", " ")}</span>}
         {spot && spot.villainPos !== spot.heroPos && <span>vs {spot.villainPos}</span>}
         <span className="take">Take Action</span>
-        <button className="btn" onClick={studySpot}>
-          Study this spot
-        </button>
+        {showSpoilers && (
+          <button className="btn" onClick={studySpot}>
+            Study this spot
+          </button>
+        )}
+        {!grade && !revealed && (
+          <button className="btn" onClick={() => setRevealed(true)}>
+            Hint / Reveal
+          </button>
+        )}
       </div>
 
       <div className="drill-canvas">
@@ -255,6 +266,22 @@ export default function DrillsPage() {
                   ))}
                 </div>
               )}
+              {revealed && !grade && benchmark && (
+                <div className="card stack">
+                  <p className="tiny">
+                    {Object.entries(freqs)
+                      .filter(([, v]) => Number(v) > 0)
+                      .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+                      .join(" · ")}
+                  </p>
+                  <div className="why">
+                    GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                    <div className="tiny">
+                      Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                    </div>
+                  </div>
+                </div>
+              )}
               {grade && (
                 <div className="card stack" style={{ textAlign: "center" }}>
                   <div className="score-ring" style={{ ["--score" as string]: `${Math.max(8, 100 - grade.evLossBb * 40)}%` }}>
@@ -298,15 +325,24 @@ export default function DrillsPage() {
         </section>
 
         <aside className="side-panel stack">
-          <h3>Show hero strategy</h3>
-          <HandMatrix cells={matrix} heroHand={spot?.heroHand} />
-          {benchmark && (
-            <div className="why">
-              GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
-              <div className="tiny">
-                Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
-              </div>
-            </div>
+          {showSpoilers ? (
+            <>
+              <h3>Show hero strategy</h3>
+              <HandMatrix cells={matrix} heroHand={spot?.heroHand} />
+              {benchmark && (
+                <div className="why">
+                  GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                  <div className="tiny">
+                    Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                  </div>
+                </div>
+              )}
+              <Link className="tiny" href="/spots">
+                Open full study matrix
+              </Link>
+            </>
+          ) : (
+            <p className="tiny">Strategy stays hidden until you act or tap Hint / Reveal.</p>
           )}
           <h3>History</h3>
           {history.length === 0 && <p className="tiny">No hands yet this session.</p>}
@@ -315,9 +351,6 @@ export default function DrillsPage() {
               {line}
             </div>
           ))}
-          <Link className="tiny" href="/spots">
-            Open full study matrix
-          </Link>
         </aside>
       </div>
     </div>
