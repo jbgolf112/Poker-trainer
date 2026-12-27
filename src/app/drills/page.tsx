@@ -7,8 +7,8 @@ import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
 import { FullHandTrainer } from "@/components/FullHandTrainer";
 import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
-import { availableActions, HANDS_169 } from "@/lib/poker/hands";
-import { actionLabel, dealPlayers, dealPostflop, handFromExact, postflopNode } from "@/lib/poker/postflop";
+import { availableActions } from "@/lib/poker/hands";
+import { actionLabel, postflopNode } from "@/lib/poker/postflop";
 import { rollHundred } from "@/lib/poker/rng";
 import type { StudyTexture } from "@/lib/poker/studyTree";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
@@ -102,29 +102,34 @@ export default function DrillsPage() {
     if (first) await loadSpot(first);
   }
 
-  function randomHand() {
-    return HANDS_169[Math.floor(Math.random() * HANDS_169.length)];
-  }
-
   async function loadSpot(next: SpotSpec, keepHand = false) {
     const node = postflopNode(next.nodeId);
-    const dealtCards = node
-      ? dealPostflop(
-          node,
-          keepHand
-            ? { board: next.board, heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact }
-            : { texture: drillTexture.current },
-        )
-      : { ...dealPlayers(keepHand ? { heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact } : undefined), board: undefined, texture: undefined };
+    const dealtCards = await api<{
+      heroCardsExact: string[];
+      villainCardsExact: string[];
+      heroHand: string;
+      board?: string[];
+      texture?: string;
+    }>("/api/deal", {
+      method: "POST",
+      body: JSON.stringify({
+        spot: { ...next, format: meta.format, icmStage: icm },
+        prune,
+        texture: drillTexture.current,
+        keep: keepHand
+          ? { board: next.board, heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact }
+          : undefined,
+      }),
+    });
     const dealt = {
       ...next,
       format: meta.format,
       icmStage: icm,
-      heroHand: dealtCards?.heroCardsExact ? handFromExact(dealtCards.heroCardsExact) : keepHand && next.heroHand ? next.heroHand : randomHand(),
-      board: node ? dealtCards?.board : undefined,
-      texture: node ? dealtCards?.texture : undefined,
-      heroCardsExact: dealtCards?.heroCardsExact,
-      villainCardsExact: dealtCards?.villainCardsExact,
+      heroHand: dealtCards.heroHand,
+      board: node ? dealtCards.board : undefined,
+      texture: node ? dealtCards.texture : undefined,
+      heroCardsExact: dealtCards.heroCardsExact,
+      villainCardsExact: dealtCards.villainCardsExact,
       street: node ? ("flop" as const) : ("preflop" as const),
       potBb: node?.potBb ?? next.potBb,
     };
@@ -172,6 +177,18 @@ export default function DrillsPage() {
       const villain = params.get("villain") || "BB";
       const spotType = (params.get("type") || "rfi") as SpotSpec["spotType"];
       const nodeId = params.get("nodeId") || undefined;
+      const opener = params.get("opener") || undefined;
+      const line = params.get("line") === "3bp" || params.get("line") === "srp" ? params.get("line") : undefined;
+      const heroPriorParam = params.get("heroPrior");
+      const heroPrior =
+        heroPriorParam === "none" ||
+        heroPriorParam === "open" ||
+        heroPriorParam === "call" ||
+        heroPriorParam === "3bet" ||
+        heroPriorParam === "4bet" ||
+        heroPriorParam === "limp"
+          ? heroPriorParam
+          : undefined;
       drillSpot.current = {
         spotType: nodeId ? (spotType === "vs_cbet" ? "vs_cbet" : "cbet") : spotType,
         heroPos: hero,
@@ -182,6 +199,9 @@ export default function DrillsPage() {
         icmStage: stage === "final_table" || stage === "bubble" ? stage : "chip_ev",
         nodeId,
         street: nodeId ? "flop" : "preflop",
+        opener,
+        line: line as "3bp" | "srp" | undefined,
+        heroPrior,
       };
     }
   }, []);

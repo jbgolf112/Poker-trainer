@@ -11,6 +11,8 @@ export type MatrixCell = {
   prunedMix?: Record<string, number>;
   gto?: string;
   exploit?: string;
+  reach?: number;
+  outOfRange?: boolean;
 };
 
 function actionClass(action: string) {
@@ -68,15 +70,17 @@ export function HandMatrix({
         const hand = handAt(r, c);
         const cell = map.get(hand);
         const action = paint?.[hand] || cell?.primary || "fold";
-        const cls = ["cell", actionClass(action), cell?.shifted ? "shift" : "", heroHand === hand ? "hero" : ""]
+        const cls = ["cell", actionClass(action), cell?.shifted ? "shift" : "", cell?.outOfRange ? "oor" : "", heroHand === hand ? "hero" : ""]
           .filter(Boolean)
           .join(" ");
-        const mixLabel = cell?.mix
-          ? Object.entries(cell.mix)
-              .filter(([, v]) => v > 0)
-              .map(([k, v]) => `${k} ${Math.round(v * 100)}%`)
-              .join(" · ")
-          : action;
+        const mixLabel = cell?.outOfRange
+          ? "out of range · 0% reach"
+          : cell?.mix
+            ? Object.entries(cell.mix)
+                .filter(([, v]) => v > 0)
+                .map(([k, v]) => `${k} ${Math.round(v * 100)}%`)
+                .join(" · ")
+            : action;
         return (
           <button
             key={hand}

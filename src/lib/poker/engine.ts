@@ -63,6 +63,7 @@ export type StrategyCell = {
   hand: string;
   mix: Mix;
   gtoMix?: Mix;
+  icmMix?: Mix;
   primary: Action;
   gto: Action;
   icm: Action;
@@ -112,6 +113,9 @@ export type SpotSpec = {
   potBb?: number;
   openSize?: number;
   nodeId?: string;
+  opener?: string;
+  line?: "3bp" | "srp";
+  heroPrior?: "none" | "open" | "call" | "3bet" | "4bet" | "limp";
   street?: "preflop" | "flop";
   board?: string[];
   texture?: string;
@@ -512,6 +516,7 @@ export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfi
       hand,
       mix: post.mix,
       gtoMix: post.mix,
+      icmMix: post.mix,
       primary: post.primary,
       gto: post.primary,
       icm: post.primary,
@@ -534,6 +539,7 @@ export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfi
       hand,
       mix: exploit.mix,
       gtoMix: gto.mix,
+      icmMix: icm.mix,
       primary: eP,
       gto: gP,
       icm: iP,
@@ -744,7 +750,31 @@ export function randomSpot(format: Format, icmStage: IcmStage): SpotSpec {
   const stackBb = stacks[Math.floor(Math.random() * stacks.length)];
   const hands = HANDS_169;
   const heroHand = hands[Math.floor(Math.random() * hands.length)];
-  const heroPos = spotType === "sb_bb" ? "SB" : spotType === "bb_iso" ? "BB" : ["UTG", "HJ", "CO", "BTN", "SB", "BB"][Math.floor(Math.random() * 6)];
-  const villainPos = heroPos === "BB" ? "BTN" : "CO";
-  return { spotType, heroPos, villainPos, heroHand, stackBb, format, icmStage, openSize: format === "live" ? 3 : 2.2 };
+  const heroPos =
+    spotType === "sb_bb"
+      ? "SB"
+      : spotType === "bb_iso"
+        ? "BB"
+        : spotType === "cbet"
+          ? "BTN"
+          : spotType === "vs_cbet"
+            ? "BB"
+            : ["UTG", "HJ", "CO", "BTN", "SB", "BB"][Math.floor(Math.random() * 6)];
+  const villainPos = heroPos === "BB" ? "BTN" : spotType === "cbet" ? "BB" : "CO";
+  const nodeId = spotType === "cbet" ? "srp_btn_cbet" : spotType === "vs_cbet" ? "srp_bb_vs_cbet" : undefined;
+  return {
+    spotType,
+    heroPos,
+    villainPos,
+    heroHand,
+    stackBb: nodeId ? 30 : stackBb,
+    format,
+    icmStage: nodeId ? "chip_ev" : icmStage,
+    openSize: format === "live" ? 3 : 2.2,
+    nodeId,
+    street: nodeId ? "flop" : "preflop",
+    opener: spotType === "facing_3bet" ? heroPos : spotType === "vs_cbet" ? "BTN" : undefined,
+    heroPrior: spotType === "facing_3bet" ? "open" : spotType === "cbet" ? "open" : spotType === "vs_cbet" ? "call" : "none",
+    line: nodeId ? "srp" : undefined,
+  };
 }

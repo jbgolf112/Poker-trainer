@@ -328,6 +328,7 @@ export default function SpotsPage() {
               {picked.gto && picked.exploit && picked.gto !== picked.exploit ? `${picked.gto} → ${picked.exploit}` : "same primary"}
             </span>
             <span>Jesse K &lt;3% {fmtMix(picked.prunedMix ?? picked.mix) || picked.primary}</span>
+            {picked.outOfRange ? <span>Out of range · 0% reach</span> : null}
           </>
         ) : (
           <span>Tap or hover a hand for exact frequencies, GTO vs pool delta, and Jesse K pruned mixes.</span>

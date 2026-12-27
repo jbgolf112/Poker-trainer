@@ -11,6 +11,7 @@ import {
 } from "@/lib/poker/engine";
 import { benchmarkPayload, matchBenchmark } from "@/lib/poker/gtow";
 import { freqsForBoard, parseCard, postflopNode } from "@/lib/poker/postflop";
+import { markReach, priorReach } from "@/lib/poker/reach";
 import { TOP_POOL_EXPLOITS } from "@/lib/poker/exploits";
 
 export const runtime = "nodejs";
@@ -40,11 +41,15 @@ export async function POST(request: Request) {
   const prunedBuilt = buildMatrix(body.spot, prunedCfg);
   const rawMatrix = strategyForView(rawBuilt, view, baseline);
   const prunedMatrix = strategyForView(prunedBuilt, view, baseline);
-  const matrix = (cfg.pruneBelow3 === false ? rawMatrix : prunedMatrix).map((cell, i) => ({
-    ...cell,
-    rawMix: rawMatrix[i]?.mix,
-    prunedMix: prunedMatrix[i]?.mix,
-  }));
+  const reach = priorReach(body.spot, cfg.pruneBelow3 !== false);
+  const matrix = markReach(
+    (cfg.pruneBelow3 === false ? rawMatrix : prunedMatrix).map((cell, i) => ({
+      ...cell,
+      rawMix: rawMatrix[i]?.mix,
+      prunedMix: prunedMatrix[i]?.mix,
+    })),
+    reach,
+  );
   let grade = null;
   if (body.spot.heroHand && body.heroAction) {
     grade = gradeDecision({ ...body.spot, heroHand: body.spot.heroHand }, body.heroAction, cfg);

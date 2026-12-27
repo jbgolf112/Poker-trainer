@@ -22,6 +22,7 @@ import {
   type StudyTexture,
   type TreeStep,
 } from "./studyTree";
+import { markReach, priorReach } from "./reach";
 import type { TableKind } from "./table";
 
 export type StudyLocks = {
@@ -62,6 +63,8 @@ export type StudyMatrixCell = {
   gto: string;
   exploit: string;
   shifted: boolean;
+  reach?: number;
+  outOfRange?: boolean;
 };
 
 type FreqPack = {
@@ -537,6 +540,26 @@ export function buildStudyPayload(input: {
     exploit: cell.primary,
     shifted: adjusted && cell.primary !== (gtoMatrix[i]?.primary ?? cell.gto),
   }));
+  if (current) {
+    matrix = markReach(
+      matrix,
+      priorReach(
+        {
+          spotType: current.spotType === "flop_check" ? "cbet" : current.spotType,
+          heroPos: current.heroPos,
+          villainPos: current.villainPos,
+          stackBb: input.stackBb,
+          format: "online",
+          icmStage: input.icm === "final_table" || input.icm === "bubble" ? input.icm : "chip_ev",
+          nodeId: current.nodeId,
+          opener: current.opener,
+          line: current.line,
+          heroPrior: current.heroPrior,
+        },
+        input.prune,
+      ),
+    );
+  }
 
   const flips = adjusted
     ? matrix

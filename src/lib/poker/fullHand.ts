@@ -2,7 +2,6 @@ import { availableActions } from "./hands";
 import { evaluateHand, pickWeighted, type HandStrength } from "./handStrength";
 import { citeMda, mdaStreet, PREFLOP_25_35, type StreetPot } from "./mdaStreets";
 import { cardKey, freqsForBoard, fullDeck, handFromExact, parseCard, postflopNode, textureLabel, type Card } from "./postflop";
-import { dealFromRange, type RangeId } from "./ranges";
 
 export type FullStreet = "preflop" | "flop" | "turn" | "river" | "showdown";
 export type FullScenario = "3bp" | "srp";
@@ -61,14 +60,19 @@ function remainingDeck(used: string[]): Card[] {
   return shuffle(fullDeck().filter((card) => !blocked.has(cardKey(card))));
 }
 
+function dealTwo(blocked: Card[] = []): Card[] {
+  const deck = remainingDeck(blocked.map(cardKey));
+  return [deck[0], deck[1]];
+}
+
 export function startFullHand(scenario: FullScenario = Math.random() < 0.5 ? "3bp" : "srp", heroSeat?: string): FullHandState {
   if (scenario === "3bp") {
     const heroPos = heroSeat === "CO" || heroSeat === "BTN" ? heroSeat : Math.random() < 0.5 ? "BTN" : "CO";
     const villainPos = heroPos === "BTN" ? "CO" : "BTN";
-    const heroRange: RangeId = heroPos === "BTN" ? "btn_3bet_vs_co" : "co_call_vs_btn_3bet";
-    const villainRange: RangeId = heroPos === "BTN" ? "co_call_vs_btn_3bet" : "btn_3bet_vs_co";
-    const hero = dealFromRange(heroRange);
-    const villain = dealFromRange(villainRange, hero.cards);
+    const heroCards = dealTwo();
+    const villainCards = dealTwo(heroCards);
+    const hero = { cards: heroCards };
+    const villain = { cards: villainCards };
     const history =
       heroPos === "BTN"
         ? ["UTG Fold", "UTG+1 Fold", "LJ Fold", "HJ Fold", "CO Raise 2", "BTN Take action"]
@@ -103,10 +107,10 @@ export function startFullHand(scenario: FullScenario = Math.random() < 0.5 ? "3b
   }
   const heroPos = heroSeat === "BB" || heroSeat === "BTN" ? heroSeat : Math.random() < 0.5 ? "BTN" : "BB";
   const villainPos = heroPos === "BTN" ? "BB" : "BTN";
-  const heroRange: RangeId = heroPos === "BTN" ? "btn_open" : "bb_defend_vs_btn";
-  const villainRange: RangeId = heroPos === "BTN" ? "bb_defend_vs_btn" : "btn_open";
-  const hero = dealFromRange(heroRange);
-  const villain = dealFromRange(villainRange, hero.cards);
+  const heroCards = dealTwo();
+  const villainCards = dealTwo(heroCards);
+  const hero = { cards: heroCards };
+  const villain = { cards: villainCards };
   return {
     scenario: "srp",
     potType: "SRP",

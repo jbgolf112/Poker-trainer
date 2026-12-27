@@ -30,6 +30,9 @@ export type StudyNode = {
   spotType: StudySpotType;
   heroPos: string;
   villainPos: string;
+  opener?: string;
+  line?: "3bp" | "srp";
+  heroPrior?: "none" | "open" | "call" | "3bet" | "4bet" | "limp";
   nodeId?: string;
   label: string;
   legalActions: string[];
@@ -126,6 +129,20 @@ function legalPreflop(node: Omit<StudyNode, "legalActions" | "key" | "label">): 
   return ["fold", "limp", "raise", "shove"];
 }
 
+function heroPriorFor(seat: string, state: HandState): NonNullable<StudyNode["heroPrior"]> {
+  const action = state.acted.get(seat);
+  if (!action || action === "fold" || action === "check") return "none";
+  if (action === "limp") return "limp";
+  if (action === "call") return "call";
+  if (action === "4bet") return "4bet";
+  if (action === "3bet") return "3bet";
+  if (action === "raise" || action === "shove" || action === "iso") {
+    if (state.threeBettor === seat) return "3bet";
+    return "open";
+  }
+  return "none";
+}
+
 function preflopNode(seat: string, state: HandState): StudyNode {
   let spotType: StudySpotType = "rfi";
   let villainPos = "BB";
@@ -142,7 +159,15 @@ function preflopNode(seat: string, state: HandState): StudyNode {
     spotType = "sb_bb";
     villainPos = "BB";
   }
-  const base = { seat, street: "preflop" as const, spotType, heroPos: seat, villainPos };
+  const base = {
+    seat,
+    street: "preflop" as const,
+    spotType,
+    heroPos: seat,
+    villainPos,
+    opener: state.opener ?? undefined,
+    heroPrior: heroPriorFor(seat, state),
+  };
   const label =
     spotType === "facing_3bet"
       ? `${seat} vs ${villainPos} 3-bet`
@@ -203,6 +228,9 @@ function flopNodes(line: "3bp" | "srp"): StudyNode[] {
         spotType: "flop_check",
         heroPos: "CO",
         villainPos: "BTN",
+        line: "3bp",
+        heroPrior: "call",
+        opener: "CO",
         label: "CO flop first action",
         legalActions: ["check", "bet"],
       },
@@ -213,6 +241,9 @@ function flopNodes(line: "3bp" | "srp"): StudyNode[] {
         spotType: "cbet",
         heroPos: "BTN",
         villainPos: "CO",
+        line: "3bp",
+        heroPrior: "3bet",
+        opener: "CO",
         nodeId: "3bp_btn_cbet",
         label: "BTN flop c-bet · 3-bet pot",
         legalActions: ["check", "bet_3.4", "bet_5.4", "bet_9", "bet_13.5", "shove"],
@@ -224,6 +255,9 @@ function flopNodes(line: "3bp" | "srp"): StudyNode[] {
         spotType: "vs_cbet",
         heroPos: "CO",
         villainPos: "BTN",
+        line: "3bp",
+        heroPrior: "call",
+        opener: "CO",
         nodeId: "3bp_co_vs_cbet",
         label: "CO vs BTN 3.4bb c-bet",
         legalActions: ["fold", "call", "raise_8.5", "raise_13.6", "shove"],
@@ -237,8 +271,11 @@ function flopNodes(line: "3bp" | "srp"): StudyNode[] {
       street: "flop",
       spotType: "flop_check",
       heroPos: "BB",
-      villainPos: "BTN",
-      label: "BB flop first action",
+        villainPos: "BTN",
+        line: "srp",
+        heroPrior: "call",
+        opener: "BTN",
+        label: "BB flop first action",
       legalActions: ["check", "bet"],
     },
     {
@@ -248,7 +285,10 @@ function flopNodes(line: "3bp" | "srp"): StudyNode[] {
       spotType: "cbet",
       heroPos: "BTN",
       villainPos: "BB",
-      nodeId: "srp_btn_cbet",
+        line: "srp",
+        heroPrior: "open",
+        opener: "BTN",
+        nodeId: "srp_btn_cbet",
       label: "BTN flop c-bet · SRP",
       legalActions: ["check", "bet_1.4", "bet_2.2", "bet_3.7", "bet_6.4", "shove"],
     },
@@ -259,7 +299,10 @@ function flopNodes(line: "3bp" | "srp"): StudyNode[] {
       spotType: "vs_cbet",
       heroPos: "BB",
       villainPos: "BTN",
-      nodeId: "srp_bb_vs_cbet",
+        line: "srp",
+        heroPrior: "call",
+        opener: "BTN",
+        nodeId: "srp_bb_vs_cbet",
       label: "BB vs BTN 1.4bb c-bet",
       legalActions: ["fold", "call", "raise_3.5", "raise_5.6", "raise_8.5", "shove"],
     },
@@ -395,6 +438,9 @@ export function drillHref(node: StudyNode, stackBb: number, icm: string, table: 
     type: node.spotType === "flop_check" ? "cbet" : node.spotType,
   });
   if (node.nodeId) params.set("nodeId", node.nodeId);
+  if (node.opener) params.set("opener", node.opener);
+  if (node.line) params.set("line", node.line);
+  if (node.heroPrior) params.set("heroPrior", node.heroPrior);
   if (node.street === "flop" && texture !== "all") params.set("texture", texture);
   return `/drills?${params.toString()}`;
 }

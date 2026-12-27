@@ -14,12 +14,14 @@ import { TOP_POOL_EXPLOITS } from "../src/lib/poker/exploits";
 import { nearestVerifiedStack, VERIFIED_STACKS } from "../src/lib/poker/stacks";
 import { parseHand } from "../src/lib/poker/hands";
 import { actionFromRoll, isMixedHand } from "../src/lib/poker/rng";
-import { classifyFlop, dealPostflop, freqsForBoard, handFromExact, parseCard, postflopNode, POSTFLOP_NODES, textureLabel } from "../src/lib/poker/postflop";
+import { classifyFlop, freqsForBoard, handFromExact, parseCard, postflopNode, postflopQueue, POSTFLOP_NODES, textureLabel } from "../src/lib/poker/postflop";
 import { inRange, rangeComboPct, PREFLOP_RANGES } from "../src/lib/poker/ranges";
+import { dealForSpot, dealWeighted, handInReach, priorReach } from "../src/lib/poker/reach";
+import { stacksForIcm } from "../src/lib/poker/stacks";
 import { MDA_25_35, PREFLOP_25_35 } from "../src/lib/poker/mdaStreets";
-import { startFullHand } from "../src/lib/poker/fullHand";
-import { JESSE_TOP_BLUNDERS, JESSE_TOTALS } from "../src/lib/poker/jesseLeaks";
-import { fastFoldHistory, walkStudyTree } from "../src/lib/poker/studyTree";
+import { applyHeroAction, replayBlunderHand, startFullHand } from "../src/lib/poker/fullHand";
+import { cardsForHand, JESSE_TOP_BLUNDERS, JESSE_TOTALS } from "../src/lib/poker/jesseLeaks";
+import { drillHref, fastFoldHistory, walkStudyTree } from "../src/lib/poker/studyTree";
 import { buildStudyPayload, sliderBaselines } from "../src/lib/poker/studyNode";
 import { evaluateHand } from "../src/lib/poker/handStrength";
 
@@ -198,9 +200,25 @@ assert(rangeComboPct(PREFLOP_RANGES.btn_open) > 40 && rangeComboPct(PREFLOP_RANG
 assert(rangeComboPct(PREFLOP_RANGES.bb_defend_vs_btn) > 50 && rangeComboPct(PREFLOP_RANGES.bb_defend_vs_btn) < 62, `BB defend ${rangeComboPct(PREFLOP_RANGES.bb_defend_vs_btn)}`);
 assert(!inRange("95o", "btn_3bet_vs_co") && !inRange("72o", "btn_3bet_vs_co"), "3bp range excludes trash");
 for (let i = 0; i < 20; i++) {
-  const dealt = dealPostflop(postflopNode("3bp_btn_cbet")!);
-  const hand = handFromExact(dealt.heroCardsExact);
-  assert(inRange(hand, "btn_3bet_vs_co"), `BTN 3bp dealt ${hand}`);
+  const dealt = dealForSpot({
+    spotType: "cbet",
+    heroPos: "BTN",
+    villainPos: "CO",
+    stackBb: 30,
+    format: "online",
+    icmStage: "chip_ev",
+    nodeId: "3bp_btn_cbet",
+  });
+  const reach = priorReach({
+    spotType: "cbet",
+    heroPos: "BTN",
+    villainPos: "CO",
+    stackBb: 30,
+    format: "online",
+    icmStage: "chip_ev",
+    nodeId: "3bp_btn_cbet",
+  });
+  assert(handInReach(dealt.heroHand, reach), `BTN 3bp dealt ${dealt.heroHand}`);
 }
 assert(MDA_25_35.SRP.turn_barrel.IP.pct.barrel === 53.87 && MDA_25_35.SRP.turn_barrel.IP.n === 67668, "SRP IP turn barrel 25-35bb");
 assert(PREFLOP_25_35.bbVsBtn.pct.fold === 36.82 && PREFLOP_25_35.bbVsBtn.n === 92705, "BB vs BTN 25-35bb");
@@ -208,11 +226,20 @@ assert(PREFLOP_25_35.btnVsBb3bet.pct.fold === 64.69 && PREFLOP_25_35.btnVsBb3bet
 assert(MDA_25_35["3BP"].river_triple_barrel.ALL.pct.bet === 65.29, "3BP river triple barrel");
 assert(evaluateHand(["Ah", "Ad"], ["Kh", "9d", "6c"]).overpair, "AA overpair on K96");
 const full = startFullHand("3bp", "BTN");
-assert(inRange(full.heroHand, "btn_3bet_vs_co"), `full hand BTN ${full.heroHand}`);
-assert(inRange(handFromExact(full.villainCardsExact), "co_call_vs_btn_3bet"), `full hand CO ${handFromExact(full.villainCardsExact)}`);
+assert(full.heroCardsExact.length === 2 && full.heroHand.length >= 2, `full hand BTN dealt ${full.heroHand}`);
+assert(full.villainCardsExact.length === 2, "full hand villain cards");
 const coOpen = startFullHand("3bp", "CO");
-assert(inRange(coOpen.heroHand, "co_call_vs_btn_3bet"), `full hand CO ${coOpen.heroHand}`);
+assert(coOpen.heroCardsExact.length === 2, `full hand CO ${coOpen.heroHand}`);
 assert(full.foldedPositions.join(",") === "UTG,UTG+1,LJ,HJ", "BTN 3bp keeps BTN/SB/BB live");
+let fullSawOffRange = false;
+for (let i = 0; i < 400; i++) {
+  const started = startFullHand(i % 2 === 0 ? "3bp" : "srp");
+  if (!inRange(started.heroHand, "btn_3bet_vs_co") && !inRange(started.heroHand, "co_call_vs_btn_3bet") && !inRange(started.heroHand, "btn_open")) {
+    fullSawOffRange = true;
+    break;
+  }
+}
+assert(fullSawOffRange, "full hand first decision deals from the full deck");
 assert(JESSE_TOTALS.hands === 7548 && JESSE_TOTALS.evLossBb === 777.2, "Jesse totals");
 assert(JESSE_TOP_BLUNDERS[0].heroHand === "AA" && JESSE_TOP_BLUNDERS[0].evLossBb === 31.24, "top blunder AA");
 
@@ -300,5 +327,263 @@ const widened = buildStudyPayload({
 assert(widened.adjusted && widened.adjustmentLabel === "Interactive Exploit Adjustment", "slider move is labeled exploit adjustment");
 assert(widened.flips.length > 0, "widened steal flips borderline hands");
 assert(btnOpen.drillHref?.includes("drill=1") && btnOpen.drillHref.includes("hero=BTN"), "drill this spot href");
+
+function assertDownstreamDeals(label: string, spot: Parameters<typeof priorReach>[0], deals = 200) {
+  const reach = priorReach(spot, true);
+  assert(reach, `${label} has a prior range`);
+  for (const trash of ["72o", "94o", "J3o"]) {
+    assert((reach?.[trash] ?? 0) <= 0 || handInReach(trash, reach), `${label} trash bookkeeping`);
+    if ((reach?.[trash] ?? 0) <= 0) {
+      for (let i = 0; i < 12; i++) {
+        const cards = dealWeighted(reach);
+        const hand = handFromExact(cards.map((card) => `${card.rank}${card.suit}`));
+        assert(hand !== trash, `${label} dealt ${trash}`);
+      }
+    }
+  }
+  for (let i = 0; i < deals; i++) {
+    const cards = dealWeighted(reach);
+    const hand = handFromExact(cards.map((card) => `${card.rank}${card.suit}`));
+    assert(handInReach(hand, reach), `${label} dealt out of range ${hand}`);
+  }
+}
+
+function assertFirstActDeals(label: string, spot: Parameters<typeof priorReach>[0], deals = 40) {
+  assert(priorReach(spot, true) == null, `${label} is first-to-act`);
+  for (let i = 0; i < deals; i++) {
+    const dealt = dealForSpot(spot, true);
+    assert(dealt.heroCardsExact.length === 2, `${label} dealt two cards`);
+  }
+}
+
+const downstream: Array<{ label: string; spot: Parameters<typeof priorReach>[0] }> = [];
+for (const bench of GTOW_BENCHMARKS) {
+  const icmStage = bench.icm === "final_table" ? "final_table" : bench.icm === "bubble" ? "bubble" : "chip_ev";
+  const spot = {
+    spotType: bench.spotType,
+    heroPos: bench.heroPos,
+    villainPos: bench.villainPos,
+    stackBb: bench.stackBb,
+    format: "online" as const,
+    icmStage: icmStage as "chip_ev" | "final_table" | "bubble",
+    opener: bench.spotType === "facing_3bet" ? bench.heroPos : undefined,
+    heroPrior: bench.spotType === "facing_3bet" ? ("open" as const) : ("none" as const),
+  };
+  if (bench.spotType === "facing_3bet") downstream.push({ label: `queue ${bench.id}`, spot });
+  else assertFirstActDeals(`queue ${bench.id}`, spot);
+}
+
+for (const icm of ["chip_ev", "final_table", "bubble"] as const) {
+  for (const stackBb of stacksForIcm(icm)) {
+    for (const heroPos of ["UTG", "UTG+1", "LJ", "HJ", "CO", "BTN", "SB", "BB"]) {
+      downstream.push({
+        label: `${icm} ${stackBb}bb ${heroPos} facing 3bet`,
+        spot: {
+          spotType: "facing_3bet",
+          heroPos,
+          villainPos: heroPos === "BTN" ? "BB" : "BTN",
+          stackBb,
+          format: "online",
+          icmStage: icm,
+          opener: heroPos,
+          heroPrior: "open",
+        },
+      });
+      assertFirstActDeals(`${icm} ${stackBb}bb ${heroPos} rfi`, {
+        spotType: heroPos === "SB" ? "sb_bb" : "rfi",
+        heroPos,
+        villainPos: "BB",
+        stackBb,
+        format: "online",
+        icmStage: icm,
+        heroPrior: "none",
+      });
+    }
+    downstream.push({
+      label: `${icm} ${stackBb}bb BTN facing 4bet`,
+      spot: {
+        spotType: "facing_3bet",
+        heroPos: "BTN",
+        villainPos: "CO",
+        stackBb,
+        format: "online",
+        icmStage: icm,
+        opener: "CO",
+        heroPrior: "3bet",
+      },
+    });
+    downstream.push({
+      label: `${icm} ${stackBb}bb CO squeeze call`,
+      spot: {
+        spotType: "facing_3bet",
+        heroPos: "CO",
+        villainPos: "BTN",
+        stackBb,
+        format: "online",
+        icmStage: icm,
+        opener: "HJ",
+        heroPrior: "call",
+      },
+    });
+    downstream.push({
+      label: `${icm} ${stackBb}bb SB limp vs iso`,
+      spot: {
+        spotType: "facing_rfi",
+        heroPos: "SB",
+        villainPos: "BB",
+        stackBb,
+        format: "online",
+        icmStage: icm,
+        opener: "BB",
+        heroPrior: "limp",
+      },
+    });
+  }
+}
+
+for (const node of postflopQueue("online", "chip_ev")) {
+  downstream.push({
+    label: `practice ${node.nodeId}`,
+    spot: {
+      spotType: node.spotType,
+      heroPos: node.heroPos,
+      villainPos: node.villainPos,
+      stackBb: 30,
+      format: "online",
+      icmStage: "chip_ev",
+      nodeId: node.nodeId,
+    },
+  });
+}
+downstream.push({
+  label: "30bb CO flop check",
+  spot: { spotType: "cbet", heroPos: "CO", villainPos: "BTN", stackBb: 30, format: "online", icmStage: "chip_ev", line: "3bp", heroPrior: "call", opener: "CO" },
+});
+downstream.push({
+  label: "30bb BB flop check",
+  spot: { spotType: "cbet", heroPos: "BB", villainPos: "BTN", stackBb: 30, format: "online", icmStage: "chip_ev", line: "srp", heroPrior: "call", opener: "BTN" },
+});
+downstream.push({
+  label: "drill this spot CO facing 3bet",
+  spot: { spotType: "facing_3bet", heroPos: "CO", villainPos: "BTN", stackBb: 30, format: "online", icmStage: "chip_ev", opener: "CO", heroPrior: "open" },
+});
+
+for (const row of downstream) {
+  const reach = priorReach(row.spot, true);
+  const reachable = Boolean(reach && Object.values(reach).some((value) => value > 0));
+  if (!reachable) {
+    assert(!row.label.startsWith("queue "), `${row.label} queue spot must have a prior range`);
+    continue;
+  }
+  assertDownstreamDeals(row.label, row.spot, 200);
+}
+
+const jesseSpot = {
+  spotType: "facing_3bet" as const,
+  heroPos: "CO",
+  villainPos: "BTN",
+  stackBb: 30,
+  format: "online" as const,
+  icmStage: "chip_ev" as const,
+  opener: "CO",
+  heroPrior: "open" as const,
+};
+const coReach = priorReach(jesseSpot, true);
+for (let i = 0; i < 200; i++) {
+  const dealt = dealForSpot(jesseSpot, true);
+  assert(dealt.heroHand !== "72o" && dealt.heroHand !== "94o" && dealt.heroHand !== "J3o", `Jesse facing 3bet dealt ${dealt.heroHand}`);
+  assert(handInReach(dealt.heroHand, coReach), `Jesse facing 3bet out of range ${dealt.heroHand}`);
+}
+
+const firstAct = priorReach({ spotType: "rfi", heroPos: "BTN", villainPos: "BB", stackBb: 30, format: "online", icmStage: "chip_ev" });
+assert(firstAct == null, "RFI deals the full deck");
+const facingOpen = priorReach({ spotType: "facing_rfi", heroPos: "BB", villainPos: "BTN", stackBb: 30, format: "online", icmStage: "chip_ev" });
+assert(facingOpen == null, "facing an open deals the full deck");
+const coldThreeBet = priorReach({
+  spotType: "facing_3bet",
+  heroPos: "SB",
+  villainPos: "BTN",
+  stackBb: 30,
+  format: "online",
+  icmStage: "chip_ev",
+  opener: "CO",
+  heroPrior: "none",
+});
+assert(coldThreeBet == null, "SB facing a 3bet before acting deals the full deck");
+const co30 = priorReach(jesseSpot, true);
+assert(co30 && (co30["72o"] ?? 0) === 0 && (co30["AA"] ?? 0) > 0, "30bb CO facing 3bet keeps the open range");
+const btn4 = priorReach({
+  spotType: "facing_3bet",
+  heroPos: "BTN",
+  villainPos: "CO",
+  stackBb: 30,
+  format: "online",
+  icmStage: "chip_ev",
+  opener: "CO",
+  heroPrior: "3bet",
+});
+assert(btn4 && (btn4["72o"] ?? 0) === 0, "BTN facing a 4bet stays inside the 3bet range");
+
+const studyFacing = buildStudyPayload({
+  stackBb: 30,
+  icm: "chip_ev",
+  table: "gto",
+  prune: true,
+  history: [
+    { seat: "UTG", action: "fold", street: "preflop" },
+    { seat: "UTG+1", action: "fold", street: "preflop" },
+    { seat: "LJ", action: "fold", street: "preflop" },
+    { seat: "HJ", action: "fold", street: "preflop" },
+    { seat: "CO", action: "raise", street: "preflop" },
+    { seat: "BTN", action: "3bet", street: "preflop" },
+    { seat: "SB", action: "fold", street: "preflop" },
+    { seat: "BB", action: "fold", street: "preflop" },
+  ],
+  texture: "all",
+});
+const trashCell = studyFacing.matrix.find((cell) => cell.hand === "72o");
+assert(trashCell?.outOfRange, "study matrix marks 72o out of range when CO faces a 3bet");
+assert(studyFacing.current?.heroPrior === "open", "CO facing 3bet is an opening node");
+assert(studyFacing.drillHref?.includes("heroPrior=open") && studyFacing.drillHref.includes("opener=CO"), "drill this spot keeps the opening prior");
+
+const fourBetTree = walkStudyTree(
+  [
+    { seat: "UTG", action: "fold", street: "preflop" },
+    { seat: "UTG+1", action: "fold", street: "preflop" },
+    { seat: "LJ", action: "fold", street: "preflop" },
+    { seat: "HJ", action: "fold", street: "preflop" },
+    { seat: "CO", action: "raise", street: "preflop" },
+    { seat: "BTN", action: "3bet", street: "preflop" },
+    { seat: "SB", action: "fold", street: "preflop" },
+    { seat: "BB", action: "fold", street: "preflop" },
+    { seat: "CO", action: "4bet", street: "preflop" },
+  ],
+  30,
+  "chip_ev",
+);
+assert(fourBetTree.current?.seat === "BTN" && fourBetTree.current.heroPrior === "3bet", "BTN facing a 4bet keeps the 3bet prior");
+assert(drillHref(fourBetTree.current!, 30, "chip_ev", "gto", "all").includes("heroPrior=3bet"), "drill this spot keeps the 3bet prior");
+
+let fullFacedThreeBet = false;
+for (let i = 0; i < 80 && !fullFacedThreeBet; i++) {
+  const started = startFullHand("3bp", "CO");
+  const next = applyHeroAction(started, "raise");
+  if (next.spotType === "facing_3bet") {
+    assert(next.heroHand === started.heroHand, "full hand keeps the dealt hand when facing a 3bet");
+    assert(next.heroCardsExact.join() === started.heroCardsExact.join(), "full hand keeps exact cards facing a 3bet");
+    fullFacedThreeBet = true;
+  }
+}
+assert(fullFacedThreeBet, "full hand can reach CO facing a 3bet");
+
+const replay = replayBlunderHand({
+  heroPos: JESSE_TOP_BLUNDERS[0].heroPos,
+  heroHand: JESSE_TOP_BLUNDERS[0].heroHand,
+  heroCardsExact: cardsForHand(JESSE_TOP_BLUNDERS[0].heroHand),
+  board: [],
+  potType: JESSE_TOP_BLUNDERS[0].potType,
+  street: "flop",
+});
+assert(replay.heroHand === "AA", "blunder replay keeps the recorded hand");
 
 console.log("all tests passed");

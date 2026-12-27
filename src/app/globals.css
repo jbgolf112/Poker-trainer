@@ -254,6 +254,7 @@ th { color: var(--muted); font-weight: 500; }
 .cell.shove, .cell.fourbet { background: #7f1d1d; }
 .cell.shift { outline: 2px solid #e879f9; outline-offset: -2px; }
 .cell.hero { box-shadow: 0 0 0 2px #fff; }
+.cell.oor { opacity: 0.28; filter: grayscale(0.7); }
 
 .felt, .poker-table {
   position: relative;

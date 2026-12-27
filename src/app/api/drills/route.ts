@@ -38,6 +38,8 @@ export async function GET(request: Request) {
       stackBb: b.stackBb,
       format,
       icmStage: b.icm === "final_table" ? "final_table" : b.icm === "bubble" ? "bubble" : icm,
+      opener: b.spotType === "facing_3bet" ? b.heroPos : undefined,
+      heroPrior: b.spotType === "facing_3bet" ? "open" : "none",
     }),
   );
   if (stackBb != null && Math.abs(stackBb - 30) < 0.6) {
@@ -54,6 +56,8 @@ export async function GET(request: Request) {
         stackBb: Number(stack) || 28,
         format: (fmt as "online" | "live") || format,
         icmStage: icm,
+        opener: spotType === "facing_3bet" ? heroPos || "CO" : undefined,
+        heroPrior: spotType === "facing_3bet" ? "open" : "none",
       });
     }
     while (spots.length < 6) spots.push(randomSpot(format, icm));
