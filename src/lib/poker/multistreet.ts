@@ -1,3 +1,5 @@
+import { THREE_BET_EXPANSION_SPOTS } from "./threeBetExpansion";
+
 export type MultiStreet = "flop" | "turn" | "river";
 
 export type MultiStreetPrior = "open" | "call" | "3bet" | "limp" | "check";
@@ -262,7 +264,7 @@ function history20(until: number): string[] {
   return [...lines, ...(extra[until] ?? [])];
 }
 
-export const MULTISTREET_SPOTS: MultiStreetSpot[] = [
+const BASE_MULTISTREET_SPOTS: MultiStreetSpot[] = [
   {
     ...SPOT_SB_BTN_35,
     nodes: [
@@ -357,6 +359,8 @@ export const MULTISTREET_SPOTS: MultiStreetSpot[] = [
     ],
   },
 ];
+
+export const MULTISTREET_SPOTS: MultiStreetSpot[] = [...BASE_MULTISTREET_SPOTS, ...THREE_BET_EXPANSION_SPOTS];
 
 const NODE_BY_ID = new Map(MULTISTREET_SPOTS.flatMap((spot) => spot.nodes.map((node) => [node.id, node] as const)));
 

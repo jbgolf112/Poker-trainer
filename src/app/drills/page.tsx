@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
+import { ExploitFeedback } from "@/components/ExploitFeedback";
 import { FullHandTrainer } from "@/components/FullHandTrainer";
 import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
@@ -79,6 +80,11 @@ export default function DrillsPage() {
   const [rngOn, setRngOn] = useState(false);
   const [rngRoll, setRngRoll] = useState<number | null>(null);
   const [playMode, setPlayMode] = useState<"spot" | "full">("spot");
+  const [autoNext, setAutoNext] = useState(false);
+  const [holdHand, setHoldHand] = useState(false);
+  const [fullSection, setFullSection] = useState<string | null>(null);
+  const [fullSpot, setFullSpot] = useState<string | null>(null);
+  const [fromPreflop, setFromPreflop] = useState(false);
   const [replayRank, setReplayRank] = useState<number | null>(null);
   const drillSpot = useRef<SpotSpec | null>(null);
   const drillTexture = useRef<StudyTexture | "all">("all");
@@ -159,6 +165,10 @@ export default function DrillsPage() {
     if (storedTable === "online_pool" || storedTable === "live_rec" || storedTable === "gto") setTable(storedTable);
     const params = new URLSearchParams(window.location.search);
     if (params.get("mode") === "full") setPlayMode("full");
+    if (params.get("section")) setFullSection(params.get("section"));
+    if (params.get("spot")) setFullSpot(params.get("spot"));
+    if (params.get("from") === "preflop") setFromPreflop(true);
+    if (window.localStorage.getItem("drill-auto-next") === "1") setAutoNext(true);
     if (params.get("replay")) {
       setPlayMode("full");
       setReplayRank(Number(params.get("replay")));
@@ -244,9 +254,17 @@ export default function DrillsPage() {
       body: JSON.stringify({ spot, heroAction, view, table, rngRoll: rngOn ? rngRoll : null }),
     });
     setGrade(d.grade);
+    setHoldHand(false);
     setHistory((h) => [`${spot.heroHand} ${heroAction} · ${d.grade.evLossBb.toFixed(2)}bb`, ...h].slice(0, 8));
     loadSession().catch(() => undefined);
   }
+
+  useEffect(() => {
+    if (!autoNext || holdHand || !grade || playMode !== "spot") return;
+    const timer = window.setTimeout(() => nextHand(), 1800);
+    return () => window.clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoNext, holdHand, grade, playMode]);
 
   function nextHand() {
     const next = queue[Math.floor(Math.random() * Math.max(queue.length, 1))];
@@ -286,6 +304,18 @@ export default function DrillsPage() {
   return (
     <div className="stack drill-page">
       <div className="row mode-switch">
+        <label className="row">
+          <input
+            type="checkbox"
+            checked={autoNext}
+            onChange={(e) => {
+              setAutoNext(e.target.checked);
+              setHoldHand(false);
+              window.localStorage.setItem("drill-auto-next", e.target.checked ? "1" : "0");
+            }}
+          />
+          Auto-Next Hand
+        </label>
         <button
           className={`chip ${playMode === "spot" ? "active" : ""}`}
           onClick={() => {
@@ -307,7 +337,15 @@ export default function DrillsPage() {
         </button>
       </div>
       {playMode === "full" ? (
-        <FullHandTrainer replayRank={replayRank} prune={prune} rngOn={rngOn} />
+        <FullHandTrainer
+          replayRank={replayRank}
+          prune={prune}
+          rngOn={rngOn}
+          autoNext={autoNext}
+          section={fullSection}
+          initialSpot={fullSpot}
+          fromPreflop={fromPreflop}
+        />
       ) : (
       <>
       <div className="action-strip history-strip">
@@ -459,7 +497,13 @@ export default function DrillsPage() {
                 </div>
               )}
               {grade && (
-                <div className="card stack grade-card" style={{ textAlign: "center" }}>
+                <div
+                  className="card stack grade-card"
+                  style={{ textAlign: "center" }}
+                  onClick={() => {
+                    if (autoNext && !holdHand) nextHand();
+                  }}
+                >
                   <div className="score-ring" style={{ ["--score" as string]: `${Math.max(8, 100 - grade.evLossBb * 40)}%` }}>
                     <strong>{Math.max(0, Math.round(100 - grade.evLossBb * 40))}%</strong>
                   </div>
@@ -471,7 +515,16 @@ export default function DrillsPage() {
                       {grade.rngAction ? ` → ${grade.rngAction}` : ""}
                     </p>
                   )}
-                  <button className="chip" onClick={() => setShowRaw((v) => !v)}>
+                  <ExploitFeedback
+                    poolNote={benchmark?.poolNote}
+                    poolPct={benchmark?.mda?.pct}
+                    poolN={benchmark?.mda?.n}
+                    gtoLine={Object.entries(benchmark?.rawFreqs ?? benchmark?.freqs ?? {})
+                      .filter(([, v]) => Number(v) > 0)
+                      .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+                      .join(" · ")}
+                  />
+                  <button className="chip" onClick={(e) => { e.stopPropagation(); setShowRaw((v) => !v); }}>
                     {showRaw ? "Showing raw GTO" : "Peek raw GTO"}
                   </button>
                   <div className="freq-bar">
@@ -492,12 +545,16 @@ export default function DrillsPage() {
                       .join(" · ")}
                   </p>
                   <div className="why">{grade.why}</div>
+                  {autoNext && !holdHand ? <p className="tiny">Next hand in a moment. Tap the card to continue now.</p> : null}
                   <div className="row grade-actions" style={{ justifyContent: "center" }}>
-                    <button className="btn" onClick={() => loadSpot(spot, true)}>
+                    <button className="btn" onClick={(e) => { e.stopPropagation(); loadSpot(spot, true); }}>
                       Repeat Hand
                     </button>
-                    <button className="btn primary" onClick={nextHand}>
+                    <button className="btn primary" onClick={(e) => { e.stopPropagation(); nextHand(); }}>
                       Next Hand
+                    </button>
+                    <button className="btn" onClick={(e) => { e.stopPropagation(); setHoldHand(true); }}>
+                      {holdHand ? "Paused on this hand" : "Pause on this hand"}
                     </button>
                   </div>
                 </div>

@@ -121,7 +121,7 @@ export function NodeLockPanel({
       {open && (
         <div className="stack">
           <p className="tiny">
-            Sliders start on the verified 2026 6.8M-hand Online Pool. Moving a slider is an Interactive Exploit Adjustment, not a fresh CFR solve.
+            Sliders start on the verified 2026 10.3M-hand Online Pool. Moving a slider is an Interactive Exploit Adjustment, not a fresh CFR solve.
           </p>
           {nodePoolNote ? <p className="tiny">{nodePoolNote}</p> : null}
           {adjusted && <p className="adjust-banner">Interactive Exploit Adjustment{rangeDelta ? ` · ${rangeDelta}` : ""}</p>}

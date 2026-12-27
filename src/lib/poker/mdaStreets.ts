@@ -3,90 +3,90 @@ export type MdaCell = { n: number; pct: Record<string, number> };
 export type StreetPot = "SRP" | "3BP";
 export type StreetPos = "IP" | "OOP" | "ALL";
 
-/** Verified 25-35bb overall cells from the 6,800,807-hand 2026 MDA. 30bb hands use this bucket. */
+/** Verified 25-35bb overall cells from the 10,288,800-hand 12-room 2026 MDA. 30bb hands use this bucket. */
 export const MDA_25_35: Record<StreetPot, Record<string, Record<StreetPos, MdaCell>>> = {
   SRP: {
     flop_cbet: {
-      IP: { n: 224337, pct: { cbet: 78.22, check: 21.78 } },
-      OOP: { n: 85222, pct: { cbet: 57.65, check: 42.35 } },
-      ALL: { n: 309559, pct: { cbet: 72.56, check: 27.44 } },
+      IP: { n: 324263, pct: { cbet: 77.48, check: 22.52 } },
+      OOP: { n: 127032, pct: { cbet: 58.39, check: 41.61 } },
+      ALL: { n: 451295, pct: { cbet: 72.1, check: 27.9 } },
     },
     fold_to_flop_cbet: {
-      IP: { n: 49122, pct: { fold: 36.18, call: 52.09, raise: 11.73 } },
-      OOP: { n: 175435, pct: { fold: 45.78, call: 41.9, raise: 12.32 } },
-      ALL: { n: 224557, pct: { fold: 43.68, call: 44.13, raise: 12.19 } },
+      IP: { n: 74126, pct: { fold: 36.63, call: 51.47, raise: 11.91 } },
+      OOP: { n: 251125, pct: { fold: 45.93, call: 42.09, raise: 11.99 } },
+      ALL: { n: 325251, pct: { fold: 43.81, call: 44.22, raise: 11.97 } },
     },
     turn_barrel: {
-      IP: { n: 67668, pct: { barrel: 53.87, check: 46.13 } },
-      OOP: { n: 25303, pct: { barrel: 55.76, check: 44.24 } },
-      ALL: { n: 92971, pct: { barrel: 54.38, check: 45.62 } },
+      IP: { n: 97330, pct: { barrel: 53.49, check: 46.51 } },
+      OOP: { n: 37622, pct: { barrel: 56.35, check: 43.65 } },
+      ALL: { n: 134952, pct: { barrel: 54.29, check: 45.71 } },
     },
     fold_to_turn_barrel: {
-      IP: { n: 14099, pct: { fold: 37.22, call: 51.17, raise: 11.61 } },
-      OOP: { n: 36435, pct: { fold: 45.89, call: 42.58, raise: 11.53 } },
-      ALL: { n: 50534, pct: { fold: 43.47, call: 44.98, raise: 11.55 } },
+      IP: { n: 21176, pct: { fold: 36.5, call: 51.39, raise: 12.11 } },
+      OOP: { n: 52023, pct: { fold: 45.11, call: 43.17, raise: 11.73 } },
+      ALL: { n: 73199, pct: { fold: 42.62, call: 45.55, raise: 11.84 } },
     },
     turn_delayed_cbet: {
-      IP: { n: 27453, pct: { bet: 50.56, check: 49.44 } },
-      OOP: { n: 27728, pct: { bet: 39.54, check: 60.46 } },
-      ALL: { n: 55181, pct: { bet: 45.02, check: 54.98 } },
+      IP: { n: 41344, pct: { bet: 50.65, check: 49.35 } },
+      OOP: { n: 40569, pct: { bet: 39.79, check: 60.21 } },
+      ALL: { n: 81913, pct: { bet: 45.27, check: 54.73 } },
     },
     fold_to_turn_delayed_cbet: {
-      IP: { n: 10962, pct: { fold: 46.33, continue: 53.67 } },
-      OOP: { n: 13876, pct: { fold: 57.74, continue: 42.26 } },
-      ALL: { n: 24838, pct: { fold: 52.71, continue: 47.29 } },
+      IP: { n: 16133, pct: { fold: 45.77, continue: 54.23 } },
+      OOP: { n: 20932, pct: { fold: 56.96, continue: 43.04 } },
+      ALL: { n: 37065, pct: { fold: 52.09, continue: 47.91 } },
     },
     river_triple_barrel: {
-      IP: { n: 12675, pct: { bet: 50.78, check: 49.22 } },
-      OOP: { n: 6637, pct: { bet: 57.09, check: 42.91 } },
-      ALL: { n: 19312, pct: { bet: 52.95, check: 47.05 } },
+      IP: { n: 18202, pct: { bet: 50.06, check: 49.94 } },
+      OOP: { n: 10014, pct: { bet: 57.95, check: 42.05 } },
+      ALL: { n: 28216, pct: { bet: 52.86, check: 47.14 } },
     },
     fold_to_river_triple_barrel: {
-      IP: { n: 3785, pct: { fold: 40.45, call: 50.52, raise: 9.04 } },
-      OOP: { n: 6423, pct: { fold: 54.43, call: 42.19, raise: 3.38 } },
-      ALL: { n: 10208, pct: { fold: 49.25, call: 45.28, raise: 5.48 } },
+      IP: { n: 5790, pct: { fold: 40.24, call: 49.6, raise: 10.16 } },
+      OOP: { n: 9087, pct: { fold: 53.76, call: 42.47, raise: 3.77 } },
+      ALL: { n: 14877, pct: { fold: 48.5, call: 45.24, raise: 6.26 } },
     },
   },
   "3BP": {
     flop_cbet: {
-      IP: { n: 28655, pct: { cbet: 84.19, check: 15.81 } },
-      OOP: { n: 20251, pct: { cbet: 78.35, check: 21.65 } },
-      ALL: { n: 48906, pct: { cbet: 81.77, check: 18.23 } },
+      IP: { n: 38688, pct: { cbet: 83.59, check: 16.41 } },
+      OOP: { n: 28732, pct: { cbet: 77.28, check: 22.72 } },
+      ALL: { n: 67420, pct: { cbet: 80.9, check: 19.1 } },
     },
     fold_to_flop_cbet: {
-      IP: { n: 15858, pct: { fold: 37.48, call: 46.21, raise: 16.31 } },
-      OOP: { n: 24116, pct: { fold: 41.28, call: 41.86, raise: 16.87 } },
-      ALL: { n: 39974, pct: { fold: 39.77, call: 43.58, raise: 16.65 } },
+      IP: { n: 22179, pct: { fold: 37.88, call: 45.66, raise: 16.47 } },
+      OOP: { n: 32314, pct: { fold: 41.72, call: 41.54, raise: 16.75 } },
+      ALL: { n: 54493, pct: { fold: 40.15, call: 43.21, raise: 16.63 } },
     },
     turn_barrel: {
-      IP: { n: 9128, pct: { barrel: 56.27, check: 43.73 } },
-      OOP: { n: 6737, pct: { barrel: 60, check: 40 } },
-      ALL: { n: 15865, pct: { barrel: 57.85, check: 42.15 } },
+      IP: { n: 12064, pct: { barrel: 56.1, check: 43.9 } },
+      OOP: { n: 9189, pct: { barrel: 60.65, check: 39.35 } },
+      ALL: { n: 21253, pct: { barrel: 58.07, check: 41.93 } },
     },
     fold_to_turn_barrel: {
-      IP: { n: 4041, pct: { fold: 39.35, call: 50.9, raise: 9.75 } },
-      OOP: { n: 5132, pct: { fold: 44.04, call: 43.63, raise: 12.33 } },
-      ALL: { n: 9173, pct: { fold: 41.97, call: 46.83, raise: 11.2 } },
+      IP: { n: 5570, pct: { fold: 38.99, call: 50.34, raise: 10.66 } },
+      OOP: { n: 6759, pct: { fold: 43.73, call: 43.44, raise: 12.83 } },
+      ALL: { n: 12329, pct: { fold: 41.59, call: 46.56, raise: 11.85 } },
     },
     turn_delayed_cbet: {
-      IP: { n: 2509, pct: { bet: 54.44, check: 45.56 } },
-      OOP: { n: 3407, pct: { bet: 46.23, check: 53.77 } },
-      ALL: { n: 5916, pct: { bet: 49.71, check: 50.29 } },
+      IP: { n: 3547, pct: { bet: 54.55, check: 45.45 } },
+      OOP: { n: 5091, pct: { bet: 46.77, check: 53.23 } },
+      ALL: { n: 8638, pct: { bet: 49.97, check: 50.03 } },
     },
     fold_to_turn_delayed_cbet: {
-      IP: { n: 1574, pct: { fold: 45.17, continue: 54.83 } },
-      OOP: { n: 1365, pct: { fold: 51.28, continue: 48.72 } },
-      ALL: { n: 2939, pct: { fold: 48.01, continue: 51.99 } },
+      IP: { n: 2378, pct: { fold: 44.45, continue: 55.55 } },
+      OOP: { n: 1933, pct: { fold: 51.84, continue: 48.16 } },
+      ALL: { n: 4311, pct: { fold: 47.76, continue: 52.24 } },
     },
     river_triple_barrel: {
-      IP: { n: 922, pct: { bet: 63.77, check: 36.23 } },
-      OOP: { n: 850, pct: { bet: 66.94, check: 33.06 } },
-      ALL: { n: 1772, pct: { bet: 65.29, check: 34.71 } },
+      IP: { n: 1215, pct: { bet: 63.62, check: 36.38 } },
+      OOP: { n: 1199, pct: { bet: 66.72, check: 33.28 } },
+      ALL: { n: 2414, pct: { bet: 65.16, check: 34.84 } },
     },
     fold_to_river_triple_barrel: {
-      IP: { n: 569, pct: { fold: 36.56, call: 56.77, raise: 6.68 } },
-      OOP: { n: 588, pct: { fold: 45.92, call: 52.55, raise: 1.53 } },
-      ALL: { n: 1157, pct: { fold: 41.31, call: 54.62, raise: 4.06 } },
+      IP: { n: 799, pct: { fold: 35.17, call: 56.45, raise: 8.39 } },
+      OOP: { n: 772, pct: { fold: 47.28, call: 51.04, raise: 1.68 } },
+      ALL: { n: 1571, pct: { fold: 41.12, call: 53.79, raise: 5.09 } },
     },
   },
 };
@@ -108,5 +108,5 @@ export function citeMda(pot: StreetPot, stat: string, pos: StreetPos = "ALL"): s
   const freqs = Object.entries(cell.pct)
     .map(([action, pct]) => `${action} ${pct}%`)
     .join(", ");
-  return `2026 MDA ${pot} ${stat.replaceAll("_", " ")} ${pos} 25-35bb: ${freqs} (n=${cell.n.toLocaleString()}).`;
+  return `Online pool habit · 10,288,800 hands · 12 rooms · ${pot} ${stat.replaceAll("_", " ")} ${pos} 25-35bb: ${freqs} (n=${cell.n.toLocaleString()}).`;
 }

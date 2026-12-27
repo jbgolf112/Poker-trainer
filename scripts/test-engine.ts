@@ -25,6 +25,7 @@ import { drillHref, fastFoldHistory, walkStudyTree } from "../src/lib/poker/stud
 import { buildStudyPayload, sliderBaselines } from "../src/lib/poker/studyNode";
 import { evaluateHand } from "../src/lib/poker/handStrength";
 import { MULTISTREET_SPOTS, exampleMixFor, multistreetNode, pruneMultiFreqs } from "../src/lib/poker/multistreet";
+import { gradeMistake, TOURNAMENT_MISTAKES } from "../src/lib/poker/tournamentMistakes";
 import { poolForMultistreet } from "../src/lib/poker/multistreetPool";
 import { villainReach } from "../src/lib/poker/reach";
 import { startMultistreetHand } from "../src/lib/poker/fullHand";
@@ -34,8 +35,10 @@ function assert(cond: unknown, msg: string) {
 }
 
 const meta = mdaMeta();
-assert((meta.counts as { hands_parsed_total: number }).hands_parsed_total === 6800807, "MDA hand count");
-assert((meta.counts as { tournaments_total: number }).tournaments_total === 3670, "MDA tournament count");
+assert((meta.counts as { hands_parsed_total: number }).hands_parsed_total === 10288800, "MDA hand count");
+assert((meta.counts as { hands_seen_total: number }).hands_seen_total === 10309952, "MDA hands seen");
+assert((meta.counts as { tournaments_total: number }).tournaments_total === 6874, "MDA tournament count");
+assert(((meta.counts as { rooms: string[] }).rooms ?? []).length === 12, "MDA room count");
 
 const f3 = facing3bet("15-40bb");
 assert(f3 && f3.n === 607682, `fold to 3bet n ${f3?.n}`);
@@ -224,10 +227,10 @@ for (let i = 0; i < 20; i++) {
   });
   assert(handInReach(dealt.heroHand, reach), `BTN 3bp dealt ${dealt.heroHand}`);
 }
-assert(MDA_25_35.SRP.turn_barrel.IP.pct.barrel === 53.87 && MDA_25_35.SRP.turn_barrel.IP.n === 67668, "SRP IP turn barrel 25-35bb");
+assert(MDA_25_35.SRP.turn_barrel.IP.pct.barrel === 53.49 && MDA_25_35.SRP.turn_barrel.IP.n === 97330, "SRP IP turn barrel 25-35bb");
 assert(PREFLOP_25_35.bbVsBtn.pct.fold === 36.82 && PREFLOP_25_35.bbVsBtn.n === 92705, "BB vs BTN 25-35bb");
 assert(PREFLOP_25_35.btnVsBb3bet.pct.fold === 64.69 && PREFLOP_25_35.btnVsBb3bet.n === 15521, "BTN vs BB 3-bet 25-35bb");
-assert(MDA_25_35["3BP"].river_triple_barrel.ALL.pct.bet === 65.29, "3BP river triple barrel");
+assert(MDA_25_35["3BP"].river_triple_barrel.ALL.pct.bet === 65.16, "3BP river triple barrel");
 assert(evaluateHand(["Ah", "Ad"], ["Kh", "9d", "6c"]).overpair, "AA overpair on K96");
 const full = startFullHand("3bp", "BTN");
 assert(full.heroCardsExact.length === 2 && full.heroHand.length >= 2, `full hand BTN dealt ${full.heroHand}`);
@@ -590,7 +593,11 @@ const replay = replayBlunderHand({
 });
 assert(replay.heroHand === "AA", "blunder replay keeps the recorded hand");
 
-assert(MULTISTREET_SPOTS.length === 4, "four verified multi-street spots");
+assert(MULTISTREET_SPOTS.length === 8, "eight verified multi-street spots");
+assert(multistreetNode("3bp-co-btn-40bb-as8d3c_flop_CO_0")?.freqs.check === 99.9, "CO 40bb flop check 99.9");
+assert(multistreetNode("3bp-btn-bb-30bb-jc9d6c_flop_BTN_1")?.freqs["bet_3.3"] === 56, "BTN 30bb flop bet 3.3");
+assert(multistreetNode("3bp-hj-btn-50bb-kdqh7s_flop_BTN_1")?.freqs["bet_3.1"] === 100, "BTN 50bb flop bet 3.1");
+assert(multistreetNode("3bp-co-sb-25bb-9h6d4c_flop_SB_0")?.freqs["bet_2.8"] === 72.8, "SB 25bb flop bet 2.8");
 assert(nearestVerifiedStack(35) === 35, "35bb is a verified ChipEV stack");
 
 const sbFlop = multistreetNode("sb_vs_btn_35bb_3bp_flop_SB_0");
@@ -628,15 +635,15 @@ assert(exampleMixFor(co20river!, ["Qh", "Jh"])?.shove === 100, "QhJh river examp
 assert(exampleMixFor(co20river!, ["As", "Ks"])?.check === 98.3, "AsKs river example check");
 
 const poolSb = poolForMultistreet(sbFlop!.id);
-assert(poolSb && !poolSb.missing && poolSb.n === 25472 && poolSb.pool === 78.56, "3BP OOP flop c-bet pool");
+assert(poolSb && !poolSb.missing && poolSb.n === 35557 && poolSb.pool === 77.4, "3BP OOP flop c-bet pool");
 const poolBtn = poolForMultistreet(btnFlop!.id);
-assert(poolBtn && poolBtn.n === 20004 && poolBtn.pool === 35.9, "3BP IP fold to flop c-bet pool");
+assert(poolBtn && poolBtn.n === 27499 && poolBtn.pool === 36.33, "3BP IP fold to flop c-bet pool");
 const poolLimp = poolForMultistreet(limpFlop!.id);
 assert(poolLimp?.missing, "limped pot has no verified pool postflop cell");
 const pool50 = poolForMultistreet(btn50!.id);
-assert(pool50 && pool50.n === 337027 && pool50.pool === 79.7, "SRP 50bb+ IP flop c-bet pool");
+assert(pool50 && pool50.n === 496896 && pool50.pool === 78.48, "SRP 50bb+ IP flop c-bet pool");
 const pool20 = poolForMultistreet(co20!.id);
-assert(pool20 && pool20.n === 186917 && pool20.pool === 77.7, "SRP 18-25bb IP flop c-bet pool");
+assert(pool20 && pool20.n === 267919 && pool20.pool === 77.1, "SRP 18-25bb IP flop c-bet pool");
 const poolRiverLead = poolForMultistreet("btn_vs_bb_50bb_srp_river_BB_6");
 assert(poolRiverLead?.missing, "BB river lead has no matching donk/probe cell");
 
@@ -665,6 +672,9 @@ for (const spot of MULTISTREET_SPOTS) {
       assert(handInReach(villainHand, villain), `${node.id} villain out of range ${villainHand}`);
       const used = [...dealt.heroCardsExact, ...dealt.villainCardsExact, ...(dealt.board ?? [])];
       assert(new Set(used).size === used.length, `${node.id} card collision`);
+      const runout = [...(spot.board.flop.match(/.{2}/g) ?? []), spot.board.turn, spot.board.river];
+      assert(dealt.heroCardsExact.every((card) => !runout.includes(card)), `${node.id} hero card on the full runout`);
+      assert(dealt.villainCardsExact.every((card) => !runout.includes(card)), `${node.id} villain card on the full runout`);
     }
   }
 }
@@ -729,5 +739,9 @@ const multiStart = startMultistreetHand("sb_vs_btn_35bb_3bp", "SB", {
 });
 assert(multiStart.board.join("") === "Ts3d2c", "full hand uses the verified flop");
 assert(multiStart.heroCardsExact.join("") === "AcKc", "full hand keeps the dealt cards");
+
+assert(TOURNAMENT_MISTAKES.length === 8, "eight CoinPoker tournament mistakes");
+assert(gradeMistake(TOURNAMENT_MISTAKES[0], "Check").correct, "full house river check is best");
+assert(gradeMistake(TOURNAMENT_MISTAKES[0], "Bet 4.8bb").evLossBb > 1, "pot bet on the river loses EV");
 
 console.log("all tests passed");

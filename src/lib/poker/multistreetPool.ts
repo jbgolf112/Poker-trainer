@@ -25,7 +25,7 @@ function compared(node: MultiStreetNode, cell: MdaCell, poolKey: string, gto: nu
   const pool = cell.pct[poolKey] ?? null;
   return {
     missing: false,
-    note: `${label} · 2026 pool ${pool != null ? `${pool.toFixed(2)}%` : "n/a"} vs GTO ${gto.toFixed(1)}% · n=${cell.n.toLocaleString()}`,
+    note: `Online pool habit · 10,288,800 hands · ${label} · pool ${pool != null ? `${pool.toFixed(2)}%` : "n/a"} vs GTO ${gto.toFixed(1)}% · n=${cell.n.toLocaleString()}`,
     n: cell.n,
     pct: cell.pct,
     gto,
@@ -44,7 +44,7 @@ export function poolForMultistreet(nodeId: string | undefined): MultiStreetPool 
   const node = multistreetNode(nodeId);
   if (!node) return null;
   if (node.spotId === "sb_vs_bb_30bb_limp") {
-    return missing("No verified 2026 pool postflop cell exists for limped pots. Limped, iso, BvB, and 4-bet pots are excluded from the heads-up postflop tables.");
+    return missing("No verified pool postflop cell exists for limped pots. Limped, iso, BvB, and 4-bet pots are excluded from the heads-up postflop tables.");
   }
 
   const bucket = stackBucket(node.stackBb);
@@ -77,7 +77,7 @@ export function poolForMultistreet(nodeId: string | undefined): MultiStreetPool 
 
   if (node.spotId === "btn_vs_bb_50bb_srp" || node.spotId === "co_vs_bb_20bb_srp") {
     if (node.street === "flop" && node.heroPos === "BB" && !node.vs) {
-      return missing("No verified 2026 pool cell for the OOP first flop action check. The saved heads-up tables start at the preflop aggressor's c-bet.");
+      return missing("No verified pool cell for the OOP first flop action check. The saved heads-up tables start at the preflop aggressor's c-bet.");
     }
     if (node.street === "flop" && (node.heroPos === "BTN" || node.heroPos === "CO")) {
       const cell = postflop("SRP", "flop_cbet", bucket, "IP");
@@ -97,7 +97,7 @@ export function poolForMultistreet(nodeId: string | undefined): MultiStreetPool 
       return pack;
     }
     if (node.street === "turn" && node.heroPos === "BB" && !node.vs) {
-      return missing("No verified 2026 pool cell for the OOP turn check after calling the flop c-bet.");
+      return missing("No verified pool cell for the OOP turn check after calling the flop c-bet.");
     }
     if (node.street === "turn" && (node.heroPos === "BTN" || node.heroPos === "CO")) {
       const cell = postflop("SRP", "turn_barrel", bucket, "IP");
@@ -111,7 +111,7 @@ export function poolForMultistreet(nodeId: string | undefined): MultiStreetPool 
       return compared(node, cell, "fold", gtoAction(node, "fold"), "fold_to_turn_barrel", bucket, `SRP ${bucket} OOP fold to turn barrel`);
     }
     if (node.street === "river" && node.heroPos === "BB") {
-      return missing("No verified 2026 pool donk or probe cell for the OOP river lead. Triple-barrel fold stats do not match this node.");
+      return missing("No verified pool donk or probe cell for the OOP river lead. Triple-barrel fold stats do not match this node.");
     }
     if (node.street === "river" && (node.heroPos === "BTN" || node.heroPos === "CO")) {
       const cell = postflop("SRP", "river_triple_barrel", bucket, "IP");
@@ -120,7 +120,50 @@ export function poolForMultistreet(nodeId: string | undefined): MultiStreetPool 
     }
   }
 
-  return missing("No matching verified 2026 pool cell for this node.");
+  if (node.line === "3bp" && node.spotId.startsWith("3bp-")) {
+    const ip = node.heroPos === node.villainPos ? "IP" : node.facingBetBb || node.vs === "Check" ? "IP" : "OOP";
+    const pos = node.vs === "Check" || node.facingBetBb ? "IP" : node.heroPrior === "3bet" && !node.vs ? "OOP" : ip;
+    if (!node.vs && node.street === "flop" && node.freqs.check != null && (node.freqs.check ?? 0) >= 50) {
+      return missing("No verified pool cell for the OOP first flop check. The heads-up tables start at the preflop aggressor's c-bet.");
+    }
+    if (node.street === "flop" && !node.facingBetBb && node.vs !== "Check") {
+      const cell = postflop("3BP", "flop_cbet", bucket, node.heroPrior === "3bet" ? "OOP" : "IP");
+      if (!cell) return missing("No verified 3BP flop c-bet cell at this stack.");
+      const bet = Object.keys(node.freqs).find((action) => action.startsWith("bet_")) ?? "check";
+      return compared(node, cell, "cbet", gtoAction(node, bet), "flop_cbet", bucket, `3BP ${bucket} flop c-bet`);
+    }
+    if (node.street === "flop" && node.vs === "Check") {
+      const cell = postflop("3BP", "flop_cbet", bucket, "IP");
+      if (!cell) return missing("No verified 3BP IP flop c-bet cell at this stack.");
+      const bet = Object.keys(node.freqs).find((action) => action.startsWith("bet_")) ?? "check";
+      return compared(node, cell, "cbet", gtoAction(node, bet), "flop_cbet", bucket, `3BP ${bucket} IP flop c-bet`);
+    }
+    if (node.street === "flop" && node.facingBetBb) {
+      const cell = postflop("3BP", "fold_to_flop_cbet", bucket, node.heroPrior === "call" ? "OOP" : "IP");
+      if (!cell) return missing("No verified 3BP fold-to-flop-c-bet cell at this stack.");
+      return compared(node, cell, "fold", gtoAction(node, "fold"), "fold_to_flop_cbet", bucket, `3BP ${bucket} fold to flop c-bet`);
+    }
+    if (node.street === "turn" && node.vs === "Check") {
+      const cell = postflop("3BP", "turn_barrel", bucket, "IP");
+      if (!cell) return missing("No verified 3BP IP turn barrel cell at this stack.");
+      const bet = Object.keys(node.freqs).find((action) => action.startsWith("bet_")) ?? "check";
+      return compared(node, cell, "barrel", gtoAction(node, bet), "turn_barrel", bucket, `3BP ${bucket} IP turn barrel`);
+    }
+    if (node.street === "turn" && node.facingBetBb) {
+      const cell = postflop("3BP", "fold_to_turn_barrel", bucket, "OOP");
+      if (!cell) return missing("No verified 3BP fold-to-turn-barrel cell at this stack.");
+      return compared(node, cell, "fold", gtoAction(node, "fold"), "fold_to_turn_barrel", bucket, `3BP ${bucket} fold to turn barrel`);
+    }
+    if (node.street === "river" && node.vs === "Check") {
+      const cell = postflop("3BP", "river_triple_barrel", bucket, "IP");
+      if (!cell) return missing("No verified 3BP IP river triple-barrel cell at this stack.");
+      return compared(node, cell, "bet", gtoAction(node, "shove"), "river_triple_barrel", bucket, `3BP ${bucket} IP river triple barrel`);
+    }
+    void pos;
+    return missing("No matching verified pool cell for this 3-bet pot node.");
+  }
+
+  return missing("No matching verified pool cell for this node.");
 }
 
 export function poolCite(nodeId: string | undefined): string {

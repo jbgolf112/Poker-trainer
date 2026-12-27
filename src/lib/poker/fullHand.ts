@@ -483,7 +483,7 @@ export function startMultistreetHand(
   cards: { heroCardsExact: string[]; villainCardsExact: string[]; heroHand: string },
 ): FullHandState {
   const spot = multistreetSpot(spotId) ?? MULTISTREET_SPOTS[0];
-  const heroIp = heroPos === "BTN" || heroPos === "CO" || (spot.id === "sb_vs_bb_30bb_limp" && heroPos === "BB");
+  const heroIp = heroPos === spot.seats[1];
   const villainPos = spot.seats[0] === heroPos ? spot.seats[1] : spot.seats[0];
   const started: FullHandState = {
     scenario: spot.potType === "3-Bet Pot" ? "3bp" : "srp",

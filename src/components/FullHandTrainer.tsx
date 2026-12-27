@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { ExploitFeedback } from "@/components/ExploitFeedback";
 import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
 import {
@@ -63,11 +64,24 @@ export function FullHandTrainer({
   replayRank,
   prune,
   rngOn,
+  autoNext = false,
+  section = null,
+  initialSpot = null,
+  fromPreflop = false,
 }: {
   replayRank?: number | null;
   prune: boolean;
   rngOn: boolean;
+  autoNext?: boolean;
+  section?: string | null;
+  initialSpot?: string | null;
+  fromPreflop?: boolean;
 }) {
+  const visibleSpots = MULTISTREET_SPOTS.filter((spot) => {
+    if (section === "3bp") return spot.potType === "3-Bet Pot";
+    if (section === "postflop") return spot.potType !== "3-Bet Pot";
+    return true;
+  });
   const [hand, setHand] = useState<FullHandState | null>(null);
   const [grade, setGrade] = useState<Grade | null>(null);
   const [revealed, setRevealed] = useState(false);
@@ -75,7 +89,9 @@ export function FullHandTrainer({
   const [rngRoll, setRngRoll] = useState<number | null>(null);
   const [streetLog, setStreetLog] = useState<string[]>([]);
   const [revealText, setRevealText] = useState("");
-  const [scenario, setScenario] = useState<string>("classic");
+  const [scenario, setScenario] = useState<string>(initialSpot || (section === "3bp" || section === "postflop" ? MULTISTREET_SPOTS.find((spot) => (section === "3bp" ? spot.potType === "3-Bet Pot" : spot.potType !== "3-Bet Pot"))?.id ?? "classic" : "classic"));
+  const [holdHand, setHoldHand] = useState(false);
+  const [preflopPending, setPreflopPending] = useState(false);
   const [heroSeat, setHeroSeat] = useState<string>("");
 
   async function deal(keepReplay = false) {
@@ -92,6 +108,66 @@ export function FullHandTrainer({
       setHand(next);
     } else if (scenario !== "classic") {
       const spot = MULTISTREET_SPOTS.find((row) => row.id === scenario) ?? MULTISTREET_SPOTS[0];
+      if (fromPreflop && spot.potType === "3-Bet Pot" && !keepReplay) {
+        const opener = spot.preflop.find(([, action]) => action === "raise")?.[0] ?? spot.seats[1];
+        const threeBettor = spot.preflop.find(([, action]) => action === "3bet")?.[0] ?? spot.seats[0];
+        const seat = heroSeat && spot.seats.includes(heroSeat as "SB") ? heroSeat : spot.seats[0];
+        const heroIsOpener = seat === opener;
+        const heroNode = spot.nodes.find((node) => node.actor === seat) ?? spot.nodes[0];
+        const safe = await api<{ heroCardsExact: string[]; villainCardsExact: string[]; heroHand: string }>("/api/deal", {
+          method: "POST",
+          body: JSON.stringify({
+            spot: {
+              spotType: heroNode.spotType,
+              heroPos: seat,
+              villainPos: heroIsOpener ? threeBettor : opener,
+              stackBb: spot.stackBb,
+              format: "online",
+              icmStage: "chip_ev",
+              nodeId: heroNode.id,
+              opener: heroNode.opener,
+              heroPrior: heroNode.heroPrior === "check" ? "none" : heroNode.heroPrior,
+            },
+            prune,
+          }),
+        });
+        setPreflopPending(true);
+        setHand({
+          scenario: "3bp",
+          potType: "3BP",
+          heroPos: seat,
+          villainPos: heroIsOpener ? threeBettor : opener,
+          stackBb: spot.stackBb,
+          remainBb: spot.stackBb,
+          potBb: heroIsOpener ? 8.5 : 3,
+          street: "preflop",
+          board: [],
+          heroCardsExact: safe.heroCardsExact,
+          villainCardsExact: safe.villainCardsExact,
+          heroHand: safe.heroHand,
+          history: [`${seat} Take action`],
+          foldedPositions: [],
+          facingBetBb: heroIsOpener ? 6.5 : 2,
+          heroIsAggressor: false,
+          heroIp: seat === spot.seats[1],
+          flopCbet: false,
+          flopCheckedThrough: false,
+          turnBet: false,
+          ended: false,
+          showdown: false,
+          endReason: "",
+          spotType: heroIsOpener ? "facing_3bet" : "facing_rfi",
+          context: `${spot.matchup} · 3-Bet Pot · ${spot.stackBb}bb · preflop`,
+          multistreetId: spot.id,
+        });
+        setGrade(null);
+        setPendingNext(null);
+        setRevealed(false);
+        setStreetLog([]);
+        setRngRoll(rngOn ? rollHundred() : null);
+        return;
+      }
+      setPreflopPending(false);
       const seat = heroSeat && spot.seats.includes(heroSeat as "SB") ? heroSeat : spot.seats[0];
       const first = spot.nodes.find((node) => node.actor === seat) ?? spot.nodes[0];
       const dealt = await api<{ heroCardsExact: string[]; villainCardsExact: string[]; heroHand: string }>("/api/deal", {
@@ -134,6 +210,26 @@ export function FullHandTrainer({
   async function act(heroAction: string) {
     if (!hand) return;
     let nextGrade: Grade;
+    if (preflopPending && hand.street === "preflop") {
+      const d = await api<{ grade: Grade }>("/api/drills", {
+        method: "POST",
+        body: JSON.stringify({ spot: toSpot(hand), heroAction, view: "exploit", table: "online_pool", rngRoll: rngOn ? rngRoll : null }),
+      });
+      nextGrade = d.grade;
+      const continues = heroAction === "call" || heroAction === "3bet";
+      const spot = MULTISTREET_SPOTS.find((row) => row.id === hand.multistreetId);
+      const advanced = continues && spot
+        ? startMultistreetHand(spot.id, hand.heroPos, {
+            heroCardsExact: hand.heroCardsExact ?? [],
+            villainCardsExact: hand.villainCardsExact ?? [],
+            heroHand: hand.heroHand,
+          })
+        : { ...hand, ended: true, history: [...hand.history, `${hand.heroPos} ${heroAction}`] };
+      setGrade(nextGrade);
+      setPendingNext(advanced);
+      setStreetLog((log) => [`preflop ${hand.heroHand} ${heroAction} · ${nextGrade.evLossBb.toFixed(2)}bb`, ...log].slice(0, 8));
+      return;
+    }
     if (hand.multistreetId || hand.street === "preflop" || (hand.street === "flop" && hand.nodeId && hand.board.length >= 3)) {
       const d = await api<{ grade: Grade }>("/api/drills", {
         method: "POST",
@@ -151,12 +247,23 @@ export function FullHandTrainer({
 
   function continueHand() {
     if (!pendingNext) return;
+    if (pendingNext.street !== "preflop") setPreflopPending(false);
     setHand(pendingNext);
     setGrade(null);
     setPendingNext(null);
     setRevealed(false);
     setRngRoll(rngOn ? rollHundred() : null);
   }
+
+  useEffect(() => {
+    if (!autoNext || holdHand || !grade || !pendingNext) return;
+    const timer = window.setTimeout(() => {
+      if (pendingNext.ended) deal(false).catch(() => undefined);
+      else continueHand();
+    }, 1800);
+    return () => window.clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoNext, holdHand, grade, pendingNext]);
 
   if (!hand) return null;
   const shown =
@@ -211,7 +318,7 @@ export function FullHandTrainer({
         <button className={`chip ${scenario === "classic" ? "active" : ""}`} onClick={() => setScenario("classic")}>
           30bb Full Hand
         </button>
-        {MULTISTREET_SPOTS.map((spot) => (
+        {visibleSpots.map((spot) => (
           <button key={spot.id} className={`chip ${scenario === spot.id ? "active" : ""}`} onClick={() => { setScenario(spot.id); setHeroSeat(spot.seats[0]); }}>
             {spot.stackBb}bb {spot.potType}
           </button>
@@ -261,28 +368,45 @@ export function FullHandTrainer({
           </div>
         </div>
       )}
+      {!grade && !revealed && <p className="tiny">Strategy stays hidden until you act or tap Hint / Reveal.</p>}
       {revealed && !grade && (
         <div className="card stack">
           <p className="tiny">{revealText || "Loading strategy…"}</p>
         </div>
       )}
       {grade && (
-        <div className="card stack grade-card" style={{ textAlign: "center" }}>
+        <div
+          className="card stack grade-card"
+          style={{ textAlign: "center" }}
+          onClick={() => {
+            if (!autoNext) return;
+            if (pendingNext?.ended) deal(false).catch(() => undefined);
+            else continueHand();
+          }}
+        >
           <div className={`grade-badge grade-${gradeLabel(grade).toLowerCase()}`}>{gradeLabel(grade)}</div>
           <p className="tiny">EV loss {grade.evLossBb.toFixed(2)}bb</p>
+          <ExploitFeedback
+            poolNote={grade.why}
+            gtoLine={`GTO baseline ${grade.gto ?? grade.recommended ?? ""}`}
+          />
           <div className="why">{grade.why}</div>
+          {autoNext && !holdHand ? <p className="tiny">Next hand in a moment. Tap to continue now.</p> : null}
           {handOver ? (
             <div className="row grade-actions" style={{ justifyContent: "center" }}>
-              <button className="btn" onClick={() => deal(true)}>
+              <button className="btn" onClick={(e) => { e.stopPropagation(); deal(true); }}>
                 Repeat Hand
               </button>
-              <button className="btn primary" onClick={() => deal(false)}>
+              <button className="btn primary" onClick={(e) => { e.stopPropagation(); deal(false); }}>
                 Next Hand
+              </button>
+              <button className="btn" onClick={(e) => { e.stopPropagation(); setHoldHand(true); }}>
+                {holdHand ? "Paused on this hand" : "Pause on this hand"}
               </button>
             </div>
           ) : (
             <div className="row grade-actions" style={{ justifyContent: "center" }}>
-              <button className="btn primary" onClick={continueHand}>
+              <button className="btn primary" onClick={(e) => { e.stopPropagation(); continueHand(); }}>
                 Continue
               </button>
             </div>

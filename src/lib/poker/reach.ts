@@ -2,7 +2,7 @@ import { buildMatrix, defaultConfig, type IcmStage, type Mix, type SpotSpec } fr
 import { comboCount, HANDS_169 } from "./hands";
 import { pruneMix } from "./gtow";
 import { cardKey, fullDeck, handFromExact, parseCard, textureLabel, textureMatches, primaryBucket, type Card } from "./postflop";
-import { multistreetNode } from "./multistreet";
+import { multistreetNode, multistreetSpot } from "./multistreet";
 
 export type ReachMap = Record<string, number>;
 
@@ -98,6 +98,26 @@ function facingThreeBetSpot(heroPos: string, threeBettor: string, spot: DealSpot
   };
 }
 
+function threeBetReachFor(spotId: string, seat: string, spot: DealSpot, prune: boolean): ReachMap | null {
+  if (spotId === "3bp-co-btn-40bb-as8d3c") {
+    if (seat === "BTN") return threeBetReach("BTN", "CO", spot, prune);
+    if (seat === "CO") return multiply(openReach("CO", spot, prune), callThreeBetReach("CO", "BTN", spot, prune));
+  }
+  if (spotId === "3bp-btn-bb-30bb-jc9d6c") {
+    if (seat === "BB") return threeBetReach("BB", "BTN", spot, prune);
+    if (seat === "BTN") return multiply(openReach("BTN", spot, prune), callThreeBetReach("BTN", "BB", spot, prune));
+  }
+  if (spotId === "3bp-hj-btn-50bb-kdqh7s") {
+    if (seat === "BTN") return threeBetReach("BTN", "HJ", spot, prune);
+    if (seat === "HJ") return multiply(openReach("HJ", spot, prune), callThreeBetReach("HJ", "BTN", spot, prune));
+  }
+  if (spotId === "3bp-co-sb-25bb-9h6d4c") {
+    if (seat === "SB") return threeBetReach("SB", "CO", spot, prune);
+    if (seat === "CO") return multiply(openReach("CO", spot, prune), callThreeBetReach("CO", "SB", spot, prune));
+  }
+  return null;
+}
+
 function openReach(heroPos: string, spot: DealSpot, prune: boolean): ReachMap {
   return actionReach(baselineMixes(openSpot(heroPos, spot), prune), OPEN_ACTIONS);
 }
@@ -159,6 +179,8 @@ export function priorReach(spot: DealSpot, prune = true): ReachMap | null {
     if (multi.spotId === "btn_vs_bb_50bb_srp" && multi.heroPos === "BB") return callReach("BB", "BTN", spot, prune);
     if (multi.spotId === "co_vs_bb_20bb_srp" && multi.heroPos === "CO") return openReach("CO", spot, prune);
     if (multi.spotId === "co_vs_bb_20bb_srp" && multi.heroPos === "BB") return callReach("BB", "CO", spot, prune);
+    const expanded = threeBetReachFor(multi.spotId, multi.heroPos, spot, prune);
+    if (expanded) return expanded;
   }
   if (spot.nodeId === "3bp_btn_cbet") {
     return threeBetReach("BTN", "CO", spot, prune);
@@ -223,6 +245,8 @@ export function villainReach(spot: DealSpot, prune = true): ReachMap | null {
     if (multi.spotId === "btn_vs_bb_50bb_srp" && multi.villainPos === "BB") return callReach("BB", "BTN", villainSpot, prune);
     if (multi.spotId === "co_vs_bb_20bb_srp" && multi.villainPos === "CO") return openReach("CO", villainSpot, prune);
     if (multi.spotId === "co_vs_bb_20bb_srp" && multi.villainPos === "BB") return callReach("BB", "CO", villainSpot, prune);
+    const expanded = threeBetReachFor(multi.spotId, multi.villainPos, villainSpot, prune);
+    if (expanded) return expanded;
   }
   if (spot.nodeId === "3bp_btn_cbet") {
     const opened = actionReach(baselineMixes(openSpot("CO", spot), prune), OPEN_ACTIONS);
@@ -307,9 +331,15 @@ export function dealForSpot(
   const villainPrior = villainReach(spot, prune);
   const multi = multistreetNode(spot.nodeId);
   if (multi) {
+    const runout = multistreetSpot(multi.spotId);
+    const blocked = [
+      ...(runout ? [...(runout.board.flop.match(/.{2}/g) ?? []), runout.board.turn, runout.board.river] : multi.board),
+    ]
+      .map(parseCard)
+      .filter((card): card is Card => Boolean(card));
     const boardCards = multi.board.map(parseCard).filter((card): card is Card => Boolean(card));
-    const hero = dealWeighted(heroReach, boardCards);
-    const villain = dealWeighted(villainPrior, [...boardCards, ...hero]);
+    const hero = dealWeighted(heroReach, blocked);
+    const villain = dealWeighted(villainPrior, [...blocked, ...hero]);
     return {
       heroCardsExact: hero.map(cardKey),
       villainCardsExact: villain.map(cardKey),

@@ -1,0 +1,398 @@
+{
+  "source": "CoinPoker_Jbgolf112_2026-12-25_to_2026-12-26_Tournament_198real.txt",
+  "tournament": "\u20ae8.88 After Hours TurboCharger (ID 142868, Dec 25-26 2026)",
+  "hero": "Jesse Burrell (Jbgolf112)",
+  "gtow_summary": {
+    "hands": 198,
+    "moves": 219,
+    "gto_score_pct": 72.7,
+    "avg_ev_loss_bb_per_100": 5.24,
+    "correct_moves": 179,
+    "mistake_moves": 40
+  },
+  "spots": [
+    {
+      "id": "cp-198-01-sb-77-river",
+      "rank": 1,
+      "heroPos": "SB",
+      "villainPos": "BB",
+      "hand": "77",
+      "potType": "Limp",
+      "effectiveStackBb": 35.13,
+      "blinds": "10,000/20,000 (2,500)",
+      "board": [
+        "Ah",
+        "9c",
+        "7d",
+        "3c",
+        "As"
+      ],
+      "mistakeStreet": "River",
+      "evLossBb": 1.4,
+      "potBeforeDecisionBb": 4.75,
+      "finalPotBb": 14.25,
+      "resultBb": 7.38,
+      "priorLine": "Preflop: SB limps, BB checks. Flop A97: check-check. Turn 3c: SB checks, BB bets 1bb, SB calls. River As (pot 4.75bb):",
+      "heroAction": "Bet 4.75bb (pot)",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": 9.73,
+      "gtoBestAction": "Check",
+      "gtoActions": [
+        {
+          "action": "Check",
+          "freqPct": 100,
+          "evBb": 11.13
+        },
+        {
+          "action": "Bet 1bb",
+          "freqPct": 0,
+          "evBb": 11.04
+        },
+        {
+          "action": "Bet 2.4bb",
+          "freqPct": 0,
+          "evBb": 10.36
+        },
+        {
+          "action": "Bet 4.8bb",
+          "freqPct": 0,
+          "evBb": 9.86
+        },
+        {
+          "action": "All-in 33bb",
+          "freqPct": 0,
+          "evBb": 10.07
+        }
+      ],
+      "takeaway": "With a full house on a paired Ace river after check-calling the turn, check 100% to let BB bluff missed draws or value-bet worse Ax."
+    },
+    {
+      "id": "cp-198-02-bb-qto-flop",
+      "rank": 2,
+      "heroPos": "BB",
+      "villainPos": "CO",
+      "hand": "QTo",
+      "potType": "Limp",
+      "effectiveStackBb": 68.47,
+      "blinds": "3,500/7,000 (875)",
+      "board": [
+        "Ks",
+        "Jc",
+        "6d",
+        "9d",
+        "Qs"
+      ],
+      "mistakeStreet": "Flop",
+      "evLossBb": 1.1,
+      "potBeforeDecisionBb": 5.84,
+      "finalPotBb": 14.5,
+      "resultBb": 7.69,
+      "priorLine": "Preflop: CO limps, BB checks. Flop KsJc6d: BB checks, CO bets 2.84bb:",
+      "heroAction": "Min check-raise to 5.69bb",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": 1.25,
+      "gtoBestAction": "Call",
+      "gtoActions": [
+        {
+          "action": "Call",
+          "freqPct": 100,
+          "evBb": 2.35
+        },
+        {
+          "action": "Raise 5.69bb",
+          "freqPct": 0,
+          "evBb": 1.25
+        },
+        {
+          "action": "Raise 8.75bb",
+          "freqPct": 0,
+          "evBb": 1.02
+        },
+        {
+          "action": "All-in 24bb",
+          "freqPct": 0,
+          "evBb": 0.99
+        }
+      ],
+      "takeaway": "Call 100% on the flop out of position with an open-ended straight draw instead of min-raising with zero fold equity."
+    },
+    {
+      "id": "cp-198-03-hj-j9s-preflop",
+      "rank": 3,
+      "heroPos": "HJ",
+      "villainPos": "BB",
+      "hand": "Js9s",
+      "potType": "Squeeze",
+      "effectiveStackBb": 45.17,
+      "blinds": "3,500/7,000 (875)",
+      "board": [
+        "Td",
+        "9c",
+        "5h",
+        "6c",
+        "9d"
+      ],
+      "mistakeStreet": "Preflop",
+      "evLossBb": 0.98,
+      "potBeforeDecisionBb": 7.5,
+      "finalPotBb": 50.42,
+      "resultBb": 25.87,
+      "priorLine": "Preflop: HJ opens 2bb, CO calls, BB squeezes to 3bb:",
+      "heroAction": "Call",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": -0.96,
+      "gtoBestAction": "Fold",
+      "gtoActions": [
+        {
+          "action": "Fold",
+          "freqPct": 100,
+          "evBb": 0.01
+        },
+        {
+          "action": "Call",
+          "freqPct": 0,
+          "evBb": -0.96
+        },
+        {
+          "action": "All-in",
+          "freqPct": 0,
+          "evBb": -2.88
+        }
+      ],
+      "takeaway": "Facing a BB squeeze with CO still behind and short stacks at the table, J9s is a pure fold preflop despite winning the runout."
+    },
+    {
+      "id": "cp-198-04-bb-aqo-preflop",
+      "rank": 4,
+      "heroPos": "BB",
+      "villainPos": "BTN",
+      "hand": "AQo",
+      "potType": "SRP",
+      "effectiveStackBb": 25.13,
+      "blinds": "3,000/6,000 (750)",
+      "board": [
+        "8s",
+        "6d",
+        "2c",
+        "4h"
+      ],
+      "mistakeStreet": "Preflop",
+      "evLossBb": 0.95,
+      "potBeforeDecisionBb": 4.5,
+      "finalPotBb": 10.5,
+      "resultBb": -4.75,
+      "priorLine": "Preflop: BTN opens 2bb, SB folds, action on BB (25bb effective):",
+      "heroAction": "Call",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": 3.44,
+      "gtoBestAction": "All-in 25bb",
+      "gtoActions": [
+        {
+          "action": "All-in 25bb",
+          "freqPct": 100,
+          "evBb": 4.39
+        },
+        {
+          "action": "Raise 8.1bb",
+          "freqPct": 0,
+          "evBb": 4.3
+        },
+        {
+          "action": "Raise 6.3bb",
+          "freqPct": 0,
+          "evBb": 4.24
+        },
+        {
+          "action": "Call",
+          "freqPct": 0,
+          "evBb": 3.44
+        }
+      ],
+      "takeaway": "At 25bb effective in the BB vs a BTN min-open, AQo is a 100% 3-bet jam rather than flatting out of position."
+    },
+    {
+      "id": "cp-198-05-sb-kqo-3bp",
+      "rank": 5,
+      "heroPos": "SB",
+      "villainPos": "BTN",
+      "hand": "KQo",
+      "potType": "3-Bet",
+      "effectiveStackBb": 35.13,
+      "blinds": "5,000/10,000 (1,250)",
+      "board": [
+        "Td",
+        "3c",
+        "2s",
+        "5h"
+      ],
+      "mistakeStreet": "Turn",
+      "evLossBb": 0.81,
+      "potBeforeDecisionBb": 13.06,
+      "finalPotBb": 26.13,
+      "resultBb": -12.4,
+      "priorLine": "Preflop: BTN opens 2bb, SB 3-bets small to 5.72bb (solver uses 8.3bb 47% / jam 53%), BTN calls. Flop Td3c2s: SB checks (1% vs 1/3-pot c-bet 85%), BTN checks. Turn 5h:",
+      "heroAction": "Bet 6.53bb (half pot)",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": 4.8,
+      "gtoBestAction": "Bet 1.85bb (small) or Check",
+      "gtoActions": [
+        {
+          "action": "Bet 1.85bb",
+          "freqPct": 59,
+          "evBb": 5.62
+        },
+        {
+          "action": "Check",
+          "freqPct": 41,
+          "evBb": 5.42
+        },
+        {
+          "action": "Bet 6.53bb",
+          "freqPct": 0,
+          "evBb": 4.8
+        }
+      ],
+      "takeaway": "Size up your OOP 3-bet preflop, c-bet 1/3 pot on T32r, and after flop check-check use a small turn probe or check rather than half-pot."
+    },
+    {
+      "id": "cp-198-06-lj-97d-turn-river",
+      "rank": 6,
+      "heroPos": "LJ",
+      "villainPos": "SB",
+      "hand": "9d7d",
+      "potType": "SRP",
+      "effectiveStackBb": 25.13,
+      "blinds": "3,000/6,000 (750)",
+      "board": [
+        "Ks",
+        "Jc",
+        "9h",
+        "As",
+        "Kd"
+      ],
+      "mistakeStreet": "Turn & River",
+      "evLossBb": 0.64,
+      "potBeforeDecisionBb": 9.58,
+      "finalPotBb": 9.58,
+      "resultBb": 0.75,
+      "priorLine": "Preflop: LJ opens 2bb, SB calls. Flop KsJc9h: SB checks, LJ bets 1.92bb, SB calls. Turn As (SB checks):",
+      "heroAction": "Check turn, check river",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": 2.68,
+      "gtoBestAction": "Bet turn (5.65bb 43% / 3.4bb 31% / 8.5bb 25%), then bet river (20.3bb 56% / 4.8bb 44%)",
+      "gtoActions": [
+        {
+          "action": "Turn Bet 5.65bb",
+          "freqPct": 43,
+          "evBb": 2.85
+        },
+        {
+          "action": "Turn Bet 3.4bb",
+          "freqPct": 31,
+          "evBb": 2.87
+        },
+        {
+          "action": "Turn Bet 8.5bb",
+          "freqPct": 25,
+          "evBb": 2.83
+        },
+        {
+          "action": "Turn Check",
+          "freqPct": 0,
+          "evBb": 2.68
+        }
+      ],
+      "takeaway": "When the Ace hits on KsJc9h As as the LJ opener, your range crushes SB's capped flatting range \u2014 turn 97d into a bluff barrel on turn (and river) rather than checking down."
+    },
+    {
+      "id": "cp-198-07-co-a8d-turn",
+      "rank": 7,
+      "heroPos": "CO",
+      "villainPos": "BB",
+      "hand": "Ad8d",
+      "potType": "SRP",
+      "effectiveStackBb": 20.13,
+      "blinds": "3,000/6,000 (750)",
+      "board": [
+        "Jc",
+        "3d",
+        "2d",
+        "9s",
+        "2h"
+      ],
+      "mistakeStreet": "Turn",
+      "evLossBb": 0.63,
+      "potBeforeDecisionBb": 10.88,
+      "finalPotBb": 38.96,
+      "resultBb": 0.56,
+      "priorLine": "Preflop: CO opens 2bb, BB calls. Flop Jc3d2d: BB donks 2.69bb, CO calls (54%). Turn 9s (BB checks):",
+      "heroAction": "All-in 16.2bb",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": 4.34,
+      "gtoBestAction": "Check",
+      "gtoActions": [
+        {
+          "action": "Check",
+          "freqPct": 99,
+          "evBb": 5.31
+        },
+        {
+          "action": "Bet 4.55bb",
+          "freqPct": 1,
+          "evBb": 5.02
+        },
+        {
+          "action": "All-in 16.2bb",
+          "freqPct": 0,
+          "evBb": 4.34
+        }
+      ],
+      "takeaway": "With the nut flush draw + Ace-high in position after calling a flop donk, check back the turn 99% to realize free equity rather than jamming into BB's calling range."
+    },
+    {
+      "id": "cp-198-08-bb-a4c-preflop",
+      "rank": 8,
+      "heroPos": "BB",
+      "villainPos": "CO",
+      "hand": "Ac4c",
+      "potType": "Squeeze",
+      "effectiveStackBb": 6.13,
+      "blinds": "3,000/6,000 (750)",
+      "board": [
+        "9s",
+        "7h",
+        "4h",
+        "2s",
+        "Ts"
+      ],
+      "mistakeStreet": "Preflop",
+      "evLossBb": 0.4,
+      "potBeforeDecisionBb": 8.5,
+      "finalPotBb": 37.13,
+      "resultBb": 12.71,
+      "priorLine": "Preflop: CO opens 3bb, BTN calls, SB folds, action on BB (6.13bb effective):",
+      "heroAction": "All-in 6bb",
+      "heroActionFreqPct": 0,
+      "heroActionEvBb": 0.68,
+      "gtoBestAction": "Call",
+      "gtoActions": [
+        {
+          "action": "Call",
+          "freqPct": 100,
+          "evBb": 1.09
+        },
+        {
+          "action": "All-in 6bb",
+          "freqPct": 0,
+          "evBb": 0.68
+        },
+        {
+          "action": "Fold",
+          "freqPct": 0,
+          "evBb": 0.0
+        }
+      ],
+      "takeaway": "At 6bb effective in the BB facing a 3bb open and a flat, calling 2bb to see a flop with Ac4c (keeping 3bb behind) beats jamming into two players."
+    }
+  ]
+}
