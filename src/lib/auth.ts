@@ -1,9 +1,23 @@
-import { requireIdentity } from "../../cursor/identity";
+import { getIdentity } from "../../cursor/identity";
 
-export async function requireViewer(request: Request) {
-  const identity = await requireIdentity(request);
-  if (identity instanceof Response) return identity;
-  return identity;
+export type Viewer = {
+  sub: string;
+  name: string;
+  simulated: boolean;
+  verified: boolean;
+};
+
+export async function requireViewer(request: Request): Promise<Viewer> {
+  const identity = await getIdentity(request);
+  if (identity.verified) {
+    return {
+      sub: identity.sub,
+      name: identity.name,
+      simulated: identity.simulated,
+      verified: true,
+    };
+  }
+  return { sub: "public", name: "", simulated: false, verified: false };
 }
 
 export function json(data: unknown, status = 200) {

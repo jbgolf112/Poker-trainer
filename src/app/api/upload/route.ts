@@ -1,5 +1,5 @@
 import { requireViewer, json } from "@/lib/auth";
-import { allowUpload, resolveOwnedPlayerId } from "@/lib/access";
+import { allowUpload, resolveOwnedPlayerId, SHARED_OWNER } from "@/lib/access";
 import { sql } from "@/lib/db";
 import { defaultConfig, gradeDecision, type SpotSpec } from "@/lib/poker/engine";
 import { inferHeroDecision, mergePopulationStats, parseHandHistory, splitHands } from "@/lib/poker/parser";
@@ -10,7 +10,7 @@ export const runtime = "nodejs";
 export async function POST(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
-  if (!allowUpload(identity.sub)) return json({ error: "too many uploads, try again shortly" }, 429);
+  if (!allowUpload(SHARED_OWNER)) return json({ error: "too many uploads, try again shortly" }, 429);
   const body = (await request.json()) as {
     text?: string;
     mode?: "personal" | "population";
@@ -29,11 +29,11 @@ export async function POST(request: Request) {
   if (body.mode === "population") {
     const existingRows = await sql<{ id: string; stats_json: string; hands_parsed: number }>(
       "select id, stats_json, hands_parsed from custom_pools where owner_sub = $1 order by created_at desc limit 1",
-      [identity.sub],
+      [SHARED_OWNER],
     );
     const prev = existingRows[0] ? JSON.parse(existingRows[0].stats_json) : {};
     const merged = mergePopulationStats(prev, parsed);
-    const poolId = existingRows[0]?.id ?? `custom-online-pool:${identity.sub}`;
+    const poolId = existingRows[0]?.id ?? `custom-online-pool:${SHARED_OWNER}`;
     const handsParsed = (existingRows[0]?.hands_parsed ?? 0) + parsed.length;
     if (existingRows[0]) {
       await sql("update custom_pools set stats_json = $1, hands_parsed = $2, name = $3 where id = $4 and owner_sub = $5", [
@@ -41,7 +41,7 @@ export async function POST(request: Request) {
         handsParsed,
         body.poolName || "Custom Online Pool",
         poolId,
-        identity.sub,
+        SHARED_OWNER,
       ]);
     } else {
       await sql(
@@ -53,13 +53,13 @@ export async function POST(request: Request) {
           "Uploaded stable/friend histories — MDA baseline unchanged",
           handsParsed,
           JSON.stringify(merged),
-          identity.sub,
+          SHARED_OWNER,
         ],
       );
     }
     await sql(
       `insert into population_uploads (id, pool_id, filename, hands_parsed, owner_sub) values ($1,$2,$3,$4,$5)`,
-      [`up-${identity.sub}-${Date.now()}`, poolId, "paste", parsed.length, identity.sub],
+      [`up-${SHARED_OWNER}-${Date.now()}`, poolId, "paste", parsed.length, SHARED_OWNER],
     );
     return json({
       mode: "population",
@@ -127,7 +127,7 @@ export async function GET(request: Request) {
   if (identity instanceof Response) return identity;
   const pools = await sql(
     "select id, name, source_label, hands_parsed, created_at from custom_pools where owner_sub = $1 order by created_at desc",
-    [identity.sub],
+    [SHARED_OWNER],
   );
   const mda = { name: "Poker Hands MDA full-year 2026", hands: 6800807, locked: true };
   return json({ builtin: mda, customPools: pools });
