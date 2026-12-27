@@ -14,7 +14,12 @@ import { TOP_POOL_EXPLOITS } from "../src/lib/poker/exploits";
 import { nearestVerifiedStack, VERIFIED_STACKS } from "../src/lib/poker/stacks";
 import { parseHand } from "../src/lib/poker/hands";
 import { actionFromRoll, isMixedHand } from "../src/lib/poker/rng";
-import { classifyFlop, freqsForBoard, parseCard, postflopNode, POSTFLOP_NODES, textureLabel } from "../src/lib/poker/postflop";
+import { classifyFlop, dealPostflop, freqsForBoard, handFromExact, parseCard, postflopNode, POSTFLOP_NODES, textureLabel } from "../src/lib/poker/postflop";
+import { inRange, rangeComboPct, PREFLOP_RANGES } from "../src/lib/poker/ranges";
+import { MDA_25_35, PREFLOP_25_35 } from "../src/lib/poker/mdaStreets";
+import { startFullHand } from "../src/lib/poker/fullHand";
+import { JESSE_TOP_BLUNDERS, JESSE_TOTALS } from "../src/lib/poker/jesseLeaks";
+import { evaluateHand } from "../src/lib/poker/handStrength";
 
 function assert(cond: unknown, msg: string) {
   if (!cond) throw new Error(msg);
@@ -186,5 +191,27 @@ const postGrade = gradeDecision(
 );
 assert(postGrade.why.includes("1,755-flop"), "postflop why cites report");
 assert(postGrade.mix["bet_3.4"] === 0.792, `A-high dry 3.4 ${postGrade.mix["bet_3.4"]}`);
+
+assert(rangeComboPct(PREFLOP_RANGES.btn_open) > 40 && rangeComboPct(PREFLOP_RANGES.btn_open) < 50, `BTN open ${rangeComboPct(PREFLOP_RANGES.btn_open)}`);
+assert(rangeComboPct(PREFLOP_RANGES.bb_defend_vs_btn) > 50 && rangeComboPct(PREFLOP_RANGES.bb_defend_vs_btn) < 62, `BB defend ${rangeComboPct(PREFLOP_RANGES.bb_defend_vs_btn)}`);
+assert(!inRange("95o", "btn_3bet_vs_co") && !inRange("72o", "btn_3bet_vs_co"), "3bp range excludes trash");
+for (let i = 0; i < 20; i++) {
+  const dealt = dealPostflop(postflopNode("3bp_btn_cbet")!);
+  const hand = handFromExact(dealt.heroCardsExact);
+  assert(inRange(hand, "btn_3bet_vs_co"), `BTN 3bp dealt ${hand}`);
+}
+assert(MDA_25_35.SRP.turn_barrel.IP.pct.barrel === 53.87 && MDA_25_35.SRP.turn_barrel.IP.n === 67668, "SRP IP turn barrel 25-35bb");
+assert(PREFLOP_25_35.bbVsBtn.pct.fold === 36.82 && PREFLOP_25_35.bbVsBtn.n === 92705, "BB vs BTN 25-35bb");
+assert(PREFLOP_25_35.btnVsBb3bet.pct.fold === 64.69 && PREFLOP_25_35.btnVsBb3bet.n === 15521, "BTN vs BB 3-bet 25-35bb");
+assert(MDA_25_35["3BP"].river_triple_barrel.ALL.pct.bet === 65.29, "3BP river triple barrel");
+assert(evaluateHand(["Ah", "Ad"], ["Kh", "9d", "6c"]).overpair, "AA overpair on K96");
+const full = startFullHand("3bp", "BTN");
+assert(inRange(full.heroHand, "btn_3bet_vs_co"), `full hand BTN ${full.heroHand}`);
+assert(inRange(handFromExact(full.villainCardsExact), "co_call_vs_btn_3bet"), `full hand CO ${handFromExact(full.villainCardsExact)}`);
+const coOpen = startFullHand("3bp", "CO");
+assert(inRange(coOpen.heroHand, "co_call_vs_btn_3bet"), `full hand CO ${coOpen.heroHand}`);
+assert(full.foldedPositions.join(",") === "UTG,UTG+1,LJ,HJ", "BTN 3bp keeps BTN/SB/BB live");
+assert(JESSE_TOTALS.hands === 7548 && JESSE_TOTALS.evLossBb === 777.2, "Jesse totals");
+assert(JESSE_TOP_BLUNDERS[0].heroHand === "AA" && JESSE_TOP_BLUNDERS[0].evLossBb === 31.24, "top blunder AA");
 
 console.log("all tests passed");

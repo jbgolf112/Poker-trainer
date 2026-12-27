@@ -53,6 +53,14 @@ export default function HomePage() {
         <p className="muted">MTT ChipEV and ICM, 4bb to 100bb, with Jesse Kertland’s &lt;3% prune on by default.</p>
       </div>
       {err && <div className="banner">{err}</div>}
+      <div className="row mode-switch">
+        <Link className="chip active" href="/drills">
+          Single Spot
+        </Link>
+        <Link className="chip" href="/drills?mode=full">
+          Full Hand (Pre → River)
+        </Link>
+      </div>
       <div className="hub-grid">
         {CARDS.map((card) => (
           <Link key={card.href} href={card.href} className="hub-card">

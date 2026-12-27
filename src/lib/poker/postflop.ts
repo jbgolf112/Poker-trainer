@@ -1,3 +1,5 @@
+import { dealFromRange, rangesForPostflopNode } from "./ranges";
+
 function pruneFreqs(freqs: PostflopFreqs, threshold = 3): PostflopFreqs {
   const entries = Object.entries(freqs).filter(([, v]) => v > 0);
   if (!entries.length) return { ...freqs };
@@ -355,6 +357,15 @@ export function dealPlayers(keep?: { heroCardsExact?: string[]; villainCardsExac
   };
 }
 
+function dealRangeCards(nodeId: string): { hero: Card[]; villain: Card[]; rest: Card[] } | null {
+  // Lazy import avoided: ranges.ts does not import dealPostflop.
+  const ids = rangesForPostflopNode(nodeId);
+  if (!ids) return null;
+  const hero = dealFromRange(ids.hero);
+  const villain = dealFromRange(ids.villain, hero.cards);
+  return { hero: hero.cards, villain: villain.cards, rest: villain.rest };
+}
+
 export function dealPostflop(node: PostflopNode, keep?: { board?: string[]; heroCardsExact?: string[]; villainCardsExact?: string[] }) {
   if (keep?.board?.length === 3 && keep.heroCardsExact?.length === 2) {
     const board = keep.board.map(parseCard).filter((c): c is Card => Boolean(c));
@@ -367,9 +378,10 @@ export function dealPostflop(node: PostflopNode, keep?: { board?: string[]; hero
     };
   }
   for (let attempt = 0; attempt < 24; attempt++) {
-    const deck = shuffle(fullDeck());
-    const hero = [deck.pop()!, deck.pop()!];
-    const villain = [deck.pop()!, deck.pop()!];
+    const ranged = dealRangeCards(node.id);
+    const deck = ranged ? shuffle(ranged.rest) : shuffle(fullDeck());
+    const hero = ranged?.hero ?? [deck.pop()!, deck.pop()!];
+    const villain = ranged?.villain ?? [deck.pop()!, deck.pop()!];
     const board = [deck.pop()!, deck.pop()!, deck.pop()!];
     if (node.id === "srp_bb_vs_cbet" && primaryBucket(board) === "High 2") continue;
     return {
@@ -380,9 +392,10 @@ export function dealPostflop(node: PostflopNode, keep?: { board?: string[]; hero
       bucket: primaryBucket(board),
     };
   }
-  const deck = shuffle(fullDeck());
-  const hero = [deck.pop()!, deck.pop()!];
-  const villain = [deck.pop()!, deck.pop()!];
+  const ranged = dealRangeCards(node.id);
+  const deck = ranged ? shuffle(ranged.rest) : shuffle(fullDeck());
+  const hero = ranged?.hero ?? [deck.pop()!, deck.pop()!];
+  const villain = ranged?.villain ?? [deck.pop()!, deck.pop()!];
   const board = [deck.pop()!, deck.pop()!, deck.pop()!];
   return {
     board: board.map(cardKey),

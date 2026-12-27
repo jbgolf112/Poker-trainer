@@ -286,9 +286,9 @@ th { color: var(--muted); font-weight: 500; }
 .seat.hero {
   width: 68px;
   height: 68px;
-  border-color: #2dd4bf;
-  box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.35), 0 0 18px rgba(45, 212, 191, 0.45);
-  background: #0d1714;
+  border-color: #6ee7b7;
+  box-shadow: 0 0 0 3px rgba(110, 231, 183, 0.72), 0 0 22px rgba(52, 211, 153, 0.78);
+  background: #0d1a12;
 }
 .seat.villain {
   border-color: #f59e0b;
@@ -299,6 +299,10 @@ th { color: var(--muted); font-weight: 500; }
   filter: grayscale(1);
   background: #0c0e0d;
   border-color: #232826;
+}
+.seat.waiting {
+  opacity: 0.62;
+  filter: grayscale(0.35);
 }
 .dealer-btn {
   position: absolute;
@@ -340,12 +344,18 @@ th { color: var(--muted); font-weight: 500; }
   border-radius: 8px;
   display: grid;
   place-items: center;
+  align-content: center;
+  gap: 1px;
   color: white;
   font-weight: 800;
-  font-size: 24px;
+  font-size: 22px;
   letter-spacing: -0.04em;
+  line-height: 1;
 }
-.hole-card.small { width: 28px; height: 38px; font-size: 13px; border-radius: 5px; }
+.hole-card .card-pip { font-size: 16px; line-height: 1; }
+.hole-card.small { width: 28px; height: 38px; font-size: 12px; border-radius: 5px; }
+.hole-card.small .card-pip { font-size: 10px; }
+.villain-cards.side-cards { transform: translate(-50%, -50%) scale(0.86); opacity: 0.9; }
 .hole-card.back {
   background: repeating-linear-gradient(135deg, #1e3a5f, #1e3a5f 4px, #163152 4px, #163152 8px);
   border: 1px solid #3b82a8;
@@ -595,6 +605,13 @@ textarea, input[type="text"], input[type="number"], select {
 }
 
 .section-subnav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.mode-switch { margin-bottom: 4px; }
+.leak-table-wrap { overflow-x: auto; }
+.leak-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.leak-table th, .leak-table td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+.roadmap-list { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; }
+.blunder-row { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.blunder-row .btn { white-space: nowrap; }
 
 @media (min-width: 768px) {
   .hub-grid { grid-template-columns: repeat(3, 1fr); }
@@ -618,22 +635,37 @@ textarea, input[type="text"], input[type="number"], select {
   .main { padding-bottom: 84px; }
   .drill-canvas { display: flex; flex-direction: column; }
   .drill-table { order: -1; }
-  .poker-table { min-height: 340px; padding-bottom: 58px; }
-  .seat.hero { top: 72% !important; }
+  .poker-table { min-height: 328px; padding-bottom: 50px; }
+  .seat.hero { top: 66% !important; }
+  .context-label { max-width: 132px; margin-left: auto; margin-right: auto; font-size: 10px; line-height: 1.25; }
+  .board-cards .hole-card { width: 26px; height: 36px; font-size: 12px; }
+  .board-cards .hole-card .card-pip { font-size: 9px; }
   .drill-page .grade-card .score-ring { display: none; }
   .action-strip { flex-wrap: wrap; overflow: visible; }
   .history-line { flex: 1 1 100%; width: 100%; font-size: 11px; white-space: normal; }
   .seat { width: 42px; height: 42px; }
   .seat.hero { width: 50px; height: 50px; }
   .seat-pos { font-size: 10px; }
-  .hole-card { width: 32px; height: 42px; font-size: 17px; }
-  .hole-card.small { width: 20px; height: 28px; font-size: 11px; }
+  .hole-card { width: 32px; height: 42px; font-size: 15px; }
+  .hole-card .card-pip { font-size: 11px; }
+  .hole-card.small { width: 20px; height: 28px; font-size: 10px; }
+  .hole-card.small .card-pip { font-size: 8px; }
   .hero-cluster,
   .hero-cluster.cards-right,
   .hero-cluster.cards-left {
     left: 50%;
+    top: auto;
     bottom: 4px;
     transform: translateX(-50%);
+  }
+  .seat.hero .dealer-btn,
+  .seat.hero .dealer-btn.side-left,
+  .seat.hero .dealer-btn.side-right,
+  .seat.hero .dealer-btn.side-top {
+    top: 50%;
+    right: -16px;
+    left: auto;
+    transform: translateY(-50%);
   }
   .drill-page .grade-card { padding-bottom: 96px; }
   .drill-page .grade-card .freq-bar + .tiny { display: none; }
@@ -641,17 +673,16 @@ textarea, input[type="text"], input[type="number"], select {
   .table-badge { margin-bottom: 4px; }
   .study-layout { padding-bottom: 88px; }
   .drill-page .action-dock {
-    position: sticky;
-    bottom: 68px;
-    z-index: 18;
+    position: static;
     background: var(--bg);
-    padding-top: 8px;
+    padding-top: 6px;
+    padding-bottom: 8px;
   }
   .drill-page .action-dock { gap: 6px; }
   .drill-page .dock-row { gap: 6px; }
-  .drill-page .action-dock button { min-height: 40px; width: 100%; }
+  .drill-page .action-dock button { min-height: 34px; width: 100%; }
   .drill-page .dock-row { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
-  .drill-page .grade-card .why { display: none; }
+  .drill-page .grade-card .why { display: block; max-height: 96px; }
   .drill-page .grade-actions {
     position: sticky;
     bottom: 68px;

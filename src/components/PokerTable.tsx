@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { POSITIONS_8 } from "@/lib/poker/hands";
 import { parseCard, type Card } from "@/lib/poker/postflop";
 
@@ -14,6 +15,8 @@ const SLOTS = [
   { x: 80, y: 74 },
 ];
 
+const PIPS: Record<Card["suit"], string> = { s: "♠", h: "♥", d: "♦", c: "♣" };
+
 function cardsFromHand(hand: string): Card[] {
   const a = hand[0] || "A";
   const b = hand[1] || "K";
@@ -25,7 +28,12 @@ function cardsFromHand(hand: string): Card[] {
 }
 
 function FaceCard({ card, small }: { card: Card; small?: boolean }) {
-  return <div className={`hole-card ${card.suit} ${small ? "small" : ""}`}>{card.rank}</div>;
+  return (
+    <div className={`hole-card ${card.suit} ${small ? "small" : ""}`}>
+      <span className="card-rank">{card.rank}</span>
+      <span className="card-pip">{PIPS[card.suit]}</span>
+    </div>
+  );
 }
 
 function BackCards({ small }: { small?: boolean }) {
@@ -113,6 +121,13 @@ export function PokerTable({
   showdown?: boolean;
   foldedPositions?: string[];
 }) {
+  const [compact, setCompact] = useState(false);
+  useEffect(() => {
+    const sync = () => setCompact(window.innerWidth < 768);
+    sync();
+    window.addEventListener("resize", sync);
+    return () => window.removeEventListener("resize", sync);
+  }, []);
   const seats = seatSlots(heroPos);
   const stack = remainBb ?? stackBb;
   const btn = seats.find((s) => s.pos === "BTN") ?? seats[0];
@@ -125,14 +140,21 @@ export function PokerTable({
     <div className="poker-table">
       <div className="poker-table-oval" />
       {seats.map((seat) => {
-        const inactive = seat.pos !== heroPos && seat.pos !== villainPos;
-        const folded = inactive && foldedSet.has(seat.pos);
-        const cls = ["seat", seat.pos === heroPos ? "hero" : "", seat.pos === villainPos ? "villain" : "", inactive ? "folded" : ""]
+        const folded = seat.pos !== heroPos && foldedSet.has(seat.pos);
+        const villain = seat.pos === villainPos && !folded;
+        const waiting = seat.pos !== heroPos && !folded && !villain;
+        const cls = ["seat", seat.pos === heroPos ? "hero" : "", villain ? "villain" : "", folded ? "folded" : "", waiting ? "waiting" : ""]
           .filter(Boolean)
           .join(" ");
-        const cardsAt = towardPot(seat, 15);
+        const cardsAt = compact
+          ? {
+              x: Math.min(92, Math.max(8, seat.x + (seat.x <= 50 ? -12 : 12))),
+              y: Math.min(88, Math.max(10, seat.y + (seat.y < 45 ? -13 : 13))),
+            }
+          : towardPot(seat, villain ? 15 : 13);
         const chipsAt = towardPot(seat, 24);
         const bet = bets?.find((b) => b.pos === seat.pos);
+        const showVillainFace = showdown && seat.pos === villainPos && villainCardsExact?.length === 2;
         return (
           <div key={seat.pos}>
             <div className={cls} style={{ left: `${seat.x}%`, top: `${seat.y}%` }}>
@@ -140,9 +162,9 @@ export function PokerTable({
               <div className="seat-stack">{folded ? "FOLD" : `${stack}bb`}</div>
               {seat.pos === "BTN" && <span className={`dealer-btn ${dealerClass}`}>D</span>}
             </div>
-            {seat.pos === villainPos && (
-              <div className="villain-cards" style={{ left: `${cardsAt.x}%`, top: `${cardsAt.y}%` }}>
-                {showdown && villainCardsExact?.length === 2 ? <HoleCards hand="" exact={villainCardsExact} small /> : <BackCards small />}
+            {seat.pos !== heroPos && !folded && (
+              <div className={`villain-cards ${villain ? "" : "side-cards"}`} style={{ left: `${cardsAt.x}%`, top: `${cardsAt.y}%` }}>
+                {showVillainFace ? <HoleCards hand="" exact={villainCardsExact} small /> : <BackCards small />}
               </div>
             )}
             {bet && bet.amount > 0 && seat.pos !== heroPos && (

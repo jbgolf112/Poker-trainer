@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
+import { FullHandTrainer } from "@/components/FullHandTrainer";
 import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
 import { availableActions, HANDS_169 } from "@/lib/poker/hands";
@@ -73,6 +74,8 @@ export default function DrillsPage() {
   const [revealed, setRevealed] = useState(false);
   const [rngOn, setRngOn] = useState(false);
   const [rngRoll, setRngRoll] = useState<number | null>(null);
+  const [playMode, setPlayMode] = useState<"spot" | "full">("spot");
+  const [replayRank, setReplayRank] = useState<number | null>(null);
 
   const meta = tableMeta(table);
   const view = meta.view;
@@ -133,6 +136,12 @@ export default function DrillsPage() {
     if (window.localStorage.getItem("drill-rng") === "1") setRngOn(true);
     const storedTable = window.localStorage.getItem("drill-table") as TableKind | null;
     if (storedTable === "online_pool" || storedTable === "live_rec" || storedTable === "gto") setTable(storedTable);
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("mode") === "full") setPlayMode("full");
+    if (params.get("replay")) {
+      setPlayMode("full");
+      setReplayRank(Number(params.get("replay")));
+    }
   }, []);
 
   useEffect(() => {
@@ -210,6 +219,31 @@ export default function DrillsPage() {
 
   return (
     <div className="stack drill-page">
+      <div className="row mode-switch">
+        <button
+          className={`chip ${playMode === "spot" ? "active" : ""}`}
+          onClick={() => {
+            setPlayMode("spot");
+            setReplayRank(null);
+            window.localStorage.setItem("drill-mode", "spot");
+          }}
+        >
+          Single Spot
+        </button>
+        <button
+          className={`chip ${playMode === "full" ? "active" : ""}`}
+          onClick={() => {
+            setPlayMode("full");
+            window.localStorage.setItem("drill-mode", "full");
+          }}
+        >
+          Full Hand (Pre → River)
+        </button>
+      </div>
+      {playMode === "full" ? (
+        <FullHandTrainer replayRank={replayRank} prune={prune} rngOn={rngOn} />
+      ) : (
+      <>
       <div className="action-strip history-strip">
         {spot && (
           <p className="history-line">
@@ -442,6 +476,8 @@ export default function DrillsPage() {
           ))}
         </aside>
       </div>
+      </>
+      )}
     </div>
   );
 }
