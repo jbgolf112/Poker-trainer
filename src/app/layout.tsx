@@ -1,10 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { cookies, headers } from "next/headers";
-import { redirect } from "next/navigation";
 import "./globals.css";
 import { AppShell } from "@/components/AppShell";
-import { SESSION_COOKIE, sessionTokenValid } from "@/lib/gate";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,18 +25,11 @@ export const viewport: Viewport = {
   themeColor: "#0b0e0d",
 };
 
-export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const headerStore = await headers();
-  const pathname = headerStore.get("x-trainer-pathname") || headerStore.get("next-url") || "";
-  const unlocked = await sessionTokenValid((await cookies()).get(SESSION_COOKIE)?.value);
-  const onUnlock = pathname === "/unlock" || pathname.endsWith("/unlock");
-  if (!unlocked && !onUnlock) redirect("/unlock");
-  if (unlocked && onUnlock) redirect("/");
-
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-        {pathname === "/unlock" ? children : <AppShell>{children}</AppShell>}
+        <AppShell>{children}</AppShell>
       </body>
     </html>
   );

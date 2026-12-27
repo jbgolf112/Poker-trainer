@@ -61,15 +61,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </button>
           ))}
           <span className={`prune-pill ${prune ? "on" : ""}`}>{prune ? "Jesse K <3% on" : "Jesse K <3% off"}</span>
-          <button
-            type="button"
-            onClick={async () => {
-              await fetch("/api/sign-out", { method: "POST", credentials: "same-origin" });
-              window.location.assign("/unlock");
-            }}
-          >
-            Sign out
-          </button>
         </div>
       </header>
       <main className="main">{children}</main>
