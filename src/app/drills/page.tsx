@@ -68,7 +68,13 @@ export default function DrillsPage() {
     window.addEventListener("player-changed", fn);
     return () => window.removeEventListener("player-changed", fn);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [format, icm, view]);
+  }, [format, icm]);
+
+  useEffect(() => {
+    if (!spot) return;
+    loadSpot(spot).catch(() => undefined);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [view]);
 
   useEffect(() => {
     setGrade(null);
