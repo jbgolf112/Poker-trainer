@@ -1,7 +1,7 @@
 import { parseHandHistory, parseLiveDictation, splitHands, inferHeroDecision } from "../src/lib/poker/parser";
 import { malmuthHarville } from "../src/lib/poker/icm";
 import { facing3bet, mdaMeta, onlineLocks } from "../src/lib/poker/mda";
-import { defaultConfig, gradeDecision, buildMatrix } from "../src/lib/poker/engine";
+import { defaultConfig, gradeDecision, buildMatrix, strategyForView } from "../src/lib/poker/engine";
 import { aggregateRange, buildVerifiedRange, GTOW_BENCHMARKS, matchBenchmark, openingReach } from "../src/lib/poker/gtow";
 import { parseHand } from "../src/lib/poker/hands";
 
@@ -98,5 +98,20 @@ const matrix = buildMatrix(
 );
 assert(matrix.length === 169, "matrix size");
 assert(sb.freqs.limp === 54.2, "published limp");
+
+const ft = buildMatrix(
+  { spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 20, format: "online", icmStage: "final_table" },
+  defaultConfig("online", 20, "final_table"),
+);
+const ftDiff = strategyForView(ft, "diff", "icm");
+assert(ftDiff.some((c) => c.shifted), "FT diff marks exploit shifts against the ICM baseline");
+const ftMatch = matchBenchmark({
+  spotType: "sb_bb",
+  heroPos: "SB",
+  villainPos: "BB",
+  stackBb: 20,
+  icmStage: "final_table",
+});
+assert(ftMatch?.freqs.shove === 37.3 && ftMatch.freqs.limp === 27.8, "FT SB verified shove and limp");
 
 console.log("all tests passed");

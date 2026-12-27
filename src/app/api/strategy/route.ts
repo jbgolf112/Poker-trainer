@@ -24,13 +24,16 @@ export async function POST(request: Request) {
   };
   const format = body.spot.format ?? "online";
   const cfg = body.config ?? defaultConfig(format, body.spot.stackBb ?? 28, (body.spot.icmStage ?? "chip_ev") as IcmStage);
-  const matrix = strategyForView(buildMatrix(body.spot, cfg), body.view ?? "exploit");
+  const view = body.view ?? "exploit";
+  const spotStage = body.spot.icmStage ?? cfg.icmStage ?? "chip_ev";
+  const finalTable = spotStage === "final_table" || spotStage === "uneven_ft";
+  const baseline = view !== "gto" && finalTable ? "icm" : "gto";
+  const matrix = strategyForView(buildMatrix(body.spot, cfg), view, baseline);
   let grade = null;
   if (body.spot.heroHand && body.heroAction) {
     grade = gradeDecision({ ...body.spot, heroHand: body.spot.heroHand }, body.heroAction, cfg);
   }
-  const view = body.view ?? "exploit";
-  const icmStage = view === "icm" ? cfg.icmStage : "chip_ev";
+  const icmStage = view === "gto" ? "chip_ev" : view === "icm" || finalTable ? spotStage : "chip_ev";
   const matched = matchBenchmark({
     spotType: body.spot.spotType,
     heroPos: body.spot.heroPos,

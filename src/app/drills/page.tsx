@@ -162,13 +162,7 @@ export default function DrillsPage() {
           </p>
           <p>
             {Object.entries(benchmark.freqs)
-              .map(([action, pct]) => `${action} ${pct}%`)
-              .join(" · ")}
-          </p>
-          <p className="tiny">
-            Matrix aggregate:{" "}
-            {Object.entries(benchmark.matrixFreqs)
-              .map(([action, pct]) => `${action} ${pct.toFixed(1)}%`)
+              .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
               .join(" · ")}
           </p>
           <h3>835,501-hand MDA</h3>

@@ -466,10 +466,11 @@ export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfi
   return cells;
 }
 
-export function strategyForView(cells: StrategyCell[], view: ViewMode): StrategyCell[] {
+export function strategyForView(cells: StrategyCell[], view: ViewMode, baseline: "gto" | "icm" = "gto"): StrategyCell[] {
   return cells.map((c) => {
     const primary = view === "gto" ? c.gto : view === "icm" ? c.icm : c.exploit;
-    return { ...c, primary, shifted: view === "diff" && c.exploit !== c.gto };
+    const base = baseline === "icm" ? c.icm : c.gto;
+    return { ...c, primary, shifted: view === "diff" && c.exploit !== base };
   });
 }
 
@@ -510,7 +511,7 @@ function citeOnline(cfg: NodeLockConfig, spot: SpotSpec): string {
 export function coachWhy(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig, cell: StrategyCell): string {
   const rec = cell.exploit;
   const gto = cell.gto;
-  const benchmark = matchBenchmark({ ...spot, icmStage: "chip_ev" }) ?? matchBenchmark(spot);
+  const benchmark = matchBenchmark(spot) ?? matchBenchmark({ ...spot, icmStage: "chip_ev" });
   const verifiedNote = benchmark
     ? `GTO Wizard Verified ${benchmark.label}: ${Object.entries(benchmark.freqs)
         .map(([action, pct]) => `${action} ${pct}%`)
