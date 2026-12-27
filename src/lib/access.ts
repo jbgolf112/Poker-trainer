@@ -5,7 +5,34 @@ import { getActivePlayerId, SHARED_OWNER } from "./session";
 
 export type Viewer = { sub: string };
 
-const uploadHits = new Map<string, number[]>();
+const WRITE_LIMITS: Record<string, { limit: number; windowMs: number }> = {
+  upload: { limit: 8, windowMs: 60_000 },
+  live: { limit: 30, windowMs: 60_000 },
+  drills: { limit: 60, windowMs: 60_000 },
+  presets: { limit: 10, windowMs: 60_000 },
+  session: { limit: 40, windowMs: 60_000 },
+};
+
+function clientKey(request: Request): string {
+  const forwarded = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
+  return forwarded || request.headers.get("x-real-ip")?.trim() || "anon";
+}
+
+export async function enforceWriteLimit(request: Request, kind: keyof typeof WRITE_LIMITS): Promise<Response | null> {
+  const spec = WRITE_LIMITS[kind];
+  const key = `${kind}:${clientKey(request)}`;
+  const since = new Date(Date.now() - spec.windowMs).toISOString();
+  await sql("delete from rate_limit_hits where hit_at < $1", [new Date(Date.now() - 10 * 60_000).toISOString()]);
+  const rows = await sql<{ n: string }>(
+    "select count(*)::text as n from rate_limit_hits where key = $1 and hit_at >= $2",
+    [key, since],
+  );
+  if (Number(rows[0]?.n ?? 0) >= spec.limit) {
+    return json({ error: "too many requests, try again shortly" }, 429);
+  }
+  await sql("insert into rate_limit_hits (key) values ($1)", [key]);
+  return null;
+}
 
 export function ownerKey(identity?: Viewer): string {
   void identity;
@@ -37,18 +64,6 @@ export async function resolveOwnedPlayerId(identity: Viewer, requested?: string 
   );
   if (!rows[0]) return json({ error: "unknown player" }, 403);
   return rows[0].id;
-}
-
-export function allowUpload(ownerSub: string, limit = 30, windowMs = 60_000): boolean {
-  const now = Date.now();
-  const recent = (uploadHits.get(ownerSub) ?? []).filter((t) => now - t < windowMs);
-  if (recent.length >= limit) {
-    uploadHits.set(ownerSub, recent);
-    return false;
-  }
-  recent.push(now);
-  uploadHits.set(ownerSub, recent);
-  return true;
 }
 
 export { PLAYERS };

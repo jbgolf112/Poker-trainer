@@ -1,5 +1,5 @@
 import { requireViewer, json } from "@/lib/auth";
-import { allowUpload, resolveOwnedPlayerId, SHARED_OWNER } from "@/lib/access";
+import { enforceWriteLimit, resolveOwnedPlayerId, SHARED_OWNER } from "@/lib/access";
 import { sql } from "@/lib/db";
 import { defaultConfig, gradeDecision, type SpotSpec } from "@/lib/poker/engine";
 import { inferHeroDecision, mergePopulationStats, parseHandHistory, splitHands } from "@/lib/poker/parser";
@@ -10,7 +10,8 @@ export const runtime = "nodejs";
 export async function POST(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
-  if (!allowUpload(SHARED_OWNER)) return json({ error: "too many uploads, try again shortly" }, 429);
+  const limited = await enforceWriteLimit(request, "upload");
+  if (limited) return limited;
   const body = (await request.json()) as {
     text?: string;
     mode?: "personal" | "population";
@@ -114,7 +115,7 @@ export async function POST(request: Request) {
         grade.gto,
         grade.evLossBb,
         JSON.stringify({ grade, parsed: { blinds: h.blinds, board: h.board } }),
-        h.raw.slice(0, 8000),
+        "",
       ],
     );
     saved.push({ id, hero: h.hero, cards: heroHand, grade });

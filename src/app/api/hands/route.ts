@@ -25,7 +25,9 @@ export async function GET(request: Request) {
   }
   if (examples === "0") clauses.push("is_example = false");
   const rows = await sql(
-    `select * from hands where ${clauses.join(" and ")} order by ev_loss_bb desc, created_at desc limit 300`,
+    `select id, is_example, format, hero_cards, hero_seat, spot_type, hero_action, recommended_action,
+            ev_loss_bb, street_log, mental_state, stack_bb, created_at
+     from hands where ${clauses.join(" and ")} order by ev_loss_bb desc, created_at desc limit 300`,
     params,
   );
   return json({ playerId, hands: rows });

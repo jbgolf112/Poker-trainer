@@ -1,6 +1,6 @@
 import { requireViewer, json } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { resolveOwnedPlayerId } from "@/lib/access";
+import { enforceWriteLimit, resolveOwnedPlayerId } from "@/lib/access";
 import { defaultConfig, gradeDecision, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
 import { parseHand } from "@/lib/poker/hands";
 import { parseLiveDictation } from "@/lib/poker/parser";
@@ -30,6 +30,9 @@ export async function POST(request: Request) {
   if (body.parseOnly) {
     return json({ parsed: parseLiveDictation(body.text ?? "") });
   }
+
+  const limited = await enforceWriteLimit(request, "live");
+  if (limited) return limited;
 
   const dict = body.text ? parseLiveDictation(body.text) : {};
   const stackBb = body.stackBb ?? dict.stackBb ?? 25;
@@ -86,7 +89,7 @@ export async function POST(request: Request) {
       gtoGrade.gto,
       grade.evLossBb,
       JSON.stringify({ live: grade, gto: gtoGrade }),
-      body.text ?? "",
+      "",
     ],
   );
   return json({

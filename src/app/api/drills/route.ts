@@ -1,6 +1,6 @@
 import { requireViewer, json } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { resolveOwnedPlayerId } from "@/lib/access";
+import { enforceWriteLimit, resolveOwnedPlayerId } from "@/lib/access";
 import { defaultConfig, gradeDecision, randomSpot, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
 import { GTOW_BENCHMARKS } from "@/lib/poker/gtow";
 import { parseHand } from "@/lib/poker/hands";
@@ -69,6 +69,8 @@ export async function POST(request: Request) {
     mentalState?: string;
     config?: ReturnType<typeof defaultConfig>;
   };
+  const limited = await enforceWriteLimit(request, "drills");
+  if (limited) return limited;
   const playerId = await resolveOwnedPlayerId(identity, body.playerId);
   if (playerId instanceof Response) return playerId;
   const hand = parseHand(body.spot.heroHand) || body.spot.heroHand;

@@ -1,5 +1,5 @@
 import { requireViewer, json } from "@/lib/auth";
-import { resolveOwnedPlayerId, SHARED_OWNER } from "@/lib/access";
+import { enforceWriteLimit, resolveOwnedPlayerId, SHARED_OWNER } from "@/lib/access";
 import { sql } from "@/lib/db";
 import { ensureSeeded } from "@/lib/seed";
 
@@ -27,6 +27,8 @@ export async function GET(request: Request) {
 export async function POST(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
+  const limited = await enforceWriteLimit(request, "presets");
+  if (limited) return limited;
   const body = (await request.json()) as { name?: string; config?: unknown; playerId?: string };
   if (!body.name || !body.config) return json({ error: "name and config required" }, 400);
   const playerId = await resolveOwnedPlayerId(identity, body.playerId);
