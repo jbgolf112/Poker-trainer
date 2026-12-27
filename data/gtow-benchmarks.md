@@ -21,6 +21,56 @@ Account audited read-only (0 credits spent; 500 Power Credits intact; 0/150,000 
 - **Dec 21, 2026 Upgrades:** Up to 5 preflop overlimps / 6-way flops, ICM from screenshot, unlimited field size, Other Tables stack panel, 1-click ICM/ChipEV toggle, 0.5s 3-way solves, flop-to-river Aggregated Reports.
 - **MTT Trainer Leaks (7,541 MTT hands, 78% score, 775.6bb lost):** 3-bet pots #1 (524h, 59%, 215.5bb, 0.41bb/h); 4-bet pots (99h, 67%, 66.3bb, 0.67bb/h); SRP (1,830h, 67%, 215.1bb, 0.12bb/h).
 
+## Ultra-Short Push/Fold Sweep — 4bb–9bb ChipEV + 10bb Final Table ICM
+8-max, symmetric stacks, 0.125bb ante, verified 1,326 combos each.
+
+### ChipEV 4bb
+- **UTG unopened:** Fold 71.8% | All-in 28.2%
+- **CO unopened:** Fold 58.8% | All-in 41.2%
+- **BTN unopened:** Fold 49.8% | All-in 50.2%
+- **SB unopened:** Fold 20.2% | Limp 0.0% | Raise 2x 0.4% | All-in 79.4%
+- **BB vs BTN All-in:** Fold 52.6% | Call 47.4%
+
+### ChipEV 5bb
+- **UTG unopened:** Fold 74.6% | All-in 25.4%
+- **CO unopened:** Fold 60.5% | All-in 39.5%
+- **BTN unopened:** Fold 52.7% | All-in 47.3%
+- **SB unopened:** Fold 23.1% | Limp 0.6% | Raise 2x 0.3% | All-in 76.0%
+- **BB vs BTN All-in:** Fold 61.7% | Call 38.3%
+
+### ChipEV 6bb
+- **UTG unopened:** Fold 77.1% | All-in 22.9%
+- **CO unopened:** Fold 63.7% | All-in 36.3%
+- **BTN unopened:** Fold 54.1% | All-in 45.9%
+- **SB unopened:** Fold 22.5% | Limp 8.6% | Raise 2x 0.1% | All-in 68.8%
+- **BB vs BTN All-in:** Fold 65.8% | Call 34.2%
+
+### ChipEV 7bb
+- **UTG unopened:** Fold 79.3% | All-in 20.7%
+- **CO unopened:** Fold 65.5% | All-in 34.5%
+- **BTN unopened:** Fold 55.8% | All-in 44.2%
+- **SB unopened:** Fold 22.3% | Limp 13.4% | All-in 64.3%
+- **BB vs BTN All-in:** Fold 68.4% | Call 31.6%
+
+### ChipEV 8bb
+- **UTG unopened:** Fold 80.6% | All-in 19.4%
+- **CO unopened:** Fold 66.9% | All-in 33.1%
+- **BTN unopened:** Fold 58.1% | All-in 41.9%
+- **SB unopened:** Fold 22.9% | Limp 16.4% | All-in 60.6%
+- **BB vs BTN All-in:** Fold 70.8% | Call 29.2%
+
+### ChipEV 9bb
+- **UTG unopened:** Fold 81.9% | Raise 2x 1.8% | All-in 16.3%
+- **CO unopened:** Fold 68.1% | All-in 31.9%
+- **BTN unopened:** Fold 59.7% | All-in 40.3%
+- **SB unopened:** Fold 22.4% | Limp 22.9% | Raise 2x 0.1% | All-in 54.5%
+- **BB vs BTN All-in:** Fold 71.5% | Call 28.5%
+
+### ICM Final Table 10bb (`MTTGeneral_ICM8m1000PTFT`)
+- **UTG unopened:** Fold 85.5% | Raise 2x 7.6% | All-in 6.9%
+- **BTN unopened:** Fold 50.6% | Raise 2x 8.6% | All-in 40.8%
+- **SB unopened:** Fold 14.5% | Limp 0.0% | Raise 2.25x 8.4% | All-in 77.1%
+
 ## Expanded Stack-Depth Sweep — Batch 1 (10bb, 15bb, 25bb ChipEV + 15bb/30bb FT ICM + 25bb Bubble ICM)
 Pulled read-only from GTO Wizard Study (8-max, symmetric stacks, 0.125bb ante, 0 Power Credits spent):
 

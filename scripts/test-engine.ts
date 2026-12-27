@@ -2,7 +2,16 @@ import { parseHandHistory, parseLiveDictation, splitHands, inferHeroDecision } f
 import { malmuthHarville } from "../src/lib/poker/icm";
 import { facing3bet, mdaMeta, onlineLocks } from "../src/lib/poker/mda";
 import { defaultConfig, gradeDecision, buildMatrix, strategyForView } from "../src/lib/poker/engine";
-import { aggregateRange, buildVerifiedRange, GTOW_BENCHMARKS, matchBenchmark, openingReach } from "../src/lib/poker/gtow";
+import {
+  aggregateRange,
+  buildVerifiedRange,
+  GTOW_BENCHMARKS,
+  matchBenchmark,
+  openingReach,
+  pruneFreqs,
+} from "../src/lib/poker/gtow";
+import { TOP_POOL_EXPLOITS } from "../src/lib/poker/exploits";
+import { nearestVerifiedStack, VERIFIED_STACKS } from "../src/lib/poker/stacks";
 import { parseHand } from "../src/lib/poker/hands";
 
 function assert(cond: unknown, msg: string) {
@@ -98,7 +107,20 @@ const matrix = buildMatrix(
   defaultConfig("online", 20, "chip_ev"),
 );
 assert(matrix.length === 169, "matrix size");
-assert(GTOW_BENCHMARKS.length === 48, `benchmark count ${GTOW_BENCHMARKS.length}`);
+assert(GTOW_BENCHMARKS.length === 81, `benchmark count ${GTOW_BENCHMARKS.length}`);
+assert(VERIFIED_STACKS[0] === 4 && VERIFIED_STACKS[VERIFIED_STACKS.length - 1] === 100, "stack span 4-100");
+assert(nearestVerifiedStack(4) === 4 && nearestVerifiedStack(100) === 100 && nearestVerifiedStack(12) === 10, "nearest stack");
+assert(matchBenchmark({ spotType: "rfi", heroPos: "UTG", villainPos: "BB", stackBb: 4, icmStage: "chip_ev" })?.freqs.shove === 28.2, "4bb UTG shove");
+assert(matchBenchmark({ spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 4, icmStage: "chip_ev" })?.freqs.raise === 0.4, "4bb SB raise");
+assert(matchBenchmark({ spotType: "rfi", heroPos: "UTG", villainPos: "BB", stackBb: 9, icmStage: "chip_ev" })?.freqs.raise === 1.8, "9bb UTG raise");
+assert(matchBenchmark({ spotType: "rfi", heroPos: "UTG", villainPos: "BB", stackBb: 10, icmStage: "final_table" })?.freqs.fold === 85.5, "10bb FT UTG fold");
+assert(matchBenchmark({ spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 10, icmStage: "final_table" })?.freqs.shove === 77.1, "10bb FT SB shove");
+const pruned4sb = pruneFreqs({ fold: 20.2, limp: 0.0, raise: 0.4, shove: 79.4 });
+assert(pruned4sb.raise == null && Math.abs((pruned4sb.shove ?? 0) - 79.8) < 0.001, `4bb SB prune ${JSON.stringify(pruned4sb)}`);
+const pruned9utg = pruneFreqs({ fold: 81.9, raise: 1.8, shove: 16.3 });
+assert(pruned9utg.raise == null && Math.abs((pruned9utg.fold ?? 0) - 83.7) < 0.001, `9bb UTG prune ${JSON.stringify(pruned9utg)}`);
+assert(TOP_POOL_EXPLOITS.length === 5, "five featured exploits");
+assert(defaultConfig("online", 20, "chip_ev").pruneBelow3 === true, "prune default on");
 assert(sb.freqs.limp === 54.2, "published limp");
 assert(matchBenchmark({ spotType: "rfi", heroPos: "UTG", villainPos: "BB", stackBb: 10, icmStage: "chip_ev" })?.freqs.shove === 12.5, "10bb UTG shove");
 assert(matchBenchmark({ spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 25, icmStage: "bubble" })?.freqs.limp === 77.7, "25bb bubble SB limp");

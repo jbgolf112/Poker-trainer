@@ -10,6 +10,7 @@ import {
   type ViewMode,
 } from "@/lib/poker/engine";
 import { benchmarkPayload, matchBenchmark } from "@/lib/poker/gtow";
+import { TOP_POOL_EXPLOITS } from "@/lib/poker/exploits";
 
 export const runtime = "nodejs";
 
@@ -21,9 +22,13 @@ export async function POST(request: Request) {
     config?: NodeLockConfig;
     view?: ViewMode;
     heroAction?: string;
+    pruneBelow3?: boolean;
   };
   const format = body.spot.format ?? "online";
-  const cfg = body.config ?? defaultConfig(format, body.spot.stackBb ?? 28, (body.spot.icmStage ?? "chip_ev") as IcmStage);
+  const cfg = {
+    ...(body.config ?? defaultConfig(format, body.spot.stackBb ?? 28, (body.spot.icmStage ?? "chip_ev") as IcmStage)),
+    pruneBelow3: body.pruneBelow3 ?? body.config?.pruneBelow3 ?? true,
+  };
   const view = body.view ?? "exploit";
   const spotStage = body.spot.icmStage ?? cfg.icmStage ?? "chip_ev";
   const icmSpot = spotStage === "final_table" || spotStage === "uneven_ft" || spotStage === "bubble";
@@ -41,5 +46,11 @@ export async function POST(request: Request) {
     stackBb: body.spot.stackBb,
     icmStage,
   });
-  return json({ config: cfg, matrix, grade, benchmark: matched ? benchmarkPayload(matched) : null });
+  return json({
+    config: cfg,
+    matrix,
+    grade,
+    benchmark: matched ? benchmarkPayload(matched, cfg.pruneBelow3 !== false) : null,
+    exploits: TOP_POOL_EXPLOITS,
+  });
 }

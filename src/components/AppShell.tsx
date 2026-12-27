@@ -10,12 +10,13 @@ type Player = { id: string; name: string };
 const NAV = [
   { href: "/", label: "Home" },
   { href: "/drills", label: "Train" },
+  { href: "/spots", label: "Spots" },
   { href: "/workshop", label: "Lab" },
-  { href: "/live", label: "Live" },
   { href: "/mda", label: "Pool" },
 ];
 
 const MORE = [
+  { href: "/live", label: "Live" },
   { href: "/library", label: "Library" },
   { href: "/upload", label: "Upload" },
 ];

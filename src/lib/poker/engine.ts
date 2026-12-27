@@ -19,7 +19,7 @@ import {
   stackBucket,
   type PoolLocks,
 } from "./mda";
-import { buildVerifiedRange, matchBenchmark, type GtowFreq } from "./gtow";
+import { buildVerifiedRange, matchBenchmark, pruneMix, type GtowFreq } from "./gtow";
 
 export type Format = "online" | "live";
 export type IcmStage = "chip_ev" | "early" | "mid" | "bubble" | "final_table" | "uneven_ft";
@@ -72,6 +72,7 @@ export type NodeLockConfig = {
   locks: PoolLocks;
   archetypes: Record<string, Archetype>;
   killList: KillList;
+  pruneBelow3?: boolean;
   room?: string;
   stakes?: string;
 };
@@ -130,12 +131,17 @@ function mixFromVerified(freq: GtowFreq | undefined): Mix {
   return mix;
 }
 
+function pruneOn(cfg: NodeLockConfig) {
+  return cfg.pruneBelow3 !== false;
+}
+
 function verifiedFor(spot: SpotSpec, mode: "gto" | "icm" | "exploit", cfg: NodeLockConfig) {
   if (mode === "exploit") return null;
   const icmStage = mode === "gto" ? "chip_ev" : cfg.icmStage;
   const benchmark = matchBenchmark({ ...spot, icmStage });
   if (!benchmark) return null;
-  return buildVerifiedRange(benchmark)[spot.heroHand] ?? { fold: 1 };
+  const mix = buildVerifiedRange(benchmark)[spot.heroHand] ?? { fold: 1 };
+  return pruneOn(cfg) ? pruneMix(mix) : mix;
 }
 
 function primaryOf(mix: Mix): Action {
@@ -238,6 +244,7 @@ export function defaultConfig(format: Format, stackBb: number, icmStage: IcmStag
     locks,
     archetypes,
     killList: { ...DEFAULT_KILL, includeLiveTrees: format === "live" },
+    pruneBelow3: true,
     room,
     stakes,
   };
@@ -251,7 +258,7 @@ function openFreq(pos: string, stackBb: number, format: Format, exploit: boolean
   if (exploit) {
     if (format === "online") {
       if (pos === "BTN" || pos === "CO" || pos === "SB") f += Math.max(0, (locks.bbFoldVsBtn - 38) / 200);
-      if (pos === "BTN") f += 0.04;
+      if (pos === "BTN") f += 0.06;
     } else {
       if (locks.openSize >= 3) f -= 0.03;
       if (pos === "BTN") f += 0.02;
@@ -285,7 +292,12 @@ function gtoActionFor(
     const shoveBand = spot.stackBb <= 14;
     const inRange = openSet.has(hand) || s > 1 - freq;
     if (spot.spotType === "sb_bb" && mode === "exploit" && cfg.format === "online" && locks.sbLimp > 30) {
-      // Pool limps too much; solver-like raise-or-fold still preferred, but iso value rises later.
+      if (s > 0.36 && s < 0.64 && cat !== "pairs") {
+        ev.limp = 0.09;
+        ev.raise = 0.03;
+        ev.fold = 0;
+        return { mix: simplify({ limp: 0.7, raise: 0.12, fold: 0.18 }, cfg.killList.simplifyMixed), ev };
+      }
     }
     if (spot.spotType === "sb_bb" && mode === "gto" && spot.stackBb >= 18 && spot.stackBb <= 40 && s > 0.42 && s < 0.58 && cat !== "pairs") {
       return { mix: simplify({ limp: 0.55, raise: 0.25, fold: 0.2 }, cfg.killList.simplifyMixed && mode !== "gto"), ev: { limp: 0.04, raise: 0.03, fold: 0 } };
@@ -341,6 +353,11 @@ function gtoActionFor(
         threeBet += Math.max(0, (locks.foldTo3bet - 40) / 180);
         threeBet += Math.max(0, (4 - locks.fourBetNonAi) / 80);
         if (spot.heroPos === "BB") call += 0.04;
+        if (spot.heroPos === "BB" && spot.villainPos === "BTN") {
+          threeBet = Math.max(0.04, threeBet - 0.03);
+          call += 0.05;
+        }
+        if (spot.heroPos === "BTN") threeBet += 0.04;
       } else {
         threeBet = Math.max(0.035, threeBet - 0.03);
         call += 0.02;
@@ -437,7 +454,10 @@ function gtoActionFor(
     if (continueSet.has(hand)) return { mix: { call: 1 }, ev: { call: 0.05, raise: -0.04, fold: 0 } };
   }
   if (s > 0.78) return { mix: { raise: 1 }, ev: { raise: 0.3, call: 0.18, fold: 0 } };
-  if (continueSet.has(hand) || s > 0.5) return { mix: { call: 1 }, ev: { call: 0.08, fold: 0 } };
+  if (mode === "exploit" && cfg.format === "online" && locks.ipCbet >= 75 && s > 0.52 && s < 0.74) {
+    return { mix: { raise: 0.55, call: 0.45 }, ev: { raise: 0.16, call: 0.1, fold: 0 } };
+  }
+  if (continueSet.has(hand) || s > 0.46) return { mix: { call: 1 }, ev: { call: 0.08, fold: 0 } };
   return { mix: { fold: 1 }, ev: { fold: 0, call: -0.1 } };
 }
 
@@ -596,7 +616,7 @@ export { availableActions } from "./hands";
 export function randomSpot(format: Format, icmStage: IcmStage): SpotSpec {
   const spots: SpotType[] = ["rfi", "facing_rfi", "facing_3bet", "sb_bb", "bb_iso", "cbet", "vs_cbet"];
   const spotType = spots[Math.floor(Math.random() * spots.length)];
-  const stacks = [10, 14, 20, 22, 30, 40, 45, 60];
+  const stacks = [4, 5, 6, 7, 8, 9, 10, 14, 20, 22, 30, 40, 45, 60, 80, 100];
   const stackBb = stacks[Math.floor(Math.random() * stacks.length)];
   const hands = HANDS_169;
   const heroHand = hands[Math.floor(Math.random() * hands.length)];

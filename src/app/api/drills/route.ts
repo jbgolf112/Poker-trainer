@@ -14,6 +14,8 @@ export async function GET(request: Request) {
   const playerId = url.searchParams.get("player") || (await getActivePlayerId());
   const format = (url.searchParams.get("format") as "online" | "live") || "online";
   const icm = (url.searchParams.get("icm") as IcmStage) || "chip_ev";
+  const stackParam = url.searchParams.get("stack");
+  const stackBb = stackParam ? Number(stackParam) : null;
   const leaks = await sql<{ spot_type: string; ev: number }>(
     `select spot_type, sum(ev_loss_bb) as ev from hands where player_id = $1 group by spot_type order by ev desc`,
     [playerId],
@@ -23,7 +25,7 @@ export async function GET(request: Request) {
     [playerId],
   );
   const benchIcm = icm === "final_table" || icm === "uneven_ft" ? "final_table" : icm === "bubble" ? "bubble" : "chip_ev";
-  const spots: SpotSpec[] = GTOW_BENCHMARKS.filter((b) => b.icm === benchIcm).map(
+  const spots: SpotSpec[] = GTOW_BENCHMARKS.filter((b) => b.icm === benchIcm && (stackBb == null || Math.abs(b.stackBb - stackBb) < 0.6)).map(
     (b) => ({
       spotType: b.spotType,
       heroPos: b.heroPos,
@@ -34,22 +36,24 @@ export async function GET(request: Request) {
       icmStage: b.icm === "final_table" ? "final_table" : b.icm === "bubble" ? "bubble" : icm,
     }),
   );
-  for (const card of due) {
-    const [spotType, heroPos, stack, fmt] = card.spot_key.split("|");
-    spots.push({
-      spotType: (spotType as SpotSpec["spotType"]) || "rfi",
-      heroPos: heroPos || "BTN",
-      villainPos: heroPos === "BB" ? "BTN" : "CO",
-      heroHand: "AJo",
-      stackBb: Number(stack) || 28,
-      format: (fmt as "online" | "live") || format,
-      icmStage: icm,
-    });
-  }
-  while (spots.length < 6) spots.push(randomSpot(format, icm));
-  if (leaks[0]?.spot_type) {
-    const leakSpot = { ...randomSpot(format, icm), spotType: leaks[0].spot_type as SpotSpec["spotType"] };
-    spots.splice(Math.min(spots.length, GTOW_BENCHMARKS.length), 0, leakSpot);
+  if (stackBb == null) {
+    for (const card of due) {
+      const [spotType, heroPos, stack, fmt] = card.spot_key.split("|");
+      spots.push({
+        spotType: (spotType as SpotSpec["spotType"]) || "rfi",
+        heroPos: heroPos || "BTN",
+        villainPos: heroPos === "BB" ? "BTN" : "CO",
+        heroHand: "AJo",
+        stackBb: Number(stack) || 28,
+        format: (fmt as "online" | "live") || format,
+        icmStage: icm,
+      });
+    }
+    while (spots.length < 6) spots.push(randomSpot(format, icm));
+    if (leaks[0]?.spot_type) {
+      const leakSpot = { ...randomSpot(format, icm), spotType: leaks[0].spot_type as SpotSpec["spotType"] };
+      spots.splice(Math.min(spots.length, GTOW_BENCHMARKS.length), 0, leakSpot);
+    }
   }
   return json({ playerId, queue: spots, due, leaks });
 }

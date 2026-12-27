@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { ExploitBaseline } from "@/components/ExploitBaseline";
 import { api } from "@/lib/client";
 
 type Rank = { key: string; n: number; ev: number; bb100: number };
@@ -96,9 +97,13 @@ export default function HomePage() {
           <div className="kpi">{dash.leitner.filter((c) => c.box <= 2).length}</div>
         </div>
       </div>
+      <ExploitBaseline />
       <div className="row">
         <Link className="btn primary" href="/drills">
           Open Drill Arena
+        </Link>
+        <Link className="btn" href="/spots">
+          Spot Browser
         </Link>
         <Link className="btn" href="/live">
           10s Live Logger

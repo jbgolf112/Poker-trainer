@@ -1,10 +1,13 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { ExploitBaseline } from "@/components/ExploitBaseline";
 import { FeltTable } from "@/components/FeltTable";
 import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
+import { PruneToggle, StackDepthBar } from "@/components/StackDepthBar";
 import { api } from "@/lib/client";
 import { availableActions } from "@/lib/poker/hands";
+import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
 import type { Action, IcmStage, SpotSpec, ViewMode } from "@/lib/poker/engine";
 
 type Grade = {
@@ -23,6 +26,9 @@ type Benchmark = {
   weighting: string;
   sizes: string;
   freqs: Record<string, number>;
+  rawFreqs: Record<string, number>;
+  prunedFreqs: Record<string, number>;
+  prune: boolean;
   matrixFreqs: Record<string, number>;
   mda: { label: string; n: number; pct: Record<string, number>; extra: string };
   handsParsed: number;
@@ -43,9 +49,16 @@ export default function DrillsPage() {
   const [paintAction, setPaintAction] = useState<Action>("raise");
   const [rangeScore, setRangeScore] = useState<string>("");
   const [benchmark, setBenchmark] = useState<Benchmark | null>(null);
+  const [stackBb, setStackBb] = useState(10);
+  const [prune, setPrune] = useState(true);
+  const [showRaw, setShowRaw] = useState(false);
 
-  async function loadQueue() {
-    const d = await api<{ queue: SpotSpec[] }>(`/api/drills?format=${format}&icm=${icm}`);
+  const benchIcm = icm === "final_table" || icm === "uneven_ft" ? "final_table" : icm === "bubble" ? "bubble" : "chip_ev";
+  const availableStacks = stacksForIcm(benchIcm).length ? stacksForIcm(benchIcm) : [...VERIFIED_STACKS];
+  const snappedStack = nearestVerifiedStack(stackBb, availableStacks);
+
+  async function loadQueue(nextStack = snappedStack) {
+    const d = await api<{ queue: SpotSpec[] }>(`/api/drills?format=${format}&icm=${icm}&stack=${nextStack}`);
     setQueue(d.queue);
     const first = d.queue[0];
     if (first) await loadSpot(first);
@@ -56,7 +69,7 @@ export default function DrillsPage() {
     setGrade(null);
     const d = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
       method: "POST",
-      body: JSON.stringify({ spot: next, view }),
+      body: JSON.stringify({ spot: next, view, pruneBelow3: prune }),
     });
     setMatrix(d.matrix);
     setBenchmark(d.benchmark);
@@ -68,13 +81,13 @@ export default function DrillsPage() {
     window.addEventListener("player-changed", fn);
     return () => window.removeEventListener("player-changed", fn);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [format, icm]);
+  }, [format, icm, snappedStack]);
 
   useEffect(() => {
     if (!spot) return;
     loadSpot(spot).catch(() => undefined);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [view]);
+  }, [view, prune]);
 
   useEffect(() => {
     setGrade(null);
@@ -97,7 +110,7 @@ export default function DrillsPage() {
     setGrade(d.grade);
     const refreshed = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
       method: "POST",
-      body: JSON.stringify({ spot: target, view, heroAction }),
+      body: JSON.stringify({ spot: target, view, heroAction, pruneBelow3: prune }),
     });
     setMatrix(refreshed.matrix);
     setBenchmark(refreshed.benchmark);
@@ -128,6 +141,8 @@ export default function DrillsPage() {
   return (
     <div className="stack">
       <h1 style={{ margin: 0, fontSize: 22 }}>Exploitative Drill Arena</h1>
+      <StackDepthBar stackBb={stackBb} onChange={setStackBb} available={availableStacks} />
+      <PruneToggle prune={prune} onChange={setPrune} showRaw={showRaw} onShowRaw={setShowRaw} />
       <div className="row">
         <button className={`chip ${format === "online" ? "active" : ""}`} onClick={() => setFormat("online")}>
           Online MTT
@@ -167,7 +182,16 @@ export default function DrillsPage() {
             {benchmark.sizes ? ` · ${benchmark.sizes}` : ""} · {benchmark.weighting}-weighted baseline
           </p>
           <p>
-            {Object.entries(benchmark.freqs)
+            {(showRaw || !prune ? benchmark.rawFreqs ?? benchmark.freqs : benchmark.prunedFreqs ?? benchmark.freqs) &&
+              Object.entries(showRaw || !prune ? benchmark.rawFreqs ?? benchmark.freqs : benchmark.prunedFreqs ?? benchmark.freqs)
+                .filter(([, pct]) => Number(pct) > 0)
+                .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+                .join(" · ")}
+          </p>
+          <p className="tiny">
+            {prune && !showRaw ? "Playable frequencies after Jesse K <3% pruning." : "Raw GTO Wizard frequencies."}{" "}
+            Raw:{" "}
+            {Object.entries(benchmark.rawFreqs ?? benchmark.freqs)
               .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
               .join(" · ")}
           </p>
@@ -285,7 +309,7 @@ export default function DrillsPage() {
               {view === "diff"
                 ? "Diff outlines combos that shift from the GTO Wizard Verified baseline when exploiting the active pool."
                 : view === "gto"
-                  ? "GTO Wizard Verified baseline for matched 10bb–100bb spots."
+                  ? "GTO Wizard Verified baseline for matched 4bb–100bb spots."
                   : "Pool exploit matrix for the active Live or Online profile."}
             </p>
             <HandMatrix
@@ -300,6 +324,7 @@ export default function DrillsPage() {
           </div>
         </div>
       )}
+      <ExploitBaseline />
     </div>
   );
 }
