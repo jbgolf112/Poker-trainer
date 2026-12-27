@@ -38,7 +38,7 @@ export default function UploadPage() {
   return (
     <div className="stack">
       <h1 style={{ margin: 0, fontSize: 22 }}>Hand History Upload</h1>
-      <p className="muted">PokerStars, WPN, and CoinPoker text. Population uploads never overwrite the 835,501-hand MDA baseline.</p>
+      <p className="muted">PokerStars, WPN, CoinPoker, and iPoker text. Population uploads never overwrite the 6,800,807-hand full-year 2026 MDA baseline.</p>
       {pools && <div className="banner">{pools}</div>}
       <div className="card stack">
         <label className="tiny">Hero name in the file</label>

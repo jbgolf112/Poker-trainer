@@ -55,7 +55,7 @@ export async function POST(request: Request) {
       parsed: parsed.length,
       poolId,
       handsParsed,
-      note: "Merged into custom Online Pool. Built-in 835,501-hand Dec 2026 MDA baseline was not overwritten.",
+      note: "Merged into custom Online Pool. Built-in 6,800,807-hand full-year 2026 MDA baseline was not overwritten.",
       sample: merged,
     });
   }
@@ -114,6 +114,6 @@ export async function GET(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
   const pools = await sql("select id, name, source_label, hands_parsed, created_at from custom_pools order by created_at desc");
-  const mda = { name: "Poker Hands MDA December 2026", hands: 835501, locked: true };
+  const mda = { name: "Poker Hands MDA full-year 2026", hands: 6800807, locked: true };
   return json({ builtin: mda, customPools: pools });
 }

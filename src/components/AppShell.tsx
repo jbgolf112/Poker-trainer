@@ -25,6 +25,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [players, setPlayers] = useState<Player[]>([]);
   const [active, setActive] = useState("jesse-burrell");
   const [viewer, setViewer] = useState("");
+  const [hands, setHands] = useState(6800807);
 
   useEffect(() => {
     api<{ players: Player[]; activePlayerId: string; viewer: { name: string } }>("/api/session")
@@ -32,6 +33,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         setPlayers(d.players);
         setActive(d.activePlayerId);
         setViewer(d.viewer?.name || "");
+      })
+      .catch(() => undefined);
+    api<{ handsParsed?: number }>("/api/ready")
+      .then((d) => {
+        if (d.handsParsed) setHands(d.handsParsed);
       })
       .catch(() => undefined);
   }, []);
@@ -47,7 +53,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <header className="topbar">
         <div className="brand">
           <strong>MTT EXPLOIT</strong>
-          <span>Live + Online · 835,501-hand MDA {viewer ? `· ${viewer}` : ""}</span>
+          <span>Live + Online · {hands.toLocaleString()}-hand MDA {viewer ? `· ${viewer}` : ""}</span>
         </div>
         <div className="player-switch">
           {players.map((p) => {

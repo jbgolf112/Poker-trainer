@@ -10,16 +10,17 @@ function assert(cond: unknown, msg: string) {
 }
 
 const meta = mdaMeta();
-assert((meta.counts as { hands_parsed_total: number }).hands_parsed_total === 835501, "MDA hand count");
+assert((meta.counts as { hands_parsed_total: number }).hands_parsed_total === 6800807, "MDA hand count");
+assert((meta.counts as { tournaments_total: number }).tournaments_total === 3670, "MDA tournament count");
 
 const f3 = facing3bet("15-40bb");
-assert(f3 && f3.n === 69020, `fold to 3bet n ${f3?.n}`);
-assert(f3 && Math.abs(f3.pct.fold - 51.81) < 0.02, `fold pct ${f3?.pct.fold}`);
-assert(f3 && Math.abs(f3.pct["4bet"] - 1.84) < 0.02, `4bet pct ${f3?.pct["4bet"]}`);
+assert(f3 && f3.n === 607682, `fold to 3bet n ${f3?.n}`);
+assert(f3 && Math.abs(f3.pct.fold - 53.18) < 0.02, `fold pct ${f3?.pct.fold}`);
+assert(f3 && Math.abs(f3.pct["4bet"] - 1.72) < 0.02, `4bet pct ${f3?.pct["4bet"]}`);
 
 const locks = onlineLocks(28);
-assert(Math.abs(locks.foldTo3bet - 51.81) < 0.05, "locks fold");
-assert(locks.nFoldTo3bet === 69020, "locks n");
+assert(Math.abs(locks.foldTo3bet - 53.18) < 0.05, "locks fold");
+assert(locks.nFoldTo3bet === 607682, "locks n");
 
 assert(parseHand("AhJd") === "AJo" || parseHand("Ah Jd") === "AJo", "parse cards");
 assert(parseHand("AJo") === "AJo", "parse AJo");
@@ -91,13 +92,18 @@ for (const b of GTOW_BENCHMARKS) {
   assert(matched?.id === b.id, `match ${b.id}`);
 }
 
-const sb = GTOW_BENCHMARKS[0];
+const sb = GTOW_BENCHMARKS.find((b) => b.id === "20-sb-chipev")!;
 const matrix = buildMatrix(
   { spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 20, format: "online", icmStage: "chip_ev" },
   defaultConfig("online", 20, "chip_ev"),
 );
 assert(matrix.length === 169, "matrix size");
+assert(GTOW_BENCHMARKS.length === 48, `benchmark count ${GTOW_BENCHMARKS.length}`);
 assert(sb.freqs.limp === 54.2, "published limp");
+assert(matchBenchmark({ spotType: "rfi", heroPos: "UTG", villainPos: "BB", stackBb: 10, icmStage: "chip_ev" })?.freqs.shove === 12.5, "10bb UTG shove");
+assert(matchBenchmark({ spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 25, icmStage: "bubble" })?.freqs.limp === 77.7, "25bb bubble SB limp");
+assert(matchBenchmark({ spotType: "rfi", heroPos: "BTN", villainPos: "BB", stackBb: 40, icmStage: "final_table" })?.freqs.raise === 46.6, "40bb FT BTN raise");
+assert(matchBenchmark({ spotType: "facing_3bet", heroPos: "CO", villainPos: "BTN", stackBb: 100, icmStage: "chip_ev" })?.freqs["4bet"] === 16.1, "100bb CO 4bet");
 
 const ft = buildMatrix(
   { spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 20, format: "online", icmStage: "final_table" },

@@ -143,7 +143,7 @@ export default function DrillsPage() {
         ))}
       </div>
       <div className="row">
-        {queue.slice(0, 8).map((q) => (
+        {queue.map((q) => (
           <button
             key={`${q.spotType}-${q.heroPos}-${q.stackBb}-${q.icmStage}`}
             className={`chip ${spot?.heroPos === q.heroPos && spot?.stackBb === q.stackBb && spot?.spotType === q.spotType ? "active" : ""}`}
@@ -165,7 +165,7 @@ export default function DrillsPage() {
               .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
               .join(" · ")}
           </p>
-          <h3>835,501-hand MDA</h3>
+          <h3>{benchmark.handsParsed.toLocaleString()}-hand MDA</h3>
           <p className="tiny">
             {benchmark.mda.label} · n={benchmark.mda.n.toLocaleString()}
           </p>
@@ -279,7 +279,7 @@ export default function DrillsPage() {
               {view === "diff"
                 ? "Diff outlines combos that shift from the GTO Wizard Verified baseline when exploiting the active pool."
                 : view === "gto"
-                  ? "GTO Wizard Verified baseline for matched 20/30/40/60bb spots."
+                  ? "GTO Wizard Verified baseline for matched 10bb–100bb spots."
                   : "Pool exploit matrix for the active Live or Online profile."}
             </p>
             <HandMatrix

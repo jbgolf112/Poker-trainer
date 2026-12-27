@@ -19,7 +19,7 @@ export default function MdaPage() {
   const [stack, setStack] = useState("15-40bb");
   const [street, setStreet] = useState("all");
   const [rows, setRows] = useState<Row[]>([]);
-  const [hands, setHands] = useState(835501);
+  const [hands, setHands] = useState(6800807);
 
   function load() {
     api<{ rows: Row[]; meta: { counts: { hands_parsed_total: number } } }>(
@@ -38,7 +38,7 @@ export default function MdaPage() {
   return (
     <div className="stack">
       <h1 style={{ margin: 0, fontSize: 22 }}>MDA Population Explorer</h1>
-      <p className="muted">Real December 2026 Poker Hands MDA · {hands.toLocaleString()} parsed hands · n shown on every cell.</p>
+      <p className="muted">Real full-year 2026 Poker Hands MDA · {hands.toLocaleString()} parsed hands · 3,670 tournaments · n shown on every cell.</p>
       <div className="row">
         {["all", "PokerStars", "iPoker", "WPN", "CoinPoker"].map((r) => (
           <button key={r} className={`chip ${room === r ? "active" : ""}`} onClick={() => setRoom(r)}>

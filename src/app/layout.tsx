@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "MTT Exploit Trainer",
-  description: "Exploitative NLH MTT trainer for Live and Online pools, built on the December 2026 835,501-hand MDA.",
+  description: "Exploitative NLH MTT trainer for Live and Online pools, built on the full-year 2026 6,800,807-hand MDA.",
 };
 
 export const viewport: Viewport = {

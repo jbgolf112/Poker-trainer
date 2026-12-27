@@ -22,7 +22,8 @@ export async function GET(request: Request) {
     `select spot_key, box from leitner_cards where player_id = $1 order by box asc, due_at asc limit 8`,
     [playerId],
   );
-  const spots: SpotSpec[] = GTOW_BENCHMARKS.filter((b) => (icm === "final_table" || icm === "uneven_ft" ? b.icm === "final_table" : b.icm === "chip_ev")).map(
+  const benchIcm = icm === "final_table" || icm === "uneven_ft" ? "final_table" : icm === "bubble" ? "bubble" : "chip_ev";
+  const spots: SpotSpec[] = GTOW_BENCHMARKS.filter((b) => b.icm === benchIcm).map(
     (b) => ({
       spotType: b.spotType,
       heroPos: b.heroPos,
@@ -30,7 +31,7 @@ export async function GET(request: Request) {
       heroHand: "AJo",
       stackBb: b.stackBb,
       format,
-      icmStage: b.icm === "final_table" ? "final_table" : icm,
+      icmStage: b.icm === "final_table" ? "final_table" : b.icm === "bubble" ? "bubble" : icm,
     }),
   );
   for (const card of due) {

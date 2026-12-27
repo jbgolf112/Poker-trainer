@@ -13,7 +13,7 @@ let cache: Json | null = null;
 
 export function loadMda(): Json {
   if (cache) return cache;
-  const file = path.join(process.cwd(), "data", "mda-population-stats.json");
+  const file = path.join(process.cwd(), "data", "mda-2026-full-year-stats.json");
   cache = JSON.parse(readFileSync(file, "utf8")) as Json;
   return cache;
 }
@@ -228,23 +228,23 @@ export function onlineLocks(stackBb: number, room = "all", stakes = "all"): Pool
   const bbBtn = facingRfi(bucket, "BB", "BTN", opts) ?? facingRfi("15-40bb", "BB", "BTN");
   const btn = facingRfi("15-40bb", "BTN", "CO", opts);
   return {
-    foldTo3bet: f3?.pct.fold ?? 51.81,
-    fourBetNonAi: f3?.pct["4bet"] ?? 1.84,
-    sbLimp: sb?.pct.limp ?? 34.61,
-    bbIso: iso?.pct.iso_raise ?? 25.08,
+    foldTo3bet: f3?.pct.fold ?? 53.18,
+    fourBetNonAi: f3?.pct["4bet"] ?? 1.72,
+    sbLimp: sb?.pct.limp ?? 34.38,
+    bbIso: iso?.pct.iso_raise ?? 25.36,
     openSize: 2.1,
-    ipCbet: cbet?.pct.cbet ?? 78.03,
-    foldToCbet: foldC?.pct.fold ?? 46.75,
+    ipCbet: cbet?.pct.cbet ?? 78.02,
+    foldToCbet: foldC?.pct.fold ?? 46.79,
     icmPressure: 1,
-    bbFoldVsBtn: bbBtn?.pct.fold ?? 39.92,
+    bbFoldVsBtn: bbBtn?.pct.fold ?? 40.35,
     threeBet: btn?.pct["3bet"] ?? 6.31,
-    nFoldTo3bet: f3?.n ?? 69020,
-    nFourBet: f3?.n ?? 69020,
-    nSbLimp: sb?.n ?? 63322,
-    nBbIso: iso?.n ?? 21918,
-    nIpCbet: cbet?.n ?? 66421,
-    nFoldToCbet: foldC?.n ?? 51828,
-    nBbFold: bbBtn?.n ?? 29510,
+    nFoldTo3bet: f3?.n ?? 607682,
+    nFourBet: f3?.n ?? 607682,
+    nSbLimp: sb?.n ?? 539283,
+    nBbIso: iso?.n ?? 185383,
+    nIpCbet: cbet?.n ?? 582311,
+    nFoldToCbet: foldC?.n ?? 454222,
+    nBbFold: bbBtn?.n ?? 258217,
     source: "mda",
   };
 }

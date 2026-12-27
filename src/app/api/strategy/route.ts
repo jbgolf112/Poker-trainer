@@ -26,14 +26,14 @@ export async function POST(request: Request) {
   const cfg = body.config ?? defaultConfig(format, body.spot.stackBb ?? 28, (body.spot.icmStage ?? "chip_ev") as IcmStage);
   const view = body.view ?? "exploit";
   const spotStage = body.spot.icmStage ?? cfg.icmStage ?? "chip_ev";
-  const finalTable = spotStage === "final_table" || spotStage === "uneven_ft";
-  const baseline = view !== "gto" && finalTable ? "icm" : "gto";
+  const icmSpot = spotStage === "final_table" || spotStage === "uneven_ft" || spotStage === "bubble";
+  const baseline = view !== "gto" && icmSpot ? "icm" : "gto";
   const matrix = strategyForView(buildMatrix(body.spot, cfg), view, baseline);
   let grade = null;
   if (body.spot.heroHand && body.heroAction) {
     grade = gradeDecision({ ...body.spot, heroHand: body.spot.heroHand }, body.heroAction, cfg);
   }
-  const icmStage = view === "gto" ? "chip_ev" : view === "icm" || finalTable ? spotStage : "chip_ev";
+  const icmStage = view === "gto" ? "chip_ev" : view === "icm" || icmSpot ? spotStage : "chip_ev";
   const matched = matchBenchmark({
     spotType: body.spot.spotType,
     heroPos: body.spot.heroPos,

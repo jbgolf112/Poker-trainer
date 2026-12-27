@@ -505,7 +505,7 @@ function citeOnline(cfg: NodeLockConfig, spot: SpotSpec): string {
       return `Online SRP ${postStack} IP c-bet ${cbet.pct.cbet.toFixed(1)}% (n=${cbet.n.toLocaleString()}); OOP defenders fold ${fold.pct.fold.toFixed(1)}% (n=${fold.n.toLocaleString()}).`;
     }
   }
-  return "Online exploit uses the December 2026 835,501-hand MDA baseline.";
+  return "Online exploit uses the full-year 2026 6,800,807-hand MDA baseline.";
 }
 
 export function coachWhy(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig, cell: StrategyCell): string {

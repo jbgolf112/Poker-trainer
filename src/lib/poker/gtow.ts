@@ -1,5 +1,5 @@
 import { comboCount, HANDS_169, HANDS_BY_STRENGTH } from "./hands";
-import { bbVsSbLimp, facing3bet, facingRfi, rfi, sbVsBb } from "./mda";
+import { bbVsSbLimp, facing3bet, facingRfi, mdaMeta, rfi, sbVsBb, stackBucket } from "./mda";
 
 export type GtowAction = "fold" | "limp" | "raise" | "call" | "3bet" | "4bet" | "shove";
 
@@ -9,7 +9,7 @@ export type GtowBenchmark = {
   id: string;
   label: string;
   stackBb: number;
-  icm: "chip_ev" | "final_table";
+  icm: "chip_ev" | "final_table" | "bubble";
   spotType: "sb_bb" | "rfi" | "facing_rfi" | "facing_3bet";
   heroPos: string;
   villainPos: string;
@@ -18,117 +18,79 @@ export type GtowBenchmark = {
   sizes?: string;
 };
 
+function spot(
+  id: string,
+  label: string,
+  stackBb: number,
+  icm: GtowBenchmark["icm"],
+  spotType: GtowBenchmark["spotType"],
+  heroPos: string,
+  villainPos: string,
+  freqs: GtowFreq,
+  sizes = "",
+  weighting: GtowBenchmark["weighting"] = "combo",
+): GtowBenchmark {
+  return { id, label, stackBb, icm, spotType, heroPos, villainPos, weighting, freqs, sizes };
+}
+
 export const GTOW_BENCHMARKS: GtowBenchmark[] = [
-  {
-    id: "20-sb-chipev",
-    label: "20bb ChipEV — SB Unopened",
-    stackBb: 20,
-    icm: "chip_ev",
-    spotType: "sb_bb",
-    heroPos: "SB",
-    villainPos: "BB",
-    weighting: "combo",
-    freqs: { fold: 15.1, limp: 54.2, raise: 19.9, shove: 10.7 },
-    sizes: "Raise 3x",
-  },
-  {
-    id: "20-btn-chipev",
-    label: "20bb ChipEV — BTN Unopened",
-    stackBb: 20,
-    icm: "chip_ev",
-    spotType: "rfi",
-    heroPos: "BTN",
-    villainPos: "BB",
-    weighting: "combo",
-    freqs: { fold: 58.5, raise: 37.2, shove: 4.3 },
-    sizes: "Raise 2x",
-  },
-  {
-    id: "20-bb-btn-chipev",
-    label: "20bb ChipEV — BB vs BTN 2x",
-    stackBb: 20,
-    icm: "chip_ev",
-    spotType: "facing_rfi",
-    heroPos: "BB",
-    villainPos: "BTN",
-    weighting: "combo",
-    freqs: { fold: 12.3, call: 67.8, "3bet": 5.1, shove: 14.8 },
-    sizes: "3-bet 6x",
-  },
-  {
-    id: "30-co-3bet-chipev",
-    label: "30bb ChipEV — CO vs BTN 3-Bet",
-    stackBb: 30,
-    icm: "chip_ev",
-    spotType: "facing_3bet",
-    heroPos: "CO",
-    villainPos: "BTN",
-    weighting: "reach",
-    freqs: { fold: 33.2, call: 44.7, "4bet": 0.1, shove: 22.0 },
-    sizes: "4-bet 11x",
-  },
-  {
-    id: "40-co-3bet-chipev",
-    label: "40bb ChipEV — CO vs BTN 3-Bet",
-    stackBb: 40,
-    icm: "chip_ev",
-    spotType: "facing_3bet",
-    heroPos: "CO",
-    villainPos: "BTN",
-    weighting: "reach",
-    freqs: { fold: 41.9, call: 38.4, "4bet": 4.8, shove: 14.9 },
-    sizes: "4-bet 13.65x",
-  },
-  {
-    id: "60-btn-chipev",
-    label: "60bb ChipEV — BTN Unopened",
-    stackBb: 60,
-    icm: "chip_ev",
-    spotType: "rfi",
-    heroPos: "BTN",
-    villainPos: "BB",
-    weighting: "combo",
-    freqs: { raise: 54.3 },
-    sizes: "Raise 2.2x; audit published the raise frequency only",
-  },
-  {
-    id: "60-bb-btn-chipev",
-    label: "60bb ChipEV — BB vs BTN",
-    stackBb: 60,
-    icm: "chip_ev",
-    spotType: "facing_rfi",
-    heroPos: "BB",
-    villainPos: "BTN",
-    weighting: "combo",
-    freqs: { fold: 14.1, call: 70.8, "3bet": 15.2 },
-  },
-  {
-    id: "20-sb-ft",
-    label: "20bb ICM FT — SB Unopened",
-    stackBb: 20,
-    icm: "final_table",
-    spotType: "sb_bb",
-    heroPos: "SB",
-    villainPos: "BB",
-    weighting: "combo",
-    freqs: { fold: 17.7, limp: 27.8, raise: 17.1, shove: 37.3 },
-    sizes: "Raise 3x",
-  },
-  {
-    id: "20-btn-ft",
-    label: "20bb ICM FT — BTN Unopened",
-    stackBb: 20,
-    icm: "final_table",
-    spotType: "rfi",
-    heroPos: "BTN",
-    villainPos: "BB",
-    weighting: "combo",
-    freqs: { fold: 63.5, raise: 25.8, shove: 10.7 },
-    sizes: "Raise 2x",
-  },
+  spot("10-utg-chipev", "10bb ChipEV — UTG Unopened", 10, "chip_ev", "rfi", "UTG", "BB", { fold: 83.1, raise: 4.4, shove: 12.5 }, "Raise 2x"),
+  spot("10-btn-chipev", "10bb ChipEV — BTN Unopened", 10, "chip_ev", "rfi", "BTN", "BB", { fold: 61.0, raise: 5.6, shove: 33.5 }, "Raise 2x"),
+  spot("10-sb-chipev", "10bb ChipEV — SB Unopened", 10, "chip_ev", "sb_bb", "SB", "BB", { fold: 22.5, limp: 26.9, raise: 1.6, shove: 48.9 }, "Raise 2x"),
+  spot("10-bb-btn-chipev", "10bb ChipEV — BB vs BTN All-in", 10, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 69.2, call: 30.8 }, "vs BTN all-in 10bb"),
+  spot("15-utg-chipev", "15bb ChipEV — UTG Unopened", 15, "chip_ev", "rfi", "UTG", "BB", { fold: 84.4, raise: 15.5, shove: 0.1 }, "Raise 2x"),
+  spot("15-btn-chipev", "15bb ChipEV — BTN Unopened", 15, "chip_ev", "rfi", "BTN", "BB", { fold: 61.7, raise: 18.1, shove: 20.2 }, "Raise 2x"),
+  spot("15-sb-chipev", "15bb ChipEV — SB Unopened", 15, "chip_ev", "sb_bb", "SB", "BB", { fold: 16.6, limp: 48.0, raise: 11.5, shove: 23.9 }, "Raise 2.5x"),
+  spot("15-bb-btn-chipev", "15bb ChipEV — BB vs BTN 2x", 15, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 22.5, call: 59.7, "3bet": 2.2, shove: 15.6 }, "3-bet 5x"),
+  spot("20-sb-chipev", "20bb ChipEV — SB Unopened", 20, "chip_ev", "sb_bb", "SB", "BB", { fold: 15.1, limp: 54.2, raise: 19.9, shove: 10.7 }, "Raise 3x"),
+  spot("20-btn-chipev", "20bb ChipEV — BTN Unopened", 20, "chip_ev", "rfi", "BTN", "BB", { fold: 58.5, raise: 37.2, shove: 4.3 }, "Raise 2x"),
+  spot("20-bb-btn-chipev", "20bb ChipEV — BB vs BTN 2x", 20, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 12.3, call: 67.8, "3bet": 5.1, shove: 14.8 }, "3-bet 6x"),
+  spot("25-btn-chipev", "25bb ChipEV — BTN Unopened", 25, "chip_ev", "rfi", "BTN", "BB", { fold: 54.9, raise: 45.1, shove: 0.0 }, "Raise 2x"),
+  spot("25-sb-chipev", "25bb ChipEV — SB Unopened", 25, "chip_ev", "sb_bb", "SB", "BB", { fold: 15.2, limp: 55.0, raise: 24.4, shove: 5.4 }, "Raise 3x"),
+  spot("25-bb-btn-chipev", "25bb ChipEV — BB vs BTN 2x", 25, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 11.3, call: 69.0, "3bet": 7.2, shove: 12.5 }, "3-bet 6.5x"),
+  spot("25-co-chipev", "25bb ChipEV — CO Unopened", 25, "chip_ev", "rfi", "CO", "BB", { fold: 66.0, raise: 34.0 }, "Raise 2x"),
+  spot("25-btn-co-chipev", "25bb ChipEV — BTN vs CO 2x", 25, "chip_ev", "facing_rfi", "BTN", "CO", { fold: 78.0, call: 10.5, "3bet": 4.8, shove: 6.6 }, "3-bet 5x"),
+  spot("25-co-3bet-chipev", "25bb ChipEV — CO vs BTN 3-Bet", 25, "chip_ev", "facing_3bet", "CO", "BTN", { fold: 30.1, call: 44.8, "4bet": 0.3, shove: 24.8 }, "4-bet 10x"),
+  spot("30-co-3bet-chipev", "30bb ChipEV — CO vs BTN 3-Bet", 30, "chip_ev", "facing_3bet", "CO", "BTN", { fold: 33.2, call: 44.7, "4bet": 0.1, shove: 22.0 }, "4-bet 11x", "reach"),
+  spot("40-co-3bet-chipev", "40bb ChipEV — CO vs BTN 3-Bet", 40, "chip_ev", "facing_3bet", "CO", "BTN", { fold: 41.9, call: 38.4, "4bet": 4.8, shove: 14.9 }, "4-bet 13.65x", "reach"),
+  spot("50-utg-chipev", "50bb ChipEV — UTG Unopened", 50, "chip_ev", "rfi", "UTG", "BB", { fold: 82.7, raise: 17.3, shove: 0.0 }, "Raise 2x"),
+  spot("50-btn-chipev", "50bb ChipEV — BTN Unopened", 50, "chip_ev", "rfi", "BTN", "BB", { fold: 46.2, raise: 53.8, shove: 0.0 }, "Raise 2.1x"),
+  spot("50-sb-chipev", "50bb ChipEV — SB Unopened", 50, "chip_ev", "sb_bb", "SB", "BB", { fold: 13.1, limp: 68.3, raise: 18.6, shove: 0.0 }, "Raise 3.5x"),
+  spot("50-bb-btn-chipev", "50bb ChipEV — BB vs BTN 2.1x", 50, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 11.3, call: 73.0, "3bet": 15.6, shove: 0.0 }, "3-bet 9.97x"),
+  spot("50-co-3bet-chipev", "50bb ChipEV — CO vs BTN 3-Bet", 50, "chip_ev", "facing_3bet", "CO", "BTN", { fold: 42.3, call: 37.0, "4bet": 11.1, shove: 9.6 }, "4-bet 14.32x"),
+  spot("60-btn-chipev", "60bb ChipEV — BTN Unopened", 60, "chip_ev", "rfi", "BTN", "BB", { raise: 54.3 }, "Raise 2.2x; audit published the raise frequency only"),
+  spot("60-bb-btn-chipev", "60bb ChipEV — BB vs BTN", 60, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 14.1, call: 70.8, "3bet": 15.2 }),
+  spot("80-utg-chipev", "80bb ChipEV — UTG Unopened", 80, "chip_ev", "rfi", "UTG", "BB", { fold: 83.0, raise: 17.0, shove: 0.0 }, "Raise 2x"),
+  spot("80-btn-chipev", "80bb ChipEV — BTN Unopened", 80, "chip_ev", "rfi", "BTN", "BB", { fold: 45.4, raise: 54.6, shove: 0.0 }, "Raise 2.3x"),
+  spot("80-sb-chipev", "80bb ChipEV — SB Unopened", 80, "chip_ev", "sb_bb", "SB", "BB", { fold: 10.0, limp: 79.4, raise: 10.6, shove: 0.0 }, "Raise 3.5x"),
+  spot("80-bb-btn-chipev", "80bb ChipEV — BB vs BTN 2.3x", 80, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 18.0, call: 66.9, "3bet": 15.0, shove: 0.0 }, "3-bet 11.5x"),
+  spot("80-co-3bet-chipev", "80bb ChipEV — CO vs BTN 3-Bet", 80, "chip_ev", "facing_3bet", "CO", "BTN", { fold: 49.8, call: 32.1, "4bet": 16.0, shove: 2.1 }, "4-bet 18.97x"),
+  spot("100-utg-chipev", "100bb ChipEV — UTG Unopened", 100, "chip_ev", "rfi", "UTG", "BB", { fold: 83.1, raise: 16.9, shove: 0.0 }, "Raise 2.1x"),
+  spot("100-btn-chipev", "100bb ChipEV — BTN Unopened", 100, "chip_ev", "rfi", "BTN", "BB", { fold: 45.6, raise: 54.4, shove: 0.0 }, "Raise 2.5x"),
+  spot("100-sb-chipev", "100bb ChipEV — SB Unopened", 100, "chip_ev", "sb_bb", "SB", "BB", { fold: 9.6, limp: 81.4, raise: 9.0, shove: 0.0 }, "Raise 3.5x"),
+  spot("100-bb-btn-chipev", "100bb ChipEV — BB vs BTN 2.5x", 100, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 22.8, call: 62.8, "3bet": 14.4, shove: 0.0 }, "3-bet 13.12x"),
+  spot("100-co-3bet-chipev", "100bb ChipEV — CO vs BTN 3-Bet", 100, "chip_ev", "facing_3bet", "CO", "BTN", { fold: 51.3, call: 32.2, "4bet": 16.1, shove: 0.4 }, "4-bet 22x"),
+  spot("15-btn-ft", "15bb ICM FT — BTN Unopened", 15, "final_table", "rfi", "BTN", "BB", { fold: 59.8, raise: 15.9, shove: 24.3 }, "Raise 2x"),
+  spot("15-sb-ft", "15bb ICM FT — SB Unopened", 15, "final_table", "sb_bb", "SB", "BB", { fold: 20.8, limp: 0.4, raise: 16.1, shove: 62.7 }, "Raise 3x"),
+  spot("20-sb-ft", "20bb ICM FT — SB Unopened", 20, "final_table", "sb_bb", "SB", "BB", { fold: 17.7, limp: 27.8, raise: 17.1, shove: 37.3 }, "Raise 3x"),
+  spot("20-btn-ft", "20bb ICM FT — BTN Unopened", 20, "final_table", "rfi", "BTN", "BB", { fold: 63.5, raise: 25.8, shove: 10.7 }, "Raise 2x"),
+  spot("30-btn-ft", "30bb ICM FT — BTN Unopened", 30, "final_table", "rfi", "BTN", "BB", { fold: 57.3, raise: 42.7, shove: 0.0 }, "Raise 2x"),
+  spot("30-sb-ft", "30bb ICM FT — SB Unopened", 30, "final_table", "sb_bb", "SB", "BB", { fold: 5.6, limp: 85.4, raise: 9.0, shove: 0.0 }, "Raise 4.5x"),
+  spot("40-btn-ft", "40bb ICM FT — BTN Unopened", 40, "final_table", "rfi", "BTN", "BB", { fold: 53.4, raise: 46.6, shove: 0.0 }, "Raise 2.1x"),
+  spot("40-sb-ft", "40bb ICM FT — SB Unopened", 40, "final_table", "sb_bb", "SB", "BB", { fold: 10.9, limp: 85.1, raise: 3.0, shove: 1.0 }, "Raise 4x"),
+  spot("25-btn-bubble", "25bb ICM Bubble — BTN Unopened", 25, "bubble", "rfi", "BTN", "BB", { fold: 57.9, raise: 42.1, shove: 0.0 }, "Raise 2x"),
+  spot("25-sb-bubble", "25bb ICM Bubble — SB Unopened", 25, "bubble", "sb_bb", "SB", "BB", { fold: 9.6, limp: 77.7, raise: 12.7, shove: 0.0 }, "Raise 3x"),
+  spot("40-btn-bubble", "40bb ICM Bubble — BTN Unopened", 40, "bubble", "rfi", "BTN", "BB", { fold: 48.7, raise: 51.3, shove: 0.0 }, "Raise 2.1x"),
+  spot("40-sb-bubble", "40bb ICM Bubble — SB Unopened", 40, "bubble", "sb_bb", "SB", "BB", { fold: 12.8, limp: 67.4, raise: 19.8, shove: 0.0 }, "Raise 2x"),
 ];
 
 const ACTION_ORDER: GtowAction[] = ["shove", "4bet", "3bet", "raise", "call", "limp", "fold"];
+
+function benchmarkIcm(stage: string): GtowBenchmark["icm"] {
+  if (stage === "final_table" || stage === "uneven_ft") return "final_table";
+  if (stage === "bubble") return "bubble";
+  return "chip_ev";
+}
 
 export function matchBenchmark(spot: {
   spotType: string;
@@ -137,7 +99,7 @@ export function matchBenchmark(spot: {
   stackBb: number;
   icmStage: string;
 }): GtowBenchmark | null {
-  const icm = spot.icmStage === "final_table" || spot.icmStage === "uneven_ft" ? "final_table" : "chip_ev";
+  const icm = benchmarkIcm(spot.icmStage);
   return (
     GTOW_BENCHMARKS.find((b) => {
       if (Math.abs(b.stackBb - spot.stackBb) > 0.6) return false;
@@ -230,31 +192,35 @@ export function aggregateRange(range: Record<string, GtowFreq>, eligible?: Set<s
 }
 
 export function mdaForBenchmark(benchmark: GtowBenchmark) {
+  const bucket = stackBucket(benchmark.stackBb);
   if (benchmark.spotType === "sb_bb") {
-    const cell = sbVsBb(benchmark.stackBb >= 18 && benchmark.stackBb < 25 ? "18-25bb" : "15-40bb");
-    const iso = bbVsSbLimp("15-40bb");
+    const cell = sbVsBb(bucket);
+    const iso = bbVsSbLimp(bucket);
     return {
-      label: "Online MDA SB vs BB",
+      label: `Online MDA SB vs BB ${bucket}`,
       n: cell?.n ?? 0,
       pct: cell?.pct ?? {},
       extra: iso ? `BB checks ${iso.pct.check.toFixed(1)}% vs SB limp (n=${iso.n.toLocaleString()})` : "",
     };
   }
   if (benchmark.spotType === "rfi") {
-    const bucket = benchmark.stackBb >= 50 ? "50bb+" : benchmark.stackBb >= 18 && benchmark.stackBb < 25 ? "18-25bb" : "15-40bb";
     const cell = rfi(bucket, benchmark.heroPos);
     return { label: `Online MDA ${benchmark.heroPos} RFI ${bucket}`, n: cell?.n ?? 0, pct: cell?.pct ?? {}, extra: "" };
   }
   if (benchmark.spotType === "facing_rfi") {
-    const bucket = benchmark.stackBb >= 50 ? "50bb+" : benchmark.stackBb >= 18 && benchmark.stackBb < 25 ? "18-25bb" : "15-40bb";
-    const cell = facingRfi(bucket, "BB", "BTN");
-    return { label: `Online MDA BB vs BTN ${bucket}`, n: cell?.n ?? 0, pct: cell?.pct ?? {}, extra: "" };
+    const cell = facingRfi(bucket, benchmark.heroPos, benchmark.villainPos);
+    const vsAllIn = benchmark.sizes?.includes("all-in") ? " MDA cell is BB vs BTN opens, not all-in only." : "";
+    return {
+      label: `Online MDA ${benchmark.heroPos} vs ${benchmark.villainPos} ${bucket}`,
+      n: cell?.n ?? 0,
+      pct: cell?.pct ?? {},
+      extra: vsAllIn.trim(),
+    };
   }
-  const bucket = benchmark.stackBb >= 35 ? "35-50bb" : "25-35bb";
-  const cell = facing3bet(bucket, "CO", "BTN") ?? facing3bet("15-40bb");
+  const cell = facing3bet(bucket, benchmark.heroPos, benchmark.villainPos) ?? facing3bet("15-40bb");
   const overall = facing3bet("15-40bb");
   return {
-    label: `Online MDA CO facing BTN 3-bet ${bucket}`,
+    label: `Online MDA ${benchmark.heroPos} facing ${benchmark.villainPos} 3-bet ${bucket}`,
     n: cell?.n ?? 0,
     pct: cell?.pct ?? {},
     extra: overall
@@ -266,6 +232,7 @@ export function mdaForBenchmark(benchmark: GtowBenchmark) {
 export function benchmarkPayload(benchmark: GtowBenchmark) {
   const range = buildVerifiedRange(benchmark);
   const eligible = benchmark.weighting === "reach" ? openingReach(benchmark.stackBb, benchmark.heroPos) : undefined;
+  const handsParsed = (mdaMeta().counts as { hands_parsed_total?: number }).hands_parsed_total ?? 0;
   return {
     id: benchmark.id,
     label: benchmark.label,
@@ -276,6 +243,6 @@ export function benchmarkPayload(benchmark: GtowBenchmark) {
     freqs: benchmark.freqs,
     matrixFreqs: aggregateRange(range, eligible).pct,
     mda: mdaForBenchmark(benchmark),
-    handsParsed: 835501,
+    handsParsed,
   };
 }
