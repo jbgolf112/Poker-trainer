@@ -59,25 +59,34 @@ export async function issueSessionToken(): Promise<string> {
   return `${payload}.${sig}`;
 }
 
-export async function sessionTokenValid(token: string | undefined): Promise<boolean> {
-  if (!passwordConfigured() || !token) return false;
+export async function sessionOwnerId(token: string | undefined): Promise<string | null> {
+  if (!passwordConfigured() || !token) return null;
   const parts = token.split(".");
-  if (parts.length !== 4 || parts[0] !== "v1") return false;
+  if (parts.length !== 4 || parts[0] !== "v1") return null;
   const exp = Number(parts[1]);
-  if (!Number.isFinite(exp) || exp * 1000 <= Date.now()) return false;
-  if (!/^[0-9a-f]+$/.test(parts[2]) || !/^[0-9a-f]+$/.test(parts[3])) return false;
+  if (!Number.isFinite(exp) || exp * 1000 <= Date.now()) return null;
+  if (!/^[0-9a-f]{32}$/.test(parts[2]) || !/^[0-9a-f]+$/.test(parts[3])) return null;
   const payload = `${parts[0]}.${parts[1]}.${parts[2]}`;
   const expected = createHmac("sha256", await signingKey()).update(payload).digest();
   let given: Buffer;
   try {
     given = Buffer.from(parts[3], "hex");
   } catch {
-    return false;
+    return null;
   }
-  if (given.length !== expected.length) return false;
-  return timingSafeEqual(given, expected);
+  if (given.length !== expected.length) return null;
+  if (!timingSafeEqual(given, expected)) return null;
+  return `session:${parts[2]}`;
+}
+
+export async function sessionTokenValid(token: string | undefined): Promise<boolean> {
+  return (await sessionOwnerId(token)) !== null;
 }
 
 export async function requestUnlocked(request: Request): Promise<boolean> {
   return sessionTokenValid(readCookie(request, SESSION_COOKIE));
+}
+
+export async function requestSessionOwner(request: Request): Promise<string | null> {
+  return sessionOwnerId(readCookie(request, SESSION_COOKIE));
 }

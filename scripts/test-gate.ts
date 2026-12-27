@@ -4,7 +4,8 @@ import { POST as signOut } from "../src/app/api/sign-out/route";
 import { GET as session } from "../src/app/api/session/route";
 import { middleware } from "../src/middleware";
 import { NextRequest } from "next/server";
-import { SESSION_COOKIE } from "../src/lib/gate";
+import { SESSION_COOKIE, sessionOwnerId } from "../src/lib/gate";
+import { requireViewer } from "../src/lib/auth";
 
 function assert(cond: unknown, msg: string) {
   if (!cond) throw new Error(msg);
@@ -74,6 +75,18 @@ async function main() {
   assert(setCookie.includes(`Max-Age=${60 * 60 * 24 * 30}`), "cookie lasts 30 days");
   const token = cookieFrom(unlocked);
   assert(token.startsWith("v1."), "valid password sets session cookie");
+  const owner = await sessionOwnerId(token);
+  assert(owner?.startsWith("session:"), "session cookie carries its own owner");
+
+  const second = await unlock(
+    request("/api/unlock", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ password }),
+    }),
+  );
+  const secondOwner = await sessionOwnerId(cookieFrom(second));
+  assert(secondOwner && secondOwner !== owner, "each unlock gets a separate owner");
 
   const open = await session(request("/api/session", { cookie: token }));
   assert(open.status === 200, "session cookie unlocks api");
@@ -82,6 +95,9 @@ async function main() {
   assert(names.includes("Jesse Burrell"), "unlocked session lists Jesse Burrell");
   assert(names.includes("Jesse Kertland"), "unlocked session lists Jesse Kertland");
   assert(names.includes("Stephanie"), "unlocked session lists Stephanie");
+
+  const lockedViewer = await requireViewer(request("/api/session"));
+  assert(lockedViewer instanceof Response && lockedViewer.status === 401, "missing session stays locked");
 
   const signedOut = await signOut();
   const cleared = signedOut.headers.get("set-cookie") ?? "";
