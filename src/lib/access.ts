@@ -11,6 +11,7 @@ const WRITE_LIMITS: Record<string, { limit: number; windowMs: number }> = {
   drills: { limit: 60, windowMs: 60_000 },
   presets: { limit: 10, windowMs: 60_000 },
   session: { limit: 40, windowMs: 60_000 },
+  login: { limit: 8, windowMs: 15 * 60_000 },
 };
 
 function clientKey(request: Request): string {

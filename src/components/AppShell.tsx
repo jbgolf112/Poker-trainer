@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/client";
+import { UnlockScreen } from "@/components/UnlockScreen";
 
 type Player = { id: string; name: string };
 
@@ -27,26 +28,60 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [active, setActive] = useState("jesse-burrell");
   const [viewer, setViewer] = useState("");
   const [hands, setHands] = useState(6800807);
+  const [auth, setAuth] = useState<"loading" | "locked" | "open">("loading");
+
+  async function loadSession() {
+    const d = await api<{ players: Player[]; activePlayerId: string; viewer: { name: string } }>("/api/session");
+    setPlayers(d.players);
+    setActive(d.activePlayerId);
+    setViewer(d.viewer?.name || "");
+    const ready = await api<{ handsParsed?: number }>("/api/ready").catch(() => ({ handsParsed: undefined }));
+    if (ready.handsParsed) setHands(ready.handsParsed);
+  }
 
   useEffect(() => {
-    api<{ players: Player[]; activePlayerId: string; viewer: { name: string } }>("/api/session")
-      .then((d) => {
-        setPlayers(d.players);
-        setActive(d.activePlayerId);
-        setViewer(d.viewer?.name || "");
+    api<{ authenticated: boolean }>("/api/auth/me")
+      .then(async (d) => {
+        if (!d.authenticated) {
+          setAuth("locked");
+          return;
+        }
+        await loadSession();
+        setAuth("open");
       })
-      .catch(() => undefined);
-    api<{ handsParsed?: number }>("/api/ready")
-      .then((d) => {
-        if (d.handsParsed) setHands(d.handsParsed);
-      })
-      .catch(() => undefined);
+      .catch(() => setAuth("locked"));
   }, []);
 
   async function switchPlayer(id: string) {
     setActive(id);
     await api("/api/session", { method: "POST", body: JSON.stringify({ playerId: id }) });
     window.dispatchEvent(new Event("player-changed"));
+  }
+
+  async function unlock(profile?: string) {
+    if (profile) {
+      await api("/api/session", { method: "POST", body: JSON.stringify({ playerId: profile }) }).catch(() => undefined);
+    }
+    await loadSession();
+    setAuth("open");
+  }
+
+  async function signOut() {
+    await fetch("/api/auth/logout", { method: "POST" });
+    setAuth("locked");
+    setPlayers([]);
+  }
+
+  if (auth === "loading") {
+    return (
+      <div className="unlock-screen">
+        <p className="muted">Loading…</p>
+      </div>
+    );
+  }
+
+  if (auth === "locked") {
+    return <UnlockScreen onUnlock={unlock} />;
   }
 
   return (
@@ -67,6 +102,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </button>
             );
           })}
+          <button type="button" onClick={signOut}>
+            Sign out
+          </button>
         </div>
       </header>
       <nav className="side-nav">
