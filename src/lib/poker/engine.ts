@@ -39,6 +39,7 @@ export type Mix = Partial<Record<Action, number>>;
 export type StrategyCell = {
   hand: string;
   mix: Mix;
+  gtoMix?: Mix;
   primary: Action;
   gto: Action;
   icm: Action;
@@ -475,6 +476,7 @@ export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfi
     return {
       hand,
       mix: exploit.mix,
+      gtoMix: gto.mix,
       primary: eP,
       gto: gP,
       icm: iP,
@@ -490,7 +492,8 @@ export function strategyForView(cells: StrategyCell[], view: ViewMode, baseline:
   return cells.map((c) => {
     const primary = view === "gto" ? c.gto : view === "icm" ? c.icm : c.exploit;
     const base = baseline === "icm" ? c.icm : c.gto;
-    return { ...c, primary, shifted: view === "diff" && c.exploit !== base };
+    const mix = view === "gto" ? c.gtoMix ?? c.mix : c.mix;
+    return { ...c, mix, primary, shifted: view === "diff" && c.exploit !== base };
   });
 }
 
@@ -554,27 +557,60 @@ export function coachWhy(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig
   return `${spot.heroHand} should ${rec} here (GTO baseline ${gto}). You chose ${heroAction}. ${liveNote}`;
 }
 
-export function gradeDecision(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig) {
+export function gradeDecision(
+  spot: SpotSpec,
+  heroAction: string,
+  cfg: NodeLockConfig,
+  opts?: { view?: ViewMode; rngRoll?: number | null },
+) {
   const matrix = buildMatrix(spot, cfg);
   const cell = matrix.find((c) => c.hand === spot.heroHand) ?? matrix[0];
-  const rec = cell.exploit;
+  const view = opts?.view ?? "exploit";
+  const gtoMix = (verifiedFor(spot, "gto", cfg) ?? cell.mix) as Mix;
+  const mix = view === "gto" ? gtoMix : cell.mix;
+  const recBase = view === "gto" ? cell.gto : cell.exploit;
+  const rolled =
+    opts?.rngRoll != null && Number.isFinite(opts.rngRoll) ? actionFromRollSafe(mix, Number(opts.rngRoll)) : null;
+  const rec = (rolled as Action | null) ?? recBase;
   const gto = cell.gto;
-  const evRec = cell.ev[rec] ?? 0.1;
+  const evRec = cell.ev[rec] ?? cell.ev[recBase] ?? 0.1;
   const evHero = cell.ev[heroAction as Action] ?? (heroAction === rec ? evRec : evRec - 0.18);
   const evLoss = Math.max(0, evRec - evHero);
-  const correct = heroAction === rec || (cell.mix[heroAction as Action] ?? 0) >= 0.35;
+  const mixed = Object.values(mix).filter((v) => (v ?? 0) > 0).length > 1;
+  const correct = rolled
+    ? heroAction === rec
+    : heroAction === recBase || (mix[heroAction as Action] ?? 0) >= 0.35;
+  const why = rolled
+    ? `${coachWhy(spot, heroAction, cfg, { ...cell, exploit: recBase })} RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} hand to ${rec}.`
+    : coachWhy(spot, heroAction, cfg, view === "gto" ? { ...cell, exploit: cell.gto } : cell);
   return {
     correct,
     recommended: rec,
     gto,
     icm: cell.icm,
-    exploit: rec,
+    exploit: cell.exploit,
     evLossBb: Number(evLoss.toFixed(3)),
-    why: coachWhy(spot, heroAction, cfg, cell),
-    mix: cell.mix,
-    shifted: rec !== gto,
+    why,
+    mix,
+    shifted: cell.exploit !== gto,
+    rngRoll: opts?.rngRoll ?? null,
+    rngAction: rolled,
     matrix,
   };
+}
+
+function actionFromRollSafe(mix: Mix | Record<string, number | undefined>, roll: number): string {
+  const entries = Object.entries(mix).filter(([, v]) => (v ?? 0) > 0) as [string, number][];
+  if (!entries.length) return "fold";
+  const normalized = entries.map(([action, value]) => [action, value > 1 ? value / 100 : value] as [string, number]);
+  const sum = normalized.reduce((a, [, v]) => a + v, 0) || 1;
+  const clamped = Math.max(0, Math.min(100, roll));
+  let cursor = 0;
+  for (const [action, value] of normalized) {
+    cursor += (value / sum) * 100;
+    if (clamped < cursor) return action;
+  }
+  return normalized[normalized.length - 1][0];
 }
 
 export function gradePaintedRange(

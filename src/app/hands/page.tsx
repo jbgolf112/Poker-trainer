@@ -16,7 +16,7 @@ export default function HandsHubPage() {
           </span>
           <span>
             <strong>Live Logger</strong>
-            <span className="tiny">Score a live hand between orbits.</span>
+            <span className="tiny">5 taps: stack, seat, cards, action, save.</span>
           </span>
         </Link>
         <Link href="/upload" className="hub-card">

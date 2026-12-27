@@ -346,6 +346,97 @@ th { color: var(--muted); font-weight: 500; }
   border-color: var(--accent);
   font-weight: 700;
 }
+.table-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin: 0 auto 8px;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.table-online_pool { background: #12301f; color: #bbf7d0; border: 1px solid #166534; }
+.table-live_rec { background: #2a220f; color: #f3d48a; border: 1px solid #6a5420; }
+.table-gto { background: #172554; color: #bfdbfe; border: 1px solid #1d4ed8; }
+.leaks-pill {
+  color: #052e16 !important;
+  background: #86efac !important;
+  border-color: #86efac !important;
+  font-weight: 800;
+}
+.rng-pill {
+  display: inline-flex;
+  margin-top: 8px;
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: #1e1b4b;
+  color: #c7d2fe;
+  font-size: 12px;
+  font-weight: 800;
+}
+.check-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 88px;
+  transform: translateX(-50%);
+  background: #14532d;
+  color: #dcfce7;
+  border: 1px solid #22c55e;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-weight: 800;
+  z-index: 40;
+}
+.leak-cta {
+  display: inline-flex;
+  justify-content: center;
+  width: fit-content;
+  min-height: 48px;
+  align-items: center;
+  padding: 12px 18px;
+  font-weight: 800;
+}
+.study-readout {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  background: #101413;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  z-index: 15;
+}
+.card-picker { display: grid; gap: 6px; }
+.card-picker-row {
+  display: grid;
+  grid-template-columns: repeat(13, minmax(0, 1fr));
+  gap: 4px;
+}
+.pick-card {
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+  cursor: pointer;
+}
+.pick-card span { font-size: 10px; }
+.pick-card.c { background: var(--club); }
+.pick-card.d { background: var(--diamond); }
+.pick-card.h { background: var(--heart); }
+.pick-card.s { background: var(--spade); }
+.pick-card.active { outline: 2px solid #fff; }
+.step-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+.live-logger .btn.primary { min-height: 48px; }
 
 .action-dock {
   display: grid;
@@ -476,8 +567,25 @@ textarea, input[type="text"], input[type="number"], select {
   .main { padding-bottom: 84px; }
   .drill-canvas { display: flex; flex-direction: column; }
   .drill-table { order: -1; }
-  .poker-table { min-height: 280px; }
+  .poker-table { min-height: 300px; }
   .action-strip { flex-wrap: wrap; overflow-x: visible; }
+  .seat.folded, .seat.idle { display: none; }
+  .seat.hero, .seat.villain { min-width: 74px; padding: 8px 10px; font-size: 13px; }
+  .hole-card { width: 54px; height: 72px; font-size: 26px; }
+  .study-layout { padding-bottom: 88px; }
+  .drill-page .action-dock {
+    position: sticky;
+    bottom: 68px;
+    z-index: 18;
+    grid-template-columns: 1fr 1fr;
+    background: var(--bg);
+    padding-top: 8px;
+  }
+  .drill-page .action-dock button { min-height: 58px; width: 100%; }
+  .drill-controls { order: 2; }
+  .study-readout { bottom: 64px; }
+  .card-picker-row { gap: 3px; }
+  .pick-card { min-height: 40px; font-size: 12px; }
 }
 
 @media (min-width: 1100px) {

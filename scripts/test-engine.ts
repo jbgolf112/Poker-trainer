@@ -13,6 +13,8 @@ import {
 import { TOP_POOL_EXPLOITS } from "../src/lib/poker/exploits";
 import { nearestVerifiedStack, VERIFIED_STACKS } from "../src/lib/poker/stacks";
 import { parseHand } from "../src/lib/poker/hands";
+import { actionFromRoll, isMixedHand } from "../src/lib/poker/rng";
+import { leakLabel, leakWeight } from "../src/lib/poker/leaks";
 
 function assert(cond: unknown, msg: string) {
   if (!cond) throw new Error(msg);
@@ -141,5 +143,24 @@ const ftMatch = matchBenchmark({
   icmStage: "final_table",
 });
 assert(ftMatch?.freqs.shove === 37.3 && ftMatch.freqs.limp === 27.8, "FT SB verified shove and limp");
+
+assert(actionFromRoll({ fold: 0.7, raise: 0.3 }, 10) === "fold", "rng low roll folds");
+assert(actionFromRoll({ fold: 0.7, raise: 0.3 }, 90) === "raise", "rng high roll raises");
+assert(isMixedHand({ fold: 0.7, raise: 0.3 }), "mixed hand");
+assert(!isMixedHand({ fold: 1 }), "pure hand");
+assert(leakLabel("facing_rfi", "BB", "BTN") === "BB defense", "bb defense label");
+assert(leakLabel("facing_3bet", "CO", "BTN") === "CO vs BTN 3-bet", "co btn 3bet label");
+assert(
+  leakWeight({ spotType: "facing_3bet", heroPos: "CO", villainPos: "BTN" }, [{ spotType: "facing_3bet", heroPos: "CO", villainPos: "BTN", ev: 1.4, n: 3 }]) >
+    leakWeight({ spotType: "rfi", heroPos: "UTG", villainPos: "BB" }, [{ spotType: "facing_3bet", heroPos: "CO", villainPos: "BTN", ev: 1.4, n: 3 }]),
+  "leak weight prefers matching 3bet spots",
+);
+const gtoGrade = gradeDecision(
+  { spotType: "facing_rfi", heroPos: "BTN", villainPos: "CO", heroHand: "A5s", stackBb: 28, format: "online", icmStage: "chip_ev" },
+  "fold",
+  cfg,
+  { view: "gto" },
+);
+assert(gtoGrade.recommended === gtoGrade.gto, "gto table grades against gto");
 
 console.log("all tests passed");

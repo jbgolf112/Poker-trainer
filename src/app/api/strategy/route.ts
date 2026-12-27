@@ -33,7 +33,17 @@ export async function POST(request: Request) {
   const spotStage = body.spot.icmStage ?? cfg.icmStage ?? "chip_ev";
   const icmSpot = spotStage === "final_table" || spotStage === "uneven_ft" || spotStage === "bubble";
   const baseline = view !== "gto" && icmSpot ? "icm" : "gto";
-  const matrix = strategyForView(buildMatrix(body.spot, cfg), view, baseline);
+  const rawCfg = { ...cfg, pruneBelow3: false };
+  const prunedCfg = { ...cfg, pruneBelow3: true };
+  const rawBuilt = buildMatrix(body.spot, rawCfg);
+  const prunedBuilt = buildMatrix(body.spot, prunedCfg);
+  const rawMatrix = strategyForView(rawBuilt, view, baseline);
+  const prunedMatrix = strategyForView(prunedBuilt, view, baseline);
+  const matrix = (cfg.pruneBelow3 === false ? rawMatrix : prunedMatrix).map((cell, i) => ({
+    ...cell,
+    rawMix: rawMatrix[i]?.mix,
+    prunedMix: prunedMatrix[i]?.mix,
+  }));
   let grade = null;
   if (body.spot.heroHand && body.heroAction) {
     grade = gradeDecision({ ...body.spot, heroHand: body.spot.heroHand }, body.heroAction, cfg);

@@ -4,6 +4,8 @@ import { enforceWriteLimit, resolveOwnedPlayerId } from "@/lib/access";
 import { defaultConfig, gradeDecision, randomSpot, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
 import { GTOW_BENCHMARKS } from "@/lib/poker/gtow";
 import { parseHand } from "@/lib/poker/hands";
+import { leakLabel, pickWeightedSpot, type LeakRow } from "@/lib/poker/leaks";
+import { tableMeta, type TableKind } from "@/lib/poker/table";
 
 export const runtime = "nodejs";
 
@@ -13,14 +15,37 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const playerId = await resolveOwnedPlayerId(identity, url.searchParams.get("player"));
   if (playerId instanceof Response) return playerId;
-  const format = (url.searchParams.get("format") as "online" | "live") || "online";
+  const table = tableMeta((url.searchParams.get("table") as TableKind) || "online_pool");
+  const format = ((url.searchParams.get("format") as "online" | "live") || table.format) as "online" | "live";
   const icm = (url.searchParams.get("icm") as IcmStage) || "chip_ev";
   const stackParam = url.searchParams.get("stack");
   const stackBb = stackParam ? Number(stackParam) : null;
-  const leaks = await sql<{ spot_type: string; ev: number }>(
-    `select spot_type, sum(ev_loss_bb) as ev from hands where player_id = $1 group by spot_type order by ev desc`,
+  const leaksMode = url.searchParams.get("leaks") === "1";
+  const handLeaks = await sql<{ spot_type: string; hero_seat: string; villain_seat: string; ev: number; n: number }>(
+    `select spot_type, hero_seat, villain_seat, sum(ev_loss_bb) as ev, count(*) as n
+     from hands where player_id = $1 group by spot_type, hero_seat, villain_seat order by ev desc`,
     [playerId],
   );
+  const drillLeaks = await sql<{ spot_key: string; ev: number; n: number }>(
+    `select spot_key, sum(ev_loss_bb) as ev, count(*) as n
+     from drill_attempts where player_id = $1 group by spot_key order by ev desc`,
+    [playerId],
+  );
+  const leaks: LeakRow[] = [
+    ...handLeaks.map((row) => ({
+      spotType: row.spot_type,
+      heroPos: row.hero_seat,
+      villainPos: row.villain_seat,
+      ev: Number(row.ev) || 0,
+      n: Number(row.n) || 0,
+    })),
+    ...drillLeaks.map((row) => {
+      const [spotType, heroPos] = row.spot_key.split("|");
+      return { spotType, heroPos, ev: Number(row.ev) || 0, n: Number(row.n) || 0 };
+    }),
+  ]
+    .filter((row) => row.ev > 0 || row.n > 0)
+    .sort((a, b) => b.ev - a.ev);
   const due = await sql<{ spot_key: string; box: number }>(
     `select spot_key, box from leitner_cards where player_id = $1 order by box asc, due_at asc limit 8`,
     [playerId],
@@ -51,12 +76,38 @@ export async function GET(request: Request) {
       });
     }
     while (spots.length < 6) spots.push(randomSpot(format, icm));
-    if (leaks[0]?.spot_type) {
-      const leakSpot = { ...randomSpot(format, icm), spotType: leaks[0].spot_type as SpotSpec["spotType"] };
+    if (leaks[0]?.spotType) {
+      const leakSpot = { ...randomSpot(format, icm), spotType: leaks[0].spotType as SpotSpec["spotType"] };
       spots.splice(Math.min(spots.length, GTOW_BENCHMARKS.length), 0, leakSpot);
     }
   }
-  return json({ playerId, queue: spots, due, leaks });
+  if (leaksMode && leaks.length) {
+    const extra: SpotSpec[] = [];
+    for (const leak of leaks.slice(0, 4)) {
+      const match = spots.find((s) => s.spotType === leak.spotType) ?? spots[0];
+      if (!match) continue;
+      extra.push({
+        ...match,
+        spotType: (leak.spotType as SpotSpec["spotType"]) || match.spotType,
+        heroPos: leak.heroPos || match.heroPos,
+        villainPos: leak.villainPos || match.villainPos,
+        format,
+      });
+    }
+    spots.unshift(...extra);
+  }
+  const featured = leaks.slice(0, 3).map((leak) => ({
+    ...leak,
+    label: leakLabel(leak.spotType, leak.heroPos, leak.villainPos),
+  }));
+  return json({
+    playerId,
+    queue: spots,
+    due,
+    leaks: featured,
+    leaksMode,
+    pick: leaksMode ? pickWeightedSpot(spots, leaks) ?? spots[0] : spots[0],
+  });
 }
 
 export async function POST(request: Request) {
@@ -68,14 +119,21 @@ export async function POST(request: Request) {
     heroAction: string;
     mentalState?: string;
     config?: ReturnType<typeof defaultConfig>;
+    view?: "gto" | "exploit" | "icm" | "diff";
+    rngRoll?: number | null;
+    table?: TableKind;
   };
   const limited = await enforceWriteLimit(request, "drills");
   if (limited) return limited;
   const playerId = await resolveOwnedPlayerId(identity, body.playerId);
   if (playerId instanceof Response) return playerId;
   const hand = parseHand(body.spot.heroHand) || body.spot.heroHand;
-  const cfg = body.config ?? defaultConfig(body.spot.format, body.spot.stackBb, body.spot.icmStage);
-  const grade = gradeDecision({ ...body.spot, heroHand: hand }, body.heroAction, cfg);
+  const table = tableMeta(body.table ?? (body.spot.format === "live" ? "live_rec" : body.view === "gto" ? "gto" : "online_pool"));
+  const cfg = body.config ?? defaultConfig(table.format, body.spot.stackBb, body.spot.icmStage);
+  const grade = gradeDecision({ ...body.spot, heroHand: hand, format: table.format }, body.heroAction, cfg, {
+    view: body.view ?? table.view,
+    rngRoll: body.rngRoll,
+  });
   const id = `att-${Date.now()}-${Math.random().toString(16).slice(2)}`;
   await sql(
     `insert into drill_attempts (id, player_id, spot_key, hero_action, correct, ev_loss_bb, format, mental_state)

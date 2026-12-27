@@ -7,6 +7,10 @@ export type MatrixCell = {
   primary: string;
   shifted?: boolean;
   mix?: Record<string, number>;
+  rawMix?: Record<string, number>;
+  prunedMix?: Record<string, number>;
+  gto?: string;
+  exploit?: string;
 };
 
 function actionClass(action: string) {

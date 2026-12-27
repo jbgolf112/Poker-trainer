@@ -76,7 +76,10 @@ export default function SpotsPage() {
         pruneBelow3: prune,
       }),
     })
-      .then((d) => setMatrix(d.matrix))
+      .then((d) => {
+        setMatrix(d.matrix);
+        setPicked((cur) => (cur ? d.matrix.find((c) => c.hand === cur.hand) ?? cur : null));
+      })
       .catch(() => undefined);
   }, [active, hero, icm, stackBb, prune, available]);
 
@@ -129,19 +132,11 @@ export default function SpotsPage() {
           <HandMatrix
             cells={matrix}
             heroHand={picked?.hand}
-            onPick={(hand) => setPicked(matrix.find((c) => c.hand === hand) ?? { hand, primary: "fold" })}
+            onPick={(hand) => {
+              const cell = matrix.find((c) => c.hand === hand) ?? { hand, primary: "fold" };
+              setPicked(cell);
+            }}
           />
-          {picked && (
-            <p className="tiny" style={{ marginTop: 10 }}>
-              {picked.hand}: {picked.primary}
-              {picked.mix
-                ? ` · ${Object.entries(picked.mix)
-                    .filter(([, v]) => v > 0)
-                    .map(([k, v]) => `${k} ${Math.round(v * 100)}%`)
-                    .join(" · ")}`
-                : ""}
-            </p>
-          )}
         </div>
         <div className="stack">
           <div className="action-tiles">
@@ -181,6 +176,36 @@ export default function SpotsPage() {
           </div>
         </div>
       </div>
+      <div className="study-readout">
+        {picked ? (
+          <>
+            <strong>{picked.hand}</strong>
+            <span>
+              Pruned{" "}
+              {fmtMix(picked.prunedMix ?? picked.mix) || picked.primary}
+            </span>
+            <span>
+              Raw {fmtMix(picked.rawMix ?? picked.mix) || picked.primary}
+            </span>
+            <span>
+              Exploit delta{" "}
+              {picked.gto && picked.exploit && picked.gto !== picked.exploit
+                ? `${picked.gto} → ${picked.exploit}`
+                : "none"}
+            </span>
+          </>
+        ) : (
+          <span>Tap a hand to inspect pruned, raw, and exploit delta.</span>
+        )}
+      </div>
     </div>
   );
+}
+
+function fmtMix(mix?: Record<string, number>) {
+  if (!mix) return "";
+  return Object.entries(mix)
+    .filter(([, v]) => Number(v) > 0)
+    .map(([k, v]) => `${k} ${Math.round((Number(v) > 1 ? Number(v) : Number(v) * 100))}%`)
+    .join(" · ");
 }

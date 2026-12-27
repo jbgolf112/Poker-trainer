@@ -42,6 +42,7 @@ export function PokerTable({
   stackBb,
   potBb,
   potOdds,
+  rngRoll,
 }: {
   heroPos: string;
   villainPos: string;
@@ -49,6 +50,7 @@ export function PokerTable({
   stackBb: number;
   potBb: number;
   potOdds: number;
+  rngRoll?: number | null;
 }) {
   const heroIndex = SEATS.findIndex((s) => s.pos === heroPos);
   return (
@@ -56,11 +58,13 @@ export function PokerTable({
       <div className="poker-table-oval" />
       {SEATS.map((seat, i) => {
         const folded = heroIndex >= 0 && i < heroIndex && seat.pos !== villainPos && seat.pos !== heroPos;
+        const idle = seat.pos !== heroPos && seat.pos !== villainPos;
         const cls = [
           "seat",
           seat.pos === heroPos ? "hero" : "",
           seat.pos === villainPos ? "villain" : "",
           folded ? "folded" : "",
+          idle ? "idle" : "",
         ]
           .filter(Boolean)
           .join(" ");
@@ -80,6 +84,7 @@ export function PokerTable({
         </div>
         <div className="tiny">{Math.round(potOdds)}% pot odds</div>
         <HoleCards hand={heroCards} />
+        {rngRoll != null && <div className="rng-pill">RNG {rngRoll}</div>}
       </div>
     </div>
   );

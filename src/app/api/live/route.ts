@@ -25,6 +25,8 @@ export async function POST(request: Request) {
     result?: string;
     mentalState?: string;
     heroAction?: string;
+    spotType?: SpotSpec["spotType"];
+    format?: "online" | "live";
   };
 
   if (body.parseOnly) {
@@ -43,24 +45,26 @@ export async function POST(request: Request) {
   const openSize = body.openSize ?? dict.openSize ?? "3x";
   const heroAction = body.heroAction ?? (openSize.toLowerCase() === "limp" ? "call" : "call");
   const spotType: SpotSpec["spotType"] =
-    heroSeat === "BB" && String(openSize).toLowerCase() === "limp"
+    body.spotType ??
+    (heroSeat === "BB" && String(openSize).toLowerCase() === "limp"
       ? "bb_iso"
       : heroSeat === "SB"
         ? "sb_bb"
-        : "facing_rfi";
+        : "facing_rfi");
+  const format = body.format ?? "live";
   const spot: SpotSpec = {
     spotType,
     heroPos: heroSeat,
     villainPos: villainSeat,
     heroHand: heroCards,
     stackBb,
-    format: "live",
+    format,
     icmStage,
   };
-  const cfg = defaultConfig("live", stackBb, icmStage);
-  const grade = gradeDecision(spot, heroAction, cfg);
+  const cfg = defaultConfig(format, stackBb, icmStage);
+  const grade = gradeDecision(spot, heroAction, cfg, { view: "exploit" });
   const gtoCfg = defaultConfig("online", stackBb, "chip_ev");
-  const gtoGrade = gradeDecision({ ...spot, format: "online" }, heroAction, { ...gtoCfg, format: "online" });
+  const gtoGrade = gradeDecision({ ...spot, format: "online" }, heroAction, { ...gtoCfg, format: "online" }, { view: "gto" });
   const playerId = await resolveOwnedPlayerId(identity, body.playerId);
   if (playerId instanceof Response) return playerId;
   const id = `live-${Date.now()}`;
@@ -69,10 +73,11 @@ export async function POST(request: Request) {
       id, player_id, source, is_example, format, icm_stage, stack_bb, hero_seat, hero_cards, villain_seat,
       villain_arch, open_size, street_log, result, mental_state, spot_type, hero_action, recommended_action,
       gto_action, ev_loss_bb, grade_json, raw_text
-    ) values ($1,$2,'live',false,'live',$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19)`,
+    ) values ($1,$2,'live',false,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20)`,
     [
       id,
       playerId,
+      format,
       icmStage,
       stackBb,
       heroSeat,
@@ -80,7 +85,7 @@ export async function POST(request: Request) {
       villainSeat,
       body.villainArch ?? dict.villainArch ?? "Live Rec",
       openSize,
-      body.streetLog ?? dict.streetLog ?? body.text ?? "",
+      body.streetLog ?? dict.streetLog ?? body.text ?? `${stackBb}bb ${heroSeat} ${spotType} ${heroCards} ${heroAction}`,
       body.result ?? "",
       body.mentalState ?? dict.mentalState ?? "A-Game",
       spotType,
