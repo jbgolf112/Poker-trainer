@@ -53,9 +53,6 @@ export default function HomePage() {
         <p className="muted">MTT ChipEV and ICM, 4bb to 100bb, with Jesse Kertland’s &lt;3% prune on by default.</p>
       </div>
       {err && <div className="banner">{err}</div>}
-      <Link href="/drills?leaks=1" className="btn primary leak-cta">
-        Drill My Leaks
-      </Link>
       <div className="hub-grid">
         {CARDS.map((card) => (
           <Link key={card.href} href={card.href} className="hub-card">

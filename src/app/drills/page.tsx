@@ -7,7 +7,6 @@ import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
 import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
 import { availableActions, HANDS_169 } from "@/lib/poker/hands";
-import { pickWeightedSpot, type LeakRow } from "@/lib/poker/leaks";
 import { rollHundred } from "@/lib/poker/rng";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
 import { TABLE_KINDS, tableMeta, type TableKind } from "@/lib/poker/table";
@@ -32,8 +31,6 @@ type Benchmark = {
 };
 
 type SessionStats = { hands: number; moves: number; score: number; evLostBb: number; grades: Record<string, number> };
-type LeakInfo = LeakRow & { label: string };
-type PauseMode = "every" | "mistakes";
 
 function actionClass(action: string) {
   return `act-${action}`;
@@ -63,7 +60,6 @@ export default function DrillsPage() {
   const [matrix, setMatrix] = useState<MatrixCell[]>([]);
   const [grade, setGrade] = useState<Grade | null>(null);
   const [queue, setQueue] = useState<SpotSpec[]>([]);
-  const [leaks, setLeaks] = useState<LeakInfo[]>([]);
   const [benchmark, setBenchmark] = useState<Benchmark | null>(null);
   const [stackBb, setStackBb] = useState(10);
   const [prune, setPrune] = useState(true);
@@ -73,9 +69,6 @@ export default function DrillsPage() {
   const [revealed, setRevealed] = useState(false);
   const [rngOn, setRngOn] = useState(false);
   const [rngRoll, setRngRoll] = useState<number | null>(null);
-  const [pauseMode, setPauseMode] = useState<PauseMode>("every");
-  const [leaksMode, setLeaksMode] = useState(false);
-  const [toast, setToast] = useState("");
 
   const meta = tableMeta(table);
   const view = meta.view;
@@ -89,12 +82,9 @@ export default function DrillsPage() {
   }
 
   async function loadQueue(nextStack = snappedStack) {
-    const d = await api<{ queue: SpotSpec[]; leaks: LeakInfo[]; pick?: SpotSpec }>(
-      `/api/drills?format=${meta.format}&icm=${icm}&stack=${nextStack}&table=${table}&leaks=${leaksMode ? "1" : "0"}`,
-    );
+    const d = await api<{ queue: SpotSpec[] }>(`/api/drills?format=${meta.format}&icm=${icm}&stack=${nextStack}&table=${table}`);
     setQueue(d.queue);
-    setLeaks(d.leaks ?? []);
-    const first = d.pick ?? d.queue[0];
+    const first = d.queue[0];
     if (first) await loadSpot(first);
   }
 
@@ -113,7 +103,6 @@ export default function DrillsPage() {
     setGrade(null);
     setRevealed(false);
     setShowRaw(false);
-    setToast("");
     setRngRoll(rngOn ? rollHundred() : null);
     const d = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
       method: "POST",
@@ -121,15 +110,13 @@ export default function DrillsPage() {
     });
     setMatrix(d.matrix);
     setBenchmark(d.benchmark);
+    if (typeof window !== "undefined") window.scrollTo(0, 0);
   }
 
   useEffect(() => {
     const stored = window.localStorage.getItem("jesse-prune");
     if (stored === "0") setPrune(false);
     if (window.localStorage.getItem("drill-rng") === "1") setRngOn(true);
-    if (window.localStorage.getItem("drill-pause") === "mistakes") setPauseMode("mistakes");
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("leaks") === "1") setLeaksMode(true);
     const storedTable = window.localStorage.getItem("drill-table") as TableKind | null;
     if (storedTable === "online_pool" || storedTable === "live_rec" || storedTable === "gto") setTable(storedTable);
   }, []);
@@ -144,7 +131,7 @@ export default function DrillsPage() {
     window.addEventListener("player-changed", fn);
     return () => window.removeEventListener("player-changed", fn);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [icm, snappedStack, table, leaksMode]);
+  }, [icm, snappedStack, table]);
 
   useEffect(() => {
     if (!spot) return;
@@ -169,19 +156,10 @@ export default function DrillsPage() {
     setGrade(d.grade);
     setHistory((h) => [`${spot.heroHand} ${heroAction} · ${d.grade.evLossBb.toFixed(2)}bb`, ...h].slice(0, 8));
     loadSession().catch(() => undefined);
-    loadQueueKeepHand().catch(() => undefined);
-  }
-
-  async function loadQueueKeepHand() {
-    const d = await api<{ queue: SpotSpec[]; leaks: LeakInfo[] }>(
-      `/api/drills?format=${meta.format}&icm=${icm}&stack=${snappedStack}&table=${table}&leaks=${leaksMode ? "1" : "0"}`,
-    );
-    setQueue(d.queue);
-    setLeaks(d.leaks ?? []);
   }
 
   function nextHand() {
-    const next = leaksMode ? pickWeightedSpot(queue, leaks) : queue[Math.floor(Math.random() * Math.max(queue.length, 1))];
+    const next = queue[Math.floor(Math.random() * Math.max(queue.length, 1))];
     if (next) loadSpot({ ...next, format: meta.format, icmStage: icm });
   }
 
@@ -199,17 +177,7 @@ export default function DrillsPage() {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [queue, spot, benchIcm, showSpoilers, leaksMode, leaks]);
-
-  useEffect(() => {
-    if (!grade || pauseMode !== "mistakes") return;
-    const label = gradeLabel(grade);
-    if (label !== "Best" && label !== "Correct") return;
-    setToast(label);
-    const id = window.setTimeout(() => nextHand(), 500);
-    return () => window.clearTimeout(id);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [grade, pauseMode]);
+  }, [queue, spot, benchIcm, showSpoilers]);
 
   function togglePrune(next: boolean) {
     setPrune(next);
@@ -226,8 +194,6 @@ export default function DrillsPage() {
   const potOdds = 30;
   const grades = session?.grades ?? {};
   const gradeTotal = Object.values(grades).reduce((a, b) => a + Number(b), 0) || 1;
-  const mistakePause = grade && pauseMode === "mistakes" && gradeLabel(grade) !== "Best" && gradeLabel(grade) !== "Correct";
-  const showFeedback = Boolean(grade) && (pauseMode === "every" || mistakePause);
 
   return (
     <div className="stack drill-page">
@@ -236,7 +202,6 @@ export default function DrillsPage() {
         {spot && <span>{spot.heroPos} {spot.spotType.replace("_", " ")}</span>}
         {spot && spot.villainPos !== spot.heroPos && <span>vs {spot.villainPos}</span>}
         <span className="take">Take Action</span>
-        {leaksMode && <span className="leaks-pill">Leaks on</span>}
         {showSpoilers && (
           <button className="btn" onClick={studySpot}>
             Study this spot
@@ -274,16 +239,6 @@ export default function DrillsPage() {
             <span className="grade-blunder" style={{ width: `${((grades.blunder ?? 0) / gradeTotal) * 100}%` }} />
           </div>
           <p className="tiny">EV loss {session?.evLostBb ?? 0}bb</p>
-          <button className={`btn ${leaksMode ? "primary" : ""}`} onClick={() => setLeaksMode((v) => !v)}>
-            Drill My Leaks
-          </button>
-          {leaksMode && (
-            <p className="tiny">
-              {leaks.length
-                ? `Targeting ${leaks.map((l) => l.label).join(" · ")}`
-                : "No leak history yet — dealing the current stack mix until misses land."}
-            </p>
-          )}
           <div className="tiny">Table</div>
           <div className="row">
             {TABLE_KINDS.map((kind) => (
@@ -321,27 +276,6 @@ export default function DrillsPage() {
             />
             RNG Dice
           </label>
-          <div className="tiny">Pause After</div>
-          <div className="row">
-            <button
-              className={`chip ${pauseMode === "every" ? "active" : ""}`}
-              onClick={() => {
-                setPauseMode("every");
-                window.localStorage.setItem("drill-pause", "every");
-              }}
-            >
-              Every Hand
-            </button>
-            <button
-              className={`chip ${pauseMode === "mistakes" ? "active" : ""}`}
-              onClick={() => {
-                setPauseMode("mistakes");
-                window.localStorage.setItem("drill-pause", "mistakes");
-              }}
-            >
-              Mistakes Only
-            </button>
-          </div>
         </aside>
 
         <section className="drill-table">
@@ -382,7 +316,7 @@ export default function DrillsPage() {
                   </div>
                 </div>
               )}
-              {showFeedback && grade && (
+              {grade && (
                 <div className="card stack" style={{ textAlign: "center" }}>
                   <div className="score-ring" style={{ ["--score" as string]: `${Math.max(8, 100 - grade.evLossBb * 40)}%` }}>
                     <strong>{Math.max(0, Math.round(100 - grade.evLossBb * 40))}%</strong>
@@ -416,7 +350,7 @@ export default function DrillsPage() {
                     {showRaw ? "Showing raw GTO" : "Peek raw GTO"}
                   </button>
                   <div className="why">{grade.why}</div>
-                  <div className="row" style={{ justifyContent: "center" }}>
+                  <div className="row grade-actions" style={{ justifyContent: "center" }}>
                     <button className="btn" onClick={() => loadSpot(spot, true)}>
                       Repeat Hand
                     </button>
@@ -459,7 +393,6 @@ export default function DrillsPage() {
           ))}
         </aside>
       </div>
-      {toast && <div className="check-toast">✓ {toast}</div>}
     </div>
   );
 }
