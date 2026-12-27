@@ -19,6 +19,7 @@ import {
   stackBucket,
   type PoolLocks,
 } from "./mda";
+import { buildVerifiedRange, matchBenchmark, type GtowFreq } from "./gtow";
 
 export type Format = "online" | "live";
 export type IcmStage = "chip_ev" | "early" | "mid" | "bubble" | "final_table" | "uneven_ft";
@@ -120,6 +121,21 @@ const OPEN_FREQ: Record<string, Record<string, number>> = {
 function bucketFor(bb: number) {
   if (bb >= 15 && bb < 40) return "15-40bb";
   return stackBucket(bb);
+}
+
+function mixFromVerified(freq: GtowFreq | undefined): Mix {
+  if (!freq) return { fold: 1 };
+  const mix: Mix = {};
+  for (const [action, value] of Object.entries(freq)) mix[action as Action] = value;
+  return mix;
+}
+
+function verifiedFor(spot: SpotSpec, mode: "gto" | "icm" | "exploit", cfg: NodeLockConfig) {
+  if (mode === "exploit") return null;
+  const icmStage = mode === "gto" ? "chip_ev" : cfg.icmStage;
+  const benchmark = matchBenchmark({ ...spot, icmStage });
+  if (!benchmark) return null;
+  return buildVerifiedRange(benchmark)[spot.heroHand] ?? { fold: 1 };
 }
 
 function primaryOf(mix: Mix): Action {
@@ -428,11 +444,13 @@ function gtoActionFor(
 export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfig) {
   const cells: StrategyCell[] = HANDS_169.map((hand) => {
     const spec = { ...spot, heroHand: hand };
-    const gto = gtoActionFor(spec, hand, "gto", { ...cfg, icmStage: "chip_ev" });
-    const icm = gtoActionFor(spec, hand, "icm", cfg);
+    const gtoVerified = verifiedFor(spec, "gto", cfg);
+    const icmVerified = verifiedFor(spec, "icm", cfg);
+    const gto = gtoVerified ? { mix: mixFromVerified(gtoVerified), ev: {} } : gtoActionFor(spec, hand, "gto", { ...cfg, icmStage: "chip_ev" });
+    const icm = icmVerified ? { mix: mixFromVerified(icmVerified), ev: {} } : gtoActionFor(spec, hand, "icm", cfg);
     const exploit = gtoActionFor(spec, hand, "exploit", cfg);
     const gP = primaryOf(simplify(gto.mix, false));
-    const iP = primaryOf(simplify(icm.mix, cfg.killList.simplifyMixed));
+    const iP = primaryOf(icmVerified ? icm.mix : simplify(icm.mix, cfg.killList.simplifyMixed));
     const eP = primaryOf(simplify(exploit.mix, cfg.killList.simplifyMixed));
     return {
       hand,
@@ -492,6 +510,12 @@ function citeOnline(cfg: NodeLockConfig, spot: SpotSpec): string {
 export function coachWhy(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig, cell: StrategyCell): string {
   const rec = cell.exploit;
   const gto = cell.gto;
+  const benchmark = matchBenchmark({ ...spot, icmStage: "chip_ev" }) ?? matchBenchmark(spot);
+  const verifiedNote = benchmark
+    ? `GTO Wizard Verified ${benchmark.label}: ${Object.entries(benchmark.freqs)
+        .map(([action, pct]) => `${action} ${pct}%`)
+        .join(", ")}.`
+    : "";
   const liveNote =
     cfg.format === "live"
       ? "Live MTT profile (heuristic, not MDA): 3x–4x opens, multi-way limps, and tight 3-betting. Empirical n is shown only on online MDA readouts."
@@ -499,7 +523,7 @@ export function coachWhy(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig
 
   if (heroAction === rec) {
     if (rec !== gto) {
-      return `${spot.heroHand} ${rec} is the exploit over the GTO baseline ${gto}. ${liveNote} Deviating prints EV because this pool does not punish the extra aggression (or the extra fold) the way a solver opponent would.`;
+      return `${spot.heroHand} ${rec} is the exploit over the GTO baseline ${gto}. ${verifiedNote} ${liveNote} Deviating prints EV because this pool does not punish the extra aggression (or the extra fold) the way a solver opponent would.`;
     }
     return `${spot.heroHand} ${rec} matches both the GTO baseline and the active exploit. ${liveNote}`;
   }
@@ -571,7 +595,7 @@ export { availableActions } from "./hands";
 export function randomSpot(format: Format, icmStage: IcmStage): SpotSpec {
   const spots: SpotType[] = ["rfi", "facing_rfi", "facing_3bet", "sb_bb", "bb_iso", "cbet", "vs_cbet"];
   const spotType = spots[Math.floor(Math.random() * spots.length)];
-  const stacks = [10, 14, 18, 22, 28, 35, 45, 60];
+  const stacks = [10, 14, 20, 22, 30, 40, 45, 60];
   const stackBb = stacks[Math.floor(Math.random() * stacks.length)];
   const hands = HANDS_169;
   const heroHand = hands[Math.floor(Math.random() * hands.length)];

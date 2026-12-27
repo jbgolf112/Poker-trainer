@@ -2,6 +2,7 @@ import { requireViewer, json } from "@/lib/auth";
 import { sql } from "@/lib/db";
 import { getActivePlayerId } from "@/lib/session";
 import { defaultConfig, gradeDecision, randomSpot, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
+import { GTOW_BENCHMARKS } from "@/lib/poker/gtow";
 import { parseHand } from "@/lib/poker/hands";
 
 export const runtime = "nodejs";
@@ -21,7 +22,17 @@ export async function GET(request: Request) {
     `select spot_key, box from leitner_cards where player_id = $1 order by box asc, due_at asc limit 8`,
     [playerId],
   );
-  const spots: SpotSpec[] = [];
+  const spots: SpotSpec[] = GTOW_BENCHMARKS.filter((b) => (icm === "final_table" || icm === "uneven_ft" ? b.icm === "final_table" : b.icm === "chip_ev")).map(
+    (b) => ({
+      spotType: b.spotType,
+      heroPos: b.heroPos,
+      villainPos: b.villainPos,
+      heroHand: "AJo",
+      stackBb: b.stackBb,
+      format,
+      icmStage: b.icm === "final_table" ? "final_table" : icm,
+    }),
+  );
   for (const card of due) {
     const [spotType, heroPos, stack, fmt] = card.spot_key.split("|");
     spots.push({
@@ -36,7 +47,8 @@ export async function GET(request: Request) {
   }
   while (spots.length < 6) spots.push(randomSpot(format, icm));
   if (leaks[0]?.spot_type) {
-    spots[0] = { ...randomSpot(format, icm), spotType: leaks[0].spot_type as SpotSpec["spotType"] };
+    const leakSpot = { ...randomSpot(format, icm), spotType: leaks[0].spot_type as SpotSpec["spotType"] };
+    spots.splice(Math.min(spots.length, GTOW_BENCHMARKS.length), 0, leakSpot);
   }
   return json({ playerId, queue: spots, due, leaks });
 }

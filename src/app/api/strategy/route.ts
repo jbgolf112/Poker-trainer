@@ -9,6 +9,7 @@ import {
   type SpotSpec,
   type ViewMode,
 } from "@/lib/poker/engine";
+import { benchmarkPayload, matchBenchmark } from "@/lib/poker/gtow";
 
 export const runtime = "nodejs";
 
@@ -28,5 +29,14 @@ export async function POST(request: Request) {
   if (body.spot.heroHand && body.heroAction) {
     grade = gradeDecision({ ...body.spot, heroHand: body.spot.heroHand }, body.heroAction, cfg);
   }
-  return json({ config: cfg, matrix, grade });
+  const view = body.view ?? "exploit";
+  const icmStage = view === "icm" ? cfg.icmStage : "chip_ev";
+  const matched = matchBenchmark({
+    spotType: body.spot.spotType,
+    heroPos: body.spot.heroPos,
+    villainPos: body.spot.villainPos,
+    stackBb: body.spot.stackBb,
+    icmStage,
+  });
+  return json({ config: cfg, matrix, grade, benchmark: matched ? benchmarkPayload(matched) : null });
 }

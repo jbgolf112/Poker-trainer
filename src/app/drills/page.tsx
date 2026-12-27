@@ -17,6 +17,17 @@ type Grade = {
   why: string;
 };
 
+type Benchmark = {
+  label: string;
+  source: string;
+  weighting: string;
+  sizes: string;
+  freqs: Record<string, number>;
+  matrixFreqs: Record<string, number>;
+  mda: { label: string; n: number; pct: Record<string, number>; extra: string };
+  handsParsed: number;
+};
+
 export default function DrillsPage() {
   const [format, setFormat] = useState<"online" | "live">("online");
   const [icm, setIcm] = useState<IcmStage>("chip_ev");
@@ -31,6 +42,7 @@ export default function DrillsPage() {
   const [painted, setPainted] = useState<Record<string, string>>({});
   const [paintAction, setPaintAction] = useState<Action>("raise");
   const [rangeScore, setRangeScore] = useState<string>("");
+  const [benchmark, setBenchmark] = useState<Benchmark | null>(null);
 
   async function loadQueue() {
     const d = await api<{ queue: SpotSpec[] }>(`/api/drills?format=${format}&icm=${icm}`);
@@ -42,11 +54,12 @@ export default function DrillsPage() {
   async function loadSpot(next: SpotSpec) {
     setSpot(next);
     setGrade(null);
-    const d = await api<{ matrix: MatrixCell[] }>("/api/strategy", {
+    const d = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
       method: "POST",
       body: JSON.stringify({ spot: next, view }),
     });
     setMatrix(d.matrix);
+    setBenchmark(d.benchmark);
   }
 
   useEffect(() => {
@@ -76,11 +89,12 @@ export default function DrillsPage() {
       body: JSON.stringify({ spot: target, heroAction }),
     });
     setGrade(d.grade);
-    const refreshed = await api<{ matrix: MatrixCell[] }>("/api/strategy", {
+    const refreshed = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
       method: "POST",
       body: JSON.stringify({ spot: target, view, heroAction }),
     });
     setMatrix(refreshed.matrix);
+    setBenchmark(refreshed.benchmark);
   }
 
   async function startMulti() {
@@ -124,10 +138,52 @@ export default function DrillsPage() {
       <div className="row">
         {(["gto", "icm", "exploit", "diff"] as ViewMode[]).map((v) => (
           <button key={v} className={`tab ${view === v ? "active" : ""}`} onClick={() => setView(v)}>
-            {v === "gto" ? "GTO Baseline" : v === "icm" ? "ICM Adjusted" : v === "exploit" ? "Pool Exploit" : "Diff View"}
+            {v === "gto" ? "GTO Wizard Verified" : v === "icm" ? "ICM Adjusted" : v === "exploit" ? "Pool Exploit" : "GTO vs Pool Diff"}
           </button>
         ))}
       </div>
+      <div className="row">
+        {queue.slice(0, 8).map((q) => (
+          <button
+            key={`${q.spotType}-${q.heroPos}-${q.stackBb}-${q.icmStage}`}
+            className={`chip ${spot?.heroPos === q.heroPos && spot?.stackBb === q.stackBb && spot?.spotType === q.spotType ? "active" : ""}`}
+            onClick={() => loadSpot({ ...q, format, icmStage: icm === "final_table" || icm === "uneven_ft" ? q.icmStage : icm })}
+          >
+            {q.stackBb}bb {q.heroPos} {q.spotType.replace("_", " ")}
+          </button>
+        ))}
+      </div>
+      {benchmark && (
+        <div className="card">
+          <h3>GTO Wizard Verified · {benchmark.label}</h3>
+          <p className="tiny">
+            {benchmark.source}
+            {benchmark.sizes ? ` · ${benchmark.sizes}` : ""} · {benchmark.weighting}-weighted baseline
+          </p>
+          <p>
+            {Object.entries(benchmark.freqs)
+              .map(([action, pct]) => `${action} ${pct}%`)
+              .join(" · ")}
+          </p>
+          <p className="tiny">
+            Matrix aggregate:{" "}
+            {Object.entries(benchmark.matrixFreqs)
+              .map(([action, pct]) => `${action} ${pct.toFixed(1)}%`)
+              .join(" · ")}
+          </p>
+          <h3>835,501-hand MDA</h3>
+          <p className="tiny">
+            {benchmark.mda.label} · n={benchmark.mda.n.toLocaleString()}
+          </p>
+          <p>
+            {Object.entries(benchmark.mda.pct)
+              .filter(([k]) => !k.includes("raise_min") && !k.includes("raise_large"))
+              .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+              .join(" · ")}
+          </p>
+          {benchmark.mda.extra && <p className="tiny">{benchmark.mda.extra}</p>}
+        </div>
+      )}
       <div className="row">
         <button className={`chip ${mode === "single" ? "active" : ""}`} onClick={() => setMode("single")}>
           Single table
@@ -225,7 +281,13 @@ export default function DrillsPage() {
           </div>
           <div className="card">
             <h3>169-hand matrix</h3>
-            <p className="tiny">Diff outlines combos that shift from GTO when exploiting the active pool.</p>
+            <p className="tiny">
+              {view === "diff"
+                ? "Diff outlines combos that shift from the GTO Wizard Verified baseline when exploiting the active pool."
+                : view === "gto"
+                  ? "GTO Wizard Verified baseline for matched 20/30/40/60bb spots."
+                  : "Pool exploit matrix for the active Live or Online profile."}
+            </p>
             <HandMatrix
               cells={matrix}
               heroHand={spot.heroHand}

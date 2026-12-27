@@ -1,7 +1,8 @@
 import { parseHandHistory, parseLiveDictation, splitHands, inferHeroDecision } from "../src/lib/poker/parser";
 import { malmuthHarville } from "../src/lib/poker/icm";
 import { facing3bet, mdaMeta, onlineLocks } from "../src/lib/poker/mda";
-import { defaultConfig, gradeDecision } from "../src/lib/poker/engine";
+import { defaultConfig, gradeDecision, buildMatrix } from "../src/lib/poker/engine";
+import { aggregateRange, buildVerifiedRange, GTOW_BENCHMARKS, matchBenchmark, openingReach } from "../src/lib/poker/gtow";
 import { parseHand } from "../src/lib/poker/hands";
 
 function assert(cond: unknown, msg: string) {
@@ -71,5 +72,31 @@ const grade = gradeDecision(
 );
 assert(grade.why.includes("n="), `why cites n: ${grade.why}`);
 assert(grade.why.includes("53.5") || grade.why.includes("folds"), `why cites fold freq: ${grade.why}`);
+
+for (const b of GTOW_BENCHMARKS) {
+  const range = buildVerifiedRange(b);
+  const eligible = b.weighting === "reach" ? openingReach(b.stackBb, b.heroPos) : undefined;
+  const agg = aggregateRange(range, eligible).pct;
+  for (const [action, pct] of Object.entries(b.freqs)) {
+    const got = agg[action] ?? 0;
+    assert(Math.abs(got - (pct ?? 0)) < 0.15, `${b.id} ${action} ${got} vs ${pct}`);
+  }
+  const matched = matchBenchmark({
+    spotType: b.spotType,
+    heroPos: b.heroPos,
+    villainPos: b.villainPos,
+    stackBb: b.stackBb,
+    icmStage: b.icm,
+  });
+  assert(matched?.id === b.id, `match ${b.id}`);
+}
+
+const sb = GTOW_BENCHMARKS[0];
+const matrix = buildMatrix(
+  { spotType: "sb_bb", heroPos: "SB", villainPos: "BB", stackBb: 20, format: "online", icmStage: "chip_ev" },
+  defaultConfig("online", 20, "chip_ev"),
+);
+assert(matrix.length === 169, "matrix size");
+assert(sb.freqs.limp === 54.2, "published limp");
 
 console.log("all tests passed");
