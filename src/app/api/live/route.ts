@@ -1,6 +1,6 @@
 import { requireViewer, json } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { getActivePlayerId } from "@/lib/session";
+import { resolveOwnedPlayerId } from "@/lib/access";
 import { defaultConfig, gradeDecision, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
 import { parseHand } from "@/lib/poker/hands";
 import { parseLiveDictation } from "@/lib/poker/parser";
@@ -58,7 +58,8 @@ export async function POST(request: Request) {
   const grade = gradeDecision(spot, heroAction, cfg);
   const gtoCfg = defaultConfig("online", stackBb, "chip_ev");
   const gtoGrade = gradeDecision({ ...spot, format: "online" }, heroAction, { ...gtoCfg, format: "online" });
-  const playerId = body.playerId || (await getActivePlayerId());
+  const playerId = await resolveOwnedPlayerId(identity, body.playerId);
+  if (playerId instanceof Response) return playerId;
   const id = `live-${Date.now()}`;
   await sql(
     `insert into hands (

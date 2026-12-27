@@ -189,29 +189,38 @@ const SPOT_KEYS = [
 ];
 
 let seeded = false;
+const scoped = new Set<string>();
 
 export async function ensureSeeded() {
   if (seeded) return;
-  for (const p of PLAYERS) {
-    await sql(
-      `insert into players (id, slug, name) values ($1,$2,$3)
-       on conflict (id) do nothing`,
-      [p.id, p.slug, p.name],
-    );
-  }
-  await sql(
-    `insert into app_state (key, value) values ('active_player', $1)
-     on conflict (key) do nothing`,
-    ["jesse-burrell"],
-  );
   for (const p of PRESETS) {
     await sql(
-      `insert into presets (id, name, owner_player_id, config_json, is_builtin)
-       values ($1,$2,null,$3,true) on conflict (id) do nothing`,
+      `insert into presets (id, name, owner_player_id, owner_sub, config_json, is_builtin)
+       values ($1,$2,null,null,$3,true) on conflict (id) do nothing`,
       [p.id, p.name, JSON.stringify(p.config)],
     );
   }
+  seeded = true;
+}
+
+export async function ensureViewerScope(ownerSub: string) {
+  await ensureSeeded();
+  if (scoped.has(ownerSub)) return;
+  for (const p of PLAYERS) {
+    const playerId = `${ownerSub}:${p.slug}`;
+    await sql(
+      `insert into players (id, slug, name, owner_sub) values ($1,$2,$3,$4)
+       on conflict (id) do nothing`,
+      [playerId, p.slug, p.name, ownerSub],
+    );
+  }
+  await sql(
+    `insert into app_state (key, value) values ($1, $2)
+     on conflict (key) do nothing`,
+    [`active_player:${ownerSub}`, `${ownerSub}:jesse-burrell`],
+  );
   for (const h of EXAMPLES) {
+    const playerId = `${ownerSub}:${h.player_id}`;
     await sql(
       `insert into hands (
         id, player_id, source, is_example, room, format, icm_stage, stack_bb, hero_seat, hero_cards,
@@ -220,8 +229,8 @@ export async function ensureSeeded() {
       ) values ($1,$2,'example',true,'EXAMPLE',$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20)
       on conflict (id) do nothing`,
       [
-        h.id,
-        h.player_id,
+        `${ownerSub}:${h.id}`,
+        playerId,
         h.format,
         h.icm_stage,
         h.stack_bb,
@@ -244,16 +253,17 @@ export async function ensureSeeded() {
     );
   }
   for (const player of PLAYERS) {
+    const playerId = `${ownerSub}:${player.slug}`;
     for (const spot of SPOT_KEYS) {
-      const id = `${player.id}:${spot}`;
+      const id = `${playerId}:${spot}`;
       await sql(
         `insert into leitner_cards (id, player_id, spot_key, box, due_at, mistakes)
          values ($1,$2,$3,1,now(),0) on conflict (player_id, spot_key) do nothing`,
-        [id, player.id, spot],
+        [id, playerId, spot],
       );
     }
   }
-  seeded = true;
+  scoped.add(ownerSub);
 }
 
 export { PLAYERS };

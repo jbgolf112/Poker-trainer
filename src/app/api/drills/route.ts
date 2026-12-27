@@ -1,6 +1,6 @@
 import { requireViewer, json } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { getActivePlayerId } from "@/lib/session";
+import { resolveOwnedPlayerId } from "@/lib/access";
 import { defaultConfig, gradeDecision, randomSpot, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
 import { GTOW_BENCHMARKS } from "@/lib/poker/gtow";
 import { parseHand } from "@/lib/poker/hands";
@@ -11,7 +11,8 @@ export async function GET(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
   const url = new URL(request.url);
-  const playerId = url.searchParams.get("player") || (await getActivePlayerId());
+  const playerId = await resolveOwnedPlayerId(identity, url.searchParams.get("player"));
+  if (playerId instanceof Response) return playerId;
   const format = (url.searchParams.get("format") as "online" | "live") || "online";
   const icm = (url.searchParams.get("icm") as IcmStage) || "chip_ev";
   const stackParam = url.searchParams.get("stack");
@@ -68,7 +69,8 @@ export async function POST(request: Request) {
     mentalState?: string;
     config?: ReturnType<typeof defaultConfig>;
   };
-  const playerId = body.playerId || (await getActivePlayerId());
+  const playerId = await resolveOwnedPlayerId(identity, body.playerId);
+  if (playerId instanceof Response) return playerId;
   const hand = parseHand(body.spot.heroHand) || body.spot.heroHand;
   const cfg = body.config ?? defaultConfig(body.spot.format, body.spot.stackBb, body.spot.icmStage);
   const grade = gradeDecision({ ...body.spot, heroHand: hand }, body.heroAction, cfg);

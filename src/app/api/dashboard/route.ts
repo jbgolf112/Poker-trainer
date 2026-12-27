@@ -1,6 +1,6 @@
 import { requireViewer, json } from "@/lib/auth";
+import { resolveOwnedPlayerId } from "@/lib/access";
 import { sql } from "@/lib/db";
-import { getActivePlayerId } from "@/lib/session";
 
 export const runtime = "nodejs";
 
@@ -8,7 +8,8 @@ export async function GET(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
   const url = new URL(request.url);
-  const playerId = url.searchParams.get("player") || (await getActivePlayerId());
+  const playerId = await resolveOwnedPlayerId(identity, url.searchParams.get("player"));
+  if (playerId instanceof Response) return playerId;
   const hands = await sql<{
     id: string;
     spot_type: string;
