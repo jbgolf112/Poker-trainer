@@ -60,11 +60,11 @@ function pruneFreqMap<T extends Record<string, number | undefined>>(freqs: T, th
   return out;
 }
 
-export function pruneFreqs(freqs: GtowFreq, threshold = PRUNE_THRESHOLD_PCT): GtowFreq {
+export function pruneFreqs<T extends Record<string, number | undefined>>(freqs: T, threshold = PRUNE_THRESHOLD_PCT): T {
   const pruned = pruneFreqMap(freqs, threshold);
-  const out: GtowFreq = {};
-  for (const [action, value] of Object.entries(pruned) as [keyof GtowFreq, number][]) {
-    out[action] = Math.round(value * 10) / 10;
+  const out = { ...pruned };
+  for (const [action, value] of Object.entries(pruned)) {
+    if (typeof value === "number") (out as Record<string, number>)[action] = Math.round(value * 10) / 10;
   }
   return out;
 }

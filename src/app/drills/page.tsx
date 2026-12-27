@@ -7,9 +7,11 @@ import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
 import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
 import { availableActions, HANDS_169 } from "@/lib/poker/hands";
+import { actionLabel, dealPlayers, dealPostflop, handFromExact, postflopNode } from "@/lib/poker/postflop";
 import { rollHundred } from "@/lib/poker/rng";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
 import { TABLE_KINDS, tableMeta, type TableKind } from "@/lib/poker/table";
+import { actionHistory, committedBets, contextLabel, potForSpot, remainForSpot } from "@/lib/poker/tableView";
 import type { IcmStage, SpotSpec } from "@/lib/poker/engine";
 
 type Grade = {
@@ -28,20 +30,22 @@ type Benchmark = {
   rawFreqs: Record<string, number>;
   prunedFreqs: Record<string, number>;
   mda: { pct: Record<string, number> };
+  texture?: string;
+  bucket?: string;
+  source?: string;
 };
 
 type SessionStats = { hands: number; moves: number; score: number; evLostBb: number; grades: Record<string, number> };
 
 function actionClass(action: string) {
+  if (action.startsWith("bet_") || action.startsWith("raise_")) return "act-raise";
   return `act-${action}`;
 }
 
-function actionLabel(action: string, stackBb: number) {
-  if (action === "shove") return `ALL-IN ${stackBb}`;
-  if (action === "fold") return "FOLD";
-  if (action === "call" || action === "check" || action === "limp") return action.toUpperCase();
-  if (action === "raise") return "RAISE 2.0";
-  return action.toUpperCase();
+function dockRows(actions: string[]) {
+  const passive = actions.filter((a) => a === "fold" || a === "check" || a === "call" || a === "limp");
+  const aggressive = actions.filter((a) => a !== "fold" && a !== "check" && a !== "call" && a !== "limp");
+  return { passive, aggressive };
 }
 
 function gradeLabel(grade: Grade) {
@@ -93,11 +97,21 @@ export default function DrillsPage() {
   }
 
   async function loadSpot(next: SpotSpec, keepHand = false) {
+    const node = postflopNode(next.nodeId);
+    const dealtCards = node
+      ? dealPostflop(node, keepHand ? { board: next.board, heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact } : undefined)
+      : { ...dealPlayers(keepHand ? { heroCardsExact: next.heroCardsExact, villainCardsExact: next.villainCardsExact } : undefined), board: undefined, texture: undefined };
     const dealt = {
       ...next,
       format: meta.format,
       icmStage: icm,
-      heroHand: keepHand && next.heroHand ? next.heroHand : randomHand(),
+      heroHand: dealtCards?.heroCardsExact ? handFromExact(dealtCards.heroCardsExact) : keepHand && next.heroHand ? next.heroHand : randomHand(),
+      board: node ? dealtCards?.board : undefined,
+      texture: node ? dealtCards?.texture : undefined,
+      heroCardsExact: dealtCards?.heroCardsExact,
+      villainCardsExact: dealtCards?.villainCardsExact,
+      street: node ? ("flop" as const) : ("preflop" as const),
+      potBb: node?.potBb ?? next.potBb,
     };
     setSpot(dealt);
     setGrade(null);
@@ -139,7 +153,8 @@ export default function DrillsPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [view, prune, rngOn]);
 
-  const actions = useMemo(() => (spot ? availableActions(spot.spotType) : []), [spot]);
+  const actions = useMemo(() => (spot ? availableActions(spot.spotType, spot.nodeId) : []), [spot]);
+  const rows = dockRows(actions);
   const showSpoilers = Boolean(grade) || revealed;
   const freqs = benchmark
     ? showRaw || !prune
@@ -190,19 +205,23 @@ export default function DrillsPage() {
     window.localStorage.setItem("drill-table", next);
   }
 
-  const potBb = spot ? Math.max(2.5, spot.stackBb * 0.28) : 4;
-  const potOdds = 30;
   const grades = session?.grades ?? {};
   const gradeTotal = Object.values(grades).reduce((a, b) => a + Number(b), 0) || 1;
 
   return (
     <div className="stack drill-page">
-      <div className="action-strip">
-        <span>{snappedStack}bb {benchIcm === "chip_ev" ? "ChipEV" : benchIcm === "final_table" ? "FT ICM" : "Bubble ICM"}</span>
-        {spot && <span>{spot.heroPos} {spot.spotType.replace("_", " ")}</span>}
-        {spot && spot.villainPos !== spot.heroPos && <span>vs {spot.villainPos}</span>}
-        <span className="take">Take Action</span>
-        {showSpoilers && (
+      <div className="action-strip history-strip">
+        {spot && (
+          <p className="history-line">
+            {actionHistory(spot).map((line, i, all) => (
+              <span key={`${line}-${i}`} className={line.endsWith("Take action") ? "take" : ""}>
+                {line}
+                {i < all.length - 1 ? " · " : ""}
+              </span>
+            ))}
+          </p>
+        )}
+        {showSpoilers && !spot?.nodeId && (
           <button className="btn" onClick={studySpot}>
             Study this spot
           </button>
@@ -286,18 +305,36 @@ export default function DrillsPage() {
                 heroPos={spot.heroPos}
                 villainPos={spot.villainPos}
                 heroCards={spot.heroHand}
+                heroCardsExact={spot.heroCardsExact}
+                villainCardsExact={spot.villainCardsExact}
                 stackBb={spot.stackBb}
-                potBb={potBb}
-                potOdds={potOdds}
+                remainBb={remainForSpot(spot)}
+                potBb={potForSpot(spot)}
+                context={contextLabel(spot)}
+                board={spot.board}
+                bets={committedBets(spot)}
                 rngRoll={rngOn ? rngRoll : null}
+                showdown={Boolean(grade)}
+                foldedPositions={actionHistory(spot)
+                  .filter((line) => line.endsWith(" Fold"))
+                  .map((line) => line.replace(/ Fold$/, ""))}
               />
               {!grade && (
-                <div className="action-dock">
-                  {actions.map((a) => (
-                    <button key={a} className={actionClass(a)} onClick={() => act(a)}>
-                      {actionLabel(a, spot.stackBb)}
-                    </button>
-                  ))}
+                <div className="action-dock two-row">
+                  <div className="dock-row">
+                    {rows.passive.map((a) => (
+                      <button key={a} className={actionClass(a)} onClick={() => act(a)}>
+                        {actionLabel(a, remainForSpot(spot))}
+                      </button>
+                    ))}
+                  </div>
+                  <div className="dock-row">
+                    {rows.aggressive.map((a) => (
+                      <button key={a} className={actionClass(a)} onClick={() => act(a)}>
+                        {actionLabel(a, remainForSpot(spot))}
+                      </button>
+                    ))}
+                  </div>
                 </div>
               )}
               {revealed && !grade && benchmark && (
@@ -309,15 +346,17 @@ export default function DrillsPage() {
                       .join(" · ")}
                   </p>
                   <div className="why">
-                    GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
-                    <div className="tiny">
-                      Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
-                    </div>
+                    GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).filter(([, v]) => Number(v) > 0).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                    {Object.keys(benchmark.mda?.pct ?? {}).length > 0 && (
+                      <div className="tiny">
+                        Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                      </div>
+                    )}
                   </div>
                 </div>
               )}
               {grade && (
-                <div className="card stack" style={{ textAlign: "center" }}>
+                <div className="card stack grade-card" style={{ textAlign: "center" }}>
                   <div className="score-ring" style={{ ["--score" as string]: `${Math.max(8, 100 - grade.evLossBb * 40)}%` }}>
                     <strong>{Math.max(0, Math.round(100 - grade.evLossBb * 40))}%</strong>
                   </div>
@@ -329,6 +368,9 @@ export default function DrillsPage() {
                       {grade.rngAction ? ` → ${grade.rngAction}` : ""}
                     </p>
                   )}
+                  <button className="chip" onClick={() => setShowRaw((v) => !v)}>
+                    {showRaw ? "Showing raw GTO" : "Peek raw GTO"}
+                  </button>
                   <div className="freq-bar">
                     {Object.entries(freqs)
                       .filter(([, v]) => Number(v) > 0)
@@ -346,9 +388,6 @@ export default function DrillsPage() {
                       .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
                       .join(" · ")}
                   </p>
-                  <button className="chip" onClick={() => setShowRaw((v) => !v)}>
-                    {showRaw ? "Showing raw GTO" : "Peek raw GTO"}
-                  </button>
                   <div className="why">{grade.why}</div>
                   <div className="row grade-actions" style={{ justifyContent: "center" }}>
                     <button className="btn" onClick={() => loadSpot(spot, true)}>
@@ -368,18 +407,28 @@ export default function DrillsPage() {
           {showSpoilers ? (
             <>
               <h3>Show hero strategy</h3>
-              <HandMatrix cells={matrix} heroHand={spot?.heroHand} />
+              {spot?.nodeId ? (
+                <p className="tiny">
+                  {benchmark?.source ?? "GTO Wizard 1,755-flop report"} · {spot.texture} · {benchmark?.bucket}
+                </p>
+              ) : (
+                <HandMatrix cells={matrix} heroHand={spot?.heroHand} />
+              )}
               {benchmark && (
                 <div className="why">
-                  GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
-                  <div className="tiny">
-                    Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
-                  </div>
+                  GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).filter(([, v]) => Number(v) > 0).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                  {Object.keys(benchmark.mda.pct ?? {}).length > 0 && (
+                    <div className="tiny">
+                      Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                    </div>
+                  )}
                 </div>
               )}
-              <Link className="tiny" href="/spots">
-                Open full study matrix
-              </Link>
+              {!spot?.nodeId && (
+                <Link className="tiny" href="/spots">
+                  Open full study matrix
+                </Link>
+              )}
             </>
           ) : (
             <p className="tiny">Strategy stays hidden until you act or tap Hint / Reveal.</p>

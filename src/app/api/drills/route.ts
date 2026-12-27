@@ -4,6 +4,7 @@ import { enforceWriteLimit, resolveOwnedPlayerId } from "@/lib/access";
 import { defaultConfig, gradeDecision, randomSpot, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
 import { GTOW_BENCHMARKS } from "@/lib/poker/gtow";
 import { parseHand } from "@/lib/poker/hands";
+import { postflopQueue } from "@/lib/poker/postflop";
 import { tableMeta, type TableKind } from "@/lib/poker/table";
 
 export const runtime = "nodejs";
@@ -39,6 +40,9 @@ export async function GET(request: Request) {
       icmStage: b.icm === "final_table" ? "final_table" : b.icm === "bubble" ? "bubble" : icm,
     }),
   );
+  if (stackBb != null && Math.abs(stackBb - 30) < 0.6) {
+    spots.unshift(...(postflopQueue(format, icm) as SpotSpec[]));
+  }
   if (stackBb == null) {
     for (const card of due) {
       const [spotType, heroPos, stack, fmt] = card.spot_key.split("|");

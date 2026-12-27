@@ -139,7 +139,11 @@ export type SpotTypeClient =
   | "cbet"
   | "vs_cbet";
 
-export function availableActions(spotType: SpotTypeClient): string[] {
+export function availableActions(spotType: SpotTypeClient, nodeId?: string): string[] {
+  if (nodeId === "3bp_btn_cbet") return ["check", "bet_3.4", "bet_5.4", "bet_9", "bet_13.5", "shove"];
+  if (nodeId === "3bp_co_vs_cbet") return ["fold", "call", "raise_8.5", "raise_13.6", "shove"];
+  if (nodeId === "srp_btn_cbet") return ["check", "bet_1.4", "bet_2.2", "bet_3.7", "bet_6.4", "shove"];
+  if (nodeId === "srp_bb_vs_cbet") return ["fold", "call", "raise_3.5", "raise_5.6", "raise_8.5", "shove"];
   switch (spotType) {
     case "rfi":
     case "sb_bb":

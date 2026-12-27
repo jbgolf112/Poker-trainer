@@ -20,6 +20,7 @@ import {
   type PoolLocks,
 } from "./mda";
 import { buildVerifiedRange, matchBenchmark, pruneMix, type GtowFreq } from "./gtow";
+import { freqsForBoard, mixFromFreqs, parseCard, postflopNode, primaryAction, type Card } from "./postflop";
 
 export type Format = "online" | "live";
 export type IcmStage = "chip_ev" | "early" | "mid" | "bubble" | "final_table" | "uneven_ft";
@@ -31,7 +32,29 @@ export type SpotType =
   | "bb_iso"
   | "cbet"
   | "vs_cbet";
-export type Action = "fold" | "check" | "call" | "limp" | "raise" | "3bet" | "4bet" | "shove" | "cbet" | "iso";
+export type Action =
+  | "fold"
+  | "check"
+  | "call"
+  | "limp"
+  | "raise"
+  | "3bet"
+  | "4bet"
+  | "shove"
+  | "cbet"
+  | "iso"
+  | "bet_1.4"
+  | "bet_2.2"
+  | "bet_3.4"
+  | "bet_3.7"
+  | "bet_5.4"
+  | "bet_6.4"
+  | "bet_9"
+  | "bet_13.5"
+  | "raise_3.5"
+  | "raise_5.6"
+  | "raise_8.5"
+  | "raise_13.6";
 export type ViewMode = "gto" | "icm" | "exploit" | "diff";
 
 export type Mix = Partial<Record<Action, number>>;
@@ -88,6 +111,12 @@ export type SpotSpec = {
   icmStage: IcmStage;
   potBb?: number;
   openSize?: number;
+  nodeId?: string;
+  street?: "preflop" | "flop";
+  board?: string[];
+  texture?: string;
+  heroCardsExact?: string[];
+  villainCardsExact?: string[];
 };
 
 export const DEFAULT_KILL: KillList = {
@@ -462,7 +491,35 @@ function gtoActionFor(
   return { mix: { fold: 1 }, ev: { fold: 0, call: -0.1 } };
 }
 
+function postflopBoard(spot: Omit<SpotSpec, "heroHand">): Card[] {
+  return (spot.board ?? []).map(parseCard).filter((c): c is Card => Boolean(c));
+}
+
+function postflopMix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfig) {
+  const node = postflopNode(spot.nodeId);
+  if (!node) return null;
+  const board = postflopBoard(spot);
+  const picked = board.length === 3 ? freqsForBoard(node, board, pruneOn(cfg)) : { bucket: "Overall" as const, freqs: node.overall, raw: node.overall };
+  const mix = mixFromFreqs(picked.freqs) as Mix;
+  const primary = primaryAction(picked.freqs) as Action;
+  return { node, picked, mix, primary };
+}
+
 export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfig) {
+  const post = postflopMix(spot, cfg);
+  if (post) {
+    return HANDS_169.map((hand) => ({
+      hand,
+      mix: post.mix,
+      gtoMix: post.mix,
+      primary: post.primary,
+      gto: post.primary,
+      icm: post.primary,
+      exploit: post.primary,
+      shifted: false,
+      ev: {} as Partial<Record<Action, number>>,
+    }));
+  }
   const cells: StrategyCell[] = HANDS_169.map((hand) => {
     const spec = { ...spot, heroHand: hand };
     const gtoVerified = verifiedFor(spec, "gto", cfg);
@@ -563,6 +620,37 @@ export function gradeDecision(
   cfg: NodeLockConfig,
   opts?: { view?: ViewMode; rngRoll?: number | null },
 ) {
+  const post = postflopMix(spot, cfg);
+  if (post) {
+    const mix = post.mix;
+    const recBase = post.primary;
+    const rolled =
+      opts?.rngRoll != null && Number.isFinite(opts.rngRoll) ? actionFromRollSafe(mix, Number(opts.rngRoll)) : null;
+    const rec = (rolled as Action | null) ?? recBase;
+    const mixed = Object.values(mix).filter((v) => (v ?? 0) > 0).length > 1;
+    const correct = rolled ? heroAction === rec : heroAction === recBase || (mix[heroAction as Action] ?? 0) >= 0.35;
+    const freqLine = Object.entries(post.picked.freqs)
+      .filter(([, v]) => Number(v) > 0)
+      .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+      .join(" · ");
+    const why = `GTO Wizard 1,755-flop LAG-IP report · ${post.node.label} · ${spot.texture ?? post.picked.bucket}: ${freqLine}. These are range-weighted texture frequencies, not combo-level mixes.${
+      rolled ? ` RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} node to ${rec}.` : ""
+    }`;
+    return {
+      correct,
+      recommended: rec,
+      gto: recBase,
+      icm: recBase,
+      exploit: recBase,
+      evLossBb: correct ? 0 : 0.4,
+      why,
+      mix,
+      shifted: false,
+      rngRoll: opts?.rngRoll ?? null,
+      rngAction: rolled,
+      matrix: buildMatrix(spot, cfg),
+    };
+  }
   const matrix = buildMatrix(spot, cfg);
   const cell = matrix.find((c) => c.hand === spot.heroHand) ?? matrix[0];
   const view = opts?.view ?? "exploit";

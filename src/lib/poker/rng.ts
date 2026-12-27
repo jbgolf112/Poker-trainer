@@ -1,6 +1,29 @@
 import type { Mix } from "./engine";
 
-const ACTION_ORDER = ["fold", "check", "limp", "call", "raise", "iso", "3bet", "cbet", "4bet", "shove"];
+const ACTION_ORDER = [
+  "fold",
+  "check",
+  "limp",
+  "call",
+  "raise",
+  "iso",
+  "3bet",
+  "cbet",
+  "bet_1.4",
+  "bet_2.2",
+  "bet_3.4",
+  "bet_3.7",
+  "bet_5.4",
+  "bet_6.4",
+  "bet_9",
+  "bet_13.5",
+  "raise_3.5",
+  "raise_5.6",
+  "raise_8.5",
+  "raise_13.6",
+  "4bet",
+  "shove",
+];
 
 export function mixEntries(mix: Mix | Record<string, number> | undefined): Array<[string, number]> {
   if (!mix) return [];

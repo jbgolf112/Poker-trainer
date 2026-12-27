@@ -14,6 +14,7 @@ import { TOP_POOL_EXPLOITS } from "../src/lib/poker/exploits";
 import { nearestVerifiedStack, VERIFIED_STACKS } from "../src/lib/poker/stacks";
 import { parseHand } from "../src/lib/poker/hands";
 import { actionFromRoll, isMixedHand } from "../src/lib/poker/rng";
+import { classifyFlop, freqsForBoard, parseCard, postflopNode, POSTFLOP_NODES, textureLabel } from "../src/lib/poker/postflop";
 
 function assert(cond: unknown, msg: string) {
   if (!cond) throw new Error(msg);
@@ -154,5 +155,36 @@ const gtoGrade = gradeDecision(
   { view: "gto" },
 );
 assert(gtoGrade.recommended === gtoGrade.gto, "gto table grades against gto");
+
+assert(POSTFLOP_NODES.length === 4, "four 30bb postflop nodes");
+assert(postflopNode("3bp_btn_cbet")?.overall["bet_3.4"] === 78.9, "3bp BTN 3.4bb cbet");
+assert(postflopNode("3bp_co_vs_cbet")?.overall.fold === 37 && postflopNode("3bp_co_vs_cbet")?.overall["raise_8.5"] === 24.2, "CO vs 3.4");
+assert(postflopNode("srp_btn_cbet")?.overall["bet_1.4"] === 48.7, "SRP BTN 1.4");
+assert(postflopNode("srp_bb_vs_cbet")?.overall.fold === 42, "BB vs 1.4 fold");
+const aceDry = ["Ah", "Kd", "7c"].map((c) => parseCard(c)!);
+assert(textureLabel(aceDry) === "A-high dry", `ace dry ${textureLabel(aceDry)}`);
+assert(classifyFlop(["Kh", "Kd", "2c"].map((c) => parseCard(c)!)).pairing === "Paired", "paired flop");
+assert(classifyFlop(["Ah", "7h", "2h"].map((c) => parseCard(c)!)).suits === "Monotone", "monotone flop");
+const pairedBtn = freqsForBoard(postflopNode("srp_btn_cbet")!, ["Kh", "Kd", "2c"].map((c) => parseCard(c)!), false);
+assert(pairedBtn.bucket === "Paired" && pairedBtn.raw["bet_1.4"] === 86.5, "SRP paired uses report bucket");
+const postGrade = gradeDecision(
+  {
+    spotType: "cbet",
+    heroPos: "BTN",
+    villainPos: "CO",
+    heroHand: "AJo",
+    stackBb: 30,
+    format: "online",
+    icmStage: "chip_ev",
+    nodeId: "3bp_btn_cbet",
+    board: ["Ah", "Kd", "7c"],
+    texture: "A-high dry",
+  },
+  "bet_3.4",
+  defaultConfig("online", 30, "chip_ev"),
+  { view: "gto" },
+);
+assert(postGrade.why.includes("1,755-flop"), "postflop why cites report");
+assert(postGrade.mix["bet_3.4"] === 0.792, `A-high dry 3.4 ${postGrade.mix["bet_3.4"]}`);
 
 console.log("all tests passed");
