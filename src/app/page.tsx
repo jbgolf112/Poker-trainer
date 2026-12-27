@@ -2,48 +2,27 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ExploitBaseline } from "@/components/ExploitBaseline";
 import { api } from "@/lib/client";
 
-type Rank = { key: string; n: number; ev: number; bb100: number };
 type Dash = {
-  usingExamples: boolean;
-  totals: { hands: number; realHands: number; exampleHands: number; evLostBb: number; bb100: number };
-  bySpot: Rank[];
-  byStack: Rank[];
-  byFormat: Rank[];
-  byMental: Rank[];
-  byIcm: Rank[];
-  leitner: Array<{ spot_key: string; box: number; mistakes: number }>;
+  totals: { hands: number };
+  session?: {
+    hands: number;
+    moves: number;
+    mistakes: number;
+    score: number;
+    grades: { best: number; correct: number; inaccuracy: number; wrong: number; blunder: number };
+  };
 };
 
-function RankTable({ title, rows }: { title: string; rows: Rank[] }) {
-  return (
-    <div className="card">
-      <h3>{title}</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Slice</th>
-            <th>n</th>
-            <th>bb lost</th>
-            <th>bb/100</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <tr key={r.key}>
-              <td>{r.key}</td>
-              <td>{r.n}</td>
-              <td>{r.ev.toFixed(2)}</td>
-              <td>{r.bb100.toFixed(1)}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
+const CARDS = [
+  { href: "/drills", title: "Drill Trainer", desc: "Play 8-max MTT spots on the table.", color: "#2563eb", icon: "▶" },
+  { href: "/exploits", title: "Top 5 Exploits", desc: "Human-pool leaks from 6.8M hands.", color: "#f59e0b", icon: "★" },
+  { href: "/spots", title: "Study 4bb–100bb", desc: "Open the 13×13 range matrix.", color: "#22c55e", icon: "▦" },
+  { href: "/workshop", title: "Node-Lock Lab", desc: "Lock pool frequencies and prune.", color: "#a855f7", icon: "⚙" },
+  { href: "/live", title: "Log Live Hand", desc: "Score a live hand in seconds.", color: "#14b8a6", icon: "✎" },
+  { href: "/upload", title: "Upload HH", desc: "Import online hand histories.", color: "#ef4444", icon: "↑" },
+];
 
 export default function HomePage() {
   const [dash, setDash] = useState<Dash | null>(null);
@@ -62,85 +41,54 @@ export default function HomePage() {
     return () => window.removeEventListener("player-changed", fn);
   }, []);
 
-  if (err) return <div className="banner">{err}</div>;
-  if (!dash) return <p className="muted">Loading leak dashboard…</p>;
+  const session = dash?.session;
+  const grades = session?.grades ?? { best: 0, correct: 0, inaccuracy: 0, wrong: 0, blunder: 0 };
+  const total = Object.values(grades).reduce((a, b) => a + b, 0) || 1;
 
   return (
-    <div className="stack">
+    <div className="hub">
       <div>
-        <h1 style={{ margin: "0 0 6px", fontSize: 22 }}>Personal Leak Dashboard</h1>
-        <p className="muted" style={{ margin: 0 }}>
-          Ranked by EV lost. Exploit first, solver as the baseline.
-        </p>
+        <p className="tiny">Practice</p>
+        <h1>Train the spots that actually show up.</h1>
+        <p className="muted">MTT ChipEV and ICM, 4bb to 100bb, with Jesse Kertland’s &lt;3% prune on by default.</p>
       </div>
-      {dash.usingExamples && (
-        <div className="banner">
-          Showing a clearly labeled starter example set so the dashboard is usable on first load. Personal logs stay ready
-          for real uploaded and live hands — example rows are marked EXAMPLE in Library.
-        </div>
-      )}
-      <div className="grid-4">
-        <div className="card">
+      {err && <div className="banner">{err}</div>}
+      <div className="hub-grid">
+        {CARDS.map((card) => (
+          <Link key={card.href} href={card.href} className="hub-card">
+            <span className="hub-icon" style={{ background: card.color }}>
+              {card.icon}
+            </span>
+            <span>
+              <strong>{card.title}</strong>
+              <span className="tiny">{card.desc}</span>
+            </span>
+          </Link>
+        ))}
+      </div>
+      <div className="stats-strip">
+        <div>
           <div className="tiny">Hands</div>
-          <div className="kpi">{dash.totals.hands}</div>
+          <div className="kpi">{session?.hands ?? dash?.totals.hands ?? 0}</div>
         </div>
-        <div className="card">
-          <div className="tiny">EV lost (bb)</div>
-          <div className="kpi">{dash.totals.evLostBb}</div>
+        <div>
+          <div className="tiny">Moves</div>
+          <div className="kpi">{session?.moves ?? 0}</div>
         </div>
-        <div className="card">
-          <div className="tiny">bb/100 leak</div>
-          <div className="kpi">{dash.totals.bb100}</div>
+        <div>
+          <div className="tiny">Mistakes</div>
+          <div className="kpi">{session?.mistakes ?? 0}</div>
         </div>
-        <div className="card">
-          <div className="tiny">Leitner due</div>
-          <div className="kpi">{dash.leitner.filter((c) => c.box <= 2).length}</div>
+        <div>
+          <div className="tiny">Score</div>
+          <div className="kpi">{session?.score ?? 0}%</div>
         </div>
-      </div>
-      <ExploitBaseline />
-      <div className="row">
-        <Link className="btn primary" href="/drills">
-          Open Drill Arena
-        </Link>
-        <Link className="btn" href="/spots">
-          Spot Browser
-        </Link>
-        <Link className="btn" href="/live">
-          10s Live Logger
-        </Link>
-        <Link className="btn" href="/library">
-          Hand Library
-        </Link>
-        <Link className="btn" href="/upload">
-          Upload HH
-        </Link>
-      </div>
-      <div className="grid-2">
-        <RankTable title="By spot type" rows={dash.bySpot} />
-        <RankTable title="By stack depth" rows={dash.byStack} />
-        <RankTable title="Live vs Online" rows={dash.byFormat} />
-        <RankTable title="Mental state" rows={dash.byMental} />
-        <RankTable title="ICM stage" rows={dash.byIcm} />
-        <div className="card">
-          <h3>Leitner queue</h3>
-          <table>
-            <thead>
-              <tr>
-                <th>Spot</th>
-                <th>Box</th>
-                <th>Misses</th>
-              </tr>
-            </thead>
-            <tbody>
-              {dash.leitner.slice(0, 8).map((c) => (
-                <tr key={c.spot_key}>
-                  <td>{c.spot_key}</td>
-                  <td>{c.box}</td>
-                  <td>{c.mistakes}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="grade-bar" title="Best / Correct / Inaccuracy / Wrong / Blunder">
+          <span className="grade-best" style={{ width: `${(grades.best / total) * 100}%` }} />
+          <span className="grade-correct" style={{ width: `${(grades.correct / total) * 100}%` }} />
+          <span className="grade-inaccuracy" style={{ width: `${(grades.inaccuracy / total) * 100}%` }} />
+          <span className="grade-wrong" style={{ width: `${(grades.wrong / total) * 100}%` }} />
+          <span className="grade-blunder" style={{ width: `${(grades.blunder / total) * 100}%` }} />
         </div>
       </div>
     </div>

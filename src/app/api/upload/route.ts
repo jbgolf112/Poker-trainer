@@ -1,5 +1,5 @@
 import { requireViewer, json } from "@/lib/auth";
-import { enforceWriteLimit, resolveOwnedPlayerId, SHARED_OWNER } from "@/lib/access";
+import { enforceWriteLimit, ownerKey, resolveOwnedPlayerId } from "@/lib/access";
 import { sql } from "@/lib/db";
 import { defaultConfig, gradeDecision, type SpotSpec } from "@/lib/poker/engine";
 import { inferHeroDecision, mergePopulationStats, parseHandHistory, splitHands } from "@/lib/poker/parser";
@@ -28,13 +28,14 @@ export async function POST(request: Request) {
   if (!parsed.length) return json({ error: "no hands parsed", parsed: 0 }, 400);
 
   if (body.mode === "population") {
+    const owner = ownerKey(identity);
     const existingRows = await sql<{ id: string; stats_json: string; hands_parsed: number }>(
       "select id, stats_json, hands_parsed from custom_pools where owner_sub = $1 order by created_at desc limit 1",
-      [SHARED_OWNER],
+      [owner],
     );
     const prev = existingRows[0] ? JSON.parse(existingRows[0].stats_json) : {};
     const merged = mergePopulationStats(prev, parsed);
-    const poolId = existingRows[0]?.id ?? `custom-online-pool:${SHARED_OWNER}`;
+    const poolId = existingRows[0]?.id ?? `custom-online-pool:${owner}`;
     const handsParsed = (existingRows[0]?.hands_parsed ?? 0) + parsed.length;
     if (existingRows[0]) {
       await sql("update custom_pools set stats_json = $1, hands_parsed = $2, name = $3 where id = $4 and owner_sub = $5", [
@@ -42,7 +43,7 @@ export async function POST(request: Request) {
         handsParsed,
         body.poolName || "Custom Online Pool",
         poolId,
-        SHARED_OWNER,
+        owner,
       ]);
     } else {
       await sql(
@@ -54,13 +55,13 @@ export async function POST(request: Request) {
           "Uploaded stable/friend histories — MDA baseline unchanged",
           handsParsed,
           JSON.stringify(merged),
-          SHARED_OWNER,
+          owner,
         ],
       );
     }
     await sql(
       `insert into population_uploads (id, pool_id, filename, hands_parsed, owner_sub) values ($1,$2,$3,$4,$5)`,
-      [`up-${SHARED_OWNER}-${Date.now()}`, poolId, "paste", parsed.length, SHARED_OWNER],
+      [`up-${owner}-${Date.now()}`, poolId, "paste", parsed.length, owner],
     );
     return json({
       mode: "population",
@@ -128,7 +129,7 @@ export async function GET(request: Request) {
   if (identity instanceof Response) return identity;
   const pools = await sql(
     "select id, name, source_label, hands_parsed, created_at from custom_pools where owner_sub = $1 order by created_at desc",
-    [SHARED_OWNER],
+    [ownerKey(identity)],
   );
   const mda = { name: "Poker Hands MDA full-year 2026", hands: 6800807, locked: true };
   return json({ builtin: mda, customPools: pools });

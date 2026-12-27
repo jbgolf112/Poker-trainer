@@ -1,27 +1,9 @@
-import { getIdentity } from "../../cursor/identity";
-import { hasValidSession } from "./passcode";
+import { requireIdentity } from "../../cursor/identity";
 
-export type Viewer = {
-  sub: string;
-  name: string;
-  simulated: boolean;
-  verified: boolean;
-};
-
-export async function requireViewer(request: Request): Promise<Viewer | Response> {
-  const identity = await getIdentity(request);
-  if (identity.verified && !identity.simulated) {
-    return {
-      sub: identity.sub,
-      name: identity.name,
-      simulated: identity.simulated,
-      verified: true,
-    };
-  }
-  if (hasValidSession(request)) {
-    return { sub: "public", name: "", simulated: false, verified: true };
-  }
-  return json({ error: "unauthorized" }, 401);
+export async function requireViewer(request: Request) {
+  const identity = await requireIdentity(request);
+  if (identity instanceof Response) return identity;
+  return identity;
 }
 
 export function json(data: unknown, status = 200) {

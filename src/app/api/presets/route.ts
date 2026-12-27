@@ -1,5 +1,5 @@
 import { requireViewer, json } from "@/lib/auth";
-import { enforceWriteLimit, resolveOwnedPlayerId, SHARED_OWNER } from "@/lib/access";
+import { enforceWriteLimit, ownerKey, resolveOwnedPlayerId } from "@/lib/access";
 import { sql } from "@/lib/db";
 import { ensureSeeded } from "@/lib/seed";
 
@@ -14,7 +14,7 @@ export async function GET(request: Request) {
      from presets
      where is_builtin = true or owner_sub = $1
      order by is_builtin desc, name`,
-    [SHARED_OWNER],
+    [ownerKey(identity)],
   );
   return json({
     presets: rows.map((r) => ({
@@ -33,10 +33,11 @@ export async function POST(request: Request) {
   if (!body.name || !body.config) return json({ error: "name and config required" }, 400);
   const playerId = await resolveOwnedPlayerId(identity, body.playerId);
   if (playerId instanceof Response) return playerId;
-  const id = `preset-${SHARED_OWNER}-${Date.now()}`;
+  const owner = ownerKey(identity);
+  const id = `preset-${owner}-${Date.now()}`;
   await sql(
     `insert into presets (id, name, owner_player_id, owner_sub, config_json, is_builtin) values ($1,$2,$3,$4,$5,false)`,
-    [id, body.name, playerId, SHARED_OWNER, JSON.stringify(body.config)],
+    [id, body.name, playerId, owner, JSON.stringify(body.config)],
   );
   return json({ id, name: body.name });
 }

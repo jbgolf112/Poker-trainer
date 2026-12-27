@@ -1,20 +1,19 @@
 "use client";
 
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { ExploitBaseline } from "@/components/ExploitBaseline";
-import { FeltTable } from "@/components/FeltTable";
 import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
-import { PruneToggle, StackDepthBar } from "@/components/StackDepthBar";
+import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
-import { availableActions } from "@/lib/poker/hands";
+import { availableActions, HANDS_169 } from "@/lib/poker/hands";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
-import type { Action, IcmStage, SpotSpec, ViewMode } from "@/lib/poker/engine";
+import type { IcmStage, SpotSpec, ViewMode } from "@/lib/poker/engine";
 
 type Grade = {
   correct: boolean;
   recommended: string;
   gto: string;
-  icm: string;
   exploit: string;
   evLossBb: number;
   why: string;
@@ -22,51 +21,74 @@ type Grade = {
 
 type Benchmark = {
   label: string;
-  source: string;
-  weighting: string;
-  sizes: string;
   freqs: Record<string, number>;
   rawFreqs: Record<string, number>;
   prunedFreqs: Record<string, number>;
-  prune: boolean;
-  matrixFreqs: Record<string, number>;
-  mda: { label: string; n: number; pct: Record<string, number>; extra: string };
-  handsParsed: number;
+  mda: { pct: Record<string, number> };
 };
 
+type SessionStats = { hands: number; moves: number; score: number; evLostBb: number; grades: Record<string, number> };
+
+function actionClass(action: string) {
+  return `act-${action}`;
+}
+
+function actionLabel(action: string, stackBb: number) {
+  if (action === "shove") return `ALL-IN ${stackBb}`;
+  if (action === "fold") return "FOLD";
+  if (action === "call" || action === "check" || action === "limp") return action.toUpperCase();
+  if (action === "raise") return "RAISE 2.0";
+  return action.toUpperCase();
+}
+
+function gradeLabel(grade: Grade) {
+  if (grade.correct && grade.evLossBb <= 0) return "Best";
+  if (grade.correct) return "Correct";
+  if (grade.evLossBb < 0.35) return "Inaccuracy";
+  if (grade.evLossBb < 1.2) return "Wrong";
+  return "Blunder";
+}
+
 export default function DrillsPage() {
-  const [format, setFormat] = useState<"online" | "live">("online");
+  const router = useRouter();
   const [icm, setIcm] = useState<IcmStage>("chip_ev");
   const [view, setView] = useState<ViewMode>("exploit");
-  const [mode, setMode] = useState<"single" | "multi" | "range">("single");
   const [spot, setSpot] = useState<SpotSpec | null>(null);
   const [matrix, setMatrix] = useState<MatrixCell[]>([]);
   const [grade, setGrade] = useState<Grade | null>(null);
   const [queue, setQueue] = useState<SpotSpec[]>([]);
-  const [tables, setTables] = useState<SpotSpec[]>([]);
-  const [clock, setClock] = useState(12);
-  const [painted, setPainted] = useState<Record<string, string>>({});
-  const [paintAction, setPaintAction] = useState<Action>("raise");
-  const [rangeScore, setRangeScore] = useState<string>("");
   const [benchmark, setBenchmark] = useState<Benchmark | null>(null);
   const [stackBb, setStackBb] = useState(10);
   const [prune, setPrune] = useState(true);
   const [showRaw, setShowRaw] = useState(false);
+  const [session, setSession] = useState<SessionStats | null>(null);
+  const [history, setHistory] = useState<string[]>([]);
 
   const benchIcm = icm === "final_table" || icm === "uneven_ft" ? "final_table" : icm === "bubble" ? "bubble" : "chip_ev";
   const availableStacks = stacksForIcm(benchIcm).length ? stacksForIcm(benchIcm) : [...VERIFIED_STACKS];
   const snappedStack = nearestVerifiedStack(stackBb, availableStacks);
 
+  async function loadSession() {
+    const d = await api<{ session: SessionStats }>("/api/dashboard");
+    setSession(d.session);
+  }
+
   async function loadQueue(nextStack = snappedStack) {
-    const d = await api<{ queue: SpotSpec[] }>(`/api/drills?format=${format}&icm=${icm}&stack=${nextStack}`);
+    const d = await api<{ queue: SpotSpec[] }>(`/api/drills?format=online&icm=${icm}&stack=${nextStack}`);
     setQueue(d.queue);
     const first = d.queue[0];
     if (first) await loadSpot(first);
   }
 
-  async function loadSpot(next: SpotSpec) {
-    setSpot(next);
+  function randomHand() {
+    return HANDS_169[Math.floor(Math.random() * HANDS_169.length)];
+  }
+
+  async function loadSpot(next: SpotSpec, keepHand = false) {
+    const dealt = { ...next, heroHand: keepHand && next.heroHand ? next.heroHand : randomHand() };
+    setSpot(dealt);
     setGrade(null);
+    next = dealt;
     const d = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
       method: "POST",
       body: JSON.stringify({ spot: next, view, pruneBelow3: prune }),
@@ -76,255 +98,228 @@ export default function DrillsPage() {
   }
 
   useEffect(() => {
+    const stored = window.localStorage.getItem("jesse-prune");
+    if (stored === "0") setPrune(false);
+  }, []);
+
+  useEffect(() => {
     loadQueue().catch(() => undefined);
-    const fn = () => loadQueue().catch(() => undefined);
+    loadSession().catch(() => undefined);
+    const fn = () => {
+      loadQueue().catch(() => undefined);
+      loadSession().catch(() => undefined);
+    };
     window.addEventListener("player-changed", fn);
     return () => window.removeEventListener("player-changed", fn);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [format, icm, snappedStack]);
+  }, [icm, snappedStack]);
 
   useEffect(() => {
     if (!spot) return;
-    loadSpot(spot).catch(() => undefined);
+    loadSpot(spot, true).catch(() => undefined);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [view, prune]);
 
-  useEffect(() => {
-    setGrade(null);
-  }, [mode]);
-
-  useEffect(() => {
-    if (mode !== "multi") return;
-    const id = setInterval(() => setClock((c) => (c <= 1 ? 12 : c - 1)), 1000);
-    return () => clearInterval(id);
-  }, [mode]);
-
   const actions = useMemo(() => (spot ? availableActions(spot.spotType) : []), [spot]);
+  const freqs = benchmark
+    ? showRaw || !prune
+      ? benchmark.rawFreqs ?? benchmark.freqs
+      : benchmark.prunedFreqs ?? benchmark.freqs
+    : {};
 
-  async function act(heroAction: string, target = spot) {
-    if (!target) return;
+  async function act(heroAction: string) {
+    if (!spot) return;
     const d = await api<{ grade: Grade }>("/api/drills", {
       method: "POST",
-      body: JSON.stringify({ spot: target, heroAction }),
+      body: JSON.stringify({ spot, heroAction }),
     });
     setGrade(d.grade);
-    const refreshed = await api<{ matrix: MatrixCell[]; benchmark: Benchmark | null }>("/api/strategy", {
-      method: "POST",
-      body: JSON.stringify({ spot: target, view, heroAction, pruneBelow3: prune }),
-    });
-    setMatrix(refreshed.matrix);
-    setBenchmark(refreshed.benchmark);
+    setHistory((h) => [`${spot.heroHand} ${heroAction} · ${d.grade.evLossBb.toFixed(2)}bb`, ...h].slice(0, 8));
+    loadSession().catch(() => undefined);
   }
 
-  async function startMulti() {
-    const four = (queue.length ? queue : []).slice(0, 4);
-    while (four.length < 4) four.push(queue[four.length % Math.max(queue.length, 1)] || spot!);
-    setTables(four.filter(Boolean));
-    setMode("multi");
-    setClock(12);
+  function nextHand() {
+    const next = queue[Math.floor(Math.random() * Math.max(queue.length, 1))];
+    if (next) loadSpot({ ...next, format: "online", icmStage: icm });
   }
 
-  async function gradeRange() {
+  function studySpot() {
     if (!spot) return;
-    const d = await api<{ accuracy: number; evDelta: number; byCat: Record<string, { accuracy: number; evDelta: number }> }>(
-      "/api/range",
-      { method: "POST", body: JSON.stringify({ painted, spot }) },
-    );
-    setRangeScore(
-      `Accuracy ${(d.accuracy * 100).toFixed(1)}% · EV delta ${d.evDelta.toFixed(2)} · ` +
-        Object.entries(d.byCat)
-          .map(([k, v]) => `${k} ${(v.accuracy * 100).toFixed(0)}%`)
-          .join(" · "),
-    );
+    router.push(`/spots?icm=${benchIcm}&stack=${spot.stackBb}&hero=${spot.heroPos}&villain=${spot.villainPos}&type=${spot.spotType}`);
   }
+
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "e" || e.key === "E") nextHand();
+      if ((e.key === "r" || e.key === "R") && spot) loadSpot(spot, true);
+      if (e.shiftKey && (e.key === "S" || e.key === "s")) studySpot();
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [queue, spot, benchIcm]);
+
+  function togglePrune(next: boolean) {
+    setPrune(next);
+    window.localStorage.setItem("jesse-prune", next ? "1" : "0");
+    window.dispatchEvent(new Event("prune-changed"));
+  }
+
+  const potBb = spot ? Math.max(2.5, spot.stackBb * 0.28) : 4;
+  const potOdds = 30;
+  const grades = session?.grades ?? {};
+  const gradeTotal = Object.values(grades).reduce((a, b) => a + Number(b), 0) || 1;
 
   return (
     <div className="stack">
-      <h1 style={{ margin: 0, fontSize: 22 }}>Exploitative Drill Arena</h1>
-      <StackDepthBar stackBb={stackBb} onChange={setStackBb} available={availableStacks} />
-      <PruneToggle prune={prune} onChange={setPrune} showRaw={showRaw} onShowRaw={setShowRaw} />
-      <div className="row">
-        <button className={`chip ${format === "online" ? "active" : ""}`} onClick={() => setFormat("online")}>
-          Online MTT
-        </button>
-        <button className={`chip ${format === "live" ? "active" : ""}`} onClick={() => setFormat("live")}>
-          Live MTT
-        </button>
-        {(["chip_ev", "early", "mid", "bubble", "final_table", "uneven_ft"] as IcmStage[]).map((s) => (
-          <button key={s} className={`chip ${icm === s ? "active" : ""}`} onClick={() => setIcm(s)}>
-            {s.replace("_", " ")}
-          </button>
-        ))}
-      </div>
-      <div className="row">
-        {(["gto", "icm", "exploit", "diff"] as ViewMode[]).map((v) => (
-          <button key={v} className={`tab ${view === v ? "active" : ""}`} onClick={() => setView(v)}>
-            {v === "gto" ? "GTO Wizard Verified" : v === "icm" ? "ICM Adjusted" : v === "exploit" ? "Pool Exploit" : "GTO vs Pool Diff"}
-          </button>
-        ))}
-      </div>
-      <div className="row">
-        {queue.map((q) => (
-          <button
-            key={`${q.spotType}-${q.heroPos}-${q.stackBb}-${q.icmStage}`}
-            className={`chip ${spot?.heroPos === q.heroPos && spot?.stackBb === q.stackBb && spot?.spotType === q.spotType ? "active" : ""}`}
-            onClick={() => loadSpot({ ...q, format, icmStage: icm === "final_table" || icm === "uneven_ft" ? q.icmStage : icm })}
-          >
-            {q.stackBb}bb {q.heroPos} {q.spotType.replace("_", " ")}
-          </button>
-        ))}
-      </div>
-      {benchmark && (
-        <div className="card">
-          <h3>GTO Wizard Verified · {benchmark.label}</h3>
-          <p className="tiny">
-            {benchmark.source}
-            {benchmark.sizes ? ` · ${benchmark.sizes}` : ""} · {benchmark.weighting}-weighted baseline
-          </p>
-          <p>
-            {(showRaw || !prune ? benchmark.rawFreqs ?? benchmark.freqs : benchmark.prunedFreqs ?? benchmark.freqs) &&
-              Object.entries(showRaw || !prune ? benchmark.rawFreqs ?? benchmark.freqs : benchmark.prunedFreqs ?? benchmark.freqs)
-                .filter(([, pct]) => Number(pct) > 0)
-                .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
-                .join(" · ")}
-          </p>
-          <p className="tiny">
-            {prune && !showRaw ? "Playable frequencies after Jesse K <3% pruning." : "Raw GTO Wizard frequencies."}{" "}
-            Raw:{" "}
-            {Object.entries(benchmark.rawFreqs ?? benchmark.freqs)
-              .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
-              .join(" · ")}
-          </p>
-          <h3>{benchmark.handsParsed.toLocaleString()}-hand MDA</h3>
-          <p className="tiny">
-            {benchmark.mda.label} · n={benchmark.mda.n.toLocaleString()}
-          </p>
-          <p>
-            {Object.entries(benchmark.mda.pct)
-              .filter(([k]) => !k.includes("raise_min") && !k.includes("raise_large"))
-              .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
-              .join(" · ")}
-          </p>
-          {benchmark.mda.extra && <p className="tiny">{benchmark.mda.extra}</p>}
-        </div>
-      )}
-      <div className="row">
-        <button className={`chip ${mode === "single" ? "active" : ""}`} onClick={() => setMode("single")}>
-          Single table
-        </button>
-        <button className={`chip ${mode === "multi" ? "active" : ""}`} onClick={startMulti}>
-          Timed 4-table
-        </button>
-        <button className={`chip ${mode === "range" ? "active" : ""}`} onClick={() => setMode("range")}>
-          Range Builder
+      <div className="action-strip">
+        <span>{snappedStack}bb {benchIcm === "chip_ev" ? "ChipEV" : benchIcm === "final_table" ? "FT ICM" : "Bubble ICM"}</span>
+        {spot && <span>{spot.heroPos} {spot.spotType.replace("_", " ")}</span>}
+        {spot && spot.villainPos !== spot.heroPos && <span>vs {spot.villainPos}</span>}
+        <span className="take">Take Action</span>
+        <button className="btn" onClick={studySpot}>
+          Study this spot
         </button>
       </div>
 
-      {mode === "multi" && (
-        <div className="card">
-          <div className="row" style={{ justifyContent: "space-between" }}>
-            <h3>Shot clock</h3>
-            <div className="clock">{clock}s</div>
+      <div className="drill-canvas">
+        <aside className="side-panel stack">
+          <h3>Session</h3>
+          <div className="row">
+            <div>
+              <div className="tiny">Hands</div>
+              <div className="kpi">{session?.hands ?? 0}</div>
+            </div>
+            <div>
+              <div className="tiny">Moves</div>
+              <div className="kpi">{session?.moves ?? 0}</div>
+            </div>
+            <div>
+              <div className="tiny">Score</div>
+              <div className="kpi">{session?.score ?? 0}%</div>
+            </div>
           </div>
-          <div className="grid-2">
-            {tables.map((t, i) => (
-              <div key={i} className="card">
-                <div className="tiny">
-                  Table {i + 1}: {t.heroPos} {t.heroHand} · {t.spotType} · {t.stackBb}bb
-                </div>
-                <div className="actions" style={{ marginTop: 8 }}>
-                  {availableActions(t.spotType).map((a) => (
-                    <button key={a} className="btn" onClick={() => act(a, t)}>
-                      {a}
-                    </button>
-                  ))}
-                </div>
-              </div>
+          <div className="grade-bar">
+            <span className="grade-best" style={{ width: `${((grades.best ?? 0) / gradeTotal) * 100}%` }} />
+            <span className="grade-correct" style={{ width: `${((grades.correct ?? 0) / gradeTotal) * 100}%` }} />
+            <span className="grade-inaccuracy" style={{ width: `${((grades.inaccuracy ?? 0) / gradeTotal) * 100}%` }} />
+            <span className="grade-wrong" style={{ width: `${((grades.wrong ?? 0) / gradeTotal) * 100}%` }} />
+            <span className="grade-blunder" style={{ width: `${((grades.blunder ?? 0) / gradeTotal) * 100}%` }} />
+          </div>
+          <p className="tiny">EV loss {session?.evLostBb ?? 0}bb</p>
+          <div className="row">
+            {(["chip_ev", "final_table", "bubble"] as IcmStage[]).map((s) => (
+              <button key={s} className={`chip ${icm === s ? "active" : ""}`} onClick={() => setIcm(s)}>
+                {s === "chip_ev" ? "ChipEV" : s === "final_table" ? "FT ICM" : "Bubble ICM"}
+              </button>
             ))}
           </div>
-        </div>
-      )}
+          <div className="row">
+            {availableStacks.map((depth) => (
+              <button key={depth} className={`chip ${snappedStack === depth ? "active" : ""}`} onClick={() => setStackBb(depth)}>
+                {depth}bb
+              </button>
+            ))}
+          </div>
+          <label className="row">
+            <input type="checkbox" checked={prune} onChange={(e) => togglePrune(e.target.checked)} />
+            Prune &lt;3% — Jesse K Rule
+          </label>
+          <div className="row">
+            <button className={`chip ${view === "gto" ? "active" : ""}`} onClick={() => setView("gto")}>
+              GTO
+            </button>
+            <button className={`chip ${view === "exploit" ? "active" : ""}`} onClick={() => setView("exploit")}>
+              Human Pool 6.8M
+            </button>
+          </div>
+        </aside>
 
-      {spot && mode !== "multi" && (
-        <div className="grid-2">
-          <div className="card">
-            <FeltTable
-              heroPos={spot.heroPos}
-              villainPos={spot.villainPos}
-              heroCards={spot.heroHand}
-              stackBb={spot.stackBb}
-              pot="Pot 6.5bb"
-              blinds="Blinds 1/2 · ante on"
-              icm={icm}
-              format={format}
-            />
-            <p>
-              Hero {spot.heroPos} with <strong>{spot.heroHand}</strong> · {spot.spotType.replace("_", " ")} vs {spot.villainPos}
-            </p>
-            {mode === "single" && (
-              <div className="actions">
-                {actions.map((a) => (
-                  <button key={a} className="btn primary" onClick={() => act(a)}>
-                    {a}
-                  </button>
-                ))}
-                <button
-                  className="btn"
-                  onClick={() => {
-                    const next = queue[Math.floor(Math.random() * queue.length)];
-                    if (next) loadSpot({ ...next, format, icmStage: icm });
-                  }}
-                >
-                  Next spot
-                </button>
-              </div>
-            )}
-            {mode === "range" && (
-              <div className="stack">
-                <div className="row">
+        <section className="drill-table">
+          {spot && (
+            <>
+              <PokerTable
+                heroPos={spot.heroPos}
+                villainPos={spot.villainPos}
+                heroCards={spot.heroHand}
+                stackBb={spot.stackBb}
+                potBb={potBb}
+                potOdds={potOdds}
+              />
+              {!grade && (
+                <div className="action-dock">
                   {actions.map((a) => (
-                    <button key={a} className={`chip ${paintAction === a ? "active" : ""}`} onClick={() => setPaintAction(a as Action)}>
-                      Paint {a}
+                    <button key={a} className={actionClass(a)} onClick={() => act(a)}>
+                      {actionLabel(a, spot.stackBb)}
                     </button>
                   ))}
-                  <button className="btn primary" onClick={gradeRange}>
-                    Grade range
+                </div>
+              )}
+              {grade && (
+                <div className="card stack" style={{ textAlign: "center" }}>
+                  <div className="score-ring" style={{ ["--score" as string]: `${Math.max(8, 100 - grade.evLossBb * 40)}%` }}>
+                    <strong>{Math.max(0, Math.round(100 - grade.evLossBb * 40))}%</strong>
+                  </div>
+                  <div className={`grade-badge grade-${gradeLabel(grade).toLowerCase()}`}>{gradeLabel(grade)}</div>
+                  <p className="tiny">EV loss {grade.evLossBb.toFixed(2)}bb</p>
+                  <div className="freq-bar">
+                    {Object.entries(freqs)
+                      .filter(([, v]) => Number(v) > 0)
+                      .map(([action, pct]) => (
+                        <span
+                          key={action}
+                          className={action === "fold" ? "grade-wrong" : action === "shove" ? "grade-blunder" : "grade-correct"}
+                          style={{ width: `${pct}%`, background: action === "fold" ? "#3b82f6" : action === "shove" ? "#7f1d1d" : action === "call" ? "#22c55e" : "#ef4444" }}
+                        />
+                      ))}
+                  </div>
+                  <p className="tiny">
+                    {Object.entries(freqs)
+                      .filter(([, v]) => Number(v) > 0)
+                      .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+                      .join(" · ")}
+                  </p>
+                  <button className="chip" onClick={() => setShowRaw((v) => !v)}>
+                    {showRaw ? "Showing raw GTO" : "Peek raw GTO"}
                   </button>
+                  <div className="why">{grade.why}</div>
+                  <div className="row" style={{ justifyContent: "center" }}>
+                    <button className="btn" onClick={() => loadSpot(spot, true)}>
+                      Repeat Hand
+                    </button>
+                    <button className="btn primary" onClick={nextHand}>
+                      Next Hand
+                    </button>
+                  </div>
                 </div>
-                {rangeScore && <div className="why">{rangeScore}</div>}
+              )}
+            </>
+          )}
+        </section>
+
+        <aside className="side-panel stack">
+          <h3>Show hero strategy</h3>
+          <HandMatrix cells={matrix} heroHand={spot?.heroHand} />
+          {benchmark && (
+            <div className="why">
+              GTO {Object.entries(benchmark.rawFreqs ?? benchmark.freqs).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+              <div className="tiny">
+                Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
               </div>
-            )}
-            {grade && (
-              <div className="stack" style={{ marginTop: 10 }}>
-                <div className="why">{grade.why}</div>
-                <div className="tiny">
-                  GTO {grade.gto} · ICM {grade.icm} · Exploit {grade.exploit} · EV loss {grade.evLossBb}bb
-                </div>
-              </div>
-            )}
-          </div>
-          <div className="card">
-            <h3>169-hand matrix</h3>
-            <p className="tiny">
-              {view === "diff"
-                ? "Diff outlines combos that shift from the GTO Wizard Verified baseline when exploiting the active pool."
-                : view === "gto"
-                  ? "GTO Wizard Verified baseline for matched 4bb–100bb spots."
-                  : "Pool exploit matrix for the active Live or Online profile."}
-            </p>
-            <HandMatrix
-              cells={matrix}
-              heroHand={spot.heroHand}
-              paint={mode === "range" ? painted : undefined}
-              onPick={(hand) => {
-                if (mode === "range") setPainted((p) => ({ ...p, [hand]: paintAction }));
-                else loadSpot({ ...spot, heroHand: hand, format, icmStage: icm });
-              }}
-            />
-          </div>
-        </div>
-      )}
-      <ExploitBaseline />
+            </div>
+          )}
+          <h3>History</h3>
+          {history.length === 0 && <p className="tiny">No hands yet this session.</p>}
+          {history.map((line) => (
+            <div key={line} className="tiny">
+              {line}
+            </div>
+          ))}
+          <Link className="tiny" href="/spots">
+            Open full study matrix
+          </Link>
+        </aside>
+      </div>
     </div>
   );
 }

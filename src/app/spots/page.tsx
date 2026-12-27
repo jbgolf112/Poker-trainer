@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { ExploitBaseline } from "@/components/ExploitBaseline";
-import { PruneToggle, StackDepthBar } from "@/components/StackDepthBar";
+import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
 import { api } from "@/lib/client";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
 
@@ -14,20 +13,38 @@ type SpotRow = {
   rawFreqs: Record<string, number>;
   prunedFreqs: Record<string, number>;
   combos: number;
+  stackBb?: number;
+  heroPos?: string;
+  villainPos?: string;
+  spotType?: string;
 };
+
+const POSITIONS = ["UTG", "UTG+1", "LJ", "HJ", "CO", "BTN", "SB", "BB"];
 
 export default function SpotsPage() {
   const [icm, setIcm] = useState<"chip_ev" | "final_table" | "bubble">("chip_ev");
   const [stackBb, setStackBb] = useState(10);
   const [prune, setPrune] = useState(true);
-  const [showRaw, setShowRaw] = useState(false);
+  const [hero, setHero] = useState("BTN");
   const [spots, setSpots] = useState<SpotRow[]>([]);
+  const [matrix, setMatrix] = useState<MatrixCell[]>([]);
+  const [picked, setPicked] = useState<MatrixCell | null>(null);
   const [count, setCount] = useState(0);
 
   const available = useMemo(() => {
     const stacks = stacksForIcm(icm);
     return stacks.length ? stacks : [...VERIFIED_STACKS];
   }, [icm]);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("icm") === "final_table" || params.get("icm") === "bubble" || params.get("icm") === "chip_ev") {
+      setIcm(params.get("icm") as typeof icm);
+    }
+    if (params.get("stack")) setStackBb(Number(params.get("stack")));
+    if (params.get("hero")) setHero(params.get("hero") || "BTN");
+    if (window.localStorage.getItem("jesse-prune") === "0") setPrune(false);
+  }, []);
 
   useEffect(() => {
     const snapped = nearestVerifiedStack(stackBb, available);
@@ -39,62 +56,131 @@ export default function SpotsPage() {
       .catch(() => undefined);
   }, [icm, stackBb, prune, available]);
 
+  const active = spots.find((s) => s.heroPos === hero) ?? spots[0];
+
+  useEffect(() => {
+    if (!active) return;
+    const snapped = nearestVerifiedStack(stackBb, available);
+    api<{ matrix: MatrixCell[] }>("/api/strategy", {
+      method: "POST",
+      body: JSON.stringify({
+        spot: {
+          spotType: active.spotType || "rfi",
+          heroPos: active.heroPos || hero,
+          villainPos: active.villainPos || "BB",
+          stackBb: snapped,
+          format: "online",
+          icmStage: icm,
+        },
+        view: "gto",
+        pruneBelow3: prune,
+      }),
+    })
+      .then((d) => setMatrix(d.matrix))
+      .catch(() => undefined);
+  }, [active, hero, icm, stackBb, prune, available]);
+
+  const freqs = active ? (prune ? active.prunedFreqs : active.rawFreqs) : {};
+  const tiles = Object.entries(freqs).filter(([, v]) => Number(v) > 0);
+
+  function togglePrune(next: boolean) {
+    setPrune(next);
+    window.localStorage.setItem("jesse-prune", next ? "1" : "0");
+    window.dispatchEvent(new Event("prune-changed"));
+  }
+
   return (
     <div className="stack">
-      <h1 style={{ margin: 0, fontSize: 22 }}>Spot Browser</h1>
-      <p className="muted">
-        Verified GTO Wizard MTT spots from 4bb to 100bb · 8-max · 0.125bb ante · 1,326 combos each · {count} published
-        baselines.
-      </p>
+      <div>
+        <p className="tiny">Study · {count} verified spots</p>
+        <h1 style={{ margin: "4px 0 0", fontSize: 28 }}>Range matrix</h1>
+      </div>
       <div className="row">
         {(["chip_ev", "final_table", "bubble"] as const).map((s) => (
           <button key={s} className={`chip ${icm === s ? "active" : ""}`} onClick={() => setIcm(s)}>
-            {s.replace("_", " ")}
+            {s === "chip_ev" ? "ChipEV" : s === "final_table" ? "FT ICM" : "Bubble ICM"}
           </button>
         ))}
       </div>
-      <StackDepthBar stackBb={stackBb} onChange={setStackBb} available={available} />
-      <PruneToggle prune={prune} onChange={setPrune} showRaw={showRaw} onShowRaw={setShowRaw} />
-      <div className="card scroll-x">
-        <table>
-          <thead>
-            <tr>
-              <th>Spot</th>
-              <th>{prune && !showRaw ? "Playable frequencies" : "Raw GTO frequencies"}</th>
-              <th>Combos</th>
-            </tr>
-          </thead>
-          <tbody>
-            {spots.map((s) => {
-              const freqs = showRaw || !prune ? s.rawFreqs : s.prunedFreqs;
-              return (
-                <tr key={s.id}>
-                  <td>
-                    <div>{s.label}</div>
-                    <div className="tiny">{s.sizes}</div>
-                  </td>
-                  <td>
-                    {Object.entries(freqs)
-                      .filter(([, v]) => Number(v) > 0)
-                      .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
-                      .join(" · ")}
-                    {prune && !showRaw && (
-                      <div className="tiny">
-                        Raw:{" "}
-                        {Object.entries(s.rawFreqs)
-                          .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
-                          .join(" · ")}
-                      </div>
-                    )}
-                  </td>
-                  <td>{s.combos.toLocaleString()}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
+      <div className="row">
+        {available.map((depth) => (
+          <button
+            key={depth}
+            className={`chip ${nearestVerifiedStack(stackBb, available) === depth ? "active" : ""}`}
+            onClick={() => setStackBb(depth)}
+          >
+            {depth}bb
+          </button>
+        ))}
       </div>
-      <ExploitBaseline />
+      <div className="row">
+        {POSITIONS.map((pos) => (
+          <button key={pos} className={`chip ${hero === pos ? "active" : ""}`} onClick={() => setHero(pos)}>
+            {pos}
+          </button>
+        ))}
+        <label className="row">
+          <input type="checkbox" checked={prune} onChange={(e) => togglePrune(e.target.checked)} />
+          Prune &lt;3% — Jesse K Rule
+        </label>
+      </div>
+      <div className="study-layout">
+        <div className="card">
+          <HandMatrix
+            cells={matrix}
+            heroHand={picked?.hand}
+            onPick={(hand) => setPicked(matrix.find((c) => c.hand === hand) ?? { hand, primary: "fold" })}
+          />
+          {picked && (
+            <p className="tiny" style={{ marginTop: 10 }}>
+              {picked.hand}: {picked.primary}
+              {picked.mix
+                ? ` · ${Object.entries(picked.mix)
+                    .filter(([, v]) => v > 0)
+                    .map(([k, v]) => `${k} ${Math.round(v * 100)}%`)
+                    .join(" · ")}`
+                : ""}
+            </p>
+          )}
+        </div>
+        <div className="stack">
+          <div className="action-tiles">
+            {tiles.map(([action, pct]) => (
+              <div
+                key={action}
+                className="action-tile"
+                style={{ background: action === "fold" ? "#2563eb" : action === "shove" ? "#7f1d1d" : action === "call" || action === "limp" ? "#16a34a" : "#dc2626" }}
+              >
+                <span>{action}</span>
+                <strong>{Number(pct).toFixed(1)}%</strong>
+                <span className="tiny" style={{ color: "white" }}>
+                  {Math.round((Number(pct) / 100) * 1326)} combos
+                </span>
+              </div>
+            ))}
+          </div>
+          {active && (
+            <div className="card">
+              <h3>GTO vs 6.8M Human Pool</h3>
+              <p className="tiny">{active.label}</p>
+              <p>
+                Raw GTO:{" "}
+                {Object.entries(active.rawFreqs)
+                  .map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`)
+                  .join(" · ")}
+              </p>
+            </div>
+          )}
+          <div className="card scroll-x">
+            <h3>Spots at this depth</h3>
+            {spots.map((s) => (
+              <p key={s.id} className="tiny">
+                {s.label} · {s.combos.toLocaleString()} combos
+              </p>
+            ))}
+          </div>
+        </div>
+      </div>
     </div>
   );
 }

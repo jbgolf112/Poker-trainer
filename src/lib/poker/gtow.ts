@@ -322,6 +322,11 @@ export function benchmarkPayload(benchmark: GtowBenchmark, prune = true) {
   return {
     id: benchmark.id,
     label: benchmark.label,
+    stackBb: benchmark.stackBb,
+    icm: benchmark.icm,
+    spotType: benchmark.spotType,
+    heroPos: benchmark.heroPos,
+    villainPos: benchmark.villainPos,
     verified: true,
     source: "GTO Wizard Verified",
     weighting: benchmark.weighting,

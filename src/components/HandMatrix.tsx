@@ -6,7 +6,39 @@ export type MatrixCell = {
   hand: string;
   primary: string;
   shifted?: boolean;
+  mix?: Record<string, number>;
 };
+
+function actionClass(action: string) {
+  if (action === "3bet") return "threebet";
+  if (action === "4bet") return "fourbet";
+  return action;
+}
+
+function mixBackground(mix?: Record<string, number>) {
+  if (!mix) return undefined;
+  const colors: Record<string, string> = {
+    fold: "#2563eb",
+    call: "#16a34a",
+    check: "#16a34a",
+    limp: "#16a34a",
+    raise: "#dc2626",
+    iso: "#dc2626",
+    cbet: "#dc2626",
+    "3bet": "#dc2626",
+    "4bet": "#7f1d1d",
+    shove: "#7f1d1d",
+  };
+  const parts = Object.entries(mix).filter(([, v]) => v > 0);
+  if (parts.length < 2) return undefined;
+  let cursor = 0;
+  const stops = parts.map(([action, value]) => {
+    const start = cursor;
+    cursor += value * 100;
+    return `${colors[action] || "#334155"} ${start}% ${cursor}%`;
+  });
+  return `linear-gradient(90deg, ${stops.join(", ")})`;
+}
 
 export function HandMatrix({
   cells,
@@ -28,10 +60,23 @@ export function HandMatrix({
         const hand = handAt(r, c);
         const cell = map.get(hand);
         const action = paint?.[hand] || cell?.primary || "fold";
-        const actionClass = action === "3bet" ? "threebet" : action === "4bet" ? "fourbet" : action;
-        const cls = ["cell", actionClass, cell?.shifted ? "shift" : "", heroHand === hand ? "hero" : ""].filter(Boolean).join(" ");
+        const cls = ["cell", actionClass(action), cell?.shifted ? "shift" : "", heroHand === hand ? "hero" : ""]
+          .filter(Boolean)
+          .join(" ");
+        const mixLabel = cell?.mix
+          ? Object.entries(cell.mix)
+              .filter(([, v]) => v > 0)
+              .map(([k, v]) => `${k} ${Math.round(v * 100)}%`)
+              .join(" · ")
+          : action;
         return (
-          <button key={hand} className={cls} title={`${hand} ${action}`} onClick={() => onPick?.(hand)}>
+          <button
+            key={hand}
+            className={cls}
+            title={`${hand} ${mixLabel}`}
+            style={{ background: mixBackground(cell?.mix) }}
+            onClick={() => onPick?.(hand)}
+          >
             {hand}
           </button>
         );

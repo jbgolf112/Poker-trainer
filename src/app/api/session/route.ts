@@ -8,7 +8,7 @@ export async function GET(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
   const players = await listOwnedPlayers(identity);
-  const active = await getActivePlayerId();
+  const active = await getActivePlayerId(identity.sub);
   return json({
     viewer: { name: identity.name, simulated: identity.simulated },
     players,
@@ -24,6 +24,6 @@ export async function POST(request: Request) {
   const body = (await request.json()) as { playerId?: string };
   const playerId = await resolveOwnedPlayerId(identity, body.playerId);
   if (playerId instanceof Response) return playerId;
-  await setActivePlayerId(playerId);
+  await setActivePlayerId(identity.sub, playerId);
   return json({ activePlayerId: playerId });
 }
