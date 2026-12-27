@@ -1,3 +1,5 @@
+import { MULTISTREET_SPOTS, samePreflopLine, type MultiStreetNode } from "./multistreet";
+
 export const STUDY_SEATS = ["UTG", "UTG+1", "LJ", "HJ", "CO", "BTN", "SB", "BB"] as const;
 export type StudySeat = (typeof STUDY_SEATS)[number];
 
@@ -13,7 +15,7 @@ export const STUDY_TEXTURES: Array<{ id: StudyTexture; label: string }> = [
   { id: "low", label: "Low" },
 ];
 
-export type StudyStreet = "preflop" | "flop";
+export type StudyStreet = "preflop" | "flop" | "turn" | "river";
 
 export type StudySpotType = "rfi" | "facing_rfi" | "facing_3bet" | "sb_bb" | "bb_iso" | "cbet" | "vs_cbet" | "flop_check";
 
@@ -31,7 +33,7 @@ export type StudyNode = {
   heroPos: string;
   villainPos: string;
   opener?: string;
-  line?: "3bp" | "srp";
+  line?: "3bp" | "srp" | "limp";
   heroPrior?: "none" | "open" | "call" | "3bet" | "4bet" | "limp";
   nodeId?: string;
   label: string;
@@ -43,6 +45,7 @@ export type WalkResult = {
   current: StudyNode | null;
   closed: boolean;
   flopLine: "3bp" | "srp" | null;
+  multiStreetId: string | null;
   historyLabels: string[];
 };
 
@@ -218,6 +221,28 @@ export function flopLineFor(history: TreeStep[], stackBb: number, icm: string): 
   return null;
 }
 
+export function multiStreetSpotFor(history: TreeStep[], stackBb: number, icm: string) {
+  if (icm !== "chip_ev") return null;
+  return MULTISTREET_SPOTS.find((spot) => Math.abs(spot.stackBb - stackBb) < 0.6 && samePreflopLine(history, spot.preflop)) ?? null;
+}
+
+function multiStreetStudyNode(node: MultiStreetNode): StudyNode {
+  return {
+    key: node.id,
+    seat: node.actor,
+    street: node.street,
+    spotType: node.spotType,
+    heroPos: node.heroPos,
+    villainPos: node.villainPos,
+    opener: node.opener,
+    line: node.line,
+    heroPrior: node.heroPrior === "check" ? "none" : node.heroPrior,
+    nodeId: node.id,
+    label: node.label,
+    legalActions: node.actions,
+  };
+}
+
 function flopNodes(line: "3bp" | "srp"): StudyNode[] {
   if (line === "3bp") {
     return [
@@ -371,12 +396,30 @@ export function walkStudyTree(history: TreeStep[], stackBb: number, icm: string)
   if (nextSeat) {
     const node = preflopNode(nextSeat, state);
     nodes.push(node);
-    return { nodes, current: node, closed: false, flopLine: null, historyLabels };
+    return { nodes, current: node, closed: false, flopLine: null, multiStreetId: null, historyLabels };
+  }
+
+  const multi = multiStreetSpotFor(history, stackBb, icm);
+  if (multi) {
+    const later = history.filter((step) => step.street !== "preflop");
+    for (let i = 0; i < multi.nodes.length; i++) {
+      const node = multiStreetStudyNode(multi.nodes[i]);
+      nodes.push(node);
+      const step = later[i];
+      if (!step) {
+        return { nodes, current: node, closed: false, flopLine: null, multiStreetId: multi.id, historyLabels };
+      }
+      historyLabels.push(`${step.seat} ${actionTitle(step.action)}`);
+      if (!multi.nodes[i].continueActions.includes(step.action)) {
+        return { nodes, current: node, closed: true, flopLine: null, multiStreetId: multi.id, historyLabels };
+      }
+    }
+    return { nodes, current: nodes[nodes.length - 1] ?? null, closed: true, flopLine: null, multiStreetId: multi.id, historyLabels };
   }
 
   const line = flopLineFor(history, stackBb, icm);
   if (!line) {
-    return { nodes, current: nodes[nodes.length - 1] ?? null, closed: true, flopLine: null, historyLabels };
+    return { nodes, current: nodes[nodes.length - 1] ?? null, closed: true, flopLine: null, multiStreetId: null, historyLabels };
   }
 
   const flopHistory = history.filter((step) => step.street === "flop");
@@ -386,17 +429,17 @@ export function walkStudyTree(history: TreeStep[], stackBb: number, icm: string)
     nodes.push(node);
     const step = flopHistory[i];
     if (!step) {
-      return { nodes, current: node, closed: false, flopLine: line, historyLabels };
+      return { nodes, current: node, closed: false, flopLine: line, multiStreetId: null, historyLabels };
     }
     historyLabels.push(`${step.seat} ${actionTitle(step.action)}`);
     if (node.spotType === "flop_check" && step.action !== "check") {
-      return { nodes, current: node, closed: true, flopLine: line, historyLabels };
+      return { nodes, current: node, closed: true, flopLine: line, multiStreetId: null, historyLabels };
     }
     if (node.spotType === "cbet" && (step.action === "check" || step.action === "fold")) {
-      return { nodes, current: node, closed: true, flopLine: line, historyLabels };
+      return { nodes, current: node, closed: true, flopLine: line, multiStreetId: null, historyLabels };
     }
   }
-  return { nodes, current: planned[planned.length - 1] ?? null, closed: true, flopLine: line, historyLabels };
+  return { nodes, current: planned[planned.length - 1] ?? null, closed: true, flopLine: line, multiStreetId: null, historyLabels };
 }
 
 export function truncateHistory(history: TreeStep[], columnIndex: number) {
@@ -442,5 +485,6 @@ export function drillHref(node: StudyNode, stackBb: number, icm: string, table: 
   if (node.line) params.set("line", node.line);
   if (node.heroPrior) params.set("heroPrior", node.heroPrior);
   if (node.street === "flop" && texture !== "all") params.set("texture", texture);
+  if (node.street !== "preflop") params.set("street", node.street);
   return `/drills?${params.toString()}`;
 }

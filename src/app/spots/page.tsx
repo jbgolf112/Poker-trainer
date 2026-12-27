@@ -8,6 +8,7 @@ import { api } from "@/lib/client";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
 import {
   STUDY_TEXTURES,
+  actionTitle,
   fastFoldHistory,
   laterFoldTargets,
   truncateHistory,
@@ -27,7 +28,7 @@ type StudyAction = {
 type StudyColumn = {
   key: string;
   seat: string;
-  street: "preflop" | "flop";
+  street: "preflop" | "flop" | "turn" | "river";
   label: string;
   lockedAction: string | null;
   current: boolean;
@@ -42,6 +43,8 @@ type StudyPayload = {
   current: { seat: string; label: string; street: string } | null;
   closed: boolean;
   flopLine: "3bp" | "srp" | null;
+  multiStreetId: string | null;
+  nodePool: { missing: boolean; note: string; n: number | null; delta: number | null } | null;
   source: string;
   note: string;
   freqs: Record<string, number>;
@@ -227,7 +230,7 @@ export default function SpotsPage() {
           <div key={column.key} className={`tree-col ${column.current ? "current" : ""} ${column.lockedAction ? "locked" : ""}`} role="listitem">
             <button className="tree-seat" onClick={() => setHistory(truncateHistory(history, index))}>
               <strong>{column.seat}</strong>
-              <span className="tiny">{column.street === "flop" ? "Flop" : column.label}</span>
+              <span className="tiny">{column.street === "preflop" ? column.label : column.street === "flop" ? "Flop" : column.street === "turn" ? "Turn" : "River"}</span>
             </button>
             {column.actions.map((action) => (
               <button
@@ -248,7 +251,7 @@ export default function SpotsPage() {
         ))}
       </div>
 
-      {data?.flopLine && (
+      {data?.flopLine && !data.multiStreetId && (
         <div className="row">
           {STUDY_TEXTURES.map((item) => (
             <button key={item.id} className={`chip ${texture === item.id ? "active" : ""}`} onClick={() => setTexture(item.id)}>
@@ -265,6 +268,7 @@ export default function SpotsPage() {
           adjusted={Boolean(data?.adjusted)}
           rangeDelta={data?.rangeDelta ?? ""}
           flips={data?.flips ?? []}
+          nodePoolNote={data?.nodePool?.note}
           onChange={(next) => {
             setLocks(next);
           }}
@@ -303,7 +307,7 @@ export default function SpotsPage() {
                       action === "fold" ? "#2563eb" : action === "shove" || action === "4bet" ? "#7f1d1d" : action === "call" || action === "check" || action === "limp" ? "#16a34a" : "#dc2626",
                   }}
                 >
-                  <span>{action}</span>
+                  <span>{actionTitle(action)}</span>
                   <strong>{Number(pct).toFixed(1)}%</strong>
                 </div>
               ))}
@@ -312,6 +316,7 @@ export default function SpotsPage() {
             <h3>{current?.label ?? "Select a node"}</h3>
             <p className="tiny">{data?.source}</p>
             <p className="tiny">{data?.note}</p>
+            {data?.nodePool?.delta != null ? <p className="tiny">Pool vs GTO delta {data.nodePool.delta > 0 ? "+" : ""}{data.nodePool.delta.toFixed(1)}</p> : null}
             {data?.closed && <p className="tiny">This line is closed. Tap an earlier column to branch.</p>}
           </div>
         </div>
@@ -349,7 +354,9 @@ function tileFreqs(data: StudyPayload | null, current?: StudyColumn) {
     }
     return Object.entries(totals).map(([action, value]) => [action, (value / (combos || 1)) * 100] as const);
   }
-  if (current?.street === "flop") return current.actions.map((action) => [action.id, action.freq ?? 0] as const);
+  if (current?.street === "flop" || current?.street === "turn" || current?.street === "river") {
+    return current.actions.map((action) => [action.id, action.freq ?? 0] as const);
+  }
   return Object.entries(data?.freqs ?? {});
 }
 

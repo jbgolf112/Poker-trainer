@@ -2,6 +2,7 @@ import { availableActions } from "./hands";
 import { evaluateHand, pickWeighted, type HandStrength } from "./handStrength";
 import { citeMda, mdaStreet, PREFLOP_25_35, type StreetPot } from "./mdaStreets";
 import { cardKey, freqsForBoard, fullDeck, handFromExact, parseCard, postflopNode, textureLabel, type Card } from "./postflop";
+import { MULTISTREET_SPOTS, multistreetNode, multistreetSpot, pickWeightedAction, type MultiStreetNode } from "./multistreet";
 
 export type FullStreet = "preflop" | "flop" | "turn" | "river" | "showdown";
 export type FullScenario = "3bp" | "srp";
@@ -11,7 +12,9 @@ export type FullHandState = {
   potType: StreetPot;
   heroPos: string;
   villainPos: string;
-  stackBb: 30;
+  stackBb: number;
+  multistreetId?: string;
+  nodeIndex?: number;
   remainBb: number;
   potBb: number;
   street: FullStreet;
@@ -145,6 +148,7 @@ export function startFullHand(scenario: FullScenario = Math.random() < 0.5 ? "3b
 
 export function fullHandActions(hand: FullHandState): string[] {
   if (hand.ended || hand.street === "showdown") return [];
+  if (hand.nodeId && multistreetNode(hand.nodeId)) return availableActions(hand.spotType as "cbet" | "vs_cbet", hand.nodeId);
   if (hand.street === "preflop") return availableActions(hand.spotType as "rfi" | "facing_rfi" | "facing_3bet");
   if (hand.street === "flop" && hand.nodeId) return availableActions(hand.spotType as "cbet" | "vs_cbet", hand.nodeId);
   if (hand.street === "flop" && !hand.heroIp && hand.facingBetBb <= 0) return ["check"];
@@ -415,7 +419,125 @@ function continueAfterCall(hand: FullHandState): FullHandState {
   return endHand(hand, "Showdown", true);
 }
 
+function boardForStreet(spotId: string, street: "flop" | "turn" | "river"): string[] {
+  const spot = multistreetSpot(spotId);
+  if (!spot) return [];
+  const flop = spot.board.flop.match(/.{2}/g) ?? [];
+  if (street === "flop") return flop;
+  if (street === "turn") return [...flop, spot.board.turn];
+  return [...flop, spot.board.turn, spot.board.river];
+}
+
+function actionText(seat: string, action: string, node: MultiStreetNode) {
+  if (action === "fold") return `${seat} Fold`;
+  if (action === "call") return `${seat} Call`;
+  if (action === "check") return `${seat} Check`;
+  if (action === "shove") return `${seat} All-in ${node.remainBb}`;
+  if (action.startsWith("bet_")) return `${seat} Bet ${action.slice(4)}`;
+  if (action.startsWith("raise_")) return `${seat} Raise ${action.slice(6)}`;
+  return `${seat} ${action}`;
+}
+
+function heroToAct(hand: FullHandState, node: MultiStreetNode, index: number): FullHandState {
+  return {
+    ...hand,
+    street: node.street,
+    board: boardForStreet(node.spotId, node.street),
+    potBb: node.potBb,
+    remainBb: node.remainBb,
+    facingBetBb: node.facingBetBb ?? 0,
+    spotType: node.spotType,
+    nodeId: node.id,
+    nodeIndex: index,
+    history: [...hand.history.filter((line) => !line.endsWith("Take action")), `${hand.heroPos} Take action`],
+    context: node.context,
+  };
+}
+
+function advanceMultistreet(hand: FullHandState, fromIndex: number): FullHandState {
+  const spot = multistreetSpot(hand.multistreetId);
+  if (!spot) return endHand(hand, "Verified line complete", true);
+  for (let i = fromIndex; i < spot.nodes.length; i++) {
+    const node = spot.nodes[i];
+    if (node.actor === hand.heroPos) return heroToAct(hand, node, i);
+    const villainAction = pickWeightedAction(node.freqs);
+    const nextHistory = [...hand.history.filter((line) => !line.endsWith("Take action")), actionText(node.actor, villainAction, node)];
+    if (villainAction === "fold") {
+      return endHand({ ...hand, history: nextHistory, street: node.street, board: boardForStreet(node.spotId, node.street) }, `${node.actor} folds`, false);
+    }
+    if (!node.continueActions.includes(villainAction)) {
+      return endHand(
+        { ...hand, history: nextHistory, street: node.street, board: boardForStreet(node.spotId, node.street), potBb: node.potBb },
+        "Line leaves the verified tree",
+        villainAction === "shove" || villainAction === "call",
+      );
+    }
+    hand = { ...hand, history: nextHistory, street: node.street, board: boardForStreet(node.spotId, node.street), potBb: node.potBb };
+  }
+  return endHand(hand, "Showdown", true);
+}
+
+export function startMultistreetHand(
+  spotId: string,
+  heroPos: string,
+  cards: { heroCardsExact: string[]; villainCardsExact: string[]; heroHand: string },
+): FullHandState {
+  const spot = multistreetSpot(spotId) ?? MULTISTREET_SPOTS[0];
+  const heroIp = heroPos === "BTN" || heroPos === "CO" || (spot.id === "sb_vs_bb_30bb_limp" && heroPos === "BB");
+  const villainPos = spot.seats[0] === heroPos ? spot.seats[1] : spot.seats[0];
+  const started: FullHandState = {
+    scenario: spot.potType === "3-Bet Pot" ? "3bp" : "srp",
+    potType: spot.potType === "3-Bet Pot" ? "3BP" : "SRP",
+    heroPos,
+    villainPos,
+    stackBb: spot.stackBb,
+    remainBb: spot.nodes[0].remainBb,
+    potBb: spot.nodes[0].potBb,
+    street: "flop",
+    board: boardForStreet(spot.id, "flop"),
+    heroCardsExact: cards.heroCardsExact,
+    villainCardsExact: cards.villainCardsExact,
+    heroHand: cards.heroHand,
+    history: spot.nodes[0].history.filter((line) => !line.endsWith("Take action")),
+    foldedPositions: ["UTG", "UTG+1", "LJ", "HJ", "CO", "BTN", "SB", "BB"].filter((pos) => pos !== heroPos && pos !== villainPos),
+    facingBetBb: 0,
+    heroIsAggressor: heroPos !== "BB" && heroPos !== "SB" ? true : spot.potType === "3-Bet Pot" && heroPos === "SB",
+    heroIp,
+    flopCbet: false,
+    flopCheckedThrough: false,
+    turnBet: false,
+    ended: false,
+    showdown: false,
+    endReason: "",
+    spotType: "cbet",
+    context: `${spot.matchup} · ${spot.potType} · ${spot.stackBb}bb`,
+    multistreetId: spot.id,
+    nodeIndex: 0,
+  };
+  return advanceMultistreet(started, 0);
+}
+
+function applyMultistreetAction(hand: FullHandState, action: string): FullHandState {
+  const spot = multistreetSpot(hand.multistreetId);
+  const index = hand.nodeIndex ?? 0;
+  const node = spot?.nodes[index];
+  if (!spot || !node) return endHand(hand, "Verified line complete", true);
+  const cleaned = {
+    ...hand,
+    history: [...hand.history.filter((line) => !line.endsWith("Take action")), actionText(hand.heroPos, action, node)],
+    street: node.street,
+    board: boardForStreet(spot.id, node.street),
+    potBb: node.potBb,
+  };
+  if (action === "fold") return endHand(cleaned, "Hero folds", false);
+  if (!node.continueActions.includes(action)) {
+    return endHand(cleaned, action === "shove" || action === "call" ? "Showdown" : "Line leaves the verified tree", action === "shove" || action === "call");
+  }
+  return advanceMultistreet(cleaned, index + 1);
+}
+
 export function applyHeroAction(hand: FullHandState, action: string): FullHandState {
+  if (hand.multistreetId) return applyMultistreetAction(hand, action);
   const cleaned = { ...hand, history: hand.history.filter((line) => !line.endsWith("Take action")) };
   if (hand.street === "preflop") {
     if (action === "fold") return endHand({ ...cleaned, history: [...cleaned.history, `${hand.heroPos} Fold`] }, "Hero folds", false);

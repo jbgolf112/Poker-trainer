@@ -9,6 +9,7 @@ import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
 import { availableActions } from "@/lib/poker/hands";
 import { actionLabel, postflopNode } from "@/lib/poker/postflop";
+import { multistreetNode } from "@/lib/poker/multistreet";
 import { rollHundred } from "@/lib/poker/rng";
 import type { StudyTexture } from "@/lib/poker/studyTree";
 import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "@/lib/poker/stacks";
@@ -31,10 +32,12 @@ type Benchmark = {
   freqs: Record<string, number>;
   rawFreqs: Record<string, number>;
   prunedFreqs: Record<string, number>;
-  mda: { pct: Record<string, number> };
+  mda: { pct: Record<string, number>; n?: number | null };
   texture?: string;
   bucket?: string;
   source?: string;
+  poolNote?: string;
+  rangeLevel?: boolean;
 };
 
 type SessionStats = { hands: number; moves: number; score: number; evLostBb: number; grades: Record<string, number> };
@@ -104,6 +107,7 @@ export default function DrillsPage() {
 
   async function loadSpot(next: SpotSpec, keepHand = false) {
     const node = postflopNode(next.nodeId);
+    const multi = multistreetNode(next.nodeId);
     const dealtCards = await api<{
       heroCardsExact: string[];
       villainCardsExact: string[];
@@ -126,12 +130,12 @@ export default function DrillsPage() {
       format: meta.format,
       icmStage: icm,
       heroHand: dealtCards.heroHand,
-      board: node ? dealtCards.board : undefined,
-      texture: node ? dealtCards.texture : undefined,
+      board: multi ? dealtCards.board ?? multi.board : node ? dealtCards.board : undefined,
+      texture: multi || node ? dealtCards.texture : undefined,
       heroCardsExact: dealtCards.heroCardsExact,
       villainCardsExact: dealtCards.villainCardsExact,
-      street: node ? ("flop" as const) : ("preflop" as const),
-      potBb: node?.potBb ?? next.potBb,
+      street: multi ? multi.street : node ? ("flop" as const) : ("preflop" as const),
+      potBb: multi?.potBb ?? node?.potBb ?? next.potBb,
     };
     setSpot(dealt);
     setGrade(null);
@@ -178,7 +182,7 @@ export default function DrillsPage() {
       const spotType = (params.get("type") || "rfi") as SpotSpec["spotType"];
       const nodeId = params.get("nodeId") || undefined;
       const opener = params.get("opener") || undefined;
-      const line = params.get("line") === "3bp" || params.get("line") === "srp" ? params.get("line") : undefined;
+      const line = params.get("line") === "3bp" || params.get("line") === "srp" || params.get("line") === "limp" ? params.get("line") : undefined;
       const heroPriorParam = params.get("heroPrior");
       const heroPrior =
         heroPriorParam === "none" ||
@@ -198,9 +202,9 @@ export default function DrillsPage() {
         format: nextTable === "live_rec" ? "live" : "online",
         icmStage: stage === "final_table" || stage === "bubble" ? stage : "chip_ev",
         nodeId,
-        street: nodeId ? "flop" : "preflop",
+        street: (params.get("street") as SpotSpec["street"]) || (nodeId ? "flop" : "preflop"),
         opener,
-        line: line as "3bp" | "srp" | undefined,
+        line: line as "3bp" | "srp" | "limp" | undefined,
         heroPrior,
       };
     }
@@ -446,8 +450,11 @@ export default function DrillsPage() {
                     {Object.keys(benchmark.mda?.pct ?? {}).length > 0 && (
                       <div className="tiny">
                         Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                        {benchmark.mda.n ? ` · n=${benchmark.mda.n.toLocaleString()}` : ""}
                       </div>
                     )}
+                    {benchmark.poolNote ? <div className="tiny">{benchmark.poolNote}</div> : null}
+                    {benchmark.rangeLevel ? <div className="tiny">Range-level baseline, not a per-hand solver mix.</div> : null}
                   </div>
                 </div>
               )}
@@ -506,6 +513,7 @@ export default function DrillsPage() {
               {spot?.nodeId ? (
                 <p className="tiny">
                   {benchmark?.source ?? "GTO Wizard 1,755-flop report"} · {spot.texture} · {benchmark?.bucket}
+                  {benchmark?.rangeLevel ? " · range-level baseline, not a per-hand solver mix" : ""}
                 </p>
               ) : (
                 <HandMatrix cells={matrix} heroHand={spot?.heroHand} />
@@ -516,8 +524,10 @@ export default function DrillsPage() {
                   {Object.keys(benchmark.mda.pct ?? {}).length > 0 && (
                     <div className="tiny">
                       Human pool {Object.entries(benchmark.mda.pct).filter(([k]) => !k.includes("raise_")).map(([k, v]) => `${k} ${Number(v).toFixed(1)}%`).join(" · ")}
+                      {benchmark.mda.n ? ` · n=${benchmark.mda.n.toLocaleString()}` : ""}
                     </div>
                   )}
+                  {benchmark.poolNote ? <div className="tiny">{benchmark.poolNote}</div> : null}
                 </div>
               )}
               {!spot?.nodeId && (

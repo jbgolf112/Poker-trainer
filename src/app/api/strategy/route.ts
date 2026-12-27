@@ -11,6 +11,8 @@ import {
 } from "@/lib/poker/engine";
 import { benchmarkPayload, matchBenchmark } from "@/lib/poker/gtow";
 import { freqsForBoard, parseCard, postflopNode } from "@/lib/poker/postflop";
+import { exampleMixFor, multistreetNode, pruneMultiFreqs } from "@/lib/poker/multistreet";
+import { poolForMultistreet } from "@/lib/poker/multistreetPool";
 import { markReach, priorReach } from "@/lib/poker/reach";
 import { TOP_POOL_EXPLOITS } from "@/lib/poker/exploits";
 
@@ -62,14 +64,33 @@ export async function POST(request: Request) {
     stackBb: body.spot.stackBb,
     icmStage,
   });
+  const multi = multistreetNode(body.spot.nodeId);
   const node = postflopNode(body.spot.nodeId);
   const board = (body.spot.board ?? []).map(parseCard).filter((c): c is NonNullable<typeof c> => Boolean(c));
   const post = node && board.length === 3 ? freqsForBoard(node, board, cfg.pruneBelow3 !== false) : null;
+  const pool = multi ? poolForMultistreet(multi.id) : null;
+  const example = multi ? exampleMixFor(multi, body.spot.heroCardsExact) : null;
   return json({
     config: cfg,
     matrix,
     grade,
-    benchmark: post
+    benchmark: multi
+      ? {
+          id: multi.id,
+          label: multi.label,
+          freqs: cfg.pruneBelow3 === false ? (example ?? multi.freqs) : pruneMultiFreqs(example ?? multi.freqs),
+          rawFreqs: example ?? multi.freqs,
+          prunedFreqs: pruneMultiFreqs(example ?? multi.freqs),
+          mda: { pct: pool?.pct ?? {}, n: pool?.n ?? null },
+          texture: body.spot.texture,
+          bucket: example ? "Per-combo example" : "Range-level",
+          source: example
+            ? `GTO Wizard Study · ${multi.exampleHandsSource}`
+            : "GTO Wizard Study · range-level baseline",
+          poolNote: pool?.note ?? "",
+          rangeLevel: !example,
+        }
+      : post
       ? {
           id: node!.id,
           label: node!.label,

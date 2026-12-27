@@ -5,6 +5,7 @@ import { defaultConfig, gradeDecision, randomSpot, type IcmStage, type SpotSpec 
 import { GTOW_BENCHMARKS } from "@/lib/poker/gtow";
 import { parseHand } from "@/lib/poker/hands";
 import { postflopQueue } from "@/lib/poker/postflop";
+import { multistreetQueue } from "@/lib/poker/multistreet";
 import { tableMeta, type TableKind } from "@/lib/poker/table";
 
 export const runtime = "nodejs";
@@ -44,6 +45,9 @@ export async function GET(request: Request) {
   );
   if (stackBb != null && Math.abs(stackBb - 30) < 0.6) {
     spots.unshift(...(postflopQueue(format, icm) as SpotSpec[]));
+  }
+  if (stackBb != null) {
+    spots.unshift(...(multistreetQueue(format, icm, stackBb) as SpotSpec[]));
   }
   if (stackBb == null) {
     for (const card of due) {

@@ -1,4 +1,5 @@
 import { postflopNode } from "./postflop";
+import { multistreetNode } from "./multistreet";
 import type { SpotSpec } from "./engine";
 
 const ORDER = ["UTG", "UTG+1", "LJ", "HJ", "CO", "BTN", "SB", "BB"];
@@ -66,12 +67,16 @@ export function preflopHistory(spot: SpotSpec): string[] {
 }
 
 export function actionHistory(spot: SpotSpec): string[] {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) return multi.history;
   const node = postflopNode(spot.nodeId);
   if (node) return [...node.history, `${spot.heroPos} Take action`];
   return preflopHistory(spot);
 }
 
 export function contextLabel(spot: SpotSpec): string {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) return multi.context;
   const node = postflopNode(spot.nodeId);
   if (node) return node.context;
   if (spot.spotType === "facing_3bet") return `${spot.heroPos} vs ${spot.villainPos} · 3-Bet Pot · ${spot.stackBb}bb`;
@@ -82,6 +87,8 @@ export function contextLabel(spot: SpotSpec): string {
 }
 
 export function committedBets(spot: SpotSpec): SeatBet[] {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) return multi.facingBetBb ? [{ pos: multi.villainPos, amount: multi.facingBetBb }] : [];
   const node = postflopNode(spot.nodeId);
   if (node) return node.facingBetBb ? [{ pos: node.villainPos, amount: node.facingBetBb }] : [];
   const bets: SeatBet[] = [
@@ -98,6 +105,8 @@ export function committedBets(spot: SpotSpec): SeatBet[] {
 }
 
 export function potForSpot(spot: SpotSpec): number {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) return multi.potBb;
   const node = postflopNode(spot.nodeId);
   if (node) return node.potBb;
   if (spot.spotType === "facing_3bet") return 8.5;
@@ -107,5 +116,5 @@ export function potForSpot(spot: SpotSpec): number {
 }
 
 export function remainForSpot(spot: SpotSpec): number {
-  return postflopNode(spot.nodeId)?.remainBb ?? spot.stackBb;
+  return multistreetNode(spot.nodeId)?.remainBb ?? postflopNode(spot.nodeId)?.remainBb ?? spot.stackBb;
 }

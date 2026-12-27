@@ -2,6 +2,7 @@ import { buildMatrix, defaultConfig, type IcmStage, type Mix, type SpotSpec } fr
 import { comboCount, HANDS_169 } from "./hands";
 import { pruneMix } from "./gtow";
 import { cardKey, fullDeck, handFromExact, parseCard, textureLabel, textureMatches, primaryBucket, type Card } from "./postflop";
+import { multistreetNode } from "./multistreet";
 
 export type ReachMap = Record<string, number>;
 
@@ -10,7 +11,7 @@ export type HeroPrior = "none" | "open" | "call" | "3bet" | "4bet" | "limp";
 export type DealSpot = Omit<SpotSpec, "heroHand"> & {
   heroHand?: string;
   opener?: string;
-  line?: "3bp" | "srp";
+  line?: "3bp" | "srp" | "limp";
   heroPrior?: HeroPrior;
   texture?: string;
 };
@@ -124,7 +125,41 @@ function inferPrior(spot: DealSpot): HeroPrior {
   return "none";
 }
 
+function limpReach(spot: DealSpot, prune: boolean): ReachMap {
+  return actionReach(baselineMixes(openSpot("SB", spot), prune), LIMP_ACTIONS);
+}
+
+function bbCheckVsLimpReach(spot: DealSpot, prune: boolean): ReachMap {
+  return actionReach(
+    baselineMixes(
+      {
+        spotType: "bb_iso",
+        heroPos: "BB",
+        villainPos: "SB",
+        stackBb: spot.stackBb,
+        format: spot.format ?? "online",
+        icmStage: spot.icmStage ?? "chip_ev",
+      },
+      prune,
+    ),
+    ["check"],
+  );
+}
+
 export function priorReach(spot: DealSpot, prune = true): ReachMap | null {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) {
+    if (multi.spotId === "sb_vs_btn_35bb_3bp" && multi.heroPos === "SB") return threeBetReach("SB", "BTN", spot, prune);
+    if (multi.spotId === "sb_vs_btn_35bb_3bp" && multi.heroPos === "BTN") {
+      return multiply(openReach("BTN", spot, prune), callThreeBetReach("BTN", "SB", spot, prune));
+    }
+    if (multi.spotId === "sb_vs_bb_30bb_limp" && multi.heroPos === "SB") return limpReach(spot, prune);
+    if (multi.spotId === "sb_vs_bb_30bb_limp" && multi.heroPos === "BB") return bbCheckVsLimpReach(spot, prune);
+    if (multi.spotId === "btn_vs_bb_50bb_srp" && multi.heroPos === "BTN") return openReach("BTN", spot, prune);
+    if (multi.spotId === "btn_vs_bb_50bb_srp" && multi.heroPos === "BB") return callReach("BB", "BTN", spot, prune);
+    if (multi.spotId === "co_vs_bb_20bb_srp" && multi.heroPos === "CO") return openReach("CO", spot, prune);
+    if (multi.spotId === "co_vs_bb_20bb_srp" && multi.heroPos === "BB") return callReach("BB", "CO", spot, prune);
+  }
   if (spot.nodeId === "3bp_btn_cbet") {
     return threeBetReach("BTN", "CO", spot, prune);
   }
@@ -175,6 +210,20 @@ export function priorReach(spot: DealSpot, prune = true): ReachMap | null {
 }
 
 export function villainReach(spot: DealSpot, prune = true): ReachMap | null {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) {
+    const villainSpot = { ...spot, heroPos: multi.villainPos, nodeId: multi.id };
+    if (multi.spotId === "sb_vs_btn_35bb_3bp" && multi.villainPos === "SB") return threeBetReach("SB", "BTN", villainSpot, prune);
+    if (multi.spotId === "sb_vs_btn_35bb_3bp" && multi.villainPos === "BTN") {
+      return multiply(openReach("BTN", villainSpot, prune), callThreeBetReach("BTN", "SB", villainSpot, prune));
+    }
+    if (multi.spotId === "sb_vs_bb_30bb_limp" && multi.villainPos === "SB") return limpReach(villainSpot, prune);
+    if (multi.spotId === "sb_vs_bb_30bb_limp" && multi.villainPos === "BB") return bbCheckVsLimpReach(villainSpot, prune);
+    if (multi.spotId === "btn_vs_bb_50bb_srp" && multi.villainPos === "BTN") return openReach("BTN", villainSpot, prune);
+    if (multi.spotId === "btn_vs_bb_50bb_srp" && multi.villainPos === "BB") return callReach("BB", "BTN", villainSpot, prune);
+    if (multi.spotId === "co_vs_bb_20bb_srp" && multi.villainPos === "CO") return openReach("CO", villainSpot, prune);
+    if (multi.spotId === "co_vs_bb_20bb_srp" && multi.villainPos === "BB") return callReach("BB", "CO", villainSpot, prune);
+  }
   if (spot.nodeId === "3bp_btn_cbet") {
     const opened = actionReach(baselineMixes(openSpot("CO", spot), prune), OPEN_ACTIONS);
     const called = actionReach(baselineMixes(facingThreeBetSpot("CO", "BTN", spot), prune), CALL_ACTIONS);
@@ -256,6 +305,20 @@ export function dealForSpot(
 
   const heroReach = priorReach(spot, prune);
   const villainPrior = villainReach(spot, prune);
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) {
+    const boardCards = multi.board.map(parseCard).filter((card): card is Card => Boolean(card));
+    const hero = dealWeighted(heroReach, boardCards);
+    const villain = dealWeighted(villainPrior, [...boardCards, ...hero]);
+    return {
+      heroCardsExact: hero.map(cardKey),
+      villainCardsExact: villain.map(cardKey),
+      heroHand: handFromExact(hero.map(cardKey)),
+      board: multi.board,
+      texture: textureLabel(boardCards.slice(0, 3)),
+      reachApplied: Boolean(heroReach),
+    };
+  }
   const want = keep?.texture ?? spot.texture;
   const attempts = spot.nodeId ? (want && want !== "all" ? 80 : 24) : 1;
 

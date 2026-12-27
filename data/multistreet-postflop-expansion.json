@@ -1,0 +1,73 @@
+{
+  "source": "GTO Wizard Elite Study library (pre-solved), MTT 8-max ChipEV, symmetric stacks, Single Size postflop tree",
+  "power_credits": {"before": 150, "after": 150, "spent": 0},
+  "notes": "All frequencies/EVs read directly from Study Overview/Actions panels. pct_pot = sizing / pot (computed). Library stacks are stored as X.125bb (ante-adjusted) and display as X bb.",
+  "spots": [
+    {
+      "id": "sb_vs_btn_35bb_3bp", "stack_bb": 35, "pot_type": "3-Bet Pot", "matchup": "SB (OOP) vs BTN (IP)",
+      "preflop_line": "UTG-CO fold, BTN Raise 2, SB Raise 6.5, BB fold, BTN Call",
+      "board": {"flop": "Ts3d2c", "turn": "5h", "river": "Jc"},
+      "nodes": [
+        {"street":"flop","actor":"SB","pot_bb":15,"eff_stack_bb":28.5,"actions":[{"label":"Bet 3","bb":3,"pct_pot":20,"freq":99.9,"combos":152.18},{"label":"Check","freq":0.1,"combos":0.15}]},
+        {"street":"flop","actor":"BTN","vs":"Bet 3","pot_bb":18,"eff_stack_bb":28.5,"actions":[{"label":"Raise 8.3","bb":8.3,"freq":0,"combos":0.01},{"label":"Call","freq":92.7,"combos":293.45},{"label":"Fold","freq":7.3,"combos":23.01}]},
+        {"street":"turn","actor":"SB","pot_bb":21,"eff_stack_bb":25.5,"actions":[{"label":"Bet 8.9","bb":8.9,"pct_pot":42.4,"freq":51.4,"combos":75.98},{"label":"Check","freq":48.6,"combos":71.92}]},
+        {"street":"turn","actor":"BTN","vs":"Bet 8.9","pot_bb":29.9,"eff_stack_bb":25.5,"actions":[{"label":"Allin 25.5","bb":25.5,"freq":9.8,"combos":27.92},{"label":"Call","freq":60.0,"combos":171.16},{"label":"Fold","freq":30.2,"combos":86.07}]},
+        {"street":"river","actor":"SB","pot_bb":38.8,"eff_stack_bb":16.6,"actions":[{"label":"Allin 16.6","bb":16.6,"pct_pot":42.8,"freq":74.3,"combos":52.31},{"label":"Check","freq":25.7,"combos":18.13}],
+         "example_hands":[{"hand":"AcKc","mix":{"Allin 16.6":10.8,"Check":89.2}},{"hand":"AdKd","mix":{"Allin 16.6":2.1,"Check":97.9}},{"hand":"AhKh","mix":{"Allin 16.6":0,"Check":100}},{"hand":"AsKs","mix":{"Allin 16.6":0,"Check":100}}],
+         "example_hands_source":"Summary tab rows (per-combo)"}
+      ]
+    },
+    {
+      "id": "sb_vs_bb_30bb_limp", "stack_bb": 30, "pot_type": "Limped Pot", "matchup": "SB (OOP) vs BB (IP)",
+      "preflop_line": "UTG-BTN fold, SB Call (limp), BB Check",
+      "board": {"flop": "As9d7c", "turn": "3h", "river": "Ad"},
+      "nodes": [
+        {"street":"flop","actor":"SB","pot_bb":3,"eff_stack_bb":29,"ev":1.61,"actions":[{"label":"Bet 1.5","bb":1.5,"pct_pot":50,"freq":43.0,"combos":279.87},{"label":"Check","freq":57.0,"combos":371.69}]},
+        {"street":"flop","actor":"BB","vs":"Bet 1.5","pot_bb":4.5,"eff_stack_bb":29,"actions":[{"label":"Raise 5","bb":5,"freq":0,"combos":0.09},{"label":"Call","freq":67.3,"combos":452.74},{"label":"Fold","freq":32.7,"combos":219.95}]},
+        {"street":"turn","actor":"SB","pot_bb":6,"eff_stack_bb":27.5,"ev":2.8,"actions":[{"label":"Bet 6.6","bb":6.6,"pct_pot":110,"freq":27.0,"combos":74.58},{"label":"Check","freq":73.0,"combos":201.93}]},
+        {"street":"turn","actor":"BB","vs":"Check","pot_bb":6,"eff_stack_bb":27.5,"ev":3.86,"actions":[{"label":"Bet 1.5","bb":1.5,"pct_pot":25,"freq":56.9,"combos":251.12},{"label":"Check","freq":43.1,"combos":190.37}]},
+        {"street":"turn","actor":"SB","vs":"Check, Bet 1.5","pot_bb":7.5,"eff_stack_bb":27.5,"actions":[{"label":"Raise 8.7","bb":8.7,"freq":7.5,"combos":15.08},{"label":"Call","freq":58.1,"combos":117.23},{"label":"Fold","freq":34.5,"combos":69.62}]},
+        {"street":"river","actor":"SB","pot_bb":9,"eff_stack_bb":26,"ev":4.58,"actions":[{"label":"Bet 1.8","bb":1.8,"pct_pot":20,"freq":27.7,"combos":31.88},{"label":"Check","freq":72.3,"combos":83.02}]}
+      ]
+    },
+    {
+      "id": "btn_vs_bb_50bb_srp", "stack_bb": 50, "pot_type": "SRP", "matchup": "BB (OOP) vs BTN (IP)",
+      "preflop_line": "UTG-CO fold, BTN Raise 2.1 (solution open size), SB fold, BB Call",
+      "board": {"flop": "Ks7d2c", "turn": "9h", "river": "4s"},
+      "nodes": [
+        {"street":"flop","actor":"BB","pot_bb":5.7,"eff_stack_bb":47.9,"actions":[{"label":"Bet 1.9","freq":0,"combos":0.08},{"label":"Check","freq":100,"combos":863.87}]},
+        {"street":"flop","actor":"BTN","vs":"Check","pot_bb":5.7,"eff_stack_bb":47.9,"actions":[{"label":"Bet 1.9","bb":1.9,"pct_pot":33.3,"freq":96.4,"combos":615.39},{"label":"Check","freq":3.6,"combos":23.14}]},
+        {"street":"flop","actor":"BB","vs":"Bet 1.9","pot_bb":7.6,"eff_stack_bb":47.9,"actions":[{"label":"Raise 3.8","bb":3.8,"freq":28.1,"combos":242.84},{"label":"Call","freq":26.2,"combos":226.06},{"label":"Fold","freq":45.7,"combos":394.97}]},
+        {"street":"turn","actor":"BB","pot_bb":9.5,"eff_stack_bb":46,"actions":[{"label":"Bet 1.9","freq":0,"combos":0.06},{"label":"Check","freq":100,"combos":219.13}]},
+        {"street":"turn","actor":"BTN","vs":"Check","pot_bb":9.5,"eff_stack_bb":46,"actions":[{"label":"Bet 10.8","bb":10.8,"pct_pot":113.7,"freq":48.5,"combos":284.44},{"label":"Check","freq":51.5,"combos":302.24}]},
+        {"street":"turn","actor":"BB","vs":"Bet 10.8","pot_bb":20.3,"eff_stack_bb":46,"actions":[{"label":"Raise 23.3","bb":23.3,"freq":2.6,"combos":5.75},{"label":"Call","freq":43.4,"combos":95.18},{"label":"Fold","freq":53.9,"combos":118.21}]},
+        {"street":"river","actor":"BB","pot_bb":31.1,"eff_stack_bb":35.2,"actions":[{"label":"Bet 6.2","bb":6.2,"pct_pot":19.9,"freq":9.5,"combos":8.82},{"label":"Check","freq":90.5,"combos":84.48}]},
+        {"street":"river","actor":"BTN","vs":"Check","pot_bb":31.1,"eff_stack_bb":35.2,"actions":[{"label":"Allin 35.2","bb":35.2,"pct_pot":113.2,"freq":45.6,"combos":127.98},{"label":"Check","freq":54.4,"combos":152.73}]}
+      ]
+    },
+    {
+      "id": "co_vs_bb_20bb_srp", "stack_bb": 20, "pot_type": "SRP", "matchup": "BB (OOP) vs CO (IP)",
+      "preflop_line": "UTG-HJ fold, CO Raise 2, BTN fold, SB fold, BB Call",
+      "board": {"flop": "Qs8d4c", "turn": "Th", "river": "2s"},
+      "nodes": [
+        {"street":"flop","actor":"BB","pot_bb":5.5,"eff_stack_bb":18,"actions":[{"label":"Allin 18","freq":0,"combos":0},{"label":"Check","freq":100,"combos":810.2}]},
+        {"street":"flop","actor":"CO","vs":"Check","pot_bb":5.5,"eff_stack_bb":18,"actions":[{"label":"Bet 1.1","bb":1.1,"pct_pot":20,"freq":96.9,"combos":365.49},{"label":"Check","freq":3.1,"combos":11.86}]},
+        {"street":"flop","actor":"BB","vs":"Bet 1.1","pot_bb":6.6,"eff_stack_bb":18,"actions":[{"label":"Raise 4","bb":4,"freq":25.7,"combos":208.51},{"label":"Call","freq":38.3,"combos":310.44},{"label":"Fold","freq":35.9,"combos":291.24}]},
+        {"street":"turn","actor":"BB","pot_bb":7.7,"eff_stack_bb":16.9,"actions":[{"label":"Allin 16.9","freq":0,"combos":0},{"label":"Check","freq":100,"combos":302.12}]},
+        {"street":"turn","actor":"CO","vs":"Check","pot_bb":7.7,"eff_stack_bb":16.9,"actions":[{"label":"Bet 5.1","bb":5.1,"pct_pot":66.2,"freq":68.5,"combos":236.33},{"label":"Check","freq":31.5,"combos":108.6}]},
+        {"street":"turn","actor":"BB","vs":"Bet 5.1","pot_bb":12.8,"eff_stack_bb":16.9,"actions":[{"label":"Allin 16.9","bb":16.9,"freq":12.1,"combos":36.48},{"label":"Call","freq":41.9,"combos":126.58},{"label":"Fold","freq":46.0,"combos":139.06}]},
+        {"street":"river","actor":"BB","pot_bb":17.9,"eff_stack_bb":11.8,"actions":[{"label":"Allin 11.8","freq":0,"combos":0},{"label":"Check","freq":100,"combos":124.25}]},
+        {"street":"river","actor":"CO","vs":"Check","pot_bb":17.9,"eff_stack_bb":11.8,"actions":[{"label":"Allin 11.8","bb":11.8,"pct_pot":65.9,"freq":66.3,"combos":156.02},{"label":"Check","freq":33.7,"combos":79.45}],
+         "example_hands":[
+           {"hand":"QhJh","mix":{"Allin 11.8":100,"Check":0},"ev":15.53},
+           {"hand":"QdJd","mix":{"Allin 11.8":100,"Check":0},"ev":16.03},
+           {"hand":"QcJc","mix":{"Allin 11.8":100,"Check":0},"ev":15.47},
+           {"hand":"AsKs","mix":{"Allin 11.8":1.7,"Check":98.3},"ev":0.31},
+           {"hand":"AhKh","mix":{"Allin 11.8":3.5,"Check":96.5},"ev":0.33},
+           {"hand":"AdKd","mix":{"Allin 11.8":0.4,"Check":99.6},"ev":0.31},
+           {"hand":"AcKc","mix":{"Allin 11.8":0.9,"Check":99.1},"ev":0.28}],
+         "example_hands_source":"Summary tab rows (per-combo)"}
+      ]
+    }
+  ]
+}

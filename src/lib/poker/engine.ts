@@ -21,6 +21,8 @@ import {
 } from "./mda";
 import { buildVerifiedRange, matchBenchmark, pruneMix, type GtowFreq } from "./gtow";
 import { freqsForBoard, mixFromFreqs, parseCard, postflopNode, primaryAction, type Card } from "./postflop";
+import { exampleMixFor, multistreetNode, pruneMultiFreqs } from "./multistreet";
+import { poolCite } from "./multistreetPool";
 
 export type Format = "online" | "live";
 export type IcmStage = "chip_ev" | "early" | "mid" | "bubble" | "final_table" | "uneven_ft";
@@ -54,7 +56,23 @@ export type Action =
   | "raise_3.5"
   | "raise_5.6"
   | "raise_8.5"
-  | "raise_13.6";
+  | "raise_13.6"
+  | "bet_3"
+  | "bet_8.9"
+  | "bet_1.5"
+  | "bet_6.6"
+  | "bet_1.8"
+  | "bet_1.9"
+  | "bet_10.8"
+  | "bet_6.2"
+  | "bet_1.1"
+  | "bet_5.1"
+  | "raise_8.3"
+  | "raise_5"
+  | "raise_8.7"
+  | "raise_3.8"
+  | "raise_23.3"
+  | "raise_4";
 export type ViewMode = "gto" | "icm" | "exploit" | "diff";
 
 export type Mix = Partial<Record<Action, number>>;
@@ -114,9 +132,9 @@ export type SpotSpec = {
   openSize?: number;
   nodeId?: string;
   opener?: string;
-  line?: "3bp" | "srp";
+  line?: "3bp" | "srp" | "limp";
   heroPrior?: "none" | "open" | "call" | "3bet" | "4bet" | "limp";
-  street?: "preflop" | "flop";
+  street?: "preflop" | "flop" | "turn" | "river";
   board?: string[];
   texture?: string;
   heroCardsExact?: string[];
@@ -499,14 +517,30 @@ function postflopBoard(spot: Omit<SpotSpec, "heroHand">): Card[] {
   return (spot.board ?? []).map(parseCard).filter((c): c is Card => Boolean(c));
 }
 
-function postflopMix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfig) {
+function postflopMix(spot: Omit<SpotSpec, "heroHand"> & { heroCardsExact?: string[] }, cfg: NodeLockConfig) {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) {
+    const example = exampleMixFor(multi, spot.heroCardsExact);
+    const raw = example ?? multi.freqs;
+    const freqs = pruneOn(cfg) ? pruneMultiFreqs(raw) : { ...raw };
+    const mix = mixFromFreqs(freqs) as Mix;
+    const primary = primaryAction(freqs) as Action;
+    return {
+      node: { id: multi.id, label: multi.label, overall: multi.freqs },
+      picked: { bucket: example ? "Per-combo example" : "Range-level", freqs, raw },
+      mix,
+      primary,
+      multi,
+      example: Boolean(example),
+    };
+  }
   const node = postflopNode(spot.nodeId);
   if (!node) return null;
   const board = postflopBoard(spot);
   const picked = board.length === 3 ? freqsForBoard(node, board, pruneOn(cfg)) : { bucket: "Overall" as const, freqs: node.overall, raw: node.overall };
   const mix = mixFromFreqs(picked.freqs) as Mix;
   const primary = primaryAction(picked.freqs) as Action;
-  return { node, picked, mix, primary };
+  return { node, picked, mix, primary, multi: null, example: false };
 }
 
 export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfig) {
@@ -639,9 +673,13 @@ export function gradeDecision(
       .filter(([, v]) => Number(v) > 0)
       .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
       .join(" · ");
-    const why = `GTO Wizard 1,755-flop LAG-IP report · ${post.node.label} · ${spot.texture ?? post.picked.bucket}: ${freqLine}. These are range-weighted texture frequencies, not combo-level mixes.${
-      rolled ? ` RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} node to ${rec}.` : ""
-    }`;
+    const why = post.multi
+      ? `GTO Wizard Study · ${post.node.label} · ${post.example ? "per-combo Summary tab mix for this exact hand" : "range-level baseline, not a per-hand solver mix"}: ${freqLine}.${
+          post.multi.ev != null ? ` Node EV ${post.multi.ev}.` : ""
+        } ${poolCite(post.multi.id)}${rolled ? ` RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} node to ${rec}.` : ""}`
+      : `GTO Wizard 1,755-flop LAG-IP report · ${post.node.label} · ${spot.texture ?? post.picked.bucket}: ${freqLine}. These are range-weighted texture frequencies, not combo-level mixes.${
+          rolled ? ` RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} node to ${rec}.` : ""
+        }`;
     return {
       correct,
       recommended: rec,

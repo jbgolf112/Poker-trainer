@@ -24,6 +24,10 @@ import { cardsForHand, JESSE_TOP_BLUNDERS, JESSE_TOTALS } from "../src/lib/poker
 import { drillHref, fastFoldHistory, walkStudyTree } from "../src/lib/poker/studyTree";
 import { buildStudyPayload, sliderBaselines } from "../src/lib/poker/studyNode";
 import { evaluateHand } from "../src/lib/poker/handStrength";
+import { MULTISTREET_SPOTS, exampleMixFor, multistreetNode, pruneMultiFreqs } from "../src/lib/poker/multistreet";
+import { poolForMultistreet } from "../src/lib/poker/multistreetPool";
+import { villainReach } from "../src/lib/poker/reach";
+import { startMultistreetHand } from "../src/lib/poker/fullHand";
 
 function assert(cond: unknown, msg: string) {
   if (!cond) throw new Error(msg);
@@ -585,5 +589,145 @@ const replay = replayBlunderHand({
   street: "flop",
 });
 assert(replay.heroHand === "AA", "blunder replay keeps the recorded hand");
+
+assert(MULTISTREET_SPOTS.length === 4, "four verified multi-street spots");
+assert(nearestVerifiedStack(35) === 35, "35bb is a verified ChipEV stack");
+
+const sbFlop = multistreetNode("sb_vs_btn_35bb_3bp_flop_SB_0");
+assert(sbFlop?.freqs.bet_3 === 99.9 && sbFlop.freqs.check === 0.1, "SB 35bb flop c-bet 99.9");
+assert(pruneMultiFreqs(sbFlop!.freqs).check == null && pruneMultiFreqs(sbFlop!.freqs).bet_3 === 100, "Jesse K prune rolls 0.1 check into the 99.9 bet");
+const btnFlop = multistreetNode("sb_vs_btn_35bb_3bp_flop_BTN_1");
+assert(btnFlop?.freqs.call === 92.7 && btnFlop.freqs.fold === 7.3 && btnFlop.freqs["raise_8.3"] === 0, "BTN vs SB 3bb flop bet");
+const sbTurn = multistreetNode("sb_vs_btn_35bb_3bp_turn_SB_2");
+assert(sbTurn?.freqs["bet_8.9"] === 51.4 && sbTurn.freqs.check === 48.6, "SB turn 8.9");
+const sbRiver = multistreetNode("sb_vs_btn_35bb_3bp_river_SB_4");
+assert(sbRiver?.freqs.shove === 74.3 && sbRiver.freqs.check === 25.7, "SB river jam 74.3");
+assert(exampleMixFor(sbRiver!, ["Ac", "Kc"])?.shove === 10.8, "AcKc river example mix");
+assert(exampleMixFor(sbRiver!, ["Ah", "Kh"])?.check === 100, "AhKh river example mix");
+assert(exampleMixFor(sbRiver!, ["As", "Kd"]) == null, "unlisted river combos stay range-level");
+
+const limpFlop = multistreetNode("sb_vs_bb_30bb_limp_flop_SB_0");
+assert(limpFlop?.freqs["bet_1.5"] === 43 && limpFlop.freqs.check === 57 && limpFlop.ev === 1.61, "limp flop 43/57 EV 1.61");
+const limpRiver = multistreetNode("sb_vs_bb_30bb_limp_river_SB_5");
+assert(limpRiver?.freqs["bet_1.8"] === 27.7 && limpRiver.freqs.check === 72.3 && limpRiver.ev === 4.58, "limp river 27.7/72.3 EV 4.58");
+
+const btn50 = multistreetNode("btn_vs_bb_50bb_srp_flop_BTN_1");
+assert(btn50?.freqs["bet_1.9"] === 96.4 && btn50.freqs.check === 3.6, "BTN 50bb flop 1.9");
+const bb50xr = multistreetNode("btn_vs_bb_50bb_srp_flop_BB_2");
+assert(bb50xr?.freqs["raise_3.8"] === 28.1 && bb50xr.freqs.fold === 45.7, "BB 50bb check-raise 28.1");
+const btn50river = multistreetNode("btn_vs_bb_50bb_srp_river_BTN_7");
+assert(btn50river?.freqs.shove === 45.6, "BTN 50bb river jam 45.6");
+
+const co20 = multistreetNode("co_vs_bb_20bb_srp_flop_CO_1");
+assert(co20?.freqs["bet_1.1"] === 96.9, "CO 20bb flop 1.1");
+const bb20xr = multistreetNode("co_vs_bb_20bb_srp_flop_BB_2");
+assert(bb20xr?.freqs.raise_4 === 25.7, "BB 20bb check-raise 25.7");
+const co20river = multistreetNode("co_vs_bb_20bb_srp_river_CO_7");
+assert(co20river?.freqs.shove === 66.3, "CO 20bb river jam 66.3");
+assert(exampleMixFor(co20river!, ["Qh", "Jh"])?.shove === 100, "QhJh river example jam");
+assert(exampleMixFor(co20river!, ["As", "Ks"])?.check === 98.3, "AsKs river example check");
+
+const poolSb = poolForMultistreet(sbFlop!.id);
+assert(poolSb && !poolSb.missing && poolSb.n === 25472 && poolSb.pool === 78.56, "3BP OOP flop c-bet pool");
+const poolBtn = poolForMultistreet(btnFlop!.id);
+assert(poolBtn && poolBtn.n === 20004 && poolBtn.pool === 35.9, "3BP IP fold to flop c-bet pool");
+const poolLimp = poolForMultistreet(limpFlop!.id);
+assert(poolLimp?.missing, "limped pot has no verified pool postflop cell");
+const pool50 = poolForMultistreet(btn50!.id);
+assert(pool50 && pool50.n === 337027 && pool50.pool === 79.7, "SRP 50bb+ IP flop c-bet pool");
+const pool20 = poolForMultistreet(co20!.id);
+assert(pool20 && pool20.n === 186917 && pool20.pool === 77.7, "SRP 18-25bb IP flop c-bet pool");
+const poolRiverLead = poolForMultistreet("btn_vs_bb_50bb_srp_river_BB_6");
+assert(poolRiverLead?.missing, "BB river lead has no matching donk/probe cell");
+
+for (const spot of MULTISTREET_SPOTS) {
+  for (const node of spot.nodes) {
+    const dealSpot = {
+      spotType: node.spotType,
+      heroPos: node.heroPos,
+      villainPos: node.villainPos,
+      stackBb: node.stackBb,
+      format: "online" as const,
+      icmStage: "chip_ev" as const,
+      nodeId: node.id,
+      opener: node.opener,
+      heroPrior: node.heroPrior === "check" ? ("none" as const) : node.heroPrior,
+    };
+    const reach = priorReach(dealSpot, true);
+    const villain = villainReach(dealSpot, true);
+    assert(reach && Object.values(reach).some((value) => value > 0), `${node.id} hero reach`);
+    assert(villain && Object.values(villain).some((value) => value > 0), `${node.id} villain reach`);
+    for (let i = 0; i < 80; i++) {
+      const dealt = dealForSpot(dealSpot, true);
+      assert(dealt.board?.join("") === node.board.join(""), `${node.id} board ${dealt.board?.join("")}`);
+      assert(handInReach(dealt.heroHand, reach), `${node.id} dealt out of range ${dealt.heroHand}`);
+      const villainHand = handFromExact(dealt.villainCardsExact);
+      assert(handInReach(villainHand, villain), `${node.id} villain out of range ${villainHand}`);
+      const used = [...dealt.heroCardsExact, ...dealt.villainCardsExact, ...(dealt.board ?? [])];
+      assert(new Set(used).size === used.length, `${node.id} card collision`);
+    }
+  }
+}
+
+const line35 = [
+  { seat: "UTG", action: "fold", street: "preflop" as const },
+  { seat: "UTG+1", action: "fold", street: "preflop" as const },
+  { seat: "LJ", action: "fold", street: "preflop" as const },
+  { seat: "HJ", action: "fold", street: "preflop" as const },
+  { seat: "CO", action: "fold", street: "preflop" as const },
+  { seat: "BTN", action: "raise", street: "preflop" as const },
+  { seat: "SB", action: "3bet", street: "preflop" as const },
+  { seat: "BB", action: "fold", street: "preflop" as const },
+  { seat: "BTN", action: "call", street: "preflop" as const },
+];
+const tree35 = buildStudyPayload({ stackBb: 35, icm: "chip_ev", table: "gto", prune: false, history: line35, texture: "all" });
+assert(tree35.multiStreetId === "sb_vs_btn_35bb_3bp", "35bb study tree opens the 3-bet pot");
+assert(tree35.current?.nodeId === "sb_vs_btn_35bb_3bp_flop_SB_0", "35bb flop SB node");
+assert(tree35.rawFreqs.bet_3 === 99.9, "study tree keeps exact 99.9 flop bet");
+assert(tree35.drillHref?.includes("nodeId=sb_vs_btn_35bb_3bp_flop_SB_0") && tree35.drillHref.includes("street=flop"), "drill this spot opens the flop node");
+const tree35river = buildStudyPayload({
+  stackBb: 35,
+  icm: "chip_ev",
+  table: "gto",
+  prune: false,
+  history: [
+    ...line35,
+    { seat: "SB", action: "bet_3", street: "flop" },
+    { seat: "BTN", action: "call", street: "flop" },
+    { seat: "SB", action: "bet_8.9", street: "turn" },
+    { seat: "BTN", action: "call", street: "turn" },
+  ],
+  texture: "all",
+});
+assert(tree35river.current?.nodeId === "sb_vs_btn_35bb_3bp_river_SB_4", "35bb study tree reaches the river");
+assert(tree35river.drillHref?.includes("street=river"), "drill this spot opens the river node");
+assert(tree35.matrix.every((cell) => cell.outOfRange || Math.abs((cell.mix.bet_3 ?? 0) - 0.999) < 0.002), "35bb study matrix stays range-level");
+
+const gradedExample = gradeDecision(
+  {
+    spotType: "cbet",
+    heroPos: "SB",
+    villainPos: "BTN",
+    heroHand: "AKs",
+    stackBb: 35,
+    format: "online",
+    icmStage: "chip_ev",
+    nodeId: "sb_vs_btn_35bb_3bp_river_SB_4",
+    heroCardsExact: ["Ac", "Kc"],
+    board: ["Ts", "3d", "2c", "5h", "Jc"],
+  },
+  "check",
+  defaultConfig("online", 35, "chip_ev"),
+);
+assert(gradedExample.why.includes("per-combo"), "example river hand cites the Summary tab mix");
+assert(gradedExample.gto === "check", "AcKc river GTO is check");
+
+const multiStart = startMultistreetHand("sb_vs_btn_35bb_3bp", "SB", {
+  heroCardsExact: ["Ac", "Kc"],
+  villainCardsExact: ["Qh", "Jh"],
+  heroHand: "AKs",
+});
+assert(multiStart.board.join("") === "Ts3d2c", "full hand uses the verified flop");
+assert(multiStart.heroCardsExact.join("") === "AcKc", "full hand keeps the dealt cards");
 
 console.log("all tests passed");

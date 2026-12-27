@@ -12,6 +12,8 @@ import {
   stackBucket,
 } from "./mda";
 import { postflopNode, type PostflopFreqs, type TextureBucket } from "./postflop";
+import { multistreetNode, pruneMultiFreqs } from "./multistreet";
+import { poolForMultistreet } from "./multistreetPool";
 import {
   actionColor,
   actionTitle,
@@ -43,7 +45,7 @@ export type StudyAction = {
 export type StudyColumn = {
   key: string;
   seat: string;
-  street: "preflop" | "flop";
+  street: "preflop" | "flop" | "turn" | "river";
   label: string;
   lockedAction: string | null;
   current: boolean;
@@ -176,6 +178,21 @@ export function resolveNodeFreqs(
   flopLine: "3bp" | "srp" | null,
 ): FreqPack {
   if (node.spotType === "flop_check" && flopLine) return flopCheckFreqs(flopLine, prune);
+  const multi = multistreetNode(node.nodeId);
+  if (multi) {
+    const pool = poolForMultistreet(multi.id);
+    const exampleNote = multi.exampleHands?.length
+      ? ` Range-level baseline. Per-combo mixes exist only for ${multi.exampleHands.map((row) => row.hand).join(", ")}.`
+      : " Range-level baseline. No per-hand solver mixes are saved for this node.";
+    return {
+      raw: { ...multi.freqs },
+      freqs: prune ? pruneMultiFreqs(multi.freqs) : { ...multi.freqs },
+      source: "GTO Wizard Study",
+      n: pool?.n ?? null,
+      note: `${multi.label}.${exampleNote}${multi.ev != null ? ` Node EV ${multi.ev}.` : ""} ${pool?.note ?? ""}`.trim(),
+      sizes: "",
+    };
+  }
   if (node.nodeId) {
     const post = textureFreqs(node.nodeId, texture, prune);
     if (post) return post;
@@ -323,7 +340,25 @@ function verifiedRange(node: StudyNode, stackBb: number, icm: string, prune: boo
   return range;
 }
 
+function rangeLevelMatrix(freqs: Record<string, number>, prune: boolean): StudyMatrixCell[] {
+  const mix = prune ? pruneMultiFreqs(freqs) : { ...freqs };
+  const asMix: Record<string, number> = {};
+  for (const [action, pct] of Object.entries(mix)) asMix[action] = pct / 100;
+  const primary = primaryOf(asMix);
+  return HANDS_169.map((hand) => ({
+    hand,
+    primary,
+    mix: { ...asMix },
+    rawMix: Object.fromEntries(Object.entries(freqs).map(([action, pct]) => [action, pct / 100])),
+    prunedMix: Object.fromEntries(Object.entries(pruneMultiFreqs(freqs)).map(([action, pct]) => [action, pct / 100])),
+    gto: primary,
+    exploit: primary,
+    shifted: false,
+  }));
+}
+
 export function baselineMatrix(node: StudyNode, stackBb: number, icm: string, prune: boolean, freqs: Record<string, number>) {
+  if (multistreetNode(node.nodeId)) return rangeLevelMatrix(freqs, prune);
   const verified = verifiedRange(node, stackBb, icm, prune);
   if (verified) return cellsFromRange(verified, prune);
   if (Object.keys(freqs).length) return cellsFromRange(rangeFromFreqs(freqs, prune), prune);
@@ -449,6 +484,14 @@ function deltaForNode(node: StudyNode, locks: StudyLocks, base: StudyLocks) {
   return 0;
 }
 
+function deltaForMulti(node: StudyNode, locks: StudyLocks, base: StudyLocks) {
+  const multi = multistreetNode(node.nodeId);
+  if (!multi) return 0;
+  if (multi.street === "flop" && multi.spotType === "cbet") return (locks.ipCbet - base.ipCbet) * 0.35;
+  if (multi.street === "turn" || multi.street === "river") return (locks.foldToTurnBarrel - base.foldToTurnBarrel) * 0.35;
+  return (locks.ipCbet - base.ipCbet) * 0.2 + (locks.foldToTurnBarrel - base.foldToTurnBarrel) * 0.2;
+}
+
 function deltaLabel(node: StudyNode, delta: number) {
   const sign = delta >= 0 ? "+" : "";
   const amount = `${sign}${delta.toFixed(1)}%`;
@@ -478,7 +521,7 @@ export function buildStudyPayload(input: {
 
   const columns: StudyColumn[] = walked.nodes.map((node, index) => {
     const pack = resolveNodeFreqs(node, input.stackBb, input.icm, input.table, input.prune, input.texture, walked.flopLine);
-    const exact = node.street === "flop" ? pack.raw : input.prune ? pack.freqs : pack.raw;
+    const exact = node.street !== "preflop" ? pack.raw : input.prune ? pack.freqs : pack.raw;
     const actionIds = Object.keys(exact).length
       ? Object.entries(exact)
           .filter(([, freq]) => freq > 0)
@@ -529,7 +572,7 @@ export function buildStudyPayload(input: {
         Math.abs(input.locks.foldToTurnBarrel - baseLocks.foldToTurnBarrel) >= 0.05),
   );
   if (current && input.locks && locksMoved) {
-    delta = deltaForNode(current, input.locks, baseLocks);
+    delta = multistreetNode(current.nodeId) ? deltaForMulti(current, input.locks, baseLocks) : deltaForNode(current, input.locks, baseLocks);
     if (Math.abs(delta) >= 0.05) matrix = shiftMatrix(matrix, current, delta, input.prune);
     adjusted = true;
   }
@@ -576,6 +619,8 @@ export function buildStudyPayload(input: {
     current,
     closed: walked.closed,
     flopLine: walked.flopLine,
+    multiStreetId: walked.multiStreetId,
+    nodePool: current?.nodeId ? poolForMultistreet(current.nodeId) : null,
     historyLabels: walked.historyLabels,
     source: pack?.source ?? "",
     note: pack?.note ?? "",

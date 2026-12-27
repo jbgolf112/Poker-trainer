@@ -1,3 +1,9 @@
+import { MULTISTREET_SPOTS } from "./multistreet";
+
+const MULTISTREET_ACTIONS: Record<string, string[]> = Object.fromEntries(
+  MULTISTREET_SPOTS.flatMap((spot) => spot.nodes.map((node) => [node.id, node.actions])),
+);
+
 export const RANKS = ["A", "K", "Q", "J", "T", "9", "8", "7", "6", "5", "4", "3", "2"] as const;
 export type Rank = (typeof RANKS)[number];
 
@@ -140,6 +146,8 @@ export type SpotTypeClient =
   | "vs_cbet";
 
 export function availableActions(spotType: SpotTypeClient, nodeId?: string): string[] {
+  const multi = nodeId ? MULTISTREET_ACTIONS[nodeId] : undefined;
+  if (multi) return multi;
   if (nodeId === "3bp_btn_cbet") return ["check", "bet_3.4", "bet_5.4", "bet_9", "bet_13.5", "shove"];
   if (nodeId === "3bp_co_vs_cbet") return ["fold", "call", "raise_8.5", "raise_13.6", "shove"];
   if (nodeId === "srp_btn_cbet") return ["check", "bet_1.4", "bet_2.2", "bet_3.7", "bet_6.4", "shove"];

@@ -667,7 +667,7 @@ textarea, input[type="text"], input[type="number"], select {
     left: auto;
     transform: translateY(-50%);
   }
-  .drill-page .grade-card { padding-bottom: 96px; }
+  .drill-page .grade-card { padding-bottom: 128px; }
   .drill-page .grade-card .freq-bar + .tiny { display: none; }
   .poker-table-oval { inset: 16% 10% 24%; }
   .table-badge { margin-bottom: 4px; }
@@ -685,7 +685,7 @@ textarea, input[type="text"], input[type="number"], select {
   .drill-page .grade-card .why { display: block; max-height: 96px; }
   .drill-page .grade-actions {
     position: sticky;
-    bottom: 68px;
+    bottom: 84px;
     z-index: 18;
     background: var(--bg);
     padding: 8px 0 4px;

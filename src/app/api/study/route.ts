@@ -47,7 +47,10 @@ export async function POST(request: Request) {
         .map((step) => ({
           seat: step.seat,
           action: step.action,
-          street: step.street === "flop" ? ("flop" as const) : ("preflop" as const),
+          street:
+            step.street === "flop" || step.street === "turn" || step.street === "river"
+              ? step.street
+              : ("preflop" as const),
         }))
     : [];
   return json(

@@ -10,9 +10,11 @@ import {
   gradeTurnRiver,
   replayBlunderHand,
   startFullHand,
+  startMultistreetHand,
   type FullHandState,
   type StreetGrade,
 } from "@/lib/poker/fullHand";
+import { MULTISTREET_SPOTS } from "@/lib/poker/multistreet";
 import { cardsForHand, JESSE_TOP_BLUNDERS, parseRecordedBoard } from "@/lib/poker/jesseLeaks";
 import { rollHundred } from "@/lib/poker/rng";
 import type { SpotSpec } from "@/lib/poker/engine";
@@ -48,9 +50,9 @@ function toSpot(hand: FullHandState): SpotSpec {
     stackBb: hand.stackBb,
     format: "online",
     icmStage: "chip_ev",
-    nodeId: hand.street === "flop" ? hand.nodeId : undefined,
-    street: hand.street === "preflop" ? "preflop" : "flop",
-    board: hand.board.slice(0, 3),
+    nodeId: hand.nodeId,
+    street: hand.street === "preflop" || hand.street === "showdown" ? "preflop" : hand.street,
+    board: hand.board,
     heroCardsExact: hand.heroCardsExact,
     villainCardsExact: hand.villainCardsExact,
     potBb: hand.potBb,
@@ -73,20 +75,46 @@ export function FullHandTrainer({
   const [rngRoll, setRngRoll] = useState<number | null>(null);
   const [streetLog, setStreetLog] = useState<string[]>([]);
   const [revealText, setRevealText] = useState("");
+  const [scenario, setScenario] = useState<string>("classic");
+  const [heroSeat, setHeroSeat] = useState<string>("");
 
-  function deal(keepReplay = false) {
+  async function deal(keepReplay = false) {
     const replay = keepReplay && replayRank ? JESSE_TOP_BLUNDERS.find((b) => b.rank === replayRank) : null;
-    const next = replay
-      ? replayBlunderHand({
-          heroPos: replay.heroPos,
-          heroHand: replay.heroHand,
-          heroCardsExact: cardsForHand(replay.heroHand),
-          board: parseRecordedBoard(replay.board).slice(0, replay.street === "flop" ? 3 : replay.street === "turn" ? 4 : replay.street === "river" ? 5 : 0),
-          potType: replay.potType,
-          street: replay.street ?? (replay.board ? "river" : "preflop"),
-        })
-      : startFullHand();
-    setHand(next);
+    if (replay) {
+      const next = replayBlunderHand({
+        heroPos: replay.heroPos,
+        heroHand: replay.heroHand,
+        heroCardsExact: cardsForHand(replay.heroHand),
+        board: parseRecordedBoard(replay.board).slice(0, replay.street === "flop" ? 3 : replay.street === "turn" ? 4 : replay.street === "river" ? 5 : 0),
+        potType: replay.potType,
+        street: replay.street ?? (replay.board ? "river" : "preflop"),
+      });
+      setHand(next);
+    } else if (scenario !== "classic") {
+      const spot = MULTISTREET_SPOTS.find((row) => row.id === scenario) ?? MULTISTREET_SPOTS[0];
+      const seat = heroSeat && spot.seats.includes(heroSeat as "SB") ? heroSeat : spot.seats[0];
+      const first = spot.nodes.find((node) => node.actor === seat) ?? spot.nodes[0];
+      const dealt = await api<{ heroCardsExact: string[]; villainCardsExact: string[]; heroHand: string }>("/api/deal", {
+        method: "POST",
+        body: JSON.stringify({
+          spot: {
+            spotType: first.spotType,
+            heroPos: seat,
+            villainPos: first.villainPos,
+            stackBb: first.stackBb,
+            format: "online",
+            icmStage: "chip_ev",
+            nodeId: first.id,
+            opener: first.opener,
+            heroPrior: first.heroPrior === "check" ? "none" : first.heroPrior,
+          },
+          prune,
+        }),
+      });
+      setHand(startMultistreetHand(spot.id, seat, dealt));
+    } else {
+      setHand(startFullHand());
+    }
     setGrade(null);
     setPendingNext(null);
     setRevealed(false);
@@ -95,9 +123,9 @@ export function FullHandTrainer({
   }
 
   useEffect(() => {
-    deal(Boolean(replayRank));
+    deal(Boolean(replayRank)).catch(() => undefined);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [replayRank, rngOn]);
+  }, [replayRank, rngOn, scenario, heroSeat, prune]);
 
   const actions = useMemo(() => (hand && !grade ? fullHandActions(hand) : []), [hand, grade]);
   const rows = dockRows(actions);
@@ -106,7 +134,7 @@ export function FullHandTrainer({
   async function act(heroAction: string) {
     if (!hand) return;
     let nextGrade: Grade;
-    if (hand.street === "preflop" || (hand.street === "flop" && hand.nodeId && hand.board.length >= 3)) {
+    if (hand.multistreetId || hand.street === "preflop" || (hand.street === "flop" && hand.nodeId && hand.board.length >= 3)) {
       const d = await api<{ grade: Grade }>("/api/drills", {
         method: "POST",
         body: JSON.stringify({ spot: toSpot(hand), heroAction: heroAction === "raise" && hand.spotType === "rfi" ? "raise" : heroAction, view: "exploit", table: "online_pool", rngRoll: rngOn ? rngRoll : null }),
@@ -155,7 +183,7 @@ export function FullHandTrainer({
             className="btn"
             onClick={() => {
               setRevealed(true);
-              if (hand.street === "preflop" || (hand.street === "flop" && hand.nodeId)) {
+              if (hand.multistreetId || hand.street === "preflop" || (hand.street === "flop" && hand.nodeId)) {
                 api<{ benchmark: { rawFreqs?: Record<string, number>; freqs?: Record<string, number> } | null }>("/api/strategy", {
                   method: "POST",
                   body: JSON.stringify({ spot: toSpot(hand), view: "gto", pruneBelow3: prune }),
@@ -171,7 +199,7 @@ export function FullHandTrainer({
                   })
                   .catch(() => undefined);
               } else {
-                setRevealText("Turn and river reveals use the verified 25-35bb MDA line after you act.");
+                setRevealText(hand.multistreetId ? "This node uses the verified GTO Wizard Study range-level baseline." : "Turn and river reveals use the verified 25-35bb MDA line after you act.");
               }
             }}
           >
@@ -179,7 +207,26 @@ export function FullHandTrainer({
           </button>
         )}
       </div>
-      <div className="table-badge table-online_pool">Full Hand · Pre → River</div>
+      <div className="row">
+        <button className={`chip ${scenario === "classic" ? "active" : ""}`} onClick={() => setScenario("classic")}>
+          30bb Full Hand
+        </button>
+        {MULTISTREET_SPOTS.map((spot) => (
+          <button key={spot.id} className={`chip ${scenario === spot.id ? "active" : ""}`} onClick={() => { setScenario(spot.id); setHeroSeat(spot.seats[0]); }}>
+            {spot.stackBb}bb {spot.potType}
+          </button>
+        ))}
+      </div>
+      {scenario !== "classic" && (
+        <div className="row">
+          {(MULTISTREET_SPOTS.find((spot) => spot.id === scenario)?.seats ?? []).map((seat) => (
+            <button key={seat} className={`chip ${heroSeat === seat ? "active" : ""}`} onClick={() => setHeroSeat(seat)}>
+              Hero {seat}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="table-badge table-online_pool">{hand.multistreetId ? "Full Hand · Flop → River" : "Full Hand · Pre → River"}</div>
       <PokerTable
         heroPos={shown.heroPos}
         villainPos={shown.villainPos}

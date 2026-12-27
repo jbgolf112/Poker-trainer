@@ -1,7 +1,7 @@
-export const VERIFIED_STACKS = [4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100] as const;
+export const VERIFIED_STACKS = [4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 35, 40, 50, 60, 80, 100] as const;
 
 export const STACKS_BY_ICM: Record<"chip_ev" | "final_table" | "bubble", number[]> = {
-  chip_ev: [4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100],
+  chip_ev: [4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 35, 40, 50, 60, 80, 100],
   final_table: [10, 15, 20, 30, 40],
   bubble: [25, 40],
 };

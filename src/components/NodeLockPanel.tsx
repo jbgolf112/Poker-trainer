@@ -46,6 +46,7 @@ export function NodeLockPanel({
   adjusted,
   rangeDelta,
   flips,
+  nodePoolNote,
   onChange,
   onResetGto,
   onResetPool,
@@ -55,6 +56,7 @@ export function NodeLockPanel({
   adjusted: boolean;
   rangeDelta: string;
   flips: string[];
+  nodePoolNote?: string;
   onChange: (next: StudyLocks) => void;
   onResetGto: () => void;
   onResetPool: () => void;
@@ -121,6 +123,7 @@ export function NodeLockPanel({
           <p className="tiny">
             Sliders start on the verified 2026 6.8M-hand Online Pool. Moving a slider is an Interactive Exploit Adjustment, not a fresh CFR solve.
           </p>
+          {nodePoolNote ? <p className="tiny">{nodePoolNote}</p> : null}
           {adjusted && <p className="adjust-banner">Interactive Exploit Adjustment{rangeDelta ? ` · ${rangeDelta}` : ""}</p>}
           {rows.map((row) => (
             <label key={row.key} className="slider-row">
