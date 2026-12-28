@@ -1,0 +1,10 @@
+*.mp4
+*.mkv
+*.webm
+*.part
+*.ytdl
+videos*/
+obs*/
+logs*/
+__pycache__/
+*.pid
