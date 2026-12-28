@@ -73,6 +73,7 @@ def _cell(im, x0):
 
 
 def _chips(txt):
+    txt = re.sub(r"\s*[^\d.,\s]$", "", txt)  # a lone stray glyph after the number
     t = re.sub(r"[^\d]", "", txt)
     return int(t) if len(t) >= 3 and re.fullmatch(r"[\d.,\s]+", txt) else None
 
@@ -91,6 +92,8 @@ def read_ticker(im, rd):
                 return []  # a drawn seat that did not read: a short table would shift every position
             break
         seats.append({"name": name, "stack": stack, "badge": _badge(im, x0)})
+    if seats and seats[0]["badge"] in [s["badge"] for s in seats[1:]]:
+        seats[0]["badge"] = None  # the white sponsor logo beside seat 1 can pass for a dealer button
     return assign_positions(seats)
 
 
@@ -244,12 +247,12 @@ def _segments(rows):
     out = []
     for g in segs:
         s = _sig(next(r["table"] for r in g if r.get("table")))
-        old = next((o for o in out if _same(o[0], s)), None)
+        old = next((o for o in reversed(out) if _same(o[0], s)), None)
         if old is None:
             out.append((s, g))
         elif g[0]["t"] - old[1][-1]["t"] < 120:
             old[1].extend(g)
-        elif not _cards(g) & _cards(old[1]):
+        elif _cards(g) and not any(_cards(g) & _cards(o[1]) for o in out if _same(o[0], s)):
             out.append((s, g))  # same stacks again but new cards: a new hand, not a replay
     segs = [g for _, g in out]
     # The ticker moves to the next hand a moment before the old pods clear.
@@ -269,11 +272,14 @@ def _match(name, seats):
     if len(k) < 2:
         return None
     ks = [_key(s["name"]) for s in seats]
-    clipped = [i for i, x in enumerate(ks) if len(x) >= 5 and x != k and x in k]
-    if len(clipped) == 1 and k not in ks:
-        return clipped[0]
     d = sorted((_lev(k, x), i) for i, x in enumerate(ks))
-    if d[0][0] > max(1, len(k) // 4) or (len(d) > 1 and d[1][0] == d[0][0]):
+    tied = len(d) > 1 and d[1][0] == d[0][0]
+    if d[0][0] <= 1 and len(k) >= 4 and not tied:
+        return d[0][1]
+    clipped = [i for i, x in enumerate(ks) if len(x) >= 5 and x in k]
+    if len(clipped) == 1:
+        return clipped[0]
+    if d[0][0] > max(1, len(k) // 4) or tied:
         return None
     return d[0][1]
 
@@ -300,7 +306,7 @@ def _seat_ring(rows):
 
 
 def _settled_pots(rows):
-    """Pot per frame, kept only when a neighbouring read agrees, so one misread cannot stick."""
+    """Pot per frame, kept only when a neighbouring frame agrees, so a one-frame misread cannot stick."""
     reads = [(i, r["pot"]) for i, r in enumerate(rows) if r.get("pot")]
     out = [None] * len(rows)
     for k, (i, v) in enumerate(reads):
