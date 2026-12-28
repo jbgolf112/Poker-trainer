@@ -1,0 +1,171 @@
+{
+ "updated": "2026-12-28T14:53:25-07:00",
+ "batch": "2026 live NLH MTT, 5 calibrated channels",
+ "queue_streams": 43,
+ "queue_hours": 181.79,
+ "status_counts": {
+  "done": 1,
+  "extracting": 1,
+  "downloaded": 2,
+  "pending": 37,
+  "skipped": 2
+ },
+ "overall": {
+  "streams_done": 1,
+  "hours_scraped": 3.14,
+  "hands_exported": 77,
+  "hands_parsed_ok": 77,
+  "headers_ok": 77,
+  "parser_crashes": 0,
+  "hands_with_duplicate_cards": 0,
+  "hands_with_button_seat_0": 0,
+  "hands_with_placeholder_blind_seat": 0,
+  "hands_per_video_hour": 24.51,
+  "streets": {
+   "flop": 40,
+   "turn": 32,
+   "river": 21,
+   "preflop_only": 37
+  },
+  "vpip": {
+   "player_hands": 264,
+   "vpip": 114,
+   "pct": 43.2
+  },
+  "rfi": {
+   "opps": 186,
+   "raises": 92,
+   "pct": 49.5
+  },
+  "threebet_vs_rfi": {
+   "opps": 88,
+   "threebets": 14,
+   "pct": 15.9
+  },
+  "flop_cbet": {
+   "opps": 43,
+   "cbets": 37,
+   "pct": 86.0
+  }
+ },
+ "by_tier": {
+  "live_mtt_main": {
+   "streams_done": 1,
+   "hours_scraped": 3.14,
+   "hands_exported": 77,
+   "hands_parsed_ok": 77,
+   "headers_ok": 77,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 24.51,
+   "streets": {
+    "flop": 40,
+    "turn": 32,
+    "river": 21,
+    "preflop_only": 37
+   },
+   "vpip": {
+    "player_hands": 264,
+    "vpip": 114,
+    "pct": 43.2
+   },
+   "rfi": {
+    "opps": 186,
+    "raises": 92,
+    "pct": 49.5
+   },
+   "threebet_vs_rfi": {
+    "opps": 88,
+    "threebets": 14,
+    "pct": 15.9
+   },
+   "flop_cbet": {
+    "opps": 43,
+    "cbets": 37,
+    "pct": 86.0
+   }
+  }
+ },
+ "by_channel": {
+  "PokerGO": {
+   "streams_done": 1,
+   "hours_scraped": 3.14,
+   "hands_exported": 77,
+   "hands_parsed_ok": 77,
+   "headers_ok": 77,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 24.51,
+   "streets": {
+    "flop": 40,
+    "turn": 32,
+    "river": 21,
+    "preflop_only": 37
+   },
+   "vpip": {
+    "player_hands": 264,
+    "vpip": 114,
+    "pct": 43.2
+   },
+   "rfi": {
+    "opps": 186,
+    "raises": 92,
+    "pct": 49.5
+   },
+   "threebet_vs_rfi": {
+    "opps": 88,
+    "threebets": 14,
+    "pct": 15.9
+   },
+   "flop_cbet": {
+    "opps": 43,
+    "cbets": 37,
+    "pct": 86.0
+   }
+  }
+ },
+ "streams": [
+  {
+   "seq": 1,
+   "video_id": "oLeipS_cCgI",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE]",
+   "hours": 3.14,
+   "hands_exported": 77,
+   "hands_parsed_ok": 77,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 43.2,
+   "rfi_pct": 49.5,
+   "threebet_pct": 15.9,
+   "flop_cbet_pct": 86.0,
+   "card_rank_counts": {
+    "2": 2272,
+    "3": 1637,
+    "4": 3563,
+    "5": 3543,
+    "6": 2386,
+    "7": 2640,
+    "8": 2865,
+    "9": 3027,
+    "A": 3999,
+    "J": 3890,
+    "K": 3830,
+    "Q": 3356,
+    "T": 2692
+   },
+   "tch_rank_check": null
+  }
+ ],
+ "failed": [],
+ "total_streams_done": 1,
+ "hours_scraped": 3.14,
+ "hands_exported": 77,
+ "hands_parsed": 77,
+ "duplicate_card_count": 0
+}
