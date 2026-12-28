@@ -151,9 +151,25 @@ def blinds_cached(im, box):
     _BLIND_PREV["txt"]=txt
     return txt
 
+def run_span_pokergo(video, out, fps, start, dur, cards):
+    from pokergo import LineReader, read_frame
+    cv2.setNumThreads(1)
+    rd = LineReader()
+    t0 = time.time(); n = 0; skipped = 0
+    with open(out, "w", encoding="utf-8") as fo:
+        for t, im in frames(video, fps, start, dur):
+            r = read_frame(im, cards, rd)
+            skipped += not r["table"]
+            fo.write(json.dumps({"t": round(t, 2), **r}) + "\n")
+            n += 1
+    return {"frames": n, "seconds": round(time.time() - t0, 1), "no_card_frames_ocr_skipped": skipped,
+            "ocr_calls": rd.calls, "ocr_cache_hits": rd.hits}
+
 def run_span(video, style, out, fps, start, dur):
     rd = CardReader(style)
     L = LAYOUTS[style]
+    if style == "pokergo":
+        return run_span_pokergo(video, out, fps, start, dur, rd)
     ocr = RegionCache(OCR())
     posr = None
     if style == "wsop":

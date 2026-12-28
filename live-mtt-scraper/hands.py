@@ -852,6 +852,9 @@ def arrange_seats(h):
     overlay dropped folded players, a placeholder seat keeps the blind structure valid
     for the MDA parser; placeholders are listed in the returned notes.
     """
+    if h.get("style") == "pokergo":
+        from pokergo import seat_order
+        return seat_order(h)
     players = [dict(p) for p in (h["players"] or [])]
     for i, p in enumerate(players, 1):
         p["_name"] = _pname(p, i)
@@ -1012,6 +1015,8 @@ def to_ps(h, n):
                 continue
             else:
                 txt = f"{nm}: {verb}"
+            if a.get("allin") and amt:
+                txt += " and is all-in"
             streets[key].append((a["t"], txt))
     _fill_call_amounts.bb = bb
     _fill_call_amounts(streets)
@@ -1049,25 +1054,31 @@ def main():
     ap.add_argument("--title", default="")
     a = ap.parse_args()
     rows = load(a.obs)
-    segs = segment_hands(rows)
     meta = {"style": a.style, "tier": a.tier, "video_id": a.video_id, "title": a.title}
-    hands = [build_hand(s, i + 1, meta) for i, s in enumerate(segs)]
-    hands = [h for h in hands if h["players"]]
-    canonical_names(hands)
-    for h in hands:
-        _infer_folds(h)
-    for h in hands:
-        for p in h["players"]:
-            _suppress_allin_repeats([p])
-            st = _starting_stack(p, h.get("blinds"))
-            if st:
-                p["stack_observed"] = p.get("stack")
-                p["stack"] = st
-        _fix_amounts(h["players"], h.get("blinds"))
-        _fix_self_calls(h["players"])
-        for p in h["players"]:
-            p.pop("_timeline", None)
-            p.pop("_key", None)
+    if a.style == "pokergo":
+        from pokergo import build_hands
+        hands, dropped = build_hands(rows, meta)
+        if dropped:
+            print(f"dropped {dropped} hands with conflicting card reads")
+    else:
+        segs = segment_hands(rows)
+        hands = [build_hand(s, i + 1, meta) for i, s in enumerate(segs)]
+        hands = [h for h in hands if h["players"]]
+        canonical_names(hands)
+        for h in hands:
+            _infer_folds(h)
+        for h in hands:
+            for p in h["players"]:
+                _suppress_allin_repeats([p])
+                st = _starting_stack(p, h.get("blinds"))
+                if st:
+                    p["stack_observed"] = p.get("stack")
+                    p["stack"] = st
+            _fix_amounts(h["players"], h.get("blinds"))
+            _fix_self_calls(h["players"])
+            for p in h["players"]:
+                p.pop("_timeline", None)
+                p.pop("_key", None)
     texts = [to_ps(h, i) for i, h in enumerate(hands, 1)]
     with open(a.prefix + ".jsonl", "w", encoding="utf-8") as fo:
         for h in hands:

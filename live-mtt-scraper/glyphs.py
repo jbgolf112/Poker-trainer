@@ -77,3 +77,15 @@ def norm(m, size=32):
     y=(size-nh)//2; x=(size-nw)//2
     out[y:y+nh,x:x+nw]=r
     return out
+
+def level_card(c):
+    """PokerGO cards are light grey, and grey-black once dimmed at showdown. Scale the card
+    face to white so card_like / split_card thresholds hold. None if there is no flat face."""
+    if c is None or c.size==0: return None
+    g=cv2.cvtColor(c,cv2.COLOR_BGR2GRAY)
+    sat=cv2.cvtColor(c,cv2.COLOR_BGR2HSV)[...,1]
+    face=g[(sat<45)&(g>70)]
+    if face.size < 0.4*g.size: return None
+    bg=float(np.median(face))
+    if (np.abs(face.astype(np.float32)-bg)<0.14*bg).mean() < 0.7: return None
+    return np.clip(c.astype(np.float32)*(235.0/bg),0,255).astype(np.uint8)
