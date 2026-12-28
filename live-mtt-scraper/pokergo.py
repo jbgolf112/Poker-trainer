@@ -403,7 +403,8 @@ def _collect(rows, seats):
             cur = (a, amt, bn)
             old = last[i]
             prev = next((e for e in reversed(acts) if e["seat"] == i and e["action"] != "pot"), None)
-            if prev and prev["action"] == a and prev["board_n"] == bn and _cut_off(prev["amount"], amt) and r["t"] - prev["t"] <= 4:
+            if prev and prev["action"] == a and prev["board_n"] == bn and _cut_off(prev["amount"], amt) and r["t"] - prev["t"] <= 4 \
+                    and not any(e["t"] >= prev["t"] and e["seat"] != i and e["amount"] and e["action"] != "pot" for e in acts):
                 prev["amount"] = amt  # the first read caught the label while it was fading in
                 last[i] = cur
                 continue
@@ -583,7 +584,9 @@ def _replay(seats, vis, acts, bb, sb, max_bn):
 
 def _pot_agrees(rows, seats, order, sb, bb):
     """Compare recorded chips with the largest pot shown, to catch actions that were off screen."""
-    shown = max((p for p in _settled_pots(rows) if p), default=0)
+    start = min((o["t"] for o in order if not o.get("inferred")), default=0) - 1
+    # Before the first action the previous hand's pot can still be on screen.
+    shown = max((p for r, p in zip(rows, _settled_pots(rows)) if p and r["t"] >= start), default=0)
     if not shown:
         return True
     put, last = {}, 0
