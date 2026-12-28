@@ -5,14 +5,14 @@ import { POSITIONS_8 } from "@/lib/poker/hands";
 import { parseCard, type Card } from "@/lib/poker/postflop";
 
 const SLOTS = [
-  { x: 50, y: 86 },
-  { x: 20, y: 74 },
-  { x: 8, y: 50 },
-  { x: 20, y: 24 },
-  { x: 50, y: 12 },
-  { x: 80, y: 24 },
-  { x: 92, y: 50 },
-  { x: 80, y: 74 },
+  { x: 50, y: 72 },
+  { x: 24, y: 72 },
+  { x: 14, y: 50 },
+  { x: 24, y: 26 },
+  { x: 50, y: 14 },
+  { x: 76, y: 26 },
+  { x: 86, y: 50 },
+  { x: 76, y: 72 },
 ];
 
 const PIPS: Record<Card["suit"], string> = { s: "♠", h: "♥", d: "♦", c: "♣" };
@@ -105,6 +105,7 @@ export function PokerTable({
   rngRoll,
   showdown,
   foldedPositions,
+  toCallBb,
 }: {
   heroPos: string;
   villainPos: string;
@@ -120,6 +121,7 @@ export function PokerTable({
   rngRoll?: number | null;
   showdown?: boolean;
   foldedPositions?: string[];
+  toCallBb?: number;
 }) {
   const [compact, setCompact] = useState(false);
   useEffect(() => {
@@ -135,6 +137,10 @@ export function PokerTable({
   const cardsLeft = (villainSeat?.x ?? 80) >= 50;
   const dealerClass = dealerSide(btn, heroPos, cardsLeft);
   const foldedSet = new Set(foldedPositions ?? []);
+  const heroBet = bets?.find((b) => b.pos === heroPos)?.amount ?? 0;
+  const villainBet = bets?.find((b) => b.pos === villainPos)?.amount ?? 0;
+  const toCall = toCallBb ?? Math.max(0, villainBet - heroBet);
+  const potOdds = toCall > 0 ? Math.round((toCall / (potBb + toCall)) * 100) : 0;
 
   return (
     <div className="poker-table">
@@ -158,11 +164,11 @@ export function PokerTable({
         return (
           <div key={seat.pos}>
             <div className={cls} style={{ left: `${seat.x}%`, top: `${seat.y}%` }}>
-              <div className="seat-pos">{seat.pos}</div>
-              <div className="seat-stack">{folded ? "FOLD" : `${stack}bb`}</div>
+              <div className="seat-pos">{seat.pos === "UTG+1" ? "UTG1" : seat.pos}</div>
+              <div className="seat-stack">{folded ? "Fold" : stack}</div>
               {seat.pos === "BTN" && <span className={`dealer-btn ${dealerClass}`}>D</span>}
             </div>
-            {seat.pos !== heroPos && !folded && (
+            {seat.pos === villainPos && !folded && (
               <div className={`villain-cards ${villain ? "" : "side-cards"}`} style={{ left: `${cardsAt.x}%`, top: `${cardsAt.y}%` }}>
                 {showVillainFace ? <HoleCards hand="" exact={villainCardsExact} small /> : <BackCards small />}
               </div>
@@ -177,12 +183,15 @@ export function PokerTable({
         );
       })}
       <div className="pot">
-        <div className="tiny context-label">{context}</div>
-        <div className="pot-size">{potBb.toFixed(1)}bb</div>
+        <div className="eff-stack">{stack}bb</div>
+        <div className="pot-size">
+          {potBb.toFixed(1)}bb{potOdds > 0 ? <span className="pot-odds"> {potOdds}%</span> : null}
+        </div>
+        {toCall > 0 ? <div className="to-call">{toCall} to call</div> : <div className="tiny context-label">{context}</div>}
         {board && board.length > 0 && <BoardCards board={board} />}
         {rngRoll != null && <div className="rng-pill">RNG {rngRoll}</div>}
       </div>
-      <div className={`hero-cluster ${cardsLeft ? "cards-left" : "cards-right"}`}>
+      <div className="hero-cluster" data-hero-seat={heroPos}>
         {bets?.find((b) => b.pos === heroPos) && (
           <div className="chip-bet hero-bet">
             <span className="chip-dot" />

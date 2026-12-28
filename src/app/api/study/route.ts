@@ -6,7 +6,7 @@ import type { TableKind } from "@/lib/poker/table";
 
 export const runtime = "nodejs";
 
-const TABLES: TableKind[] = ["gto", "online_pool", "live_rec"];
+const TABLES: TableKind[] = ["gto", "online_pool", "live_rec", "live_hl"];
 const TEXTURES: StudyTexture[] = ["all", "a_high", "k_high", "paired", "monotone", "connected", "low"];
 
 function asLocks(value: unknown): StudyLocks | null {

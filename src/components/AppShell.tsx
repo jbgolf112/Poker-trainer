@@ -8,30 +8,31 @@ import { api } from "@/lib/client";
 type Player = { id: string; name: string };
 
 const TABS = [
-  { href: "/", label: "Practice", match: ["/", "/drills"] },
-  { href: "/spots", label: "Study", match: ["/spots"] },
-  { href: "/exploits", label: "Exploits", match: ["/exploits", "/mda", "/workshop"] },
-  { href: "/hands", label: "Hands", match: ["/hands", "/live", "/library", "/upload"] },
+  { href: "/", label: "Practice", match: ["/", "/drills", "/mistakes"] },
+  { href: "/spots", label: "Study", match: ["/spots", "/workshop"] },
+  { href: "/exploits", label: "Live vs Online", match: ["/exploits", "/mda"] },
+  { href: "/live", label: "Log Hand", match: ["/live", "/hands", "/library", "/upload"] },
 ];
+
+function shortName(name: string) {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length === 1) return parts[0];
+  return `${parts[0]} ${parts[parts.length - 1][0]}`;
+}
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const [players, setPlayers] = useState<Player[]>([]);
   const [active, setActive] = useState("");
-  const [prune, setPrune] = useState(true);
+  const drill = path === "/drills" || path === "/";
 
   useEffect(() => {
-    const stored = window.localStorage.getItem("jesse-prune");
-    if (stored === "0") setPrune(false);
     api<{ players: Player[]; activePlayerId: string }>("/api/session")
       .then((d) => {
         setPlayers(d.players);
         setActive(d.activePlayerId);
       })
       .catch(() => undefined);
-    const onPrune = () => setPrune(window.localStorage.getItem("jesse-prune") !== "0");
-    window.addEventListener("prune-changed", onPrune);
-    return () => window.removeEventListener("prune-changed", onPrune);
   }, []);
 
   async function switchPlayer(id: string) {
@@ -41,12 +42,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${drill ? "drill-shell" : ""}`}>
       <header className="topbar">
-        <div className="brand">
-          <strong>MTT EXPLOIT</strong>
-          <span className="format-pill">MTT · 8-Max</span>
-        </div>
+        <Link href="/" className="brand">
+          <span className="brand-mark">W</span>
+          <strong>MTT Trainer</strong>
+        </Link>
         <nav className="top-tabs">
           {TABS.map((tab) => (
             <Link key={tab.href} href={tab.href} className={tab.match.includes(path) ? "active" : ""}>
@@ -57,20 +58,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="player-switch">
           {players.map((p) => (
             <button key={p.id} className={p.id === active ? "active" : ""} onClick={() => switchPlayer(p.id)}>
-              {p.name.split(" ").slice(-1)[0]}
+              {shortName(p.name)}
             </button>
           ))}
-          <span className={`prune-pill ${prune ? "on" : ""}`}>{prune ? "Jesse K <3% on" : "Jesse K <3% off"}</span>
         </div>
       </header>
       <main className="main">{children}</main>
-      <nav className="bottom-nav">
-        {TABS.map((tab) => (
-          <Link key={tab.href} href={tab.href} className={tab.match.includes(path) ? "active" : ""}>
-            {tab.label}
-          </Link>
-        ))}
-      </nav>
+      {!drill && (
+        <nav className="bottom-nav">
+          {TABS.map((tab) => (
+            <Link key={tab.href} href={tab.href} className={tab.match.includes(path) ? "active" : ""}>
+              {tab.label}
+            </Link>
+          ))}
+        </nav>
+      )}
     </div>
   );
 }

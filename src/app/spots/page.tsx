@@ -62,9 +62,10 @@ type StudyPayload = {
 };
 
 const TABLE_LABEL: Record<TableKind, string> = {
-  gto: "GTO Baseline",
-  online_pool: "2026 Online Pool",
-  live_rec: "Live Passive Rec",
+  gto: "MTT • ChipEV",
+  online_pool: "Online 2026 Pool",
+  live_rec: "Live Low-Mid",
+  live_hl: "Live High-Limit Crushers",
 };
 
 export default function SpotsPage() {

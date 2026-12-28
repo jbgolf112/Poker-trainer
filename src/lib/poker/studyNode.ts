@@ -231,14 +231,16 @@ export function resolveNodeFreqs(
     return {
       raw,
       freqs: pruneMap(raw, prune),
-      source: table === "live_rec" ? "2026 Online Pool · Live uses labeled heuristic" : "2026 Online Pool",
+      source: table === "live_rec" || table === "live_hl" ? "2026 Online Pool · Live uses labeled heuristic" : "2026 Online Pool",
       n: cell.n,
       note:
         table === "gto"
           ? "No verified GTO frequency for this seat. Showing the 2026 pool cell."
-          : table === "live_rec"
-            ? "Live Passive Rec is a labeled heuristic profile. Column frequencies are the verified 2026 pool cell."
-            : `2026 pool ${stackBucket(stackBb)}`,
+          : table === "live_hl"
+            ? "Live High-Limit Crushers is a labeled heuristic profile. There is no separate high-limit MDA sample. Column frequencies are the verified 2026 pool cell."
+            : table === "live_rec"
+              ? "Live Low-Mid is a labeled heuristic profile. Column frequencies are the verified 2026 pool cell."
+              : `2026 pool ${stackBucket(stackBb)}`,
       sizes: "",
     };
   }

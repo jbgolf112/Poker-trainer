@@ -1,6 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { autoDelayMs, type AutoNewHand } from "@/lib/drillSettings";
+import { isLiveTable, type TableKind } from "@/lib/poker/table";
 import { ExploitFeedback } from "@/components/ExploitFeedback";
 import { PokerTable } from "@/components/PokerTable";
 import { api } from "@/lib/client";
@@ -28,18 +30,11 @@ function actionClass(action: string) {
   return "act-call";
 }
 
-function dockRows(actions: string[]) {
-  const passive = actions.filter((a) => a === "fold" || a === "check" || a === "call" || a === "limp");
-  const aggressive = actions.filter((a) => a !== "fold" && a !== "check" && a !== "call" && a !== "limp");
-  return { passive, aggressive };
-}
-
 function gradeLabel(grade: Grade) {
-  if (grade.correct && grade.evLossBb <= 0) return "Best";
-  if (grade.correct) return "Correct";
-  if (grade.evLossBb < 0.35) return "Inaccuracy";
-  if (grade.evLossBb < 1.2) return "Wrong";
-  return "Blunder";
+  if (grade.correct && grade.evLossBb <= 0) return "BEST MOVE";
+  if (grade.correct) return "CORRECT";
+  if (grade.evLossBb < 0.35) return "INACCURACY";
+  return "BLUNDER";
 }
 
 function toSpot(hand: FullHandState): SpotSpec {
@@ -64,18 +59,22 @@ export function FullHandTrainer({
   replayRank,
   prune,
   rngOn,
-  autoNext = false,
+  autoNewHand = "off",
   section = null,
   initialSpot = null,
   fromPreflop = false,
+  streetOnly = false,
+  table = "online_pool",
 }: {
   replayRank?: number | null;
   prune: boolean;
   rngOn: boolean;
-  autoNext?: boolean;
+  autoNewHand?: AutoNewHand;
   section?: string | null;
   initialSpot?: string | null;
   fromPreflop?: boolean;
+  streetOnly?: boolean;
+  table?: TableKind;
 }) {
   const visibleSpots = MULTISTREET_SPOTS.filter((spot) => {
     if (section === "3bp") return spot.potType === "3-Bet Pot";
@@ -90,11 +89,20 @@ export function FullHandTrainer({
   const [streetLog, setStreetLog] = useState<string[]>([]);
   const [revealText, setRevealText] = useState("");
   const [scenario, setScenario] = useState<string>(initialSpot || (section === "3bp" || section === "postflop" ? MULTISTREET_SPOTS.find((spot) => (section === "3bp" ? spot.potType === "3-Bet Pot" : spot.potType !== "3-Bet Pot"))?.id ?? "classic" : "classic"));
-  const [holdHand, setHoldHand] = useState(false);
   const [preflopPending, setPreflopPending] = useState(false);
   const [heroSeat, setHeroSeat] = useState<string>("");
+  const [dealError, setDealError] = useState("");
+  const [handSeq, setHandSeq] = useState(0);
+  const [countdown, setCountdown] = useState(0);
+  const advancing = useRef(false);
+  const advanceRef = useRef<() => void>(() => undefined);
 
   async function deal(keepReplay = false) {
+    if (advancing.current) return;
+    advancing.current = true;
+    setDealError("");
+    setCountdown(0);
+    try {
     const replay = keepReplay && replayRank ? JESSE_TOP_BLUNDERS.find((b) => b.rank === replayRank) : null;
     if (replay) {
       const next = replayBlunderHand({
@@ -165,6 +173,7 @@ export function FullHandTrainer({
         setRevealed(false);
         setStreetLog([]);
         setRngRoll(rngOn ? rollHundred() : null);
+        setHandSeq((n) => n + 1);
         return;
       }
       setPreflopPending(false);
@@ -196,19 +205,30 @@ export function FullHandTrainer({
     setRevealed(false);
     setStreetLog([]);
     setRngRoll(rngOn ? rollHundred() : null);
+    setHandSeq((n) => n + 1);
+    } catch (error) {
+      setDealError(error instanceof Error ? error.message : "Could not deal the next hand");
+    } finally {
+      advancing.current = false;
+    }
   }
 
   useEffect(() => {
-    deal(Boolean(replayRank)).catch(() => undefined);
+    void deal(Boolean(replayRank));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [replayRank, rngOn, scenario, heroSeat, prune]);
 
   const actions = useMemo(() => (hand && !grade ? fullHandActions(hand) : []), [hand, grade]);
-  const rows = dockRows(actions);
   const showSpoilers = Boolean(grade) || revealed;
 
+  function finishStreet(next: FullHandState) {
+    if (!streetOnly || next.ended) return next;
+    return { ...next, ended: true, endReason: next.endReason || "Street complete" };
+  }
+
   async function act(heroAction: string) {
-    if (!hand) return;
+    if (!hand || grade) return;
+    try {
     let nextGrade: Grade;
     if (preflopPending && hand.street === "preflop") {
       const d = await api<{ grade: Grade }>("/api/drills", {
@@ -218,13 +238,15 @@ export function FullHandTrainer({
       nextGrade = d.grade;
       const continues = heroAction === "call" || heroAction === "3bet";
       const spot = MULTISTREET_SPOTS.find((row) => row.id === hand.multistreetId);
-      const advanced = continues && spot
-        ? startMultistreetHand(spot.id, hand.heroPos, {
-            heroCardsExact: hand.heroCardsExact ?? [],
-            villainCardsExact: hand.villainCardsExact ?? [],
-            heroHand: hand.heroHand,
-          })
-        : { ...hand, ended: true, history: [...hand.history, `${hand.heroPos} ${heroAction}`] };
+      const advanced = finishStreet(
+        continues && spot
+          ? startMultistreetHand(spot.id, hand.heroPos, {
+              heroCardsExact: hand.heroCardsExact ?? [],
+              villainCardsExact: hand.villainCardsExact ?? [],
+              heroHand: hand.heroHand,
+            })
+          : { ...hand, ended: true, history: [...hand.history, `${hand.heroPos} ${heroAction}`] },
+      );
       setGrade(nextGrade);
       setPendingNext(advanced);
       setStreetLog((log) => [`preflop ${hand.heroHand} ${heroAction} · ${nextGrade.evLossBb.toFixed(2)}bb`, ...log].slice(0, 8));
@@ -239,10 +261,13 @@ export function FullHandTrainer({
     } else {
       nextGrade = gradeTurnRiver(hand, heroAction);
     }
-    const advanced = applyHeroAction(hand, heroAction);
+    const advanced = finishStreet(applyHeroAction(hand, heroAction));
     setGrade(nextGrade);
     setPendingNext(advanced);
     setStreetLog((log) => [`${hand.street} ${hand.heroHand} ${heroAction} · ${nextGrade.evLossBb.toFixed(2)}bb`, ...log].slice(0, 8));
+    } catch (error) {
+      setDealError(error instanceof Error ? error.message : "Could not grade this action");
+    }
   }
 
   function continueHand() {
@@ -255,17 +280,39 @@ export function FullHandTrainer({
     setRngRoll(rngOn ? rollHundred() : null);
   }
 
-  useEffect(() => {
-    if (!autoNext || holdHand || !grade || !pendingNext) return;
-    const timer = window.setTimeout(() => {
-      if (pendingNext.ended) deal(false).catch(() => undefined);
-      else continueHand();
-    }, 1800);
-    return () => window.clearTimeout(timer);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [autoNext, holdHand, grade, pendingNext]);
+  function advanceAfterGrade() {
+    if (!pendingNext) return;
+    if (pendingNext.ended) void deal(false);
+    else continueHand();
+  }
+  advanceRef.current = advanceAfterGrade;
 
-  if (!hand) return null;
+  useEffect(() => {
+    if (autoNewHand === "off" || !grade || !pendingNext) return;
+    const delay = pendingNext.ended ? autoDelayMs(autoNewHand) : Math.min(900, autoDelayMs(autoNewHand) || 900);
+    const started = Date.now();
+    setCountdown(autoNewHand === "3s" && pendingNext.ended ? 3 : 0);
+    const tick = window.setInterval(() => {
+      if (autoNewHand !== "3s" || !pendingNext.ended) return;
+      setCountdown(Math.max(0, 3 - (Date.now() - started) / 1000));
+    }, 100);
+    const timer = window.setTimeout(() => advanceRef.current(), delay);
+    return () => {
+      window.clearTimeout(timer);
+      window.clearInterval(tick);
+    };
+  }, [autoNewHand, grade, pendingNext, handSeq]);
+
+  if (!hand) {
+    return (
+      <div className="stack">
+        {dealError ? <div className="banner">{dealError}</div> : <p className="tiny">Dealing…</p>}
+        <button type="button" className="btn start-btn" onClick={() => void deal(false)}>
+          Deal hand
+        </button>
+      </div>
+    );
+  }
   const shown =
     grade && pendingNext?.ended
       ? { ...pendingNext, heroCardsExact: hand.heroCardsExact, heroHand: hand.heroHand }
@@ -274,17 +321,17 @@ export function FullHandTrainer({
         : hand;
   const handOver = Boolean(pendingNext?.ended);
 
+  const ring = Math.max(0, Math.round(100 - gradeSafe(grade)));
+  const verdict = grade ? gradeLabel(grade) : "";
+
   return (
-    <div className="stack">
-      <div className="action-strip history-strip">
-        <p className="history-line">
-          {shown.history.map((line, i, all) => (
-            <span key={`${line}-${i}`} className={line.endsWith("Take action") ? "take" : ""}>
-              {line}
-              {i < all.length - 1 ? " · " : ""}
-            </span>
-          ))}
-        </p>
+    <div className="trainer-stage full-hand" data-hand-seq={handSeq} data-hole={hand.heroCardsExact?.join(" ") ?? ""} data-street={hand.street}>
+      <div className="timeline">
+        {shown.history.map((line, i) => (
+          <span key={`${line}-${i}`} className={line.endsWith("Take action") ? "take" : ""}>
+            {line}
+          </span>
+        ))}
         {!grade && !revealed && (
           <button
             className="btn"
@@ -306,34 +353,32 @@ export function FullHandTrainer({
                   })
                   .catch(() => undefined);
               } else {
-                setRevealText(hand.multistreetId ? "This node uses the verified GTO Wizard Study range-level baseline." : "Turn and river reveals use the verified 25-35bb MDA line after you act.");
+                setRevealText("Turn and river reveals use the verified MDA line after you act.");
               }
             }}
           >
-            Hint / Reveal
+            Hint
           </button>
         )}
       </div>
-      <div className="row">
-        <button className={`chip ${scenario === "classic" ? "active" : ""}`} onClick={() => setScenario("classic")}>
+      {dealError ? <div className="banner">{dealError}</div> : null}
+      <div className="seg wrap">
+        <button className={scenario === "classic" ? "active" : ""} onClick={() => setScenario("classic")}>
           30bb Full Hand
         </button>
         {visibleSpots.map((spot) => (
-          <button key={spot.id} className={`chip ${scenario === spot.id ? "active" : ""}`} onClick={() => { setScenario(spot.id); setHeroSeat(spot.seats[0]); }}>
+          <button
+            key={spot.id}
+            className={scenario === spot.id ? "active" : ""}
+            onClick={() => {
+              setScenario(spot.id);
+              setHeroSeat(spot.seats[0]);
+            }}
+          >
             {spot.stackBb}bb {spot.potType}
           </button>
         ))}
       </div>
-      {scenario !== "classic" && (
-        <div className="row">
-          {(MULTISTREET_SPOTS.find((spot) => spot.id === scenario)?.seats ?? []).map((seat) => (
-            <button key={seat} className={`chip ${heroSeat === seat ? "active" : ""}`} onClick={() => setHeroSeat(seat)}>
-              Hero {seat}
-            </button>
-          ))}
-        </div>
-      )}
-      <div className="table-badge table-online_pool">{hand.multistreetId ? "Full Hand · Flop → River" : "Full Hand · Pre → River"}</div>
       <PokerTable
         heroPos={shown.heroPos}
         villainPos={shown.villainPos}
@@ -346,77 +391,80 @@ export function FullHandTrainer({
         context={shown.context}
         board={shown.board}
         bets={shown.facingBetBb ? [{ pos: shown.villainPos, amount: shown.facingBetBb }] : []}
+        toCallBb={shown.facingBetBb}
         rngRoll={rngOn ? rngRoll : null}
         showdown={Boolean(pendingNext?.showdown || (grade && handOver && pendingNext?.showdown))}
         foldedPositions={shown.foldedPositions}
       />
       {!grade && !hand.ended && (
-        <div className="action-dock two-row">
-          <div className="dock-row">
-            {rows.passive.map((a) => (
-              <button key={a} className={actionClass(a)} onClick={() => act(a)}>
-                {fullHandActionLabel(a, hand.remainBb, hand.potBb)}
-              </button>
-            ))}
-          </div>
-          <div className="dock-row">
-            {rows.aggressive.map((a) => (
-              <button key={a} className={actionClass(a)} onClick={() => act(a)}>
-                {fullHandActionLabel(a, hand.remainBb, hand.potBb)}
-              </button>
-            ))}
-          </div>
+        <div className="action-dock trainer-dock">
+          {actions.map((a) => (
+            <button key={a} type="button" className={actionClass(a)} onClick={() => void act(a)}>
+              {fullHandActionLabel(a, hand.remainBb, hand.potBb)}
+            </button>
+          ))}
         </div>
       )}
-      {!grade && !revealed && <p className="tiny">Strategy stays hidden until you act or tap Hint / Reveal.</p>}
-      {revealed && !grade && (
-        <div className="card stack">
-          <p className="tiny">{revealText || "Loading strategy…"}</p>
-        </div>
-      )}
+      {revealed && !grade && <p className="tiny">{revealText || "Loading strategy…"}</p>}
       {grade && (
-        <div
-          className="card stack grade-card"
-          style={{ textAlign: "center" }}
-          onClick={() => {
-            if (!autoNext) return;
-            if (pendingNext?.ended) deal(false).catch(() => undefined);
-            else continueHand();
-          }}
-        >
-          <div className={`grade-badge grade-${gradeLabel(grade).toLowerCase()}`}>{gradeLabel(grade)}</div>
-          <p className="tiny">EV loss {grade.evLossBb.toFixed(2)}bb</p>
-          <ExploitFeedback
-            poolNote={grade.why}
-            gtoLine={`GTO baseline ${grade.gto ?? grade.recommended ?? ""}`}
-          />
-          <div className="why">{grade.why}</div>
-          {autoNext && !holdHand ? <p className="tiny">Next hand in a moment. Tap to continue now.</p> : null}
-          {handOver ? (
-            <div className="row grade-actions" style={{ justifyContent: "center" }}>
-              <button className="btn" onClick={(e) => { e.stopPropagation(); deal(true); }}>
-                Repeat Hand
-              </button>
-              <button className="btn primary" onClick={(e) => { e.stopPropagation(); deal(false); }}>
-                Next Hand
-              </button>
-              <button className="btn" onClick={(e) => { e.stopPropagation(); setHoldHand(true); }}>
-                {holdHand ? "Paused on this hand" : "Pause on this hand"}
-              </button>
+        <div className="feedback-card">
+          <div className="score-ring" style={{ ["--score" as string]: `${Math.max(8, ring)}%` }}>
+            <div className="score-ring-inner">
+              <strong>{ring}%</strong>
             </div>
-          ) : (
-            <div className="row grade-actions" style={{ justifyContent: "center" }}>
-              <button className="btn primary" onClick={(e) => { e.stopPropagation(); continueHand(); }}>
-                Continue
-              </button>
+          </div>
+          <div>
+            <div className={`verdict ${grade.correct ? "good" : grade.evLossBb < 0.35 ? "mid" : "bad"}`}>{verdict}</div>
+            <p className="tiny">EV loss {grade.evLossBb.toFixed(2)}bb</p>
+            <ExploitFeedback
+              poolNote={isLiveTable(table) ? "Live line uses the labeled live heuristic, not a separate MDA sample." : grade.why}
+              liveHabit={table === "live_hl" ? "High-limit live heuristic: fewer thin continues. Not an MDA count." : undefined}
+              gtoLine={`GTO baseline ${grade.gto ?? grade.recommended ?? ""}`}
+            />
+            <div className="street-tabs">
+              {["PREFLOP", "FLOP", "TURN", "RIVER"].map((street) => (
+                <span key={street} className={hand.street.toUpperCase() === street ? "active" : ""}>
+                  {street}
+                </span>
+              ))}
             </div>
-          )}
+          </div>
+          <div className="feedback-actions">
+            {handOver ? (
+              <>
+                <button type="button" className="btn" onClick={() => void deal(true)}>
+                  ↻ REPEAT HAND
+                </button>
+                <button
+                  type="button"
+                  className="btn start-btn next-hand"
+                  data-testid="next-hand"
+                  onClick={() => void deal(false)}
+                  style={autoNewHand === "3s" ? { ["--fill" as string]: `${Math.min(100, ((3 - countdown) / 3) * 100)}%` } : undefined}
+                >
+                  ▶▶ NEXT HAND{autoNewHand === "3s" ? ` · ${countdown.toFixed(1)}s` : ""}
+                </button>
+              </>
+            ) : (
+              <button type="button" className="btn start-btn" data-testid="continue-street" onClick={continueHand}>
+                CONTINUE
+              </button>
+            )}
+          </div>
         </div>
       )}
-      {showSpoilers && streetLog.length > 0 && (
-        <div className="tiny">{streetLog.join(" · ")}</div>
+      {!grade && hand.ended && (
+        <div className="feedback-actions">
+          <button type="button" className="btn start-btn next-hand" data-testid="next-hand" onClick={() => void deal(false)}>
+            ▶▶ NEXT HAND
+          </button>
+        </div>
       )}
-      {prune ? null : null}
+      {showSpoilers && streetLog.length > 0 && <div className="tiny">{streetLog.join(" · ")}</div>}
     </div>
   );
+}
+
+function gradeSafe(grade: Grade | null) {
+  return grade ? grade.evLossBb * 40 : 0;
 }

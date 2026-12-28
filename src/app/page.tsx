@@ -1,212 +1,270 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { api } from "@/lib/client";
+import { DrillSettingsModal } from "@/components/DrillSettingsModal";
 import { MULTISTREET_SPOTS } from "@/lib/poker/multistreet";
 import { TOURNAMENT_MISTAKES } from "@/lib/poker/tournamentMistakes";
+import { TABLE_KINDS, isTableKind, type TableKind } from "@/lib/poker/table";
+import {
+  readAutoNewHand,
+  readGameMode,
+  writeAutoNewHand,
+  writeGameMode,
+  type AutoNewHand,
+  type GameMode,
+} from "@/lib/drillSettings";
 
-type Dash = {
-  totals: { hands: number };
-  session?: {
-    hands: number;
-    moves: number;
-    mistakes: number;
-    score: number;
-    grades: { best: number; correct: number; inaccuracy: number; wrong: number; blunder: number };
-  };
-};
+const SEATS = [
+  { pos: "HJ", x: 22, y: 28 },
+  { pos: "CO", x: 50, y: 16 },
+  { pos: "BTN", x: 78, y: 28 },
+  { pos: "SB", x: 78, y: 68 },
+  { pos: "BB", x: 50, y: 82 },
+  { pos: "UTG", x: 22, y: 68 },
+  { pos: "UTG1", x: 10, y: 48 },
+  { pos: "LJ", x: 90, y: 48 },
+];
 
-const THREE_BET = MULTISTREET_SPOTS.filter((spot) => spot.potType === "3-Bet Pot");
-const POSTFLOP = MULTISTREET_SPOTS.filter((spot) => spot.potType !== "3-Bet Pot");
+const ACTIONS = [
+  ["any", "Any"],
+  ["rfi", "RFI"],
+  ["vs_open", "vs Open"],
+  ["vs_3bet", "vs 3bet"],
+  ["vs_4bet", "vs 4bet"],
+  ["vs_5bet", "vs 5bet"],
+  ["vs_raise_call", "vs Raise-Call"],
+  ["vs_squeeze", "vs Squeeze"],
+  ["vs_limp", "vs Limp"],
+  ["vs_iso", "vs Iso"],
+  ["from_start", "From start"],
+] as const;
+
+type StartSpot = "preflop" | "flop" | "custom";
+type Side = "mine" | "live" | "crushers";
 
 export default function HomePage() {
-  const [dash, setDash] = useState<Dash | null>(null);
-  const [err, setErr] = useState("");
+  const router = useRouter();
+  const [table, setTable] = useState<TableKind>("gto");
+  const [start, setStart] = useState<StartSpot>("preflop");
+  const [action, setAction] = useState<(typeof ACTIONS)[number][0]>("any");
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [side, setSide] = useState<Side>("mine");
+  const [drawer, setDrawer] = useState(false);
+  const [autoNewHand, setAutoNewHand] = useState<AutoNewHand>("off");
+  const [gameMode, setGameMode] = useState<GameMode>("spot");
+  const [rngOn, setRngOn] = useState(false);
+  const [prune, setPrune] = useState(true);
   const [stack, setStack] = useState("30");
   const [position, setPosition] = useState("BTN");
-  const [pot, setPot] = useState("3bp");
-  const [leak, setLeak] = useState("cbet");
-
-  function load() {
-    api<Dash>("/api/dashboard")
-      .then(setDash)
-      .catch((e) => setErr(String(e.message || e)));
-  }
 
   useEffect(() => {
-    load();
-    const fn = () => load();
-    window.addEventListener("player-changed", fn);
-    return () => window.removeEventListener("player-changed", fn);
+    setAutoNewHand(readAutoNewHand());
+    setGameMode(readGameMode());
+    setRngOn(window.localStorage.getItem("drill-rng") === "1");
+    setPrune(window.localStorage.getItem("jesse-prune") !== "0");
+    const stored = window.localStorage.getItem("drill-table");
+    if (isTableKind(stored)) setTable(stored);
   }, []);
 
-  const session = dash?.session;
-  const grades = session?.grades ?? { best: 0, correct: 0, inaccuracy: 0, wrong: 0, blunder: 0 };
-  const total = Object.values(grades).reduce((a, b) => a + b, 0) || 1;
-  const customHref = useMemo(() => {
-    const type = leak === "preflop" ? "rfi" : leak === "3bet" ? "facing_3bet" : "cbet";
-    return `/drills?drill=1&stack=${stack}&hero=${position}&type=${type}&line=${pot}&icm=chip_ev`;
-  }, [stack, position, pot, leak]);
+  const trainHref = useMemo(() => {
+    const params = new URLSearchParams({
+      drill: "1",
+      table,
+      icm: "chip_ev",
+      stack: start === "custom" ? stack : start === "flop" ? "35" : "30",
+      start,
+      action,
+      mode: start === "flop" || action === "from_start" || gameMode === "full" ? "full" : gameMode === "street" ? "street" : "spot",
+    });
+    if (start === "flop") {
+      params.set("spot", "sb_vs_btn_35bb_3bp");
+      params.set("from", "flop");
+      params.set("section", "3bp");
+    }
+    if (action === "from_start") {
+      params.set("spot", "sb_vs_btn_35bb_3bp");
+      params.set("from", "preflop");
+      params.set("section", "3bp");
+    }
+    if (start === "custom") {
+      params.set("hero", position);
+      params.set("type", action === "vs_3bet" ? "facing_3bet" : action === "vs_open" ? "facing_rfi" : "rfi");
+    }
+    if (action === "rfi") params.set("type", "rfi");
+    if (action === "vs_open") params.set("type", "facing_rfi");
+    if (action === "vs_3bet" || action === "vs_4bet" || action === "vs_squeeze" || action === "vs_raise_call") params.set("type", "facing_3bet");
+    if (action === "vs_limp") params.set("type", "facing_rfi");
+    if (action === "vs_iso") params.set("type", "bb_iso");
+    return `/drills?${params.toString()}`;
+  }, [table, start, action, gameMode, stack, position]);
+
+  function chooseTable(next: TableKind) {
+    setTable(next);
+    window.localStorage.setItem("drill-table", next);
+  }
+
+  function startTraining() {
+    router.push(trainHref);
+  }
 
   return (
-    <div className="hub">
-      <div>
-        <p className="tiny">Practice</p>
-        <h1>Train the spots that actually show up.</h1>
-        <p className="muted">MTT ChipEV and ICM, 4bb to 100bb. Online pool habit from 10,288,800 hands across 12 rooms.</p>
-      </div>
-      {err && <div className="banner">{err}</div>}
+    <div className="practice-hub">
+      <button className="drawer-toggle" onClick={() => setDrawer((v) => !v)}>
+        Drills
+      </button>
+      <aside className={`practice-side ${drawer ? "open" : ""}`}>
+        <button className={side === "mine" ? "active" : ""} onClick={() => setSide("mine")}>
+          My Drills
+        </button>
+        <button className={side === "live" ? "active" : ""} onClick={() => setSide("live")}>
+          Online vs Live
+        </button>
+        <button className={side === "crushers" ? "active" : ""} onClick={() => setSide("crushers")}>
+          High-Limit Crushers
+        </button>
+        {side === "mine" && (
+          <div className="side-list">
+            <Link href="/drills?drill=1&stack=30&type=rfi&hero=BTN">BTN open · 30bb</Link>
+            <Link href="/drills?mode=full&section=3bp&spot=sb_vs_btn_35bb_3bp&from=preflop">SB vs BTN 3-bet pot</Link>
+            <Link href="/drills?mode=full&section=postflop&spot=btn_vs_bb_50bb_srp">BTN vs BB SRP</Link>
+            {TOURNAMENT_MISTAKES.slice(0, 4).map((spot) => (
+              <Link key={spot.id} href={`/mistakes?spot=${spot.id}`}>
+                Mistake #{spot.rank} {spot.heroPos} {spot.hand}
+              </Link>
+            ))}
+          </div>
+        )}
+        {side === "live" && (
+          <div className="side-list">
+            <p>Online pool: 10,288,800 hands, 12 rooms. Live Low-Mid is a labeled heuristic, not a separate MDA sample.</p>
+            <Link href="/exploits">Open Live vs Online habits</Link>
+            <Link href="/drills?drill=1&table=online_pool&stack=30">Train Online 2026 Pool</Link>
+            <Link href="/drills?drill=1&table=live_rec&stack=30">Train Live Low-Mid</Link>
+          </div>
+        )}
+        {side === "crushers" && (
+          <div className="side-list">
+            <p>Live High-Limit Crushers uses the live heuristic with tighter continues. No separate high-limit hand sample is loaded.</p>
+            <button
+              className="btn start-btn"
+              onClick={() => {
+                chooseTable("live_hl");
+                router.push("/drills?drill=1&table=live_hl&stack=30&icm=chip_ev");
+              }}
+            >
+              Train Crushers
+            </button>
+          </div>
+        )}
+      </aside>
 
-      <section className="drill-section">
-        <h2>3-Bet Pots (Full Hand)</h2>
-        <p className="tiny">Preflop into Flop → Turn → River. Range-consistent dealing on every street.</p>
-        <div className="hub-grid">
-          {THREE_BET.map((spot) => (
-            <Link key={spot.id} href={`/drills?mode=full&section=3bp&spot=${spot.id}&from=preflop`} className="hub-card drill-card">
-              <span>
-                <strong>{spot.matchup}</strong>
-                <span className="tiny">{spot.stackBb}bb · Flop → Turn → River</span>
-                <span className="tiny">Online pool: 3-bet pots c-bet above a balanced flop. Live: tighter 3-bet continues.</span>
-              </span>
-            </Link>
+      <section className="practice-stage">
+        <div className="setup-table" aria-hidden="true">
+          <div className="setup-oval" />
+          {SEATS.map((seat) => (
+            <div key={seat.pos} className="setup-seat" style={{ left: `${seat.x}%`, top: `${seat.y}%` }}>
+              {seat.pos}
+              {seat.pos === "BTN" ? <span className="setup-dealer">D</span> : null}
+            </div>
           ))}
+          <div className="setup-backs">
+            {Array.from({ length: 5 }).map((_, i) => (
+              <span key={i} />
+            ))}
+          </div>
+        </div>
+
+        <div className="setup-controls">
+          <p className="setup-kicker">Solutions</p>
+          <div className="pill-row">
+            {TABLE_KINDS.map((kind) => (
+              <button key={kind.id} className={`pill ${table === kind.id ? "active" : ""}`} onClick={() => chooseTable(kind.id)}>
+                {kind.label}
+              </button>
+            ))}
+          </div>
+
+          <p className="setup-kicker">Starting spot</p>
+          <div className="seg">
+            {(
+              [
+                ["preflop", "Preflop"],
+                ["flop", "Flop"],
+                ["custom", "Custom"],
+              ] as Array<[StartSpot, string]>
+            ).map(([id, label]) => (
+              <button key={id} className={start === id ? "active" : ""} onClick={() => setStart(id)}>
+                {label}
+              </button>
+            ))}
+          </div>
+
+          {start === "custom" && (
+            <div className="pill-row">
+              <select value={stack} onChange={(e) => setStack(e.target.value)}>
+                {["4", "10", "20", "25", "30", "35", "40", "50", "100"].map((value) => (
+                  <option key={value}>{value}bb</option>
+                ))}
+              </select>
+              <select value={position} onChange={(e) => setPosition(e.target.value)}>
+                {["UTG", "HJ", "CO", "BTN", "SB", "BB"].map((value) => (
+                  <option key={value}>{value}</option>
+                ))}
+              </select>
+            </div>
+          )}
+
+          <p className="setup-kicker">Preflop action</p>
+          <div className="action-grid">
+            {ACTIONS.map(([id, label]) => (
+              <button key={id} className={`pill ${action === id ? "active" : ""}`} onClick={() => setAction(id)}>
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <div className="setup-cta">
+            <button className="btn" onClick={() => setSettingsOpen(true)}>
+              ⚙ ALL SETTINGS
+            </button>
+            <button className="btn start-btn" onClick={startTraining}>
+              ▶ START TRAINING
+            </button>
+          </div>
+          <p className="tiny setup-note">
+            {MULTISTREET_SPOTS.length} verified multi-street spots · NLH MTT 4bb–100bb · strategy stays hidden until you act
+          </p>
         </div>
       </section>
 
-      <section className="drill-section">
-        <h2>Postflop Multi-Street</h2>
-        <p className="tiny">SRP and limped pots, Flop → Turn → River.</p>
-        <div className="hub-grid">
-          {POSTFLOP.map((spot) => (
-            <Link key={spot.id} href={`/drills?mode=full&section=postflop&spot=${spot.id}`} className="hub-card drill-card">
-              <span>
-                <strong>{spot.matchup}</strong>
-                <span className="tiny">{spot.stackBb}bb · {spot.potType} · Flop → Turn → River</span>
-                <span className="tiny">
-                  {spot.potType === "Limped Pot"
-                    ? "No verified limped-pot pool cell. Live limped pots stay multi-way more often."
-                    : "Online SRP IP flop c-bet 77.34% at 15–40bb. Live barrels less often."}
-                </span>
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="drill-section">
-        <h2>Preflop Fundamentals</h2>
-        <div className="hub-grid">
-          <Link href="/drills?drill=1&stack=40&hero=BTN&type=rfi" className="hub-card drill-card">
-            <span>
-              <strong>Opens 4bb–100bb</strong>
-              <span className="tiny">4bb–100bb · Preflop</span>
-              <span className="tiny">Online BTN RFI raise 32.71% at 15–40bb. Live opens larger and tighter.</span>
-            </span>
-          </Link>
-          <Link href="/drills?drill=1&stack=30&hero=CO&type=facing_3bet" className="hub-card drill-card">
-            <span>
-              <strong>Vs 3-bets and squeezes</strong>
-              <span className="tiny">4bb–100bb · Preflop</span>
-              <span className="tiny">Online openers over-fold to 3-bets. Live 3-bets are tighter.</span>
-            </span>
-          </Link>
-          <Link href="/drills?drill=1&stack=10&hero=BTN&type=rfi" className="hub-card drill-card">
-            <span>
-              <strong>Short-stack jams</strong>
-              <span className="tiny">4bb–15bb · Preflop</span>
-              <span className="tiny">Push/fold spots from the verified 4bb–100bb set.</span>
-            </span>
-          </Link>
-        </div>
-      </section>
-
-      <section className="drill-section">
-        <h2>My Tournament Mistakes</h2>
-        <p className="tiny">{TOURNAMENT_MISTAKES.length} verified EV-loss spots from the CoinPoker win.</p>
-        <div className="hub-grid">
-          {TOURNAMENT_MISTAKES.map((spot) => (
-            <Link key={spot.id} href={`/mistakes?spot=${spot.id}`} className="hub-card drill-card">
-              <span>
-                <strong>
-                  #{spot.rank} {spot.heroPos} {spot.hand}
-                </strong>
-                <span className="tiny">
-                  {spot.effectiveStackBb}bb · {spot.mistakeStreet}
-                </span>
-                <span className="tiny">EV loss {spot.evLossBb}bb · solver best {spot.gtoBestAction}</span>
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="drill-section">
-        <h2>Custom Drill Builder</h2>
-        <div className="card stack">
-          <label className="row">
-            Stack
-            <select value={stack} onChange={(e) => setStack(e.target.value)}>
-              {["4", "10", "20", "25", "30", "35", "40", "50", "100"].map((value) => (
-                <option key={value}>{value}</option>
-              ))}
-            </select>
-          </label>
-          <label className="row">
-            Position
-            <select value={position} onChange={(e) => setPosition(e.target.value)}>
-              {["UTG", "HJ", "CO", "BTN", "SB", "BB"].map((value) => (
-                <option key={value}>{value}</option>
-              ))}
-            </select>
-          </label>
-          <label className="row">
-            Pot type
-            <select value={pot} onChange={(e) => setPot(e.target.value)}>
-              <option value="3bp">3-bet pot</option>
-              <option value="srp">SRP</option>
-              <option value="limp">Limped</option>
-            </select>
-          </label>
-          <label className="row">
-            Leak area
-            <select value={leak} onChange={(e) => setLeak(e.target.value)}>
-              <option value="preflop">Preflop open</option>
-              <option value="3bet">Facing 3-bet</option>
-              <option value="cbet">Postflop</option>
-            </select>
-          </label>
-          <Link className="btn primary" href={customHref}>
-            Start custom drill
-          </Link>
-        </div>
-      </section>
-
-      <div className="stats-strip">
-        <div>
-          <div className="tiny">Hands</div>
-          <div className="kpi">{session?.hands ?? dash?.totals.hands ?? 0}</div>
-        </div>
-        <div>
-          <div className="tiny">Moves</div>
-          <div className="kpi">{session?.moves ?? 0}</div>
-        </div>
-        <div>
-          <div className="tiny">Mistakes</div>
-          <div className="kpi">{session?.mistakes ?? 0}</div>
-        </div>
-        <div>
-          <div className="tiny">Score</div>
-          <div className="kpi">{session?.score ?? 0}%</div>
-        </div>
-        <div className="grade-bar" title="Best / Correct / Inaccuracy / Wrong / Blunder">
-          <span className="grade-best" style={{ width: `${(grades.best / total) * 100}%` }} />
-          <span className="grade-correct" style={{ width: `${(grades.correct / total) * 100}%` }} />
-          <span className="grade-inaccuracy" style={{ width: `${(grades.inaccuracy / total) * 100}%` }} />
-          <span className="grade-wrong" style={{ width: `${(grades.wrong / total) * 100}%` }} />
-          <span className="grade-blunder" style={{ width: `${(grades.blunder / total) * 100}%` }} />
-        </div>
-      </div>
+      <DrillSettingsModal
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        onStart={startTraining}
+        autoNewHand={autoNewHand}
+        onAutoNewHand={(value) => {
+          setAutoNewHand(value);
+          writeAutoNewHand(value);
+        }}
+        gameMode={gameMode}
+        onGameMode={(value) => {
+          setGameMode(value);
+          writeGameMode(value);
+        }}
+        rngOn={rngOn}
+        onRngOn={(value) => {
+          setRngOn(value);
+          window.localStorage.setItem("drill-rng", value ? "1" : "0");
+        }}
+        prune={prune}
+        onPrune={(value) => {
+          setPrune(value);
+          window.localStorage.setItem("jesse-prune", value ? "1" : "0");
+          window.dispatchEvent(new Event("prune-changed"));
+        }}
+      />
     </div>
   );
 }
