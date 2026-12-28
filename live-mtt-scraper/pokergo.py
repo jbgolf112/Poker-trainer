@@ -81,13 +81,14 @@ def read_ticker(im, rd):
     seats = []
     for i in range(8):
         x0 = int(round(TICKER_X0 + i * TICKER_PITCH))
-        if x0 + 190 > 1700:
-            break
         if not _cell(im, x0):
             break
         stack = _chips(rd(("tstack", i), im, (x0 + 24, STACK_Y[0], x0 + 190, STACK_Y[1])))
         name = rd(("tname", i), im, (x0 + 22, NAME_Y[0], x0 + 192, NAME_Y[1]))
-        if stack is None or len(re.sub(r"[^A-Za-z]", "", name)) < 2:
+        named = len(re.sub(r"[^A-Za-z]", "", name)) >= 2
+        if stack is None or not named:
+            if stack is not None or named:
+                return []  # a drawn seat that did not read: a short table would shift every position
             break
         seats.append({"name": name, "stack": stack, "badge": _badge(im, x0)})
     return assign_positions(seats)
@@ -209,9 +210,28 @@ def _same(a, b):
     return sum(x != y for x, y in zip(a[1], b[1])) <= 1
 
 
+def _cards(rows):
+    return {tuple(p["cards"]) for r in rows for p in r["pods"] if all(p["cards"])}
+
+
+def _partial(table, full):
+    names = [_key(s["name"]) for s in table]
+    return len(table) < len(full) and names == [_key(s["name"]) for s in full][:len(names)]
+
+
 def _segments(rows):
     """One segment per hand: the ticker keeps starting stacks and badges fixed during a hand."""
-    tabled = [(i, _sig(r["table"])) for i, r in enumerate(rows) if r.get("table")]
+    tabled, full = [], []
+    for k, r in enumerate(rows):
+        t = r.get("table")
+        if not t:
+            continue
+        ahead = [x["table"] for x in rows[k + 1:k + 6] if x.get("table")]
+        if (full and _partial(t, full) and any(len(x) == len(full) for x in ahead)) or \
+                (not full and any(_partial(t, x) for x in ahead)):
+            continue
+        full = t
+        tabled.append((k, _sig(t)))
     starts, cur = [], None
     for k, (i, s) in enumerate(tabled):
         if cur is not None and _same(cur, s):
@@ -229,6 +249,8 @@ def _segments(rows):
             out.append((s, g))
         elif g[0]["t"] - old[1][-1]["t"] < 120:
             old[1].extend(g)
+        elif not _cards(g) & _cards(old[1]):
+            out.append((s, g))  # same stacks again but new cards: a new hand, not a replay
     segs = [g for _, g in out]
     # The ticker moves to the next hand a moment before the old pods clear.
     for a, b in zip(segs, segs[1:]):
@@ -246,7 +268,11 @@ def _match(name, seats):
     k = _key(name)
     if len(k) < 2:
         return None
-    d = sorted((_lev(k, _key(s["name"])), i) for i, s in enumerate(seats))
+    ks = [_key(s["name"]) for s in seats]
+    clipped = [i for i, x in enumerate(ks) if len(x) >= 5 and x != k and x in k]
+    if len(clipped) == 1 and k not in ks:
+        return clipped[0]
+    d = sorted((_lev(k, x), i) for i, x in enumerate(ks))
     if d[0][0] > max(1, len(k) // 4) or (len(d) > 1 and d[1][0] == d[0][0]):
         return None
     return d[0][1]
@@ -273,6 +299,43 @@ def _seat_ring(rows):
     return seats
 
 
+def _settled_pots(rows):
+    """Pot per frame, kept only when a neighbouring read agrees, so one misread cannot stick."""
+    reads = [(i, r["pot"]) for i, r in enumerate(rows) if r.get("pot")]
+    out = [None] * len(rows)
+    for k, (i, v) in enumerate(reads):
+        if (k and reads[k - 1][1] == v) or (k + 1 < len(reads) and reads[k + 1][1] == v):
+            out[i] = v
+    return out
+
+
+def _unify_names(hands):
+    """One spelling per player across the video: merge clipped and one-letter OCR variants."""
+    from collections import Counter
+    from hands import _lev
+    seen = Counter(p["name"].upper() for h in hands for p in h["players"])
+    together = {frozenset((a["name"].upper(), b["name"].upper())) for h in hands
+                for a in h["players"] for b in h["players"] if a is not b}
+    groups = []  # [spelling to use, all spellings]
+    for name, _ in seen.most_common():
+        k = _key(name)
+        for g in groups:
+            c = _key(g[0])
+            if min(len(k), len(c)) < 5 or any(frozenset((name, o)) in together for o in g[1]):
+                continue
+            if _lev(k, c) <= 1 or k in c or c in k:
+                if c in k and len(k) >= len(c) + 2:
+                    g[0] = name  # the longer form is the unclipped one
+                g[1].append(name)
+                break
+        else:
+            groups.append([name, [name]])
+    alias = {n: g[0] for g in groups for n in g[1]}
+    for h in hands:
+        for p in h["players"]:
+            p["name"] = alias[p["name"].upper()]
+
+
 def _collect(rows, seats):
     from hands import action_of
     n = len(seats)
@@ -282,7 +345,7 @@ def _collect(rows, seats):
     board_votes = [[] for _ in range(5)]
     acts, last, bn = [], [None] * n, 0
     pot, actor = None, None
-    for r in rows:
+    for r, now in zip(rows, _settled_pots(rows)):
         b = 0
         while b < 5 and r["board"][b]:
             b += 1
@@ -292,8 +355,7 @@ def _collect(rows, seats):
         new_street = b >= 3 and b > bn
         if new_street:
             bn = b
-            pot, actor = r.get("pot") or pot, None
-        now = r.get("pot")
+            pot, actor = now or pot, None
         if now and pot and now < pot:
             now = None  # digits still fading in, or chips already pushed to the winner
         if now and pot and now > pot and actor is not None:
@@ -500,7 +562,7 @@ def _replay(seats, vis, acts, bb, sb, max_bn):
 def build_hands(rows, meta):
     from collections import Counter
     from hands import parse_blinds
-    hands = []
+    hands, unread = [], 0
     for g in _segments(rows):
         seats = _seat_ring(g)
         by = {s["pos"]: s for s in seats}
@@ -522,7 +584,8 @@ def build_hands(rows, meta):
             board = []
         max_bn = len(board)
         order = _replay(seats, vis, acts, bb, sb, max_bn)
-        if not order:
+        if not order or any(a.get("incomplete") for a in acts):
+            unread += bool(order)
             continue
         used = Counter(board)
         players = []
@@ -538,12 +601,12 @@ def build_hands(rows, meta):
         hands.append({"hand_id": "", "video_id": meta["video_id"], "title": meta["title"], "style": meta["style"],
                       "tier": meta["tier"], "game": "NLH", "format": "MTT", "start_s": min(seen_t), "end_s": max(seen_t),
                       "blinds": {"sb": sb, "bb": bb, "ante": bb, "raw": f"{sb}/{bb} BBA"}, "players": players,
-                      "board": board, "duplicate_cards": dup, "n_frames": len(g), "flop_t": flop_t,
-                      "unread_bets": sum(1 for a in acts if a.get("incomplete"))})
+                      "board": board, "duplicate_cards": dup, "n_frames": len(g), "flop_t": flop_t})
     kept = [h for h in hands if not h["duplicate_cards"]]
+    _unify_names(kept)
     for i, h in enumerate(kept, 1):
         h["hand_id"] = f"{meta['video_id']}-{i:04d}"
-    return kept, len(hands) - len(kept)
+    return kept, len(hands) - len(kept) + unread
 
 
 def seat_order(h):
