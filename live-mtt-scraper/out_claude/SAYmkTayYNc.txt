@@ -1,0 +1,6541 @@
+PokerStars Hand #SAYmkTayYNc-0001: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 410s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (370000 in chips)
+Seat 2: PETRY (40000 in chips)
+Seat 3: BECKER (157500 in chips)
+Seat 4: RIORDAN (371000 in chips)
+Seat 5: SCHULMAN (230000 in chips)
+Seat 6: RAFAEL (115000 in chips)
+Seat 7: WEISSMAN (194000 in chips)
+WEISSMAN: posts the ante 3000
+RAFAEL: posts small blind 1500
+WEISSMAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Js Jh]
+Dealt to PETRY [Jd 2h]
+Dealt to BECKER [8s 8d]
+Dealt to RIORDAN [9c 2s]
+Dealt to SCHULMAN [9d 8h]
+Dealt to RAFAEL [Qd 3s]
+Dealt to WEISSMAN [Kc 7c]
+NEGREANU: raises 7000 to 7000
+PETRY: folds
+BECKER: folds
+RIORDAN: folds
+SCHULMAN: folds
+RAFAEL: folds
+WEISSMAN: calls 4000
+*** FLOP *** [3c 7s 5s]
+WEISSMAN: checks
+NEGREANU: bets 12000
+WEISSMAN: calls 12000
+*** TURN *** [3c 7s 5s] [9h]
+WEISSMAN: checks
+NEGREANU: bets 42000
+WEISSMAN: folds
+*** SUMMARY ***
+Board [3c 7s 5s 9h]
+Seat 1: NEGREANU showed [Js Jh]
+Seat 2: PETRY showed [Jd 2h]
+Seat 3: BECKER showed [8s 8d]
+Seat 4: RIORDAN showed [9c 2s]
+Seat 5: SCHULMAN showed [9d 8h]
+Seat 6: RAFAEL showed [Qd 3s]
+Seat 7: WEISSMAN showed [Kc 7c]
+
+PokerStars Hand #SAYmkTayYNc-0002: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 631s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRY (40000 in chips)
+Seat 2: BECKER (157500 in chips)
+Seat 3: RIORDAN (371000 in chips)
+Seat 4: SCHULMAN (230000 in chips)
+Seat 5: RAFAEL (113500 in chips)
+Seat 6: WEISSMAN (172000 in chips)
+Seat 7: NEGREANU (393500 in chips)
+NEGREANU: posts the ante 3000
+WEISSMAN: posts small blind 1500
+NEGREANU: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to BECKER [Ac Kh]
+Dealt to RIORDAN [4c 2d]
+Dealt to SCHULMAN [Kc 6d]
+Dealt to RAFAEL [3h 2s]
+Dealt to WEISSMAN [Qc 8c]
+Dealt to NEGREANU [Ks Qd]
+PETRY: folds
+BECKER: raises 6500 to 6500
+RIORDAN: folds
+SCHULMAN: folds
+RAFAEL: folds
+WEISSMAN: calls 5000
+NEGREANU: calls 3500
+*** FLOP *** [6c Tc 8d]
+WEISSMAN: checks
+NEGREANU: checks
+BECKER: checks
+*** TURN *** [6c Tc 8d] [4s]
+WEISSMAN: checks
+NEGREANU: checks
+BECKER: checks
+*** SUMMARY ***
+Board [6c Tc 8d 4s]
+Seat 1: PETRY
+Seat 2: BECKER showed [Ac Kh]
+Seat 3: RIORDAN showed [4c 2d]
+Seat 4: SCHULMAN showed [Kc 6d]
+Seat 5: RAFAEL showed [3h 2s]
+Seat 6: WEISSMAN showed [Qc 8c]
+Seat 7: NEGREANU showed [Ks Qd]
+
+PokerStars Hand #SAYmkTayYNc-0003: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 732s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WARREN (211500 in chips)
+Seat 2: CHIDWICK (345500 in chips)
+Seat 3: VANDYKE (243000 in chips)
+Seat 4: HAXTON (66000 in chips)
+Seat 5: AUSMUS (26000 in chips)
+Seat 6: LE (160500 in chips)
+Seat 7: FOXEN (524500 in chips)
+FOXEN: posts the ante 3000
+LE: posts small blind 1500
+FOXEN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Qh Jc]
+Dealt to FOXEN [Ah 6c]
+WARREN: folds
+CHIDWICK: folds
+VANDYKE: folds
+HAXTON: folds
+AUSMUS: raises 26000 to 26000 and is all-in
+LE: folds
+FOXEN: calls 23000
+*** FLOP *** [Kh Qd 5s]
+FOXEN: checks
+*** TURN *** [Kh Qd 5s] [9s]
+FOXEN: checks
+*** SUMMARY ***
+Board [Kh Qd 5s 9s]
+Seat 1: WARREN
+Seat 2: CHIDWICK
+Seat 3: VANDYKE
+Seat 4: HAXTON
+Seat 5: AUSMUS showed [Qh Jc]
+Seat 6: LE
+Seat 7: FOXEN showed [Ah 6c]
+
+PokerStars Hand #SAYmkTayYNc-0004: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 1015s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: HAXTON (60000 in chips)
+Seat 2: AUSMUS (50500 in chips)
+Seat 3: LE (172500 in chips)
+Seat 4: FOXEN (494000 in chips)
+Seat 5: WARREN (217500 in chips)
+Seat 6: CHIDWICK (339500 in chips)
+Seat 7: VANDYKE (243000 in chips)
+VANDYKE: posts the ante 3000
+CHIDWICK: posts small blind 1500
+VANDYKE: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Ks Ts]
+Dealt to LE [Kh 8c]
+Dealt to FOXEN [Ah 6h]
+Dealt to WARREN [8h 7h]
+Dealt to CHIDWICK [Js 3h]
+Dealt to VANDYKE [Kc 2s]
+HAXTON: folds
+AUSMUS: raises 6000 to 6000
+LE: folds
+FOXEN: calls 6000
+WARREN: folds
+CHIDWICK: folds
+VANDYKE: calls 3000
+*** FLOP *** [Qd 4c Ad]
+VANDYKE: checks
+AUSMUS: checks
+FOXEN: bets 6500
+VANDYKE: folds
+AUSMUS: calls 6500
+*** TURN *** [Qd 4c Ad] [4h]
+AUSMUS: checks
+FOXEN: bets 14500
+AUSMUS: folds
+*** SUMMARY ***
+Board [Qd 4c Ad 4h]
+Seat 1: HAXTON
+Seat 2: AUSMUS showed [Ks Ts]
+Seat 3: LE showed [Kh 8c]
+Seat 4: FOXEN showed [Ah 6h]
+Seat 5: WARREN showed [8h 7h]
+Seat 6: CHIDWICK showed [Js 3h]
+Seat 7: VANDYKE showed [Kc 2s]
+
+PokerStars Hand #SAYmkTayYNc-0005: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 1423s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RAFAEL (113500 in chips)
+Seat 2: WEISSMAN (165500 in chips)
+Seat 3: NEGREANU (382500 in chips)
+Seat 4: PETRY (28500 in chips)
+Seat 5: BECKER (143500 in chips)
+Seat 6: RIORDAN (423500 in chips)
+Seat 7: SCHULMAN (220500 in chips)
+SCHULMAN: posts the ante 3000
+RIORDAN: posts small blind 1500
+SCHULMAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RAFAEL [Js Th]
+Dealt to WEISSMAN [8d 7d]
+Dealt to NEGREANU [8h 5d]
+Dealt to PETRY [Kh 2d]
+Dealt to BECKER [Ts 9s]
+Dealt to RIORDAN [Ac 9h]
+Dealt to SCHULMAN [7c 6h]
+RAFAEL: folds
+WEISSMAN: raises 7000 to 7000
+NEGREANU: folds
+PETRY: folds
+BECKER: calls 7000
+RIORDAN: folds
+SCHULMAN: calls 4000
+*** FLOP *** [2h 6s Ah]
+SCHULMAN: checks
+WEISSMAN: checks
+BECKER: bets 9000
+SCHULMAN: calls 9000
+WEISSMAN: folds
+*** TURN *** [2h 6s Ah] [5s]
+SCHULMAN: checks
+BECKER: checks
+*** RIVER *** [2h 6s Ah 5s] [4c]
+SCHULMAN: bets 4000
+BECKER: folds
+*** SUMMARY ***
+Board [2h 6s Ah 5s 4c]
+Seat 1: RAFAEL showed [Js Th]
+Seat 2: WEISSMAN showed [8d 7d]
+Seat 3: NEGREANU showed [8h 5d]
+Seat 4: PETRY showed [Kh 2d]
+Seat 5: BECKER showed [Ts 9s]
+Seat 6: RIORDAN showed [Ac 9h]
+Seat 7: SCHULMAN showed [7c 6h]
+
+PokerStars Hand #SAYmkTayYNc-0006: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 1692s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WEISSMAN (158500 in chips)
+Seat 2: NEGREANU (382500 in chips)
+Seat 3: PETRY (28500 in chips)
+Seat 4: BECKER (127500 in chips)
+Seat 5: RIORDAN (422000 in chips)
+Seat 6: SCHULMAN (245000 in chips)
+Seat 7: RAFAEL (113500 in chips)
+RAFAEL: posts the ante 3000
+SCHULMAN: posts small blind 1500
+RAFAEL: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to BECKER [Ad 3d]
+Dealt to SCHULMAN [9s 7s]
+Dealt to RAFAEL [Kd Jc]
+WEISSMAN: folds
+NEGREANU: folds
+PETRY: folds
+BECKER: raises 6500 to 6500
+RIORDAN: folds
+SCHULMAN: calls 5000
+RAFAEL: calls 3500
+*** FLOP *** [Qs 5c Qh]
+SCHULMAN: checks
+RAFAEL: checks
+BECKER: bets 5000
+SCHULMAN: folds
+RAFAEL: calls 5000
+*** TURN *** [Qs 5c Qh] [As]
+RAFAEL: checks
+BECKER: bets 17000
+RAFAEL: folds
+*** SUMMARY ***
+Board [Qs 5c Qh As]
+Seat 1: WEISSMAN
+Seat 2: NEGREANU
+Seat 3: PETRY
+Seat 4: BECKER showed [Ad 3d]
+Seat 5: RIORDAN
+Seat 6: SCHULMAN showed [9s 7s]
+Seat 7: RAFAEL showed [Kd Jc]
+
+PokerStars Hand #SAYmkTayYNc-0007: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 1853s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (382500 in chips)
+Seat 2: PETRY (28500 in chips)
+Seat 3: BECKER (148500 in chips)
+Seat 4: RIORDAN (422000 in chips)
+Seat 5: SCHULMAN (238500 in chips)
+Seat 6: RAFAEL (99000 in chips)
+Seat 7: WEISSMAN (158500 in chips)
+WEISSMAN: posts the ante 3000
+RAFAEL: posts small blind 1500
+WEISSMAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Jc 9s]
+Dealt to PETRY [6s 3d]
+Dealt to BECKER [As 6c]
+Dealt to RIORDAN [Ts 2d]
+Dealt to SCHULMAN [Ad 2s]
+Dealt to RAFAEL [Td 7h]
+Dealt to WEISSMAN [7s 3h]
+NEGREANU: folds
+PETRY: folds
+BECKER: folds
+RIORDAN: folds
+SCHULMAN: raises 7000 to 7000
+RAFAEL: folds
+WEISSMAN: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Jc 9s]
+Seat 2: PETRY showed [6s 3d]
+Seat 3: BECKER showed [As 6c]
+Seat 4: RIORDAN showed [Ts 2d]
+Seat 5: SCHULMAN showed [Ad 2s]
+Seat 6: RAFAEL showed [Td 7h]
+Seat 7: WEISSMAN showed [7s 3h]
+
+PokerStars Hand #SAYmkTayYNc-0008: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 1912s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRY (28500 in chips)
+Seat 2: BECKER (148500 in chips)
+Seat 3: RIORDAN (422000 in chips)
+Seat 4: SCHULMAN (246000 in chips)
+Seat 5: RAFAEL (97500 in chips)
+Seat 6: WEISSMAN (152500 in chips)
+Seat 7: NEGREANU (382500 in chips)
+NEGREANU: posts the ante 3000
+WEISSMAN: posts small blind 1500
+NEGREANU: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to PETRY [Th 6s]
+Dealt to BECKER [Jh 7h]
+Dealt to RIORDAN [Jc 9d]
+Dealt to SCHULMAN [Tc 5s]
+Dealt to RAFAEL [Ks Kh]
+Dealt to WEISSMAN [7d 7c]
+Dealt to NEGREANU [Qs 3d]
+PETRY: folds
+BECKER: folds
+RIORDAN: folds
+SCHULMAN: folds
+RAFAEL: calls 3000
+WEISSMAN: raises 13500 to 13500
+NEGREANU: folds
+RAFAEL: calls 10500
+*** FLOP *** [2d 8d 3s]
+WEISSMAN: bets 12000
+RAFAEL: calls 12000
+*** TURN *** [2d 8d 3s] [Qh]
+WEISSMAN: bets 13500
+RAFAEL: calls 13500
+*** RIVER *** [2d 8d 3s Qh] [Kd]
+WEISSMAN: checks
+RAFAEL: bets 57500
+WEISSMAN: folds
+*** SUMMARY ***
+Board [2d 8d 3s Qh Kd]
+Seat 1: PETRY showed [Th 6s]
+Seat 2: BECKER showed [Jh 7h]
+Seat 3: RIORDAN showed [Jc 9d]
+Seat 4: SCHULMAN showed [Tc 5s]
+Seat 5: RAFAEL showed [Ks Kh]
+Seat 6: WEISSMAN showed [7d 7c]
+Seat 7: NEGREANU showed [Qs 3d]
+
+PokerStars Hand #SAYmkTayYNc-0009: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 2277s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LE (144500 in chips)
+Seat 2: FOXEN (554500 in chips)
+Seat 3: WARREN (212000 in chips)
+Seat 4: CHIDWICK (320500 in chips)
+Seat 5: VANDYKE (234500 in chips)
+Seat 6: HAXTON (65500 in chips)
+Seat 7: AUSMUS (45500 in chips)
+AUSMUS: posts the ante 3000
+HAXTON: posts small blind 1500
+AUSMUS: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to VANDYKE [Ac Qd]
+Dealt to HAXTON [Ad 9c]
+LE: folds
+FOXEN: folds
+WARREN: folds
+CHIDWICK: folds
+VANDYKE: calls 59000
+HAXTON: raises 65500 to 65500 and is all-in
+AUSMUS: folds
+VANDYKE: calls 6500
+*** FLOP *** [5d Qh 4s]
+VANDYKE: checks
+*** TURN *** [5d Qh 4s] [Kd]
+VANDYKE: checks
+*** RIVER *** [5d Qh 4s Kd] [Kh]
+*** SUMMARY ***
+Board [5d Qh 4s Kd Kh]
+Seat 1: LE
+Seat 2: FOXEN
+Seat 3: WARREN
+Seat 4: CHIDWICK
+Seat 5: VANDYKE showed [Ac Qd]
+Seat 6: HAXTON showed [Ad 9c]
+Seat 7: AUSMUS
+
+PokerStars Hand #SAYmkTayYNc-0010: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 2339s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BECKER (148500 in chips)
+Seat 2: RIORDAN (422000 in chips)
+Seat 3: SCHULMAN (246000 in chips)
+Seat 4: RAFAEL (142500 in chips)
+Seat 5: WEISSMAN (113500 in chips)
+Seat 6: NEGREANU (376500 in chips)
+Seat 7: PETRY (28500 in chips)
+PETRY: posts the ante 3000
+NEGREANU: posts small blind 1500
+PETRY: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [Qd Tc]
+Dealt to NEGREANU [9h 4d]
+Dealt to PETRY [2d 2c]
+BECKER: folds
+RIORDAN: folds
+SCHULMAN: folds
+RAFAEL: folds
+WEISSMAN: raises 7500 to 7500
+NEGREANU: folds
+PETRY: raises 25500 to 25500 and is all-in
+WEISSMAN: calls 18000
+*** FLOP *** [3s 5h 6h]
+WEISSMAN: checks
+*** TURN *** [3s 5h 6h] [7s]
+WEISSMAN: checks
+*** RIVER *** [3s 5h 6h 7s] [8d]
+*** SUMMARY ***
+Board [3s 5h 6h 7s 8d]
+Seat 1: BECKER
+Seat 2: RIORDAN
+Seat 3: SCHULMAN
+Seat 4: RAFAEL
+Seat 5: WEISSMAN showed [Qd Tc]
+Seat 6: NEGREANU showed [9h 4d]
+Seat 7: PETRY showed [2d 2c]
+
+PokerStars Hand #SAYmkTayYNc-0011: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 2462s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (422000 in chips)
+Seat 2: SCHULMAN (246000 in chips)
+Seat 3: RAFAEL (142500 in chips)
+Seat 4: WEISSMAN (88000 in chips)
+Seat 5: NEGREANU (375000 in chips)
+Seat 6: PETRY (55500 in chips)
+Seat 7: BECKER (148500 in chips)
+BECKER: posts the ante 3000
+PETRY: posts small blind 1500
+BECKER: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RIORDAN [7c 5d]
+Dealt to SCHULMAN [6c 3h]
+Dealt to RAFAEL [Qc Ts]
+Dealt to WEISSMAN [7h 2s]
+Dealt to NEGREANU [Ac Kd]
+Dealt to PETRY [4s 2c]
+Dealt to BECKER [6s 6d]
+RIORDAN: folds
+SCHULMAN: folds
+RAFAEL: calls 3000
+WEISSMAN: folds
+NEGREANU: raises 12000 to 12000
+PETRY: folds
+BECKER: folds
+RAFAEL: calls 9000
+*** FLOP *** [Ah 9d 3s]
+RAFAEL: checks
+NEGREANU: bets 8000
+RAFAEL: folds
+*** SUMMARY ***
+Board [Ah 9d 3s]
+Seat 1: RIORDAN showed [7c 5d]
+Seat 2: SCHULMAN showed [6c 3h]
+Seat 3: RAFAEL showed [Qc Ts]
+Seat 4: WEISSMAN showed [7h 2s]
+Seat 5: NEGREANU showed [Ac Kd]
+Seat 6: PETRY showed [4s 2c]
+Seat 7: BECKER showed [6s 6d]
+
+PokerStars Hand #SAYmkTayYNc-0012: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (1500/3000) - video 2601s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SCHULMAN (246000 in chips)
+Seat 2: RAFAEL (130500 in chips)
+Seat 3: WEISSMAN (88000 in chips)
+Seat 4: NEGREANU (394500 in chips)
+Seat 5: PETRY (54000 in chips)
+Seat 6: BECKER (142500 in chips)
+Seat 7: RIORDAN (422000 in chips)
+RIORDAN: posts the ante 3000
+BECKER: posts small blind 1500
+RIORDAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RAFAEL [Kd Qs]
+Dealt to WEISSMAN [Ks 9c]
+Dealt to NEGREANU [Ts 8c]
+Dealt to PETRY [Th 3s]
+Dealt to BECKER [4s 2h]
+Dealt to RIORDAN [As 3c]
+SCHULMAN: folds
+RAFAEL: raises 10000 to 10000
+WEISSMAN: folds
+NEGREANU: folds
+PETRY: folds
+BECKER: folds
+RIORDAN: calls 7000
+*** FLOP *** [4c 7s 5c]
+RIORDAN: checks
+RAFAEL: checks
+*** TURN *** [4c 7s 5c] [5d]
+RIORDAN: checks
+RAFAEL: checks
+*** RIVER *** [4c 7s 5c 5d] [Ac]
+RIORDAN: checks
+RAFAEL: checks
+*** SUMMARY ***
+Board [4c 7s 5c 5d Ac]
+Seat 1: SCHULMAN
+Seat 2: RAFAEL showed [Kd Qs]
+Seat 3: WEISSMAN showed [Ks 9c]
+Seat 4: NEGREANU showed [Ts 8c]
+Seat 5: PETRY showed [Th 3s]
+Seat 6: BECKER showed [4s 2h]
+Seat 7: RIORDAN showed [As 3c]
+
+PokerStars Hand #SAYmkTayYNc-0013: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 3034s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LE (103500 in chips)
+Seat 2: FOXEN (494000 in chips)
+Seat 3: WARREN (241000 in chips)
+Seat 4: CHIDWICK (333000 in chips)
+Seat 5: VANDYKE (319500 in chips)
+Seat 6: AUSMUS (86000 in chips)
+AUSMUS: posts the ante 4000
+VANDYKE: posts small blind 2000
+AUSMUS: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to FOXEN [Ah Jh]
+Dealt to WARREN [6d 3h]
+Dealt to CHIDWICK [Jd 2s]
+Dealt to VANDYKE [Ks Td]
+LE: folds
+FOXEN: raises 8000 to 8000
+WARREN: folds
+CHIDWICK: folds
+VANDYKE: folds
+AUSMUS: folds
+*** SUMMARY ***
+Seat 1: LE
+Seat 2: FOXEN showed [Ah Jh]
+Seat 3: WARREN showed [6d 3h]
+Seat 4: CHIDWICK showed [Jd 2s]
+Seat 5: VANDYKE showed [Ks Td]
+Seat 6: AUSMUS
+
+PokerStars Hand #SAYmkTayYNc-0014: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 3086s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: FOXEN (504000 in chips)
+Seat 2: WARREN (241000 in chips)
+Seat 3: CHIDWICK (333000 in chips)
+Seat 4: VANDYKE (317500 in chips)
+Seat 5: AUSMUS (78000 in chips)
+Seat 6: LE (103500 in chips)
+LE: posts the ante 4000
+AUSMUS: posts small blind 2000
+LE: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to WARREN [Jh 5d]
+Dealt to CHIDWICK [Ah 8s]
+Dealt to VANDYKE [Tc 3s]
+Dealt to LE [Ts 5s]
+FOXEN: folds
+WARREN: folds
+CHIDWICK: raises 8000 to 8000
+VANDYKE: folds
+AUSMUS: folds
+LE: calls 4000
+*** FLOP *** [6d 2s Kc]
+LE: checks
+CHIDWICK: bets 5000
+LE: folds
+*** SUMMARY ***
+Board [6d 2s Kc]
+Seat 1: FOXEN
+Seat 2: WARREN showed [Jh 5d]
+Seat 3: CHIDWICK showed [Ah 8s]
+Seat 4: VANDYKE showed [Tc 3s]
+Seat 5: AUSMUS
+Seat 6: LE showed [Ts 5s]
+
+PokerStars Hand #SAYmkTayYNc-0015: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 3182s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRY (54000 in chips)
+Seat 2: BECKER (141000 in chips)
+Seat 3: RIORDAN (458500 in chips)
+Seat 4: SCHULMAN (219000 in chips)
+Seat 5: RAFAEL (106500 in chips)
+Seat 6: WEISSMAN (94000 in chips)
+Seat 7: NEGREANU (404500 in chips)
+NEGREANU: posts the ante 4000
+WEISSMAN: posts small blind 2000
+NEGREANU: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to BECKER [Jc 9c]
+Dealt to RIORDAN [Ad Qh]
+Dealt to WEISSMAN [Js Jh]
+Dealt to NEGREANU [Tc 4d]
+PETRY: folds
+BECKER: raises 8500 to 8500
+RIORDAN: calls 8500
+SCHULMAN: folds
+RAFAEL: folds
+WEISSMAN: raises 94000 to 94000 and is all-in
+NEGREANU: folds
+BECKER: folds
+RIORDAN: calls 85500
+*** FLOP *** [7d Kh 4s]
+RIORDAN: checks
+*** TURN *** [7d Kh 4s] [3d]
+RIORDAN: checks
+*** RIVER *** [7d Kh 4s 3d] [6h]
+*** SUMMARY ***
+Board [7d Kh 4s 3d 6h]
+Seat 1: PETRY
+Seat 2: BECKER showed [Jc 9c]
+Seat 3: RIORDAN showed [Ad Qh]
+Seat 4: SCHULMAN
+Seat 5: RAFAEL
+Seat 6: WEISSMAN showed [Js Jh]
+Seat 7: NEGREANU showed [Tc 4d]
+
+PokerStars Hand #SAYmkTayYNc-0016: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 3387s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BECKER (132500 in chips)
+Seat 2: RIORDAN (364500 in chips)
+Seat 3: SCHULMAN (219000 in chips)
+Seat 4: RAFAEL (106500 in chips)
+Seat 5: WEISSMAN (204500 in chips)
+Seat 6: NEGREANU (396500 in chips)
+Seat 7: PETRY (54000 in chips)
+PETRY: posts the ante 4000
+NEGREANU: posts small blind 2000
+PETRY: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Ac 8h]
+Dealt to WEISSMAN [Th Tc]
+BECKER: folds
+RIORDAN: folds
+SCHULMAN: raises 9000 to 9000
+RAFAEL: folds
+WEISSMAN: raises 30000 to 30000
+NEGREANU: folds
+PETRY: folds
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: BECKER
+Seat 2: RIORDAN
+Seat 3: SCHULMAN showed [Ac 8h]
+Seat 4: RAFAEL
+Seat 5: WEISSMAN showed [Th Tc]
+Seat 6: NEGREANU
+Seat 7: PETRY
+
+PokerStars Hand #SAYmkTayYNc-0017: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 3548s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (76000 in chips)
+Seat 2: NEGREANU (394500 in chips)
+Seat 3: FOXEN (612000 in chips)
+Seat 4: WARREN (231000 in chips)
+Seat 5: CHIDWICK (349000 in chips)
+Seat 6: VANDYKE (309000 in chips)
+VANDYKE: posts the ante 4000
+CHIDWICK: posts small blind 2000
+VANDYKE: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to WARREN [Ks 9s]
+Dealt to CHIDWICK [Qs 7s]
+Dealt to VANDYKE [Ac 2h]
+AUSMUS: folds
+NEGREANU: folds
+FOXEN: folds
+WARREN: raises 8000 to 8000
+CHIDWICK: calls 6000
+VANDYKE: calls 4000
+*** FLOP *** [8s Jd Qh]
+CHIDWICK: checks
+VANDYKE: checks
+WARREN: bets 7000
+CHIDWICK: calls 7000
+VANDYKE: folds
+*** TURN *** [8s Jd Qh] [Qd]
+CHIDWICK: checks
+WARREN: checks
+*** RIVER *** [8s Jd Qh Qd] [9h]
+CHIDWICK: bets 10500
+WARREN: folds
+*** SUMMARY ***
+Board [8s Jd Qh Qd 9h]
+Seat 1: AUSMUS
+Seat 2: NEGREANU
+Seat 3: FOXEN
+Seat 4: WARREN showed [Ks 9s]
+Seat 5: CHIDWICK showed [Qs 7s]
+Seat 6: VANDYKE showed [Ac 2h]
+
+PokerStars Hand #SAYmkTayYNc-0018: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 3964s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WARREN (216000 in chips)
+Seat 2: CHIDWICK (390000 in chips)
+Seat 3: VANDYKE (295000 in chips)
+Seat 4: COLEMAN (161000 in chips)
+Seat 5: AUSMUS (60000 in chips)
+Seat 6: NEGREANU (398500 in chips)
+Seat 7: FOXEN (612000 in chips)
+FOXEN: posts the ante 4000
+NEGREANU: posts small blind 2000
+FOXEN: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to WARREN [9h 9c]
+Dealt to CHIDWICK [Kc Th]
+Dealt to VANDYKE [4c 2d]
+Dealt to COLEMAN [Td 5c]
+Dealt to AUSMUS [Qh 8d]
+Dealt to NEGREANU [6d 5h]
+Dealt to FOXEN [Jc 9d]
+WARREN: raises 8000 to 8000
+CHIDWICK: folds
+VANDYKE: folds
+COLEMAN: folds
+AUSMUS: folds
+NEGREANU: folds
+FOXEN: calls 4000
+*** FLOP *** [Ah 3s 3d]
+FOXEN: checks
+WARREN: bets 5000
+FOXEN: folds
+*** SUMMARY ***
+Board [Ah 3s 3d]
+Seat 1: WARREN showed [9h 9c]
+Seat 2: CHIDWICK showed [Kc Th]
+Seat 3: VANDYKE showed [4c 2d]
+Seat 4: COLEMAN showed [Td 5c]
+Seat 5: AUSMUS showed [Qh 8d]
+Seat 6: NEGREANU showed [6d 5h]
+Seat 7: FOXEN showed [Jc 9d]
+
+PokerStars Hand #SAYmkTayYNc-0019: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4067s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: CHIDWICK (390000 in chips)
+Seat 2: VANDYKE (295000 in chips)
+Seat 3: COLEMAN (161000 in chips)
+Seat 4: AUSMUS (60000 in chips)
+Seat 5: NEGREANU (396500 in chips)
+Seat 6: FOXEN (600000 in chips)
+Seat 7: WARREN (230000 in chips)
+WARREN: posts the ante 4000
+FOXEN: posts small blind 2000
+WARREN: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Ks 7h]
+Dealt to VANDYKE [Jc 8h]
+Dealt to COLEMAN [8c 2s]
+Dealt to AUSMUS [Th 6s]
+Dealt to NEGREANU [Ad 6h]
+Dealt to FOXEN [Kc 3h]
+Dealt to WARREN [Js 9s]
+CHIDWICK: folds
+VANDYKE: folds
+COLEMAN: folds
+AUSMUS: folds
+NEGREANU: raises 8000 to 8000
+FOXEN: folds
+WARREN: raises 9000 to 9000
+NEGREANU: calls 1000
+*** FLOP *** [4h Qh Tc]
+WARREN: checks
+NEGREANU: bets 12000
+WARREN: calls 12000
+*** TURN *** [4h Qh Tc] [4s]
+WARREN: bets 19000
+NEGREANU: folds
+*** SUMMARY ***
+Board [4h Qh Tc 4s]
+Seat 1: CHIDWICK showed [Ks 7h]
+Seat 2: VANDYKE showed [Jc 8h]
+Seat 3: COLEMAN showed [8c 2s]
+Seat 4: AUSMUS showed [Th 6s]
+Seat 5: NEGREANU showed [Ad 6h]
+Seat 6: FOXEN showed [Kc 3h]
+Seat 7: WARREN showed [Js 9s]
+
+PokerStars Hand #SAYmkTayYNc-0020: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4305s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRY (54000 in chips)
+Seat 2: BECKER (144000 in chips)
+Seat 3: RIORDAN (386000 in chips)
+Seat 4: SCHULMAN (124500 in chips)
+Seat 5: RAFAEL (87000 in chips)
+Seat 6: WEISSMAN (287500 in chips)
+Seat 7: BLAIR (193000 in chips)
+BLAIR: posts the ante 4000
+WEISSMAN: posts small blind 2000
+BLAIR: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to PETRY [Qc 7h]
+Dealt to BECKER [Ac Th]
+Dealt to RIORDAN [Ad 4d]
+Dealt to SCHULMAN [Qh 8d]
+Dealt to RAFAEL [4h 4c]
+Dealt to WEISSMAN [8s 3h]
+Dealt to BLAIR [6s 5d]
+PETRY: folds
+BECKER: raises 8500 to 8500
+RIORDAN: raises 24000 to 24000
+SCHULMAN: folds
+RAFAEL: folds
+WEISSMAN: folds
+BLAIR: folds
+BECKER: folds
+*** SUMMARY ***
+Seat 1: PETRY showed [Qc 7h]
+Seat 2: BECKER showed [Ac Th]
+Seat 3: RIORDAN showed [Ad 4d]
+Seat 4: SCHULMAN showed [Qh 8d]
+Seat 5: RAFAEL showed [4h 4c]
+Seat 6: WEISSMAN showed [8s 3h]
+Seat 7: BLAIR showed [6s 5d]
+
+PokerStars Hand #SAYmkTayYNc-0021: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4398s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BECKER (135500 in chips)
+Seat 2: RIORDAN (404500 in chips)
+Seat 3: SCHULMAN (124500 in chips)
+Seat 4: RAFAEL (87000 in chips)
+Seat 5: WEISSMAN (285500 in chips)
+Seat 6: BLAIR (185000 in chips)
+Seat 7: PETRY (54000 in chips)
+PETRY: posts the ante 4000
+BLAIR: posts small blind 2000
+PETRY: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [Jd 5c]
+Dealt to BLAIR [8d 2d]
+Dealt to PETRY [Jc Tc]
+BECKER: folds
+RIORDAN: folds
+SCHULMAN: folds
+RAFAEL: folds
+WEISSMAN: folds
+BLAIR: calls 2000
+PETRY: raises 50000 to 50000 and is all-in
+BLAIR: folds
+*** SUMMARY ***
+Seat 1: BECKER
+Seat 2: RIORDAN
+Seat 3: SCHULMAN
+Seat 4: RAFAEL
+Seat 5: WEISSMAN showed [Jd 5c]
+Seat 6: BLAIR showed [8d 2d]
+Seat 7: PETRY showed [Jc Tc]
+
+PokerStars Hand #SAYmkTayYNc-0022: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4447s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (404500 in chips)
+Seat 2: SCHULMAN (124500 in chips)
+Seat 3: RAFAEL (87000 in chips)
+Seat 4: WEISSMAN (285500 in chips)
+Seat 5: BLAIR (181000 in chips)
+Seat 6: PETRY (58000 in chips)
+Seat 7: BECKER (135500 in chips)
+BECKER: posts the ante 4000
+PETRY: posts small blind 2000
+BECKER: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to RIORDAN [6d 5d]
+Dealt to SCHULMAN [Ks 8h]
+Dealt to RAFAEL [Ts Td]
+Dealt to WEISSMAN [Jh 3d]
+Dealt to BLAIR [Qh 5s]
+Dealt to PETRY [6h 6c]
+Dealt to BECKER [Qd 7h]
+RIORDAN: folds
+SCHULMAN: folds
+RAFAEL: calls 4000
+WEISSMAN: folds
+BLAIR: folds
+PETRY: raises 58000 to 58000 and is all-in
+BECKER: folds
+RAFAEL: calls 54000
+*** FLOP *** [4c Jd 8d]
+RAFAEL: checks
+*** TURN *** [4c Jd 8d] [2d]
+RAFAEL: checks
+*** RIVER *** [4c Jd 8d 2d] [7d]
+*** SUMMARY ***
+Board [4c Jd 8d 2d 7d]
+Seat 1: RIORDAN showed [6d 5d]
+Seat 2: SCHULMAN showed [Ks 8h]
+Seat 3: RAFAEL showed [Ts Td]
+Seat 4: WEISSMAN showed [Jh 3d]
+Seat 5: BLAIR showed [Qh 5s]
+Seat 6: PETRY showed [6h 6c]
+Seat 7: BECKER showed [Qd 7h]
+
+PokerStars Hand #SAYmkTayYNc-0023: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4597s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SCHULMAN (124500 in chips)
+Seat 2: RAFAEL (153000 in chips)
+Seat 3: WEISSMAN (285500 in chips)
+Seat 4: BLAIR (181000 in chips)
+Seat 5: BECKER (127500 in chips)
+Seat 6: RIORDAN (404500 in chips)
+RIORDAN: posts the ante 4000
+BECKER: posts small blind 2000
+RIORDAN: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Ad 4s]
+Dealt to RAFAEL [Kd Qc]
+Dealt to WEISSMAN [5h 4d]
+Dealt to BLAIR [Jh Ts]
+Dealt to BECKER [7s 4c]
+Dealt to RIORDAN [8h 5s]
+SCHULMAN: folds
+RAFAEL: raises 14000 to 14000
+WEISSMAN: folds
+BLAIR: folds
+BECKER: folds
+RIORDAN: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN showed [Ad 4s]
+Seat 2: RAFAEL showed [Kd Qc]
+Seat 3: WEISSMAN showed [5h 4d]
+Seat 4: BLAIR showed [Jh Ts]
+Seat 5: BECKER showed [7s 4c]
+Seat 6: RIORDAN showed [8h 5s]
+
+PokerStars Hand #SAYmkTayYNc-0024: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4673s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RAFAEL (163000 in chips)
+Seat 2: WEISSMAN (285500 in chips)
+Seat 3: BLAIR (181000 in chips)
+Seat 4: BECKER (125500 in chips)
+Seat 5: RIORDAN (396500 in chips)
+Seat 6: SCHULMAN (124500 in chips)
+SCHULMAN: posts the ante 4000
+RIORDAN: posts small blind 2000
+SCHULMAN: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to RAFAEL [Jd 5c]
+Dealt to WEISSMAN [Jh 4h]
+Dealt to BLAIR [Ks 3c]
+Dealt to BECKER [8d 7h]
+Dealt to RIORDAN [8c 5s]
+Dealt to SCHULMAN [Kc Js]
+RAFAEL: folds
+WEISSMAN: folds
+BLAIR: folds
+BECKER: folds
+RIORDAN: raises 14000 to 14000
+SCHULMAN: calls 10000
+*** FLOP *** [9c 4d 8h]
+RIORDAN: checks
+SCHULMAN: checks
+*** TURN *** [9c 4d 8h] [Th]
+RIORDAN: checks
+SCHULMAN: checks
+*** RIVER *** [9c 4d 8h Th] [9s]
+RIORDAN: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [9c 4d 8h Th 9s]
+Seat 1: RAFAEL showed [Jd 5c]
+Seat 2: WEISSMAN showed [Jh 4h]
+Seat 3: BLAIR showed [Ks 3c]
+Seat 4: BECKER showed [8d 7h]
+Seat 5: RIORDAN showed [8c 5s]
+Seat 6: SCHULMAN showed [Kc Js]
+
+PokerStars Hand #SAYmkTayYNc-0025: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4879s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (375500 in chips)
+Seat 2: FOXEN (583500 in chips)
+Seat 3: WARREN (261000 in chips)
+Seat 4: CHIDWICK (380000 in chips)
+Seat 5: VANDYKE (303000 in chips)
+Seat 6: COLEMAN (177500 in chips)
+Seat 7: AUSMUS (52000 in chips)
+AUSMUS: posts the ante 4000
+COLEMAN: posts small blind 2000
+AUSMUS: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [As Jh]
+Dealt to AUSMUS [4h 4c]
+NEGREANU: folds
+FOXEN: folds
+WARREN: folds
+CHIDWICK: calls 36000
+VANDYKE: folds
+COLEMAN: folds
+AUSMUS: raises 48000 to 48000 and is all-in
+CHIDWICK: calls 12000
+*** FLOP *** [Ah 7c Tc]
+CHIDWICK: checks
+*** TURN *** [Ah 7c Tc] [Kd]
+CHIDWICK: checks
+*** SUMMARY ***
+Board [Ah 7c Tc Kd]
+Seat 1: NEGREANU
+Seat 2: FOXEN
+Seat 3: WARREN
+Seat 4: CHIDWICK showed [As Jh]
+Seat 5: VANDYKE
+Seat 6: COLEMAN
+Seat 7: AUSMUS showed [4h 4c]
+
+PokerStars Hand #SAYmkTayYNc-0026: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 4981s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: FOXEN (583500 in chips)
+Seat 2: WARREN (261000 in chips)
+Seat 3: CHIDWICK (434000 in chips)
+Seat 4: VANDYKE (303000 in chips)
+Seat 5: COLEMAN (175500 in chips)
+Seat 6: NEGREANU (375500 in chips)
+NEGREANU: posts the ante 4000
+NEGREANU: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to FOXEN [Jd Th]
+Dealt to WARREN [Qc 9h]
+Dealt to CHIDWICK [Tc 6h]
+Dealt to VANDYKE [Ac Kh]
+Dealt to COLEMAN [As 6s]
+Dealt to NEGREANU [Qd Td]
+FOXEN: raises 8000 to 8000
+WARREN: folds
+CHIDWICK: folds
+VANDYKE: raises 24000 to 24000
+COLEMAN: folds
+NEGREANU: folds
+FOXEN: folds
+*** SUMMARY ***
+Seat 1: FOXEN showed [Jd Th]
+Seat 2: WARREN showed [Qc 9h]
+Seat 3: CHIDWICK showed [Tc 6h]
+Seat 4: VANDYKE showed [Ac Kh]
+Seat 5: COLEMAN showed [As 6s]
+Seat 6: NEGREANU showed [Qd Td]
+
+PokerStars Hand #SAYmkTayYNc-0027: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 5065s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WARREN (261000 in chips)
+Seat 2: CHIDWICK (434000 in chips)
+Seat 3: VANDYKE (319000 in chips)
+Seat 4: COLEMAN (175500 in chips)
+Seat 5: NEGREANU (367500 in chips)
+Seat 6: FOXEN (575500 in chips)
+FOXEN: posts the ante 4000
+NEGREANU: posts small blind 2000
+FOXEN: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to WARREN [Ks Kd]
+Dealt to CHIDWICK [Kh Th]
+Dealt to VANDYKE [5h 3h]
+Dealt to COLEMAN [9h 6s]
+Dealt to FOXEN [Tc 2h]
+WARREN: raises 8000 to 8000
+CHIDWICK: raises 26000 to 26000
+VANDYKE: folds
+COLEMAN: folds
+NEGREANU: folds
+FOXEN: folds
+WARREN: raises 83000 to 83000
+CHIDWICK: folds
+*** SUMMARY ***
+Seat 1: WARREN showed [Ks Kd]
+Seat 2: CHIDWICK showed [Kh Th]
+Seat 3: VANDYKE showed [5h 3h]
+Seat 4: COLEMAN showed [9h 6s]
+Seat 5: NEGREANU
+Seat 6: FOXEN showed [Tc 2h]
+
+PokerStars Hand #SAYmkTayYNc-0028: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2000/4000) - video 5197s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: CHIDWICK (408000 in chips)
+Seat 2: VANDYKE (319000 in chips)
+Seat 3: COLEMAN (175500 in chips)
+Seat 4: NEGREANU (365500 in chips)
+Seat 5: FOXEN (567500 in chips)
+Seat 6: WARREN (297000 in chips)
+WARREN: posts the ante 4000
+FOXEN: posts small blind 2000
+WARREN: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Qs Ts]
+Dealt to VANDYKE [9c 6c]
+Dealt to COLEMAN [Kc 6d]
+Dealt to NEGREANU [Ac 6s]
+Dealt to FOXEN [Jc 9h]
+Dealt to WARREN [Kh Qd]
+CHIDWICK: raises 9500 to 9500
+VANDYKE: folds
+COLEMAN: folds
+NEGREANU: folds
+FOXEN: folds
+WARREN: calls 5500
+*** FLOP *** [6h 5c 8c]
+WARREN: checks
+CHIDWICK: bets 15000
+WARREN: folds
+*** SUMMARY ***
+Board [6h 5c 8c]
+Seat 1: CHIDWICK showed [Qs Ts]
+Seat 2: VANDYKE showed [9c 6c]
+Seat 3: COLEMAN showed [Kc 6d]
+Seat 4: NEGREANU showed [Ac 6s]
+Seat 5: FOXEN showed [Jc 9h]
+Seat 6: WARREN showed [Kh Qd]
+
+PokerStars Hand #SAYmkTayYNc-0029: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 5341s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: VANDYKE (319000 in chips)
+Seat 2: COLEMAN (175500 in chips)
+Seat 3: NEGREANU (365500 in chips)
+Seat 4: FOXEN (565500 in chips)
+Seat 5: WARREN (283500 in chips)
+Seat 6: CHIDWICK (423500 in chips)
+CHIDWICK: posts the ante 5000
+WARREN: posts small blind 2500
+CHIDWICK: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to VANDYKE [9s 2c]
+Dealt to COLEMAN [Ac 7s]
+Dealt to NEGREANU [Ah 5c]
+Dealt to FOXEN [Qd 6c]
+Dealt to WARREN [6d 3d]
+Dealt to CHIDWICK [Ts 6h]
+VANDYKE: folds
+COLEMAN: folds
+NEGREANU: folds
+FOXEN: folds
+WARREN: calls 2500
+CHIDWICK: raises 20000 to 20000
+WARREN: folds
+*** SUMMARY ***
+Seat 1: VANDYKE showed [9s 2c]
+Seat 2: COLEMAN showed [Ac 7s]
+Seat 3: NEGREANU showed [Ah 5c]
+Seat 4: FOXEN showed [Qd 6c]
+Seat 5: WARREN showed [6d 3d]
+Seat 6: CHIDWICK showed [Ts 6h]
+
+PokerStars Hand #SAYmkTayYNc-0030: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 5427s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (396500 in chips)
+Seat 2: SCHULMAN (104500 in chips)
+Seat 3: RAFAEL (190000 in chips)
+Seat 4: WEISSMAN (276500 in chips)
+Seat 5: BLAIR (159500 in chips)
+Seat 6: BECKER (149000 in chips)
+BECKER: posts the ante 5000
+BLAIR: posts small blind 2500
+BECKER: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ad Kh]
+Dealt to RAFAEL [Js Jh]
+RIORDAN: raises 11000 to 11000
+SCHULMAN: folds
+RAFAEL: raises 35000 to 35000
+WEISSMAN: folds
+BLAIR: folds
+BECKER: folds
+RIORDAN: raises 190000 to 190000
+RAFAEL: calls 155000 and is all-in
+*** FLOP *** [3h 7s Ah]
+RIORDAN: checks
+*** TURN *** [3h 7s Ah] [9h]
+RIORDAN: checks
+*** RIVER *** [3h 7s Ah 9h] [9d]
+*** SUMMARY ***
+Board [3h 7s Ah 9h 9d]
+Seat 1: RIORDAN showed [Ad Kh]
+Seat 2: SCHULMAN
+Seat 3: RAFAEL showed [Js Jh]
+Seat 4: WEISSMAN
+Seat 5: BLAIR
+Seat 6: BECKER
+
+PokerStars Hand #SAYmkTayYNc-0031: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 5571s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SCHULMAN (104500 in chips)
+Seat 2: WEISSMAN (276500 in chips)
+Seat 3: BLAIR (157000 in chips)
+Seat 4: BECKER (139000 in chips)
+Seat 5: RIORDAN (599000 in chips)
+RIORDAN: posts the ante 5000
+BECKER: posts small blind 2500
+RIORDAN: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to BECKER [Qd 2d]
+Dealt to RIORDAN [7s 4s]
+SCHULMAN: folds
+WEISSMAN: folds
+BLAIR: folds
+BECKER: calls 2500
+RIORDAN: checks
+*** FLOP *** [6s 2c Ac]
+BECKER: bets 5500
+RIORDAN: calls 5500
+*** TURN *** [6s 2c Ac] [Ah]
+BECKER: bets 17000
+RIORDAN: folds
+*** SUMMARY ***
+Board [6s 2c Ac Ah]
+Seat 1: SCHULMAN
+Seat 2: WEISSMAN
+Seat 3: BLAIR
+Seat 4: BECKER showed [Qd 2d]
+Seat 5: RIORDAN showed [7s 4s]
+
+PokerStars Hand #SAYmkTayYNc-0032: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 5786s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BLAIR (147000 in chips)
+Seat 2: BECKER (154500 in chips)
+Seat 3: RIORDAN (603500 in chips)
+Seat 4: SCHULMAN (94500 in chips)
+Seat 5: WEISSMAN (276500 in chips)
+WEISSMAN: posts the ante 5000
+SCHULMAN: posts small blind 2500
+WEISSMAN: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ah 5d]
+Dealt to SCHULMAN [Th 9s]
+Dealt to WEISSMAN [Qh 3s]
+BLAIR: folds
+BECKER: folds
+RIORDAN: raises 11000 to 11000
+SCHULMAN: folds
+WEISSMAN: calls 6000
+*** FLOP *** [Jd Qd 7c]
+WEISSMAN: checks
+RIORDAN: bets 7500
+WEISSMAN: calls 7500
+*** TURN *** [Jd Qd 7c] [8s]
+WEISSMAN: checks
+RIORDAN: checks
+*** RIVER *** [Jd Qd 7c 8s] [5s]
+WEISSMAN: bets 15000
+RIORDAN: folds
+*** SUMMARY ***
+Board [Jd Qd 7c 8s 5s]
+Seat 1: BLAIR
+Seat 2: BECKER
+Seat 3: RIORDAN showed [Ah 5d]
+Seat 4: SCHULMAN showed [Th 9s]
+Seat 5: WEISSMAN showed [Qh 3s]
+
+PokerStars Hand #SAYmkTayYNc-0033: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 6389s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: CHIDWICK (426000 in chips)
+Seat 2: VANDYKE (333500 in chips)
+Seat 3: COLEMAN (275000 in chips)
+Seat 4: DENG (152500 in chips)
+Seat 5: NEGREANU (331000 in chips)
+Seat 6: FOXEN (517500 in chips)
+Seat 7: WARREN (249500 in chips)
+WARREN: posts the ante 5000
+FOXEN: posts small blind 2500
+WARREN: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [5h 4s]
+Dealt to VANDYKE [Tc 9s]
+Dealt to COLEMAN [As 7s]
+Dealt to NEGREANU [7h 2c]
+Dealt to FOXEN [5d 4c]
+Dealt to WARREN [Th 4h]
+CHIDWICK: folds
+VANDYKE: folds
+COLEMAN: raises 10500 to 10500
+DENG: folds
+NEGREANU: folds
+FOXEN: folds
+WARREN: calls 5500
+*** FLOP *** [Kc 6c Ac]
+WARREN: checks
+COLEMAN: bets 6000
+WARREN: folds
+*** SUMMARY ***
+Board [Kc 6c Ac]
+Seat 1: CHIDWICK showed [5h 4s]
+Seat 2: VANDYKE showed [Tc 9s]
+Seat 3: COLEMAN showed [As 7s]
+Seat 4: DENG
+Seat 5: NEGREANU showed [7h 2c]
+Seat 6: FOXEN showed [5d 4c]
+Seat 7: WARREN showed [Th 4h]
+
+PokerStars Hand #SAYmkTayYNc-0034: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 6754s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (555500 in chips)
+Seat 2: SCHULMAN (92000 in chips)
+Seat 3: LINDE (189000 in chips)
+Seat 4: WEISSMAN (295000 in chips)
+Seat 5: BLAIR (128500 in chips)
+Seat 6: BAKER (304000 in chips)
+Seat 7: BECKER (215000 in chips)
+BECKER: posts the ante 5000
+BAKER: posts small blind 2500
+BECKER: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Js 2c]
+Dealt to SCHULMAN [6c 2s]
+Dealt to LINDE [As 8d]
+Dealt to WEISSMAN [Ah Kd]
+Dealt to BLAIR [5d 4h]
+Dealt to BAKER [Td 6s]
+Dealt to BECKER [4d 2h]
+RIORDAN: folds
+SCHULMAN: folds
+LINDE: folds
+WEISSMAN: raises 11000 to 11000
+BLAIR: folds
+BAKER: folds
+BECKER: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [Js 2c]
+Seat 2: SCHULMAN showed [6c 2s]
+Seat 3: LINDE showed [As 8d]
+Seat 4: WEISSMAN showed [Ah Kd]
+Seat 5: BLAIR showed [5d 4h]
+Seat 6: BAKER showed [Td 6s]
+Seat 7: BECKER showed [4d 2h]
+
+PokerStars Hand #SAYmkTayYNc-0035: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 6813s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SCHULMAN (92000 in chips)
+Seat 2: LINDE (189000 in chips)
+Seat 3: WEISSMAN (307500 in chips)
+Seat 4: BLAIR (128500 in chips)
+Seat 5: BAKER (301500 in chips)
+Seat 6: BECKER (205000 in chips)
+Seat 7: RIORDAN (555500 in chips)
+RIORDAN: posts the ante 5000
+BECKER: posts small blind 2500
+RIORDAN: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Ac 9h]
+Dealt to LINDE [6s 4h]
+Dealt to WEISSMAN [Th Td]
+Dealt to BLAIR [8c 6h]
+Dealt to BAKER [Kd 9d]
+Dealt to BECKER [Kc 8h]
+Dealt to RIORDAN [Qd Qc]
+SCHULMAN: raises 10000 to 10000
+LINDE: folds
+WEISSMAN: calls 10000
+BLAIR: folds
+BAKER: folds
+BECKER: folds
+RIORDAN: raises 45000 to 45000
+SCHULMAN: folds
+WEISSMAN: calls 35000
+*** FLOP *** [8d Ks 4s]
+RIORDAN: checks
+WEISSMAN: checks
+*** TURN *** [8d Ks 4s] [9s]
+RIORDAN: bets 35000
+WEISSMAN: folds
+*** SUMMARY ***
+Board [8d Ks 4s 9s]
+Seat 1: SCHULMAN showed [Ac 9h]
+Seat 2: LINDE showed [6s 4h]
+Seat 3: WEISSMAN showed [Th Td]
+Seat 4: BLAIR showed [8c 6h]
+Seat 5: BAKER showed [Kd 9d]
+Seat 6: BECKER showed [Kc 8h]
+Seat 7: RIORDAN showed [Qd Qc]
+
+PokerStars Hand #SAYmkTayYNc-0036: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7073s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LINDE (189000 in chips)
+Seat 2: WEISSMAN (262500 in chips)
+Seat 3: BLAIR (128500 in chips)
+Seat 4: BAKER (301500 in chips)
+Seat 5: BECKER (202500 in chips)
+Seat 6: RIORDAN (613000 in chips)
+Seat 7: SCHULMAN (82000 in chips)
+SCHULMAN: posts the ante 5000
+RIORDAN: posts small blind 2500
+SCHULMAN: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to LINDE [As Jc]
+Dealt to WEISSMAN [Th 6s]
+Dealt to BLAIR [Kd 4s]
+Dealt to BAKER [Kh Jh]
+Dealt to BECKER [5h 5c]
+Dealt to RIORDAN [Ad 3d]
+LINDE: raises 10000 to 10000
+WEISSMAN: folds
+BLAIR: folds
+BAKER: calls 10000
+BECKER: calls 10000
+*** SUMMARY ***
+Seat 1: LINDE showed [As Jc]
+Seat 2: WEISSMAN showed [Th 6s]
+Seat 3: BLAIR showed [Kd 4s]
+Seat 4: BAKER showed [Kh Jh]
+Seat 5: BECKER showed [5h 5c]
+Seat 6: RIORDAN showed [Ad 3d]
+Seat 7: SCHULMAN
+
+PokerStars Hand #SAYmkTayYNc-0037: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7111s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (331000 in chips)
+Seat 2: FOXEN (541000 in chips)
+Seat 3: WARREN (231500 in chips)
+Seat 4: CHIDWICK (372000 in chips)
+Seat 5: VANDYKE (406500 in chips)
+Seat 6: COLEMAN (250500 in chips)
+Seat 7: DENG (152500 in chips)
+DENG: posts the ante 5000
+COLEMAN: posts small blind 2500
+DENG: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to FOXEN [Ah Qs]
+Dealt to WARREN [Ad 8d]
+Dealt to CHIDWICK [Ac Js]
+Dealt to DENG [As Kd]
+NEGREANU: folds
+FOXEN: raises 10000 to 10000
+WARREN: calls 10000
+CHIDWICK: raises 43000 to 43000
+VANDYKE: folds
+COLEMAN: folds
+DENG: raises 147500 to 147500 and is all-in
+FOXEN: folds
+WARREN: folds
+CHIDWICK: folds
+*** SUMMARY ***
+Seat 1: NEGREANU
+Seat 2: FOXEN showed [Ah Qs]
+Seat 3: WARREN showed [Ad 8d]
+Seat 4: CHIDWICK showed [Ac Js]
+Seat 5: VANDYKE
+Seat 6: COLEMAN
+Seat 7: DENG showed [As Kd]
+
+PokerStars Hand #SAYmkTayYNc-0038: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7201s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: FOXEN (531000 in chips)
+Seat 2: WARREN (221500 in chips)
+Seat 3: CHIDWICK (329000 in chips)
+Seat 4: VANDYKE (406500 in chips)
+Seat 5: COLEMAN (248000 in chips)
+Seat 6: DENG (218000 in chips)
+Seat 7: NEGREANU (331000 in chips)
+NEGREANU: posts the ante 5000
+DENG: posts small blind 2500
+NEGREANU: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to FOXEN [5c 4h]
+Dealt to WARREN [Kh Jh]
+Dealt to CHIDWICK [Tc 4c]
+Dealt to VANDYKE [9h 6s]
+Dealt to COLEMAN [3c 2d]
+Dealt to DENG [5h 5d]
+Dealt to NEGREANU [Qs Qh]
+FOXEN: folds
+WARREN: raises 10000 to 10000
+CHIDWICK: folds
+VANDYKE: folds
+COLEMAN: folds
+DENG: calls 7500
+NEGREANU: raises 40000 to 40000
+WARREN: folds
+DENG: folds
+*** SUMMARY ***
+Seat 1: FOXEN showed [5c 4h]
+Seat 2: WARREN showed [Kh Jh]
+Seat 3: CHIDWICK showed [Tc 4c]
+Seat 4: VANDYKE showed [9h 6s]
+Seat 5: COLEMAN showed [3c 2d]
+Seat 6: DENG showed [5h 5d]
+Seat 7: NEGREANU showed [Qs Qh]
+
+PokerStars Hand #SAYmkTayYNc-0039: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7319s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WARREN (211500 in chips)
+Seat 2: CHIDWICK (329000 in chips)
+Seat 3: VANDYKE (406500 in chips)
+Seat 4: COLEMAN (248000 in chips)
+Seat 5: DENG (208000 in chips)
+Seat 6: NEGREANU (351000 in chips)
+Seat 7: FOXEN (531000 in chips)
+FOXEN: posts the ante 5000
+NEGREANU: posts small blind 2500
+FOXEN: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to WARREN [7h 2s]
+Dealt to CHIDWICK [Td 5s]
+Dealt to VANDYKE [Jc 9d]
+Dealt to COLEMAN [Ah 8s]
+Dealt to NEGREANU [As 3h]
+Dealt to FOXEN [Kh 3s]
+WARREN: folds
+CHIDWICK: folds
+VANDYKE: folds
+COLEMAN: raises 11000 to 11000
+DENG: folds
+NEGREANU: raises 36000 to 36000
+FOXEN: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: WARREN showed [7h 2s]
+Seat 2: CHIDWICK showed [Td 5s]
+Seat 3: VANDYKE showed [Jc 9d]
+Seat 4: COLEMAN showed [Ah 8s]
+Seat 5: DENG
+Seat 6: NEGREANU showed [As 3h]
+Seat 7: FOXEN showed [Kh 3s]
+
+PokerStars Hand #SAYmkTayYNc-0040: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7401s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: CHIDWICK (329000 in chips)
+Seat 2: VANDYKE (406500 in chips)
+Seat 3: COLEMAN (237000 in chips)
+Seat 4: DENG (208000 in chips)
+Seat 5: NEGREANU (372000 in chips)
+Seat 6: FOXEN (521000 in chips)
+Seat 7: WARREN (211500 in chips)
+WARREN: posts the ante 5000
+FOXEN: posts small blind 2500
+WARREN: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Kh Kd]
+Dealt to VANDYKE [Jd 6d]
+Dealt to COLEMAN [Ac 7c]
+Dealt to DENG [7h 2s]
+Dealt to NEGREANU [Th 6s]
+Dealt to FOXEN [Qs Td]
+Dealt to WARREN [Qh 9c]
+CHIDWICK: raises 11500 to 11500
+VANDYKE: folds
+COLEMAN: folds
+DENG: folds
+NEGREANU: folds
+FOXEN: folds
+WARREN: calls 6500
+*** FLOP *** [2c 8d 7d]
+WARREN: checks
+CHIDWICK: bets 30000
+WARREN: folds
+*** SUMMARY ***
+Board [2c 8d 7d]
+Seat 1: CHIDWICK showed [Kh Kd]
+Seat 2: VANDYKE showed [Jd 6d]
+Seat 3: COLEMAN showed [Ac 7c]
+Seat 4: DENG showed [7h 2s]
+Seat 5: NEGREANU showed [Th 6s]
+Seat 6: FOXEN showed [Qs Td]
+Seat 7: WARREN showed [Qh 9c]
+
+PokerStars Hand #SAYmkTayYNc-0041: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7525s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BAKER (281500 in chips)
+Seat 2: BECKER (247500 in chips)
+Seat 3: RIORDAN (557000 in chips)
+Seat 4: SCHULMAN (88000 in chips)
+Seat 5: LINDE (166500 in chips)
+Seat 6: WEISSMAN (310000 in chips)
+Seat 7: BLAIR (128500 in chips)
+BLAIR: posts the ante 5000
+WEISSMAN: posts small blind 2500
+BLAIR: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [7h 3s]
+Dealt to BLAIR [Ks Td]
+BAKER: folds
+BECKER: folds
+RIORDAN: folds
+SCHULMAN: folds
+LINDE: folds
+WEISSMAN: folds
+*** SUMMARY ***
+Seat 1: BAKER
+Seat 2: BECKER
+Seat 3: RIORDAN
+Seat 4: SCHULMAN
+Seat 5: LINDE
+Seat 6: WEISSMAN showed [7h 3s]
+Seat 7: BLAIR showed [Ks Td]
+
+PokerStars Hand #SAYmkTayYNc-0042: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7558s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BECKER (247500 in chips)
+Seat 2: RIORDAN (557000 in chips)
+Seat 3: SCHULMAN (88000 in chips)
+Seat 4: LINDE (166500 in chips)
+Seat 5: WEISSMAN (307500 in chips)
+Seat 6: BLAIR (131000 in chips)
+Seat 7: BAKER (281500 in chips)
+BAKER: posts the ante 5000
+BLAIR: posts small blind 2500
+BAKER: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to BECKER [Jd 8c]
+Dealt to RIORDAN [Kh Qd]
+Dealt to SCHULMAN [Ac Ts]
+Dealt to LINDE [3d 2c]
+Dealt to WEISSMAN [Qc Td]
+Dealt to BLAIR [Ad 4d]
+Dealt to BAKER [9c 7h]
+BECKER: folds
+RIORDAN: raises 11000 to 11000
+SCHULMAN: calls 11000
+LINDE: folds
+WEISSMAN: folds
+BLAIR: calls 8500
+BAKER: calls 6000
+*** FLOP *** [4h Qs 2d]
+BLAIR: checks
+BAKER: checks
+RIORDAN: checks
+SCHULMAN: bets 10000
+BLAIR: folds
+BAKER: folds
+RIORDAN: calls 10000
+*** TURN *** [4h Qs 2d] [Js]
+RIORDAN: checks
+SCHULMAN: bets 16000
+RIORDAN: calls 16000
+*** RIVER *** [4h Qs 2d Js] [Jc]
+RIORDAN: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [4h Qs 2d Js Jc]
+Seat 1: BECKER showed [Jd 8c]
+Seat 2: RIORDAN showed [Kh Qd]
+Seat 3: SCHULMAN showed [Ac Ts]
+Seat 4: LINDE showed [3d 2c]
+Seat 5: WEISSMAN showed [Qc Td]
+Seat 6: BLAIR showed [Ad 4d]
+Seat 7: BAKER showed [9c 7h]
+
+PokerStars Hand #SAYmkTayYNc-0043: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (2500/5000) - video 7823s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (621000 in chips)
+Seat 2: SCHULMAN (51000 in chips)
+Seat 3: LINDE (166500 in chips)
+Seat 4: WEISSMAN (307500 in chips)
+Seat 5: BLAIR (120000 in chips)
+Seat 6: BAKER (265500 in chips)
+Seat 7: BECKER (247500 in chips)
+BECKER: posts the ante 5000
+BAKER: posts small blind 2500
+BECKER: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to RIORDAN [9d 4c]
+Dealt to SCHULMAN [8s 7s]
+Dealt to LINDE [Kd 4s]
+Dealt to WEISSMAN [Ks 3h]
+Dealt to BLAIR [Js 3c]
+Dealt to BAKER [Jd 9h]
+Dealt to BECKER [Tc 7h]
+RIORDAN: folds
+SCHULMAN: folds
+LINDE: folds
+WEISSMAN: folds
+BLAIR: folds
+BAKER: calls 2500
+BECKER: checks
+*** FLOP *** [3d 7c 2d]
+BAKER: checks
+BECKER: checks
+*** TURN *** [3d 7c 2d] [Th]
+BAKER: bets 8000
+BECKER: raises 23000 to 23000
+BAKER: calls 15000
+*** RIVER *** [3d 7c 2d Th] [Td]
+BAKER: bets 70000
+BECKER: raises 208000 to 208000
+BAKER: folds
+*** SUMMARY ***
+Board [3d 7c 2d Th Td]
+Seat 1: RIORDAN showed [9d 4c]
+Seat 2: SCHULMAN showed [8s 7s]
+Seat 3: LINDE showed [Kd 4s]
+Seat 4: WEISSMAN showed [Ks 3h]
+Seat 5: BLAIR showed [Js 3c]
+Seat 6: BAKER showed [Jd 9h]
+Seat 7: BECKER showed [Tc 7h]
+
+PokerStars Hand #SAYmkTayYNc-0044: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 8279s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: HENDRIX (355000 in chips)
+Seat 2: FOXEN (310000 in chips)
+Seat 3: ZULKER (546000 in chips)
+Seat 4: WASSERSON (145000 in chips)
+Seat 5: MILLER (209000 in chips)
+Seat 6: RHEEM (443000 in chips)
+Seat 7: YOCKEY (271000 in chips)
+YOCKEY: posts the ante 6000
+RHEEM: posts small blind 3000
+YOCKEY: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to FOXEN [Jh 9d]
+Dealt to ZULKER [As 5c]
+Dealt to WASSERSON [Ad 8c]
+Dealt to MILLER [7c 6d]
+Dealt to RHEEM [6s 5d]
+Dealt to YOCKEY [6c 3s]
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: raises 13000 to 13000
+MILLER: folds
+RHEEM: folds
+YOCKEY: folds
+*** SUMMARY ***
+Seat 1: HENDRIX
+Seat 2: FOXEN showed [Jh 9d]
+Seat 3: ZULKER showed [As 5c]
+Seat 4: WASSERSON showed [Ad 8c]
+Seat 5: MILLER showed [7c 6d]
+Seat 6: RHEEM showed [6s 5d]
+Seat 7: YOCKEY showed [6c 3s]
+
+PokerStars Hand #SAYmkTayYNc-0045: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 8362s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: FOXEN (310000 in chips)
+Seat 2: ZULKER (546000 in chips)
+Seat 3: WASSERSON (160000 in chips)
+Seat 4: MILLER (209000 in chips)
+Seat 5: RHEEM (440000 in chips)
+Seat 6: YOCKEY (259000 in chips)
+Seat 7: HENDRIX (355000 in chips)
+HENDRIX: posts the ante 6000
+YOCKEY: posts small blind 3000
+HENDRIX: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to FOXEN [Ks Jc]
+Dealt to ZULKER [Ad Qh]
+Dealt to WASSERSON [6h 4s]
+Dealt to MILLER [8c 3c]
+Dealt to RHEEM [6d 3d]
+Dealt to YOCKEY [Js 9d]
+Dealt to HENDRIX [7c 6s]
+FOXEN: raises 12000 to 12000
+ZULKER: raises 36000 to 36000
+WASSERSON: folds
+MILLER: folds
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+*** SUMMARY ***
+Seat 1: FOXEN showed [Ks Jc]
+Seat 2: ZULKER showed [Ad Qh]
+Seat 3: WASSERSON showed [6h 4s]
+Seat 4: MILLER showed [8c 3c]
+Seat 5: RHEEM showed [6d 3d]
+Seat 6: YOCKEY showed [Js 9d]
+Seat 7: HENDRIX showed [7c 6s]
+
+PokerStars Hand #SAYmkTayYNc-0046: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 8471s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (729000 in chips)
+Seat 2: MIZRACHI (65000 in chips)
+Seat 3: STERNHEIMER (811000 in chips)
+Seat 4: WINTER (133000 in chips)
+Seat 5: KUPIN (320000 in chips)
+Seat 6: WILSON (285000 in chips)
+WILSON: posts the ante 6000
+KUPIN: posts small blind 3000
+WILSON: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to STERNHEIMER [4s 2h]
+Dealt to WINTER [As 6c]
+Dealt to KUPIN [Qc 6h]
+Dealt to WILSON [7s 4d]
+LICHTENBERGER: folds
+MIZRACHI: folds
+STERNHEIMER: folds
+WINTER: raises 12000 to 12000
+KUPIN: folds
+WILSON: calls 6000
+*** FLOP *** [Qh 6d Ks]
+WILSON: checks
+WINTER: bets 8000
+WILSON: folds
+*** SUMMARY ***
+Board [Qh 6d Ks]
+Seat 1: LICHTENBERGER
+Seat 2: MIZRACHI
+Seat 3: STERNHEIMER showed [4s 2h]
+Seat 4: WINTER showed [As 6c]
+Seat 5: KUPIN showed [Qc 6h]
+Seat 6: WILSON showed [7s 4d]
+
+PokerStars Hand #SAYmkTayYNc-0047: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 8676s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WASSERSON (356000 in chips)
+Seat 2: MILLER (209000 in chips)
+Seat 3: RHEEM (428000 in chips)
+Seat 4: YOCKEY (244000 in chips)
+Seat 5: HENDRIX (183000 in chips)
+Seat 6: FOXEN (286000 in chips)
+Seat 7: ZULKER (573000 in chips)
+ZULKER: posts the ante 6000
+FOXEN: posts small blind 3000
+ZULKER: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to FOXEN [6s 4d]
+Dealt to ZULKER [Kd 3h]
+WASSERSON: folds
+MILLER: folds
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: calls 3000
+ZULKER: checks
+*** FLOP *** [4s Jd Qh]
+FOXEN: bets 6000
+ZULKER: folds
+*** SUMMARY ***
+Board [4s Jd Qh]
+Seat 1: WASSERSON
+Seat 2: MILLER
+Seat 3: RHEEM
+Seat 4: YOCKEY
+Seat 5: HENDRIX
+Seat 6: FOXEN showed [6s 4d]
+Seat 7: ZULKER showed [Kd 3h]
+
+PokerStars Hand #SAYmkTayYNc-0048: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 8802s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MILLER (209000 in chips)
+Seat 2: RHEEM (428000 in chips)
+Seat 3: YOCKEY (244000 in chips)
+Seat 4: HENDRIX (183000 in chips)
+Seat 5: FOXEN (298000 in chips)
+Seat 6: ZULKER (561000 in chips)
+Seat 7: WASSERSON (356000 in chips)
+WASSERSON: posts the ante 6000
+ZULKER: posts small blind 3000
+WASSERSON: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to RHEEM [Ks Jh]
+Dealt to YOCKEY [Js 5c]
+Dealt to HENDRIX [8s 2h]
+Dealt to FOXEN [7h 6s]
+Dealt to ZULKER [6c 4h]
+Dealt to WASSERSON [Qs 9h]
+MILLER: folds
+RHEEM: raises 12000 to 12000
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: calls 6000
+*** FLOP *** [7d 9c Ts]
+WASSERSON: checks
+RHEEM: checks
+*** TURN *** [7d 9c Ts] [Kd]
+WASSERSON: checks
+RHEEM: checks
+*** SUMMARY ***
+Board [7d 9c Ts Kd]
+Seat 1: MILLER
+Seat 2: RHEEM showed [Ks Jh]
+Seat 3: YOCKEY showed [Js 5c]
+Seat 4: HENDRIX showed [8s 2h]
+Seat 5: FOXEN showed [7h 6s]
+Seat 6: ZULKER showed [6c 4h]
+Seat 7: WASSERSON showed [Qs 9h]
+
+PokerStars Hand #SAYmkTayYNc-0049: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 8957s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (264000 in chips)
+Seat 2: LICHTENBERGER (708000 in chips)
+Seat 3: MIZRACHI (122000 in chips)
+Seat 4: STERNHEIMER (811000 in chips)
+Seat 5: WINTER (119000 in chips)
+Seat 6: KUPIN (319000 in chips)
+KUPIN: posts the ante 6000
+WINTER: posts small blind 3000
+KUPIN: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WILSON [4d 3d]
+Dealt to LICHTENBERGER [9c 5c]
+Dealt to MIZRACHI [6c 5h]
+Dealt to STERNHEIMER [4c 2h]
+Dealt to WINTER [As Kc]
+Dealt to KUPIN [8h 6h]
+WILSON: folds
+LICHTENBERGER: folds
+MIZRACHI: folds
+STERNHEIMER: folds
+WINTER: calls 3000
+KUPIN: checks
+*** FLOP *** [5d 6s 9d]
+WINTER: checks
+KUPIN: bets 6000
+WINTER: folds
+*** SUMMARY ***
+Board [5d 6s 9d]
+Seat 1: WILSON showed [4d 3d]
+Seat 2: LICHTENBERGER showed [9c 5c]
+Seat 3: MIZRACHI showed [6c 5h]
+Seat 4: STERNHEIMER showed [4c 2h]
+Seat 5: WINTER showed [As Kc]
+Seat 6: KUPIN showed [8h 6h]
+
+PokerStars Hand #SAYmkTayYNc-0050: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 9089s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (708000 in chips)
+Seat 2: MIZRACHI (122000 in chips)
+Seat 3: STERNHEIMER (811000 in chips)
+Seat 4: WINTER (113000 in chips)
+Seat 5: KUPIN (325000 in chips)
+Seat 6: WILSON (264000 in chips)
+WILSON: posts the ante 6000
+KUPIN: posts small blind 3000
+WILSON: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9s 6h]
+Dealt to MIZRACHI [Qc 3h]
+Dealt to STERNHEIMER [5s 5h]
+Dealt to WINTER [8s 7c]
+Dealt to KUPIN [Ah 3s]
+Dealt to WILSON [7s 2h]
+LICHTENBERGER: folds
+MIZRACHI: folds
+STERNHEIMER: raises 12000 to 12000
+WINTER: folds
+KUPIN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [9s 6h]
+Seat 2: MIZRACHI showed [Qc 3h]
+Seat 3: STERNHEIMER showed [5s 5h]
+Seat 4: WINTER showed [8s 7c]
+Seat 5: KUPIN showed [Ah 3s]
+Seat 6: WILSON showed [7s 2h]
+
+PokerStars Hand #SAYmkTayYNc-0051: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 9158s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MIZRACHI (122000 in chips)
+Seat 2: STERNHEIMER (826000 in chips)
+Seat 3: WINTER (113000 in chips)
+Seat 4: KUPIN (322000 in chips)
+Seat 5: WILSON (252000 in chips)
+Seat 6: LICHTENBERGER (708000 in chips)
+LICHTENBERGER: posts the ante 6000
+WILSON: posts small blind 3000
+LICHTENBERGER: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to MIZRACHI [Qc Ts]
+Dealt to STERNHEIMER [9s 5h]
+Dealt to WINTER [8s 7s]
+Dealt to KUPIN [Qs 6s]
+Dealt to WILSON [Td 7c]
+Dealt to LICHTENBERGER [Kc 6h]
+MIZRACHI: raises 13000 to 13000
+STERNHEIMER: folds
+WINTER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: calls 7000
+*** FLOP *** [9d As 9c]
+LICHTENBERGER: checks
+MIZRACHI: bets 6000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [9d As 9c]
+Seat 1: MIZRACHI showed [Qc Ts]
+Seat 2: STERNHEIMER showed [9s 5h]
+Seat 3: WINTER showed [8s 7s]
+Seat 4: KUPIN showed [Qs 6s]
+Seat 5: WILSON showed [Td 7c]
+Seat 6: LICHTENBERGER showed [Kc 6h]
+
+PokerStars Hand #SAYmkTayYNc-0052: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 9281s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: STERNHEIMER (826000 in chips)
+Seat 2: WINTER (113000 in chips)
+Seat 3: KUPIN (322000 in chips)
+Seat 4: WILSON (249000 in chips)
+Seat 5: LICHTENBERGER (689000 in chips)
+Seat 6: MIZRACHI (144000 in chips)
+MIZRACHI: posts the ante 6000
+LICHTENBERGER: posts small blind 3000
+MIZRACHI: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to KUPIN [Td 4s]
+Dealt to WILSON [Qd 8h]
+Dealt to LICHTENBERGER [Ks Jc]
+Dealt to MIZRACHI [Kd 2h]
+STERNHEIMER: folds
+WINTER: folds
+KUPIN: folds
+WILSON: raises 12000 to 12000
+LICHTENBERGER: raises 43000 to 43000
+MIZRACHI: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: STERNHEIMER
+Seat 2: WINTER
+Seat 3: KUPIN showed [Td 4s]
+Seat 4: WILSON showed [Qd 8h]
+Seat 5: LICHTENBERGER showed [Ks Jc]
+Seat 6: MIZRACHI showed [Kd 2h]
+
+PokerStars Hand #SAYmkTayYNc-0053: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 9346s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WINTER (113000 in chips)
+Seat 2: KUPIN (322000 in chips)
+Seat 3: WILSON (237000 in chips)
+Seat 4: LICHTENBERGER (713000 in chips)
+Seat 5: MIZRACHI (132000 in chips)
+Seat 6: STERNHEIMER (826000 in chips)
+STERNHEIMER: posts the ante 6000
+MIZRACHI: posts small blind 3000
+STERNHEIMER: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WINTER [Ah Kc]
+Dealt to KUPIN [Tc 4c]
+Dealt to WILSON [Ks 2s]
+Dealt to LICHTENBERGER [8h 2h]
+Dealt to MIZRACHI [Qh 5h]
+Dealt to STERNHEIMER [Js 6h]
+WINTER: raises 12000 to 12000
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: folds
+MIZRACHI: folds
+STERNHEIMER: calls 6000
+*** FLOP *** [8d 2d 9s]
+STERNHEIMER: checks
+WINTER: checks
+*** TURN *** [8d 2d 9s] [Ac]
+STERNHEIMER: checks
+WINTER: bets 23000
+STERNHEIMER: folds
+*** SUMMARY ***
+Board [8d 2d 9s Ac]
+Seat 1: WINTER showed [Ah Kc]
+Seat 2: KUPIN showed [Tc 4c]
+Seat 3: WILSON showed [Ks 2s]
+Seat 4: LICHTENBERGER showed [8h 2h]
+Seat 5: MIZRACHI showed [Qh 5h]
+Seat 6: STERNHEIMER showed [Js 6h]
+
+PokerStars Hand #SAYmkTayYNc-0054: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 9495s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KUPIN (322000 in chips)
+Seat 2: WILSON (237000 in chips)
+Seat 3: LICHTENBERGER (713000 in chips)
+Seat 4: MIZRACHI (129000 in chips)
+Seat 5: STERNHEIMER (808000 in chips)
+Seat 6: WINTER (134000 in chips)
+WINTER: posts the ante 6000
+STERNHEIMER: posts small blind 3000
+WINTER: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to KUPIN [7h 7d]
+Dealt to WILSON [Kd 4h]
+Dealt to LICHTENBERGER [Ks 6h]
+Dealt to MIZRACHI [Kc 3h]
+Dealt to STERNHEIMER [Qs 9h]
+Dealt to WINTER [5s 3s]
+KUPIN: raises 13000 to 13000
+WILSON: folds
+LICHTENBERGER: folds
+MIZRACHI: folds
+STERNHEIMER: folds
+WINTER: calls 7000
+*** FLOP *** [5d 3d 6d]
+WINTER: checks
+KUPIN: bets 10000
+WINTER: calls 10000
+*** TURN *** [5d 3d 6d] [Jd]
+WINTER: checks
+KUPIN: bets 15000
+WINTER: calls 15000
+*** RIVER *** [5d 3d 6d Jd] [8h]
+WINTER: checks
+KUPIN: checks
+*** SUMMARY ***
+Board [5d 3d 6d Jd 8h]
+Seat 1: KUPIN showed [7h 7d]
+Seat 2: WILSON showed [Kd 4h]
+Seat 3: LICHTENBERGER showed [Ks 6h]
+Seat 4: MIZRACHI showed [Kc 3h]
+Seat 5: STERNHEIMER showed [Qs 9h]
+Seat 6: WINTER showed [5s 3s]
+
+PokerStars Hand #SAYmkTayYNc-0055: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 9782s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MILLER (281000 in chips)
+Seat 2: RHEEM (496000 in chips)
+Seat 3: YOCKEY (229000 in chips)
+Seat 4: HENDRIX (198000 in chips)
+Seat 5: FOXEN (216000 in chips)
+Seat 6: ZULKER (567000 in chips)
+Seat 7: WASSERSON (292000 in chips)
+WASSERSON: posts the ante 6000
+ZULKER: posts small blind 3000
+WASSERSON: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to MILLER [Td 4s]
+Dealt to RHEEM [Jc 4d]
+Dealt to YOCKEY [Js 8s]
+Dealt to HENDRIX [9d 6h]
+Dealt to FOXEN [6c 3d]
+Dealt to ZULKER [6s 3h]
+Dealt to WASSERSON [Qd Ts]
+MILLER: folds
+RHEEM: folds
+YOCKEY: raises 12000 to 12000
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: calls 6000
+*** FLOP *** [2h 3c Kd]
+WASSERSON: checks
+YOCKEY: bets 10000
+WASSERSON: folds
+*** SUMMARY ***
+Board [2h 3c Kd]
+Seat 1: MILLER showed [Td 4s]
+Seat 2: RHEEM showed [Jc 4d]
+Seat 3: YOCKEY showed [Js 8s]
+Seat 4: HENDRIX showed [9d 6h]
+Seat 5: FOXEN showed [6c 3d]
+Seat 6: ZULKER showed [6s 3h]
+Seat 7: WASSERSON showed [Qd Ts]
+
+PokerStars Hand #SAYmkTayYNc-0056: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 9882s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RHEEM (496000 in chips)
+Seat 2: YOCKEY (250000 in chips)
+Seat 3: HENDRIX (198000 in chips)
+Seat 4: FOXEN (216000 in chips)
+Seat 5: ZULKER (564000 in chips)
+Seat 6: WASSERSON (274000 in chips)
+Seat 7: MILLER (281000 in chips)
+MILLER: posts the ante 6000
+WASSERSON: posts small blind 3000
+MILLER: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to RHEEM [Qd 9h]
+Dealt to YOCKEY [Kc 7d]
+Dealt to HENDRIX [8h 6h]
+Dealt to FOXEN [As 2h]
+Dealt to ZULKER [8s 3d]
+Dealt to WASSERSON [Ac 4h]
+Dealt to MILLER [8d 3h]
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: raises 12000 to 12000
+ZULKER: folds
+WASSERSON: folds
+MILLER: calls 6000
+*** FLOP *** [5h 9s Kh]
+MILLER: checks
+FOXEN: bets 10000
+MILLER: folds
+*** SUMMARY ***
+Board [5h 9s Kh]
+Seat 1: RHEEM showed [Qd 9h]
+Seat 2: YOCKEY showed [Kc 7d]
+Seat 3: HENDRIX showed [8h 6h]
+Seat 4: FOXEN showed [As 2h]
+Seat 5: ZULKER showed [8s 3d]
+Seat 6: WASSERSON showed [Ac 4h]
+Seat 7: MILLER showed [8d 3h]
+
+PokerStars Hand #SAYmkTayYNc-0057: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 10000s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YOCKEY (250000 in chips)
+Seat 2: HENDRIX (198000 in chips)
+Seat 3: FOXEN (237000 in chips)
+Seat 4: ZULKER (564000 in chips)
+Seat 5: WASSERSON (271000 in chips)
+Seat 6: MILLER (263000 in chips)
+Seat 7: RHEEM (496000 in chips)
+RHEEM: posts the ante 6000
+MILLER: posts small blind 3000
+RHEEM: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to ZULKER [6h 3c]
+Dealt to WASSERSON [Ac Kd]
+Dealt to MILLER [8d 2c]
+Dealt to RHEEM [9s 7d]
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: raises 14000 to 14000
+MILLER: folds
+*** SUMMARY ***
+Seat 1: YOCKEY
+Seat 2: HENDRIX
+Seat 3: FOXEN
+Seat 4: ZULKER showed [6h 3c]
+Seat 5: WASSERSON showed [Ac Kd]
+Seat 6: MILLER showed [8d 2c]
+Seat 7: RHEEM showed [9s 7d]
+
+PokerStars Hand #SAYmkTayYNc-0058: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 10030s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MIZRACHI (129000 in chips)
+Seat 2: STERNHEIMER (805000 in chips)
+Seat 3: WINTER (116000 in chips)
+Seat 4: KUPIN (355000 in chips)
+Seat 5: WILSON (225000 in chips)
+Seat 6: LICHTENBERGER (713000 in chips)
+LICHTENBERGER: posts the ante 6000
+WILSON: posts small blind 3000
+LICHTENBERGER: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to MIZRACHI [Ts Td]
+Dealt to WINTER [Qd Jd]
+MIZRACHI: calls 103000
+STERNHEIMER: folds
+WINTER: raises 116000 to 116000 and is all-in
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: folds
+MIZRACHI: calls 13000
+*** FLOP *** [3h 6s 5h]
+MIZRACHI: checks
+*** TURN *** [3h 6s 5h] [6c]
+MIZRACHI: checks
+*** RIVER *** [3h 6s 5h 6c] [Ad]
+*** SUMMARY ***
+Board [3h 6s 5h 6c Ad]
+Seat 1: MIZRACHI showed [Ts Td]
+Seat 2: STERNHEIMER
+Seat 3: WINTER showed [Qd Jd]
+Seat 4: KUPIN
+Seat 5: WILSON
+Seat 6: LICHTENBERGER
+
+PokerStars Hand #SAYmkTayYNc-0059: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 10170s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: HENDRIX (198000 in chips)
+Seat 2: FOXEN (237000 in chips)
+Seat 3: ZULKER (564000 in chips)
+Seat 4: WASSERSON (240000 in chips)
+Seat 5: MILLER (260000 in chips)
+Seat 6: RHEEM (530000 in chips)
+Seat 7: YOCKEY (250000 in chips)
+YOCKEY: posts the ante 6000
+RHEEM: posts small blind 3000
+YOCKEY: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to FOXEN [4c 3d]
+Dealt to ZULKER [6h 3s]
+Dealt to WASSERSON [Tc 8h]
+Dealt to RHEEM [9h 2h]
+Dealt to YOCKEY [Kc 3c]
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: raises 14000 to 14000
+MILLER: folds
+RHEEM: folds
+YOCKEY: calls 8000
+*** FLOP *** [Ts Ac 7c]
+YOCKEY: checks
+WASSERSON: checks
+*** TURN *** [Ts Ac 7c] [7d]
+YOCKEY: checks
+WASSERSON: checks
+*** RIVER *** [Ts Ac 7c 7d] [2d]
+YOCKEY: checks
+WASSERSON: checks
+*** SUMMARY ***
+Board [Ts Ac 7c 7d 2d]
+Seat 1: HENDRIX
+Seat 2: FOXEN showed [4c 3d]
+Seat 3: ZULKER showed [6h 3s]
+Seat 4: WASSERSON showed [Tc 8h]
+Seat 5: MILLER
+Seat 6: RHEEM showed [9h 2h]
+Seat 7: YOCKEY showed [Kc 3c]
+
+PokerStars Hand #SAYmkTayYNc-0060: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 10324s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: FOXEN (237000 in chips)
+Seat 2: ZULKER (564000 in chips)
+Seat 3: WASSERSON (263000 in chips)
+Seat 4: RHEEM (527000 in chips)
+Seat 5: YOCKEY (230000 in chips)
+Seat 6: HENDRIX (198000 in chips)
+HENDRIX: posts the ante 6000
+YOCKEY: posts small blind 3000
+HENDRIX: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to FOXEN [Ks Kc]
+Dealt to ZULKER [9h 3d]
+Dealt to WASSERSON [9s 5d]
+Dealt to RHEEM [3s 2h]
+Dealt to YOCKEY [4c 2c]
+Dealt to HENDRIX [Qh 8h]
+FOXEN: raises 12000 to 12000
+ZULKER: folds
+WASSERSON: folds
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: calls 6000
+*** FLOP *** [7s 9d As]
+HENDRIX: checks
+FOXEN: checks
+*** TURN *** [7s 9d As] [Jc]
+HENDRIX: checks
+FOXEN: bets 17000
+HENDRIX: folds
+*** SUMMARY ***
+Board [7s 9d As Jc]
+Seat 1: FOXEN showed [Ks Kc]
+Seat 2: ZULKER showed [9h 3d]
+Seat 3: WASSERSON showed [9s 5d]
+Seat 4: RHEEM showed [3s 2h]
+Seat 5: YOCKEY showed [4c 2c]
+Seat 6: HENDRIX showed [Qh 8h]
+
+PokerStars Hand #SAYmkTayYNc-0061: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 10472s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ZULKER (564000 in chips)
+Seat 2: WASSERSON (263000 in chips)
+Seat 3: RHEEM (527000 in chips)
+Seat 4: YOCKEY (227000 in chips)
+Seat 5: HENDRIX (180000 in chips)
+Seat 6: FOXEN (258000 in chips)
+FOXEN: posts the ante 6000
+HENDRIX: posts small blind 3000
+FOXEN: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WASSERSON [6d 4s]
+Dealt to RHEEM [Th 4h]
+Dealt to YOCKEY [Kh 6c]
+Dealt to HENDRIX [5c 3h]
+Dealt to FOXEN [7s 2c]
+ZULKER: folds
+WASSERSON: folds
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+*** SUMMARY ***
+Seat 1: ZULKER
+Seat 2: WASSERSON showed [6d 4s]
+Seat 3: RHEEM showed [Th 4h]
+Seat 4: YOCKEY showed [Kh 6c]
+Seat 5: HENDRIX showed [5c 3h]
+Seat 6: FOXEN showed [7s 2c]
+
+PokerStars Hand #SAYmkTayYNc-0062: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 10537s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WASSERSON (263000 in chips)
+Seat 2: RHEEM (527000 in chips)
+Seat 3: YOCKEY (227000 in chips)
+Seat 4: HENDRIX (177000 in chips)
+Seat 5: FOXEN (261000 in chips)
+Seat 6: ZULKER (564000 in chips)
+ZULKER: posts the ante 6000
+FOXEN: posts small blind 3000
+ZULKER: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WASSERSON [Jc 8d]
+Dealt to RHEEM [As Ts]
+Dealt to YOCKEY [Kd 9c]
+Dealt to HENDRIX [6d 2h]
+Dealt to FOXEN [5d 3s]
+Dealt to ZULKER [Kc 3h]
+WASSERSON: folds
+RHEEM: raises 12000 to 12000
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: calls 6000
+*** FLOP *** [5h 7d 9h]
+ZULKER: checks
+RHEEM: checks
+*** TURN *** [5h 7d 9h] [4s]
+ZULKER: bets 30000
+RHEEM: folds
+*** SUMMARY ***
+Board [5h 7d 9h 4s]
+Seat 1: WASSERSON showed [Jc 8d]
+Seat 2: RHEEM showed [As Ts]
+Seat 3: YOCKEY showed [Kd 9c]
+Seat 4: HENDRIX showed [6d 2h]
+Seat 5: FOXEN showed [5d 3s]
+Seat 6: ZULKER showed [Kc 3h]
+
+PokerStars Hand #SAYmkTayYNc-0063: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (3000/6000) - video 10674s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RHEEM (515000 in chips)
+Seat 2: YOCKEY (227000 in chips)
+Seat 3: HENDRIX (177000 in chips)
+Seat 4: FOXEN (258000 in chips)
+Seat 5: ZULKER (579000 in chips)
+Seat 6: WASSERSON (263000 in chips)
+WASSERSON: posts the ante 6000
+ZULKER: posts small blind 3000
+WASSERSON: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to RHEEM [Ad Qh]
+Dealt to YOCKEY [Ac Kh]
+Dealt to HENDRIX [Qd Jc]
+Dealt to FOXEN [Qc 9d]
+Dealt to ZULKER [Ks 6d]
+Dealt to WASSERSON [5c 2c]
+RHEEM: raises 12000 to 12000
+YOCKEY: raises 37000 to 37000
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: folds
+RHEEM: calls 25000
+*** FLOP *** [3s Th 7h]
+RHEEM: checks
+YOCKEY: bets 25000
+RHEEM: folds
+*** SUMMARY ***
+Board [3s Th 7h]
+Seat 1: RHEEM showed [Ad Qh]
+Seat 2: YOCKEY showed [Ac Kh]
+Seat 3: HENDRIX showed [Qd Jc]
+Seat 4: FOXEN showed [Qc 9d]
+Seat 5: ZULKER showed [Ks 6d]
+Seat 6: WASSERSON showed [5c 2c]
+
+PokerStars Hand #SAYmkTayYNc-0064: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 10877s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (208000 in chips)
+Seat 2: LICHTENBERGER (983000 in chips)
+Seat 3: MIZRACHI (41000 in chips)
+Seat 4: STERNHEIMER (768000 in chips)
+Seat 5: MILLER (248000 in chips)
+Seat 6: KUPIN (355000 in chips)
+KUPIN: posts the ante 8000
+MILLER: posts small blind 4000
+KUPIN: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to WILSON [9c 4s]
+Dealt to LICHTENBERGER [6c 4h]
+Dealt to MIZRACHI [Qh 9d]
+Dealt to STERNHEIMER [8s 3c]
+Dealt to MILLER [5s 2s]
+Dealt to KUPIN [7s 5c]
+WILSON: folds
+LICHTENBERGER: folds
+MIZRACHI: raises 41000 to 41000 and is all-in
+STERNHEIMER: folds
+MILLER: folds
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [9c 4s]
+Seat 2: LICHTENBERGER showed [6c 4h]
+Seat 3: MIZRACHI showed [Qh 9d]
+Seat 4: STERNHEIMER showed [8s 3c]
+Seat 5: MILLER showed [5s 2s]
+Seat 6: KUPIN showed [7s 5c]
+
+PokerStars Hand #SAYmkTayYNc-0065: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 10950s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (983000 in chips)
+Seat 2: MIZRACHI (61000 in chips)
+Seat 3: STERNHEIMER (768000 in chips)
+Seat 4: MILLER (244000 in chips)
+Seat 5: KUPIN (339000 in chips)
+Seat 6: WILSON (208000 in chips)
+WILSON: posts the ante 8000
+KUPIN: posts small blind 4000
+WILSON: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ah Js]
+Dealt to MIZRACHI [As 7s]
+Dealt to STERNHEIMER [Ac 8h]
+Dealt to MILLER [7d 6d]
+Dealt to KUPIN [4c 2c]
+Dealt to WILSON [Tc 6s]
+LICHTENBERGER: raises 16000 to 16000
+MIZRACHI: raises 61000 to 61000 and is all-in
+STERNHEIMER: folds
+MILLER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: calls 45000
+*** FLOP *** [Td 3h 9s]
+LICHTENBERGER: checks
+*** TURN *** [Td 3h 9s] [Jd]
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [Td 3h 9s Jd]
+Seat 1: LICHTENBERGER showed [Ah Js]
+Seat 2: MIZRACHI showed [As 7s]
+Seat 3: STERNHEIMER showed [Ac 8h]
+Seat 4: MILLER showed [7d 6d]
+Seat 5: KUPIN showed [4c 2c]
+Seat 6: WILSON showed [Tc 6s]
+
+PokerStars Hand #SAYmkTayYNc-0066: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 11414s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZULKER (596000 in chips)
+Seat 2: WASSERSON (231000 in chips)
+Seat 3: CHIDWICK (369000 in chips)
+Seat 4: RHEEM (539000 in chips)
+Seat 5: YOCKEY (259000 in chips)
+Seat 6: HENDRIX (136000 in chips)
+Seat 7: FOXEN (258000 in chips)
+FOXEN: posts the ante 8000
+HENDRIX: posts small blind 4000
+FOXEN: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to ZULKER [Kh 7s]
+Dealt to WASSERSON [7d 2c]
+Dealt to CHIDWICK [As 9c]
+Dealt to RHEEM [Qc 7c]
+Dealt to YOCKEY [9s 5h]
+Dealt to HENDRIX [Qs Tc]
+Dealt to FOXEN [Td 4h]
+ZULKER: folds
+WASSERSON: folds
+CHIDWICK: raises 16000 to 16000
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+*** SUMMARY ***
+Seat 1: ZULKER showed [Kh 7s]
+Seat 2: WASSERSON showed [7d 2c]
+Seat 3: CHIDWICK showed [As 9c]
+Seat 4: RHEEM showed [Qc 7c]
+Seat 5: YOCKEY showed [9s 5h]
+Seat 6: HENDRIX showed [Qs Tc]
+Seat 7: FOXEN showed [Td 4h]
+
+PokerStars Hand #SAYmkTayYNc-0067: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 11619s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: STERNHEIMER (768000 in chips)
+Seat 2: WARREN (133000 in chips)
+Seat 3: MILLER (244000 in chips)
+Seat 4: KUPIN (335000 in chips)
+Seat 5: WILSON (184000 in chips)
+Seat 6: LICHTENBERGER (1072000 in chips)
+Seat 7: VANDYKE (375000 in chips)
+VANDYKE: posts the ante 8000
+LICHTENBERGER: posts small blind 4000
+VANDYKE: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to STERNHEIMER [Qd 2s]
+Dealt to WARREN [Kd 5s]
+Dealt to MILLER [Jc 6s]
+Dealt to KUPIN [Qs 4h]
+Dealt to WILSON [Js 3h]
+Dealt to LICHTENBERGER [Qc 8h]
+Dealt to VANDYKE [Tc 7c]
+STERNHEIMER: folds
+WARREN: folds
+MILLER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: raises 24000 to 24000
+VANDYKE: folds
+*** SUMMARY ***
+Seat 1: STERNHEIMER showed [Qd 2s]
+Seat 2: WARREN showed [Kd 5s]
+Seat 3: MILLER showed [Jc 6s]
+Seat 4: KUPIN showed [Qs 4h]
+Seat 5: WILSON showed [Js 3h]
+Seat 6: LICHTENBERGER showed [Qc 8h]
+Seat 7: VANDYKE showed [Tc 7c]
+
+PokerStars Hand #SAYmkTayYNc-0068: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 11703s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WARREN (133000 in chips)
+Seat 2: MILLER (244000 in chips)
+Seat 3: KUPIN (335000 in chips)
+Seat 4: WILSON (184000 in chips)
+Seat 5: LICHTENBERGER (1088000 in chips)
+Seat 6: VANDYKE (359000 in chips)
+Seat 7: STERNHEIMER (768000 in chips)
+STERNHEIMER: posts the ante 8000
+VANDYKE: posts small blind 4000
+STERNHEIMER: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to WARREN [Kc 4d]
+Dealt to MILLER [Qc 7s]
+Dealt to KUPIN [Qh 8c]
+Dealt to WILSON [Js 2h]
+Dealt to LICHTENBERGER [Ts 6d]
+WARREN: folds
+MILLER: folds
+KUPIN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: WARREN showed [Kc 4d]
+Seat 2: MILLER showed [Qc 7s]
+Seat 3: KUPIN showed [Qh 8c]
+Seat 4: WILSON showed [Js 2h]
+Seat 5: LICHTENBERGER showed [Ts 6d]
+Seat 6: VANDYKE
+Seat 7: STERNHEIMER
+
+PokerStars Hand #SAYmkTayYNc-0069: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 11724s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: CHIDWICK (389000 in chips)
+Seat 2: RHEEM (539000 in chips)
+Seat 3: YOCKEY (259000 in chips)
+Seat 4: HENDRIX (132000 in chips)
+Seat 5: FOXEN (238000 in chips)
+Seat 6: ZULKER (600000 in chips)
+Seat 7: WASSERSON (231000 in chips)
+WASSERSON: posts the ante 8000
+ZULKER: posts small blind 4000
+WASSERSON: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to YOCKEY [4h 4c]
+Dealt to HENDRIX [Kd Kc]
+CHIDWICK: folds
+RHEEM: folds
+YOCKEY: calls 116000
+HENDRIX: raises 132000 to 132000 and is all-in
+FOXEN: folds
+ZULKER: folds
+WASSERSON: folds
+YOCKEY: calls 16000
+*** FLOP *** [9c 6d 7h]
+YOCKEY: checks
+*** TURN *** [9c 6d 7h] [5d]
+YOCKEY: checks
+*** RIVER *** [9c 6d 7h 5d] [Ah]
+*** SUMMARY ***
+Board [9c 6d 7h 5d Ah]
+Seat 1: CHIDWICK
+Seat 2: RHEEM
+Seat 3: YOCKEY showed [4h 4c]
+Seat 4: HENDRIX showed [Kd Kc]
+Seat 5: FOXEN
+Seat 6: ZULKER
+Seat 7: WASSERSON
+
+PokerStars Hand #SAYmkTayYNc-0070: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 11818s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RHEEM (539000 in chips)
+Seat 2: YOCKEY (127000 in chips)
+Seat 3: HENDRIX (284000 in chips)
+Seat 4: FOXEN (238000 in chips)
+Seat 5: ZULKER (596000 in chips)
+Seat 6: WASSERSON (215000 in chips)
+Seat 7: CHIDWICK (389000 in chips)
+CHIDWICK: posts the ante 8000
+WASSERSON: posts small blind 4000
+CHIDWICK: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to RHEEM [7c 6c]
+Dealt to YOCKEY [4d 3s]
+Dealt to HENDRIX [Ad 4c]
+Dealt to FOXEN [8c 7s]
+Dealt to ZULKER [6d 5h]
+Dealt to WASSERSON [Kc 2h]
+Dealt to CHIDWICK [Js Ts]
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: calls 4000
+CHIDWICK: checks
+*** FLOP *** [6h 9s 3c]
+WASSERSON: checks
+CHIDWICK: bets 8000
+WASSERSON: folds
+*** SUMMARY ***
+Board [6h 9s 3c]
+Seat 1: RHEEM showed [7c 6c]
+Seat 2: YOCKEY showed [4d 3s]
+Seat 3: HENDRIX showed [Ad 4c]
+Seat 4: FOXEN showed [8c 7s]
+Seat 5: ZULKER showed [6d 5h]
+Seat 6: WASSERSON showed [Kc 2h]
+Seat 7: CHIDWICK showed [Js Ts]
+
+PokerStars Hand #SAYmkTayYNc-0071: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 11904s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YOCKEY (127000 in chips)
+Seat 2: HENDRIX (284000 in chips)
+Seat 3: FOXEN (238000 in chips)
+Seat 4: ZULKER (596000 in chips)
+Seat 5: WASSERSON (207000 in chips)
+Seat 6: CHIDWICK (397000 in chips)
+Seat 7: RHEEM (539000 in chips)
+RHEEM: posts the ante 8000
+CHIDWICK: posts small blind 4000
+RHEEM: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to YOCKEY [Jc 5d]
+Dealt to HENDRIX [8c 6d]
+Dealt to FOXEN [Ah 6c]
+Dealt to ZULKER [5c 4s]
+Dealt to WASSERSON [Kh Kc]
+Dealt to CHIDWICK [9c 8s]
+Dealt to RHEEM [Td 8d]
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: raises 18000 to 18000
+CHIDWICK: folds
+RHEEM: calls 10000
+*** FLOP *** [Qh 2d 2h]
+RHEEM: checks
+WASSERSON: bets 16000
+RHEEM: folds
+*** SUMMARY ***
+Board [Qh 2d 2h]
+Seat 1: YOCKEY showed [Jc 5d]
+Seat 2: HENDRIX showed [8c 6d]
+Seat 3: FOXEN showed [Ah 6c]
+Seat 4: ZULKER showed [5c 4s]
+Seat 5: WASSERSON showed [Kh Kc]
+Seat 6: CHIDWICK showed [9c 8s]
+Seat 7: RHEEM showed [Td 8d]
+
+PokerStars Hand #SAYmkTayYNc-0072: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 12026s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: HENDRIX (284000 in chips)
+Seat 2: FOXEN (238000 in chips)
+Seat 3: ZULKER (596000 in chips)
+Seat 4: WASSERSON (237000 in chips)
+Seat 5: CHIDWICK (393000 in chips)
+Seat 6: RHEEM (513000 in chips)
+Seat 7: YOCKEY (127000 in chips)
+YOCKEY: posts the ante 8000
+RHEEM: posts small blind 4000
+YOCKEY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to HENDRIX [Jd 5c]
+Dealt to FOXEN [Qc 8h]
+Dealt to ZULKER [7c 2c]
+Dealt to WASSERSON [Ks 7s]
+Dealt to CHIDWICK [Ad 6s]
+Dealt to RHEEM [Qd Td]
+Dealt to YOCKEY [Qh Ts]
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: raises 16000 to 16000
+CHIDWICK: folds
+RHEEM: raises 50000 to 50000
+YOCKEY: folds
+WASSERSON: calls 34000
+*** FLOP *** [3s 2s Qs]
+RHEEM: bets 70000
+WASSERSON: raises 187000 to 187000 and is all-in
+RHEEM: calls 117000
+*** TURN *** [3s 2s Qs] [7h]
+RHEEM: checks
+*** SUMMARY ***
+Board [3s 2s Qs 7h]
+Seat 1: HENDRIX showed [Jd 5c]
+Seat 2: FOXEN showed [Qc 8h]
+Seat 3: ZULKER showed [7c 2c]
+Seat 4: WASSERSON showed [Ks 7s]
+Seat 5: CHIDWICK showed [Ad 6s]
+Seat 6: RHEEM showed [Qd Td]
+Seat 7: YOCKEY showed [Qh Ts]
+
+PokerStars Hand #SAYmkTayYNc-0073: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 12392s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (204000 in chips)
+Seat 2: LICHTENBERGER (1400000 in chips)
+Seat 3: VANDYKE (319000 in chips)
+Seat 4: STERNHEIMER (512000 in chips)
+Seat 5: WARREN (113000 in chips)
+Seat 6: MILLER (228000 in chips)
+Seat 7: KUPIN (335000 in chips)
+KUPIN: posts the ante 8000
+MILLER: posts small blind 4000
+KUPIN: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to WILSON [Ts 5h]
+Dealt to LICHTENBERGER [9d 2h]
+Dealt to VANDYKE [Kc 6c]
+Dealt to STERNHEIMER [Js 9c]
+Dealt to WARREN [Ah 9s]
+Dealt to MILLER [Ac Jh]
+Dealt to KUPIN [7h 4s]
+WILSON: folds
+LICHTENBERGER: folds
+VANDYKE: folds
+STERNHEIMER: raises 17000 to 17000
+WARREN: raises 113000 to 113000 and is all-in
+MILLER: raises 228000 to 228000 and is all-in
+KUPIN: folds
+STERNHEIMER: folds
+*** FLOP *** [6h 9h 7d]
+*** TURN *** [6h 9h 7d] [Jc]
+*** SUMMARY ***
+Board [6h 9h 7d Jc]
+Seat 1: WILSON showed [Ts 5h]
+Seat 2: LICHTENBERGER showed [9d 2h]
+Seat 3: VANDYKE showed [Kc 6c]
+Seat 4: STERNHEIMER showed [Js 9c]
+Seat 5: WARREN showed [Ah 9s]
+Seat 6: MILLER showed [Ac Jh]
+Seat 7: KUPIN showed [7h 4s]
+
+PokerStars Hand #SAYmkTayYNc-0074: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 12583s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZULKER (596000 in chips)
+Seat 2: WASSERSON (488000 in chips)
+Seat 3: CHIDWICK (452000 in chips)
+Seat 4: RHEEM (276000 in chips)
+Seat 5: YOCKEY (107000 in chips)
+Seat 6: HENDRIX (245000 in chips)
+Seat 7: FOXEN (222000 in chips)
+FOXEN: posts the ante 8000
+HENDRIX: posts small blind 4000
+FOXEN: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Ad Jh]
+Dealt to RHEEM [Ac 9c]
+Dealt to YOCKEY [Jc Tc]
+Dealt to HENDRIX [9h 9d]
+ZULKER: folds
+WASSERSON: folds
+CHIDWICK: raises 16000 to 16000
+RHEEM: calls 16000
+YOCKEY: calls 16000
+HENDRIX: raises 245000 to 245000 and is all-in
+FOXEN: folds
+CHIDWICK: folds
+RHEEM: folds
+YOCKEY: calls 91000 and is all-in
+*** FLOP *** [Jd Kc 4s]
+*** TURN *** [Jd Kc 4s] [3c]
+*** RIVER *** [Jd Kc 4s 3c] [Kd]
+*** SUMMARY ***
+Board [Jd Kc 4s 3c Kd]
+Seat 1: ZULKER
+Seat 2: WASSERSON
+Seat 3: CHIDWICK showed [Ad Jh]
+Seat 4: RHEEM showed [Ac 9c]
+Seat 5: YOCKEY showed [Jc Tc]
+Seat 6: HENDRIX showed [9h 9d]
+Seat 7: FOXEN
+
+PokerStars Hand #SAYmkTayYNc-0075: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 12682s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (1400000 in chips)
+Seat 2: VANDYKE (319000 in chips)
+Seat 3: STERNHEIMER (495000 in chips)
+Seat 4: MILLER (374000 in chips)
+Seat 5: KUPIN (319000 in chips)
+Seat 6: WILSON (204000 in chips)
+WILSON: posts the ante 8000
+KUPIN: posts small blind 4000
+WILSON: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ac Kd]
+Dealt to STERNHEIMER [Qs Qd]
+LICHTENBERGER: raises 120000 to 120000
+VANDYKE: folds
+STERNHEIMER: raises 495000 to 495000 and is all-in
+MILLER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: calls 375000
+*** FLOP *** [8c 4c 7c]
+LICHTENBERGER: checks
+*** TURN *** [8c 4c 7c] [As]
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [8c 4c 7c As]
+Seat 1: LICHTENBERGER showed [Ac Kd]
+Seat 2: VANDYKE
+Seat 3: STERNHEIMER showed [Qs Qd]
+Seat 4: MILLER
+Seat 5: KUPIN
+Seat 6: WILSON
+
+PokerStars Hand #SAYmkTayYNc-0076: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 12863s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: VANDYKE (319000 in chips)
+Seat 2: MILLER (374000 in chips)
+Seat 3: KUPIN (315000 in chips)
+Seat 4: WILSON (188000 in chips)
+Seat 5: LICHTENBERGER (1915000 in chips)
+LICHTENBERGER: posts the ante 8000
+WILSON: posts small blind 4000
+LICHTENBERGER: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to VANDYKE [Js 3d]
+Dealt to MILLER [8h 8d]
+Dealt to KUPIN [9d 4s]
+Dealt to WILSON [Qh 5s]
+Dealt to LICHTENBERGER [Ac Kc]
+VANDYKE: folds
+MILLER: raises 20000 to 20000
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: raises 68000 to 68000
+MILLER: calls 48000
+*** FLOP *** [5d 6c As]
+LICHTENBERGER: bets 18000
+MILLER: calls 18000
+*** TURN *** [5d 6c As] [Qd]
+LICHTENBERGER: checks
+MILLER: checks
+*** RIVER *** [5d 6c As Qd] [3c]
+LICHTENBERGER: bets 60000
+MILLER: calls 60000
+*** SUMMARY ***
+Board [5d 6c As Qd 3c]
+Seat 1: VANDYKE showed [Js 3d]
+Seat 2: MILLER showed [8h 8d]
+Seat 3: KUPIN showed [9d 4s]
+Seat 4: WILSON showed [Qh 5s]
+Seat 5: LICHTENBERGER showed [Ac Kc]
+
+PokerStars Hand #SAYmkTayYNc-0077: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 13138s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: CHU (52000 in chips)
+Seat 2: MILLER (228000 in chips)
+Seat 3: KUPIN (315000 in chips)
+Seat 4: WILSON (184000 in chips)
+Seat 5: LICHTENBERGER (2065000 in chips)
+Seat 6: VANDYKE (319000 in chips)
+VANDYKE: posts the ante 8000
+LICHTENBERGER: posts small blind 4000
+VANDYKE: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to CHU [Jd 3d]
+Dealt to MILLER [6h 5s]
+Dealt to KUPIN [9h 8s]
+Dealt to WILSON [9c 6s]
+Dealt to LICHTENBERGER [9d 7d]
+Dealt to VANDYKE [4d 3c]
+CHU: folds
+MILLER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: calls 4000
+VANDYKE: checks
+*** FLOP *** [8d Kd 6d]
+LICHTENBERGER: checks
+VANDYKE: checks
+*** TURN *** [8d Kd 6d] [9s]
+LICHTENBERGER: checks
+VANDYKE: checks
+*** RIVER *** [8d Kd 6d 9s] [4c]
+LICHTENBERGER: bets 8000
+VANDYKE: calls 8000
+*** SUMMARY ***
+Board [8d Kd 6d 9s 4c]
+Seat 1: CHU showed [Jd 3d]
+Seat 2: MILLER showed [6h 5s]
+Seat 3: KUPIN showed [9h 8s]
+Seat 4: WILSON showed [9c 6s]
+Seat 5: LICHTENBERGER showed [9d 7d]
+Seat 6: VANDYKE showed [4d 3c]
+
+PokerStars Hand #SAYmkTayYNc-0078: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 13283s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MILLER (228000 in chips)
+Seat 2: KUPIN (315000 in chips)
+Seat 3: WILSON (184000 in chips)
+Seat 4: LICHTENBERGER (2089000 in chips)
+Seat 5: VANDYKE (295000 in chips)
+Seat 6: CHU (52000 in chips)
+CHU: posts the ante 8000
+VANDYKE: posts small blind 4000
+CHU: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to MILLER [9d 4s]
+Dealt to KUPIN [5s 3s]
+Dealt to WILSON [8d 7c]
+Dealt to LICHTENBERGER [6h 3d]
+Dealt to VANDYKE [Td 7h]
+Dealt to CHU [Qc 8h]
+MILLER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: folds
+VANDYKE: calls 4000
+CHU: checks
+*** FLOP *** [5c 4c 9s]
+VANDYKE: checks
+CHU: checks
+*** TURN *** [5c 4c 9s] [6s]
+VANDYKE: bets 15000
+CHU: folds
+*** SUMMARY ***
+Board [5c 4c 9s 6s]
+Seat 1: MILLER showed [9d 4s]
+Seat 2: KUPIN showed [5s 3s]
+Seat 3: WILSON showed [8d 7c]
+Seat 4: LICHTENBERGER showed [6h 3d]
+Seat 5: VANDYKE showed [Td 7h]
+Seat 6: CHU showed [Qc 8h]
+
+PokerStars Hand #SAYmkTayYNc-0079: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (4000/8000) - video 13379s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KUPIN (315000 in chips)
+Seat 2: WILSON (184000 in chips)
+Seat 3: LICHTENBERGER (2089000 in chips)
+Seat 4: VANDYKE (311000 in chips)
+Seat 5: CHU (36000 in chips)
+Seat 6: MILLER (228000 in chips)
+MILLER: posts the ante 8000
+CHU: posts small blind 4000
+MILLER: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to KUPIN [5h 3d]
+Dealt to WILSON [Kh Jh]
+Dealt to LICHTENBERGER [8h 6s]
+Dealt to VANDYKE [7h 3h]
+Dealt to CHU [4d 2c]
+Dealt to MILLER [5s 4c]
+KUPIN: folds
+WILSON: raises 16000 to 16000
+LICHTENBERGER: folds
+VANDYKE: folds
+CHU: folds
+MILLER: calls 8000
+*** FLOP *** [6c As Tc]
+MILLER: checks
+WILSON: bets 10000
+MILLER: folds
+*** SUMMARY ***
+Board [6c As Tc]
+Seat 1: KUPIN showed [5h 3d]
+Seat 2: WILSON showed [Kh Jh]
+Seat 3: LICHTENBERGER showed [8h 6s]
+Seat 4: VANDYKE showed [7h 3h]
+Seat 5: CHU showed [4d 2c]
+Seat 6: MILLER showed [5s 4c]
+
+PokerStars Hand #SAYmkTayYNc-0080: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 13524s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2089000 in chips)
+Seat 2: VANDYKE (311000 in chips)
+Seat 3: CHU (32000 in chips)
+Seat 4: MILLER (199000 in chips)
+Seat 5: KUPIN (320000 in chips)
+Seat 6: WILSON (212000 in chips)
+WILSON: posts the ante 10000
+KUPIN: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Td 4d]
+Dealt to VANDYKE [8c 7s]
+Dealt to CHU [9c 7d]
+Dealt to MILLER [9d 5c]
+Dealt to KUPIN [7h 2s]
+Dealt to WILSON [6d 5d]
+LICHTENBERGER: folds
+VANDYKE: folds
+CHU: folds
+MILLER: folds
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Td 4d]
+Seat 2: VANDYKE showed [8c 7s]
+Seat 3: CHU showed [9c 7d]
+Seat 4: MILLER showed [9d 5c]
+Seat 5: KUPIN showed [7h 2s]
+Seat 6: WILSON showed [6d 5d]
+
+PokerStars Hand #SAYmkTayYNc-0081: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 13573s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WASSERSON (488000 in chips)
+Seat 2: CHIDWICK (416000 in chips)
+Seat 3: RHEEM (328000 in chips)
+Seat 4: YOCKEY (291000 in chips)
+Seat 5: HENDRIX (101000 in chips)
+Seat 6: FOXEN (198000 in chips)
+Seat 7: ZULKER (564000 in chips)
+ZULKER: posts the ante 10000
+FOXEN: posts small blind 5000
+ZULKER: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to RHEEM [Qd Qc]
+Dealt to YOCKEY [As Qh]
+Dealt to FOXEN [Jh Jc]
+Dealt to ZULKER [Ks Qs]
+WASSERSON: folds
+CHIDWICK: folds
+RHEEM: raises 21000 to 21000
+YOCKEY: calls 21000
+HENDRIX: folds
+FOXEN: raises 198000 to 198000 and is all-in
+ZULKER: folds
+RHEEM: raises 291000 to 291000
+YOCKEY: folds
+*** FLOP *** [Td 6s 4c]
+RHEEM: checks
+*** TURN *** [Td 6s 4c] [9s]
+RHEEM: checks
+*** RIVER *** [Td 6s 4c 9s] [4s]
+*** SUMMARY ***
+Board [Td 6s 4c 9s 4s]
+Seat 1: WASSERSON
+Seat 2: CHIDWICK
+Seat 3: RHEEM showed [Qd Qc]
+Seat 4: YOCKEY showed [As Qh]
+Seat 5: HENDRIX
+Seat 6: FOXEN showed [Jh Jc]
+Seat 7: ZULKER showed [Ks Qs]
+
+PokerStars Hand #SAYmkTayYNc-0082: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 13869s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: CHU (32000 in chips)
+Seat 2: MILLER (199000 in chips)
+Seat 3: KUPIN (247000 in chips)
+Seat 4: WILSON (212000 in chips)
+Seat 5: LICHTENBERGER (2162000 in chips)
+Seat 6: VANDYKE (311000 in chips)
+VANDYKE: posts the ante 10000
+LICHTENBERGER: posts small blind 5000
+VANDYKE: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to CHU [Qs 7h]
+Dealt to KUPIN [Kh Kd]
+Dealt to VANDYKE [As Ks]
+CHU: raises 32000 to 32000 and is all-in
+MILLER: folds
+KUPIN: raises 247000 to 247000 and is all-in
+WILSON: folds
+LICHTENBERGER: folds
+VANDYKE: calls 237000
+*** FLOP *** [9d 7c 9c]
+VANDYKE: checks
+*** TURN *** [9d 7c 9c] [6s]
+VANDYKE: checks
+*** RIVER *** [9d 7c 9c 6s] [Td]
+*** SUMMARY ***
+Board [9d 7c 9c 6s Td]
+Seat 1: CHU showed [Qs 7h]
+Seat 2: MILLER
+Seat 3: KUPIN showed [Kh Kd]
+Seat 4: WILSON
+Seat 5: LICHTENBERGER
+Seat 6: VANDYKE showed [As Ks]
+
+PokerStars Hand #SAYmkTayYNc-0083: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 14130s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RHEEM (591000 in chips)
+Seat 2: YOCKEY (293000 in chips)
+Seat 3: HENDRIX (101000 in chips)
+Seat 4: FOXEN (568000 in chips)
+Seat 5: ZULKER (539000 in chips)
+Seat 6: WASSERSON (468000 in chips)
+Seat 7: CHIDWICK (394000 in chips)
+CHIDWICK: posts the ante 10000
+WASSERSON: posts small blind 5000
+CHIDWICK: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to RHEEM [Jd Tc]
+Dealt to YOCKEY [Ks Kd]
+Dealt to HENDRIX [Ad 4h]
+Dealt to FOXEN [Qd Js]
+Dealt to ZULKER [6d 6c]
+Dealt to WASSERSON [Qs 9c]
+Dealt to CHIDWICK [Kc 3c]
+RHEEM: folds
+YOCKEY: raises 22000 to 22000
+HENDRIX: folds
+FOXEN: folds
+ZULKER: calls 22000
+WASSERSON: folds
+CHIDWICK: calls 12000
+*** FLOP *** [8d 2d Th]
+CHIDWICK: checks
+YOCKEY: checks
+ZULKER: checks
+*** TURN *** [8d 2d Th] [2c]
+CHIDWICK: checks
+YOCKEY: checks
+ZULKER: checks
+*** RIVER *** [8d 2d Th 2c] [5d]
+CHIDWICK: checks
+YOCKEY: bets 80000
+ZULKER: folds
+CHIDWICK: folds
+*** SUMMARY ***
+Board [8d 2d Th 2c 5d]
+Seat 1: RHEEM showed [Jd Tc]
+Seat 2: YOCKEY showed [Ks Kd]
+Seat 3: HENDRIX showed [Ad 4h]
+Seat 4: FOXEN showed [Qd Js]
+Seat 5: ZULKER showed [6d 6c]
+Seat 6: WASSERSON showed [Qs 9c]
+Seat 7: CHIDWICK showed [Kc 3c]
+
+PokerStars Hand #SAYmkTayYNc-0084: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 14198s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MILLER (199000 in chips)
+Seat 2: KUPIN (541000 in chips)
+Seat 3: WILSON (212000 in chips)
+Seat 4: LICHTENBERGER (2157000 in chips)
+Seat 5: VANDYKE (54000 in chips)
+Seat 6: BLAIR (909000 in chips)
+BLAIR: posts the ante 10000
+VANDYKE: posts small blind 5000
+BLAIR: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to VANDYKE [8h 6h]
+Dealt to BLAIR [Qs 9h]
+MILLER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: folds
+VANDYKE: raises 54000 to 54000 and is all-in
+BLAIR: calls 44000
+*** FLOP *** [2s Ac 7d]
+BLAIR: checks
+*** TURN *** [2s Ac 7d] [Qh]
+BLAIR: checks
+*** RIVER *** [2s Ac 7d Qh] [Js]
+*** SUMMARY ***
+Board [2s Ac 7d Qh Js]
+Seat 1: MILLER
+Seat 2: KUPIN
+Seat 3: WILSON
+Seat 4: LICHTENBERGER
+Seat 5: VANDYKE showed [8h 6h]
+Seat 6: BLAIR showed [Qs 9h]
+
+PokerStars Hand #SAYmkTayYNc-0085: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 14397s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YOCKEY (352000 in chips)
+Seat 2: HENDRIX (101000 in chips)
+Seat 3: FOXEN (568000 in chips)
+Seat 4: ZULKER (517000 in chips)
+Seat 5: WASSERSON (463000 in chips)
+Seat 6: CHIDWICK (362000 in chips)
+Seat 7: RHEEM (591000 in chips)
+RHEEM: posts the ante 10000
+CHIDWICK: posts small blind 5000
+RHEEM: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to YOCKEY [8d 4s]
+Dealt to HENDRIX [4h 2c]
+Dealt to FOXEN [6s 5d]
+Dealt to ZULKER [3d 2d]
+Dealt to WASSERSON [Th 3c]
+Dealt to CHIDWICK [Ah 8s]
+Dealt to RHEEM [As Jd]
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: folds
+WASSERSON: folds
+CHIDWICK: raises 35000 to 35000
+RHEEM: raises 160000 to 160000
+CHIDWICK: folds
+*** SUMMARY ***
+Seat 1: YOCKEY showed [8d 4s]
+Seat 2: HENDRIX showed [4h 2c]
+Seat 3: FOXEN showed [6s 5d]
+Seat 4: ZULKER showed [3d 2d]
+Seat 5: WASSERSON showed [Th 3c]
+Seat 6: CHIDWICK showed [Ah 8s]
+Seat 7: RHEEM showed [As Jd]
+
+PokerStars Hand #SAYmkTayYNc-0086: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 14628s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: FOXEN (568000 in chips)
+Seat 2: ZULKER (517000 in chips)
+Seat 3: WASSERSON (463000 in chips)
+Seat 4: CHIDWICK (327000 in chips)
+Seat 5: RHEEM (646000 in chips)
+Seat 6: YOCKEY (332000 in chips)
+Seat 7: HENDRIX (101000 in chips)
+HENDRIX: posts the ante 10000
+YOCKEY: posts small blind 5000
+HENDRIX: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to FOXEN [Kc 4s]
+Dealt to ZULKER [4d 3s]
+Dealt to WASSERSON [Ad 5s]
+Dealt to CHIDWICK [7d 3h]
+Dealt to RHEEM [Kh 5h]
+Dealt to YOCKEY [6s 3d]
+Dealt to HENDRIX [Qd 9d]
+FOXEN: folds
+ZULKER: folds
+WASSERSON: folds
+CHIDWICK: folds
+RHEEM: raises 20000 to 20000
+YOCKEY: folds
+HENDRIX: calls 10000
+*** FLOP *** [Ts 8s Ks]
+HENDRIX: checks
+RHEEM: bets 20000
+HENDRIX: folds
+*** SUMMARY ***
+Board [Ts 8s Ks]
+Seat 1: FOXEN showed [Kc 4s]
+Seat 2: ZULKER showed [4d 3s]
+Seat 3: WASSERSON showed [Ad 5s]
+Seat 4: CHIDWICK showed [7d 3h]
+Seat 5: RHEEM showed [Kh 5h]
+Seat 6: YOCKEY showed [6s 3d]
+Seat 7: HENDRIX showed [Qd 9d]
+
+PokerStars Hand #SAYmkTayYNc-0087: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 14741s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZULKER (517000 in chips)
+Seat 2: WASSERSON (463000 in chips)
+Seat 3: CHIDWICK (327000 in chips)
+Seat 4: RHEEM (681000 in chips)
+Seat 5: YOCKEY (327000 in chips)
+Seat 6: HENDRIX (71000 in chips)
+Seat 7: FOXEN (568000 in chips)
+FOXEN: posts the ante 10000
+HENDRIX: posts small blind 5000
+FOXEN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [8d 2h]
+Dealt to RHEEM [Ah 7s]
+Dealt to YOCKEY [Ks Jh]
+Dealt to HENDRIX [Ad 5s]
+Dealt to FOXEN [Jc 4s]
+ZULKER: folds
+WASSERSON: folds
+CHIDWICK: folds
+RHEEM: folds
+YOCKEY: raises 22000 to 22000
+HENDRIX: raises 60000 to 60000
+FOXEN: folds
+YOCKEY: calls 38000
+*** FLOP *** [5c 7c 7d]
+HENDRIX: bets 11000 and is all-in
+YOCKEY: calls 11000
+*** TURN *** [5c 7c 7d] [6d]
+YOCKEY: checks
+*** SUMMARY ***
+Board [5c 7c 7d 6d]
+Seat 1: ZULKER
+Seat 2: WASSERSON
+Seat 3: CHIDWICK showed [8d 2h]
+Seat 4: RHEEM showed [Ah 7s]
+Seat 5: YOCKEY showed [Ks Jh]
+Seat 6: HENDRIX showed [Ad 5s]
+Seat 7: FOXEN showed [Jc 4s]
+
+PokerStars Hand #SAYmkTayYNc-0088: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 14888s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WASSERSON (463000 in chips)
+Seat 2: CHIDWICK (327000 in chips)
+Seat 3: RHEEM (681000 in chips)
+Seat 4: YOCKEY (256000 in chips)
+Seat 5: HENDRIX (162000 in chips)
+Seat 6: FOXEN (548000 in chips)
+Seat 7: ZULKER (517000 in chips)
+ZULKER: posts the ante 10000
+FOXEN: posts small blind 5000
+ZULKER: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WASSERSON [Qc 9c]
+Dealt to CHIDWICK [Jd 4c]
+Dealt to RHEEM [Ah 9s]
+Dealt to YOCKEY [Qh 7d]
+Dealt to HENDRIX [Td 5s]
+Dealt to FOXEN [3s 2s]
+Dealt to ZULKER [6h 5h]
+WASSERSON: raises 20000 to 20000
+CHIDWICK: folds
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: calls 10000
+*** FLOP *** [Ts 8h 9h]
+ZULKER: checks
+WASSERSON: checks
+*** TURN *** [Ts 8h 9h] [8d]
+ZULKER: bets 22000
+WASSERSON: calls 22000
+*** RIVER *** [Ts 8h 9h 8d] [Kd]
+ZULKER: bets 82000
+WASSERSON: calls 82000
+*** SUMMARY ***
+Board [Ts 8h 9h 8d Kd]
+Seat 1: WASSERSON showed [Qc 9c]
+Seat 2: CHIDWICK showed [Jd 4c]
+Seat 3: RHEEM showed [Ah 9s]
+Seat 4: YOCKEY showed [Qh 7d]
+Seat 5: HENDRIX showed [Td 5s]
+Seat 6: FOXEN showed [3s 2s]
+Seat 7: ZULKER showed [6h 5h]
+
+PokerStars Hand #SAYmkTayYNc-0089: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15093s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: CHIDWICK (327000 in chips)
+Seat 2: RHEEM (681000 in chips)
+Seat 3: YOCKEY (256000 in chips)
+Seat 4: HENDRIX (162000 in chips)
+Seat 5: FOXEN (543000 in chips)
+Seat 6: ZULKER (383000 in chips)
+Seat 7: WASSERSON (602000 in chips)
+WASSERSON: posts the ante 10000
+ZULKER: posts small blind 5000
+WASSERSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Qc 2d]
+Dealt to RHEEM [Ah 9s]
+Dealt to YOCKEY [9d 4s]
+Dealt to HENDRIX [Ac 7h]
+Dealt to FOXEN [6c 2c]
+Dealt to ZULKER [7c 6s]
+Dealt to WASSERSON [8s 4d]
+CHIDWICK: folds
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: raises 20000 to 20000
+FOXEN: folds
+ZULKER: folds
+WASSERSON: folds
+*** SUMMARY ***
+Seat 1: CHIDWICK showed [Qc 2d]
+Seat 2: RHEEM showed [Ah 9s]
+Seat 3: YOCKEY showed [9d 4s]
+Seat 4: HENDRIX showed [Ac 7h]
+Seat 5: FOXEN showed [6c 2c]
+Seat 6: ZULKER showed [7c 6s]
+Seat 7: WASSERSON showed [8s 4d]
+
+PokerStars Hand #SAYmkTayYNc-0090: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15201s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2165000 in chips)
+Seat 2: BLAIR (933000 in chips)
+Seat 3: BAKER (149000 in chips)
+Seat 4: MILLER (105000 in chips)
+Seat 5: KUPIN (474000 in chips)
+Seat 6: WILSON (370000 in chips)
+WILSON: posts the ante 10000
+KUPIN: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9h 9d]
+Dealt to BLAIR [Qs 8d]
+Dealt to BAKER [Qc 5d]
+Dealt to MILLER [Jc 6h]
+Dealt to KUPIN [Ah 6s]
+Dealt to WILSON [Jh Tc]
+LICHTENBERGER: raises 20000 to 20000
+BLAIR: folds
+BAKER: folds
+MILLER: folds
+KUPIN: folds
+WILSON: calls 10000
+*** FLOP *** [5s 6d 7d]
+WILSON: checks
+LICHTENBERGER: checks
+LICHTENBERGER: bets 27000
+WILSON: folds
+*** SUMMARY ***
+Board [5s 6d 7d]
+Seat 1: LICHTENBERGER showed [9h 9d]
+Seat 2: BLAIR showed [Qs 8d]
+Seat 3: BAKER showed [Qc 5d]
+Seat 4: MILLER showed [Jc 6h]
+Seat 5: KUPIN showed [Ah 6s]
+Seat 6: WILSON showed [Jh Tc]
+
+PokerStars Hand #SAYmkTayYNc-0091: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15313s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BLAIR (933000 in chips)
+Seat 2: BAKER (149000 in chips)
+Seat 3: MILLER (105000 in chips)
+Seat 4: KUPIN (469000 in chips)
+Seat 5: WILSON (340000 in chips)
+Seat 6: LICHTENBERGER (2200000 in chips)
+LICHTENBERGER: posts the ante 10000
+WILSON: posts small blind 5000
+LICHTENBERGER: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to BLAIR [4h 2s]
+Dealt to BAKER [Tc 9s]
+Dealt to MILLER [As 9c]
+Dealt to KUPIN [Qh 4c]
+Dealt to WILSON [8h 4s]
+Dealt to LICHTENBERGER [Kh 7d]
+BLAIR: folds
+BAKER: folds
+MILLER: raises 100000 to 100000
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: BLAIR showed [4h 2s]
+Seat 2: BAKER showed [Tc 9s]
+Seat 3: MILLER showed [As 9c]
+Seat 4: KUPIN showed [Qh 4c]
+Seat 5: WILSON showed [8h 4s]
+Seat 6: LICHTENBERGER showed [Kh 7d]
+
+PokerStars Hand #SAYmkTayYNc-0092: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15378s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BAKER (149000 in chips)
+Seat 2: MILLER (130000 in chips)
+Seat 3: KUPIN (469000 in chips)
+Seat 4: WILSON (335000 in chips)
+Seat 5: LICHTENBERGER (2180000 in chips)
+Seat 6: BLAIR (933000 in chips)
+BLAIR: posts the ante 10000
+LICHTENBERGER: posts small blind 5000
+BLAIR: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to BAKER [Td 7c]
+Dealt to MILLER [Th 6s]
+Dealt to KUPIN [7h 6c]
+Dealt to WILSON [Kh 9s]
+Dealt to LICHTENBERGER [5h 4s]
+Dealt to BLAIR [Ac 3h]
+BAKER: folds
+MILLER: folds
+KUPIN: folds
+WILSON: raises 22000 to 22000
+LICHTENBERGER: folds
+BLAIR: calls 12000
+*** FLOP *** [7s 2h Jd]
+BLAIR: checks
+WILSON: bets 10000
+BLAIR: folds
+*** SUMMARY ***
+Board [7s 2h Jd]
+Seat 1: BAKER showed [Td 7c]
+Seat 2: MILLER showed [Th 6s]
+Seat 3: KUPIN showed [7h 6c]
+Seat 4: WILSON showed [Kh 9s]
+Seat 5: LICHTENBERGER showed [5h 4s]
+Seat 6: BLAIR showed [Ac 3h]
+
+PokerStars Hand #SAYmkTayYNc-0093: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15563s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZULKER (378000 in chips)
+Seat 2: WASSERSON (612000 in chips)
+Seat 3: CHIDWICK (297000 in chips)
+Seat 4: RHEEM (656000 in chips)
+Seat 5: YOCKEY (231000 in chips)
+Seat 6: HENDRIX (212000 in chips)
+Seat 7: FOXEN (568000 in chips)
+FOXEN: posts the ante 10000
+HENDRIX: posts small blind 5000
+FOXEN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to ZULKER [Ts 9c]
+Dealt to WASSERSON [Qd Tc]
+Dealt to CHIDWICK [Ah 7d]
+Dealt to RHEEM [Kc 9d]
+Dealt to YOCKEY [Ac 4c]
+Dealt to HENDRIX [Ad Js]
+Dealt to FOXEN [6d 5s]
+ZULKER: folds
+WASSERSON: raises 20000 to 20000
+CHIDWICK: folds
+RHEEM: folds
+YOCKEY: calls 20000
+HENDRIX: raises 212000 to 212000 and is all-in
+FOXEN: folds
+WASSERSON: folds
+YOCKEY: folds
+*** SUMMARY ***
+Seat 1: ZULKER showed [Ts 9c]
+Seat 2: WASSERSON showed [Qd Tc]
+Seat 3: CHIDWICK showed [Ah 7d]
+Seat 4: RHEEM showed [Kc 9d]
+Seat 5: YOCKEY showed [Ac 4c]
+Seat 6: HENDRIX showed [Ad Js]
+Seat 7: FOXEN showed [6d 5s]
+
+PokerStars Hand #SAYmkTayYNc-0094: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15652s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WASSERSON (592000 in chips)
+Seat 2: CHIDWICK (297000 in chips)
+Seat 3: RHEEM (656000 in chips)
+Seat 4: YOCKEY (211000 in chips)
+Seat 5: HENDRIX (272000 in chips)
+Seat 6: FOXEN (548000 in chips)
+Seat 7: ZULKER (378000 in chips)
+ZULKER: posts the ante 10000
+FOXEN: posts small blind 5000
+ZULKER: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WASSERSON [6h 3d]
+Dealt to CHIDWICK [5d 3h]
+Dealt to RHEEM [2h 2d]
+Dealt to YOCKEY [Qd 8s]
+Dealt to HENDRIX [Jh 6c]
+Dealt to FOXEN [Th 9c]
+Dealt to ZULKER [Ts 5s]
+WASSERSON: folds
+CHIDWICK: folds
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: calls 5000
+ZULKER: checks
+*** FLOP *** [Ac Ah 4c]
+FOXEN: bets 10000
+ZULKER: folds
+*** SUMMARY ***
+Board [Ac Ah 4c]
+Seat 1: WASSERSON showed [6h 3d]
+Seat 2: CHIDWICK showed [5d 3h]
+Seat 3: RHEEM showed [2h 2d]
+Seat 4: YOCKEY showed [Qd 8s]
+Seat 5: HENDRIX showed [Jh 6c]
+Seat 6: FOXEN showed [Th 9c]
+Seat 7: ZULKER showed [Ts 5s]
+
+PokerStars Hand #SAYmkTayYNc-0095: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15757s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: CHIDWICK (297000 in chips)
+Seat 2: RHEEM (656000 in chips)
+Seat 3: YOCKEY (211000 in chips)
+Seat 4: HENDRIX (272000 in chips)
+Seat 5: FOXEN (568000 in chips)
+Seat 6: ZULKER (358000 in chips)
+Seat 7: WASSERSON (592000 in chips)
+WASSERSON: posts the ante 10000
+ZULKER: posts small blind 5000
+WASSERSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [9h 4s]
+Dealt to RHEEM [Ad 6d]
+Dealt to YOCKEY [Qh 2d]
+Dealt to HENDRIX [8s 7d]
+Dealt to FOXEN [Qc 3h]
+Dealt to ZULKER [Ah Jd]
+Dealt to WASSERSON [9s 9d]
+CHIDWICK: folds
+RHEEM: raises 21000 to 21000
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: calls 16000
+WASSERSON: raises 90000 to 90000
+RHEEM: folds
+ZULKER: folds
+*** SUMMARY ***
+Seat 1: CHIDWICK showed [9h 4s]
+Seat 2: RHEEM showed [Ad 6d]
+Seat 3: YOCKEY showed [Qh 2d]
+Seat 4: HENDRIX showed [8s 7d]
+Seat 5: FOXEN showed [Qc 3h]
+Seat 6: ZULKER showed [Ah Jd]
+Seat 7: WASSERSON showed [9s 9d]
+
+PokerStars Hand #SAYmkTayYNc-0096: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (5000/10000) - video 15871s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RHEEM (635000 in chips)
+Seat 2: YOCKEY (211000 in chips)
+Seat 3: HENDRIX (272000 in chips)
+Seat 4: FOXEN (568000 in chips)
+Seat 5: ZULKER (337000 in chips)
+Seat 6: WASSERSON (634000 in chips)
+Seat 7: CHIDWICK (297000 in chips)
+CHIDWICK: posts the ante 10000
+WASSERSON: posts small blind 5000
+CHIDWICK: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to RHEEM [5s 4c]
+Dealt to YOCKEY [Tc 3s]
+Dealt to HENDRIX [Ad 5h]
+Dealt to FOXEN [Ks 7h]
+Dealt to ZULKER [As 4h]
+Dealt to WASSERSON [Td 2c]
+Dealt to CHIDWICK [6s 4s]
+RHEEM: folds
+YOCKEY: folds
+HENDRIX: folds
+FOXEN: folds
+ZULKER: raises 20000 to 20000
+WASSERSON: folds
+CHIDWICK: calls 10000
+*** FLOP *** [6d 5d Th]
+CHIDWICK: checks
+ZULKER: checks
+*** TURN *** [6d 5d Th] [4d]
+CHIDWICK: bets 55000
+ZULKER: folds
+*** SUMMARY ***
+Board [6d 5d Th 4d]
+Seat 1: RHEEM showed [5s 4c]
+Seat 2: YOCKEY showed [Tc 3s]
+Seat 3: HENDRIX showed [Ad 5h]
+Seat 4: FOXEN showed [Ks 7h]
+Seat 5: ZULKER showed [As 4h]
+Seat 6: WASSERSON showed [Td 2c]
+Seat 7: CHIDWICK showed [6s 4s]
+
+PokerStars Hand #SAYmkTayYNc-0097: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 16282s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: COLEMAN (260000 in chips)
+Seat 2: WANG (1180000 in chips)
+Seat 3: RIORDAN (596000 in chips)
+Seat 4: NEGREANU (425000 in chips)
+Seat 5: BOIVIN (185000 in chips)
+Seat 6: EVESLAGE (918000 in chips)
+EVESLAGE: posts the ante 12000
+BOIVIN: posts small blind 6000
+EVESLAGE: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Ks 3d]
+Dealt to WANG [8d 7d]
+Dealt to RIORDAN [Js 4d]
+Dealt to NEGREANU [Kd 8s]
+Dealt to EVESLAGE [As 2c]
+COLEMAN: folds
+WANG: raises 24000 to 24000
+RIORDAN: folds
+NEGREANU: folds
+BOIVIN: folds
+EVESLAGE: calls 12000
+*** FLOP *** [5d Qd 8c]
+EVESLAGE: checks
+WANG: bets 22000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [5d Qd 8c]
+Seat 1: COLEMAN showed [Ks 3d]
+Seat 2: WANG showed [8d 7d]
+Seat 3: RIORDAN showed [Js 4d]
+Seat 4: NEGREANU showed [Kd 8s]
+Seat 5: BOIVIN
+Seat 6: EVESLAGE showed [As 2c]
+
+PokerStars Hand #SAYmkTayYNc-0098: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 16608s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (425000 in chips)
+Seat 2: EVESLAGE (870000 in chips)
+Seat 3: COLEMAN (266000 in chips)
+Seat 4: WANG (1407000 in chips)
+Seat 5: RIORDAN (596000 in chips)
+RIORDAN: posts the ante 12000
+WANG: posts small blind 6000
+RIORDAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ks Jh]
+Dealt to COLEMAN [Kd 9d]
+Dealt to WANG [Js 7d]
+Dealt to RIORDAN [9c 4h]
+NEGREANU: folds
+EVESLAGE: raises 25000 to 25000
+COLEMAN: calls 25000
+WANG: folds
+RIORDAN: folds
+*** FLOP *** [2c 6c Jd]
+EVESLAGE: checks
+COLEMAN: checks
+*** TURN *** [2c 6c Jd] [Tc]
+EVESLAGE: bets 75000
+COLEMAN: folds
+*** SUMMARY ***
+Board [2c 6c Jd Tc]
+Seat 1: NEGREANU
+Seat 2: EVESLAGE showed [Ks Jh]
+Seat 3: COLEMAN showed [Kd 9d]
+Seat 4: WANG showed [Js 7d]
+Seat 5: RIORDAN showed [9c 4h]
+
+PokerStars Hand #SAYmkTayYNc-0099: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 16753s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: EVESLAGE (925000 in chips)
+Seat 2: COLEMAN (241000 in chips)
+Seat 3: WANG (1401000 in chips)
+Seat 4: RIORDAN (572000 in chips)
+Seat 5: NEGREANU (425000 in chips)
+NEGREANU: posts the ante 12000
+RIORDAN: posts small blind 6000
+NEGREANU: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Tc 3s]
+Dealt to COLEMAN [7s 6d]
+Dealt to WANG [Kd 6s]
+Dealt to RIORDAN [9d 3d]
+Dealt to NEGREANU [Jc 5s]
+EVESLAGE: folds
+COLEMAN: folds
+WANG: raises 24000 to 24000
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Tc 3s]
+Seat 2: COLEMAN showed [7s 6d]
+Seat 3: WANG showed [Kd 6s]
+Seat 4: RIORDAN showed [9d 3d]
+Seat 5: NEGREANU showed [Jc 5s]
+
+PokerStars Hand #SAYmkTayYNc-0100: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 16837s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (925000 in chips)
+Seat 2: COLEMAN (241000 in chips)
+Seat 3: WANG (1431000 in chips)
+Seat 4: RIORDAN (566000 in chips)
+Seat 5: NEGREANU (401000 in chips)
+Seat 6: RHEEM (536000 in chips)
+RHEEM: posts the ante 12000
+NEGREANU: posts small blind 6000
+RHEEM: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [9s 6s]
+Dealt to COLEMAN [7s 5s]
+Dealt to WANG [Td 3c]
+Dealt to RIORDAN [7h 3h]
+Dealt to NEGREANU [Ah 8d]
+Dealt to RHEEM [Kh Qh]
+EVESLAGE: folds
+COLEMAN: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: calls 6000
+RHEEM: raises 37000 to 37000
+NEGREANU: raises 401000 to 401000 and is all-in
+RHEEM: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [9s 6s]
+Seat 2: COLEMAN showed [7s 5s]
+Seat 3: WANG showed [Td 3c]
+Seat 4: RIORDAN showed [7h 3h]
+Seat 5: NEGREANU showed [Ah 8d]
+Seat 6: RHEEM showed [Kh Qh]
+
+PokerStars Hand #SAYmkTayYNc-0101: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 17014s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: COLEMAN (241000 in chips)
+Seat 2: WANG (1431000 in chips)
+Seat 3: RIORDAN (566000 in chips)
+Seat 4: NEGREANU (450000 in chips)
+Seat 5: RHEEM (487000 in chips)
+Seat 6: EVESLAGE (925000 in chips)
+EVESLAGE: posts the ante 12000
+RHEEM: posts small blind 6000
+EVESLAGE: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WANG [Kh Jc]
+Dealt to RIORDAN [Ks 8s]
+Dealt to NEGREANU [Js Th]
+Dealt to RHEEM [Qh 7d]
+Dealt to EVESLAGE [Td 2h]
+COLEMAN: folds
+WANG: raises 24000 to 24000
+RIORDAN: folds
+NEGREANU: folds
+RHEEM: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: COLEMAN
+Seat 2: WANG showed [Kh Jc]
+Seat 3: RIORDAN showed [Ks 8s]
+Seat 4: NEGREANU showed [Js Th]
+Seat 5: RHEEM showed [Qh 7d]
+Seat 6: EVESLAGE showed [Td 2h]
+
+PokerStars Hand #SAYmkTayYNc-0102: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 17079s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANG (1461000 in chips)
+Seat 2: RIORDAN (566000 in chips)
+Seat 3: NEGREANU (450000 in chips)
+Seat 4: RHEEM (481000 in chips)
+Seat 5: EVESLAGE (901000 in chips)
+Seat 6: COLEMAN (241000 in chips)
+COLEMAN: posts the ante 12000
+EVESLAGE: posts small blind 6000
+COLEMAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WANG [Qd 5s]
+Dealt to RIORDAN [7d 4c]
+Dealt to NEGREANU [8d 7s]
+Dealt to RHEEM [Jh Jc]
+Dealt to EVESLAGE [8h 6c]
+Dealt to COLEMAN [Ah 3c]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+RHEEM: raises 28000 to 28000
+EVESLAGE: folds
+COLEMAN: raises 229000 to 229000 and is all-in
+RHEEM: calls 201000
+*** FLOP *** [2h 8s 8c]
+RHEEM: checks
+*** TURN *** [2h 8s 8c] [6d]
+RHEEM: checks
+*** RIVER *** [2h 8s 8c 6d] [Js]
+*** SUMMARY ***
+Board [2h 8s 8c 6d Js]
+Seat 1: WANG showed [Qd 5s]
+Seat 2: RIORDAN showed [7d 4c]
+Seat 3: NEGREANU showed [8d 7s]
+Seat 4: RHEEM showed [Jh Jc]
+Seat 5: EVESLAGE showed [8h 6c]
+Seat 6: COLEMAN showed [Ah 3c]
+
+PokerStars Hand #SAYmkTayYNc-0103: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 17233s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (566000 in chips)
+Seat 2: NEGREANU (450000 in chips)
+Seat 3: RHEEM (728000 in chips)
+Seat 4: EVESLAGE (895000 in chips)
+Seat 5: WANG (1461000 in chips)
+WANG: posts the ante 12000
+WANG: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to NEGREANU [As 5s]
+Dealt to RHEEM [9d 7h]
+Dealt to EVESLAGE [8h 5d]
+Dealt to WANG [Kd 8d]
+RIORDAN: folds
+NEGREANU: raises 25000 to 25000
+RHEEM: folds
+EVESLAGE: folds
+WANG: calls 13000
+*** FLOP *** [5c 2s 8s]
+WANG: checks
+NEGREANU: bets 25000
+WANG: raises 82000 to 82000
+NEGREANU: raises 164000 to 164000
+WANG: raises 425000 to 425000
+NEGREANU: calls 261000 and is all-in
+*** TURN *** [5c 2s 8s] [7s]
+WANG: checks
+*** SUMMARY ***
+Board [5c 2s 8s 7s]
+Seat 1: RIORDAN
+Seat 2: NEGREANU showed [As 5s]
+Seat 3: RHEEM showed [9d 7h]
+Seat 4: EVESLAGE showed [8h 5d]
+Seat 5: WANG showed [Kd 8d]
+
+PokerStars Hand #SAYmkTayYNc-0104: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 17480s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MILLER (275000 in chips)
+Seat 2: KUPIN (348000 in chips)
+Seat 3: WILSON (683000 in chips)
+Seat 4: LICHTENBERGER (1788000 in chips)
+Seat 5: BLAIR (959000 in chips)
+Seat 6: BAKER (152000 in chips)
+BAKER: posts the ante 12000
+BLAIR: posts small blind 6000
+BAKER: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MILLER [Ah Ac]
+Dealt to WILSON [As Kd]
+MILLER: calls 12000
+KUPIN: folds
+WILSON: raises 75000 to 75000
+LICHTENBERGER: folds
+BLAIR: folds
+BAKER: folds
+MILLER: raises 275000 to 275000 and is all-in
+WILSON: calls 200000
+*** FLOP *** [Td Qc Tc]
+WILSON: checks
+*** TURN *** [Td Qc Tc] [2d]
+WILSON: checks
+*** SUMMARY ***
+Board [Td Qc Tc 2d]
+Seat 1: MILLER showed [Ah Ac]
+Seat 2: KUPIN
+Seat 3: WILSON showed [As Kd]
+Seat 4: LICHTENBERGER
+Seat 5: BLAIR
+Seat 6: BAKER
+
+PokerStars Hand #SAYmkTayYNc-0105: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 17626s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KUPIN (348000 in chips)
+Seat 2: WILSON (408000 in chips)
+Seat 3: LICHTENBERGER (1788000 in chips)
+Seat 4: BLAIR (953000 in chips)
+Seat 5: BAKER (128000 in chips)
+Seat 6: MILLER (580000 in chips)
+MILLER: posts the ante 12000
+BAKER: posts small blind 6000
+MILLER: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KUPIN [7h 4s]
+Dealt to WILSON [Jh 4h]
+Dealt to LICHTENBERGER [Ac 2d]
+Dealt to BLAIR [Jd 5d]
+Dealt to BAKER [Qc 3d]
+Dealt to MILLER [6h 6c]
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: folds
+BLAIR: raises 30000 to 30000
+BAKER: folds
+MILLER: calls 18000
+*** FLOP *** [4d 8d Td]
+MILLER: checks
+BLAIR: bets 40000
+MILLER: folds
+*** SUMMARY ***
+Board [4d 8d Td]
+Seat 1: KUPIN showed [7h 4s]
+Seat 2: WILSON showed [Jh 4h]
+Seat 3: LICHTENBERGER showed [Ac 2d]
+Seat 4: BLAIR showed [Jd 5d]
+Seat 5: BAKER showed [Qc 3d]
+Seat 6: MILLER showed [6h 6c]
+
+PokerStars Hand #SAYmkTayYNc-0106: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 17728s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: RHEEM (728000 in chips)
+Seat 2: EVESLAGE (895000 in chips)
+Seat 3: WANG (962000 in chips)
+Seat 4: RIORDAN (603000 in chips)
+Seat 5: NEGREANU (912000 in chips)
+NEGREANU: posts the ante 12000
+RIORDAN: posts small blind 6000
+NEGREANU: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to RHEEM [Jc 9c]
+Dealt to EVESLAGE [Kc 5c]
+Dealt to WANG [Jh 6c]
+Dealt to RIORDAN [6d 2c]
+Dealt to NEGREANU [Qh 4s]
+RHEEM: folds
+EVESLAGE: raises 25000 to 25000
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: RHEEM showed [Jc 9c]
+Seat 2: EVESLAGE showed [Kc 5c]
+Seat 3: WANG showed [Jh 6c]
+Seat 4: RIORDAN showed [6d 2c]
+Seat 5: NEGREANU showed [Qh 4s]
+
+PokerStars Hand #SAYmkTayYNc-0107: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 17798s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: EVESLAGE (925000 in chips)
+Seat 2: WANG (962000 in chips)
+Seat 3: RIORDAN (597000 in chips)
+Seat 4: NEGREANU (888000 in chips)
+Seat 5: RHEEM (728000 in chips)
+RHEEM: posts the ante 12000
+NEGREANU: posts small blind 6000
+RHEEM: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WANG [Ac Kc]
+Dealt to RIORDAN [As 8s]
+Dealt to NEGREANU [Th 8h]
+Dealt to RHEEM [8d 8c]
+EVESLAGE: folds
+WANG: raises 24000 to 24000
+RIORDAN: calls 24000
+NEGREANU: calls 18000
+RHEEM: raises 716000 to 716000 and is all-in
+WANG: raises 888000 to 888000
+RIORDAN: folds
+NEGREANU: folds
+*** FLOP *** [2s Qs 2h]
+WANG: checks
+*** TURN *** [2s Qs 2h] [Ks]
+WANG: checks
+*** SUMMARY ***
+Board [2s Qs 2h Ks]
+Seat 1: EVESLAGE
+Seat 2: WANG showed [Ac Kc]
+Seat 3: RIORDAN showed [As 8s]
+Seat 4: NEGREANU showed [Th 8h]
+Seat 5: RHEEM showed [8d 8c]
+
+PokerStars Hand #SAYmkTayYNc-0108: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 18059s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BAKER (152000 in chips)
+Seat 2: KUPIN (305000 in chips)
+Seat 3: WILSON (378000 in chips)
+Seat 4: LICHTENBERGER (1807000 in chips)
+Seat 5: BLAIR (1031000 in chips)
+BLAIR: posts the ante 12000
+LICHTENBERGER: posts small blind 6000
+BLAIR: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BAKER [Qh 4d]
+Dealt to KUPIN [Kd 8h]
+Dealt to WILSON [9c 5s]
+Dealt to LICHTENBERGER [Ah 5c]
+Dealt to BLAIR [Ts 2d]
+BAKER: folds
+KUPIN: folds
+WILSON: folds
+LICHTENBERGER: calls 6000
+BLAIR: checks
+*** FLOP *** [Jc 2s 9d]
+LICHTENBERGER: checks
+BLAIR: bets 15000
+LICHTENBERGER: calls 15000
+*** TURN *** [Jc 2s 9d] [4h]
+LICHTENBERGER: checks
+BLAIR: checks
+*** RIVER *** [Jc 2s 9d 4h] [8d]
+LICHTENBERGER: checks
+BLAIR: checks
+*** SUMMARY ***
+Board [Jc 2s 9d 4h 8d]
+Seat 1: BAKER showed [Qh 4d]
+Seat 2: KUPIN showed [Kd 8h]
+Seat 3: WILSON showed [9c 5s]
+Seat 4: LICHTENBERGER showed [Ah 5c]
+Seat 5: BLAIR showed [Ts 2d]
+
+PokerStars Hand #SAYmkTayYNc-0109: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 18198s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KUPIN (305000 in chips)
+Seat 2: WILSON (378000 in chips)
+Seat 3: LICHTENBERGER (1780000 in chips)
+Seat 4: BLAIR (1058000 in chips)
+Seat 5: BAKER (152000 in chips)
+BAKER: posts the ante 12000
+BLAIR: posts small blind 6000
+BAKER: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KUPIN [8c 7c]
+Dealt to WILSON [As 6h]
+Dealt to LICHTENBERGER [Qs 3c]
+Dealt to BLAIR [9c 6s]
+Dealt to BAKER [Jd 5s]
+KUPIN: raises 25000 to 25000
+WILSON: folds
+LICHTENBERGER: folds
+BLAIR: folds
+BAKER: folds
+*** SUMMARY ***
+Seat 1: KUPIN showed [8c 7c]
+Seat 2: WILSON showed [As 6h]
+Seat 3: LICHTENBERGER showed [Qs 3c]
+Seat 4: BLAIR showed [9c 6s]
+Seat 5: BAKER showed [Jd 5s]
+
+PokerStars Hand #SAYmkTayYNc-0110: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 18434s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LICHTENBERGER (1780000 in chips)
+Seat 2: BLAIR (1022000 in chips)
+Seat 3: BAKER (182000 in chips)
+Seat 4: KUPIN (311000 in chips)
+Seat 5: WILSON (378000 in chips)
+WILSON: posts the ante 12000
+KUPIN: posts small blind 6000
+WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BLAIR [Kh Kd]
+Dealt to WILSON [6h 6c]
+LICHTENBERGER: folds
+BLAIR: calls 336000
+BAKER: folds
+KUPIN: folds
+WILSON: raises 366000 to 366000 and is all-in
+BLAIR: calls 30000
+*** FLOP *** [Tc 4d 5d]
+BLAIR: checks
+*** TURN *** [Tc 4d 5d] [Jd]
+BLAIR: checks
+*** RIVER *** [Tc 4d 5d Jd] [Ks]
+*** SUMMARY ***
+Board [Tc 4d 5d Jd Ks]
+Seat 1: LICHTENBERGER
+Seat 2: BLAIR showed [Kh Kd]
+Seat 3: BAKER
+Seat 4: KUPIN
+Seat 5: WILSON showed [6h 6c]
+
+PokerStars Hand #SAYmkTayYNc-0111: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (6000/12000) - video 18879s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WASSERSON (422000 in chips)
+Seat 2: MILLER (508000 in chips)
+Seat 3: EVESLAGE (1188000 in chips)
+Seat 4: CHIDWICK (760000 in chips)
+Seat 5: WANG (1493000 in chips)
+Seat 6: RIORDAN (537000 in chips)
+Seat 7: NEGREANU (864000 in chips)
+NEGREANU: posts the ante 12000
+RIORDAN: posts small blind 6000
+NEGREANU: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WASSERSON [As Kd]
+Dealt to MILLER [Ah 3h]
+Dealt to EVESLAGE [Kh 2s]
+Dealt to CHIDWICK [Tc 6d]
+Dealt to WANG [Qd 5h]
+Dealt to RIORDAN [6s 4d]
+Dealt to NEGREANU [Td 6c]
+WASSERSON: raises 24000 to 24000
+MILLER: folds
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: WASSERSON showed [As Kd]
+Seat 2: MILLER showed [Ah 3h]
+Seat 3: EVESLAGE showed [Kh 2s]
+Seat 4: CHIDWICK showed [Tc 6d]
+Seat 5: WANG showed [Qd 5h]
+Seat 6: RIORDAN showed [6s 4d]
+Seat 7: NEGREANU showed [Td 6c]
+
+PokerStars Hand #SAYmkTayYNc-0112: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 19159s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MILLER (505000 in chips)
+Seat 2: EVESLAGE (1185000 in chips)
+Seat 3: CHIDWICK (760000 in chips)
+Seat 4: WANG (1495000 in chips)
+Seat 5: RIORDAN (530000 in chips)
+Seat 6: NEGREANU (840000 in chips)
+Seat 7: WASSERSON (455000 in chips)
+WASSERSON: posts the ante 15000
+NEGREANU: posts small blind 10000
+WASSERSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MILLER [Kc 8c]
+Dealt to EVESLAGE [8s 8h]
+Dealt to CHIDWICK [5s 2c]
+Dealt to WANG [7c 4h]
+Dealt to RIORDAN [Qh Qc]
+Dealt to WASSERSON [7s 3s]
+MILLER: raises 30000 to 30000
+EVESLAGE: calls 30000
+CHIDWICK: folds
+WANG: folds
+RIORDAN: raises 110000 to 110000
+NEGREANU: folds
+WASSERSON: folds
+MILLER: folds
+EVESLAGE: calls 80000
+*** FLOP *** [Jh Qs 3d]
+EVESLAGE: checks
+RIORDAN: bets 60000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [Jh Qs 3d]
+Seat 1: MILLER showed [Kc 8c]
+Seat 2: EVESLAGE showed [8s 8h]
+Seat 3: CHIDWICK showed [5s 2c]
+Seat 4: WANG showed [7c 4h]
+Seat 5: RIORDAN showed [Qh Qc]
+Seat 6: NEGREANU
+Seat 7: WASSERSON showed [7s 3s]
+
+PokerStars Hand #SAYmkTayYNc-0113: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 19305s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BLAIR (1410000 in chips)
+Seat 2: BAKER (180000 in chips)
+Seat 3: HENDRIX (130000 in chips)
+Seat 4: KUPIN (305000 in chips)
+Seat 5: YOCKEY (675000 in chips)
+Seat 6: LICHTENBERGER (1740000 in chips)
+Seat 7: FOXEN (515000 in chips)
+FOXEN: posts the ante 15000
+LICHTENBERGER: posts small blind 10000
+FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KUPIN [6d 6c]
+Dealt to FOXEN [As Ks]
+BLAIR: folds
+BAKER: folds
+HENDRIX: folds
+KUPIN: raises 305000 to 305000 and is all-in
+YOCKEY: folds
+LICHTENBERGER: folds
+FOXEN: calls 290000
+*** FLOP *** [6h 9d 4c]
+FOXEN: checks
+*** TURN *** [6h 9d 4c] [9c]
+FOXEN: checks
+*** SUMMARY ***
+Board [6h 9d 4c 9c]
+Seat 1: BLAIR
+Seat 2: BAKER
+Seat 3: HENDRIX
+Seat 4: KUPIN showed [6d 6c]
+Seat 5: YOCKEY
+Seat 6: LICHTENBERGER
+Seat 7: FOXEN showed [As Ks]
+
+PokerStars Hand #SAYmkTayYNc-0114: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 19412s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: EVESLAGE (1075000 in chips)
+Seat 2: CHIDWICK (760000 in chips)
+Seat 3: WANG (1495000 in chips)
+Seat 4: RIORDAN (710000 in chips)
+Seat 5: NEGREANU (830000 in chips)
+Seat 6: WASSERSON (425000 in chips)
+Seat 7: MILLER (475000 in chips)
+MILLER: posts the ante 15000
+WASSERSON: posts small blind 10000
+MILLER: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [6d 3c]
+Dealt to CHIDWICK [Jd 7s]
+Dealt to WANG [Td 6s]
+Dealt to RIORDAN [Js 3h]
+Dealt to NEGREANU [9d 6h]
+Dealt to WASSERSON [Ah Qc]
+Dealt to MILLER [8h 7h]
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+WASSERSON: raises 50000 to 50000
+MILLER: calls 35000
+*** FLOP *** [9s Th Qs]
+WASSERSON: bets 35000
+MILLER: calls 35000
+*** TURN *** [9s Th Qs] [5s]
+WASSERSON: checks
+MILLER: checks
+*** RIVER *** [9s Th Qs 5s] [9h]
+WASSERSON: bets 95000
+MILLER: folds
+*** SUMMARY ***
+Board [9s Th Qs 5s 9h]
+Seat 1: EVESLAGE showed [6d 3c]
+Seat 2: CHIDWICK showed [Jd 7s]
+Seat 3: WANG showed [Td 6s]
+Seat 4: RIORDAN showed [Js 3h]
+Seat 5: NEGREANU showed [9d 6h]
+Seat 6: WASSERSON showed [Ah Qc]
+Seat 7: MILLER showed [8h 7h]
+
+PokerStars Hand #SAYmkTayYNc-0115: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 19736s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LICHTENBERGER (1700000 in chips)
+Seat 2: FOXEN (225000 in chips)
+Seat 3: BLAIR (1370000 in chips)
+Seat 4: BAKER (135000 in chips)
+Seat 5: HENDRIX (245000 in chips)
+Seat 6: KUPIN (605000 in chips)
+Seat 7: YOCKEY (675000 in chips)
+YOCKEY: posts the ante 15000
+KUPIN: posts small blind 10000
+YOCKEY: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to BAKER [Qs Tc]
+Dealt to HENDRIX [Qc 9h]
+Dealt to KUPIN [Td 3c]
+Dealt to YOCKEY [2h 2c]
+LICHTENBERGER: folds
+FOXEN: folds
+BLAIR: folds
+BAKER: raises 135000 to 135000 and is all-in
+HENDRIX: folds
+KUPIN: folds
+YOCKEY: calls 120000
+*** FLOP *** [2d 3h Ks]
+YOCKEY: checks
+*** TURN *** [2d 3h Ks] [5s]
+YOCKEY: checks
+*** RIVER *** [2d 3h Ks 5s] [6h]
+*** SUMMARY ***
+Board [2d 3h Ks 5s 6h]
+Seat 1: LICHTENBERGER
+Seat 2: FOXEN
+Seat 3: BLAIR
+Seat 4: BAKER showed [Qs Tc]
+Seat 5: HENDRIX showed [Qc 9h]
+Seat 6: KUPIN showed [Td 3c]
+Seat 7: YOCKEY showed [2h 2c]
+
+PokerStars Hand #SAYmkTayYNc-0116: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 19913s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (830000 in chips)
+Seat 2: WASSERSON (490000 in chips)
+Seat 3: MILLER (365000 in chips)
+Seat 4: EVESLAGE (1030000 in chips)
+Seat 5: CHIDWICK (765000 in chips)
+Seat 6: WANG (1580000 in chips)
+Seat 7: RIORDAN (710000 in chips)
+RIORDAN: posts the ante 15000
+WANG: posts small blind 10000
+RIORDAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Qh 5c]
+Dealt to WASSERSON [Kc 8s]
+Dealt to MILLER [7d 6s]
+Dealt to EVESLAGE [Kh 9h]
+Dealt to CHIDWICK [8d 7c]
+Dealt to WANG [9d 5h]
+Dealt to RIORDAN [9c 4s]
+NEGREANU: folds
+WASSERSON: folds
+MILLER: folds
+EVESLAGE: raises 30000 to 30000
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Qh 5c]
+Seat 2: WASSERSON showed [Kc 8s]
+Seat 3: MILLER showed [7d 6s]
+Seat 4: EVESLAGE showed [Kh 9h]
+Seat 5: CHIDWICK showed [8d 7c]
+Seat 6: WANG showed [9d 5h]
+Seat 7: RIORDAN showed [9c 4s]
+
+PokerStars Hand #SAYmkTayYNc-0117: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 19994s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WASSERSON (490000 in chips)
+Seat 2: MILLER (365000 in chips)
+Seat 3: EVESLAGE (1070000 in chips)
+Seat 4: CHIDWICK (765000 in chips)
+Seat 5: WANG (1570000 in chips)
+Seat 6: RIORDAN (680000 in chips)
+Seat 7: NEGREANU (830000 in chips)
+NEGREANU: posts the ante 15000
+RIORDAN: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WASSERSON [3h 2s]
+Dealt to MILLER [Ad Qs]
+Dealt to EVESLAGE [Th 7d]
+Dealt to CHIDWICK [Td 4c]
+Dealt to WANG [As Kc]
+Dealt to RIORDAN [Ks 6c]
+Dealt to NEGREANU [Js 9d]
+WASSERSON: folds
+MILLER: raises 40000 to 40000
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: raises 110000 to 110000
+RIORDAN: folds
+NEGREANU: folds
+MILLER: calls 70000
+*** FLOP *** [9h Ts 5s]
+MILLER: checks
+WANG: bets 40000
+MILLER: folds
+WANG: raises 175000 to 175000
+*** SUMMARY ***
+Board [9h Ts 5s]
+Seat 1: WASSERSON showed [3h 2s]
+Seat 2: MILLER showed [Ad Qs]
+Seat 3: EVESLAGE showed [Th 7d]
+Seat 4: CHIDWICK showed [Td 4c]
+Seat 5: WANG showed [As Kc]
+Seat 6: RIORDAN showed [Ks 6c]
+Seat 7: NEGREANU showed [Js 9d]
+
+PokerStars Hand #SAYmkTayYNc-0118: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 20255s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: EVESLAGE (1070000 in chips)
+Seat 2: CHIDWICK (765000 in chips)
+Seat 3: WANG (1720000 in chips)
+Seat 4: RIORDAN (710000 in chips)
+Seat 5: NEGREANU (790000 in chips)
+Seat 6: WASSERSON (460000 in chips)
+Seat 7: MILLER (255000 in chips)
+MILLER: posts the ante 15000
+WASSERSON: posts small blind 10000
+MILLER: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [5c 3d]
+Dealt to CHIDWICK [Js 8d]
+Dealt to WANG [Ks 6d]
+Dealt to RIORDAN [5h 4s]
+Dealt to NEGREANU [7h 6h]
+Dealt to WASSERSON [Qs 2h]
+Dealt to MILLER [Qh 5d]
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: raises 30000 to 30000
+WASSERSON: folds
+MILLER: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [5c 3d]
+Seat 2: CHIDWICK showed [Js 8d]
+Seat 3: WANG showed [Ks 6d]
+Seat 4: RIORDAN showed [5h 4s]
+Seat 5: NEGREANU showed [7h 6h]
+Seat 6: WASSERSON showed [Qs 2h]
+Seat 7: MILLER showed [Qh 5d]
+
+PokerStars Hand #SAYmkTayYNc-0119: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 20342s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: CHIDWICK (765000 in chips)
+Seat 2: WANG (1720000 in chips)
+Seat 3: RIORDAN (710000 in chips)
+Seat 4: NEGREANU (830000 in chips)
+Seat 5: WASSERSON (450000 in chips)
+Seat 6: MILLER (225000 in chips)
+Seat 7: EVESLAGE (1070000 in chips)
+EVESLAGE: posts the ante 15000
+MILLER: posts small blind 10000
+EVESLAGE: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Jc 6h]
+Dealt to WANG [7h 2c]
+Dealt to RIORDAN [Ts 7d]
+Dealt to NEGREANU [Kd 3h]
+Dealt to WASSERSON [Qd 8h]
+Dealt to MILLER [5h 3c]
+Dealt to EVESLAGE [6s 5d]
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+WASSERSON: raises 35000 to 35000
+MILLER: folds
+EVESLAGE: calls 20000
+*** FLOP *** [Ks 9h Tc]
+EVESLAGE: checks
+WASSERSON: checks
+*** TURN *** [Ks 9h Tc] [Th]
+EVESLAGE: bets 60000
+WASSERSON: folds
+*** SUMMARY ***
+Board [Ks 9h Tc Th]
+Seat 1: CHIDWICK showed [Jc 6h]
+Seat 2: WANG showed [7h 2c]
+Seat 3: RIORDAN showed [Ts 7d]
+Seat 4: NEGREANU showed [Kd 3h]
+Seat 5: WASSERSON showed [Qd 8h]
+Seat 6: MILLER showed [5h 3c]
+Seat 7: EVESLAGE showed [6s 5d]
+
+PokerStars Hand #SAYmkTayYNc-0120: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 20487s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANG (1720000 in chips)
+Seat 2: RIORDAN (710000 in chips)
+Seat 3: NEGREANU (830000 in chips)
+Seat 4: WASSERSON (415000 in chips)
+Seat 5: MILLER (215000 in chips)
+Seat 6: EVESLAGE (1115000 in chips)
+Seat 7: CHIDWICK (765000 in chips)
+CHIDWICK: posts the ante 15000
+EVESLAGE: posts small blind 10000
+CHIDWICK: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WANG [8h 6d]
+Dealt to RIORDAN [Jh Jd]
+Dealt to NEGREANU [5h 5c]
+Dealt to WASSERSON [Qh 7h]
+Dealt to MILLER [Kc 9s]
+Dealt to EVESLAGE [5s 2h]
+Dealt to CHIDWICK [Ac 4d]
+WANG: folds
+RIORDAN: raises 35000 to 35000
+NEGREANU: folds
+WASSERSON: folds
+MILLER: folds
+EVESLAGE: folds
+CHIDWICK: calls 20000
+*** FLOP *** [Qc 7c Ad]
+CHIDWICK: checks
+RIORDAN: bets 25000
+CHIDWICK: calls 25000
+*** TURN *** [Qc 7c Ad] [9d]
+CHIDWICK: checks
+RIORDAN: checks
+*** RIVER *** [Qc 7c Ad 9d] [Qs]
+CHIDWICK: bets 40000
+RIORDAN: calls 40000
+*** SUMMARY ***
+Board [Qc 7c Ad 9d Qs]
+Seat 1: WANG showed [8h 6d]
+Seat 2: RIORDAN showed [Jh Jd]
+Seat 3: NEGREANU showed [5h 5c]
+Seat 4: WASSERSON showed [Qh 7h]
+Seat 5: MILLER showed [Kc 9s]
+Seat 6: EVESLAGE showed [5s 2h]
+Seat 7: CHIDWICK showed [Ac 4d]
+
+PokerStars Hand #SAYmkTayYNc-0121: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 20680s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (610000 in chips)
+Seat 2: NEGREANU (830000 in chips)
+Seat 3: WASSERSON (415000 in chips)
+Seat 4: MILLER (215000 in chips)
+Seat 5: EVESLAGE (1105000 in chips)
+Seat 6: CHIDWICK (875000 in chips)
+Seat 7: WANG (1720000 in chips)
+WANG: posts the ante 15000
+CHIDWICK: posts small blind 10000
+WANG: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ks 9d]
+Dealt to NEGREANU [Ts 2c]
+Dealt to WASSERSON [Kh 2s]
+Dealt to MILLER [Ad 9c]
+Dealt to EVESLAGE [As 3c]
+Dealt to CHIDWICK [Kd 2d]
+Dealt to WANG [Qd 3h]
+RIORDAN: folds
+NEGREANU: folds
+WASSERSON: folds
+MILLER: raises 40000 to 40000
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [Ks 9d]
+Seat 2: NEGREANU showed [Ts 2c]
+Seat 3: WASSERSON showed [Kh 2s]
+Seat 4: MILLER showed [Ad 9c]
+Seat 5: EVESLAGE showed [As 3c]
+Seat 6: CHIDWICK showed [Kd 2d]
+Seat 7: WANG showed [Qd 3h]
+
+PokerStars Hand #SAYmkTayYNc-0122: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 20749s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (830000 in chips)
+Seat 2: WASSERSON (415000 in chips)
+Seat 3: MILLER (255000 in chips)
+Seat 4: EVESLAGE (1105000 in chips)
+Seat 5: CHIDWICK (865000 in chips)
+Seat 6: WANG (1690000 in chips)
+Seat 7: RIORDAN (610000 in chips)
+RIORDAN: posts the ante 15000
+WANG: posts small blind 10000
+RIORDAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Js 8c]
+Dealt to WASSERSON [Ah 7h]
+Dealt to MILLER [4h 3c]
+Dealt to EVESLAGE [6h 2d]
+Dealt to CHIDWICK [Kc 5d]
+Dealt to WANG [8h 6d]
+Dealt to RIORDAN [Ks 6c]
+NEGREANU: folds
+WASSERSON: raises 30000 to 30000
+MILLER: folds
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+RIORDAN: calls 15000
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Js 8c]
+Seat 2: WASSERSON showed [Ah 7h]
+Seat 3: MILLER showed [4h 3c]
+Seat 4: EVESLAGE showed [6h 2d]
+Seat 5: CHIDWICK showed [Kc 5d]
+Seat 6: WANG showed [8h 6d]
+Seat 7: RIORDAN showed [Ks 6c]
+
+PokerStars Hand #SAYmkTayYNc-0123: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 20800s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: HENDRIX (300000 in chips)
+Seat 2: KUPIN (550000 in chips)
+Seat 3: YOCKEY (905000 in chips)
+Seat 4: LICHTENBERGER (1480000 in chips)
+Seat 5: FOXEN (365000 in chips)
+Seat 6: BLAIR (1355000 in chips)
+BLAIR: posts the ante 15000
+FOXEN: posts small blind 10000
+BLAIR: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qs Qc]
+Dealt to FOXEN [Ac Ts]
+Dealt to BLAIR [As Jc]
+HENDRIX: folds
+KUPIN: folds
+YOCKEY: folds
+LICHTENBERGER: raises 30000 to 30000
+FOXEN: raises 365000 to 365000 and is all-in
+BLAIR: calls 350000
+LICHTENBERGER: raises 1340000 to 1340000
+BLAIR: folds
+*** FLOP *** [6h 4d 4h]
+LICHTENBERGER: checks
+*** TURN *** [6h 4d 4h] [9c]
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [6h 4d 4h 9c]
+Seat 1: HENDRIX
+Seat 2: KUPIN
+Seat 3: YOCKEY
+Seat 4: LICHTENBERGER showed [Qs Qc]
+Seat 5: FOXEN showed [Ac Ts]
+Seat 6: BLAIR showed [As Jc]
+
+PokerStars Hand #SAYmkTayYNc-0124: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 20965s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WASSERSON (470000 in chips)
+Seat 2: MILLER (255000 in chips)
+Seat 3: EVESLAGE (1105000 in chips)
+Seat 4: CHIDWICK (865000 in chips)
+Seat 5: WANG (1680000 in chips)
+Seat 6: RIORDAN (565000 in chips)
+Seat 7: NEGREANU (830000 in chips)
+NEGREANU: posts the ante 15000
+RIORDAN: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WASSERSON [8s 8c]
+Dealt to RIORDAN [Qs Qh]
+WASSERSON: raises 30000 to 30000
+MILLER: folds
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+RIORDAN: raises 110000 to 110000
+NEGREANU: folds
+WASSERSON: folds
+*** SUMMARY ***
+Seat 1: WASSERSON showed [8s 8c]
+Seat 2: MILLER
+Seat 3: EVESLAGE
+Seat 4: CHIDWICK
+Seat 5: WANG
+Seat 6: RIORDAN showed [Qs Qh]
+Seat 7: NEGREANU
+
+PokerStars Hand #SAYmkTayYNc-0125: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 21114s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (1105000 in chips)
+Seat 2: CHIDWICK (865000 in chips)
+Seat 3: WANG (1680000 in chips)
+Seat 4: RIORDAN (625000 in chips)
+Seat 5: NEGREANU (800000 in chips)
+Seat 6: WASSERSON (440000 in chips)
+WASSERSON: posts the ante 15000
+NEGREANU: posts small blind 10000
+WASSERSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [7d 4d]
+Dealt to WANG [Td 5s]
+Dealt to RIORDAN [9d 5d]
+Dealt to NEGREANU [Ac Th]
+Dealt to WASSERSON [9c 2h]
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: calls 5000
+WASSERSON: raises 55000 to 55000
+NEGREANU: raises 425000 to 425000
+WASSERSON: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE
+Seat 2: CHIDWICK showed [7d 4d]
+Seat 3: WANG showed [Td 5s]
+Seat 4: RIORDAN showed [9d 5d]
+Seat 5: NEGREANU showed [Ac Th]
+Seat 6: WASSERSON showed [9c 2h]
+
+PokerStars Hand #SAYmkTayYNc-0126: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 21197s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: CHIDWICK (865000 in chips)
+Seat 2: WANG (1680000 in chips)
+Seat 3: RIORDAN (625000 in chips)
+Seat 4: NEGREANU (870000 in chips)
+Seat 5: WASSERSON (370000 in chips)
+Seat 6: EVESLAGE (1105000 in chips)
+EVESLAGE: posts the ante 15000
+WASSERSON: posts small blind 10000
+EVESLAGE: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Tc 7s]
+Dealt to WANG [Ks 5c]
+Dealt to RIORDAN [Th 5d]
+Dealt to NEGREANU [Qh 4h]
+Dealt to WASSERSON [9h 6c]
+Dealt to EVESLAGE [6d 2c]
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: raises 30000 to 30000
+WASSERSON: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: CHIDWICK showed [Tc 7s]
+Seat 2: WANG showed [Ks 5c]
+Seat 3: RIORDAN showed [Th 5d]
+Seat 4: NEGREANU showed [Qh 4h]
+Seat 5: WASSERSON showed [9h 6c]
+Seat 6: EVESLAGE showed [6d 2c]
+
+PokerStars Hand #SAYmkTayYNc-0127: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 21499s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (625000 in chips)
+Seat 2: NEGREANU (1055000 in chips)
+Seat 3: WASSERSON (270000 in chips)
+Seat 4: EVESLAGE (1065000 in chips)
+Seat 5: CHIDWICK (820000 in chips)
+Seat 6: WANG (1680000 in chips)
+WANG: posts the ante 15000
+CHIDWICK: posts small blind 10000
+WANG: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Kc Qd]
+Dealt to NEGREANU [7s 4s]
+Dealt to WASSERSON [7d 3h]
+Dealt to EVESLAGE [Jd 4h]
+Dealt to CHIDWICK [9c 6h]
+Dealt to WANG [Ac 6d]
+RIORDAN: raises 35000 to 35000
+NEGREANU: folds
+WASSERSON: folds
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: calls 20000
+*** FLOP *** [5d Ks 8s]
+WANG: checks
+RIORDAN: bets 25000
+WANG: calls 25000
+*** TURN *** [5d Ks 8s] [3c]
+WANG: checks
+RIORDAN: bets 100000
+WANG: folds
+*** SUMMARY ***
+Board [5d Ks 8s 3c]
+Seat 1: RIORDAN showed [Kc Qd]
+Seat 2: NEGREANU showed [7s 4s]
+Seat 3: WASSERSON showed [7d 3h]
+Seat 4: EVESLAGE showed [Jd 4h]
+Seat 5: CHIDWICK showed [9c 6h]
+Seat 6: WANG showed [Ac 6d]
+
+PokerStars Hand #SAYmkTayYNc-0128: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 21646s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (1055000 in chips)
+Seat 2: WASSERSON (270000 in chips)
+Seat 3: EVESLAGE (1065000 in chips)
+Seat 4: CHIDWICK (810000 in chips)
+Seat 5: WANG (1605000 in chips)
+Seat 6: RIORDAN (710000 in chips)
+RIORDAN: posts the ante 15000
+WANG: posts small blind 10000
+RIORDAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ad 4c]
+Dealt to CHIDWICK [6d 2d]
+Dealt to WANG [7c 2s]
+Dealt to RIORDAN [6s 5c]
+NEGREANU: folds
+WASSERSON: folds
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: NEGREANU
+Seat 2: WASSERSON
+Seat 3: EVESLAGE showed [Ad 4c]
+Seat 4: CHIDWICK showed [6d 2d]
+Seat 5: WANG showed [7c 2s]
+Seat 6: RIORDAN showed [6s 5c]
+
+PokerStars Hand #SAYmkTayYNc-0129: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/15000) - video 21708s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WASSERSON (270000 in chips)
+Seat 2: EVESLAGE (1065000 in chips)
+Seat 3: CHIDWICK (810000 in chips)
+Seat 4: WANG (1595000 in chips)
+Seat 5: RIORDAN (720000 in chips)
+Seat 6: NEGREANU (1055000 in chips)
+NEGREANU: posts the ante 15000
+RIORDAN: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WASSERSON [Kc 8c]
+Dealt to EVESLAGE [Ac Qh]
+Dealt to CHIDWICK [4d 2d]
+Dealt to WANG [7c 2h]
+Dealt to RIORDAN [Ad Js]
+Dealt to NEGREANU [Qs 9s]
+WASSERSON: raises 30000 to 30000
+EVESLAGE: calls 30000
+CHIDWICK: folds
+WANG: folds
+RIORDAN: raises 90000 to 90000
+NEGREANU: folds
+WASSERSON: calls 60000
+EVESLAGE: folds
+*** FLOP *** [9c 6d Td]
+RIORDAN: bets 175000
+WASSERSON: folds
+*** SUMMARY ***
+Board [9c 6d Td]
+Seat 1: WASSERSON showed [Kc 8c]
+Seat 2: EVESLAGE showed [Ac Qh]
+Seat 3: CHIDWICK showed [4d 2d]
+Seat 4: WANG showed [7c 2h]
+Seat 5: RIORDAN showed [Ad Js]
+Seat 6: NEGREANU showed [Qs 9s]
+
+PokerStars Hand #SAYmkTayYNc-0130: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 21902s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (1035000 in chips)
+Seat 2: CHIDWICK (810000 in chips)
+Seat 3: WANG (1595000 in chips)
+Seat 4: RIORDAN (870000 in chips)
+Seat 5: NEGREANU (1025000 in chips)
+Seat 6: WASSERSON (180000 in chips)
+WASSERSON: posts the ante 20000
+NEGREANU: posts small blind 10000
+WASSERSON: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Jc 9h]
+Dealt to CHIDWICK [Ad Td]
+Dealt to WANG [9s 6s]
+Dealt to RIORDAN [Qs 2c]
+Dealt to NEGREANU [Js 5h]
+Dealt to WASSERSON [8h 7c]
+EVESLAGE: folds
+CHIDWICK: raises 50000 to 50000
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+WASSERSON: calls 30000
+*** FLOP *** [3c Jh Qd]
+WASSERSON: checks
+CHIDWICK: bets 20000
+WASSERSON: folds
+*** SUMMARY ***
+Board [3c Jh Qd]
+Seat 1: EVESLAGE showed [Jc 9h]
+Seat 2: CHIDWICK showed [Ad Td]
+Seat 3: WANG showed [9s 6s]
+Seat 4: RIORDAN showed [Qs 2c]
+Seat 5: NEGREANU showed [Js 5h]
+Seat 6: WASSERSON showed [8h 7c]
+
+PokerStars Hand #SAYmkTayYNc-0131: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 22028s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: CHIDWICK (890000 in chips)
+Seat 2: WANG (1595000 in chips)
+Seat 3: RIORDAN (870000 in chips)
+Seat 4: NEGREANU (1015000 in chips)
+Seat 5: WASSERSON (110000 in chips)
+Seat 6: EVESLAGE (1035000 in chips)
+EVESLAGE: posts the ante 20000
+WASSERSON: posts small blind 10000
+EVESLAGE: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Ts 2h]
+Dealt to WANG [Th 8h]
+Dealt to RIORDAN [Kd 6d]
+Dealt to NEGREANU [9s 8s]
+Dealt to WASSERSON [7c 6s]
+Dealt to EVESLAGE [Qh 6h]
+CHIDWICK: folds
+WANG: raises 40000 to 40000
+RIORDAN: folds
+NEGREANU: calls 40000
+WASSERSON: folds
+EVESLAGE: calls 20000
+*** FLOP *** [5s Ah Ks]
+EVESLAGE: checks
+WANG: checks
+NEGREANU: checks
+*** TURN *** [5s Ah Ks] [4d]
+EVESLAGE: checks
+WANG: checks
+NEGREANU: checks
+*** RIVER *** [5s Ah Ks 4d] [9h]
+EVESLAGE: bets 90000
+WANG: folds
+NEGREANU: raises 290000 to 290000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [5s Ah Ks 4d 9h]
+Seat 1: CHIDWICK showed [Ts 2h]
+Seat 2: WANG showed [Th 8h]
+Seat 3: RIORDAN showed [Kd 6d]
+Seat 4: NEGREANU showed [9s 8s]
+Seat 5: WASSERSON showed [7c 6s]
+Seat 6: EVESLAGE showed [Qh 6h]
+
+PokerStars Hand #SAYmkTayYNc-0132: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 22429s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (870000 in chips)
+Seat 2: NEGREANU (1230000 in chips)
+Seat 3: WASSERSON (100000 in chips)
+Seat 4: EVESLAGE (875000 in chips)
+Seat 5: CHIDWICK (885000 in chips)
+Seat 6: WANG (1555000 in chips)
+WANG: posts the ante 20000
+CHIDWICK: posts small blind 10000
+WANG: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Js 5h]
+Dealt to NEGREANU [Jd 7h]
+Dealt to WASSERSON [7c 6s]
+Dealt to EVESLAGE [Qh 8s]
+Dealt to CHIDWICK [8d 3c]
+Dealt to WANG [6c 4d]
+RIORDAN: folds
+NEGREANU: folds
+WASSERSON: folds
+EVESLAGE: folds
+CHIDWICK: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [Js 5h]
+Seat 2: NEGREANU showed [Jd 7h]
+Seat 3: WASSERSON showed [7c 6s]
+Seat 4: EVESLAGE showed [Qh 8s]
+Seat 5: CHIDWICK showed [8d 3c]
+Seat 6: WANG showed [6c 4d]
+
+PokerStars Hand #SAYmkTayYNc-0133: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 22484s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (1230000 in chips)
+Seat 2: WASSERSON (100000 in chips)
+Seat 3: EVESLAGE (875000 in chips)
+Seat 4: CHIDWICK (875000 in chips)
+Seat 5: WANG (1565000 in chips)
+Seat 6: RIORDAN (870000 in chips)
+RIORDAN: posts the ante 20000
+WANG: posts small blind 10000
+RIORDAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to NEGREANU [9d 8h]
+Dealt to WASSERSON [7h 3h]
+Dealt to EVESLAGE [Jd 3c]
+Dealt to CHIDWICK [9h 5h]
+Dealt to WANG [5d 2s]
+Dealt to RIORDAN [Jc Ts]
+NEGREANU: folds
+WASSERSON: folds
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [9d 8h]
+Seat 2: WASSERSON showed [7h 3h]
+Seat 3: EVESLAGE showed [Jd 3c]
+Seat 4: CHIDWICK showed [9h 5h]
+Seat 5: WANG showed [5d 2s]
+Seat 6: RIORDAN showed [Jc Ts]
+
+PokerStars Hand #SAYmkTayYNc-0134: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 22600s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WASSERSON (100000 in chips)
+Seat 2: EVESLAGE (875000 in chips)
+Seat 3: CHIDWICK (875000 in chips)
+Seat 4: WANG (1555000 in chips)
+Seat 5: RIORDAN (880000 in chips)
+Seat 6: NEGREANU (1230000 in chips)
+NEGREANU: posts the ante 20000
+RIORDAN: posts small blind 10000
+NEGREANU: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WASSERSON [4d 4c]
+Dealt to RIORDAN [8h 8d]
+WASSERSON: raises 100000 to 100000 and is all-in
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: folds
+RIORDAN: calls 90000
+NEGREANU: folds
+*** FLOP *** [2h Ah 7h]
+RIORDAN: checks
+*** TURN *** [2h Ah 7h] [Qh]
+RIORDAN: checks
+*** SUMMARY ***
+Board [2h Ah 7h Qh]
+Seat 1: WASSERSON showed [4d 4c]
+Seat 2: EVESLAGE
+Seat 3: CHIDWICK
+Seat 4: WANG
+Seat 5: RIORDAN showed [8h 8d]
+Seat 6: NEGREANU
+
+PokerStars Hand #SAYmkTayYNc-0135: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 22691s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: CHIDWICK (875000 in chips)
+Seat 2: WANG (1555000 in chips)
+Seat 3: RIORDAN (1020000 in chips)
+Seat 4: NEGREANU (1190000 in chips)
+Seat 5: EVESLAGE (875000 in chips)
+EVESLAGE: posts the ante 20000
+NEGREANU: posts small blind 10000
+EVESLAGE: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [8s 4c]
+Dealt to WANG [Jc 5h]
+Dealt to RIORDAN [Ac 3s]
+Dealt to NEGREANU [9d 6h]
+Dealt to EVESLAGE [Ah Kd]
+CHIDWICK: folds
+WANG: folds
+RIORDAN: raises 45000 to 45000
+NEGREANU: folds
+EVESLAGE: raises 180000 to 180000
+RIORDAN: folds
+*** SUMMARY ***
+Seat 1: CHIDWICK showed [8s 4c]
+Seat 2: WANG showed [Jc 5h]
+Seat 3: RIORDAN showed [Ac 3s]
+Seat 4: NEGREANU showed [9d 6h]
+Seat 5: EVESLAGE showed [Ah Kd]
+
+PokerStars Hand #SAYmkTayYNc-0136: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 23273s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BLAIR (720000 in chips)
+Seat 2: HENDRIX (370000 in chips)
+Seat 3: KUPIN (1430000 in chips)
+Seat 4: YOCKEY (370000 in chips)
+Seat 5: LICHTENBERGER (2320000 in chips)
+LICHTENBERGER: posts the ante 20000
+YOCKEY: posts small blind 10000
+LICHTENBERGER: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BLAIR [Kd 6c]
+Dealt to HENDRIX [3s 2s]
+Dealt to KUPIN [As Td]
+Dealt to YOCKEY [Qd 7s]
+Dealt to LICHTENBERGER [9h 4d]
+BLAIR: folds
+HENDRIX: folds
+KUPIN: raises 40000 to 40000
+YOCKEY: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: BLAIR showed [Kd 6c]
+Seat 2: HENDRIX showed [3s 2s]
+Seat 3: KUPIN showed [As Td]
+Seat 4: YOCKEY showed [Qd 7s]
+Seat 5: LICHTENBERGER showed [9h 4d]
+
+PokerStars Hand #SAYmkTayYNc-0137: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 23320s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: HENDRIX (370000 in chips)
+Seat 2: KUPIN (1480000 in chips)
+Seat 3: YOCKEY (360000 in chips)
+Seat 4: LICHTENBERGER (2280000 in chips)
+Seat 5: BLAIR (720000 in chips)
+BLAIR: posts the ante 20000
+LICHTENBERGER: posts small blind 10000
+BLAIR: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to HENDRIX [5h 2h]
+Dealt to KUPIN [8s 6d]
+Dealt to YOCKEY [Kc Qc]
+Dealt to LICHTENBERGER [Jh 6h]
+Dealt to BLAIR [As 2s]
+HENDRIX: folds
+KUPIN: folds
+YOCKEY: raises 40000 to 40000
+LICHTENBERGER: folds
+BLAIR: calls 20000
+*** FLOP *** [Qh 9h 9d]
+BLAIR: checks
+YOCKEY: bets 20000
+BLAIR: folds
+*** SUMMARY ***
+Board [Qh 9h 9d]
+Seat 1: HENDRIX showed [5h 2h]
+Seat 2: KUPIN showed [8s 6d]
+Seat 3: YOCKEY showed [Kc Qc]
+Seat 4: LICHTENBERGER showed [Jh 6h]
+Seat 5: BLAIR showed [As 2s]
+
+PokerStars Hand #SAYmkTayYNc-0138: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 23531s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: CHIDWICK (715000 in chips)
+Seat 2: WANG (1605000 in chips)
+Seat 3: RIORDAN (960000 in chips)
+Seat 4: NEGREANU (1315000 in chips)
+Seat 5: EVESLAGE (920000 in chips)
+EVESLAGE: posts the ante 20000
+NEGREANU: posts small blind 10000
+EVESLAGE: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Ks 6d]
+Dealt to WANG [Tc 2d]
+Dealt to RIORDAN [3s 2s]
+Dealt to NEGREANU [7h 4c]
+Dealt to EVESLAGE [5d 4h]
+CHIDWICK: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: calls 10000
+EVESLAGE: checks
+*** FLOP *** [6s 6h 4d]
+NEGREANU: checks
+EVESLAGE: bets 20000
+NEGREANU: calls 20000
+*** TURN *** [6s 6h 4d] [9s]
+NEGREANU: checks
+EVESLAGE: checks
+*** RIVER *** [6s 6h 4d 9s] [9c]
+NEGREANU: bets 20000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [6s 6h 4d 9s 9c]
+Seat 1: CHIDWICK showed [Ks 6d]
+Seat 2: WANG showed [Tc 2d]
+Seat 3: RIORDAN showed [3s 2s]
+Seat 4: NEGREANU showed [7h 4c]
+Seat 5: EVESLAGE showed [5d 4h]
+
+PokerStars Hand #SAYmkTayYNc-0139: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 23732s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANG (1605000 in chips)
+Seat 2: RIORDAN (960000 in chips)
+Seat 3: NEGREANU (1375000 in chips)
+Seat 4: EVESLAGE (860000 in chips)
+Seat 5: CHIDWICK (715000 in chips)
+CHIDWICK: posts the ante 20000
+EVESLAGE: posts small blind 10000
+CHIDWICK: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WANG [Qh 7h]
+Dealt to RIORDAN [3d 2s]
+Dealt to NEGREANU [Qc 5s]
+Dealt to EVESLAGE [Qs 2c]
+Dealt to CHIDWICK [Js 2h]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+EVESLAGE: calls 10000
+CHIDWICK: checks
+*** FLOP *** [Ac Ts Ad]
+EVESLAGE: bets 20000
+CHIDWICK: folds
+*** SUMMARY ***
+Board [Ac Ts Ad]
+Seat 1: WANG showed [Qh 7h]
+Seat 2: RIORDAN showed [3d 2s]
+Seat 3: NEGREANU showed [Qc 5s]
+Seat 4: EVESLAGE showed [Qs 2c]
+Seat 5: CHIDWICK showed [Js 2h]
+
+PokerStars Hand #SAYmkTayYNc-0140: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 23842s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: RIORDAN (960000 in chips)
+Seat 2: NEGREANU (1375000 in chips)
+Seat 3: EVESLAGE (900000 in chips)
+Seat 4: CHIDWICK (675000 in chips)
+Seat 5: WANG (1605000 in chips)
+WANG: posts the ante 20000
+CHIDWICK: posts small blind 10000
+WANG: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Qs 7c]
+Dealt to NEGREANU [Tc 3h]
+Dealt to EVESLAGE [Jc 5h]
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [Qs 7c]
+Seat 2: NEGREANU showed [Tc 3h]
+Seat 3: EVESLAGE showed [Jc 5h]
+Seat 4: CHIDWICK
+Seat 5: WANG
+
+PokerStars Hand #SAYmkTayYNc-0141: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 23977s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1375000 in chips)
+Seat 2: EVESLAGE (900000 in chips)
+Seat 3: CHIDWICK (595000 in chips)
+Seat 4: WANG (1685000 in chips)
+Seat 5: RIORDAN (960000 in chips)
+RIORDAN: posts the ante 20000
+WANG: posts small blind 10000
+RIORDAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to NEGREANU [3h 2c]
+Dealt to EVESLAGE [6s 2s]
+Dealt to CHIDWICK [Jd 7h]
+Dealt to WANG [Qc Th]
+Dealt to RIORDAN [As 9s]
+NEGREANU: folds
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: raises 80000 to 80000
+RIORDAN: calls 60000
+*** FLOP *** [3d Qh Kd]
+WANG: bets 50000
+RIORDAN: calls 50000
+*** TURN *** [3d Qh Kd] [8d]
+WANG: checks
+RIORDAN: checks
+*** RIVER *** [3d Qh Kd 8d] [Kh]
+WANG: checks
+RIORDAN: checks
+*** SUMMARY ***
+Board [3d Qh Kd 8d Kh]
+Seat 1: NEGREANU showed [3h 2c]
+Seat 2: EVESLAGE showed [6s 2s]
+Seat 3: CHIDWICK showed [Jd 7h]
+Seat 4: WANG showed [Qc Th]
+Seat 5: RIORDAN showed [As 9s]
+
+PokerStars Hand #SAYmkTayYNc-0142: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (10000/20000) - video 24164s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (2005000 in chips)
+Seat 2: BLAIR (1190000 in chips)
+Seat 3: HENDRIX (280000 in chips)
+Seat 4: KUPIN (1735000 in chips)
+KUPIN: posts the ante 20000
+HENDRIX: posts small blind 10000
+KUPIN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qd 9h]
+Dealt to BLAIR [Ah Td]
+Dealt to HENDRIX [Ac 6h]
+Dealt to KUPIN [Kh 5c]
+LICHTENBERGER: raises 40000 to 40000
+BLAIR: raises 135000 to 135000
+HENDRIX: folds
+KUPIN: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Qd 9h]
+Seat 2: BLAIR showed [Ah Td]
+Seat 3: HENDRIX showed [Ac 6h]
+Seat 4: KUPIN showed [Kh 5c]
+
+PokerStars Hand #SAYmkTayYNc-0143: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 24293s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: EVESLAGE (900000 in chips)
+Seat 2: CHIDWICK (595000 in chips)
+Seat 3: WANG (1835000 in chips)
+Seat 4: RIORDAN (810000 in chips)
+Seat 5: NEGREANU (1375000 in chips)
+NEGREANU: posts the ante 25000
+RIORDAN: posts small blind 15000
+NEGREANU: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Qd 2h]
+Dealt to CHIDWICK [Th 5s]
+Dealt to WANG [Jd 9s]
+Dealt to RIORDAN [Ts 9d]
+Dealt to NEGREANU [7s 3c]
+EVESLAGE: folds
+CHIDWICK: folds
+WANG: raises 50000 to 50000
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Qd 2h]
+Seat 2: CHIDWICK showed [Th 5s]
+Seat 3: WANG showed [Jd 9s]
+Seat 4: RIORDAN showed [Ts 9d]
+Seat 5: NEGREANU showed [7s 3c]
+
+PokerStars Hand #SAYmkTayYNc-0144: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 24374s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: CHIDWICK (595000 in chips)
+Seat 2: WANG (1900000 in chips)
+Seat 3: RIORDAN (795000 in chips)
+Seat 4: NEGREANU (1325000 in chips)
+Seat 5: EVESLAGE (900000 in chips)
+EVESLAGE: posts the ante 25000
+NEGREANU: posts small blind 15000
+EVESLAGE: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [8d 8c]
+Dealt to WANG [7h 3h]
+Dealt to RIORDAN [Kh 8h]
+Dealt to NEGREANU [3s 2s]
+Dealt to EVESLAGE [Ts 7c]
+CHIDWICK: raises 50000 to 50000
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: CHIDWICK showed [8d 8c]
+Seat 2: WANG showed [7h 3h]
+Seat 3: RIORDAN showed [Kh 8h]
+Seat 4: NEGREANU showed [3s 2s]
+Seat 5: EVESLAGE showed [Ts 7c]
+
+PokerStars Hand #SAYmkTayYNc-0145: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 24465s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANG (1900000 in chips)
+Seat 2: RIORDAN (795000 in chips)
+Seat 3: NEGREANU (1310000 in chips)
+Seat 4: EVESLAGE (850000 in chips)
+Seat 5: CHIDWICK (660000 in chips)
+CHIDWICK: posts the ante 25000
+EVESLAGE: posts small blind 15000
+CHIDWICK: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WANG [Qc 2s]
+Dealt to RIORDAN [8s 5h]
+Dealt to NEGREANU [Ad 8c]
+Dealt to EVESLAGE [As Ac]
+Dealt to CHIDWICK [Ks 6d]
+WANG: folds
+RIORDAN: folds
+NEGREANU: raises 50000 to 50000
+EVESLAGE: raises 175000 to 175000
+CHIDWICK: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Qc 2s]
+Seat 2: RIORDAN showed [8s 5h]
+Seat 3: NEGREANU showed [Ad 8c]
+Seat 4: EVESLAGE showed [As Ac]
+Seat 5: CHIDWICK showed [Ks 6d]
+
+PokerStars Hand #SAYmkTayYNc-0146: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 24674s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BLAIR (1205000 in chips)
+Seat 2: HENDRIX (280000 in chips)
+Seat 3: KUPIN (1870000 in chips)
+Seat 4: LICHTENBERGER (1855000 in chips)
+LICHTENBERGER: posts the ante 25000
+KUPIN: posts small blind 15000
+LICHTENBERGER: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to KUPIN [6h 3d]
+Dealt to LICHTENBERGER [Qc Jh]
+BLAIR: folds
+HENDRIX: folds
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: BLAIR
+Seat 2: HENDRIX
+Seat 3: KUPIN showed [6h 3d]
+Seat 4: LICHTENBERGER showed [Qc Jh]
+
+PokerStars Hand #SAYmkTayYNc-0147: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 24716s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: HENDRIX (280000 in chips)
+Seat 2: KUPIN (1855000 in chips)
+Seat 3: LICHTENBERGER (1870000 in chips)
+Seat 4: BLAIR (1205000 in chips)
+BLAIR: posts the ante 25000
+LICHTENBERGER: posts small blind 15000
+BLAIR: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to HENDRIX [7d 5s]
+Dealt to KUPIN [Kh 3s]
+Dealt to LICHTENBERGER [5c 3c]
+Dealt to BLAIR [As 9c]
+HENDRIX: folds
+KUPIN: folds
+LICHTENBERGER: raises 90000 to 90000
+BLAIR: calls 65000
+*** FLOP *** [9s 4d 5h]
+LICHTENBERGER: checks
+BLAIR: bets 110000
+LICHTENBERGER: calls 110000
+*** TURN *** [9s 4d 5h] [6d]
+LICHTENBERGER: checks
+BLAIR: checks
+*** RIVER *** [9s 4d 5h 6d] [Qh]
+LICHTENBERGER: checks
+BLAIR: bets 250000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [9s 4d 5h 6d Qh]
+Seat 1: HENDRIX showed [7d 5s]
+Seat 2: KUPIN showed [Kh 3s]
+Seat 3: LICHTENBERGER showed [5c 3c]
+Seat 4: BLAIR showed [As 9c]
+
+PokerStars Hand #SAYmkTayYNc-0148: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 24956s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: CHIDWICK (595000 in chips)
+Seat 2: WANG (2075000 in chips)
+Seat 3: RIORDAN (660000 in chips)
+Seat 4: NEGREANU (1285000 in chips)
+Seat 5: EVESLAGE (900000 in chips)
+EVESLAGE: posts the ante 25000
+NEGREANU: posts small blind 15000
+EVESLAGE: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WANG [Jh Td]
+Dealt to RIORDAN [3d 3c]
+Dealt to NEGREANU [Ts 6s]
+Dealt to EVESLAGE [Ad Qh]
+CHIDWICK: folds
+WANG: raises 50000 to 50000
+RIORDAN: calls 50000
+NEGREANU: raises 225000 to 225000
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+*** SUMMARY ***
+Seat 1: CHIDWICK
+Seat 2: WANG showed [Jh Td]
+Seat 3: RIORDAN showed [3d 3c]
+Seat 4: NEGREANU showed [Ts 6s]
+Seat 5: EVESLAGE showed [Ad Qh]
+
+PokerStars Hand #SAYmkTayYNc-0149: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25077s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANG (2025000 in chips)
+Seat 2: RIORDAN (610000 in chips)
+Seat 3: NEGREANU (1435000 in chips)
+Seat 4: EVESLAGE (850000 in chips)
+Seat 5: CHIDWICK (595000 in chips)
+CHIDWICK: posts the ante 25000
+EVESLAGE: posts small blind 15000
+CHIDWICK: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WANG [Ts 6d]
+Dealt to RIORDAN [Kd 5c]
+Dealt to NEGREANU [8s 3c]
+Dealt to EVESLAGE [9c 6s]
+Dealt to CHIDWICK [4d 3h]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+EVESLAGE: calls 10000
+CHIDWICK: checks
+*** FLOP *** [Th 6c Qh]
+EVESLAGE: bets 25000
+CHIDWICK: folds
+*** SUMMARY ***
+Board [Th 6c Qh]
+Seat 1: WANG showed [Ts 6d]
+Seat 2: RIORDAN showed [Kd 5c]
+Seat 3: NEGREANU showed [8s 3c]
+Seat 4: EVESLAGE showed [9c 6s]
+Seat 5: CHIDWICK showed [4d 3h]
+
+PokerStars Hand #SAYmkTayYNc-0150: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25175s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: RIORDAN (610000 in chips)
+Seat 2: NEGREANU (1435000 in chips)
+Seat 3: EVESLAGE (900000 in chips)
+Seat 4: CHIDWICK (545000 in chips)
+Seat 5: WANG (2025000 in chips)
+WANG: posts the ante 25000
+CHIDWICK: posts small blind 15000
+WANG: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to RIORDAN [5d 4d]
+Dealt to NEGREANU [6d 2d]
+Dealt to EVESLAGE [Ac 9d]
+Dealt to CHIDWICK [Td 2h]
+Dealt to WANG [Jc 5h]
+RIORDAN: folds
+NEGREANU: folds
+EVESLAGE: raises 50000 to 50000
+CHIDWICK: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [5d 4d]
+Seat 2: NEGREANU showed [6d 2d]
+Seat 3: EVESLAGE showed [Ac 9d]
+Seat 4: CHIDWICK showed [Td 2h]
+Seat 5: WANG showed [Jc 5h]
+
+PokerStars Hand #SAYmkTayYNc-0151: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25244s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1435000 in chips)
+Seat 2: EVESLAGE (965000 in chips)
+Seat 3: CHIDWICK (530000 in chips)
+Seat 4: WANG (1975000 in chips)
+Seat 5: RIORDAN (610000 in chips)
+RIORDAN: posts the ante 25000
+WANG: posts small blind 15000
+RIORDAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to NEGREANU [7d 5c]
+Dealt to EVESLAGE [Ah 4c]
+Dealt to CHIDWICK [9d 2s]
+Dealt to WANG [Js Jd]
+Dealt to RIORDAN [8d 6h]
+NEGREANU: folds
+EVESLAGE: raises 50000 to 50000
+CHIDWICK: folds
+WANG: raises 180000 to 180000
+RIORDAN: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [7d 5c]
+Seat 2: EVESLAGE showed [Ah 4c]
+Seat 3: CHIDWICK showed [9d 2s]
+Seat 4: WANG showed [Js Jd]
+Seat 5: RIORDAN showed [8d 6h]
+
+PokerStars Hand #SAYmkTayYNc-0152: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25335s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: KUPIN (1790000 in chips)
+Seat 2: LICHTENBERGER (1800000 in chips)
+Seat 3: BLAIR (1405000 in chips)
+Seat 4: HENDRIX (215000 in chips)
+HENDRIX: posts the ante 25000
+BLAIR: posts small blind 15000
+HENDRIX: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to KUPIN [Ac 8h]
+Dealt to HENDRIX [Qh Th]
+KUPIN: calls 125000
+LICHTENBERGER: folds
+BLAIR: folds
+HENDRIX: raises 190000 to 190000 and is all-in
+KUPIN: calls 65000
+*** FLOP *** [Qd 4c 5s]
+KUPIN: checks
+*** TURN *** [Qd 4c 5s] [Qs]
+KUPIN: checks
+*** SUMMARY ***
+Board [Qd 4c 5s Qs]
+Seat 1: KUPIN showed [Ac 8h]
+Seat 2: LICHTENBERGER
+Seat 3: BLAIR
+Seat 4: HENDRIX showed [Qh Th]
+
+PokerStars Hand #SAYmkTayYNc-0153: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25442s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (1800000 in chips)
+Seat 2: BLAIR (1390000 in chips)
+Seat 3: HENDRIX (420000 in chips)
+Seat 4: KUPIN (1600000 in chips)
+KUPIN: posts the ante 25000
+HENDRIX: posts small blind 15000
+KUPIN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ts 9s]
+Dealt to BLAIR [Ac Jd]
+Dealt to HENDRIX [Ah 3d]
+Dealt to KUPIN [As Js]
+LICHTENBERGER: raises 50000 to 50000
+BLAIR: raises 150000 to 150000
+HENDRIX: folds
+KUPIN: raises 325000 to 325000
+LICHTENBERGER: folds
+BLAIR: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Ts 9s]
+Seat 2: BLAIR showed [Ac Jd]
+Seat 3: HENDRIX showed [Ah 3d]
+Seat 4: KUPIN showed [As Js]
+
+PokerStars Hand #SAYmkTayYNc-0154: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25571s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BLAIR (1240000 in chips)
+Seat 2: HENDRIX (405000 in chips)
+Seat 3: KUPIN (1815000 in chips)
+Seat 4: LICHTENBERGER (1750000 in chips)
+LICHTENBERGER: posts the ante 25000
+KUPIN: posts small blind 15000
+LICHTENBERGER: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to BLAIR [8d 7h]
+Dealt to HENDRIX [Qh 9h]
+Dealt to KUPIN [Qs 6c]
+Dealt to LICHTENBERGER [Ad Ks]
+BLAIR: folds
+HENDRIX: raises 405000 to 405000 and is all-in
+KUPIN: folds
+LICHTENBERGER: calls 380000
+*** FLOP *** [Kc Ah Jc]
+LICHTENBERGER: checks
+*** TURN *** [Kc Ah Jc] [5s]
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [Kc Ah Jc 5s]
+Seat 1: BLAIR showed [8d 7h]
+Seat 2: HENDRIX showed [Qh 9h]
+Seat 3: KUPIN showed [Qs 6c]
+Seat 4: LICHTENBERGER showed [Ad Ks]
+
+PokerStars Hand #SAYmkTayYNc-0155: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25847s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: CHIDWICK (480000 in chips)
+Seat 2: KUPIN (1800000 in chips)
+Seat 3: LICHTENBERGER (2170000 in chips)
+Seat 4: BLAIR (1240000 in chips)
+BLAIR: posts the ante 25000
+LICHTENBERGER: posts small blind 15000
+BLAIR: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Kc Qc]
+Dealt to KUPIN [8h 6s]
+Dealt to LICHTENBERGER [6c 2h]
+Dealt to BLAIR [Ks Tc]
+CHIDWICK: calls 25000
+KUPIN: folds
+LICHTENBERGER: folds
+BLAIR: calls 5000
+CHIDWICK: raises 55000 to 55000
+BLAIR: calls 25000
+*** FLOP *** [8s 6h 5s]
+BLAIR: checks
+CHIDWICK: checks
+*** TURN *** [8s 6h 5s] [Qd]
+BLAIR: checks
+CHIDWICK: bets 110000
+BLAIR: folds
+*** SUMMARY ***
+Board [8s 6h 5s Qd]
+Seat 1: CHIDWICK showed [Kc Qc]
+Seat 2: KUPIN showed [8h 6s]
+Seat 3: LICHTENBERGER showed [6c 2h]
+Seat 4: BLAIR showed [Ks Tc]
+
+PokerStars Hand #SAYmkTayYNc-0156: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 25987s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: KUPIN (1800000 in chips)
+Seat 2: LICHTENBERGER (2155000 in chips)
+Seat 3: BLAIR (1160000 in chips)
+Seat 4: CHIDWICK (575000 in chips)
+CHIDWICK: posts the ante 25000
+BLAIR: posts small blind 15000
+CHIDWICK: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to KUPIN [Td 9c]
+Dealt to LICHTENBERGER [As 8s]
+Dealt to BLAIR [3h 2s]
+Dealt to CHIDWICK [6s 3d]
+KUPIN: raises 50000 to 50000
+LICHTENBERGER: calls 50000
+BLAIR: folds
+CHIDWICK: folds
+*** FLOP *** [Ad 4h Ks]
+KUPIN: checks
+LICHTENBERGER: checks
+*** TURN *** [Ad 4h Ks] [Kd]
+KUPIN: checks
+LICHTENBERGER: checks
+*** RIVER *** [Ad 4h Ks Kd] [4s]
+KUPIN: checks
+LICHTENBERGER: bets 105000
+KUPIN: folds
+*** SUMMARY ***
+Board [Ad 4h Ks Kd 4s]
+Seat 1: KUPIN showed [Td 9c]
+Seat 2: LICHTENBERGER showed [As 8s]
+Seat 3: BLAIR showed [3h 2s]
+Seat 4: CHIDWICK showed [6s 3d]
+
+PokerStars Hand #SAYmkTayYNc-0157: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 26172s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (2270000 in chips)
+Seat 2: BLAIR (1145000 in chips)
+Seat 3: CHIDWICK (525000 in chips)
+Seat 4: KUPIN (1750000 in chips)
+KUPIN: posts the ante 25000
+CHIDWICK: posts small blind 15000
+KUPIN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ts 5d]
+Dealt to BLAIR [9s 3h]
+Dealt to CHIDWICK [8c 7h]
+Dealt to KUPIN [8h 6c]
+LICHTENBERGER: folds
+BLAIR: folds
+CHIDWICK: calls 10000
+KUPIN: checks
+*** FLOP *** [Qc 4d Js]
+CHIDWICK: checks
+KUPIN: checks
+*** TURN *** [Qc 4d Js] [8s]
+CHIDWICK: checks
+KUPIN: checks
+*** RIVER *** [Qc 4d Js 8s] [7c]
+CHIDWICK: bets 60000
+KUPIN: calls 60000
+*** SUMMARY ***
+Board [Qc 4d Js 8s 7c]
+Seat 1: LICHTENBERGER showed [Ts 5d]
+Seat 2: BLAIR showed [9s 3h]
+Seat 3: CHIDWICK showed [8c 7h]
+Seat 4: KUPIN showed [8h 6c]
+
+PokerStars Hand #SAYmkTayYNc-0158: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 26361s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BLAIR (1145000 in chips)
+Seat 2: CHIDWICK (635000 in chips)
+Seat 3: KUPIN (1640000 in chips)
+Seat 4: LICHTENBERGER (2270000 in chips)
+LICHTENBERGER: posts the ante 25000
+KUPIN: posts small blind 15000
+LICHTENBERGER: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to BLAIR [Qs Th]
+Dealt to CHIDWICK [9s 9d]
+Dealt to KUPIN [Jd 9h]
+Dealt to LICHTENBERGER [Kc 8c]
+BLAIR: raises 50000 to 50000
+CHIDWICK: raises 635000 to 635000 and is all-in
+KUPIN: folds
+LICHTENBERGER: folds
+BLAIR: folds
+*** SUMMARY ***
+Seat 1: BLAIR showed [Qs Th]
+Seat 2: CHIDWICK showed [9s 9d]
+Seat 3: KUPIN showed [Jd 9h]
+Seat 4: LICHTENBERGER showed [Kc 8c]
+
+PokerStars Hand #SAYmkTayYNc-0159: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 26427s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: CHIDWICK (750000 in chips)
+Seat 2: KUPIN (1625000 in chips)
+Seat 3: LICHTENBERGER (2220000 in chips)
+Seat 4: BLAIR (1095000 in chips)
+BLAIR: posts the ante 25000
+LICHTENBERGER: posts small blind 15000
+BLAIR: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [Td 8d]
+Dealt to KUPIN [Ad 2c]
+Dealt to LICHTENBERGER [Kc Tc]
+Dealt to BLAIR [7h 7d]
+CHIDWICK: raises 60000 to 60000
+KUPIN: folds
+LICHTENBERGER: calls 45000
+BLAIR: calls 35000
+*** FLOP *** [9h Qh Ac]
+LICHTENBERGER: checks
+BLAIR: checks
+CHIDWICK: bets 40000
+LICHTENBERGER: calls 40000
+BLAIR: folds
+*** TURN *** [9h Qh Ac] [9c]
+LICHTENBERGER: checks
+CHIDWICK: checks
+*** RIVER *** [9h Qh Ac 9c] [5c]
+LICHTENBERGER: checks
+CHIDWICK: bets 140000
+LICHTENBERGER: raises 650000 to 650000
+CHIDWICK: folds
+*** SUMMARY ***
+Board [9h Qh Ac 9c 5c]
+Seat 1: CHIDWICK showed [Td 8d]
+Seat 2: KUPIN showed [Ad 2c]
+Seat 3: LICHTENBERGER showed [Kc Tc]
+Seat 4: BLAIR showed [7h 7d]
+
+PokerStars Hand #SAYmkTayYNc-0160: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 26683s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: NEGREANU (1190000 in chips)
+Seat 2: EVESLAGE (1040000 in chips)
+Seat 3: WANG (2335000 in chips)
+Seat 4: RIORDAN (470000 in chips)
+RIORDAN: posts the ante 25000
+WANG: posts small blind 15000
+RIORDAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to NEGREANU [6d 3d]
+Dealt to EVESLAGE [Td 8d]
+Dealt to WANG [9s 2d]
+Dealt to RIORDAN [9h 7c]
+NEGREANU: folds
+EVESLAGE: raises 50000 to 50000
+WANG: folds
+RIORDAN: calls 25000
+*** FLOP *** [Ts Th Jd]
+RIORDAN: checks
+EVESLAGE: bets 35000
+RIORDAN: calls 35000
+*** TURN *** [Ts Th Jd] [Tc]
+RIORDAN: checks
+EVESLAGE: bets 150000
+RIORDAN: folds
+*** SUMMARY ***
+Board [Ts Th Jd Tc]
+Seat 1: NEGREANU showed [6d 3d]
+Seat 2: EVESLAGE showed [Td 8d]
+Seat 3: WANG showed [9s 2d]
+Seat 4: RIORDAN showed [9h 7c]
+
+PokerStars Hand #SAYmkTayYNc-0161: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 26854s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: EVESLAGE (1165000 in chips)
+Seat 2: WANG (2320000 in chips)
+Seat 3: RIORDAN (360000 in chips)
+Seat 4: NEGREANU (1190000 in chips)
+NEGREANU: posts the ante 25000
+RIORDAN: posts small blind 15000
+NEGREANU: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [9d 7d]
+Dealt to WANG [Td 9c]
+Dealt to RIORDAN [Jd 3c]
+Dealt to NEGREANU [Qc 3s]
+EVESLAGE: folds
+WANG: raises 50000 to 50000
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [9d 7d]
+Seat 2: WANG showed [Td 9c]
+Seat 3: RIORDAN showed [Jd 3c]
+Seat 4: NEGREANU showed [Qc 3s]
+
+PokerStars Hand #SAYmkTayYNc-0162: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 27159s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BLAIR (1060000 in chips)
+Seat 2: CHIDWICK (335000 in chips)
+Seat 3: KUPIN (1750000 in chips)
+Seat 4: LICHTENBERGER (2545000 in chips)
+LICHTENBERGER: posts the ante 25000
+KUPIN: posts small blind 15000
+LICHTENBERGER: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to BLAIR [Jd 6c]
+Dealt to CHIDWICK [Kc 4h]
+Dealt to KUPIN [Td 3d]
+Dealt to LICHTENBERGER [Jc 3c]
+BLAIR: folds
+CHIDWICK: folds
+KUPIN: calls 10000
+LICHTENBERGER: checks
+*** FLOP *** [Ad 7h 5c]
+KUPIN: checks
+LICHTENBERGER: checks
+*** TURN *** [Ad 7h 5c] [Tc]
+KUPIN: checks
+LICHTENBERGER: checks
+*** RIVER *** [Ad 7h 5c Tc] [Th]
+KUPIN: bets 75000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [Ad 7h 5c Tc Th]
+Seat 1: BLAIR showed [Jd 6c]
+Seat 2: CHIDWICK showed [Kc 4h]
+Seat 3: KUPIN showed [Td 3d]
+Seat 4: LICHTENBERGER showed [Jc 3c]
+
+PokerStars Hand #SAYmkTayYNc-0163: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 27471s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: RIORDAN (345000 in chips)
+Seat 2: NEGREANU (1035000 in chips)
+Seat 3: EVESLAGE (1035000 in chips)
+Seat 4: WANG (2620000 in chips)
+WANG: posts the ante 25000
+EVESLAGE: posts small blind 15000
+WANG: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to RIORDAN [8h 3s]
+Dealt to NEGREANU [9d 3c]
+Dealt to EVESLAGE [Kc 4s]
+Dealt to WANG [Ad 2d]
+RIORDAN: folds
+NEGREANU: folds
+EVESLAGE: calls 10000
+WANG: raises 100000 to 100000
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [8h 3s]
+Seat 2: NEGREANU showed [9d 3c]
+Seat 3: EVESLAGE showed [Kc 4s]
+Seat 4: WANG showed [Ad 2d]
+
+PokerStars Hand #SAYmkTayYNc-0164: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/25000) - video 27525s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: CHIDWICK (335000 in chips)
+Seat 2: KUPIN (1800000 in chips)
+Seat 3: LICHTENBERGER (2495000 in chips)
+Seat 4: BLAIR (1060000 in chips)
+BLAIR: posts the ante 25000
+LICHTENBERGER: posts small blind 15000
+BLAIR: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to CHIDWICK [2s 2d]
+Dealt to BLAIR [Qs Qc]
+CHIDWICK: raises 335000 to 335000 and is all-in
+KUPIN: folds
+LICHTENBERGER: folds
+BLAIR: calls 310000
+*** FLOP *** [3d Th Td]
+BLAIR: checks
+*** TURN *** [3d Th Td] [Ts]
+BLAIR: checks
+*** SUMMARY ***
+Board [3d Th Td Ts]
+Seat 1: CHIDWICK showed [2s 2d]
+Seat 2: KUPIN
+Seat 3: LICHTENBERGER
+Seat 4: BLAIR showed [Qs Qc]
+
+PokerStars Hand #SAYmkTayYNc-0165: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 28081s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: EVESLAGE (1010000 in chips)
+Seat 2: WANG (2645000 in chips)
+Seat 3: RIORDAN (345000 in chips)
+Seat 4: NEGREANU (1035000 in chips)
+Seat 5: LICHTENBERGER (2480000 in chips)
+Seat 6: BLAIR (1410000 in chips)
+Seat 7: KUPIN (1800000 in chips)
+KUPIN: posts the ante 30000
+BLAIR: posts small blind 15000
+KUPIN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ac 4c]
+Dealt to WANG [7d 5h]
+Dealt to RIORDAN [8s 5c]
+Dealt to NEGREANU [Qh 3d]
+Dealt to LICHTENBERGER [3s 2s]
+Dealt to BLAIR [Kh Kc]
+Dealt to KUPIN [Qd Jc]
+EVESLAGE: raises 60000 to 60000
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: raises 230000 to 230000
+KUPIN: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Ac 4c]
+Seat 2: WANG showed [7d 5h]
+Seat 3: RIORDAN showed [8s 5c]
+Seat 4: NEGREANU showed [Qh 3d]
+Seat 5: LICHTENBERGER showed [3s 2s]
+Seat 6: BLAIR showed [Kh Kc]
+Seat 7: KUPIN showed [Qd Jc]
+
+PokerStars Hand #SAYmkTayYNc-0166: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 28165s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANG (2645000 in chips)
+Seat 2: RIORDAN (345000 in chips)
+Seat 3: NEGREANU (1035000 in chips)
+Seat 4: LICHTENBERGER (2480000 in chips)
+Seat 5: BLAIR (1530000 in chips)
+Seat 6: KUPIN (1740000 in chips)
+Seat 7: EVESLAGE (950000 in chips)
+EVESLAGE: posts the ante 30000
+KUPIN: posts small blind 15000
+EVESLAGE: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to WANG [Qs Jd]
+Dealt to RIORDAN [Qd 5s]
+Dealt to NEGREANU [Ts 4d]
+Dealt to LICHTENBERGER [Td 9c]
+Dealt to BLAIR [9h 5h]
+Dealt to KUPIN [6c 2c]
+Dealt to EVESLAGE [6d 5c]
+WANG: raises 60000 to 60000
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Qs Jd]
+Seat 2: RIORDAN showed [Qd 5s]
+Seat 3: NEGREANU showed [Ts 4d]
+Seat 4: LICHTENBERGER showed [Td 9c]
+Seat 5: BLAIR showed [9h 5h]
+Seat 6: KUPIN showed [6c 2c]
+Seat 7: EVESLAGE showed [6d 5c]
+
+PokerStars Hand #SAYmkTayYNc-0167: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 28233s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (345000 in chips)
+Seat 2: NEGREANU (1035000 in chips)
+Seat 3: LICHTENBERGER (2480000 in chips)
+Seat 4: BLAIR (1530000 in chips)
+Seat 5: KUPIN (1725000 in chips)
+Seat 6: EVESLAGE (890000 in chips)
+Seat 7: WANG (2720000 in chips)
+WANG: posts the ante 30000
+EVESLAGE: posts small blind 15000
+WANG: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Qh 9c]
+Dealt to NEGREANU [9h 7h]
+Dealt to LICHTENBERGER [7s 2c]
+Dealt to BLAIR [5c 2d]
+Dealt to KUPIN [Ah 8s]
+Dealt to EVESLAGE [Jc 9d]
+Dealt to WANG [Kc 7c]
+RIORDAN: folds
+NEGREANU: raises 60000 to 60000
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: calls 30000
+*** FLOP *** [2h Kd Jd]
+WANG: checks
+NEGREANU: bets 60000
+WANG: calls 60000
+*** TURN *** [2h Kd Jd] [Ad]
+WANG: checks
+NEGREANU: bets 125000
+WANG: folds
+*** SUMMARY ***
+Board [2h Kd Jd Ad]
+Seat 1: RIORDAN showed [Qh 9c]
+Seat 2: NEGREANU showed [9h 7h]
+Seat 3: LICHTENBERGER showed [7s 2c]
+Seat 4: BLAIR showed [5c 2d]
+Seat 5: KUPIN showed [Ah 8s]
+Seat 6: EVESLAGE showed [Jc 9d]
+Seat 7: WANG showed [Kc 7c]
+
+PokerStars Hand #SAYmkTayYNc-0168: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 28418s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (1200000 in chips)
+Seat 2: LICHTENBERGER (2480000 in chips)
+Seat 3: BLAIR (1530000 in chips)
+Seat 4: KUPIN (1725000 in chips)
+Seat 5: EVESLAGE (875000 in chips)
+Seat 6: WANG (2570000 in chips)
+Seat 7: RIORDAN (345000 in chips)
+RIORDAN: posts the ante 30000
+WANG: posts small blind 15000
+RIORDAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ah 9d]
+Dealt to WANG [Ks 9s]
+Dealt to RIORDAN [Ac Kc]
+NEGREANU: folds
+LICHTENBERGER: raises 60000 to 60000
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 250000 to 250000
+RIORDAN: raises 315000 to 315000 and is all-in
+LICHTENBERGER: folds
+WANG: calls 65000
+*** FLOP *** [5c Qh 8d]
+WANG: checks
+*** TURN *** [5c Qh 8d] [Ts]
+WANG: checks
+*** SUMMARY ***
+Board [5c Qh 8d Ts]
+Seat 1: NEGREANU
+Seat 2: LICHTENBERGER showed [Ah 9d]
+Seat 3: BLAIR
+Seat 4: KUPIN
+Seat 5: EVESLAGE
+Seat 6: WANG showed [Ks 9s]
+Seat 7: RIORDAN showed [Ac Kc]
+
+PokerStars Hand #SAYmkTayYNc-0169: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 28643s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LICHTENBERGER (2420000 in chips)
+Seat 2: BLAIR (1530000 in chips)
+Seat 3: KUPIN (1725000 in chips)
+Seat 4: EVESLAGE (875000 in chips)
+Seat 5: WANG (2255000 in chips)
+Seat 6: RIORDAN (720000 in chips)
+Seat 7: NEGREANU (1200000 in chips)
+NEGREANU: posts the ante 30000
+RIORDAN: posts small blind 15000
+NEGREANU: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9h 8c]
+Dealt to BLAIR [6h 2d]
+Dealt to KUPIN [4s 3c]
+Dealt to EVESLAGE [Qs 4h]
+Dealt to WANG [Kc 7c]
+Dealt to RIORDAN [Qh Jh]
+Dealt to NEGREANU [6s 5c]
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 60000 to 60000
+RIORDAN: calls 45000
+NEGREANU: calls 30000
+*** FLOP *** [Jc 8h 7s]
+RIORDAN: checks
+NEGREANU: checks
+WANG: checks
+*** TURN *** [Jc 8h 7s] [Ts]
+RIORDAN: checks
+NEGREANU: checks
+WANG: checks
+*** RIVER *** [Jc 8h 7s Ts] [As]
+RIORDAN: checks
+NEGREANU: checks
+WANG: checks
+*** SUMMARY ***
+Board [Jc 8h 7s Ts As]
+Seat 1: LICHTENBERGER showed [9h 8c]
+Seat 2: BLAIR showed [6h 2d]
+Seat 3: KUPIN showed [4s 3c]
+Seat 4: EVESLAGE showed [Qs 4h]
+Seat 5: WANG showed [Kc 7c]
+Seat 6: RIORDAN showed [Qh Jh]
+Seat 7: NEGREANU showed [6s 5c]
+
+PokerStars Hand #SAYmkTayYNc-0170: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 28854s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BLAIR (1530000 in chips)
+Seat 2: KUPIN (1725000 in chips)
+Seat 3: EVESLAGE (875000 in chips)
+Seat 4: WANG (2195000 in chips)
+Seat 5: RIORDAN (870000 in chips)
+Seat 6: NEGREANU (1110000 in chips)
+Seat 7: LICHTENBERGER (2420000 in chips)
+LICHTENBERGER: posts the ante 30000
+NEGREANU: posts small blind 15000
+LICHTENBERGER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to BLAIR [9c 7h]
+Dealt to KUPIN [Ac 6s]
+Dealt to EVESLAGE [8h 3s]
+Dealt to WANG [Ah 9s]
+Dealt to RIORDAN [As Jd]
+Dealt to NEGREANU [Jh 7d]
+Dealt to LICHTENBERGER [7s 5d]
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 60000 to 60000
+RIORDAN: calls 60000
+NEGREANU: folds
+LICHTENBERGER: calls 30000
+*** FLOP *** [2s Ks 4d]
+LICHTENBERGER: checks
+WANG: checks
+RIORDAN: checks
+*** TURN *** [2s Ks 4d] [Th]
+LICHTENBERGER: checks
+WANG: checks
+RIORDAN: checks
+*** RIVER *** [2s Ks 4d Th] [Js]
+LICHTENBERGER: checks
+WANG: checks
+RIORDAN: bets 100000
+LICHTENBERGER: folds
+WANG: folds
+*** SUMMARY ***
+Board [2s Ks 4d Th Js]
+Seat 1: BLAIR showed [9c 7h]
+Seat 2: KUPIN showed [Ac 6s]
+Seat 3: EVESLAGE showed [8h 3s]
+Seat 4: WANG showed [Ah 9s]
+Seat 5: RIORDAN showed [As Jd]
+Seat 6: NEGREANU showed [Jh 7d]
+Seat 7: LICHTENBERGER showed [7s 5d]
+
+PokerStars Hand #SAYmkTayYNc-0171: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 29085s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KUPIN (1725000 in chips)
+Seat 2: EVESLAGE (875000 in chips)
+Seat 3: WANG (2135000 in chips)
+Seat 4: RIORDAN (1035000 in chips)
+Seat 5: NEGREANU (1095000 in chips)
+Seat 6: LICHTENBERGER (2330000 in chips)
+Seat 7: BLAIR (1530000 in chips)
+BLAIR: posts the ante 30000
+LICHTENBERGER: posts small blind 15000
+BLAIR: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to KUPIN [Ts Th]
+Dealt to EVESLAGE [Qh 3s]
+Dealt to WANG [Ah Jc]
+Dealt to RIORDAN [8h 6s]
+Dealt to NEGREANU [9s 7d]
+Dealt to LICHTENBERGER [Kc Qs]
+Dealt to BLAIR [As Jd]
+KUPIN: raises 60000 to 60000
+EVESLAGE: folds
+WANG: calls 60000
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: calls 30000
+*** FLOP *** [5c Jh 9c]
+BLAIR: checks
+KUPIN: checks
+WANG: bets 110000
+BLAIR: calls 110000
+KUPIN: folds
+*** TURN *** [5c Jh 9c] [8c]
+BLAIR: checks
+WANG: checks
+*** RIVER *** [5c Jh 9c 8c] [2c]
+BLAIR: checks
+WANG: bets 385000
+BLAIR: calls 385000
+*** SUMMARY ***
+Board [5c Jh 9c 8c 2c]
+Seat 1: KUPIN showed [Ts Th]
+Seat 2: EVESLAGE showed [Qh 3s]
+Seat 3: WANG showed [Ah Jc]
+Seat 4: RIORDAN showed [8h 6s]
+Seat 5: NEGREANU showed [9s 7d]
+Seat 6: LICHTENBERGER showed [Kc Qs]
+Seat 7: BLAIR showed [As Jd]
+
+PokerStars Hand #SAYmkTayYNc-0172: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 29389s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: EVESLAGE (875000 in chips)
+Seat 2: WANG (2795000 in chips)
+Seat 3: RIORDAN (1035000 in chips)
+Seat 4: NEGREANU (1095000 in chips)
+Seat 5: LICHTENBERGER (2315000 in chips)
+Seat 6: BLAIR (945000 in chips)
+Seat 7: KUPIN (1665000 in chips)
+KUPIN: posts the ante 30000
+BLAIR: posts small blind 15000
+KUPIN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Qs 3s]
+Dealt to WANG [Ts 5h]
+Dealt to RIORDAN [7h 7c]
+Dealt to NEGREANU [Jh 3d]
+Dealt to LICHTENBERGER [6h 4d]
+Dealt to BLAIR [Ad 6c]
+Dealt to KUPIN [Th 4h]
+EVESLAGE: folds
+WANG: folds
+RIORDAN: raises 65000 to 65000
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: calls 35000
+*** FLOP *** [6d Ah 7s]
+KUPIN: checks
+RIORDAN: bets 45000
+KUPIN: folds
+*** SUMMARY ***
+Board [6d Ah 7s]
+Seat 1: EVESLAGE showed [Qs 3s]
+Seat 2: WANG showed [Ts 5h]
+Seat 3: RIORDAN showed [7h 7c]
+Seat 4: NEGREANU showed [Jh 3d]
+Seat 5: LICHTENBERGER showed [6h 4d]
+Seat 6: BLAIR showed [Ad 6c]
+Seat 7: KUPIN showed [Th 4h]
+
+PokerStars Hand #SAYmkTayYNc-0173: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 29513s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANG (2795000 in chips)
+Seat 2: RIORDAN (1145000 in chips)
+Seat 3: NEGREANU (1095000 in chips)
+Seat 4: LICHTENBERGER (2315000 in chips)
+Seat 5: BLAIR (930000 in chips)
+Seat 6: KUPIN (1570000 in chips)
+Seat 7: EVESLAGE (875000 in chips)
+EVESLAGE: posts the ante 30000
+KUPIN: posts small blind 15000
+EVESLAGE: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to WANG [6c 4c]
+Dealt to RIORDAN [Js 3c]
+Dealt to NEGREANU [Td 4h]
+Dealt to LICHTENBERGER [2s 2c]
+Dealt to BLAIR [Jc 2d]
+Dealt to KUPIN [Kd Kc]
+Dealt to EVESLAGE [9d 2h]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: raises 60000 to 60000
+BLAIR: folds
+KUPIN: raises 240000 to 240000
+EVESLAGE: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG showed [6c 4c]
+Seat 2: RIORDAN showed [Js 3c]
+Seat 3: NEGREANU showed [Td 4h]
+Seat 4: LICHTENBERGER showed [2s 2c]
+Seat 5: BLAIR showed [Jc 2d]
+Seat 6: KUPIN showed [Kd Kc]
+Seat 7: EVESLAGE showed [9d 2h]
+
+PokerStars Hand #SAYmkTayYNc-0174: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 29645s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (1145000 in chips)
+Seat 2: NEGREANU (1095000 in chips)
+Seat 3: LICHTENBERGER (2255000 in chips)
+Seat 4: BLAIR (930000 in chips)
+Seat 5: KUPIN (1690000 in chips)
+Seat 6: EVESLAGE (815000 in chips)
+Seat 7: WANG (2795000 in chips)
+WANG: posts the ante 30000
+EVESLAGE: posts small blind 15000
+WANG: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ac Qc]
+Dealt to NEGREANU [8s 2s]
+Dealt to LICHTENBERGER [8c 7h]
+Dealt to BLAIR [Kh Jd]
+Dealt to KUPIN [Qd Jh]
+Dealt to EVESLAGE [Ad 9h]
+Dealt to WANG [As Js]
+RIORDAN: raises 70000 to 70000
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: calls 40000
+*** FLOP *** [8d 3h Qh]
+WANG: checks
+RIORDAN: bets 45000
+WANG: calls 45000
+*** TURN *** [8d 3h Qh] [4s]
+WANG: checks
+RIORDAN: bets 175000
+WANG: folds
+*** SUMMARY ***
+Board [8d 3h Qh 4s]
+Seat 1: RIORDAN showed [Ac Qc]
+Seat 2: NEGREANU showed [8s 2s]
+Seat 3: LICHTENBERGER showed [8c 7h]
+Seat 4: BLAIR showed [Kh Jd]
+Seat 5: KUPIN showed [Qd Jh]
+Seat 6: EVESLAGE showed [Ad 9h]
+Seat 7: WANG showed [As Js]
+
+PokerStars Hand #SAYmkTayYNc-0175: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 29816s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (1095000 in chips)
+Seat 2: LICHTENBERGER (2255000 in chips)
+Seat 3: BLAIR (930000 in chips)
+Seat 4: KUPIN (1690000 in chips)
+Seat 5: EVESLAGE (800000 in chips)
+Seat 6: WANG (2650000 in chips)
+Seat 7: RIORDAN (1305000 in chips)
+RIORDAN: posts the ante 30000
+WANG: posts small blind 15000
+RIORDAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Tc 4s]
+Dealt to LICHTENBERGER [8c 2c]
+Dealt to BLAIR [Ah 7d]
+Dealt to KUPIN [Td 3c]
+Dealt to EVESLAGE [Jd 8s]
+Dealt to WANG [Js 6h]
+Dealt to RIORDAN [Jc 6d]
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 105000 to 105000
+RIORDAN: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Tc 4s]
+Seat 2: LICHTENBERGER showed [8c 2c]
+Seat 3: BLAIR showed [Ah 7d]
+Seat 4: KUPIN showed [Td 3c]
+Seat 5: EVESLAGE showed [Jd 8s]
+Seat 6: WANG showed [Js 6h]
+Seat 7: RIORDAN showed [Jc 6d]
+
+PokerStars Hand #SAYmkTayYNc-0176: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 29924s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LICHTENBERGER (2255000 in chips)
+Seat 2: BLAIR (930000 in chips)
+Seat 3: KUPIN (1690000 in chips)
+Seat 4: EVESLAGE (800000 in chips)
+Seat 5: WANG (2710000 in chips)
+Seat 6: RIORDAN (1245000 in chips)
+Seat 7: NEGREANU (1095000 in chips)
+NEGREANU: posts the ante 30000
+RIORDAN: posts small blind 15000
+NEGREANU: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to WANG [Ks Kh]
+Dealt to RIORDAN [8d 7h]
+Dealt to NEGREANU [Qd 5s]
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 60000 to 60000
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER
+Seat 2: BLAIR
+Seat 3: KUPIN
+Seat 4: EVESLAGE
+Seat 5: WANG showed [Ks Kh]
+Seat 6: RIORDAN showed [8d 7h]
+Seat 7: NEGREANU showed [Qd 5s]
+
+PokerStars Hand #SAYmkTayYNc-0177: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 29980s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BLAIR (930000 in chips)
+Seat 2: KUPIN (1690000 in chips)
+Seat 3: EVESLAGE (800000 in chips)
+Seat 4: WANG (2785000 in chips)
+Seat 5: RIORDAN (1230000 in chips)
+Seat 6: NEGREANU (1035000 in chips)
+Seat 7: LICHTENBERGER (2255000 in chips)
+LICHTENBERGER: posts the ante 30000
+NEGREANU: posts small blind 15000
+LICHTENBERGER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to BLAIR [Qs Jc]
+Dealt to KUPIN [9d 6s]
+Dealt to EVESLAGE [8c 2h]
+Dealt to WANG [5d 4d]
+Dealt to RIORDAN [Jd 3s]
+Dealt to NEGREANU [Ks 7h]
+Dealt to LICHTENBERGER [Ts 2s]
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 60000 to 60000
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: calls 30000
+*** FLOP *** [5c Kh Kc]
+LICHTENBERGER: checks
+WANG: bets 45000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [5c Kh Kc]
+Seat 1: BLAIR showed [Qs Jc]
+Seat 2: KUPIN showed [9d 6s]
+Seat 3: EVESLAGE showed [8c 2h]
+Seat 4: WANG showed [5d 4d]
+Seat 5: RIORDAN showed [Jd 3s]
+Seat 6: NEGREANU showed [Ks 7h]
+Seat 7: LICHTENBERGER showed [Ts 2s]
+
+PokerStars Hand #SAYmkTayYNc-0178: Tournament #1, Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship! - Level I (15000/30000) - video 30135s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KUPIN (1690000 in chips)
+Seat 2: EVESLAGE (800000 in chips)
+Seat 3: WANG (2890000 in chips)
+Seat 4: RIORDAN (1230000 in chips)
+Seat 5: NEGREANU (1020000 in chips)
+Seat 6: LICHTENBERGER (2165000 in chips)
+Seat 7: BLAIR (930000 in chips)
+BLAIR: posts the ante 30000
+LICHTENBERGER: posts small blind 15000
+BLAIR: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to KUPIN [Jc 6s]
+Dealt to EVESLAGE [Qc 9s]
+Dealt to WANG [5c 3d]
+Dealt to RIORDAN [7s 2c]
+Dealt to NEGREANU [8h 2h]
+Dealt to LICHTENBERGER [Qd Jd]
+Dealt to BLAIR [Kc 4d]
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: calls 15000
+BLAIR: checks
+*** FLOP *** [3s Kd 7d]
+LICHTENBERGER: checks
+BLAIR: bets 50000
+LICHTENBERGER: calls 50000
+*** TURN *** [3s Kd 7d] [Qs]
+LICHTENBERGER: checks
+BLAIR: bets 135000
+LICHTENBERGER: calls 135000
+*** RIVER *** [3s Kd 7d Qs] [8d]
+LICHTENBERGER: checks
+BLAIR: checks
+*** SUMMARY ***
+Board [3s Kd 7d Qs 8d]
+Seat 1: KUPIN showed [Jc 6s]
+Seat 2: EVESLAGE showed [Qc 9s]
+Seat 3: WANG showed [5c 3d]
+Seat 4: RIORDAN showed [7s 2c]
+Seat 5: NEGREANU showed [8h 2h]
+Seat 6: LICHTENBERGER showed [Qd Jd]
+Seat 7: BLAIR showed [Kc 4d]
+

@@ -1,130 +1,168 @@
 {
- "updated": "2026-12-28T14:53:25-07:00",
+ "updated": "2026-12-28T16:28:33-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 1,
+  "done": 2,
   "extracting": 1,
   "downloaded": 2,
-  "pending": 37,
+  "pending": 36,
   "skipped": 2
  },
  "overall": {
-  "streams_done": 1,
-  "hours_scraped": 3.14,
-  "hands_exported": 77,
-  "hands_parsed_ok": 77,
-  "headers_ok": 77,
+  "streams_done": 2,
+  "hours_scraped": 11.58,
+  "hands_exported": 250,
+  "hands_parsed_ok": 250,
+  "headers_ok": 250,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 24.51,
+  "hands_per_video_hour": 21.58,
   "streets": {
-   "flop": 40,
-   "turn": 32,
-   "river": 21,
-   "preflop_only": 37
+   "flop": 148,
+   "turn": 109,
+   "river": 62,
+   "preflop_only": 102
   },
   "vpip": {
-   "player_hands": 264,
-   "vpip": 114,
-   "pct": 43.2
+   "player_hands": 1345,
+   "vpip": 436,
+   "pct": 32.4
   },
   "rfi": {
-   "opps": 186,
-   "raises": 92,
-   "pct": 49.5
+   "opps": 836,
+   "raises": 346,
+   "pct": 41.4
   },
   "threebet_vs_rfi": {
-   "opps": 88,
-   "threebets": 14,
-   "pct": 15.9
+   "opps": 509,
+   "threebets": 58,
+   "pct": 11.4
   },
   "flop_cbet": {
-   "opps": 43,
-   "cbets": 37,
-   "pct": 86.0
+   "opps": 139,
+   "cbets": 105,
+   "pct": 75.5
   }
  },
  "by_tier": {
   "live_mtt_main": {
    "streams_done": 1,
    "hours_scraped": 3.14,
-   "hands_exported": 77,
-   "hands_parsed_ok": 77,
-   "headers_ok": 77,
+   "hands_exported": 72,
+   "hands_parsed_ok": 72,
+   "headers_ok": 72,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 24.51,
+   "hands_per_video_hour": 22.92,
    "streets": {
-    "flop": 40,
-    "turn": 32,
-    "river": 21,
-    "preflop_only": 37
+    "flop": 37,
+    "turn": 29,
+    "river": 19,
+    "preflop_only": 35
    },
    "vpip": {
-    "player_hands": 264,
-    "vpip": 114,
-    "pct": 43.2
+    "player_hands": 248,
+    "vpip": 108,
+    "pct": 43.5
    },
    "rfi": {
-    "opps": 186,
-    "raises": 92,
-    "pct": 49.5
+    "opps": 174,
+    "raises": 88,
+    "pct": 50.6
    },
    "threebet_vs_rfi": {
-    "opps": 88,
+    "opps": 85,
     "threebets": 14,
-    "pct": 15.9
+    "pct": 16.5
    },
    "flop_cbet": {
-    "opps": 43,
-    "cbets": 37,
-    "pct": 86.0
+    "opps": 41,
+    "cbets": 35,
+    "pct": 85.4
+   }
+  },
+  "unknown_buyin": {
+   "streams_done": 1,
+   "hours_scraped": 8.44,
+   "hands_exported": 178,
+   "hands_parsed_ok": 178,
+   "headers_ok": 178,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 21.09,
+   "streets": {
+    "flop": 111,
+    "turn": 80,
+    "preflop_only": 67,
+    "river": 43
+   },
+   "vpip": {
+    "player_hands": 1097,
+    "vpip": 328,
+    "pct": 29.9
+   },
+   "rfi": {
+    "opps": 662,
+    "raises": 258,
+    "pct": 39.0
+   },
+   "threebet_vs_rfi": {
+    "opps": 424,
+    "threebets": 44,
+    "pct": 10.4
+   },
+   "flop_cbet": {
+    "opps": 98,
+    "cbets": 70,
+    "pct": 71.4
    }
   }
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 1,
-   "hours_scraped": 3.14,
-   "hands_exported": 77,
-   "hands_parsed_ok": 77,
-   "headers_ok": 77,
+   "streams_done": 2,
+   "hours_scraped": 11.58,
+   "hands_exported": 250,
+   "hands_parsed_ok": 250,
+   "headers_ok": 250,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 24.51,
+   "hands_per_video_hour": 21.58,
    "streets": {
-    "flop": 40,
-    "turn": 32,
-    "river": 21,
-    "preflop_only": 37
+    "flop": 148,
+    "turn": 109,
+    "river": 62,
+    "preflop_only": 102
    },
    "vpip": {
-    "player_hands": 264,
-    "vpip": 114,
-    "pct": 43.2
+    "player_hands": 1345,
+    "vpip": 436,
+    "pct": 32.4
    },
    "rfi": {
-    "opps": 186,
-    "raises": 92,
-    "pct": 49.5
+    "opps": 836,
+    "raises": 346,
+    "pct": 41.4
    },
    "threebet_vs_rfi": {
-    "opps": 88,
-    "threebets": 14,
-    "pct": 15.9
+    "opps": 509,
+    "threebets": 58,
+    "pct": 11.4
    },
    "flop_cbet": {
-    "opps": 43,
-    "cbets": 37,
-    "pct": 86.0
+    "opps": 139,
+    "cbets": 105,
+    "pct": 75.5
    }
   }
  },
@@ -136,14 +174,14 @@
    "tier": "live_mtt_main",
    "title": "Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE]",
    "hours": 3.14,
-   "hands_exported": 77,
-   "hands_parsed_ok": 77,
+   "hands_exported": 72,
+   "hands_parsed_ok": 72,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 43.2,
-   "rfi_pct": 49.5,
-   "threebet_pct": 15.9,
-   "flop_cbet_pct": 86.0,
+   "vpip_pct": 43.5,
+   "rfi_pct": 50.6,
+   "threebet_pct": 16.5,
+   "flop_cbet_pct": 85.4,
    "card_rank_counts": {
     "2": 2272,
     "3": 1637,
@@ -160,12 +198,44 @@
     "T": 2692
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 2,
+   "video_id": "SAYmkTayYNc",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Daniel Negreanu Headlines Day 1 of the PGT $1,000,000 Championship!",
+   "hours": 8.44,
+   "hands_exported": 178,
+   "hands_parsed_ok": 178,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 29.9,
+   "rfi_pct": 39.0,
+   "threebet_pct": 10.4,
+   "flop_cbet_pct": 71.4,
+   "card_rank_counts": {
+    "2": 4402,
+    "3": 4662,
+    "4": 6343,
+    "5": 6173,
+    "6": 6397,
+    "7": 6849,
+    "8": 7836,
+    "9": 8261,
+    "A": 14323,
+    "J": 9054,
+    "K": 13130,
+    "Q": 10376,
+    "T": 9517
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 1,
- "hours_scraped": 3.14,
- "hands_exported": 77,
- "hands_parsed": 77,
+ "total_streams_done": 2,
+ "hours_scraped": 11.58,
+ "hands_exported": 250,
+ "hands_parsed": 250,
  "duplicate_card_count": 0
 }

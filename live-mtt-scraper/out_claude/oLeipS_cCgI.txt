@@ -559,30 +559,7 @@ Seat 2: AIDO showed [8s 4s]
 Seat 3: WILSON showed [Kd 9s]
 Seat 4: BECKER showed [Kc 7s]
 
-PokerStars Hand #oLeipS_cCgI-0019: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3237s
-Table 'pokergo' 9-max Seat #2 is the button
-Seat 1: AIDO (4925000 in chips)
-Seat 2: WILSON (3100000 in chips)
-Seat 3: BECKER (3150000 in chips)
-Seat 4: RHEEM (2325000 in chips)
-RHEEM: posts the ante 100000
-BECKER: posts small blind 50000
-RHEEM: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to AIDO [Ks 7d]
-Dealt to BECKER [Qd 6c]
-Dealt to RHEEM [Kc Ts]
-AIDO: folds
-WILSON: folds
-BECKER: calls 50000
-RHEEM: checks
-*** SUMMARY ***
-Seat 1: AIDO showed [Ks 7d]
-Seat 2: WILSON
-Seat 3: BECKER showed [Qd 6c]
-Seat 4: RHEEM showed [Kc Ts]
-
-PokerStars Hand #oLeipS_cCgI-0020: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3308s
+PokerStars Hand #oLeipS_cCgI-0019: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3308s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WILSON (3100000 in chips)
 Seat 2: BECKER (3050000 in chips)
@@ -618,7 +595,7 @@ Seat 2: BECKER showed [Jd 8s]
 Seat 3: RHEEM showed [Td 7c]
 Seat 4: AIDO showed [Js 6s]
 
-PokerStars Hand #oLeipS_cCgI-0021: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3567s
+PokerStars Hand #oLeipS_cCgI-0020: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3567s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: BECKER (3900000 in chips)
 Seat 2: RHEEM (2375000 in chips)
@@ -643,7 +620,7 @@ Seat 2: RHEEM showed [Qs 9c]
 Seat 3: AIDO showed [7h 5c]
 Seat 4: WILSON showed [Qc 4d]
 
-PokerStars Hand #oLeipS_cCgI-0022: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3654s
+PokerStars Hand #oLeipS_cCgI-0021: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3654s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: RHEEM (2175000 in chips)
 Seat 2: AIDO (4075000 in chips)
@@ -679,7 +656,7 @@ Seat 2: AIDO showed [Kh 6h]
 Seat 3: WILSON showed [7h 5h]
 Seat 4: BECKER showed [Jc 4c]
 
-PokerStars Hand #oLeipS_cCgI-0023: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3839s
+PokerStars Hand #oLeipS_cCgI-0022: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3839s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AIDO (4075000 in chips)
 Seat 2: WILSON (3300000 in chips)
@@ -712,7 +689,7 @@ Seat 2: WILSON showed [Ah 9h]
 Seat 3: BECKER showed [6s 4s]
 Seat 4: RHEEM showed [Qs 8d]
 
-PokerStars Hand #oLeipS_cCgI-0024: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3974s
+PokerStars Hand #oLeipS_cCgI-0023: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 3974s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WILSON (3750000 in chips)
 Seat 2: BECKER (4800000 in chips)
@@ -741,7 +718,7 @@ Seat 2: BECKER showed [As 9c]
 Seat 3: RHEEM showed [Th 3d]
 Seat 4: AIDO showed [7h 7c]
 
-PokerStars Hand #oLeipS_cCgI-0025: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 4114s
+PokerStars Hand #oLeipS_cCgI-0024: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 4114s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: RHEEM (1075000 in chips)
 Seat 2: AIDO (3700000 in chips)
@@ -769,7 +746,7 @@ Seat 2: AIDO showed [9s 9h]
 Seat 3: WILSON showed [Qs Jd]
 Seat 4: BECKER showed [Qh 9d]
 
-PokerStars Hand #oLeipS_cCgI-0026: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 4444s
+PokerStars Hand #oLeipS_cCgI-0025: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 4444s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (4925000 in chips)
 Seat 2: AIDO (4300000 in chips)
@@ -794,7 +771,7 @@ Seat 1: BECKER showed [Jc 9s]
 Seat 2: AIDO showed [8c 6h]
 Seat 3: WILSON showed [Tc 8d]
 
-PokerStars Hand #oLeipS_cCgI-0027: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 4538s
+PokerStars Hand #oLeipS_cCgI-0026: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (50000/100000) - video 4538s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (4250000 in chips)
 Seat 2: WILSON (3950000 in chips)
@@ -813,7 +790,7 @@ Seat 1: AIDO showed [7d 4c]
 Seat 2: WILSON showed [Tc 5h]
 Seat 3: BECKER showed [As 8s]
 
-PokerStars Hand #oLeipS_cCgI-0028: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 4595s
+PokerStars Hand #oLeipS_cCgI-0027: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 4595s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (3900000 in chips)
 Seat 2: BECKER (5350000 in chips)
@@ -843,7 +820,7 @@ Seat 1: WILSON showed [Td 5d]
 Seat 2: BECKER showed [Tc 4c]
 Seat 3: AIDO showed [Qc 3s]
 
-PokerStars Hand #oLeipS_cCgI-0029: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 4789s
+PokerStars Hand #oLeipS_cCgI-0028: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 4789s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (5600000 in chips)
 Seat 2: AIDO (4000000 in chips)
@@ -864,7 +841,7 @@ Seat 1: BECKER showed [Ks 5c]
 Seat 2: AIDO showed [Kd Qd]
 Seat 3: WILSON showed [Qh 7c]
 
-PokerStars Hand #oLeipS_cCgI-0030: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 4863s
+PokerStars Hand #oLeipS_cCgI-0029: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 4863s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (4525000 in chips)
 Seat 2: WILSON (3650000 in chips)
@@ -894,7 +871,7 @@ Seat 1: AIDO showed [Js 5h]
 Seat 2: WILSON showed [Qh 7s]
 Seat 3: BECKER showed [Qs 3c]
 
-PokerStars Hand #oLeipS_cCgI-0031: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5030s
+PokerStars Hand #oLeipS_cCgI-0030: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5030s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (3900000 in chips)
 Seat 2: BECKER (5075000 in chips)
@@ -925,7 +902,7 @@ Seat 1: WILSON showed [Ac Tc]
 Seat 2: BECKER showed [As 8d]
 Seat 3: AIDO showed [6d 3s]
 
-PokerStars Hand #oLeipS_cCgI-0032: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5304s
+PokerStars Hand #oLeipS_cCgI-0031: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5304s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (4200000 in chips)
 Seat 2: WILSON (4700000 in chips)
@@ -949,7 +926,7 @@ Seat 1: AIDO showed [Qh 6c]
 Seat 2: WILSON showed [Jc 4h]
 Seat 3: BECKER showed [9h 4c]
 
-PokerStars Hand #oLeipS_cCgI-0033: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5382s
+PokerStars Hand #oLeipS_cCgI-0032: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5382s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (4950000 in chips)
 Seat 2: BECKER (4350000 in chips)
@@ -969,7 +946,7 @@ Seat 1: WILSON showed [5d 4d]
 Seat 2: BECKER showed [Qc 2c]
 Seat 3: AIDO showed [8c 3c]
 
-PokerStars Hand #oLeipS_cCgI-0034: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5429s
+PokerStars Hand #oLeipS_cCgI-0033: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5429s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (4275000 in chips)
 Seat 2: AIDO (3950000 in chips)
@@ -989,7 +966,7 @@ Seat 1: BECKER showed [Qs 4s]
 Seat 2: AIDO showed [6d 2c]
 Seat 3: WILSON showed [4d 2h]
 
-PokerStars Hand #oLeipS_cCgI-0035: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5476s
+PokerStars Hand #oLeipS_cCgI-0034: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5476s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (3875000 in chips)
 Seat 2: WILSON (5025000 in chips)
@@ -1010,7 +987,7 @@ Seat 1: AIDO showed [2s 2h]
 Seat 2: WILSON showed [9s 6d]
 Seat 3: BECKER showed [As Kd]
 
-PokerStars Hand #oLeipS_cCgI-0036: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5563s
+PokerStars Hand #oLeipS_cCgI-0035: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5563s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (4950000 in chips)
 Seat 2: BECKER (4925000 in chips)
@@ -1030,7 +1007,7 @@ Seat 1: WILSON showed [Ad 6s]
 Seat 2: BECKER showed [Jc 4d]
 Seat 3: AIDO showed [8c 3s]
 
-PokerStars Hand #oLeipS_cCgI-0037: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5612s
+PokerStars Hand #oLeipS_cCgI-0036: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5612s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (4850000 in chips)
 Seat 2: AIDO (3375000 in chips)
@@ -1055,7 +1032,7 @@ Seat 1: BECKER
 Seat 2: AIDO showed [8h 7s]
 Seat 3: WILSON showed [7d 4s]
 
-PokerStars Hand #oLeipS_cCgI-0038: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5726s
+PokerStars Hand #oLeipS_cCgI-0037: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5726s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (2950000 in chips)
 Seat 2: WILSON (5700000 in chips)
@@ -1081,7 +1058,7 @@ Seat 1: AIDO
 Seat 2: WILSON showed [Jd 8h]
 Seat 3: BECKER showed [5h 3s]
 
-PokerStars Hand #oLeipS_cCgI-0039: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5847s
+PokerStars Hand #oLeipS_cCgI-0038: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5847s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (5950000 in chips)
 Seat 2: BECKER (4600000 in chips)
@@ -1106,7 +1083,7 @@ Seat 1: WILSON showed [Kd 6d]
 Seat 2: BECKER showed [Ah 2c]
 Seat 3: AIDO showed [8d 3d]
 
-PokerStars Hand #oLeipS_cCgI-0040: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5934s
+PokerStars Hand #oLeipS_cCgI-0039: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5934s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (4525000 in chips)
 Seat 2: AIDO (2575000 in chips)
@@ -1127,7 +1104,7 @@ Seat 1: BECKER showed [Ks 2s]
 Seat 2: AIDO showed [Kh Jh]
 Seat 3: WILSON showed [Ts 8c]
 
-PokerStars Hand #oLeipS_cCgI-0041: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5991s
+PokerStars Hand #oLeipS_cCgI-0040: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 5991s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (3100000 in chips)
 Seat 2: WILSON (6150000 in chips)
@@ -1156,7 +1133,7 @@ Seat 1: AIDO showed [Kc 9d]
 Seat 2: WILSON showed [Qs 9s]
 Seat 3: BECKER showed [Ad 9h]
 
-PokerStars Hand #oLeipS_cCgI-0042: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 6144s
+PokerStars Hand #oLeipS_cCgI-0041: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 6144s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (6775000 in chips)
 Seat 2: BECKER (3875000 in chips)
@@ -1177,37 +1154,7 @@ Seat 1: WILSON showed [Td 2h]
 Seat 2: BECKER showed [Qc 6d]
 Seat 3: AIDO showed [Ac 2s]
 
-PokerStars Hand #oLeipS_cCgI-0043: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 6231s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: BECKER (3475000 in chips)
-Seat 2: AIDO (3250000 in chips)
-Seat 3: WILSON (6775000 in chips)
-WILSON: posts the ante 125000
-AIDO: posts small blind 75000
-WILSON: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to BECKER [9h 3s]
-Dealt to AIDO [7c 4h]
-Dealt to WILSON [9s 5s]
-BECKER: folds
-AIDO: calls 50000
-WILSON: checks
-*** FLOP *** [Jc 2d 6h]
-AIDO: checks
-WILSON: checks
-*** TURN *** [Jc 2d 6h] [4c]
-AIDO: checks
-WILSON: checks
-*** RIVER *** [Jc 2d 6h 4c] [Kd]
-AIDO: checks
-WILSON: bets 250000
-*** SUMMARY ***
-Board [Jc 2d 6h 4c Kd]
-Seat 1: BECKER showed [9h 3s]
-Seat 2: AIDO showed [7c 4h]
-Seat 3: WILSON showed [9s 5s]
-
-PokerStars Hand #oLeipS_cCgI-0044: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 6421s
+PokerStars Hand #oLeipS_cCgI-0042: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 6421s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (3750000 in chips)
 Seat 2: WILSON (6275000 in chips)
@@ -1237,7 +1184,7 @@ Seat 1: AIDO showed [Jh 3h]
 Seat 2: WILSON showed [Qh 9d]
 Seat 3: BECKER showed [Jd 5h]
 
-PokerStars Hand #oLeipS_cCgI-0045: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 6619s
+PokerStars Hand #oLeipS_cCgI-0043: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/125000) - video 6619s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (5900000 in chips)
 Seat 2: BECKER (3850000 in chips)
@@ -1266,36 +1213,7 @@ Seat 1: WILSON showed [Qs Qd]
 Seat 2: BECKER showed [Kd Td]
 Seat 3: AIDO showed [7s 3c]
 
-PokerStars Hand #oLeipS_cCgI-0046: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 6875s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: BECKER (3300000 in chips)
-Seat 2: AIDO (3500000 in chips)
-Seat 3: WILSON (6700000 in chips)
-WILSON: posts the ante 150000
-AIDO: posts small blind 75000
-WILSON: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to AIDO [6c 4c]
-Dealt to WILSON [Tc 5s]
-BECKER: folds
-AIDO: calls 75000
-WILSON: checks
-*** FLOP *** [8s Js 4s]
-AIDO: checks
-WILSON: bets 150
-AIDO: calls 150000
-*** TURN *** [8s Js 4s] [Jd]
-AIDO: checks
-WILSON: checks
-*** RIVER *** [8s Js 4s Jd] [9s]
-AIDO: bets 550000
-*** SUMMARY ***
-Board [8s Js 4s Jd 9s]
-Seat 1: BECKER
-Seat 2: AIDO showed [6c 4c]
-Seat 3: WILSON showed [Tc 5s]
-
-PokerStars Hand #oLeipS_cCgI-0047: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7071s
+PokerStars Hand #oLeipS_cCgI-0044: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7071s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (2650000 in chips)
 Seat 2: WILSON (7550000 in chips)
@@ -1315,7 +1233,7 @@ Seat 1: AIDO showed [Qc 6h]
 Seat 2: WILSON showed [Js 2h]
 Seat 3: BECKER showed [8d 5h]
 
-PokerStars Hand #oLeipS_cCgI-0048: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7139s
+PokerStars Hand #oLeipS_cCgI-0045: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7139s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (7850000 in chips)
 Seat 2: BECKER (3000000 in chips)
@@ -1340,7 +1258,7 @@ Seat 1: WILSON showed [Kc 3h]
 Seat 2: BECKER showed [Qs Jh]
 Seat 3: AIDO showed [Kh 6s]
 
-PokerStars Hand #oLeipS_cCgI-0049: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7260s
+PokerStars Hand #oLeipS_cCgI-0046: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7260s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (2700000 in chips)
 Seat 2: AIDO (2350000 in chips)
@@ -1360,7 +1278,7 @@ Seat 1: BECKER showed [Ac 8c]
 Seat 2: AIDO showed [Kh Td]
 Seat 3: WILSON showed [Qd 8h]
 
-PokerStars Hand #oLeipS_cCgI-0050: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7357s
+PokerStars Hand #oLeipS_cCgI-0047: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7357s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (2275000 in chips)
 Seat 2: WILSON (8150000 in chips)
@@ -1380,7 +1298,7 @@ Seat 1: AIDO showed [Qs 3s]
 Seat 2: WILSON showed [Tc 5h]
 Seat 3: BECKER showed [6d 4c]
 
-PokerStars Hand #oLeipS_cCgI-0051: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7423s
+PokerStars Hand #oLeipS_cCgI-0048: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7423s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (8450000 in chips)
 Seat 2: BECKER (2775000 in chips)
@@ -1412,7 +1330,7 @@ Seat 1: WILSON showed [Qc 4h]
 Seat 2: BECKER showed [As Kc]
 Seat 3: AIDO showed [7d 5c]
 
-PokerStars Hand #oLeipS_cCgI-0052: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7663s
+PokerStars Hand #oLeipS_cCgI-0049: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7663s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (3650000 in chips)
 Seat 2: AIDO (1400000 in chips)
@@ -1432,7 +1350,7 @@ Seat 1: BECKER showed [9s 5h]
 Seat 2: AIDO showed [Qd 6d]
 Seat 3: WILSON showed [8d 3c]
 
-PokerStars Hand #oLeipS_cCgI-0053: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7709s
+PokerStars Hand #oLeipS_cCgI-0050: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7709s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (1700000 in chips)
 Seat 2: WILSON (8150000 in chips)
@@ -1463,26 +1381,7 @@ Seat 1: AIDO showed [Qd 9h]
 Seat 2: WILSON showed [8s 7c]
 Seat 3: BECKER showed [7h 6d]
 
-PokerStars Hand #oLeipS_cCgI-0054: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7896s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: WILSON (8075000 in chips)
-Seat 2: BECKER (4175000 in chips)
-Seat 3: AIDO (1250000 in chips)
-AIDO: posts the ante 150000
-BECKER: posts small blind 75000
-AIDO: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to WILSON [Qc Td]
-Dealt to BECKER [Tc 4c]
-WILSON: raises 4175000 to 4175000
-BECKER: folds
-AIDO: folds
-*** SUMMARY ***
-Seat 1: WILSON showed [Qc Td]
-Seat 2: BECKER showed [Tc 4c]
-Seat 3: AIDO
-
-PokerStars Hand #oLeipS_cCgI-0055: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7955s
+PokerStars Hand #oLeipS_cCgI-0051: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 7955s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (4100000 in chips)
 Seat 2: AIDO (950000 in chips)
@@ -1502,7 +1401,7 @@ Seat 1: BECKER showed [8c 5c]
 Seat 2: AIDO showed [Th 6d]
 Seat 3: WILSON showed [7s 2s]
 
-PokerStars Hand #oLeipS_cCgI-0056: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8011s
+PokerStars Hand #oLeipS_cCgI-0052: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8011s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (1250000 in chips)
 Seat 2: WILSON (8150000 in chips)
@@ -1521,7 +1420,7 @@ Seat 1: AIDO
 Seat 2: WILSON showed [Jh Ts]
 Seat 3: BECKER showed [As 3c]
 
-PokerStars Hand #oLeipS_cCgI-0057: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8066s
+PokerStars Hand #oLeipS_cCgI-0053: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8066s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (8450000 in chips)
 Seat 2: BECKER (3800000 in chips)
@@ -1540,7 +1439,7 @@ Seat 1: WILSON showed [Qs 5c]
 Seat 2: BECKER showed [4h 2h]
 Seat 3: AIDO showed [Td 8d]
 
-PokerStars Hand #oLeipS_cCgI-0058: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8127s
+PokerStars Hand #oLeipS_cCgI-0054: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8127s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (3725000 in chips)
 Seat 2: AIDO (1325000 in chips)
@@ -1565,7 +1464,7 @@ Seat 1: BECKER showed [8h 4s]
 Seat 2: AIDO showed [Qh 5h]
 Seat 3: WILSON showed [Jd Th]
 
-PokerStars Hand #oLeipS_cCgI-0059: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8257s
+PokerStars Hand #oLeipS_cCgI-0055: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8257s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (2800000 in chips)
 Seat 2: WILSON (6975000 in chips)
@@ -1585,7 +1484,7 @@ Seat 1: AIDO showed [7d 2h]
 Seat 2: WILSON showed [Ts 6s]
 Seat 3: BECKER showed [7h 3h]
 
-PokerStars Hand #oLeipS_cCgI-0060: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8310s
+PokerStars Hand #oLeipS_cCgI-0056: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8310s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (7275000 in chips)
 Seat 2: BECKER (3425000 in chips)
@@ -1607,7 +1506,7 @@ Seat 1: WILSON showed [6h 4d]
 Seat 2: BECKER showed [Ah Jc]
 Seat 3: AIDO showed [8s 4c]
 
-PokerStars Hand #oLeipS_cCgI-0061: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8419s
+PokerStars Hand #oLeipS_cCgI-0057: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8419s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (4025000 in chips)
 Seat 2: AIDO (2200000 in chips)
@@ -1627,7 +1526,7 @@ Seat 1: BECKER showed [Qd 9s]
 Seat 2: AIDO showed [Qh 3d]
 Seat 3: WILSON showed [Tc 2h]
 
-PokerStars Hand #oLeipS_cCgI-0062: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8473s
+PokerStars Hand #oLeipS_cCgI-0058: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8473s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (2125000 in chips)
 Seat 2: WILSON (6975000 in chips)
@@ -1647,7 +1546,7 @@ Seat 1: AIDO showed [Ad 2h]
 Seat 2: WILSON showed [8c 5s]
 Seat 3: BECKER showed [Jd 2c]
 
-PokerStars Hand #oLeipS_cCgI-0063: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8539s
+PokerStars Hand #oLeipS_cCgI-0059: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (75000/150000) - video 8539s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (7275000 in chips)
 Seat 2: BECKER (4100000 in chips)
@@ -1678,7 +1577,7 @@ Seat 1: WILSON showed [9h 3s]
 Seat 2: BECKER showed [Qd 2s]
 Seat 3: AIDO showed [9d 5h]
 
-PokerStars Hand #oLeipS_cCgI-0064: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8717s
+PokerStars Hand #oLeipS_cCgI-0060: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8717s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (3950000 in chips)
 Seat 2: AIDO (2275000 in chips)
@@ -1697,7 +1596,7 @@ Seat 1: BECKER showed [Ts 7d]
 Seat 2: AIDO showed [9s 2s]
 Seat 3: WILSON showed [4d 3s]
 
-PokerStars Hand #oLeipS_cCgI-0065: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8761s
+PokerStars Hand #oLeipS_cCgI-0061: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8761s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (2175000 in chips)
 Seat 2: WILSON (7375000 in chips)
@@ -1722,7 +1621,7 @@ Seat 1: AIDO showed [8h 8c]
 Seat 2: WILSON showed [9s 6s]
 Seat 3: BECKER showed [Ah 7h]
 
-PokerStars Hand #oLeipS_cCgI-0066: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8893s
+PokerStars Hand #oLeipS_cCgI-0062: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8893s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (7275000 in chips)
 Seat 2: BECKER (1575000 in chips)
@@ -1742,7 +1641,7 @@ Seat 1: WILSON showed [Kd 6d]
 Seat 2: BECKER showed [7s 2h]
 Seat 3: AIDO showed [Qd Jd]
 
-PokerStars Hand #oLeipS_cCgI-0067: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8952s
+PokerStars Hand #oLeipS_cCgI-0063: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 8952s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (1475000 in chips)
 Seat 2: AIDO (4250000 in chips)
@@ -1768,7 +1667,7 @@ Seat 1: BECKER showed [8d 8c]
 Seat 2: AIDO showed [Kh 6c]
 Seat 3: WILSON showed [As 9s]
 
-PokerStars Hand #oLeipS_cCgI-0068: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9092s
+PokerStars Hand #oLeipS_cCgI-0064: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9092s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (4150000 in chips)
 Seat 2: WILSON (6100000 in chips)
@@ -1788,7 +1687,7 @@ Seat 1: AIDO showed [8c 2h]
 Seat 2: WILSON showed [9h 7d]
 Seat 3: BECKER showed [6d 3h]
 
-PokerStars Hand #oLeipS_cCgI-0069: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9147s
+PokerStars Hand #oLeipS_cCgI-0065: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9147s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (6500000 in chips)
 Seat 2: BECKER (2850000 in chips)
@@ -1808,7 +1707,7 @@ Seat 1: WILSON showed [Qh 7s]
 Seat 2: BECKER showed [Kd 3d]
 Seat 3: AIDO showed [5c 2h]
 
-PokerStars Hand #oLeipS_cCgI-0070: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9210s
+PokerStars Hand #oLeipS_cCgI-0066: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9210s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (2750000 in chips)
 Seat 2: AIDO (3750000 in chips)
@@ -1828,35 +1727,7 @@ Seat 1: BECKER showed [Jc 9c]
 Seat 2: AIDO showed [8d 2s]
 Seat 3: WILSON showed [Qd 8c]
 
-PokerStars Hand #oLeipS_cCgI-0071: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9270s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: AIDO (3650000 in chips)
-Seat 2: WILSON (6600000 in chips)
-Seat 3: BECKER (3250000 in chips)
-BECKER: posts the ante 200000
-WILSON: posts small blind 100000
-BECKER: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to AIDO [9s 6s]
-Dealt to WILSON [7s 4h]
-Dealt to BECKER [Qd 4d]
-AIDO: folds
-WILSON: raises 550000 to 550000
-BECKER: calls 350000
-*** FLOP *** [2s Ac Kc]
-WILSON: bets 200000
-BECKER: calls 200000
-*** TURN *** [2s Ac Kc] [8d]
-WILSON: checks
-BECKER: bets 500
-WILSON: folds
-*** SUMMARY ***
-Board [2s Ac Kc 8d]
-Seat 1: AIDO showed [9s 6s]
-Seat 2: WILSON showed [7s 4h]
-Seat 3: BECKER showed [Qd 4d]
-
-PokerStars Hand #oLeipS_cCgI-0072: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9477s
+PokerStars Hand #oLeipS_cCgI-0067: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9477s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (5850000 in chips)
 Seat 2: BECKER (4000000 in chips)
@@ -1877,7 +1748,7 @@ Seat 1: WILSON showed [9s 8d]
 Seat 2: BECKER showed [Qc Tc]
 Seat 3: AIDO showed [Qh 8c]
 
-PokerStars Hand #oLeipS_cCgI-0073: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9547s
+PokerStars Hand #oLeipS_cCgI-0068: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9547s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BECKER (4800000 in chips)
 Seat 2: AIDO (3250000 in chips)
@@ -1898,7 +1769,7 @@ Seat 1: BECKER showed [Ah 9s]
 Seat 2: AIDO showed [As Jh]
 Seat 3: WILSON showed [Td 6h]
 
-PokerStars Hand #oLeipS_cCgI-0074: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9765s
+PokerStars Hand #oLeipS_cCgI-0069: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 9765s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (4050000 in chips)
 Seat 2: WILSON (5050000 in chips)
@@ -1928,7 +1799,7 @@ Seat 1: AIDO showed [9h 3s]
 Seat 2: WILSON showed [Ac 5d]
 Seat 3: BECKER showed [Js Jc]
 
-PokerStars Hand #oLeipS_cCgI-0075: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 10704s
+PokerStars Hand #oLeipS_cCgI-0070: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 10704s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (9450000 in chips)
 Seat 2: AIDO (4050000 in chips)
@@ -1954,7 +1825,7 @@ Board [7d 2d 8s Js Jh]
 Seat 1: WILSON showed [Th 2h]
 Seat 2: AIDO showed [7h 5s]
 
-PokerStars Hand #oLeipS_cCgI-0076: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 10874s
+PokerStars Hand #oLeipS_cCgI-0071: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 10874s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AIDO (4650000 in chips)
 Seat 2: WILSON (8850000 in chips)
@@ -1981,7 +1852,7 @@ Board [7d 6d Kh 7c 6c]
 Seat 1: AIDO showed [Qh Jc]
 Seat 2: WILSON showed [Ac Jh]
 
-PokerStars Hand #oLeipS_cCgI-0077: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 11142s
+PokerStars Hand #oLeipS_cCgI-0072: Tournament #1, Phil Hellmuth vs. Everyone at $10,000 Tournament Final Table! [LIVE] - Level I (100000/200000) - video 11142s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (9650000 in chips)
 Seat 2: AIDO (3850000 in chips)
