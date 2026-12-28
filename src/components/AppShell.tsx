@@ -61,6 +61,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               {shortName(p.name)}
             </button>
           ))}
+          <button
+            type="button"
+            className="sign-out"
+            onClick={async () => {
+              await fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
+              window.location.replace("/login");
+            }}
+          >
+            Sign out
+          </button>
         </div>
       </header>
       <main className="main">{children}</main>
