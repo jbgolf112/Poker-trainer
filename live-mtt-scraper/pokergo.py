@@ -73,9 +73,9 @@ def _cell(im, x0):
 
 
 def _chips(txt):
-    txt = re.sub(r"\s*[^\d.,\s]$", "", txt)  # a lone stray glyph after the number
-    t = re.sub(r"[^\d]", "", txt)
-    return int(t) if len(t) >= 3 and re.fullmatch(r"[\d.,\s]+", txt) else None
+    """Chip count, only when the thousands groups are intact: '1,250,00O' must not become 125000."""
+    m = re.fullmatch(r"(\d{1,3}(?:[.,]\d{3})+|\d{3})(?:\s+\S)?", txt.strip())
+    return int(re.sub(r"\D", "", m.group(1))) if m else None
 
 
 def read_ticker(im, rd):
