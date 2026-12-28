@@ -342,6 +342,14 @@ def _unify_names(hands):
             p["name"] = alias[p["name"].upper()]
 
 
+def _cut_off(old, new):
+    """True when old is new with its tail missing: 150 for 150000, 1000000 for 1050000."""
+    if not old or not new or new <= old:
+        return False
+    a, b = str(int(old)).rstrip("0"), str(int(new)).rstrip("0")
+    return b.startswith(a) and (new / old >= 9 or len(b) > len(a))
+
+
 def _collect(rows, seats):
     from hands import action_of
     n = len(seats)
@@ -364,7 +372,7 @@ def _collect(rows, seats):
             pot, actor = now or pot, None
         if now and pot and now < pot:
             now = None  # digits still fading in, or chips already pushed to the winner
-        if now and pot and now > pot and actor is not None:
+        if now and pot and now > pot:
             acts.append({"t": r["t"] - 0.01, "seat": actor, "action": "pot", "amount": now - pot, "board_n": bn})
         if now:
             pot = now
@@ -394,6 +402,11 @@ def _collect(rows, seats):
                 amt = None
             cur = (a, amt, bn)
             old = last[i]
+            prev = next((e for e in reversed(acts) if e["seat"] == i and e["action"] != "pot"), None)
+            if prev and prev["action"] == a and prev["board_n"] == bn and _cut_off(prev["amount"], amt) and r["t"] - prev["t"] <= 4:
+                prev["amount"] = amt  # the first read caught the label while it was fading in
+                last[i] = cur
+                continue
             if old and old[0] == a and (new_street or old[2] == bn):
                 grew = a in ("raises", "calls") and amt and old[1] and amt > 1.3 * old[1] and not new_street
                 if not grew:
@@ -404,7 +417,6 @@ def _collect(rows, seats):
                                 break
                         last[i] = (a, amt, old[2])
                     continue  # label still on screen, or left over from the previous street
-            prev = next((e for e in reversed(acts) if e["seat"] == i and e["action"] != "pot"), None)
             if prev and prev["board_n"] == bn and prev["action"] == a and (not amt or not prev["amount"] or amt <= 1.3 * prev["amount"]):
                 last[i] = cur
                 continue
@@ -412,18 +424,22 @@ def _collect(rows, seats):
                 continue
             acts.append({"t": r["t"], "seat": i, "action": a, "amount": amt, "board_n": bn})
             last[i] = cur
-    # A pot jump only stands in for an action whose own label was never sampled.
-    keep = []
+    # Each labelled bet or call accounts for one pot jump. A jump left over is an action whose
+    # own label was never sampled, such as a snap call.
+    keep, used = [], set()
     for e in acts:
-        if e["action"] == "pot":
-            near = [x for x in acts if x["action"] in ("bets", "raises", "calls", "all-in")
-                    and x["board_n"] == e["board_n"] and abs(x["t"] - e["t"]) <= 6]
-            for x in near:
-                if x["seat"] == e["seat"] and x["action"] in ("bets", "raises") and not x["amount"]:
-                    x["pot_added"] = e["amount"]
-            if near:
-                continue
-        keep.append(e)
+        if e["action"] != "pot":
+            keep.append(e)
+            continue
+        near = [x for x in acts if x["action"] in ("bets", "raises", "calls", "all-in") and id(x) not in used
+                and x["board_n"] == e["board_n"] and abs(x["t"] - e["t"]) <= 6]
+        if near:
+            x = min(near, key=lambda x: abs(x["t"] - e["t"]))
+            used.add(id(x))
+            if x["seat"] == e["seat"] and x["action"] in ("bets", "raises") and not x["amount"]:
+                x["pot_added"] = e["amount"]
+        elif e["seat"] is not None:
+            keep.append(e)
     for s, v in zip(seats, pod_names):
         # Long names are clipped by the ticker badge but complete on the pod.
         full = _maj(v)
@@ -565,6 +581,24 @@ def _replay(seats, vis, acts, bb, sb, max_bn):
     return out
 
 
+def _pot_agrees(rows, seats, order, sb, bb):
+    """Compare recorded chips with the largest pot shown, to catch actions that were off screen."""
+    shown = max((p for p in _settled_pots(rows) if p), default=0)
+    if not shown:
+        return True
+    put, last = {}, 0
+    for i, s in enumerate(seats):
+        put[i, 0] = {"SB": sb, "BB": bb}.get(s["pos"], 0)
+    for o in order:
+        k = (o["seat"], o["board_n"])
+        if o["amount"]:
+            new = put.get(k, 0) + o["amount"] if o["action"] == "calls" else o["amount"]
+            last, put[k] = new - put.get(k, 0), new
+    total = sum(put.values()) + bb  # big blind ante
+    # The final bet may have been on screen too briefly for its pot to settle.
+    return min(abs(total - shown), abs(total - last - shown)) <= max(0.01 * shown, 0.25 * bb)
+
+
 def build_hands(rows, meta):
     from collections import Counter
     from hands import parse_blinds
@@ -592,6 +626,9 @@ def build_hands(rows, meta):
         order = _replay(seats, vis, acts, bb, sb, max_bn)
         if not order or any(a.get("incomplete") for a in acts):
             unread += bool(order)
+            continue
+        if not _pot_agrees(g, seats, order, sb, bb):
+            unread += 1
             continue
         used = Counter(board)
         players = []

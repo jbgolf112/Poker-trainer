@@ -1059,7 +1059,7 @@ def main():
         from pokergo import build_hands
         hands, dropped = build_hands(rows, meta)
         if dropped:
-            print(f"dropped {dropped} hands with conflicting cards or an unread bet")
+            print(f"dropped {dropped} hands with conflicting cards, an unread bet or a pot mismatch")
     else:
         segs = segment_hands(rows)
         hands = [build_hand(s, i + 1, meta) for i, s in enumerate(segs)]
