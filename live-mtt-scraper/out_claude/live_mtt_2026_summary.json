@@ -1,168 +1,205 @@
 {
- "updated": "2026-12-28T22:04:05-07:00",
+ "updated": "2026-12-29T02:37:56-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 10,
-  "extracting": 1,
+  "done": 18,
+  "skipped": 2,
   "downloaded": 2,
-  "pending": 28,
-  "skipped": 2
+  "pending": 21
  },
  "overall": {
-  "streams_done": 10,
-  "hours_scraped": 45.87,
-  "hands_exported": 1099,
-  "hands_parsed_ok": 1099,
-  "headers_ok": 1099,
+  "streams_done": 18,
+  "hours_scraped": 72.49,
+  "hands_exported": 1715,
+  "hands_parsed_ok": 1715,
+  "headers_ok": 1715,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 23.96,
+  "hands_per_video_hour": 23.66,
   "streets": {
-   "flop": 534,
-   "turn": 400,
-   "river": 255,
-   "preflop_only": 565
+   "flop": 789,
+   "turn": 594,
+   "river": 386,
+   "preflop_only": 926
   },
   "vpip": {
-   "player_hands": 4784,
-   "vpip": 1632,
-   "pct": 34.1
+   "player_hands": 7082,
+   "vpip": 2449,
+   "pct": 34.6
   },
   "rfi": {
-   "opps": 3116,
-   "raises": 1334,
-   "pct": 42.8
+   "opps": 4687,
+   "raises": 2086,
+   "pct": 44.5
   },
   "threebet_vs_rfi": {
-   "opps": 1696,
-   "threebets": 194,
-   "pct": 11.4
+   "opps": 2539,
+   "threebets": 270,
+   "pct": 10.6
   },
   "flop_cbet": {
-   "opps": 521,
-   "cbets": 310,
-   "pct": 59.5
+   "opps": 794,
+   "cbets": 472,
+   "pct": 59.4
   }
  },
  "by_tier": {
-  "live_mtt_main": {
-   "streams_done": 2,
-   "hours_scraped": 11.66,
-   "hands_exported": 253,
-   "hands_parsed_ok": 253,
-   "headers_ok": 253,
+  "live_high_limit_crushers": {
+   "streams_done": 1,
+   "hours_scraped": 5.25,
+   "hands_exported": 121,
+   "hands_parsed_ok": 121,
+   "headers_ok": 121,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 21.69,
+   "hands_per_video_hour": 23.04,
    "streets": {
-    "flop": 141,
-    "turn": 103,
-    "river": 63,
-    "preflop_only": 112
+    "flop": 42,
+    "preflop_only": 79,
+    "turn": 32,
+    "river": 20
    },
    "vpip": {
-    "player_hands": 1091,
-    "vpip": 388,
-    "pct": 35.6
+    "player_hands": 623,
+    "vpip": 164,
+    "pct": 26.3
    },
    "rfi": {
-    "opps": 729,
-    "raises": 324,
-    "pct": 44.4
+    "opps": 406,
+    "raises": 146,
+    "pct": 36.0
    },
    "threebet_vs_rfi": {
-    "opps": 386,
-    "threebets": 49,
-    "pct": 12.7
+    "opps": 246,
+    "threebets": 10,
+    "pct": 4.1
    },
    "flop_cbet": {
-    "opps": 150,
-    "cbets": 90,
-    "pct": 60.0
+    "opps": 49,
+    "cbets": 31,
+    "pct": 63.3
+   }
+  },
+  "live_mtt_main": {
+   "streams_done": 3,
+   "hours_scraped": 14.59,
+   "hands_exported": 346,
+   "hands_parsed_ok": 346,
+   "headers_ok": 346,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 23.71,
+   "streets": {
+    "flop": 170,
+    "turn": 127,
+    "river": 81,
+    "preflop_only": 176
+   },
+   "vpip": {
+    "player_hands": 1441,
+    "vpip": 507,
+    "pct": 35.2
+   },
+   "rfi": {
+    "opps": 973,
+    "raises": 456,
+    "pct": 46.9
+   },
+   "threebet_vs_rfi": {
+    "opps": 509,
+    "threebets": 69,
+    "pct": 13.6
+   },
+   "flop_cbet": {
+    "opps": 178,
+    "cbets": 101,
+    "pct": 56.7
    }
   },
   "unknown_buyin": {
-   "streams_done": 8,
-   "hours_scraped": 34.21,
-   "hands_exported": 846,
-   "hands_parsed_ok": 846,
-   "headers_ok": 846,
+   "streams_done": 14,
+   "hours_scraped": 52.64,
+   "hands_exported": 1248,
+   "hands_parsed_ok": 1248,
+   "headers_ok": 1248,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 24.73,
+   "hands_per_video_hour": 23.71,
    "streets": {
-    "flop": 393,
-    "turn": 297,
-    "preflop_only": 453,
-    "river": 192
+    "flop": 577,
+    "turn": 435,
+    "preflop_only": 671,
+    "river": 285
    },
    "vpip": {
-    "player_hands": 3693,
-    "vpip": 1244,
-    "pct": 33.7
+    "player_hands": 5018,
+    "vpip": 1778,
+    "pct": 35.4
    },
    "rfi": {
-    "opps": 2387,
-    "raises": 1010,
-    "pct": 42.3
+    "opps": 3308,
+    "raises": 1484,
+    "pct": 44.9
    },
    "threebet_vs_rfi": {
-    "opps": 1310,
-    "threebets": 145,
-    "pct": 11.1
+    "opps": 1784,
+    "threebets": 191,
+    "pct": 10.7
    },
    "flop_cbet": {
-    "opps": 371,
-    "cbets": 220,
-    "pct": 59.3
+    "opps": 567,
+    "cbets": 340,
+    "pct": 60.0
    }
   }
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 10,
-   "hours_scraped": 45.87,
-   "hands_exported": 1099,
-   "hands_parsed_ok": 1099,
-   "headers_ok": 1099,
+   "streams_done": 18,
+   "hours_scraped": 72.49,
+   "hands_exported": 1715,
+   "hands_parsed_ok": 1715,
+   "headers_ok": 1715,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.96,
+   "hands_per_video_hour": 23.66,
    "streets": {
-    "flop": 534,
-    "turn": 400,
-    "river": 255,
-    "preflop_only": 565
+    "flop": 789,
+    "turn": 594,
+    "river": 386,
+    "preflop_only": 926
    },
    "vpip": {
-    "player_hands": 4784,
-    "vpip": 1632,
-    "pct": 34.1
+    "player_hands": 7082,
+    "vpip": 2449,
+    "pct": 34.6
    },
    "rfi": {
-    "opps": 3116,
-    "raises": 1334,
-    "pct": 42.8
+    "opps": 4687,
+    "raises": 2086,
+    "pct": 44.5
    },
    "threebet_vs_rfi": {
-    "opps": 1696,
-    "threebets": 194,
-    "pct": 11.4
+    "opps": 2539,
+    "threebets": 270,
+    "pct": 10.6
    },
    "flop_cbet": {
-    "opps": 521,
-    "cbets": 310,
-    "pct": 59.5
+    "opps": 794,
+    "cbets": 472,
+    "pct": 59.4
    }
   }
  },
@@ -486,12 +523,254 @@
     "T": 3123
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 11,
+   "video_id": "9SgFs9ELImo",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "U.S. Poker Open | Early Action LIVE Stream with Alex Foxen & Ebony Kenney",
+   "hours": 3.89,
+   "hands_exported": 0,
+   "hands_parsed_ok": 0,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": null,
+   "rfi_pct": null,
+   "threebet_pct": null,
+   "flop_cbet_pct": null,
+   "card_rank_counts": {},
+   "tch_rank_check": null
+  },
+  {
+   "seq": 12,
+   "video_id": "v5WDaL8JSjI",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open!",
+   "hours": 2.54,
+   "hands_exported": 54,
+   "hands_parsed_ok": 54,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 50.3,
+   "rfi_pct": 56.9,
+   "threebet_pct": 11.9,
+   "flop_cbet_pct": 68.6,
+   "card_rank_counts": {
+    "2": 2179,
+    "3": 1389,
+    "4": 1800,
+    "5": 1781,
+    "6": 3409,
+    "7": 2523,
+    "8": 2840,
+    "9": 4224,
+    "A": 3926,
+    "J": 3235,
+    "K": 2661,
+    "Q": 2007,
+    "T": 2841
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 13,
+   "video_id": "E5OE_Q7wRlE",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Brandon Wilson & Cherish Andrews Hunt $224,000 Prize at U.S. Poker Open!",
+   "hours": 2.8,
+   "hands_exported": 74,
+   "hands_parsed_ok": 74,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 36.5,
+   "rfi_pct": 50.6,
+   "threebet_pct": 9.5,
+   "flop_cbet_pct": 59.4,
+   "card_rank_counts": {
+    "2": 1411,
+    "3": 1840,
+    "4": 1362,
+    "5": 1388,
+    "6": 1247,
+    "7": 1140,
+    "8": 2838,
+    "9": 2425,
+    "A": 3825,
+    "J": 1699,
+    "K": 2797,
+    "Q": 2161,
+    "T": 1497
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 14,
+   "video_id": "sBQWPdJlZmo",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table!",
+   "hours": 3.05,
+   "hands_exported": 64,
+   "hands_parsed_ok": 64,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 55.9,
+   "rfi_pct": 49.5,
+   "threebet_pct": 10.0,
+   "flop_cbet_pct": 65.7,
+   "card_rank_counts": {
+    "2": 2678,
+    "3": 2480,
+    "4": 3629,
+    "5": 3495,
+    "6": 4912,
+    "7": 3585,
+    "8": 3726,
+    "9": 2800,
+    "A": 4719,
+    "J": 3845,
+    "K": 3498,
+    "Q": 3690,
+    "T": 3161
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 15,
+   "video_id": "bpc-ZVAeP_g",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table!",
+   "hours": 2.22,
+   "hands_exported": 79,
+   "hands_parsed_ok": 79,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 35.0,
+   "rfi_pct": 62.1,
+   "threebet_pct": 11.6,
+   "flop_cbet_pct": 48.1,
+   "card_rank_counts": {
+    "2": 750,
+    "3": 1464,
+    "4": 778,
+    "5": 1410,
+    "6": 1084,
+    "7": 1614,
+    "8": 1824,
+    "9": 1104,
+    "A": 1782,
+    "J": 1186,
+    "K": 1697,
+    "Q": 1029,
+    "T": 1353
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 16,
+   "video_id": "vvChWek8HQM",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table!",
+   "hours": 2.93,
+   "hands_exported": 93,
+   "hands_parsed_ok": 93,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 34.0,
+   "rfi_pct": 54.1,
+   "threebet_pct": 16.3,
+   "flop_cbet_pct": 39.3,
+   "card_rank_counts": {
+    "2": 1335,
+    "3": 1472,
+    "4": 1550,
+    "5": 2603,
+    "6": 2199,
+    "7": 2902,
+    "8": 1467,
+    "9": 1755,
+    "A": 4204,
+    "J": 2869,
+    "K": 3512,
+    "Q": 2594,
+    "T": 2779
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 17,
+   "video_id": "NooggI_0ans",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Brandon Wilson, Chino Rheem & Aram Zobian Headline USPO Event #9 Final Table with $292,800 Up Top!",
+   "hours": 3.94,
+   "hands_exported": 131,
+   "hands_parsed_ok": 131,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 36.5,
+   "rfi_pct": 44.3,
+   "threebet_pct": 7.7,
+   "flop_cbet_pct": 61.2,
+   "card_rank_counts": {
+    "2": 3268,
+    "3": 2151,
+    "4": 2960,
+    "5": 2572,
+    "6": 2879,
+    "7": 3478,
+    "8": 2428,
+    "9": 4840,
+    "A": 5605,
+    "J": 3306,
+    "K": 3750,
+    "Q": 3204,
+    "T": 4196
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 18,
+   "video_id": "RhK3uWd8dBA",
+   "channel": "PokerGO",
+   "tier": "live_high_limit_crushers",
+   "title": "Kristen Foxen, Cherish Andrews & Ebony Kenney Headline U.S. Poker Open $25,000 Final Table!",
+   "hours": 5.25,
+   "hands_exported": 121,
+   "hands_parsed_ok": 121,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 26.3,
+   "rfi_pct": 36.0,
+   "threebet_pct": 4.1,
+   "flop_cbet_pct": 63.3,
+   "card_rank_counts": {
+    "2": 1767,
+    "3": 3018,
+    "4": 2797,
+    "5": 3799,
+    "6": 4483,
+    "7": 2987,
+    "8": 3049,
+    "9": 4340,
+    "A": 6306,
+    "J": 5514,
+    "K": 4418,
+    "Q": 5539,
+    "T": 5226
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 10,
- "hours_scraped": 45.87,
- "hands_exported": 1099,
- "hands_parsed": 1099,
+ "total_streams_done": 18,
+ "hours_scraped": 72.49,
+ "hands_exported": 1715,
+ "hands_parsed": 1715,
  "duplicate_card_count": 0
 }

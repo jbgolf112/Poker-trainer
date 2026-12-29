@@ -1,0 +1,1603 @@
+PokerStars Hand #sBQWPdJlZmo-0001: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 348s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BECKER (805000 in chips)
+Seat 2: VAYSMAN (750000 in chips)
+Seat 3: WILSON (4090000 in chips)
+Seat 4: DENG (1445000 in chips)
+Seat 5: SCHULMAN (2910000 in chips)
+SCHULMAN: posts the ante 50000
+SCHULMAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BECKER [Ad 7c]
+Dealt to VAYSMAN [Ks Kd]
+Dealt to WILSON [Kh 5d]
+Dealt to DENG [Ts 7d]
+Dealt to SCHULMAN [As 8s]
+BECKER: folds
+VAYSMAN: raises 100000 to 100000
+WILSON: folds
+DENG: folds
+SCHULMAN: calls 50000
+*** FLOP *** [2s Qh 6s]
+SCHULMAN: checks
+VAYSMAN: bets 75000
+SCHULMAN: raises 200000 to 200000
+VAYSMAN: raises 650000 to 650000 and is all-in
+SCHULMAN: calls 450000
+*** TURN *** [2s Qh 6s] [9s]
+SCHULMAN: checks
+*** SUMMARY ***
+Board [2s Qh 6s 9s]
+Seat 1: BECKER showed [Ad 7c]
+Seat 2: VAYSMAN showed [Ks Kd]
+Seat 3: WILSON showed [Kh 5d]
+Seat 4: DENG showed [Ts 7d]
+Seat 5: SCHULMAN showed [As 8s]
+
+PokerStars Hand #sBQWPdJlZmo-0002: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 551s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WILSON (4090000 in chips)
+Seat 2: DENG (1445000 in chips)
+Seat 3: SCHULMAN (3660000 in chips)
+Seat 4: BECKER (805000 in chips)
+BECKER: posts the ante 50000
+SCHULMAN: posts small blind 25000
+BECKER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WILSON [Qs 2c]
+Dealt to DENG [7d 4s]
+Dealt to SCHULMAN [Jd 6d]
+Dealt to BECKER [As 9h]
+WILSON: folds
+DENG: folds
+SCHULMAN: raises 125000 to 125000
+BECKER: raises 755000 to 755000 and is all-in
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Qs 2c]
+Seat 2: DENG showed [7d 4s]
+Seat 3: SCHULMAN showed [Jd 6d]
+Seat 4: BECKER showed [As 9h]
+
+PokerStars Hand #sBQWPdJlZmo-0003: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 656s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: DENG (1445000 in chips)
+Seat 2: SCHULMAN (3535000 in chips)
+Seat 3: BECKER (930000 in chips)
+Seat 4: WILSON (4090000 in chips)
+WILSON: posts the ante 50000
+BECKER: posts small blind 25000
+WILSON: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DENG [8c 2c]
+Dealt to SCHULMAN [8s 2s]
+Dealt to BECKER [5h 3s]
+Dealt to WILSON [6c 4s]
+DENG: folds
+SCHULMAN: folds
+BECKER: folds
+*** SUMMARY ***
+Seat 1: DENG showed [8c 2c]
+Seat 2: SCHULMAN showed [8s 2s]
+Seat 3: BECKER showed [5h 3s]
+Seat 4: WILSON showed [6c 4s]
+
+PokerStars Hand #sBQWPdJlZmo-0004: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 706s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SCHULMAN (3535000 in chips)
+Seat 2: BECKER (905000 in chips)
+Seat 3: WILSON (4115000 in chips)
+Seat 4: DENG (1445000 in chips)
+DENG: posts the ante 50000
+WILSON: posts small blind 25000
+DENG: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [9c 4c]
+Dealt to BECKER [8s 8h]
+Dealt to WILSON [Kh 5c]
+Dealt to DENG [Qh Jd]
+SCHULMAN: folds
+BECKER: raises 105000 to 105000
+WILSON: folds
+DENG: calls 55000
+*** FLOP *** [Jh Td 3s]
+DENG: checks
+BECKER: bets 130000
+DENG: raises 280000 to 280000
+BECKER: folds
+*** SUMMARY ***
+Board [Jh Td 3s]
+Seat 1: SCHULMAN showed [9c 4c]
+Seat 2: BECKER showed [8s 8h]
+Seat 3: WILSON showed [Kh 5c]
+Seat 4: DENG showed [Qh Jd]
+
+PokerStars Hand #sBQWPdJlZmo-0005: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 881s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BECKER (670000 in chips)
+Seat 2: WILSON (4090000 in chips)
+Seat 3: DENG (1705000 in chips)
+Seat 4: SCHULMAN (3535000 in chips)
+SCHULMAN: posts the ante 50000
+DENG: posts small blind 25000
+SCHULMAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BECKER [8d 6s]
+Dealt to WILSON [Js 4h]
+Dealt to DENG [Ts 4d]
+Dealt to SCHULMAN [Qs Jh]
+BECKER: folds
+WILSON: folds
+DENG: folds
+*** SUMMARY ***
+Seat 1: BECKER showed [8d 6s]
+Seat 2: WILSON showed [Js 4h]
+Seat 3: DENG showed [Ts 4d]
+Seat 4: SCHULMAN showed [Qs Jh]
+
+PokerStars Hand #sBQWPdJlZmo-0006: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 926s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WILSON (4090000 in chips)
+Seat 2: DENG (1680000 in chips)
+Seat 3: SCHULMAN (3560000 in chips)
+Seat 4: BECKER (670000 in chips)
+BECKER: posts the ante 50000
+SCHULMAN: posts small blind 25000
+BECKER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WILSON [6c 5c]
+Dealt to DENG [Ts 3s]
+Dealt to SCHULMAN [9c 2s]
+Dealt to BECKER [Ac 6d]
+WILSON: raises 105000 to 105000
+DENG: folds
+SCHULMAN: folds
+BECKER: calls 55000
+*** FLOP *** [Ah 8h 5s]
+BECKER: checks
+WILSON: bets 85000
+BECKER: calls 85000
+*** TURN *** [Ah 8h 5s] [7d]
+BECKER: bets 125000
+WILSON: calls 125000
+*** RIVER *** [Ah 8h 5s 7d] [6h]
+BECKER: checks
+WILSON: checks
+*** SUMMARY ***
+Board [Ah 8h 5s 7d 6h]
+Seat 1: WILSON showed [6c 5c]
+Seat 2: DENG showed [Ts 3s]
+Seat 3: SCHULMAN showed [9c 2s]
+Seat 4: BECKER showed [Ac 6d]
+
+PokerStars Hand #sBQWPdJlZmo-0007: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 1218s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: DENG (1680000 in chips)
+Seat 2: SCHULMAN (3535000 in chips)
+Seat 3: BECKER (1010000 in chips)
+Seat 4: WILSON (3775000 in chips)
+WILSON: posts the ante 50000
+BECKER: posts small blind 25000
+WILSON: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DENG [Ah Ac]
+Dealt to SCHULMAN [Qh 3d]
+Dealt to BECKER [8h 8d]
+Dealt to WILSON [Ts 7d]
+DENG: raises 115000 to 115000
+SCHULMAN: folds
+BECKER: raises 305000 to 305000
+WILSON: folds
+DENG: raises 495000 to 495000
+BECKER: raises 1010000 to 1010000 and is all-in
+DENG: calls 515000
+*** FLOP *** [Tc 8s 5s]
+DENG: checks
+*** TURN *** [Tc 8s 5s] [5d]
+DENG: checks
+*** SUMMARY ***
+Board [Tc 8s 5s 5d]
+Seat 1: DENG showed [Ah Ac]
+Seat 2: SCHULMAN showed [Qh 3d]
+Seat 3: BECKER showed [8h 8d]
+Seat 4: WILSON showed [Ts 7d]
+
+PokerStars Hand #sBQWPdJlZmo-0008: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 1487s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SCHULMAN (3535000 in chips)
+Seat 2: BECKER (2120000 in chips)
+Seat 3: WILSON (3675000 in chips)
+Seat 4: DENG (670000 in chips)
+DENG: posts the ante 50000
+WILSON: posts small blind 25000
+DENG: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Jc 4d]
+Dealt to BECKER [5d 3c]
+Dealt to WILSON [Js 9c]
+Dealt to DENG [7d 4h]
+SCHULMAN: folds
+BECKER: folds
+WILSON: raises 620000 to 620000
+DENG: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN showed [Jc 4d]
+Seat 2: BECKER showed [5d 3c]
+Seat 3: WILSON showed [Js 9c]
+Seat 4: DENG showed [7d 4h]
+
+PokerStars Hand #sBQWPdJlZmo-0009: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (25000/50000) - video 1559s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BECKER (2120000 in chips)
+Seat 2: WILSON (3775000 in chips)
+Seat 3: DENG (570000 in chips)
+Seat 4: SCHULMAN (3535000 in chips)
+SCHULMAN: posts the ante 50000
+DENG: posts small blind 25000
+SCHULMAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BECKER [Kd 6s]
+Dealt to WILSON [As 3h]
+Dealt to DENG [Ks 8d]
+Dealt to SCHULMAN [Ad 2d]
+BECKER: folds
+WILSON: raises 115000 to 115000
+DENG: folds
+SCHULMAN: calls 65000
+*** FLOP *** [7c 7d Jd]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [7c 7d Jd] [Js]
+SCHULMAN: checks
+WILSON: bets 75000
+SCHULMAN: calls 75000
+*** RIVER *** [7c 7d Jd Js] [Jc]
+SCHULMAN: checks
+WILSON: bets 750000
+SCHULMAN: calls 750000
+*** SUMMARY ***
+Board [7c 7d Jd Js Jc]
+Seat 1: BECKER showed [Kd 6s]
+Seat 2: WILSON showed [As 3h]
+Seat 3: DENG showed [Ks 8d]
+Seat 4: SCHULMAN showed [Ad 2d]
+
+PokerStars Hand #sBQWPdJlZmo-0010: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2029s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4275000 in chips)
+Seat 2: BECKER (2020000 in chips)
+Seat 3: WILSON (3705000 in chips)
+WILSON: posts the ante 60000
+BECKER: posts small blind 30000
+WILSON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BECKER [Td 4d]
+Dealt to WILSON [6h 5d]
+SCHULMAN: raises 150000 to 150000
+BECKER: folds
+WILSON: calls 90000
+*** FLOP *** [Tc 5h 4c]
+WILSON: checks
+SCHULMAN: bets 130000
+WILSON: calls 130000
+*** TURN *** [Tc 5h 4c] [Ks]
+WILSON: checks
+SCHULMAN: bets 325000
+WILSON: folds
+*** SUMMARY ***
+Board [Tc 5h 4c Ks]
+Seat 1: SCHULMAN
+Seat 2: BECKER showed [Td 4d]
+Seat 3: WILSON showed [6h 5d]
+
+PokerStars Hand #sBQWPdJlZmo-0011: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2187s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BECKER (1990000 in chips)
+Seat 2: WILSON (3365000 in chips)
+Seat 3: SCHULMAN (4645000 in chips)
+SCHULMAN: posts the ante 60000
+WILSON: posts small blind 30000
+SCHULMAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILSON [6d 2s]
+Dealt to SCHULMAN [Kd 4h]
+BECKER: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: BECKER
+Seat 2: WILSON showed [6d 2s]
+Seat 3: SCHULMAN showed [Kd 4h]
+
+PokerStars Hand #sBQWPdJlZmo-0012: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2223s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3335000 in chips)
+Seat 2: SCHULMAN (4675000 in chips)
+Seat 3: BECKER (1990000 in chips)
+BECKER: posts the ante 60000
+SCHULMAN: posts small blind 30000
+BECKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILSON [8h 8c]
+Dealt to SCHULMAN [Jh 5c]
+Dealt to BECKER [Jc 4s]
+WILSON: raises 140000 to 140000
+SCHULMAN: folds
+BECKER: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [8h 8c]
+Seat 2: SCHULMAN showed [Jh 5c]
+Seat 3: BECKER showed [Jc 4s]
+
+PokerStars Hand #sBQWPdJlZmo-0013: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2289s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4645000 in chips)
+Seat 2: BECKER (1870000 in chips)
+Seat 3: WILSON (3485000 in chips)
+WILSON: posts the ante 60000
+BECKER: posts small blind 30000
+WILSON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BECKER [8h 3d]
+Dealt to WILSON [Ad Ks]
+SCHULMAN: folds
+BECKER: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN
+Seat 2: BECKER showed [8h 3d]
+Seat 3: WILSON showed [Ad Ks]
+
+PokerStars Hand #sBQWPdJlZmo-0014: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2326s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BECKER (1840000 in chips)
+Seat 2: WILSON (3515000 in chips)
+Seat 3: SCHULMAN (4645000 in chips)
+SCHULMAN: posts the ante 60000
+WILSON: posts small blind 30000
+SCHULMAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BECKER [7d 5s]
+Dealt to WILSON [Kh 3s]
+Dealt to SCHULMAN [Th 2d]
+BECKER: folds
+WILSON: calls 30000
+SCHULMAN: raises 240000 to 240000
+WILSON: folds
+*** SUMMARY ***
+Seat 1: BECKER showed [7d 5s]
+Seat 2: WILSON showed [Kh 3s]
+Seat 3: SCHULMAN showed [Th 2d]
+
+PokerStars Hand #sBQWPdJlZmo-0015: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2393s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3455000 in chips)
+Seat 2: SCHULMAN (4705000 in chips)
+Seat 3: BECKER (1840000 in chips)
+BECKER: posts the ante 60000
+SCHULMAN: posts small blind 30000
+BECKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILSON [Th 7h]
+Dealt to SCHULMAN [Ad 5h]
+Dealt to BECKER [6h 3s]
+WILSON: raises 140000 to 140000
+SCHULMAN: folds
+BECKER: calls 80000
+*** FLOP *** [6c 6s 5c]
+BECKER: checks
+WILSON: checks
+*** TURN *** [6c 6s 5c] [Jc]
+BECKER: checks
+WILSON: bets 100000
+BECKER: raises 265000 to 265000
+WILSON: folds
+*** SUMMARY ***
+Board [6c 6s 5c Jc]
+Seat 1: WILSON showed [Th 7h]
+Seat 2: SCHULMAN showed [Ad 5h]
+Seat 3: BECKER showed [6h 3s]
+
+PokerStars Hand #sBQWPdJlZmo-0016: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2567s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4675000 in chips)
+Seat 2: BECKER (2110000 in chips)
+Seat 3: WILSON (3215000 in chips)
+WILSON: posts the ante 60000
+BECKER: posts small blind 30000
+WILSON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Kh 3c]
+Dealt to BECKER [7h 2h]
+Dealt to WILSON [Jd 4c]
+SCHULMAN: folds
+BECKER: calls 30000
+WILSON: checks
+*** FLOP *** [Ac 4h 9h]
+BECKER: bets 80000
+WILSON: calls 80000
+*** TURN *** [Ac 4h 9h] [Js]
+BECKER: bets 225000
+WILSON: calls 225000
+*** RIVER *** [Ac 4h 9h Js] [9c]
+BECKER: checks
+WILSON: checks
+*** SUMMARY ***
+Board [Ac 4h 9h Js 9c]
+Seat 1: SCHULMAN showed [Kh 3c]
+Seat 2: BECKER showed [7h 2h]
+Seat 3: WILSON showed [Jd 4c]
+
+PokerStars Hand #sBQWPdJlZmo-0017: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 2888s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3825000 in chips)
+Seat 2: SCHULMAN (4555000 in chips)
+Seat 3: BECKER (1620000 in chips)
+BECKER: posts the ante 60000
+SCHULMAN: posts small blind 30000
+BECKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILSON [Jd 3c]
+Dealt to SCHULMAN [Ac Jc]
+Dealt to BECKER [8c 6s]
+WILSON: folds
+SCHULMAN: raises 180000 to 180000
+BECKER: calls 120000
+*** FLOP *** [As 8s Qs]
+SCHULMAN: checks
+BECKER: checks
+*** TURN *** [As 8s Qs] [Kd]
+SCHULMAN: checks
+BECKER: checks
+*** RIVER *** [As 8s Qs Kd] [9h]
+SCHULMAN: bets 300000
+BECKER: folds
+*** SUMMARY ***
+Board [As 8s Qs Kd 9h]
+Seat 1: WILSON showed [Jd 3c]
+Seat 2: SCHULMAN showed [Ac Jc]
+Seat 3: BECKER showed [8c 6s]
+
+PokerStars Hand #sBQWPdJlZmo-0018: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 3066s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4795000 in chips)
+Seat 2: BECKER (1380000 in chips)
+Seat 3: WILSON (3825000 in chips)
+WILSON: posts the ante 60000
+BECKER: posts small blind 30000
+WILSON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Js 9s]
+Dealt to BECKER [Qs 6h]
+Dealt to WILSON [As 8d]
+SCHULMAN: raises 150000 to 150000
+BECKER: folds
+WILSON: calls 90000
+*** FLOP *** [Tc Jh Qh]
+WILSON: checks
+SCHULMAN: bets 100000
+WILSON: calls 100000
+*** TURN *** [Tc Jh Qh] [Th]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [Tc Jh Qh Th] [7d]
+WILSON: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [Tc Jh Qh Th 7d]
+Seat 1: SCHULMAN showed [Js 9s]
+Seat 2: BECKER showed [Qs 6h]
+Seat 3: WILSON showed [As 8d]
+
+PokerStars Hand #sBQWPdJlZmo-0019: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 3226s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BECKER (1350000 in chips)
+Seat 2: WILSON (3515000 in chips)
+Seat 3: SCHULMAN (5135000 in chips)
+SCHULMAN: posts the ante 60000
+WILSON: posts small blind 30000
+SCHULMAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BECKER [Kc 3d]
+Dealt to WILSON [Ad 4c]
+Dealt to SCHULMAN [Tc 4d]
+BECKER: folds
+WILSON: calls 30000
+SCHULMAN: checks
+*** FLOP *** [Ks 6h Qd]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [Ks 6h Qd] [8h]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [Ks 6h Qd 8h] [2s]
+WILSON: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [Ks 6h Qd 8h 2s]
+Seat 1: BECKER showed [Kc 3d]
+Seat 2: WILSON showed [Ad 4c]
+Seat 3: SCHULMAN showed [Tc 4d]
+
+PokerStars Hand #sBQWPdJlZmo-0020: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 3384s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3635000 in chips)
+Seat 2: SCHULMAN (5015000 in chips)
+Seat 3: BECKER (1350000 in chips)
+BECKER: posts the ante 60000
+SCHULMAN: posts small blind 30000
+BECKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILSON [8d 7d]
+Dealt to SCHULMAN [Ks Tc]
+Dealt to BECKER [Td 8c]
+WILSON: raises 140000 to 140000
+SCHULMAN: calls 110000
+BECKER: calls 80000
+*** FLOP *** [5h Ah Ac]
+SCHULMAN: checks
+BECKER: checks
+WILSON: bets 110000
+SCHULMAN: folds
+BECKER: folds
+*** SUMMARY ***
+Board [5h Ah Ac]
+Seat 1: WILSON showed [8d 7d]
+Seat 2: SCHULMAN showed [Ks Tc]
+Seat 3: BECKER showed [Td 8c]
+
+PokerStars Hand #sBQWPdJlZmo-0021: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 3483s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4875000 in chips)
+Seat 2: BECKER (1150000 in chips)
+Seat 3: WILSON (3975000 in chips)
+WILSON: posts the ante 60000
+BECKER: posts small blind 30000
+WILSON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Js 4s]
+Dealt to BECKER [Qs 8d]
+Dealt to WILSON [Ad Qd]
+SCHULMAN: raises 150000 to 150000
+BECKER: folds
+WILSON: calls 90000
+*** FLOP *** [6h 6c 9h]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [6h 6c 9h] [7s]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [6h 6c 9h 7s] [4h]
+WILSON: bets 90000
+SCHULMAN: calls 90000
+*** SUMMARY ***
+Board [6h 6c 9h 7s 4h]
+Seat 1: SCHULMAN showed [Js 4s]
+Seat 2: BECKER showed [Qs 8d]
+Seat 3: WILSON showed [Ad Qd]
+
+PokerStars Hand #sBQWPdJlZmo-0022: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 3644s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BECKER (1120000 in chips)
+Seat 2: WILSON (3675000 in chips)
+Seat 3: SCHULMAN (5205000 in chips)
+SCHULMAN: posts the ante 60000
+WILSON: posts small blind 30000
+SCHULMAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BECKER [Ad 5d]
+Dealt to WILSON [6d 5s]
+Dealt to SCHULMAN [9c 6s]
+BECKER: raises 120000 to 120000
+WILSON: folds
+SCHULMAN: calls 60000
+*** FLOP *** [5h 2d 3c]
+SCHULMAN: checks
+BECKER: bets 135000
+SCHULMAN: raises 315000 to 315000
+BECKER: raises 1000000 to 1000000 and is all-in
+SCHULMAN: folds
+*** SUMMARY ***
+Board [5h 2d 3c]
+Seat 1: BECKER showed [Ad 5d]
+Seat 2: WILSON showed [6d 5s]
+Seat 3: SCHULMAN showed [9c 6s]
+
+PokerStars Hand #sBQWPdJlZmo-0023: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (30000/60000) - video 3802s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3645000 in chips)
+Seat 2: SCHULMAN (4710000 in chips)
+Seat 3: BECKER (1645000 in chips)
+BECKER: posts the ante 60000
+SCHULMAN: posts small blind 30000
+BECKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILSON [Js 2s]
+Dealt to SCHULMAN [7h 6h]
+Dealt to BECKER [Kh 4d]
+WILSON: folds
+SCHULMAN: raises 180000 to 180000
+BECKER: raises 400000 to 400000
+SCHULMAN: calls 220000
+*** FLOP *** [Ad 5s 6c]
+SCHULMAN: checks
+BECKER: bets 190000
+SCHULMAN: calls 190000
+*** TURN *** [Ad 5s 6c] [2h]
+SCHULMAN: checks
+BECKER: bets 300000
+SCHULMAN: calls 300000
+*** RIVER *** [Ad 5s 6c 2h] [Jh]
+SCHULMAN: checks
+BECKER: bets 695000 and is all-in
+SCHULMAN: calls 695000
+*** SUMMARY ***
+Board [Ad 5s 6c 2h Jh]
+Seat 1: WILSON showed [Js 2s]
+Seat 2: SCHULMAN showed [7h 6h]
+Seat 3: BECKER showed [Kh 4d]
+
+PokerStars Hand #sBQWPdJlZmo-0024: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 4389s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3905000 in chips)
+Seat 2: SCHULMAN (6095000 in chips)
+SCHULMAN: posts the ante 80000
+WILSON: posts small blind 40000
+SCHULMAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WILSON [Kh Ts]
+Dealt to SCHULMAN [Qc 2c]
+WILSON: calls 40000
+SCHULMAN: checks
+*** FLOP *** [5c Js 5d]
+SCHULMAN: checks
+WILSON: bets 80000
+SCHULMAN: calls 80000
+*** TURN *** [5c Js 5d] [As]
+SCHULMAN: checks
+WILSON: checks
+*** RIVER *** [5c Js 5d As] [9s]
+SCHULMAN: checks
+WILSON: checks
+*** SUMMARY ***
+Board [5c Js 5d As 9s]
+Seat 1: WILSON showed [Kh Ts]
+Seat 2: SCHULMAN showed [Qc 2c]
+
+PokerStars Hand #sBQWPdJlZmo-0025: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 4538s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5855000 in chips)
+Seat 2: WILSON (4145000 in chips)
+WILSON: posts the ante 80000
+SCHULMAN: posts small blind 40000
+WILSON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [7s 6c]
+Dealt to WILSON [Kd 5s]
+SCHULMAN: calls 40000
+WILSON: checks
+*** FLOP *** [Td 5d 8s]
+WILSON: checks
+SCHULMAN: bets 200000
+WILSON: calls 200000
+*** TURN *** [Td 5d 8s] [8c]
+WILSON: bets 100000
+SCHULMAN: calls 100000
+*** RIVER *** [Td 5d 8s 8c] [Qd]
+WILSON: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [Td 5d 8s 8c Qd]
+Seat 1: SCHULMAN showed [7s 6c]
+Seat 2: WILSON showed [Kd 5s]
+
+PokerStars Hand #sBQWPdJlZmo-0026: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 4731s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4525000 in chips)
+Seat 2: SCHULMAN (5475000 in chips)
+SCHULMAN: posts the ante 80000
+WILSON: posts small blind 40000
+SCHULMAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WILSON [Ah 4s]
+Dealt to SCHULMAN [Th 2c]
+WILSON: calls 40000
+SCHULMAN: raises 650000 to 650000
+WILSON: raises 1300000 to 1300000
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Ah 4s]
+Seat 2: SCHULMAN showed [Th 2c]
+
+PokerStars Hand #sBQWPdJlZmo-0027: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 4848s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4745000 in chips)
+Seat 2: WILSON (5255000 in chips)
+WILSON: posts the ante 80000
+SCHULMAN: posts small blind 40000
+WILSON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [8c 6d]
+Dealt to WILSON [7d 3c]
+SCHULMAN: raises 240000 to 240000
+WILSON: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN showed [8c 6d]
+Seat 2: WILSON showed [7d 3c]
+
+PokerStars Hand #sBQWPdJlZmo-0028: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 4901s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (5095000 in chips)
+Seat 2: SCHULMAN (4905000 in chips)
+SCHULMAN: posts the ante 80000
+WILSON: posts small blind 40000
+SCHULMAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WILSON [3h 2s]
+Dealt to SCHULMAN [9s 7h]
+WILSON: calls 40000
+SCHULMAN: checks
+*** FLOP *** [Ac 9h 6h]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [Ac 9h 6h] [Jh]
+SCHULMAN: checks
+WILSON: bets 80000
+SCHULMAN: calls 80000
+*** RIVER *** [Ac 9h 6h Jh] [4h]
+SCHULMAN: checks
+WILSON: checks
+*** SUMMARY ***
+Board [Ac 9h 6h Jh 4h]
+Seat 1: WILSON showed [3h 2s]
+Seat 2: SCHULMAN showed [9s 7h]
+
+PokerStars Hand #sBQWPdJlZmo-0029: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5061s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5065000 in chips)
+Seat 2: WILSON (4935000 in chips)
+WILSON: posts the ante 80000
+SCHULMAN: posts small blind 40000
+WILSON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [9s 3d]
+Dealt to WILSON [Ks 6d]
+SCHULMAN: calls 40000
+WILSON: checks
+*** FLOP *** [Th 7c 6s]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [Th 7c 6s] [4d]
+WILSON: checks
+SCHULMAN: bets 300000
+WILSON: folds
+*** SUMMARY ***
+Board [Th 7c 6s 4d]
+Seat 1: SCHULMAN showed [9s 3d]
+Seat 2: WILSON showed [Ks 6d]
+
+PokerStars Hand #sBQWPdJlZmo-0030: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5193s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4775000 in chips)
+Seat 2: SCHULMAN (5225000 in chips)
+SCHULMAN: posts the ante 80000
+WILSON: posts small blind 40000
+SCHULMAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WILSON [Ah Th]
+Dealt to SCHULMAN [9s 7d]
+WILSON: raises 250000 to 250000
+SCHULMAN: calls 170000
+*** FLOP *** [Kd 4s Kc]
+SCHULMAN: checks
+WILSON: bets 125000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [Kd 4s Kc]
+Seat 1: WILSON showed [Ah Th]
+Seat 2: SCHULMAN showed [9s 7d]
+
+PokerStars Hand #sBQWPdJlZmo-0031: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5271s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4895000 in chips)
+Seat 2: WILSON (5105000 in chips)
+WILSON: posts the ante 80000
+SCHULMAN: posts small blind 40000
+WILSON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Ac 5h]
+Dealt to WILSON [Js 8d]
+SCHULMAN: calls 40000
+WILSON: checks
+*** FLOP *** [6c Ks Ts]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [6c Ks Ts] [3c]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [6c Ks Ts 3c] [4c]
+WILSON: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [6c Ks Ts 3c 4c]
+Seat 1: SCHULMAN showed [Ac 5h]
+Seat 2: WILSON showed [Js 8d]
+
+PokerStars Hand #sBQWPdJlZmo-0032: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5417s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4945000 in chips)
+Seat 2: SCHULMAN (5055000 in chips)
+SCHULMAN: posts the ante 80000
+WILSON: posts small blind 40000
+SCHULMAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WILSON [Qd 5s]
+Dealt to SCHULMAN [Ks 8c]
+WILSON: calls 40000
+SCHULMAN: checks
+*** FLOP *** [Td 7d 3h]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [Td 7d 3h] [Kh]
+SCHULMAN: bets 120000
+WILSON: folds
+*** SUMMARY ***
+Board [Td 7d 3h Kh]
+Seat 1: WILSON showed [Qd 5s]
+Seat 2: SCHULMAN showed [Ks 8c]
+
+PokerStars Hand #sBQWPdJlZmo-0033: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5700s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (5430000 in chips)
+Seat 2: SCHULMAN (4570000 in chips)
+SCHULMAN: posts the ante 80000
+WILSON: posts small blind 40000
+SCHULMAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WILSON [9h 9d]
+Dealt to SCHULMAN [9c 4c]
+WILSON: calls 40000
+SCHULMAN: checks
+*** FLOP *** [9s Js Tc]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [9s Js Tc] [7s]
+SCHULMAN: checks
+WILSON: bets 100000
+SCHULMAN: calls 100000
+*** RIVER *** [9s Js Tc 7s] [Ks]
+SCHULMAN: checks
+WILSON: checks
+*** SUMMARY ***
+Board [9s Js Tc 7s Ks]
+Seat 1: WILSON showed [9h 9d]
+Seat 2: SCHULMAN showed [9c 4c]
+
+PokerStars Hand #sBQWPdJlZmo-0034: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5828s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4310000 in chips)
+Seat 2: WILSON (5690000 in chips)
+WILSON: posts the ante 80000
+SCHULMAN: posts small blind 40000
+WILSON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Qc 4d]
+Dealt to WILSON [7d 3s]
+SCHULMAN: calls 40000
+WILSON: checks
+*** FLOP *** [9h Jd Ah]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [9h Jd Ah] [Jh]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [9h Jd Ah Jh] [6h]
+WILSON: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [9h Jd Ah Jh 6h]
+Seat 1: SCHULMAN showed [Qc 4d]
+Seat 2: WILSON showed [7d 3s]
+
+PokerStars Hand #sBQWPdJlZmo-0035: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 6080s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4630000 in chips)
+Seat 2: WILSON (5370000 in chips)
+WILSON: posts the ante 80000
+SCHULMAN: posts small blind 40000
+WILSON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Qs 7c]
+Dealt to WILSON [Qc 7h]
+SCHULMAN: calls 40000
+WILSON: raises 650000 to 650000
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN showed [Qs 7c]
+Seat 2: WILSON showed [Qc 7h]
+
+PokerStars Hand #sBQWPdJlZmo-0036: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 6194s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (5450000 in chips)
+Seat 2: SCHULMAN (4550000 in chips)
+SCHULMAN: posts the ante 100000
+WILSON: posts small blind 50000
+SCHULMAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WILSON [7c 3c]
+Dealt to SCHULMAN [Qd 9d]
+WILSON: raises 300000 to 300000
+SCHULMAN: calls 200000
+*** FLOP *** [2s 3d Tc]
+SCHULMAN: checks
+WILSON: bets 200000
+SCHULMAN: calls 200000
+*** TURN *** [2s 3d Tc] [Js]
+SCHULMAN: checks
+WILSON: checks
+*** RIVER *** [2s 3d Tc Js] [9c]
+SCHULMAN: bets 100000
+WILSON: calls 100000
+*** SUMMARY ***
+Board [2s 3d Tc Js 9c]
+Seat 1: WILSON showed [7c 3c]
+Seat 2: SCHULMAN showed [Qd 9d]
+
+PokerStars Hand #sBQWPdJlZmo-0037: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 6346s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5150000 in chips)
+Seat 2: WILSON (4850000 in chips)
+WILSON: posts the ante 100000
+SCHULMAN: posts small blind 50000
+WILSON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [8c 4h]
+Dealt to WILSON [As 7d]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [7h Ad 9c]
+WILSON: checks
+SCHULMAN: bets 125000
+WILSON: calls 125000
+*** TURN *** [7h Ad 9c] [Jh]
+WILSON: checks
+SCHULMAN: bets 375000
+WILSON: calls 375000
+*** RIVER *** [7h Ad 9c Jh] [4d]
+WILSON: checks
+SCHULMAN: bets 1800000
+WILSON: calls 1800000
+*** SUMMARY ***
+Board [7h Ad 9c Jh 4d]
+Seat 1: SCHULMAN showed [8c 4h]
+Seat 2: WILSON showed [As 7d]
+
+PokerStars Hand #sBQWPdJlZmo-0038: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 6555s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (7250000 in chips)
+Seat 2: SCHULMAN (2750000 in chips)
+SCHULMAN: posts the ante 100000
+WILSON: posts small blind 50000
+SCHULMAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WILSON [Ad 3s]
+Dealt to SCHULMAN [Kd 4d]
+WILSON: raises 2650000 to 2650000
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Ad 3s]
+Seat 2: SCHULMAN showed [Kd 4d]
+
+PokerStars Hand #sBQWPdJlZmo-0039: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 6593s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (2550000 in chips)
+Seat 2: WILSON (7450000 in chips)
+WILSON: posts the ante 100000
+SCHULMAN: posts small blind 50000
+WILSON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [As 3h]
+Dealt to WILSON [9h 6s]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [4c 8d Ks]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [4c 8d Ks] [5c]
+WILSON: bets 125000
+SCHULMAN: calls 125000
+*** RIVER *** [4c 8d Ks 5c] [5s]
+WILSON: bets 650000
+WILSON: raises 750000 to 750000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [4c 8d Ks 5c 5s]
+Seat 1: SCHULMAN showed [As 3h]
+Seat 2: WILSON showed [9h 6s]
+
+PokerStars Hand #sBQWPdJlZmo-0040: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 6780s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (7675000 in chips)
+Seat 2: SCHULMAN (2325000 in chips)
+SCHULMAN: posts the ante 100000
+WILSON: posts small blind 50000
+SCHULMAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WILSON [Js 7s]
+Dealt to SCHULMAN [7d 3h]
+WILSON: calls 50000
+SCHULMAN: checks
+*** FLOP *** [5c 8d 2c]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [5c 8d 2c] [Jd]
+SCHULMAN: bets 125000
+WILSON: raises 525000 to 525000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [5c 8d 2c Jd]
+Seat 1: WILSON showed [Js 7s]
+Seat 2: SCHULMAN showed [7d 3h]
+
+PokerStars Hand #sBQWPdJlZmo-0041: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 6895s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (2000000 in chips)
+Seat 2: WILSON (8000000 in chips)
+WILSON: posts the ante 100000
+SCHULMAN: posts small blind 50000
+WILSON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Kd Jh]
+Dealt to WILSON [4s 4d]
+SCHULMAN: calls 50000
+WILSON: raises 2000000 to 2000000
+SCHULMAN: calls 1900000 and is all-in
+*** FLOP *** [Th Ks 5c]
+WILSON: checks
+*** TURN *** [Th Ks 5c] [2d]
+WILSON: checks
+*** RIVER *** [Th Ks 5c 2d] [6s]
+*** SUMMARY ***
+Board [Th Ks 5c 2d 6s]
+Seat 1: SCHULMAN showed [Kd Jh]
+Seat 2: WILSON showed [4s 4d]
+
+PokerStars Hand #sBQWPdJlZmo-0042: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 7024s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (5900000 in chips)
+Seat 2: SCHULMAN (4100000 in chips)
+SCHULMAN: posts the ante 100000
+WILSON: posts small blind 50000
+SCHULMAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WILSON [6s 5h]
+Dealt to SCHULMAN [Qs Qc]
+WILSON: calls 50000
+SCHULMAN: raises 350000 to 350000
+WILSON: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [6s 5h]
+Seat 2: SCHULMAN showed [Qs Qc]
+
+PokerStars Hand #sBQWPdJlZmo-0043: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 7078s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4200000 in chips)
+Seat 2: WILSON (5800000 in chips)
+WILSON: posts the ante 100000
+SCHULMAN: posts small blind 50000
+WILSON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Ks 7c]
+Dealt to WILSON [Ah 6d]
+SCHULMAN: raises 250000 to 250000
+WILSON: calls 150000
+*** FLOP *** [Qs 8h 2h]
+WILSON: checks
+SCHULMAN: bets 150000
+WILSON: calls 150000
+*** TURN *** [Qs 8h 2h] [3c]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [Qs 8h 2h 3c] [2d]
+WILSON: checks
+SCHULMAN: checks
+*** SUMMARY ***
+Board [Qs 8h 2h 3c 2d]
+Seat 1: SCHULMAN showed [Ks 7c]
+Seat 2: WILSON showed [Ah 6d]
+
+PokerStars Hand #sBQWPdJlZmo-0044: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 7214s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (6200000 in chips)
+Seat 2: SCHULMAN (3800000 in chips)
+SCHULMAN: posts the ante 100000
+WILSON: posts small blind 50000
+SCHULMAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WILSON [8h 4h]
+Dealt to SCHULMAN [Ac Kc]
+WILSON: raises 250000 to 250000
+SCHULMAN: raises 825000 to 825000
+WILSON: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [8h 4h]
+Seat 2: SCHULMAN showed [Ac Kc]
+
+PokerStars Hand #sBQWPdJlZmo-0045: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 7317s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4050000 in chips)
+Seat 2: WILSON (5950000 in chips)
+WILSON: posts the ante 100000
+SCHULMAN: posts small blind 50000
+WILSON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Qc 2h]
+Dealt to WILSON [As 6d]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [6c 2d 8s]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [6c 2d 8s] [Qd]
+WILSON: checks
+SCHULMAN: bets 400000
+WILSON: calls 400000
+*** RIVER *** [6c 2d 8s Qd] [7h]
+WILSON: checks
+SCHULMAN: bets 875000
+WILSON: calls 875000
+*** SUMMARY ***
+Board [6c 2d 8s Qd 7h]
+Seat 1: SCHULMAN showed [Qc 2h]
+Seat 2: WILSON showed [As 6d]
+
+PokerStars Hand #sBQWPdJlZmo-0046: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 7607s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4475000 in chips)
+Seat 2: SCHULMAN (5525000 in chips)
+SCHULMAN: posts the ante 100000
+WILSON: posts small blind 50000
+SCHULMAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WILSON [Td 7s]
+Dealt to SCHULMAN [Js Jc]
+WILSON: calls 50000
+SCHULMAN: raises 400000 to 400000
+WILSON: calls 300000
+*** FLOP *** [3c 4h Ad]
+SCHULMAN: bets 225000
+WILSON: folds
+*** SUMMARY ***
+Board [3c 4h Ad]
+Seat 1: WILSON showed [Td 7s]
+Seat 2: SCHULMAN showed [Js Jc]
+
+PokerStars Hand #sBQWPdJlZmo-0047: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 7695s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5925000 in chips)
+Seat 2: WILSON (4075000 in chips)
+WILSON: posts the ante 100000
+SCHULMAN: posts small blind 50000
+WILSON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Qh 7c]
+Dealt to WILSON [Ah 5d]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [2d 6s Jh]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [2d 6s Jh] [6c]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [2d 6s Jh 6c] [8c]
+WILSON: bets 125000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [2d 6s Jh 6c 8c]
+Seat 1: SCHULMAN showed [Qh 7c]
+Seat 2: WILSON showed [Ah 5d]
+
+PokerStars Hand #sBQWPdJlZmo-0048: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (50000/100000) - video 7822s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4175000 in chips)
+Seat 2: SCHULMAN (5825000 in chips)
+SCHULMAN: posts the ante 100000
+WILSON: posts small blind 50000
+SCHULMAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WILSON [3s 3c]
+Dealt to SCHULMAN [7s 6s]
+WILSON: calls 50000
+SCHULMAN: checks
+*** FLOP *** [Js 8s 5d]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [Js 8s 5d] [9h]
+SCHULMAN: checks
+WILSON: checks
+*** RIVER *** [Js 8s 5d 9h] [As]
+SCHULMAN: checks
+WILSON: checks
+*** SUMMARY ***
+Board [Js 8s 5d 9h As]
+Seat 1: WILSON showed [3s 3c]
+Seat 2: SCHULMAN showed [7s 6s]
+
+PokerStars Hand #sBQWPdJlZmo-0049: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 7969s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5925000 in chips)
+Seat 2: WILSON (4075000 in chips)
+WILSON: posts the ante 125000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [9h 5s]
+Dealt to WILSON [9d 6d]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [As Kc 3s]
+WILSON: checks
+SCHULMAN: bets 375000
+WILSON: folds
+*** SUMMARY ***
+Board [As Kc 3s]
+Seat 1: SCHULMAN showed [9h 5s]
+Seat 2: WILSON showed [9d 6d]
+
+PokerStars Hand #sBQWPdJlZmo-0050: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 8053s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3825000 in chips)
+Seat 2: SCHULMAN (6175000 in chips)
+SCHULMAN: posts the ante 125000
+WILSON: posts small blind 75000
+SCHULMAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WILSON [Th 3s]
+Dealt to SCHULMAN [Qh 4s]
+WILSON: calls 50000
+SCHULMAN: checks
+*** FLOP *** [Td 7h Kd]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [Td 7h Kd] [2h]
+SCHULMAN: checks
+WILSON: checks
+*** RIVER *** [Td 7h Kd 2h] [6h]
+SCHULMAN: checks
+WILSON: bets 250000
+SCHULMAN: calls 250000
+*** SUMMARY ***
+Board [Td 7h Kd 2h 6h]
+Seat 1: WILSON showed [Th 3s]
+Seat 2: SCHULMAN showed [Qh 4s]
+
+PokerStars Hand #sBQWPdJlZmo-0051: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 8280s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5675000 in chips)
+Seat 2: WILSON (4325000 in chips)
+WILSON: posts the ante 125000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Kd 4c]
+Dealt to WILSON [9d 6c]
+SCHULMAN: calls 50000
+WILSON: raises 450000 to 450000
+SCHULMAN: calls 325000
+*** FLOP *** [Qh Js 5s]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [Qh Js 5s] [6s]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [Qh Js 5s 6s] [Qd]
+WILSON: bets 550000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [Qh Js 5s 6s Qd]
+Seat 1: SCHULMAN showed [Kd 4c]
+Seat 2: WILSON showed [9d 6c]
+
+PokerStars Hand #sBQWPdJlZmo-0052: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 8463s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4775000 in chips)
+Seat 2: SCHULMAN (5225000 in chips)
+SCHULMAN: posts the ante 125000
+WILSON: posts small blind 75000
+SCHULMAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WILSON [Qh 3s]
+Dealt to SCHULMAN [7c 3d]
+WILSON: raises 400000 to 400000
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Qh 3s]
+Seat 2: SCHULMAN showed [7c 3d]
+
+PokerStars Hand #sBQWPdJlZmo-0053: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 8502s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4975000 in chips)
+Seat 2: WILSON (5025000 in chips)
+WILSON: posts the ante 125000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Kc 9s]
+Dealt to WILSON [8c 7h]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [Js As 2s]
+WILSON: checks
+SCHULMAN: bets 125000
+WILSON: folds
+*** SUMMARY ***
+Board [Js As 2s]
+Seat 1: SCHULMAN showed [Kc 9s]
+Seat 2: WILSON showed [8c 7h]
+
+PokerStars Hand #sBQWPdJlZmo-0054: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 8584s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4775000 in chips)
+Seat 2: SCHULMAN (5225000 in chips)
+SCHULMAN: posts the ante 125000
+WILSON: posts small blind 75000
+SCHULMAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WILSON [7c 5d]
+Dealt to SCHULMAN [4d 3s]
+WILSON: calls 50000
+SCHULMAN: checks
+*** FLOP *** [3c 9c 5h]
+SCHULMAN: checks
+WILSON: bets 375000
+SCHULMAN: calls 375000
+*** TURN *** [3c 9c 5h] [Ts]
+SCHULMAN: checks
+WILSON: checks
+*** RIVER *** [3c 9c 5h Ts] [Qc]
+SCHULMAN: checks
+WILSON: checks
+*** SUMMARY ***
+Board [3c 9c 5h Ts Qc]
+Seat 1: WILSON showed [7c 5d]
+Seat 2: SCHULMAN showed [4d 3s]
+
+PokerStars Hand #sBQWPdJlZmo-0055: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 8751s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4600000 in chips)
+Seat 2: WILSON (5400000 in chips)
+WILSON: posts the ante 125000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Qd 6h]
+Dealt to WILSON [Ac 9d]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [8s 2h Ts]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [8s 2h Ts] [9h]
+WILSON: checks
+SCHULMAN: bets 375000
+WILSON: calls 375000
+*** RIVER *** [8s 2h Ts 9h] [Kh]
+WILSON: checks
+SCHULMAN: bets 1500000
+WILSON: calls 1500000
+*** SUMMARY ***
+Board [8s 2h Ts 9h Kh]
+Seat 1: SCHULMAN showed [Qd 6h]
+Seat 2: WILSON showed [Ac 9d]
+
+PokerStars Hand #sBQWPdJlZmo-0056: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 9255s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5075000 in chips)
+Seat 2: WILSON (4925000 in chips)
+WILSON: posts the ante 125000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Tc 6h]
+Dealt to WILSON [7d 4c]
+SCHULMAN: calls 50000
+WILSON: checks
+*** FLOP *** [9h Kd Qs]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [9h Kd Qs] [4s]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [9h Kd Qs 4s] [9d]
+WILSON: bets 175000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [9h Kd Qs 4s 9d]
+Seat 1: SCHULMAN showed [Tc 6h]
+Seat 2: WILSON showed [7d 4c]
+
+PokerStars Hand #sBQWPdJlZmo-0057: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 9589s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (4150000 in chips)
+Seat 2: SCHULMAN (5850000 in chips)
+SCHULMAN: posts the ante 125000
+WILSON: posts small blind 75000
+SCHULMAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WILSON [As Qd]
+Dealt to SCHULMAN [4h 3d]
+WILSON: raises 325000 to 325000
+*** SUMMARY ***
+Seat 1: WILSON showed [As Qd]
+Seat 2: SCHULMAN showed [4h 3d]
+
+PokerStars Hand #sBQWPdJlZmo-0058: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 9678s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (5600000 in chips)
+Seat 2: WILSON (4400000 in chips)
+WILSON: posts the ante 125000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Kc 4s]
+Dealt to WILSON [Ts 8d]
+SCHULMAN: raises 300000 to 300000
+WILSON: calls 175000
+*** FLOP *** [5d 6c 2c]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [5d 6c 2c] [Kd]
+WILSON: checks
+SCHULMAN: bets 450000
+WILSON: folds
+*** SUMMARY ***
+Board [5d 6c 2c Kd]
+Seat 1: SCHULMAN showed [Kc 4s]
+Seat 2: WILSON showed [Ts 8d]
+
+PokerStars Hand #sBQWPdJlZmo-0059: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/150000) - video 9822s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3975000 in chips)
+Seat 2: SCHULMAN (6025000 in chips)
+SCHULMAN: posts the ante 150000
+WILSON: posts small blind 75000
+SCHULMAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to WILSON [7c 6d]
+Dealt to SCHULMAN [7h 2c]
+WILSON: calls 75000
+SCHULMAN: raises 800000 to 800000
+WILSON: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [7c 6d]
+Seat 2: SCHULMAN showed [7h 2c]
+
+PokerStars Hand #sBQWPdJlZmo-0060: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/150000) - video 9895s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (6175000 in chips)
+Seat 2: WILSON (3825000 in chips)
+WILSON: posts the ante 150000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [5s 4h]
+Dealt to WILSON [4c 2h]
+SCHULMAN: calls 75000
+WILSON: checks
+*** FLOP *** [8c 3h 9s]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [8c 3h 9s] [Th]
+WILSON: checks
+SCHULMAN: checks
+*** RIVER *** [8c 3h 9s Th] [Qd]
+WILSON: bets 375000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [8c 3h 9s Th Qd]
+Seat 1: SCHULMAN showed [5s 4h]
+Seat 2: WILSON showed [4c 2h]
+
+PokerStars Hand #sBQWPdJlZmo-0061: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/150000) - video 10030s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3975000 in chips)
+Seat 2: SCHULMAN (6025000 in chips)
+SCHULMAN: posts the ante 150000
+WILSON: posts small blind 75000
+SCHULMAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to WILSON [Ac 3c]
+Dealt to SCHULMAN [8h 4c]
+WILSON: calls 75000
+SCHULMAN: checks
+*** FLOP *** [5h Jh 7d]
+SCHULMAN: checks
+WILSON: checks
+*** TURN *** [5h Jh 7d] [5s]
+SCHULMAN: bets 400000
+WILSON: folds
+*** SUMMARY ***
+Board [5h Jh 7d 5s]
+Seat 1: WILSON showed [Ac 3c]
+Seat 2: SCHULMAN showed [8h 4c]
+
+PokerStars Hand #sBQWPdJlZmo-0062: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/150000) - video 10142s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (6175000 in chips)
+Seat 2: WILSON (3825000 in chips)
+WILSON: posts the ante 150000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Ks 8s]
+Dealt to WILSON [5s 2d]
+SCHULMAN: calls 75000
+WILSON: checks
+*** FLOP *** [Qh Kh 6h]
+WILSON: checks
+SCHULMAN: checks
+*** TURN *** [Qh Kh 6h] [Ts]
+WILSON: checks
+SCHULMAN: bets 150000
+WILSON: folds
+*** SUMMARY ***
+Board [Qh Kh 6h Ts]
+Seat 1: SCHULMAN showed [Ks 8s]
+Seat 2: WILSON showed [5s 2d]
+
+PokerStars Hand #sBQWPdJlZmo-0063: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/150000) - video 10249s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WILSON (3525000 in chips)
+Seat 2: SCHULMAN (6475000 in chips)
+SCHULMAN: posts the ante 150000
+WILSON: posts small blind 75000
+SCHULMAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to WILSON [Ks Js]
+Dealt to SCHULMAN [Qc Ts]
+WILSON: raises 400000 to 400000
+SCHULMAN: calls 250000
+*** FLOP *** [Qd Ac Kh]
+SCHULMAN: checks
+WILSON: bets 250000
+SCHULMAN: calls 250000
+*** TURN *** [Qd Ac Kh] [Ah]
+SCHULMAN: checks
+WILSON: bets 900000
+SCHULMAN: calls 900000
+*** RIVER *** [Qd Ac Kh Ah] [7s]
+SCHULMAN: checks
+WILSON: checks
+*** SUMMARY ***
+Board [Qd Ac Kh Ah 7s]
+Seat 1: WILSON showed [Ks Js]
+Seat 2: SCHULMAN showed [Qc Ts]
+
+PokerStars Hand #sBQWPdJlZmo-0064: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/150000) - video 10475s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SCHULMAN (4775000 in chips)
+Seat 2: WILSON (5225000 in chips)
+WILSON: posts the ante 150000
+SCHULMAN: posts small blind 75000
+WILSON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Jh 8c]
+Dealt to WILSON [Ks Qh]
+SCHULMAN: raises 375000 to 375000
+WILSON: calls 225000
+*** FLOP *** [Qs Qd Ts]
+WILSON: checks
+SCHULMAN: bets 200000
+WILSON: calls 200000
+*** TURN *** [Qs Qd Ts] [Jc]
+WILSON: checks
+SCHULMAN: bets 450000
+WILSON: raises 1200000 to 1200000
+SCHULMAN: calls 750000
+*** RIVER *** [Qs Qd Ts Jc] [6c]
+WILSON: bets 3000000
+SCHULMAN: calls 3000000 and is all-in
+*** SUMMARY ***
+Board [Qs Qd Ts Jc 6c]
+Seat 1: SCHULMAN showed [Jh 8c]
+Seat 2: WILSON showed [Ks Qh]
+

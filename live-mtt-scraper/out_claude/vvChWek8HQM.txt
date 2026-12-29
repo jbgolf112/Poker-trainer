@@ -1,0 +1,2382 @@
+PokerStars Hand #vvChWek8HQM-0001: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 414s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ZAKI (560000 in chips)
+Seat 2: SIMAO (3325000 in chips)
+Seat 3: LINDE (745000 in chips)
+Seat 4: ZOBIAN (805000 in chips)
+Seat 5: SHORR (225000 in chips)
+Seat 6: BRUCH (1970000 in chips)
+BRUCH: posts the ante 40000
+SHORR: posts small blind 20000
+BRUCH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [Kh 8h]
+Dealt to SIMAO [Ah 4d]
+Dealt to LINDE [Ks 7d]
+Dealt to ZOBIAN [Js 8c]
+Dealt to SHORR [Kd 7h]
+Dealt to BRUCH [Ad 3h]
+ZAKI: folds
+SIMAO: raises 80000 to 80000
+LINDE: folds
+ZOBIAN: folds
+SHORR: folds
+BRUCH: calls 40000
+*** FLOP *** [Kc 5s 2s]
+BRUCH: checks
+SIMAO: bets 45000
+BRUCH: folds
+*** SUMMARY ***
+Board [Kc 5s 2s]
+Seat 1: ZAKI showed [Kh 8h]
+Seat 2: SIMAO showed [Ah 4d]
+Seat 3: LINDE showed [Ks 7d]
+Seat 4: ZOBIAN showed [Js 8c]
+Seat 5: SHORR showed [Kd 7h]
+Seat 6: BRUCH showed [Ad 3h]
+
+PokerStars Hand #vvChWek8HQM-0002: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 547s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SIMAO (3465000 in chips)
+Seat 2: LINDE (745000 in chips)
+Seat 3: ZOBIAN (805000 in chips)
+Seat 4: SHORR (205000 in chips)
+Seat 5: BRUCH (1850000 in chips)
+Seat 6: ZAKI (560000 in chips)
+ZAKI: posts the ante 40000
+BRUCH: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SIMAO [4d 2h]
+Dealt to LINDE [Qs Ts]
+Dealt to ZOBIAN [Kd Qd]
+Dealt to SHORR [Jh Th]
+Dealt to BRUCH [Ad 4c]
+Dealt to ZAKI [Kh 8h]
+SIMAO: folds
+LINDE: folds
+ZOBIAN: folds
+SHORR: raises 190000 to 190000
+BRUCH: raises 520000 to 520000
+ZAKI: folds
+SHORR: calls 15000 and is all-in
+*** FLOP *** [6c 2c 9c]
+BRUCH: checks
+*** TURN *** [6c 2c 9c] [3s]
+BRUCH: checks
+*** RIVER *** [6c 2c 9c 3s] [3c]
+*** SUMMARY ***
+Board [6c 2c 9c 3s 3c]
+Seat 1: SIMAO showed [4d 2h]
+Seat 2: LINDE showed [Qs Ts]
+Seat 3: ZOBIAN showed [Kd Qd]
+Seat 4: SHORR showed [Jh Th]
+Seat 5: BRUCH showed [Ad 4c]
+Seat 6: ZAKI showed [Kh 8h]
+
+PokerStars Hand #vvChWek8HQM-0003: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 717s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LINDE (745000 in chips)
+Seat 2: ZOBIAN (805000 in chips)
+Seat 3: BRUCH (2135000 in chips)
+Seat 4: ZAKI (480000 in chips)
+Seat 5: SIMAO (3465000 in chips)
+SIMAO: posts the ante 40000
+ZAKI: posts small blind 20000
+SIMAO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LINDE [Qs Ts]
+Dealt to ZOBIAN [Kd Qd]
+Dealt to BRUCH [Kc 5d]
+Dealt to ZAKI [8s 2s]
+Dealt to SIMAO [7c 5c]
+LINDE: raises 85000 to 85000
+ZOBIAN: raises 405000 to 405000
+BRUCH: folds
+ZAKI: folds
+SIMAO: folds
+LINDE: folds
+*** SUMMARY ***
+Seat 1: LINDE showed [Qs Ts]
+Seat 2: ZOBIAN showed [Kd Qd]
+Seat 3: BRUCH showed [Kc 5d]
+Seat 4: ZAKI showed [8s 2s]
+Seat 5: SIMAO showed [7c 5c]
+
+PokerStars Hand #vvChWek8HQM-0004: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 770s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZOBIAN (990000 in chips)
+Seat 2: BRUCH (2135000 in chips)
+Seat 3: ZAKI (460000 in chips)
+Seat 4: SIMAO (3385000 in chips)
+Seat 5: LINDE (660000 in chips)
+LINDE: posts the ante 40000
+SIMAO: posts small blind 20000
+LINDE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZOBIAN [9d 8h]
+Dealt to BRUCH [Qh 7c]
+Dealt to ZAKI [Kc Qs]
+Dealt to SIMAO [6c 2d]
+Dealt to LINDE [Th 6s]
+ZOBIAN: folds
+BRUCH: folds
+ZAKI: raises 360000 to 360000
+SIMAO: folds
+LINDE: folds
+*** SUMMARY ***
+Seat 1: ZOBIAN showed [9d 8h]
+Seat 2: BRUCH showed [Qh 7c]
+Seat 3: ZAKI showed [Kc Qs]
+Seat 4: SIMAO showed [6c 2d]
+Seat 5: LINDE showed [Th 6s]
+
+PokerStars Hand #vvChWek8HQM-0005: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 835s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRUCH (2135000 in chips)
+Seat 2: ZAKI (560000 in chips)
+Seat 3: SIMAO (3365000 in chips)
+Seat 4: LINDE (580000 in chips)
+Seat 5: ZOBIAN (990000 in chips)
+ZOBIAN: posts the ante 40000
+LINDE: posts small blind 20000
+ZOBIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BRUCH [Ac 4s]
+Dealt to ZAKI [9s 9d]
+Dealt to SIMAO [Jh 2c]
+Dealt to LINDE [Ts 5c]
+Dealt to ZOBIAN [As Tc]
+BRUCH: folds
+ZAKI: raises 400000 to 400000
+SIMAO: folds
+LINDE: folds
+ZOBIAN: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Ac 4s]
+Seat 2: ZAKI showed [9s 9d]
+Seat 3: SIMAO showed [Jh 2c]
+Seat 4: LINDE showed [Ts 5c]
+Seat 5: ZOBIAN showed [As Tc]
+
+PokerStars Hand #vvChWek8HQM-0006: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 944s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (660000 in chips)
+Seat 2: SIMAO (3365000 in chips)
+Seat 3: LINDE (560000 in chips)
+Seat 4: ZOBIAN (910000 in chips)
+Seat 5: BRUCH (2135000 in chips)
+BRUCH: posts the ante 40000
+ZOBIAN: posts small blind 20000
+BRUCH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [Kh Ts]
+Dealt to SIMAO [Qh 3h]
+Dealt to LINDE [9s 9c]
+Dealt to ZOBIAN [Jd 6s]
+Dealt to BRUCH [Jh 4s]
+ZAKI: folds
+SIMAO: raises 80000 to 80000
+LINDE: raises 500000 to 500000
+ZOBIAN: folds
+BRUCH: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Kh Ts]
+Seat 2: SIMAO showed [Qh 3h]
+Seat 3: LINDE showed [9s 9c]
+Seat 4: ZOBIAN showed [Jd 6s]
+Seat 5: BRUCH showed [Jh 4s]
+
+PokerStars Hand #vvChWek8HQM-0007: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1032s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SIMAO (3285000 in chips)
+Seat 2: LINDE (740000 in chips)
+Seat 3: ZOBIAN (890000 in chips)
+Seat 4: BRUCH (2055000 in chips)
+Seat 5: ZAKI (660000 in chips)
+ZAKI: posts the ante 40000
+BRUCH: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SIMAO [7s 7h]
+Dealt to LINDE [Ac Kh]
+Dealt to ZOBIAN [9h 5d]
+Dealt to BRUCH [Qc 6h]
+Dealt to ZAKI [7d 3c]
+SIMAO: raises 80000 to 80000
+LINDE: raises 500000 to 500000
+ZOBIAN: folds
+BRUCH: folds
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [7s 7h]
+Seat 2: LINDE showed [Ac Kh]
+Seat 3: ZOBIAN showed [9h 5d]
+Seat 4: BRUCH showed [Qc 6h]
+Seat 5: ZAKI showed [7d 3c]
+
+PokerStars Hand #vvChWek8HQM-0008: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1113s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LINDE (920000 in chips)
+Seat 2: ZOBIAN (890000 in chips)
+Seat 3: BRUCH (2035000 in chips)
+Seat 4: ZAKI (580000 in chips)
+Seat 5: SIMAO (3205000 in chips)
+SIMAO: posts the ante 40000
+ZAKI: posts small blind 20000
+SIMAO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LINDE [Ad 6h]
+Dealt to ZOBIAN [Ah 3c]
+Dealt to BRUCH [9d 2h]
+Dealt to ZAKI [9h 6c]
+Dealt to SIMAO [Kd 2d]
+LINDE: folds
+ZOBIAN: folds
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: LINDE showed [Ad 6h]
+Seat 2: ZOBIAN showed [Ah 3c]
+Seat 3: BRUCH showed [9d 2h]
+Seat 4: ZAKI showed [9h 6c]
+Seat 5: SIMAO showed [Kd 2d]
+
+PokerStars Hand #vvChWek8HQM-0009: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1163s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZOBIAN (890000 in chips)
+Seat 2: BRUCH (2035000 in chips)
+Seat 3: ZAKI (560000 in chips)
+Seat 4: SIMAO (3225000 in chips)
+Seat 5: LINDE (920000 in chips)
+LINDE: posts the ante 40000
+SIMAO: posts small blind 20000
+LINDE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZOBIAN [Kh Td]
+Dealt to BRUCH [Ad 9s]
+Dealt to ZAKI [Kd 5c]
+Dealt to SIMAO [4h 2d]
+Dealt to LINDE [Ts 6c]
+ZOBIAN: folds
+BRUCH: raises 80000 to 80000
+ZAKI: folds
+SIMAO: folds
+LINDE: folds
+*** SUMMARY ***
+Seat 1: ZOBIAN showed [Kh Td]
+Seat 2: BRUCH showed [Ad 9s]
+Seat 3: ZAKI showed [Kd 5c]
+Seat 4: SIMAO showed [4h 2d]
+Seat 5: LINDE showed [Ts 6c]
+
+PokerStars Hand #vvChWek8HQM-0010: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1232s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRUCH (2135000 in chips)
+Seat 2: ZAKI (560000 in chips)
+Seat 3: SIMAO (3205000 in chips)
+Seat 4: LINDE (840000 in chips)
+Seat 5: ZOBIAN (890000 in chips)
+ZOBIAN: posts the ante 40000
+LINDE: posts small blind 20000
+ZOBIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BRUCH [6d 3h]
+Dealt to ZAKI [Qd 2d]
+Dealt to SIMAO [Kc 9h]
+Dealt to LINDE [8s 7h]
+Dealt to ZOBIAN [6s 3s]
+BRUCH: folds
+ZAKI: folds
+SIMAO: raises 80000 to 80000
+LINDE: folds
+ZOBIAN: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [6d 3h]
+Seat 2: ZAKI showed [Qd 2d]
+Seat 3: SIMAO showed [Kc 9h]
+Seat 4: LINDE showed [8s 7h]
+Seat 5: ZOBIAN showed [6s 3s]
+
+PokerStars Hand #vvChWek8HQM-0011: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1313s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (560000 in chips)
+Seat 2: SIMAO (3305000 in chips)
+Seat 3: LINDE (820000 in chips)
+Seat 4: ZOBIAN (810000 in chips)
+Seat 5: BRUCH (2135000 in chips)
+BRUCH: posts the ante 40000
+ZOBIAN: posts small blind 20000
+BRUCH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SIMAO [Tc 6h]
+Dealt to LINDE [9h 3c]
+Dealt to ZOBIAN [7s 4c]
+Dealt to BRUCH [Ac 8s]
+ZAKI: folds
+SIMAO: folds
+LINDE: folds
+ZOBIAN: folds
+*** SUMMARY ***
+Seat 1: ZAKI
+Seat 2: SIMAO showed [Tc 6h]
+Seat 3: LINDE showed [9h 3c]
+Seat 4: ZOBIAN showed [7s 4c]
+Seat 5: BRUCH showed [Ac 8s]
+
+PokerStars Hand #vvChWek8HQM-0012: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1348s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SIMAO (3305000 in chips)
+Seat 2: LINDE (820000 in chips)
+Seat 3: ZOBIAN (790000 in chips)
+Seat 4: BRUCH (2155000 in chips)
+Seat 5: ZAKI (560000 in chips)
+ZAKI: posts the ante 40000
+BRUCH: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SIMAO [8h 7d]
+Dealt to LINDE [Jd 8s]
+Dealt to ZOBIAN [As 5h]
+Dealt to BRUCH [Qd 3d]
+Dealt to ZAKI [Ah Ac]
+SIMAO: folds
+LINDE: folds
+ZOBIAN: folds
+BRUCH: raises 80000 to 80000
+ZAKI: raises 190000 to 190000
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [8h 7d]
+Seat 2: LINDE showed [Jd 8s]
+Seat 3: ZOBIAN showed [As 5h]
+Seat 4: BRUCH showed [Qd 3d]
+Seat 5: ZAKI showed [Ah Ac]
+
+PokerStars Hand #vvChWek8HQM-0013: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1523s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZOBIAN (790000 in chips)
+Seat 2: BRUCH (2075000 in chips)
+Seat 3: ZAKI (620000 in chips)
+Seat 4: SIMAO (3325000 in chips)
+Seat 5: LINDE (820000 in chips)
+LINDE: posts the ante 40000
+SIMAO: posts small blind 20000
+LINDE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZOBIAN [Kd 2d]
+Dealt to BRUCH [Ts 5h]
+Dealt to ZAKI [6d 4c]
+Dealt to SIMAO [9d 3s]
+Dealt to LINDE [Js 8h]
+ZOBIAN: folds
+BRUCH: folds
+ZAKI: folds
+SIMAO: raises 100000 to 100000
+LINDE: folds
+*** SUMMARY ***
+Seat 1: ZOBIAN showed [Kd 2d]
+Seat 2: BRUCH showed [Ts 5h]
+Seat 3: ZAKI showed [6d 4c]
+Seat 4: SIMAO showed [9d 3s]
+Seat 5: LINDE showed [Js 8h]
+
+PokerStars Hand #vvChWek8HQM-0014: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1606s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRUCH (2075000 in chips)
+Seat 2: ZAKI (620000 in chips)
+Seat 3: SIMAO (3405000 in chips)
+Seat 4: LINDE (740000 in chips)
+Seat 5: ZOBIAN (790000 in chips)
+ZOBIAN: posts the ante 40000
+LINDE: posts small blind 20000
+ZOBIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BRUCH [Kc Th]
+Dealt to ZAKI [Ac Jd]
+Dealt to SIMAO [Qs 3h]
+Dealt to LINDE [4d 4c]
+Dealt to ZOBIAN [Qd 5c]
+BRUCH: raises 120000 to 120000
+ZAKI: raises 500000 to 500000
+SIMAO: folds
+LINDE: folds
+ZOBIAN: folds
+BRUCH: raises 620000 to 620000
+ZAKI: calls 120000 and is all-in
+*** FLOP *** [Ad Jc 8s]
+BRUCH: checks
+*** TURN *** [Ad Jc 8s] [7h]
+BRUCH: checks
+*** SUMMARY ***
+Board [Ad Jc 8s 7h]
+Seat 1: BRUCH showed [Kc Th]
+Seat 2: ZAKI showed [Ac Jd]
+Seat 3: SIMAO showed [Qs 3h]
+Seat 4: LINDE showed [4d 4c]
+Seat 5: ZOBIAN showed [Qd 5c]
+
+PokerStars Hand #vvChWek8HQM-0015: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 1818s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (1340000 in chips)
+Seat 2: SIMAO (3405000 in chips)
+Seat 3: LINDE (720000 in chips)
+Seat 4: ZOBIAN (710000 in chips)
+Seat 5: BRUCH (1455000 in chips)
+BRUCH: posts the ante 40000
+ZOBIAN: posts small blind 20000
+BRUCH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [8s 4d]
+Dealt to SIMAO [Kc 8h]
+Dealt to LINDE [Kh 6h]
+Dealt to ZOBIAN [Ks 7h]
+Dealt to BRUCH [As 8d]
+ZAKI: folds
+SIMAO: raises 80000 to 80000
+LINDE: folds
+ZOBIAN: folds
+BRUCH: calls 40000
+*** FLOP *** [3c 3s 5c]
+BRUCH: checks
+SIMAO: bets 45000
+BRUCH: calls 45000
+*** TURN *** [3c 3s 5c] [2d]
+BRUCH: checks
+SIMAO: checks
+*** RIVER *** [3c 3s 5c 2d] [7c]
+BRUCH: bets 80000
+SIMAO: calls 80000
+*** SUMMARY ***
+Board [3c 3s 5c 2d 7c]
+Seat 1: ZAKI showed [8s 4d]
+Seat 2: SIMAO showed [Kc 8h]
+Seat 3: LINDE showed [Kh 6h]
+Seat 4: ZOBIAN showed [Ks 7h]
+Seat 5: BRUCH showed [As 8d]
+
+PokerStars Hand #vvChWek8HQM-0016: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 2040s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SIMAO (3280000 in chips)
+Seat 2: LINDE (720000 in chips)
+Seat 3: ZOBIAN (690000 in chips)
+Seat 4: BRUCH (1600000 in chips)
+Seat 5: ZAKI (1340000 in chips)
+ZAKI: posts the ante 40000
+BRUCH: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SIMAO [Ts 4s]
+Dealt to LINDE [5h 3h]
+Dealt to ZOBIAN [Kh Tc]
+Dealt to BRUCH [7c 5d]
+Dealt to ZAKI [7s 2s]
+SIMAO: raises 80000 to 80000
+LINDE: folds
+ZOBIAN: folds
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Ts 4s]
+Seat 2: LINDE showed [5h 3h]
+Seat 3: ZOBIAN showed [Kh Tc]
+Seat 4: BRUCH showed [7c 5d]
+Seat 5: ZAKI showed [7s 2s]
+
+PokerStars Hand #vvChWek8HQM-0017: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 2091s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LINDE (720000 in chips)
+Seat 2: ZOBIAN (690000 in chips)
+Seat 3: BRUCH (1580000 in chips)
+Seat 4: ZAKI (1260000 in chips)
+Seat 5: SIMAO (3380000 in chips)
+SIMAO: posts the ante 40000
+ZAKI: posts small blind 20000
+SIMAO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LINDE [3h 3d]
+Dealt to ZOBIAN [8d 4h]
+Dealt to BRUCH [7s 7c]
+Dealt to ZAKI [Jh 5d]
+Dealt to SIMAO [Kd Tc]
+LINDE: folds
+ZOBIAN: folds
+BRUCH: raises 80000 to 80000
+ZAKI: folds
+SIMAO: calls 40000
+*** FLOP *** [Js Kh 8s]
+SIMAO: checks
+BRUCH: checks
+*** TURN *** [Js Kh 8s] [Qs]
+SIMAO: checks
+BRUCH: checks
+*** RIVER *** [Js Kh 8s Qs] [2h]
+SIMAO: bets 330000
+BRUCH: folds
+*** SUMMARY ***
+Board [Js Kh 8s Qs 2h]
+Seat 1: LINDE showed [3h 3d]
+Seat 2: ZOBIAN showed [8d 4h]
+Seat 3: BRUCH showed [7s 7c]
+Seat 4: ZAKI showed [Jh 5d]
+Seat 5: SIMAO showed [Kd Tc]
+
+PokerStars Hand #vvChWek8HQM-0018: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 2301s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZOBIAN (690000 in chips)
+Seat 2: BRUCH (1500000 in chips)
+Seat 3: ZAKI (1240000 in chips)
+Seat 4: SIMAO (3480000 in chips)
+Seat 5: LINDE (720000 in chips)
+LINDE: posts the ante 40000
+SIMAO: posts small blind 20000
+LINDE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZOBIAN [Qs 3h]
+Dealt to BRUCH [Ac Th]
+Dealt to ZAKI [Kh 3d]
+Dealt to SIMAO [Ah Ks]
+Dealt to LINDE [Qc 2d]
+ZOBIAN: folds
+BRUCH: raises 80000 to 80000
+ZAKI: folds
+SIMAO: raises 1500000 to 1500000
+LINDE: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZOBIAN showed [Qs 3h]
+Seat 2: BRUCH showed [Ac Th]
+Seat 3: ZAKI showed [Kh 3d]
+Seat 4: SIMAO showed [Ah Ks]
+Seat 5: LINDE showed [Qc 2d]
+
+PokerStars Hand #vvChWek8HQM-0019: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 2421s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRUCH (1420000 in chips)
+Seat 2: ZAKI (1240000 in chips)
+Seat 3: SIMAO (3640000 in chips)
+Seat 4: LINDE (640000 in chips)
+Seat 5: ZOBIAN (690000 in chips)
+ZOBIAN: posts the ante 40000
+LINDE: posts small blind 20000
+ZOBIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [6c 2d]
+Dealt to SIMAO [3h 3d]
+Dealt to LINDE [Ks Jd]
+Dealt to ZOBIAN [Jh 2h]
+BRUCH: folds
+ZAKI: folds
+SIMAO: raises 650000 to 650000
+LINDE: folds
+ZOBIAN: folds
+*** SUMMARY ***
+Seat 1: BRUCH
+Seat 2: ZAKI showed [6c 2d]
+Seat 3: SIMAO showed [3h 3d]
+Seat 4: LINDE showed [Ks Jd]
+Seat 5: ZOBIAN showed [Jh 2h]
+
+PokerStars Hand #vvChWek8HQM-0020: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 2486s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (1240000 in chips)
+Seat 2: SIMAO (3740000 in chips)
+Seat 3: LINDE (620000 in chips)
+Seat 4: ZOBIAN (610000 in chips)
+Seat 5: BRUCH (1420000 in chips)
+BRUCH: posts the ante 40000
+ZOBIAN: posts small blind 20000
+BRUCH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [9h 8c]
+Dealt to SIMAO [Ad 4d]
+Dealt to LINDE [8d 4h]
+Dealt to ZOBIAN [Jh 5c]
+Dealt to BRUCH [Js 5d]
+ZAKI: folds
+SIMAO: raises 80000 to 80000
+LINDE: folds
+ZOBIAN: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [9h 8c]
+Seat 2: SIMAO showed [Ad 4d]
+Seat 3: LINDE showed [8d 4h]
+Seat 4: ZOBIAN showed [Jh 5c]
+Seat 5: BRUCH showed [Js 5d]
+
+PokerStars Hand #vvChWek8HQM-0021: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (20000/40000) - video 2543s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SIMAO (3840000 in chips)
+Seat 2: LINDE (620000 in chips)
+Seat 3: ZOBIAN (590000 in chips)
+Seat 4: BRUCH (1340000 in chips)
+Seat 5: ZAKI (1240000 in chips)
+ZAKI: posts the ante 40000
+BRUCH: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SIMAO [4d 3c]
+Dealt to LINDE [Ad 5s]
+Dealt to ZOBIAN [Qd Tc]
+Dealt to BRUCH [Ks Ts]
+Dealt to ZAKI [7c 3h]
+SIMAO: folds
+LINDE: raises 80000 to 80000
+ZOBIAN: folds
+BRUCH: raises 1200000 to 1200000
+ZAKI: folds
+LINDE: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [4d 3c]
+Seat 2: LINDE showed [Ad 5s]
+Seat 3: ZOBIAN showed [Qd Tc]
+Seat 4: BRUCH showed [Ks Ts]
+Seat 5: ZAKI showed [7c 3h]
+
+PokerStars Hand #vvChWek8HQM-0022: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 2631s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LINDE (540000 in chips)
+Seat 2: ZOBIAN (590000 in chips)
+Seat 3: BRUCH (1500000 in chips)
+Seat 4: ZAKI (1160000 in chips)
+Seat 5: SIMAO (3840000 in chips)
+SIMAO: posts the ante 50000
+ZAKI: posts small blind 25000
+SIMAO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LINDE [Jh 2h]
+Dealt to ZOBIAN [Qs Qd]
+Dealt to BRUCH [9s 9h]
+Dealt to ZAKI [Ts 7c]
+Dealt to SIMAO [Ac 2d]
+LINDE: folds
+ZOBIAN: raises 100000 to 100000
+BRUCH: raises 1500000 to 1500000 and is all-in
+ZAKI: folds
+SIMAO: folds
+ZOBIAN: calls 490000 and is all-in
+*** FLOP *** [6d Ad Th]
+*** TURN *** [6d Ad Th] [7h]
+*** RIVER *** [6d Ad Th 7h] [8d]
+*** SUMMARY ***
+Board [6d Ad Th 7h 8d]
+Seat 1: LINDE showed [Jh 2h]
+Seat 2: ZOBIAN showed [Qs Qd]
+Seat 3: BRUCH showed [9s 9h]
+Seat 4: ZAKI showed [Ts 7c]
+Seat 5: SIMAO showed [Ac 2d]
+
+PokerStars Hand #vvChWek8HQM-0023: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 2778s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BRUCH (2215000 in chips)
+Seat 2: ZAKI (1135000 in chips)
+Seat 3: SIMAO (3740000 in chips)
+Seat 4: LINDE (540000 in chips)
+LINDE: posts the ante 50000
+SIMAO: posts small blind 25000
+LINDE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRUCH [Jh 5d]
+Dealt to ZAKI [Kc Td]
+Dealt to SIMAO [Ac Kh]
+Dealt to LINDE [Th 6c]
+BRUCH: folds
+ZAKI: raises 100000 to 100000
+SIMAO: raises 300000 to 300000
+LINDE: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Jh 5d]
+Seat 2: ZAKI showed [Kc Td]
+Seat 3: SIMAO showed [Ac Kh]
+Seat 4: LINDE showed [Th 6c]
+
+PokerStars Hand #vvChWek8HQM-0024: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 2886s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1035000 in chips)
+Seat 2: SIMAO (3940000 in chips)
+Seat 3: LINDE (440000 in chips)
+Seat 4: BRUCH (2215000 in chips)
+BRUCH: posts the ante 50000
+LINDE: posts small blind 25000
+BRUCH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ZAKI [6s 5c]
+Dealt to SIMAO [8d 4h]
+Dealt to LINDE [Jh 3d]
+Dealt to BRUCH [Ad 3c]
+ZAKI: folds
+SIMAO: folds
+LINDE: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [6s 5c]
+Seat 2: SIMAO showed [8d 4h]
+Seat 3: LINDE showed [Jh 3d]
+Seat 4: BRUCH showed [Ad 3c]
+
+PokerStars Hand #vvChWek8HQM-0025: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 2934s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SIMAO (3940000 in chips)
+Seat 2: LINDE (415000 in chips)
+Seat 3: BRUCH (2240000 in chips)
+Seat 4: ZAKI (1035000 in chips)
+ZAKI: posts the ante 50000
+BRUCH: posts small blind 25000
+ZAKI: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMAO [8d 7d]
+Dealt to LINDE [Qs 2d]
+Dealt to BRUCH [Kd 3s]
+Dealt to ZAKI [9h 6h]
+SIMAO: raises 100000 to 100000
+LINDE: folds
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [8d 7d]
+Seat 2: LINDE showed [Qs 2d]
+Seat 3: BRUCH showed [Kd 3s]
+Seat 4: ZAKI showed [9h 6h]
+
+PokerStars Hand #vvChWek8HQM-0026: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3011s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LINDE (415000 in chips)
+Seat 2: BRUCH (2215000 in chips)
+Seat 3: ZAKI (935000 in chips)
+Seat 4: SIMAO (4065000 in chips)
+SIMAO: posts the ante 50000
+ZAKI: posts small blind 25000
+SIMAO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LINDE [Js 6d]
+Dealt to BRUCH [9d 5s]
+Dealt to ZAKI [Ac 5d]
+Dealt to SIMAO [Qd 2c]
+LINDE: folds
+BRUCH: folds
+ZAKI: calls 25000
+SIMAO: checks
+*** FLOP *** [3d Qs Ad]
+ZAKI: bets 60000
+SIMAO: calls 60000
+*** TURN *** [3d Qs Ad] [8c]
+ZAKI: bets 215000
+SIMAO: calls 215000
+*** RIVER *** [3d Qs Ad 8c] [9s]
+ZAKI: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [3d Qs Ad 8c 9s]
+Seat 1: LINDE showed [Js 6d]
+Seat 2: BRUCH showed [9d 5s]
+Seat 3: ZAKI showed [Ac 5d]
+Seat 4: SIMAO showed [Qd 2c]
+
+PokerStars Hand #vvChWek8HQM-0027: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3263s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BRUCH (2215000 in chips)
+Seat 2: ZAKI (1310000 in chips)
+Seat 3: SIMAO (3690000 in chips)
+Seat 4: LINDE (415000 in chips)
+LINDE: posts the ante 50000
+SIMAO: posts small blind 25000
+LINDE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRUCH [Jh 3d]
+Dealt to ZAKI [As 7c]
+Dealt to SIMAO [7d 2d]
+Dealt to LINDE [Js 7s]
+BRUCH: folds
+ZAKI: folds
+SIMAO: raises 365000 to 365000
+LINDE: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Jh 3d]
+Seat 2: ZAKI showed [As 7c]
+Seat 3: SIMAO showed [7d 2d]
+Seat 4: LINDE showed [Js 7s]
+
+PokerStars Hand #vvChWek8HQM-0028: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3356s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1310000 in chips)
+Seat 2: SIMAO (3790000 in chips)
+Seat 3: LINDE (315000 in chips)
+Seat 4: BRUCH (2215000 in chips)
+BRUCH: posts the ante 50000
+LINDE: posts small blind 25000
+BRUCH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ZAKI [8s 6h]
+Dealt to SIMAO [Kc 7c]
+Dealt to LINDE [Jh 4h]
+Dealt to BRUCH [Jc 8h]
+ZAKI: folds
+SIMAO: raises 100000 to 100000
+LINDE: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [8s 6h]
+Seat 2: SIMAO showed [Kc 7c]
+Seat 3: LINDE showed [Jh 4h]
+Seat 4: BRUCH showed [Jc 8h]
+
+PokerStars Hand #vvChWek8HQM-0029: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3421s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SIMAO (3915000 in chips)
+Seat 2: LINDE (290000 in chips)
+Seat 3: BRUCH (2115000 in chips)
+Seat 4: ZAKI (1310000 in chips)
+ZAKI: posts the ante 50000
+BRUCH: posts small blind 25000
+ZAKI: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMAO [Kh 7h]
+Dealt to BRUCH [9h 2h]
+Dealt to ZAKI [9d 4c]
+LINDE: folds
+ZAKI: checks
+SIMAO: raises 100000 to 100000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Kh 7h]
+Seat 2: LINDE
+Seat 3: BRUCH showed [9h 2h]
+Seat 4: ZAKI showed [9d 4c]
+
+PokerStars Hand #vvChWek8HQM-0030: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3454s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LINDE (290000 in chips)
+Seat 2: BRUCH (2090000 in chips)
+Seat 3: ZAKI (1210000 in chips)
+Seat 4: SIMAO (4040000 in chips)
+SIMAO: posts the ante 50000
+ZAKI: posts small blind 25000
+SIMAO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LINDE [Jh 4c]
+Dealt to BRUCH [Kd Jc]
+Dealt to ZAKI [As Jd]
+Dealt to SIMAO [6s 3h]
+LINDE: folds
+BRUCH: raises 100000 to 100000
+ZAKI: raises 1000000 to 1000000
+SIMAO: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: LINDE showed [Jh 4c]
+Seat 2: BRUCH showed [Kd Jc]
+Seat 3: ZAKI showed [As Jd]
+Seat 4: SIMAO showed [6s 3h]
+
+PokerStars Hand #vvChWek8HQM-0031: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3557s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BRUCH (1990000 in chips)
+Seat 2: ZAKI (1410000 in chips)
+Seat 3: SIMAO (3940000 in chips)
+Seat 4: LINDE (290000 in chips)
+LINDE: posts the ante 50000
+SIMAO: posts small blind 25000
+LINDE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRUCH [Jd 9s]
+Dealt to ZAKI [Qc 5c]
+Dealt to SIMAO [6s 4c]
+Dealt to LINDE [6h 4h]
+BRUCH: folds
+ZAKI: folds
+SIMAO: raises 240000 to 240000
+LINDE: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Jd 9s]
+Seat 2: ZAKI showed [Qc 5c]
+Seat 3: SIMAO showed [6s 4c]
+Seat 4: LINDE showed [6h 4h]
+
+PokerStars Hand #vvChWek8HQM-0032: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3631s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1410000 in chips)
+Seat 2: SIMAO (4040000 in chips)
+Seat 3: LINDE (190000 in chips)
+Seat 4: BRUCH (1990000 in chips)
+BRUCH: posts the ante 50000
+LINDE: posts small blind 25000
+BRUCH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ZAKI [7d 4d]
+Dealt to SIMAO [Js Jc]
+Dealt to LINDE [Qh 7c]
+Dealt to BRUCH [Tc 5h]
+ZAKI: folds
+SIMAO: raises 100000 to 100000
+LINDE: folds
+BRUCH: calls 50000
+*** FLOP *** [4c 5c 2h]
+BRUCH: checks
+SIMAO: bets 150000
+BRUCH: raises 300000 to 300000
+SIMAO: calls 150000
+*** TURN *** [4c 5c 2h] [Qd]
+BRUCH: checks
+SIMAO: bets 315000
+BRUCH: raises 1540000 to 1540000 and is all-in
+SIMAO: folds
+*** SUMMARY ***
+Board [4c 5c 2h Qd]
+Seat 1: ZAKI showed [7d 4d]
+Seat 2: SIMAO showed [Js Jc]
+Seat 3: LINDE showed [Qh 7c]
+Seat 4: BRUCH showed [Tc 5h]
+
+PokerStars Hand #vvChWek8HQM-0033: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 3951s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SIMAO (3325000 in chips)
+Seat 2: LINDE (165000 in chips)
+Seat 3: BRUCH (2730000 in chips)
+Seat 4: ZAKI (1410000 in chips)
+ZAKI: posts the ante 50000
+BRUCH: posts small blind 25000
+ZAKI: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMAO [Td 2c]
+Dealt to LINDE [Kd 5c]
+Dealt to BRUCH [Qd 6d]
+Dealt to ZAKI [Jh 2s]
+SIMAO: folds
+LINDE: folds
+BRUCH: calls 25000
+ZAKI: checks
+*** FLOP *** [8c 9c 5d]
+BRUCH: bets 50000
+ZAKI: folds
+*** SUMMARY ***
+Board [8c 9c 5d]
+Seat 1: SIMAO showed [Td 2c]
+Seat 2: LINDE showed [Kd 5c]
+Seat 3: BRUCH showed [Qd 6d]
+Seat 4: ZAKI showed [Jh 2s]
+
+PokerStars Hand #vvChWek8HQM-0034: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4047s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LINDE (165000 in chips)
+Seat 2: BRUCH (2830000 in chips)
+Seat 3: ZAKI (1310000 in chips)
+Seat 4: SIMAO (3325000 in chips)
+SIMAO: posts the ante 50000
+ZAKI: posts small blind 25000
+SIMAO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LINDE [5d 4c]
+Dealt to BRUCH [Jd 3c]
+Dealt to ZAKI [Qd 4s]
+Dealt to SIMAO [Kh Td]
+LINDE: folds
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: LINDE showed [5d 4c]
+Seat 2: BRUCH showed [Jd 3c]
+Seat 3: ZAKI showed [Qd 4s]
+Seat 4: SIMAO showed [Kh Td]
+
+PokerStars Hand #vvChWek8HQM-0035: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4101s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BRUCH (2830000 in chips)
+Seat 2: ZAKI (1285000 in chips)
+Seat 3: SIMAO (3350000 in chips)
+Seat 4: LINDE (165000 in chips)
+LINDE: posts the ante 50000
+SIMAO: posts small blind 25000
+LINDE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ZAKI [Th 2c]
+Dealt to SIMAO [Kc 9c]
+Dealt to LINDE [Ac 3c]
+BRUCH: folds
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: BRUCH
+Seat 2: ZAKI showed [Th 2c]
+Seat 3: SIMAO showed [Kc 9c]
+Seat 4: LINDE showed [Ac 3c]
+
+PokerStars Hand #vvChWek8HQM-0036: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4159s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1285000 in chips)
+Seat 2: SIMAO (3325000 in chips)
+Seat 3: LINDE (190000 in chips)
+Seat 4: BRUCH (2830000 in chips)
+BRUCH: posts the ante 50000
+LINDE: posts small blind 25000
+BRUCH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMAO [6c 4s]
+Dealt to LINDE [Td 5d]
+Dealt to BRUCH [Kh 4h]
+ZAKI: folds
+SIMAO: folds
+LINDE: folds
+*** SUMMARY ***
+Seat 1: ZAKI
+Seat 2: SIMAO showed [6c 4s]
+Seat 3: LINDE showed [Td 5d]
+Seat 4: BRUCH showed [Kh 4h]
+
+PokerStars Hand #vvChWek8HQM-0037: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4204s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SIMAO (3325000 in chips)
+Seat 2: LINDE (165000 in chips)
+Seat 3: BRUCH (2855000 in chips)
+Seat 4: ZAKI (1285000 in chips)
+ZAKI: posts the ante 50000
+BRUCH: posts small blind 25000
+ZAKI: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMAO [Ah 2s]
+Dealt to LINDE [Qd 6c]
+Dealt to BRUCH [Ks Ts]
+Dealt to ZAKI [6d 4s]
+SIMAO: raises 100000 to 100000
+LINDE: folds
+BRUCH: calls 75000
+ZAKI: folds
+*** FLOP *** [9s Jd 3d]
+BRUCH: bets 50000
+SIMAO: raises 280000 to 280000
+BRUCH: folds
+*** SUMMARY ***
+Board [9s Jd 3d]
+Seat 1: SIMAO showed [Ah 2s]
+Seat 2: LINDE showed [Qd 6c]
+Seat 3: BRUCH showed [Ks Ts]
+Seat 4: ZAKI showed [6d 4s]
+
+PokerStars Hand #vvChWek8HQM-0038: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4303s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LINDE (165000 in chips)
+Seat 2: BRUCH (2705000 in chips)
+Seat 3: ZAKI (1185000 in chips)
+Seat 4: SIMAO (3575000 in chips)
+SIMAO: posts the ante 50000
+ZAKI: posts small blind 25000
+SIMAO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LINDE [Ah 7d]
+Dealt to BRUCH [7c 6s]
+Dealt to ZAKI [9h 4c]
+Dealt to SIMAO [Td 8h]
+BRUCH: folds
+SIMAO: checks
+LINDE: raises 160000 to 160000
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: LINDE showed [Ah 7d]
+Seat 2: BRUCH showed [7c 6s]
+Seat 3: ZAKI showed [9h 4c]
+Seat 4: SIMAO showed [Td 8h]
+
+PokerStars Hand #vvChWek8HQM-0039: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4433s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BRUCH (2705000 in chips)
+Seat 2: ZAKI (1160000 in chips)
+Seat 3: SIMAO (3475000 in chips)
+Seat 4: LINDE (290000 in chips)
+LINDE: posts the ante 50000
+SIMAO: posts small blind 25000
+LINDE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRUCH [7s 6d]
+Dealt to ZAKI [Jc 2h]
+Dealt to SIMAO [Jh 7h]
+Dealt to LINDE [5d 3s]
+BRUCH: folds
+ZAKI: folds
+SIMAO: raises 240000 to 240000
+LINDE: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [7s 6d]
+Seat 2: ZAKI showed [Jc 2h]
+Seat 3: SIMAO showed [Jh 7h]
+Seat 4: LINDE showed [5d 3s]
+
+PokerStars Hand #vvChWek8HQM-0040: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4483s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1160000 in chips)
+Seat 2: SIMAO (3575000 in chips)
+Seat 3: LINDE (190000 in chips)
+Seat 4: BRUCH (2705000 in chips)
+BRUCH: posts the ante 50000
+LINDE: posts small blind 25000
+BRUCH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ZAKI [9s 8h]
+Dealt to SIMAO [Kh Js]
+Dealt to LINDE [5d 2h]
+Dealt to BRUCH [Jh 4s]
+ZAKI: folds
+SIMAO: raises 100000 to 100000
+LINDE: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [9s 8h]
+Seat 2: SIMAO showed [Kh Js]
+Seat 3: LINDE showed [5d 2h]
+Seat 4: BRUCH showed [Jh 4s]
+
+PokerStars Hand #vvChWek8HQM-0041: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4533s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SIMAO (3700000 in chips)
+Seat 2: LINDE (165000 in chips)
+Seat 3: BRUCH (2605000 in chips)
+Seat 4: ZAKI (1160000 in chips)
+ZAKI: posts the ante 50000
+BRUCH: posts small blind 25000
+ZAKI: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMAO [8d 6d]
+Dealt to LINDE [9s 9h]
+Dealt to BRUCH [Ts 3h]
+Dealt to ZAKI [Js 3s]
+SIMAO: raises 100000 to 100000
+LINDE: raises 160000 to 160000
+BRUCH: folds
+ZAKI: folds
+SIMAO: calls 60000
+*** FLOP *** [8c Kd 5s]
+SIMAO: checks
+LINDE: checks
+*** TURN *** [8c Kd 5s] [Qh]
+SIMAO: checks
+LINDE: checks
+*** RIVER *** [8c Kd 5s Qh] [Ks]
+SIMAO: checks
+LINDE: checks
+*** SUMMARY ***
+Board [8c Kd 5s Qh Ks]
+Seat 1: SIMAO showed [8d 6d]
+Seat 2: LINDE showed [9s 9h]
+Seat 3: BRUCH showed [Ts 3h]
+Seat 4: ZAKI showed [Js 3s]
+
+PokerStars Hand #vvChWek8HQM-0042: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4657s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LINDE (450000 in chips)
+Seat 2: BRUCH (2580000 in chips)
+Seat 3: ZAKI (1060000 in chips)
+Seat 4: SIMAO (3540000 in chips)
+SIMAO: posts the ante 50000
+ZAKI: posts small blind 25000
+SIMAO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LINDE [Kc 7d]
+Dealt to BRUCH [9s 7h]
+Dealt to ZAKI [6d 3h]
+Dealt to SIMAO [Ah 5d]
+LINDE: folds
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: LINDE showed [Kc 7d]
+Seat 2: BRUCH showed [9s 7h]
+Seat 3: ZAKI showed [6d 3h]
+Seat 4: SIMAO showed [Ah 5d]
+
+PokerStars Hand #vvChWek8HQM-0043: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4705s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BRUCH (2580000 in chips)
+Seat 2: ZAKI (1035000 in chips)
+Seat 3: SIMAO (3565000 in chips)
+Seat 4: LINDE (450000 in chips)
+LINDE: posts the ante 50000
+SIMAO: posts small blind 25000
+LINDE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRUCH [Ks Jd]
+Dealt to ZAKI [8s 4h]
+Dealt to SIMAO [7h 7d]
+Dealt to LINDE [7s 3h]
+BRUCH: raises 100000 to 100000
+ZAKI: folds
+SIMAO: calls 75000
+LINDE: folds
+*** FLOP *** [4c 9c Qs]
+SIMAO: checks
+BRUCH: checks
+*** TURN *** [4c 9c Qs] [Kc]
+SIMAO: checks
+BRUCH: checks
+*** RIVER *** [4c 9c Qs Kc] [Jh]
+SIMAO: checks
+BRUCH: bets 50000
+SIMAO: calls 50000
+*** SUMMARY ***
+Board [4c 9c Qs Kc Jh]
+Seat 1: BRUCH showed [Ks Jd]
+Seat 2: ZAKI showed [8s 4h]
+Seat 3: SIMAO showed [7h 7d]
+Seat 4: LINDE showed [7s 3h]
+
+PokerStars Hand #vvChWek8HQM-0044: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 4946s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1035000 in chips)
+Seat 2: SIMAO (3415000 in chips)
+Seat 3: LINDE (350000 in chips)
+Seat 4: BRUCH (2830000 in chips)
+BRUCH: posts the ante 50000
+LINDE: posts small blind 25000
+BRUCH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ks Th]
+Dealt to SIMAO [Kh Qh]
+Dealt to LINDE [8d 3d]
+Dealt to BRUCH [Ad 6d]
+ZAKI: raises 100000 to 100000
+SIMAO: calls 100000
+LINDE: folds
+BRUCH: calls 50000
+*** FLOP *** [6s 7d Kd]
+BRUCH: checks
+ZAKI: bets 180000
+SIMAO: calls 180000
+BRUCH: calls 180000
+*** TURN *** [6s 7d Kd] [7s]
+BRUCH: checks
+ZAKI: checks
+SIMAO: bets 200000
+BRUCH: calls 200000
+ZAKI: calls 200000
+*** RIVER *** [6s 7d Kd 7s] [Jc]
+BRUCH: checks
+ZAKI: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [6s 7d Kd 7s Jc]
+Seat 1: ZAKI showed [Ks Th]
+Seat 2: SIMAO showed [Kh Qh]
+Seat 3: LINDE showed [8d 3d]
+Seat 4: BRUCH showed [Ad 6d]
+
+PokerStars Hand #vvChWek8HQM-0045: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 5274s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SIMAO (4450000 in chips)
+Seat 2: LINDE (325000 in chips)
+Seat 3: BRUCH (2300000 in chips)
+Seat 4: ZAKI (555000 in chips)
+ZAKI: posts the ante 50000
+BRUCH: posts small blind 25000
+ZAKI: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMAO [Kd Jh]
+Dealt to LINDE [As Qc]
+Dealt to BRUCH [3c 2c]
+Dealt to ZAKI [9h 2d]
+SIMAO: raises 100000 to 100000
+LINDE: raises 320000 to 320000
+BRUCH: folds
+ZAKI: folds
+SIMAO: calls 220000
+*** FLOP *** [Th 9d 7c]
+SIMAO: checks
+LINDE: checks
+*** TURN *** [Th 9d 7c] [Kh]
+SIMAO: checks
+LINDE: checks
+*** RIVER *** [Th 9d 7c Kh] [Ac]
+SIMAO: checks
+LINDE: bets 5000 and is all-in
+SIMAO: calls 5000
+*** SUMMARY ***
+Board [Th 9d 7c Kh Ac]
+Seat 1: SIMAO showed [Kd Jh]
+Seat 2: LINDE showed [As Qc]
+Seat 3: BRUCH showed [3c 2c]
+Seat 4: ZAKI showed [9h 2d]
+
+PokerStars Hand #vvChWek8HQM-0046: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (25000/50000) - video 5470s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LINDE (775000 in chips)
+Seat 2: BRUCH (2275000 in chips)
+Seat 3: ZAKI (455000 in chips)
+Seat 4: SIMAO (4125000 in chips)
+SIMAO: posts the ante 50000
+ZAKI: posts small blind 25000
+SIMAO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LINDE [8s 4d]
+Dealt to BRUCH [Td 8d]
+Dealt to ZAKI [Kh 5h]
+Dealt to SIMAO [9d 5c]
+LINDE: folds
+BRUCH: calls 50000
+ZAKI: calls 25000
+SIMAO: checks
+*** FLOP *** [7s Ah Qh]
+ZAKI: checks
+SIMAO: checks
+BRUCH: checks
+*** TURN *** [7s Ah Qh] [Qs]
+ZAKI: checks
+SIMAO: checks
+BRUCH: bets 50000
+ZAKI: calls 50000
+SIMAO: folds
+*** RIVER *** [7s Ah Qh Qs] [Ad]
+ZAKI: checks
+BRUCH: bets 180000
+ZAKI: calls 180000
+*** SUMMARY ***
+Board [7s Ah Qh Qs Ad]
+Seat 1: LINDE showed [8s 4d]
+Seat 2: BRUCH showed [Td 8d]
+Seat 3: ZAKI showed [Kh 5h]
+Seat 4: SIMAO showed [9d 5c]
+
+PokerStars Hand #vvChWek8HQM-0047: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 5852s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (830000 in chips)
+Seat 2: SIMAO (4125000 in chips)
+Seat 3: LINDE (675000 in chips)
+Seat 4: BRUCH (2000000 in chips)
+BRUCH: posts the ante 60000
+LINDE: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [Tc 9s]
+Dealt to SIMAO [As Ac]
+Dealt to LINDE [Td 8s]
+Dealt to BRUCH [Ad 7h]
+ZAKI: folds
+SIMAO: raises 120000 to 120000
+LINDE: folds
+BRUCH: calls 60000
+*** FLOP *** [2s Ks 6s]
+BRUCH: checks
+SIMAO: bets 100000
+BRUCH: folds
+*** SUMMARY ***
+Board [2s Ks 6s]
+Seat 1: ZAKI showed [Tc 9s]
+Seat 2: SIMAO showed [As Ac]
+Seat 3: LINDE showed [Td 8s]
+Seat 4: BRUCH showed [Ad 7h]
+
+PokerStars Hand #vvChWek8HQM-0048: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 5978s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SIMAO (4335000 in chips)
+Seat 2: LINDE (645000 in chips)
+Seat 3: BRUCH (1820000 in chips)
+Seat 4: ZAKI (830000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [Td 8h]
+Dealt to LINDE [6h 3s]
+Dealt to BRUCH [Ah 4h]
+Dealt to ZAKI [As 3d]
+SIMAO: raises 120000 to 120000
+LINDE: folds
+BRUCH: raises 240000 to 240000
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Td 8h]
+Seat 2: LINDE showed [6h 3s]
+Seat 3: BRUCH showed [Ah 4h]
+Seat 4: ZAKI showed [As 3d]
+
+PokerStars Hand #vvChWek8HQM-0049: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6060s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LINDE (645000 in chips)
+Seat 2: BRUCH (2060000 in chips)
+Seat 3: ZAKI (710000 in chips)
+Seat 4: SIMAO (4215000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LINDE [Kd 9c]
+Dealt to BRUCH [Tc 2c]
+Dealt to ZAKI [9h 6s]
+Dealt to SIMAO [Jh Jc]
+LINDE: folds
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: LINDE showed [Kd 9c]
+Seat 2: BRUCH showed [Tc 2c]
+Seat 3: ZAKI showed [9h 6s]
+Seat 4: SIMAO showed [Jh Jc]
+
+PokerStars Hand #vvChWek8HQM-0050: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6117s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BRUCH (2060000 in chips)
+Seat 2: ZAKI (680000 in chips)
+Seat 3: SIMAO (4245000 in chips)
+Seat 4: LINDE (645000 in chips)
+LINDE: posts the ante 60000
+SIMAO: posts small blind 30000
+LINDE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [Kc 4h]
+Dealt to ZAKI [Qd 5h]
+Dealt to SIMAO [7c 6c]
+Dealt to LINDE [As Ts]
+BRUCH: folds
+ZAKI: folds
+SIMAO: raises 585000 to 585000
+LINDE: calls 525000 and is all-in
+*** FLOP *** [9h 3s 8d]
+SIMAO: checks
+*** TURN *** [9h 3s 8d] [7d]
+SIMAO: checks
+*** SUMMARY ***
+Board [9h 3s 8d 7d]
+Seat 1: BRUCH showed [Kc 4h]
+Seat 2: ZAKI showed [Qd 5h]
+Seat 3: SIMAO showed [7c 6c]
+Seat 4: LINDE showed [As Ts]
+
+PokerStars Hand #vvChWek8HQM-0051: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6252s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (680000 in chips)
+Seat 2: SIMAO (4890000 in chips)
+Seat 3: BRUCH (2060000 in chips)
+BRUCH: posts the ante 60000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [6d 5d]
+Dealt to BRUCH [Ad 5c]
+ZAKI: folds
+SIMAO: raises 120000 to 120000
+BRUCH: calls 60000
+*** FLOP *** [Th 6c 5s]
+BRUCH: bets 60000
+SIMAO: raises 350000 to 350000
+BRUCH: folds
+*** SUMMARY ***
+Board [Th 6c 5s]
+Seat 1: ZAKI
+Seat 2: SIMAO showed [6d 5d]
+Seat 3: BRUCH showed [Ad 5c]
+
+PokerStars Hand #vvChWek8HQM-0052: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6368s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5130000 in chips)
+Seat 2: BRUCH (1820000 in chips)
+Seat 3: ZAKI (680000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [Ad 4d]
+Dealt to BRUCH [9d 8h]
+Dealt to ZAKI [As 7s]
+SIMAO: raises 150000 to 150000
+BRUCH: folds
+ZAKI: raises 620000 to 620000 and is all-in
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Ad 4d]
+Seat 2: BRUCH showed [9d 8h]
+Seat 3: ZAKI showed [As 7s]
+
+PokerStars Hand #vvChWek8HQM-0053: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6464s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (1790000 in chips)
+Seat 2: ZAKI (860000 in chips)
+Seat 3: SIMAO (4980000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [Kd Js]
+Dealt to SIMAO [7c 4c]
+BRUCH: folds
+ZAKI: raises 860000 to 860000 and is all-in
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: BRUCH
+Seat 2: ZAKI showed [Kd Js]
+Seat 3: SIMAO showed [7c 4c]
+
+PokerStars Hand #vvChWek8HQM-0054: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6500s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (980000 in chips)
+Seat 2: SIMAO (4860000 in chips)
+Seat 3: BRUCH (1790000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ac 2d]
+Dealt to SIMAO [6c 5c]
+Dealt to BRUCH [Qd Th]
+ZAKI: folds
+SIMAO: calls 30000
+BRUCH: checks
+*** FLOP *** [7c 8h Jh]
+SIMAO: checks
+BRUCH: checks
+*** TURN *** [7c 8h Jh] [3s]
+SIMAO: checks
+BRUCH: checks
+*** RIVER *** [7c 8h Jh 3s] [5s]
+SIMAO: bets 70000
+BRUCH: calls 70000
+*** SUMMARY ***
+Board [7c 8h Jh 3s 5s]
+Seat 1: ZAKI showed [Ac 2d]
+Seat 2: SIMAO showed [6c 5c]
+Seat 3: BRUCH showed [Qd Th]
+
+PokerStars Hand #vvChWek8HQM-0055: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6762s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (1570000 in chips)
+Seat 2: ZAKI (860000 in chips)
+Seat 3: SIMAO (5200000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [Ad 3d]
+Dealt to ZAKI [Ac Kc]
+Dealt to SIMAO [Th 4s]
+BRUCH: raises 120000 to 120000
+ZAKI: raises 700000 to 700000
+SIMAO: folds
+BRUCH: raises 860000 to 860000
+ZAKI: calls 160000 and is all-in
+*** FLOP *** [6d 5h 2d]
+BRUCH: checks
+*** TURN *** [6d 5h 2d] [Ts]
+BRUCH: checks
+*** RIVER *** [6d 5h 2d Ts] [Ks]
+*** SUMMARY ***
+Board [6d 5h 2d Ts Ks]
+Seat 1: BRUCH showed [Ad 3d]
+Seat 2: ZAKI showed [Ac Kc]
+Seat 3: SIMAO showed [Th 4s]
+
+PokerStars Hand #vvChWek8HQM-0056: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6931s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1840000 in chips)
+Seat 2: SIMAO (5080000 in chips)
+Seat 3: BRUCH (710000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [5s 3s]
+Dealt to SIMAO [As 7h]
+Dealt to BRUCH [Kd 4c]
+ZAKI: folds
+SIMAO: raises 600000 to 600000
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [5s 3s]
+Seat 2: SIMAO showed [As 7h]
+Seat 3: BRUCH showed [Kd 4c]
+
+PokerStars Hand #vvChWek8HQM-0057: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 6984s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5200000 in chips)
+Seat 2: BRUCH (590000 in chips)
+Seat 3: ZAKI (1840000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qd 4c]
+Dealt to BRUCH [9c 4h]
+Dealt to ZAKI [Ah Ks]
+SIMAO: raises 120000 to 120000
+BRUCH: folds
+ZAKI: raises 1600000 to 1600000
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Qd 4c]
+Seat 2: BRUCH showed [9c 4h]
+Seat 3: ZAKI showed [Ah Ks]
+
+PokerStars Hand #vvChWek8HQM-0058: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7038s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (560000 in chips)
+Seat 2: ZAKI (1990000 in chips)
+Seat 3: SIMAO (5080000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [As Th]
+Dealt to ZAKI [Kd 3d]
+Dealt to SIMAO [3s 2d]
+BRUCH: raises 560000 to 560000 and is all-in
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [As Th]
+Seat 2: ZAKI showed [Kd 3d]
+Seat 3: SIMAO showed [3s 2d]
+
+PokerStars Hand #vvChWek8HQM-0059: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7088s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1960000 in chips)
+Seat 2: SIMAO (4960000 in chips)
+Seat 3: BRUCH (710000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qd 6h]
+Dealt to BRUCH [Ah Jh]
+ZAKI: folds
+SIMAO: raises 130000 to 130000
+BRUCH: raises 360000 to 360000
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: ZAKI
+Seat 2: SIMAO showed [Qd 6h]
+Seat 3: BRUCH showed [Ah Jh]
+
+PokerStars Hand #vvChWek8HQM-0060: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7159s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (4830000 in chips)
+Seat 2: BRUCH (840000 in chips)
+Seat 3: ZAKI (1960000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [Ad Qs]
+Dealt to BRUCH [Qd 8c]
+Dealt to ZAKI [Js 7d]
+SIMAO: raises 120000 to 120000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Ad Qs]
+Seat 2: BRUCH showed [Qd 8c]
+Seat 3: ZAKI showed [Js 7d]
+
+PokerStars Hand #vvChWek8HQM-0061: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7196s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (810000 in chips)
+Seat 2: ZAKI (1840000 in chips)
+Seat 3: SIMAO (4980000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [Ah 4s]
+Dealt to ZAKI [8h 2h]
+Dealt to SIMAO [Ts 2c]
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Ah 4s]
+Seat 2: ZAKI showed [8h 2h]
+Seat 3: SIMAO showed [Ts 2c]
+
+PokerStars Hand #vvChWek8HQM-0062: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7241s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1810000 in chips)
+Seat 2: SIMAO (5010000 in chips)
+Seat 3: BRUCH (810000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ts 9s]
+Dealt to SIMAO [As 7s]
+Dealt to BRUCH [8c 3d]
+ZAKI: raises 120000 to 120000
+SIMAO: raises 1810000 to 1810000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Ts 9s]
+Seat 2: SIMAO showed [As 7s]
+Seat 3: BRUCH showed [8c 3d]
+
+PokerStars Hand #vvChWek8HQM-0063: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7306s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5250000 in chips)
+Seat 2: BRUCH (690000 in chips)
+Seat 3: ZAKI (1690000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qs 2c]
+Dealt to BRUCH [7c 3c]
+Dealt to ZAKI [Jh 4d]
+SIMAO: raises 120000 to 120000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Qs 2c]
+Seat 2: BRUCH showed [7c 3c]
+Seat 3: ZAKI showed [Jh 4d]
+
+PokerStars Hand #vvChWek8HQM-0064: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7352s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (660000 in chips)
+Seat 2: ZAKI (1570000 in chips)
+Seat 3: SIMAO (5400000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [Jd 7s]
+Dealt to ZAKI [Ah Ad]
+Dealt to SIMAO [4h 3d]
+BRUCH: folds
+ZAKI: calls 30000
+SIMAO: raises 240000 to 240000
+ZAKI: calls 180000
+*** FLOP *** [Jh 9c 5d]
+ZAKI: checks
+SIMAO: bets 110000
+ZAKI: calls 110000
+*** TURN *** [Jh 9c 5d] [5h]
+ZAKI: checks
+SIMAO: checks
+*** RIVER *** [Jh 9c 5d 5h] [2s]
+ZAKI: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [Jh 9c 5d 5h 2s]
+Seat 1: BRUCH showed [Jd 7s]
+Seat 2: ZAKI showed [Ah Ad]
+Seat 3: SIMAO showed [4h 3d]
+
+PokerStars Hand #vvChWek8HQM-0065: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7594s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1980000 in chips)
+Seat 2: SIMAO (4990000 in chips)
+Seat 3: BRUCH (660000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [7s 6s]
+Dealt to BRUCH [6c 2h]
+ZAKI: folds
+SIMAO: raises 600000 to 600000
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI
+Seat 2: SIMAO showed [7s 6s]
+Seat 3: BRUCH showed [6c 2h]
+
+PokerStars Hand #vvChWek8HQM-0066: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7623s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5110000 in chips)
+Seat 2: BRUCH (540000 in chips)
+Seat 3: ZAKI (1980000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [9c 7d]
+Dealt to BRUCH [Qc Td]
+Dealt to ZAKI [9d 4d]
+SIMAO: raises 120000 to 120000
+BRUCH: raises 540000 to 540000 and is all-in
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [9c 7d]
+Seat 2: BRUCH showed [Qc Td]
+Seat 3: ZAKI showed [9d 4d]
+
+PokerStars Hand #vvChWek8HQM-0067: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7723s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1830000 in chips)
+Seat 2: SIMAO (5020000 in chips)
+Seat 3: BRUCH (780000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ac Jc]
+Dealt to SIMAO [7c 6c]
+Dealt to BRUCH [Ks 2s]
+ZAKI: raises 120000 to 120000
+SIMAO: calls 90000
+BRUCH: folds
+*** FLOP *** [Qc 6d 6h]
+SIMAO: checks
+ZAKI: checks
+*** TURN *** [Qc 6d 6h] [5s]
+SIMAO: bets 240000
+ZAKI: folds
+*** SUMMARY ***
+Board [Qc 6d 6h 5s]
+Seat 1: ZAKI showed [Ac Jc]
+Seat 2: SIMAO showed [7c 6c]
+Seat 3: BRUCH showed [Ks 2s]
+
+PokerStars Hand #vvChWek8HQM-0068: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7879s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5260000 in chips)
+Seat 2: BRUCH (660000 in chips)
+Seat 3: ZAKI (1710000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [6h 6d]
+Dealt to BRUCH [Qd 8h]
+Dealt to ZAKI [Jh 8s]
+SIMAO: raises 120000 to 120000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [6h 6d]
+Seat 2: BRUCH showed [Qd 8h]
+Seat 3: ZAKI showed [Jh 8s]
+
+PokerStars Hand #vvChWek8HQM-0069: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7923s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (630000 in chips)
+Seat 2: ZAKI (1590000 in chips)
+Seat 3: SIMAO (5410000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [Qd 8s]
+Dealt to ZAKI [8c 4d]
+Dealt to SIMAO [Jh Tc]
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Qd 8s]
+Seat 2: ZAKI showed [8c 4d]
+Seat 3: SIMAO showed [Jh Tc]
+
+PokerStars Hand #vvChWek8HQM-0070: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 7960s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1560000 in chips)
+Seat 2: SIMAO (5440000 in chips)
+Seat 3: BRUCH (630000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ad 9h]
+Dealt to SIMAO [4s 3c]
+Dealt to BRUCH [Js 8c]
+ZAKI: raises 120000 to 120000
+SIMAO: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Ad 9h]
+Seat 2: SIMAO showed [4s 3c]
+Seat 3: BRUCH showed [Js 8c]
+
+PokerStars Hand #vvChWek8HQM-0071: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 8025s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5410000 in chips)
+Seat 2: BRUCH (510000 in chips)
+Seat 3: ZAKI (1710000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [Td 3d]
+Dealt to ZAKI [8d 7d]
+SIMAO: folds
+BRUCH: raises 510000 to 510000 and is all-in
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO
+Seat 2: BRUCH showed [Td 3d]
+Seat 3: ZAKI showed [8d 7d]
+
+PokerStars Hand #vvChWek8HQM-0072: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 8094s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (630000 in chips)
+Seat 2: ZAKI (1590000 in chips)
+Seat 3: SIMAO (5410000 in chips)
+SIMAO: posts the ante 60000
+ZAKI: posts small blind 30000
+SIMAO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCH [Jd 6c]
+Dealt to ZAKI [Kd Td]
+Dealt to SIMAO [Ah Qd]
+BRUCH: folds
+ZAKI: calls 30000
+SIMAO: raises 240000 to 240000
+ZAKI: calls 180000
+*** FLOP *** [7c Js 6h]
+ZAKI: checks
+SIMAO: checks
+*** TURN *** [7c Js 6h] [7s]
+ZAKI: checks
+SIMAO: bets 135000
+ZAKI: calls 135000
+*** RIVER *** [7c Js 6h 7s] [2d]
+ZAKI: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [7c Js 6h 7s 2d]
+Seat 1: BRUCH showed [Jd 6c]
+Seat 2: ZAKI showed [Kd Td]
+Seat 3: SIMAO showed [Ah Qd]
+
+PokerStars Hand #vvChWek8HQM-0073: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 8324s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1215000 in chips)
+Seat 2: SIMAO (5785000 in chips)
+Seat 3: BRUCH (630000 in chips)
+BRUCH: posts the ante 60000
+SIMAO: posts small blind 30000
+BRUCH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [Kd Jd]
+Dealt to SIMAO [Qd 6s]
+Dealt to BRUCH [Ks 3d]
+ZAKI: raises 120000 to 120000
+SIMAO: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Kd Jd]
+Seat 2: SIMAO showed [Qd 6s]
+Seat 3: BRUCH showed [Ks 3d]
+
+PokerStars Hand #vvChWek8HQM-0074: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (30000/60000) - video 8366s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5755000 in chips)
+Seat 2: BRUCH (510000 in chips)
+Seat 3: ZAKI (1365000 in chips)
+ZAKI: posts the ante 60000
+BRUCH: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMAO [9h 7s]
+Dealt to BRUCH [As 5c]
+Dealt to ZAKI [Td 3c]
+SIMAO: raises 120000 to 120000
+BRUCH: calls 90000
+ZAKI: folds
+*** FLOP *** [Jc 4d 6c]
+BRUCH: checks
+SIMAO: bets 70000
+BRUCH: calls 70000
+*** TURN *** [Jc 4d 6c] [Ts]
+BRUCH: checks
+SIMAO: checks
+*** RIVER *** [Jc 4d 6c Ts] [2d]
+BRUCH: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [Jc 4d 6c Ts 2d]
+Seat 1: SIMAO showed [9h 7s]
+Seat 2: BRUCH showed [As 5c]
+Seat 3: ZAKI showed [Td 3c]
+
+PokerStars Hand #vvChWek8HQM-0075: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 8598s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (820000 in chips)
+Seat 2: ZAKI (1245000 in chips)
+Seat 3: SIMAO (5565000 in chips)
+SIMAO: posts the ante 80000
+ZAKI: posts small blind 40000
+SIMAO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRUCH [Kd 9c]
+Dealt to ZAKI [Ks 2h]
+Dealt to SIMAO [As 7s]
+BRUCH: folds
+ZAKI: calls 40000
+SIMAO: checks
+*** FLOP *** [4s 5d 6s]
+ZAKI: checks
+SIMAO: checks
+*** TURN *** [4s 5d 6s] [5c]
+ZAKI: checks
+SIMAO: checks
+*** RIVER *** [4s 5d 6s 5c] [7d]
+ZAKI: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [4s 5d 6s 5c 7d]
+Seat 1: BRUCH showed [Kd 9c]
+Seat 2: ZAKI showed [Ks 2h]
+Seat 3: SIMAO showed [As 7s]
+
+PokerStars Hand #vvChWek8HQM-0076: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 8787s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1165000 in chips)
+Seat 2: SIMAO (5645000 in chips)
+Seat 3: BRUCH (820000 in chips)
+BRUCH: posts the ante 80000
+SIMAO: posts small blind 40000
+BRUCH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [Th 8s]
+Dealt to SIMAO [Kh 9c]
+Dealt to BRUCH [Qc 9h]
+ZAKI: folds
+SIMAO: raises 740000 to 740000
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Th 8s]
+Seat 2: SIMAO showed [Kh 9c]
+Seat 3: BRUCH showed [Qc 9h]
+
+PokerStars Hand #vvChWek8HQM-0077: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 8837s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (5805000 in chips)
+Seat 2: BRUCH (660000 in chips)
+Seat 3: ZAKI (1165000 in chips)
+ZAKI: posts the ante 80000
+BRUCH: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qs 6s]
+Dealt to BRUCH [As 4c]
+Dealt to ZAKI [7h 3s]
+SIMAO: raises 1000000 to 1000000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Qs 6s]
+Seat 2: BRUCH showed [As 4c]
+Seat 3: ZAKI showed [7h 3s]
+
+PokerStars Hand #vvChWek8HQM-0078: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 8902s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (620000 in chips)
+Seat 2: ZAKI (1005000 in chips)
+Seat 3: SIMAO (6005000 in chips)
+SIMAO: posts the ante 80000
+ZAKI: posts small blind 40000
+SIMAO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRUCH [Ts 4s]
+Dealt to ZAKI [Qh 4c]
+Dealt to SIMAO [Jd 4d]
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Ts 4s]
+Seat 2: ZAKI showed [Qh 4c]
+Seat 3: SIMAO showed [Jd 4d]
+
+PokerStars Hand #vvChWek8HQM-0079: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 8956s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (965000 in chips)
+Seat 2: SIMAO (6045000 in chips)
+Seat 3: BRUCH (620000 in chips)
+BRUCH: posts the ante 80000
+SIMAO: posts small blind 40000
+BRUCH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [Tc 4c]
+Dealt to SIMAO [7h 5h]
+Dealt to BRUCH [Th 6h]
+ZAKI: folds
+SIMAO: raises 540000 to 540000
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Tc 4c]
+Seat 2: SIMAO showed [7h 5h]
+Seat 3: BRUCH showed [Th 6h]
+
+PokerStars Hand #vvChWek8HQM-0080: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9012s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (6205000 in chips)
+Seat 2: BRUCH (460000 in chips)
+Seat 3: ZAKI (965000 in chips)
+ZAKI: posts the ante 80000
+BRUCH: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [3d 2d]
+Dealt to BRUCH [Jh 7d]
+Dealt to ZAKI [7c 4s]
+SIMAO: raises 885000 to 885000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [3d 2d]
+Seat 2: BRUCH showed [Jh 7d]
+Seat 3: ZAKI showed [7c 4s]
+
+PokerStars Hand #vvChWek8HQM-0081: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9060s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (420000 in chips)
+Seat 2: ZAKI (805000 in chips)
+Seat 3: SIMAO (6405000 in chips)
+SIMAO: posts the ante 80000
+ZAKI: posts small blind 40000
+SIMAO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRUCH [Ad 2s]
+Dealt to ZAKI [Js 4h]
+Dealt to SIMAO [7h 2h]
+BRUCH: raises 160000 to 160000
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Ad 2s]
+Seat 2: ZAKI showed [Js 4h]
+Seat 3: SIMAO showed [7h 2h]
+
+PokerStars Hand #vvChWek8HQM-0082: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9135s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (765000 in chips)
+Seat 2: SIMAO (6245000 in chips)
+Seat 3: BRUCH (620000 in chips)
+BRUCH: posts the ante 80000
+SIMAO: posts small blind 40000
+BRUCH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [Th 9s]
+Dealt to BRUCH [4h 3s]
+ZAKI: folds
+SIMAO: raises 540000 to 540000
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI
+Seat 2: SIMAO showed [Th 9s]
+Seat 3: BRUCH showed [4h 3s]
+
+PokerStars Hand #vvChWek8HQM-0083: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9177s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (6405000 in chips)
+Seat 2: BRUCH (460000 in chips)
+Seat 3: ZAKI (765000 in chips)
+ZAKI: posts the ante 80000
+BRUCH: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [Kd 6h]
+Dealt to BRUCH [Td 9c]
+Dealt to ZAKI [Ts 4d]
+SIMAO: raises 685000 to 685000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Kd 6h]
+Seat 2: BRUCH showed [Td 9c]
+Seat 3: ZAKI showed [Ts 4d]
+
+PokerStars Hand #vvChWek8HQM-0084: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9228s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (420000 in chips)
+Seat 2: ZAKI (605000 in chips)
+Seat 3: SIMAO (6605000 in chips)
+SIMAO: posts the ante 80000
+ZAKI: posts small blind 40000
+SIMAO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRUCH [5c 2s]
+Dealt to ZAKI [Ks 4h]
+Dealt to SIMAO [Th 5d]
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [5c 2s]
+Seat 2: ZAKI showed [Ks 4h]
+Seat 3: SIMAO showed [Th 5d]
+
+PokerStars Hand #vvChWek8HQM-0085: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9278s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (565000 in chips)
+Seat 2: SIMAO (6645000 in chips)
+Seat 3: BRUCH (420000 in chips)
+BRUCH: posts the ante 80000
+SIMAO: posts small blind 40000
+BRUCH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [9s 9d]
+Dealt to SIMAO [Js Tc]
+Dealt to BRUCH [8h 3c]
+ZAKI: raises 400000 to 400000
+SIMAO: folds
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [9s 9d]
+Seat 2: SIMAO showed [Js Tc]
+Seat 3: BRUCH showed [8h 3c]
+
+PokerStars Hand #vvChWek8HQM-0086: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9347s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (6605000 in chips)
+Seat 2: BRUCH (260000 in chips)
+Seat 3: ZAKI (765000 in chips)
+ZAKI: posts the ante 80000
+BRUCH: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [6s 5s]
+Dealt to BRUCH [7s 4s]
+Dealt to ZAKI [Th 2h]
+SIMAO: raises 685000 to 685000
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [6s 5s]
+Seat 2: BRUCH showed [7s 4s]
+Seat 3: ZAKI showed [Th 2h]
+
+PokerStars Hand #vvChWek8HQM-0087: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9388s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (220000 in chips)
+Seat 2: ZAKI (605000 in chips)
+Seat 3: SIMAO (6805000 in chips)
+SIMAO: posts the ante 80000
+ZAKI: posts small blind 40000
+SIMAO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRUCH [Tc 7d]
+Dealt to ZAKI [6c 3h]
+Dealt to SIMAO [Ad Qd]
+BRUCH: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: BRUCH showed [Tc 7d]
+Seat 2: ZAKI showed [6c 3h]
+Seat 3: SIMAO showed [Ad Qd]
+
+PokerStars Hand #vvChWek8HQM-0088: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9438s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (565000 in chips)
+Seat 2: SIMAO (6845000 in chips)
+Seat 3: BRUCH (220000 in chips)
+BRUCH: posts the ante 80000
+SIMAO: posts small blind 40000
+BRUCH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [5d 2c]
+Dealt to SIMAO [Jc 8d]
+Dealt to BRUCH [Jd 5c]
+ZAKI: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [5d 2c]
+Seat 2: SIMAO showed [Jc 8d]
+Seat 3: BRUCH showed [Jd 5c]
+
+PokerStars Hand #vvChWek8HQM-0089: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9499s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (6805000 in chips)
+Seat 2: BRUCH (260000 in chips)
+Seat 3: ZAKI (565000 in chips)
+ZAKI: posts the ante 80000
+BRUCH: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qh Jd]
+Dealt to BRUCH [Ks Jh]
+Dealt to ZAKI [Tc 7s]
+SIMAO: raises 485000 to 485000
+BRUCH: calls 220000 and is all-in
+ZAKI: folds
+*** FLOP *** [Th 5h 8d]
+SIMAO: checks
+*** TURN *** [Th 5h 8d] [4s]
+SIMAO: checks
+*** SUMMARY ***
+Board [Th 5h 8d 4s]
+Seat 1: SIMAO showed [Qh Jd]
+Seat 2: BRUCH showed [Ks Jh]
+Seat 3: ZAKI showed [Tc 7s]
+
+PokerStars Hand #vvChWek8HQM-0090: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 9614s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (680000 in chips)
+Seat 2: ZAKI (405000 in chips)
+Seat 3: SIMAO (6545000 in chips)
+SIMAO: posts the ante 80000
+ZAKI: posts small blind 40000
+SIMAO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRUCH [6c 4s]
+Dealt to ZAKI [Jd Ts]
+Dealt to SIMAO [Qh Th]
+BRUCH: folds
+ZAKI: raises 405000 to 405000 and is all-in
+SIMAO: calls 325000
+*** FLOP *** [Kc 9h Tc]
+SIMAO: checks
+*** TURN *** [Kc 9h Tc] [5d]
+SIMAO: checks
+*** SUMMARY ***
+Board [Kc 9h Tc 5d]
+Seat 1: BRUCH showed [6c 4s]
+Seat 2: ZAKI showed [Jd Ts]
+Seat 3: SIMAO showed [Qh Th]
+
+PokerStars Hand #vvChWek8HQM-0091: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 10164s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (6950000 in chips)
+Seat 2: BRUCH (680000 in chips)
+BRUCH: posts the ante 80000
+SIMAO: posts small blind 40000
+BRUCH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [Tc 4c]
+Dealt to BRUCH [Jh 4h]
+SIMAO: raises 600000 to 600000
+BRUCH: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Tc 4c]
+Seat 2: BRUCH showed [Jh 4h]
+
+PokerStars Hand #vvChWek8HQM-0092: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 10196s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BRUCH (520000 in chips)
+Seat 2: SIMAO (7110000 in chips)
+SIMAO: posts the ante 80000
+BRUCH: posts small blind 40000
+SIMAO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRUCH [Ts Tc]
+Dealt to SIMAO [5s 5d]
+BRUCH: raises 520000 to 520000 and is all-in
+SIMAO: calls 440000
+*** FLOP *** [4s 4h 6h]
+SIMAO: checks
+*** TURN *** [4s 4h 6h] [8d]
+SIMAO: checks
+*** RIVER *** [4s 4h 6h 8d] [Kc]
+*** SUMMARY ***
+Board [4s 4h 6h 8d Kc]
+Seat 1: BRUCH showed [Ts Tc]
+Seat 2: SIMAO showed [5s 5d]
+
+PokerStars Hand #vvChWek8HQM-0093: Tournament #1, Joao Simao & Justin Zaki Hunt $292,800 Prize at U.S. Poker Open $15K Final Table! - Level I (40000/80000) - video 10325s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SIMAO (6510000 in chips)
+Seat 2: BRUCH (1120000 in chips)
+BRUCH: posts the ante 80000
+SIMAO: posts small blind 40000
+BRUCH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMAO [Kd Jh]
+Dealt to BRUCH [Js Tc]
+SIMAO: calls 40000
+BRUCH: raises 1040000 to 1040000 and is all-in
+SIMAO: calls 960000
+*** FLOP *** [Kc 8d 5c]
+SIMAO: checks
+*** TURN *** [Kc 8d 5c] [6c]
+SIMAO: checks
+*** RIVER *** [Kc 8d 5c 6c] [Jd]
+*** SUMMARY ***
+Board [Kc 8d 5c 6c Jd]
+Seat 1: SIMAO showed [Kd Jh]
+Seat 2: BRUCH showed [Js Tc]
+
