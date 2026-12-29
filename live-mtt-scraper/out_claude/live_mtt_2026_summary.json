@@ -1,168 +1,167 @@
 {
- "updated": "2026-12-28T16:28:33-07:00",
+ "updated": "2026-12-28T18:27:39-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 2,
-  "extracting": 1,
+  "done": 5,
   "downloaded": 2,
-  "pending": 36,
+  "pending": 34,
   "skipped": 2
  },
  "overall": {
-  "streams_done": 2,
-  "hours_scraped": 11.58,
-  "hands_exported": 250,
-  "hands_parsed_ok": 250,
-  "headers_ok": 250,
+  "streams_done": 5,
+  "hours_scraped": 26.4,
+  "hands_exported": 564,
+  "hands_parsed_ok": 564,
+  "headers_ok": 564,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 21.58,
+  "hands_per_video_hour": 21.36,
   "streets": {
-   "flop": 148,
-   "turn": 109,
-   "river": 62,
-   "preflop_only": 102
+   "flop": 310,
+   "turn": 232,
+   "river": 144,
+   "preflop_only": 254
   },
   "vpip": {
-   "player_hands": 1345,
-   "vpip": 436,
-   "pct": 32.4
+   "player_hands": 2778,
+   "vpip": 909,
+   "pct": 32.7
   },
   "rfi": {
-   "opps": 836,
-   "raises": 346,
-   "pct": 41.4
+   "opps": 1787,
+   "raises": 750,
+   "pct": 42.0
   },
   "threebet_vs_rfi": {
-   "opps": 509,
-   "threebets": 58,
-   "pct": 11.4
+   "opps": 1007,
+   "threebets": 119,
+   "pct": 11.8
   },
   "flop_cbet": {
-   "opps": 139,
-   "cbets": 105,
-   "pct": 75.5
+   "opps": 318,
+   "cbets": 201,
+   "pct": 63.2
   }
  },
  "by_tier": {
   "live_mtt_main": {
-   "streams_done": 1,
-   "hours_scraped": 3.14,
-   "hands_exported": 72,
-   "hands_parsed_ok": 72,
-   "headers_ok": 72,
+   "streams_done": 2,
+   "hours_scraped": 11.66,
+   "hands_exported": 253,
+   "hands_parsed_ok": 253,
+   "headers_ok": 253,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 22.92,
+   "hands_per_video_hour": 21.69,
    "streets": {
-    "flop": 37,
-    "turn": 29,
-    "river": 19,
-    "preflop_only": 35
+    "flop": 141,
+    "turn": 103,
+    "river": 63,
+    "preflop_only": 112
    },
    "vpip": {
-    "player_hands": 248,
-    "vpip": 108,
-    "pct": 43.5
+    "player_hands": 1091,
+    "vpip": 388,
+    "pct": 35.6
    },
    "rfi": {
-    "opps": 174,
-    "raises": 88,
-    "pct": 50.6
+    "opps": 729,
+    "raises": 324,
+    "pct": 44.4
    },
    "threebet_vs_rfi": {
-    "opps": 85,
-    "threebets": 14,
-    "pct": 16.5
+    "opps": 386,
+    "threebets": 49,
+    "pct": 12.7
    },
    "flop_cbet": {
-    "opps": 41,
-    "cbets": 35,
-    "pct": 85.4
+    "opps": 150,
+    "cbets": 90,
+    "pct": 60.0
    }
   },
   "unknown_buyin": {
-   "streams_done": 1,
-   "hours_scraped": 8.44,
-   "hands_exported": 178,
-   "hands_parsed_ok": 178,
-   "headers_ok": 178,
+   "streams_done": 3,
+   "hours_scraped": 14.74,
+   "hands_exported": 311,
+   "hands_parsed_ok": 311,
+   "headers_ok": 311,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 21.09,
+   "hands_per_video_hour": 21.1,
    "streets": {
-    "flop": 111,
-    "turn": 80,
-    "preflop_only": 67,
-    "river": 43
+    "flop": 169,
+    "turn": 129,
+    "preflop_only": 142,
+    "river": 81
    },
    "vpip": {
-    "player_hands": 1097,
-    "vpip": 328,
-    "pct": 29.9
+    "player_hands": 1687,
+    "vpip": 521,
+    "pct": 30.9
    },
    "rfi": {
-    "opps": 662,
-    "raises": 258,
-    "pct": 39.0
+    "opps": 1058,
+    "raises": 426,
+    "pct": 40.3
    },
    "threebet_vs_rfi": {
-    "opps": 424,
-    "threebets": 44,
-    "pct": 10.4
+    "opps": 621,
+    "threebets": 70,
+    "pct": 11.3
    },
    "flop_cbet": {
-    "opps": 98,
-    "cbets": 70,
-    "pct": 71.4
+    "opps": 168,
+    "cbets": 111,
+    "pct": 66.1
    }
   }
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 2,
-   "hours_scraped": 11.58,
-   "hands_exported": 250,
-   "hands_parsed_ok": 250,
-   "headers_ok": 250,
+   "streams_done": 5,
+   "hours_scraped": 26.4,
+   "hands_exported": 564,
+   "hands_parsed_ok": 564,
+   "headers_ok": 564,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 21.58,
+   "hands_per_video_hour": 21.36,
    "streets": {
-    "flop": 148,
-    "turn": 109,
-    "river": 62,
-    "preflop_only": 102
+    "flop": 310,
+    "turn": 232,
+    "river": 144,
+    "preflop_only": 254
    },
    "vpip": {
-    "player_hands": 1345,
-    "vpip": 436,
-    "pct": 32.4
+    "player_hands": 2778,
+    "vpip": 909,
+    "pct": 32.7
    },
    "rfi": {
-    "opps": 836,
-    "raises": 346,
-    "pct": 41.4
+    "opps": 1787,
+    "raises": 750,
+    "pct": 42.0
    },
    "threebet_vs_rfi": {
-    "opps": 509,
-    "threebets": 58,
-    "pct": 11.4
+    "opps": 1007,
+    "threebets": 119,
+    "pct": 11.8
    },
    "flop_cbet": {
-    "opps": 139,
-    "cbets": 105,
-    "pct": 75.5
+    "opps": 318,
+    "cbets": 201,
+    "pct": 63.2
    }
   }
  },
@@ -230,12 +229,108 @@
     "T": 9517
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 3,
+   "video_id": "eesRYPYXEdY",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship!",
+   "hours": 4.56,
+   "hands_exported": 100,
+   "hands_parsed_ok": 100,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 31.4,
+   "rfi_pct": 40.8,
+   "threebet_pct": 15.2,
+   "flop_cbet_pct": 65.1,
+   "card_rank_counts": {
+    "2": 2412,
+    "3": 2357,
+    "4": 3353,
+    "5": 3887,
+    "6": 4727,
+    "7": 3161,
+    "8": 3115,
+    "9": 3449,
+    "A": 6979,
+    "J": 4635,
+    "K": 5261,
+    "Q": 5167,
+    "T": 3639
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 4,
+   "video_id": "cIhLt9EBSN8",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "$130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table!",
+   "hours": 8.52,
+   "hands_exported": 181,
+   "hands_parsed_ok": 181,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 33.2,
+   "rfi_pct": 42.5,
+   "threebet_pct": 11.6,
+   "flop_cbet_pct": 50.5,
+   "card_rank_counts": {
+    "2": 4375,
+    "3": 4955,
+    "4": 5627,
+    "5": 5983,
+    "6": 6947,
+    "7": 6745,
+    "8": 9047,
+    "9": 7790,
+    "A": 10002,
+    "J": 8245,
+    "K": 9354,
+    "Q": 8371,
+    "T": 7445
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 5,
+   "video_id": "vwGUZ4PzPIw",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup!",
+   "hours": 1.74,
+   "hands_exported": 33,
+   "hands_parsed_ok": 33,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 38.1,
+   "rfi_pct": 48.3,
+   "threebet_pct": 5.1,
+   "flop_cbet_pct": 48.1,
+   "card_rank_counts": {
+    "2": 793,
+    "3": 1934,
+    "4": 1490,
+    "5": 1656,
+    "6": 1405,
+    "7": 1646,
+    "8": 1944,
+    "9": 1295,
+    "A": 1601,
+    "J": 2460,
+    "K": 2484,
+    "Q": 2661,
+    "T": 1852
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 2,
- "hours_scraped": 11.58,
- "hands_exported": 250,
- "hands_parsed": 250,
+ "total_streams_done": 5,
+ "hours_scraped": 26.4,
+ "hands_exported": 564,
+ "hands_parsed": 564,
  "duplicate_card_count": 0
 }

@@ -1,0 +1,3048 @@
+PokerStars Hand #eesRYPYXEdY-0001: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 386s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: EVESLAGE (800000 in chips)
+Seat 2: WANG (2890000 in chips)
+Seat 3: RIORDAN (1230000 in chips)
+Seat 4: NEGREANU (1020000 in chips)
+Seat 5: LICHTENBERGER (2410000 in chips)
+Seat 6: BLAIR (685000 in chips)
+Seat 7: KUPIN (1690000 in chips)
+KUPIN: posts the ante 40000
+BLAIR: posts small blind 20000
+KUPIN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Jc 8c]
+Dealt to WANG [As Qh]
+Dealt to RIORDAN [6h 2c]
+Dealt to NEGREANU [Ad Jh]
+Dealt to LICHTENBERGER [9d 5h]
+Dealt to BLAIR [Kc 8h]
+Dealt to KUPIN [Ks 3c]
+EVESLAGE: folds
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: raises 225000 to 225000
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+WANG: raises 1020000 to 1020000
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Jc 8c]
+Seat 2: WANG showed [As Qh]
+Seat 3: RIORDAN showed [6h 2c]
+Seat 4: NEGREANU showed [Ad Jh]
+Seat 5: LICHTENBERGER showed [9d 5h]
+Seat 6: BLAIR showed [Kc 8h]
+Seat 7: KUPIN showed [Ks 3c]
+
+PokerStars Hand #eesRYPYXEdY-0002: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 508s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANG (3215000 in chips)
+Seat 2: RIORDAN (1230000 in chips)
+Seat 3: NEGREANU (795000 in chips)
+Seat 4: LICHTENBERGER (2410000 in chips)
+Seat 5: BLAIR (665000 in chips)
+Seat 6: KUPIN (1610000 in chips)
+Seat 7: EVESLAGE (800000 in chips)
+EVESLAGE: posts the ante 40000
+KUPIN: posts small blind 20000
+EVESLAGE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to WANG [Ad Ts]
+Dealt to RIORDAN [Kh Qh]
+Dealt to NEGREANU [3d 2d]
+Dealt to LICHTENBERGER [3h 2s]
+Dealt to KUPIN [Tc 8h]
+Dealt to EVESLAGE [Ac 9s]
+WANG: raises 80000 to 80000
+RIORDAN: raises 220000 to 220000
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Ad Ts]
+Seat 2: RIORDAN showed [Kh Qh]
+Seat 3: NEGREANU showed [3d 2d]
+Seat 4: LICHTENBERGER showed [3h 2s]
+Seat 5: BLAIR
+Seat 6: KUPIN showed [Tc 8h]
+Seat 7: EVESLAGE showed [Ac 9s]
+
+PokerStars Hand #eesRYPYXEdY-0003: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 604s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (1410000 in chips)
+Seat 2: NEGREANU (795000 in chips)
+Seat 3: LICHTENBERGER (2410000 in chips)
+Seat 4: BLAIR (665000 in chips)
+Seat 5: KUPIN (1590000 in chips)
+Seat 6: EVESLAGE (720000 in chips)
+Seat 7: WANG (3135000 in chips)
+WANG: posts the ante 40000
+EVESLAGE: posts small blind 20000
+WANG: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ks Jd]
+Dealt to NEGREANU [7c 3s]
+Dealt to LICHTENBERGER [8s 7s]
+Dealt to BLAIR [Qd 9c]
+Dealt to KUPIN [Kc 5s]
+Dealt to EVESLAGE [Ac 6d]
+Dealt to WANG [7h 4h]
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: calls 20000
+WANG: checks
+*** FLOP *** [6s Qc 2c]
+EVESLAGE: checks
+WANG: checks
+*** TURN *** [6s Qc 2c] [5c]
+EVESLAGE: checks
+WANG: bets 50000
+EVESLAGE: calls 50000
+*** RIVER *** [6s Qc 2c 5c] [As]
+EVESLAGE: checks
+WANG: checks
+*** SUMMARY ***
+Board [6s Qc 2c 5c As]
+Seat 1: RIORDAN showed [Ks Jd]
+Seat 2: NEGREANU showed [7c 3s]
+Seat 3: LICHTENBERGER showed [8s 7s]
+Seat 4: BLAIR showed [Qd 9c]
+Seat 5: KUPIN showed [Kc 5s]
+Seat 6: EVESLAGE showed [Ac 6d]
+Seat 7: WANG showed [7h 4h]
+
+PokerStars Hand #eesRYPYXEdY-0004: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 784s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (795000 in chips)
+Seat 2: LICHTENBERGER (2410000 in chips)
+Seat 3: BLAIR (665000 in chips)
+Seat 4: KUPIN (1590000 in chips)
+Seat 5: EVESLAGE (850000 in chips)
+Seat 6: WANG (3005000 in chips)
+Seat 7: RIORDAN (1410000 in chips)
+RIORDAN: posts the ante 40000
+WANG: posts small blind 20000
+RIORDAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Kh 7h]
+Dealt to LICHTENBERGER [Qd Th]
+Dealt to BLAIR [5s 3s]
+Dealt to KUPIN [Ac Js]
+Dealt to EVESLAGE [As 2c]
+Dealt to WANG [Ts 6s]
+Dealt to RIORDAN [Ah Td]
+NEGREANU: folds
+LICHTENBERGER: raises 80000 to 80000
+BLAIR: folds
+KUPIN: calls 80000
+EVESLAGE: folds
+WANG: folds
+RIORDAN: calls 40000
+*** FLOP *** [3d Ks Kc]
+RIORDAN: checks
+LICHTENBERGER: checks
+KUPIN: bets 75000
+RIORDAN: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [3d Ks Kc]
+Seat 1: NEGREANU showed [Kh 7h]
+Seat 2: LICHTENBERGER showed [Qd Th]
+Seat 3: BLAIR showed [5s 3s]
+Seat 4: KUPIN showed [Ac Js]
+Seat 5: EVESLAGE showed [As 2c]
+Seat 6: WANG showed [Ts 6s]
+Seat 7: RIORDAN showed [Ah Td]
+
+PokerStars Hand #eesRYPYXEdY-0005: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 926s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LICHTENBERGER (2330000 in chips)
+Seat 2: BLAIR (665000 in chips)
+Seat 3: KUPIN (1810000 in chips)
+Seat 4: EVESLAGE (850000 in chips)
+Seat 5: WANG (2985000 in chips)
+Seat 6: RIORDAN (1290000 in chips)
+Seat 7: NEGREANU (795000 in chips)
+NEGREANU: posts the ante 40000
+RIORDAN: posts small blind 20000
+NEGREANU: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8s 5h]
+Dealt to BLAIR [Qh Jd]
+Dealt to KUPIN [8h 6s]
+Dealt to EVESLAGE [Ah Kc]
+Dealt to WANG [3c 2c]
+Dealt to RIORDAN [As 4c]
+Dealt to NEGREANU [Qc 4d]
+LICHTENBERGER: folds
+BLAIR: raises 80000 to 80000
+KUPIN: folds
+EVESLAGE: raises 400000 to 400000
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+BLAIR: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [8s 5h]
+Seat 2: BLAIR showed [Qh Jd]
+Seat 3: KUPIN showed [8h 6s]
+Seat 4: EVESLAGE showed [Ah Kc]
+Seat 5: WANG showed [3c 2c]
+Seat 6: RIORDAN showed [As 4c]
+Seat 7: NEGREANU showed [Qc 4d]
+
+PokerStars Hand #eesRYPYXEdY-0006: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1013s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BLAIR (585000 in chips)
+Seat 2: KUPIN (1810000 in chips)
+Seat 3: EVESLAGE (1030000 in chips)
+Seat 4: WANG (2985000 in chips)
+Seat 5: RIORDAN (1270000 in chips)
+Seat 6: NEGREANU (715000 in chips)
+Seat 7: LICHTENBERGER (2330000 in chips)
+LICHTENBERGER: posts the ante 40000
+NEGREANU: posts small blind 20000
+LICHTENBERGER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BLAIR [Kh Td]
+Dealt to KUPIN [Jc 2s]
+Dealt to EVESLAGE [Ks 3s]
+Dealt to WANG [Ac 5s]
+Dealt to RIORDAN [7c 4d]
+Dealt to NEGREANU [As 4s]
+Dealt to LICHTENBERGER [Jd 2d]
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: raises 240000 to 240000
+LICHTENBERGER: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: BLAIR showed [Kh Td]
+Seat 2: KUPIN showed [Jc 2s]
+Seat 3: EVESLAGE showed [Ks 3s]
+Seat 4: WANG showed [Ac 5s]
+Seat 5: RIORDAN showed [7c 4d]
+Seat 6: NEGREANU showed [As 4s]
+Seat 7: LICHTENBERGER showed [Jd 2d]
+
+PokerStars Hand #eesRYPYXEdY-0007: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1113s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KUPIN (1810000 in chips)
+Seat 2: EVESLAGE (1030000 in chips)
+Seat 3: WANG (2905000 in chips)
+Seat 4: RIORDAN (1270000 in chips)
+Seat 5: NEGREANU (875000 in chips)
+Seat 6: LICHTENBERGER (2250000 in chips)
+Seat 7: BLAIR (585000 in chips)
+BLAIR: posts the ante 40000
+LICHTENBERGER: posts small blind 20000
+BLAIR: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to KUPIN [Kh Qd]
+Dealt to EVESLAGE [3h 2c]
+Dealt to WANG [Jd 3c]
+Dealt to RIORDAN [Tc 5h]
+Dealt to NEGREANU [Qh 3d]
+Dealt to LICHTENBERGER [9h 3s]
+Dealt to BLAIR [Ks Qc]
+KUPIN: raises 80000 to 80000
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: calls 40000
+*** FLOP *** [7d 8d Ad]
+BLAIR: checks
+KUPIN: bets 60000
+BLAIR: folds
+*** SUMMARY ***
+Board [7d 8d Ad]
+Seat 1: KUPIN showed [Kh Qd]
+Seat 2: EVESLAGE showed [3h 2c]
+Seat 3: WANG showed [Jd 3c]
+Seat 4: RIORDAN showed [Tc 5h]
+Seat 5: NEGREANU showed [Qh 3d]
+Seat 6: LICHTENBERGER showed [9h 3s]
+Seat 7: BLAIR showed [Ks Qc]
+
+PokerStars Hand #eesRYPYXEdY-0008: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1227s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: EVESLAGE (1030000 in chips)
+Seat 2: WANG (2905000 in chips)
+Seat 3: RIORDAN (1270000 in chips)
+Seat 4: NEGREANU (875000 in chips)
+Seat 5: LICHTENBERGER (2230000 in chips)
+Seat 6: BLAIR (465000 in chips)
+Seat 7: KUPIN (1950000 in chips)
+KUPIN: posts the ante 40000
+BLAIR: posts small blind 20000
+KUPIN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ks Tc]
+Dealt to WANG [Kh Kd]
+Dealt to RIORDAN [9c 7h]
+Dealt to NEGREANU [Jh Th]
+Dealt to LICHTENBERGER [8d 4d]
+Dealt to BLAIR [9h 7d]
+Dealt to KUPIN [5h 3s]
+EVESLAGE: folds
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: calls 80000
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+*** FLOP *** [7c 6d 2s]
+WANG: bets 100000
+NEGREANU: folds
+*** SUMMARY ***
+Board [7c 6d 2s]
+Seat 1: EVESLAGE showed [Ks Tc]
+Seat 2: WANG showed [Kh Kd]
+Seat 3: RIORDAN showed [9c 7h]
+Seat 4: NEGREANU showed [Jh Th]
+Seat 5: LICHTENBERGER showed [8d 4d]
+Seat 6: BLAIR showed [9h 7d]
+Seat 7: KUPIN showed [5h 3s]
+
+PokerStars Hand #eesRYPYXEdY-0009: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1377s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANG (3085000 in chips)
+Seat 2: RIORDAN (1270000 in chips)
+Seat 3: NEGREANU (795000 in chips)
+Seat 4: LICHTENBERGER (2230000 in chips)
+Seat 5: BLAIR (445000 in chips)
+Seat 6: KUPIN (1870000 in chips)
+Seat 7: EVESLAGE (1030000 in chips)
+EVESLAGE: posts the ante 40000
+KUPIN: posts small blind 20000
+EVESLAGE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to WANG [Jc 8c]
+Dealt to RIORDAN [5c 3s]
+Dealt to NEGREANU [Qs 8h]
+Dealt to LICHTENBERGER [Kc 7d]
+Dealt to BLAIR [Ad 6d]
+Dealt to KUPIN [Td 9c]
+Dealt to EVESLAGE [Kh 2c]
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Jc 8c]
+Seat 2: RIORDAN showed [5c 3s]
+Seat 3: NEGREANU showed [Qs 8h]
+Seat 4: LICHTENBERGER showed [Kc 7d]
+Seat 5: BLAIR showed [Ad 6d]
+Seat 6: KUPIN showed [Td 9c]
+Seat 7: EVESLAGE showed [Kh 2c]
+
+PokerStars Hand #eesRYPYXEdY-0010: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1470s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: RIORDAN (1270000 in chips)
+Seat 2: NEGREANU (795000 in chips)
+Seat 3: LICHTENBERGER (2230000 in chips)
+Seat 4: BLAIR (445000 in chips)
+Seat 5: KUPIN (1850000 in chips)
+Seat 6: EVESLAGE (950000 in chips)
+Seat 7: WANG (3185000 in chips)
+WANG: posts the ante 40000
+EVESLAGE: posts small blind 20000
+WANG: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Jd 2h]
+Dealt to LICHTENBERGER [3d 2d]
+Dealt to BLAIR [9d 4d]
+Dealt to KUPIN [5d 4c]
+Dealt to EVESLAGE [Ks 7d]
+Dealt to WANG [8h 4s]
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: calls 20000
+WANG: raises 140000 to 140000
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: RIORDAN
+Seat 2: NEGREANU showed [Jd 2h]
+Seat 3: LICHTENBERGER showed [3d 2d]
+Seat 4: BLAIR showed [9d 4d]
+Seat 5: KUPIN showed [5d 4c]
+Seat 6: EVESLAGE showed [Ks 7d]
+Seat 7: WANG showed [8h 4s]
+
+PokerStars Hand #eesRYPYXEdY-0011: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1562s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (795000 in chips)
+Seat 2: LICHTENBERGER (2230000 in chips)
+Seat 3: BLAIR (445000 in chips)
+Seat 4: KUPIN (1850000 in chips)
+Seat 5: EVESLAGE (910000 in chips)
+Seat 6: WANG (3225000 in chips)
+Seat 7: RIORDAN (1270000 in chips)
+RIORDAN: posts the ante 40000
+WANG: posts small blind 20000
+RIORDAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to NEGREANU [9d 8c]
+Dealt to LICHTENBERGER [Jh 7d]
+Dealt to BLAIR [Jd 5s]
+Dealt to KUPIN [4s 3d]
+Dealt to EVESLAGE [6h 4d]
+Dealt to WANG [Jc 2d]
+Dealt to RIORDAN [6d 3h]
+NEGREANU: folds
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 120000 to 120000
+RIORDAN: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [9d 8c]
+Seat 2: LICHTENBERGER showed [Jh 7d]
+Seat 3: BLAIR showed [Jd 5s]
+Seat 4: KUPIN showed [4s 3d]
+Seat 5: EVESLAGE showed [6h 4d]
+Seat 6: WANG showed [Jc 2d]
+Seat 7: RIORDAN showed [6d 3h]
+
+PokerStars Hand #eesRYPYXEdY-0012: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1640s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LICHTENBERGER (2230000 in chips)
+Seat 2: BLAIR (445000 in chips)
+Seat 3: KUPIN (1850000 in chips)
+Seat 4: EVESLAGE (910000 in chips)
+Seat 5: WANG (3305000 in chips)
+Seat 6: RIORDAN (1190000 in chips)
+Seat 7: NEGREANU (795000 in chips)
+NEGREANU: posts the ante 40000
+RIORDAN: posts small blind 20000
+NEGREANU: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ad 3c]
+Dealt to BLAIR [6s 5s]
+Dealt to KUPIN [Kc 5h]
+Dealt to EVESLAGE [7c 3h]
+Dealt to WANG [As 8c]
+Dealt to RIORDAN [3s 2h]
+Dealt to NEGREANU [Js 8h]
+LICHTENBERGER: folds
+BLAIR: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: calls 40000
+*** FLOP *** [Jd 8d Jh]
+NEGREANU: checks
+WANG: bets 65000
+NEGREANU: calls 65000
+*** TURN *** [Jd 8d Jh] [6h]
+NEGREANU: checks
+WANG: bets 175000
+NEGREANU: calls 175000
+*** RIVER *** [Jd 8d Jh 6h] [7d]
+NEGREANU: checks
+WANG: checks
+*** SUMMARY ***
+Board [Jd 8d Jh 6h 7d]
+Seat 1: LICHTENBERGER showed [Ad 3c]
+Seat 2: BLAIR showed [6s 5s]
+Seat 3: KUPIN showed [Kc 5h]
+Seat 4: EVESLAGE showed [7c 3h]
+Seat 5: WANG showed [As 8c]
+Seat 6: RIORDAN showed [3s 2h]
+Seat 7: NEGREANU showed [Js 8h]
+
+PokerStars Hand #eesRYPYXEdY-0013: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 1891s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BLAIR (445000 in chips)
+Seat 2: KUPIN (1850000 in chips)
+Seat 3: EVESLAGE (910000 in chips)
+Seat 4: WANG (2985000 in chips)
+Seat 5: RIORDAN (1170000 in chips)
+Seat 6: NEGREANU (1135000 in chips)
+Seat 7: LICHTENBERGER (2230000 in chips)
+LICHTENBERGER: posts the ante 40000
+NEGREANU: posts small blind 20000
+LICHTENBERGER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BLAIR [Ad Qc]
+Dealt to KUPIN [9s 9h]
+Dealt to EVESLAGE [Kh 4d]
+Dealt to RIORDAN [8s 5h]
+Dealt to NEGREANU [Ah Jc]
+Dealt to LICHTENBERGER [3d 3c]
+BLAIR: raises 445000 to 445000 and is all-in
+KUPIN: calls 445000
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+*** FLOP *** [4c Ts Kc]
+KUPIN: checks
+*** TURN *** [4c Ts Kc] [8d]
+KUPIN: checks
+*** RIVER *** [4c Ts Kc 8d] [4s]
+*** SUMMARY ***
+Board [4c Ts Kc 8d 4s]
+Seat 1: BLAIR showed [Ad Qc]
+Seat 2: KUPIN showed [9s 9h]
+Seat 3: EVESLAGE showed [Kh 4d]
+Seat 4: WANG
+Seat 5: RIORDAN showed [8s 5h]
+Seat 6: NEGREANU showed [Ah Jc]
+Seat 7: LICHTENBERGER showed [3d 3c]
+
+PokerStars Hand #eesRYPYXEdY-0014: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 2084s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (910000 in chips)
+Seat 2: WANG (2985000 in chips)
+Seat 3: RIORDAN (1170000 in chips)
+Seat 4: NEGREANU (1115000 in chips)
+Seat 5: LICHTENBERGER (2150000 in chips)
+Seat 6: KUPIN (2395000 in chips)
+KUPIN: posts the ante 40000
+LICHTENBERGER: posts small blind 20000
+KUPIN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to WANG [Qh Ts]
+Dealt to RIORDAN [Kc 5d]
+Dealt to NEGREANU [Qc 2c]
+Dealt to LICHTENBERGER [Ks 3h]
+Dealt to KUPIN [Qs 3d]
+EVESLAGE: folds
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE
+Seat 2: WANG showed [Qh Ts]
+Seat 3: RIORDAN showed [Kc 5d]
+Seat 4: NEGREANU showed [Qc 2c]
+Seat 5: LICHTENBERGER showed [Ks 3h]
+Seat 6: KUPIN showed [Qs 3d]
+
+PokerStars Hand #eesRYPYXEdY-0015: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 2174s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANG (3085000 in chips)
+Seat 2: RIORDAN (1170000 in chips)
+Seat 3: NEGREANU (1115000 in chips)
+Seat 4: LICHTENBERGER (2130000 in chips)
+Seat 5: KUPIN (2315000 in chips)
+Seat 6: EVESLAGE (910000 in chips)
+EVESLAGE: posts the ante 40000
+KUPIN: posts small blind 20000
+EVESLAGE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ts 6c]
+Dealt to NEGREANU [5c 3s]
+Dealt to LICHTENBERGER [Jc Td]
+Dealt to KUPIN [Qc 8s]
+Dealt to EVESLAGE [Ac 9s]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: raises 80000 to 80000
+KUPIN: folds
+EVESLAGE: raises 870000 to 870000 and is all-in
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG
+Seat 2: RIORDAN showed [Ts 6c]
+Seat 3: NEGREANU showed [5c 3s]
+Seat 4: LICHTENBERGER showed [Jc Td]
+Seat 5: KUPIN showed [Qc 8s]
+Seat 6: EVESLAGE showed [Ac 9s]
+
+PokerStars Hand #eesRYPYXEdY-0016: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 2255s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (1170000 in chips)
+Seat 2: NEGREANU (1115000 in chips)
+Seat 3: LICHTENBERGER (2050000 in chips)
+Seat 4: KUPIN (2295000 in chips)
+Seat 5: EVESLAGE (1010000 in chips)
+Seat 6: WANG (3085000 in chips)
+WANG: posts the ante 40000
+EVESLAGE: posts small blind 20000
+WANG: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ad 7d]
+Dealt to NEGREANU [Th 8d]
+Dealt to LICHTENBERGER [6d 3h]
+Dealt to KUPIN [Td 3s]
+Dealt to EVESLAGE [9c 8s]
+Dealt to WANG [Qd 4d]
+RIORDAN: raises 90000 to 90000
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: calls 50000
+*** FLOP *** [Ks Kc Qh]
+WANG: checks
+RIORDAN: bets 40000
+WANG: calls 40000
+*** TURN *** [Ks Kc Qh] [Ah]
+WANG: checks
+RIORDAN: checks
+*** RIVER *** [Ks Kc Qh Ah] [3d]
+WANG: checks
+RIORDAN: bets 130000
+WANG: folds
+*** SUMMARY ***
+Board [Ks Kc Qh Ah 3d]
+Seat 1: RIORDAN showed [Ad 7d]
+Seat 2: NEGREANU showed [Th 8d]
+Seat 3: LICHTENBERGER showed [6d 3h]
+Seat 4: KUPIN showed [Td 3s]
+Seat 5: EVESLAGE showed [9c 8s]
+Seat 6: WANG showed [Qd 4d]
+
+PokerStars Hand #eesRYPYXEdY-0017: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 2492s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (1115000 in chips)
+Seat 2: LICHTENBERGER (2050000 in chips)
+Seat 3: KUPIN (2295000 in chips)
+Seat 4: EVESLAGE (990000 in chips)
+Seat 5: WANG (2915000 in chips)
+Seat 6: RIORDAN (1360000 in chips)
+RIORDAN: posts the ante 40000
+WANG: posts small blind 20000
+RIORDAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Tc 5d]
+Dealt to LICHTENBERGER [Ad 9c]
+Dealt to KUPIN [Jd 3s]
+Dealt to EVESLAGE [7h 3c]
+Dealt to WANG [Ks 7d]
+Dealt to RIORDAN [Ts 2h]
+NEGREANU: folds
+LICHTENBERGER: raises 80000 to 80000
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Tc 5d]
+Seat 2: LICHTENBERGER showed [Ad 9c]
+Seat 3: KUPIN showed [Jd 3s]
+Seat 4: EVESLAGE showed [7h 3c]
+Seat 5: WANG showed [Ks 7d]
+Seat 6: RIORDAN showed [Ts 2h]
+
+PokerStars Hand #eesRYPYXEdY-0018: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 2566s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2150000 in chips)
+Seat 2: KUPIN (2295000 in chips)
+Seat 3: EVESLAGE (990000 in chips)
+Seat 4: WANG (2895000 in chips)
+Seat 5: RIORDAN (1280000 in chips)
+Seat 6: NEGREANU (1115000 in chips)
+NEGREANU: posts the ante 40000
+RIORDAN: posts small blind 20000
+NEGREANU: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [4d 3d]
+Dealt to KUPIN [5d 2c]
+Dealt to EVESLAGE [Tc 5s]
+Dealt to WANG [Kd 7c]
+Dealt to RIORDAN [Th 6s]
+Dealt to NEGREANU [8s 5h]
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [4d 3d]
+Seat 2: KUPIN showed [5d 2c]
+Seat 3: EVESLAGE showed [Tc 5s]
+Seat 4: WANG showed [Kd 7c]
+Seat 5: RIORDAN showed [Th 6s]
+Seat 6: NEGREANU showed [8s 5h]
+
+PokerStars Hand #eesRYPYXEdY-0019: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 2638s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KUPIN (2295000 in chips)
+Seat 2: EVESLAGE (990000 in chips)
+Seat 3: WANG (2995000 in chips)
+Seat 4: RIORDAN (1260000 in chips)
+Seat 5: NEGREANU (1035000 in chips)
+Seat 6: LICHTENBERGER (2150000 in chips)
+LICHTENBERGER: posts the ante 40000
+NEGREANU: posts small blind 20000
+LICHTENBERGER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to KUPIN [Qs 9c]
+Dealt to EVESLAGE [Ks 5d]
+Dealt to WANG [Ac 5c]
+Dealt to RIORDAN [3s 2h]
+Dealt to NEGREANU [Js Jd]
+Dealt to LICHTENBERGER [Qd Jh]
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 80000 to 80000
+RIORDAN: folds
+NEGREANU: raises 1035000 to 1035000 and is all-in
+LICHTENBERGER: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: KUPIN showed [Qs 9c]
+Seat 2: EVESLAGE showed [Ks 5d]
+Seat 3: WANG showed [Ac 5c]
+Seat 4: RIORDAN showed [3s 2h]
+Seat 5: NEGREANU showed [Js Jd]
+Seat 6: LICHTENBERGER showed [Qd Jh]
+
+PokerStars Hand #eesRYPYXEdY-0020: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (20000/40000) - video 2741s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (990000 in chips)
+Seat 2: WANG (2915000 in chips)
+Seat 3: RIORDAN (1260000 in chips)
+Seat 4: NEGREANU (1195000 in chips)
+Seat 5: LICHTENBERGER (2070000 in chips)
+Seat 6: KUPIN (2295000 in chips)
+KUPIN: posts the ante 40000
+LICHTENBERGER: posts small blind 20000
+KUPIN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Kd 8d]
+Dealt to WANG [Qd 6h]
+Dealt to RIORDAN [Qs 6c]
+Dealt to NEGREANU [Qc 7s]
+Dealt to LICHTENBERGER [Ah Tc]
+Dealt to KUPIN [Ks 9s]
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: calls 20000
+KUPIN: checks
+*** FLOP *** [2s 9d Ad]
+LICHTENBERGER: bets 40000
+KUPIN: calls 40000
+*** TURN *** [2s 9d Ad] [Kh]
+LICHTENBERGER: checks
+KUPIN: bets 160000
+LICHTENBERGER: calls 160000
+*** RIVER *** [2s 9d Ad Kh] [5d]
+LICHTENBERGER: checks
+KUPIN: bets 340000
+LICHTENBERGER: calls 340000
+*** SUMMARY ***
+Board [2s 9d Ad Kh 5d]
+Seat 1: EVESLAGE showed [Kd 8d]
+Seat 2: WANG showed [Qd 6h]
+Seat 3: RIORDAN showed [Qs 6c]
+Seat 4: NEGREANU showed [Qc 7s]
+Seat 5: LICHTENBERGER showed [Ah Tc]
+Seat 6: KUPIN showed [Ks 9s]
+
+PokerStars Hand #eesRYPYXEdY-0021: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 3076s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANG (2915000 in chips)
+Seat 2: RIORDAN (1260000 in chips)
+Seat 3: NEGREANU (1195000 in chips)
+Seat 4: LICHTENBERGER (1490000 in chips)
+Seat 5: KUPIN (2875000 in chips)
+Seat 6: EVESLAGE (990000 in chips)
+EVESLAGE: posts the ante 50000
+KUPIN: posts small blind 25000
+EVESLAGE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WANG [3c 2s]
+Dealt to RIORDAN [7s 3s]
+Dealt to NEGREANU [5d 4s]
+Dealt to LICHTENBERGER [Ad Qs]
+Dealt to KUPIN [Ks Qh]
+Dealt to EVESLAGE [4d 2h]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: raises 100000 to 100000
+KUPIN: calls 75000
+EVESLAGE: folds
+*** FLOP *** [6c 2d 8c]
+KUPIN: checks
+LICHTENBERGER: checks
+*** TURN *** [6c 2d 8c] [Qc]
+KUPIN: bets 150000
+LICHTENBERGER: calls 150000
+*** RIVER *** [6c 2d 8c Qc] [Jh]
+KUPIN: checks
+LICHTENBERGER: bets 300000
+KUPIN: calls 300000
+*** SUMMARY ***
+Board [6c 2d 8c Qc Jh]
+Seat 1: WANG showed [3c 2s]
+Seat 2: RIORDAN showed [7s 3s]
+Seat 3: NEGREANU showed [5d 4s]
+Seat 4: LICHTENBERGER showed [Ad Qs]
+Seat 5: KUPIN showed [Ks Qh]
+Seat 6: EVESLAGE showed [4d 2h]
+
+PokerStars Hand #eesRYPYXEdY-0022: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 3435s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (1260000 in chips)
+Seat 2: NEGREANU (1195000 in chips)
+Seat 3: LICHTENBERGER (2140000 in chips)
+Seat 4: KUPIN (2325000 in chips)
+Seat 5: EVESLAGE (890000 in chips)
+Seat 6: WANG (2915000 in chips)
+WANG: posts the ante 50000
+EVESLAGE: posts small blind 25000
+WANG: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Ah 3d]
+Dealt to NEGREANU [Ks Qh]
+Dealt to LICHTENBERGER [Kd 4c]
+Dealt to KUPIN [Jc Ts]
+Dealt to EVESLAGE [Ad 4d]
+Dealt to WANG [Jh 4s]
+RIORDAN: folds
+NEGREANU: raises 100000 to 100000
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [Ah 3d]
+Seat 2: NEGREANU showed [Ks Qh]
+Seat 3: LICHTENBERGER showed [Kd 4c]
+Seat 4: KUPIN showed [Jc Ts]
+Seat 5: EVESLAGE showed [Ad 4d]
+Seat 6: WANG showed [Jh 4s]
+
+PokerStars Hand #eesRYPYXEdY-0023: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 3522s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (1320000 in chips)
+Seat 2: LICHTENBERGER (2140000 in chips)
+Seat 3: KUPIN (2325000 in chips)
+Seat 4: EVESLAGE (865000 in chips)
+Seat 5: WANG (2815000 in chips)
+Seat 6: RIORDAN (1260000 in chips)
+RIORDAN: posts the ante 50000
+WANG: posts small blind 25000
+RIORDAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to NEGREANU [As 2c]
+Dealt to LICHTENBERGER [Js Ts]
+Dealt to KUPIN [Jd 5s]
+Dealt to EVESLAGE [9d 5d]
+Dealt to WANG [6d 2d]
+Dealt to RIORDAN [Kh 8c]
+NEGREANU: folds
+LICHTENBERGER: raises 100000 to 100000
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+RIORDAN: calls 50000
+*** FLOP *** [Qd Ks 7s]
+RIORDAN: checks
+LICHTENBERGER: bets 50000
+RIORDAN: calls 50000
+*** TURN *** [Qd Ks 7s] [6s]
+RIORDAN: checks
+LICHTENBERGER: bets 150000
+RIORDAN: calls 150000
+*** RIVER *** [Qd Ks 7s 6s] [Ah]
+RIORDAN: checks
+LICHTENBERGER: bets 300000
+RIORDAN: folds
+*** SUMMARY ***
+Board [Qd Ks 7s 6s Ah]
+Seat 1: NEGREANU showed [As 2c]
+Seat 2: LICHTENBERGER showed [Js Ts]
+Seat 3: KUPIN showed [Jd 5s]
+Seat 4: EVESLAGE showed [9d 5d]
+Seat 5: WANG showed [6d 2d]
+Seat 6: RIORDAN showed [Kh 8c]
+
+PokerStars Hand #eesRYPYXEdY-0024: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 3830s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2515000 in chips)
+Seat 2: KUPIN (2325000 in chips)
+Seat 3: EVESLAGE (865000 in chips)
+Seat 4: WANG (2790000 in chips)
+Seat 5: RIORDAN (910000 in chips)
+Seat 6: NEGREANU (1320000 in chips)
+NEGREANU: posts the ante 50000
+RIORDAN: posts small blind 25000
+NEGREANU: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [5s 5h]
+Dealt to KUPIN [Jc 9d]
+Dealt to EVESLAGE [Ac 4s]
+Dealt to WANG [7h 4d]
+Dealt to RIORDAN [Jd 6c]
+Dealt to NEGREANU [Qh 5c]
+LICHTENBERGER: raises 100000 to 100000
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [5s 5h]
+Seat 2: KUPIN showed [Jc 9d]
+Seat 3: EVESLAGE showed [Ac 4s]
+Seat 4: WANG showed [7h 4d]
+Seat 5: RIORDAN showed [Jd 6c]
+Seat 6: NEGREANU showed [Qh 5c]
+
+PokerStars Hand #eesRYPYXEdY-0025: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 3916s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KUPIN (2325000 in chips)
+Seat 2: EVESLAGE (865000 in chips)
+Seat 3: WANG (2790000 in chips)
+Seat 4: RIORDAN (885000 in chips)
+Seat 5: NEGREANU (1220000 in chips)
+Seat 6: LICHTENBERGER (2640000 in chips)
+LICHTENBERGER: posts the ante 50000
+NEGREANU: posts small blind 25000
+LICHTENBERGER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KUPIN [Qs 2h]
+Dealt to EVESLAGE [Tc 4c]
+Dealt to WANG [5d 3s]
+Dealt to RIORDAN [9h 2d]
+Dealt to NEGREANU [4h 3c]
+Dealt to LICHTENBERGER [Jd 2s]
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: KUPIN showed [Qs 2h]
+Seat 2: EVESLAGE showed [Tc 4c]
+Seat 3: WANG showed [5d 3s]
+Seat 4: RIORDAN showed [9h 2d]
+Seat 5: NEGREANU showed [4h 3c]
+Seat 6: LICHTENBERGER showed [Jd 2s]
+
+PokerStars Hand #eesRYPYXEdY-0026: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 3975s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (865000 in chips)
+Seat 2: WANG (2790000 in chips)
+Seat 3: RIORDAN (885000 in chips)
+Seat 4: NEGREANU (1195000 in chips)
+Seat 5: LICHTENBERGER (2665000 in chips)
+Seat 6: KUPIN (2325000 in chips)
+KUPIN: posts the ante 50000
+LICHTENBERGER: posts small blind 25000
+KUPIN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Kc 6d]
+Dealt to WANG [As 5h]
+Dealt to RIORDAN [9c 2c]
+Dealt to NEGREANU [9d 7c]
+Dealt to LICHTENBERGER [5d 5c]
+Dealt to KUPIN [Ks 8h]
+EVESLAGE: folds
+WANG: raises 100000 to 100000
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: calls 75000
+KUPIN: folds
+*** FLOP *** [2d Ah Jh]
+LICHTENBERGER: checks
+WANG: checks
+*** TURN *** [2d Ah Jh] [Td]
+LICHTENBERGER: bets 225000
+WANG: folds
+*** SUMMARY ***
+Board [2d Ah Jh Td]
+Seat 1: EVESLAGE showed [Kc 6d]
+Seat 2: WANG showed [As 5h]
+Seat 3: RIORDAN showed [9c 2c]
+Seat 4: NEGREANU showed [9d 7c]
+Seat 5: LICHTENBERGER showed [5d 5c]
+Seat 6: KUPIN showed [Ks 8h]
+
+PokerStars Hand #eesRYPYXEdY-0027: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 4230s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANG (2690000 in chips)
+Seat 2: RIORDAN (885000 in chips)
+Seat 3: NEGREANU (1195000 in chips)
+Seat 4: LICHTENBERGER (2865000 in chips)
+Seat 5: KUPIN (2225000 in chips)
+Seat 6: EVESLAGE (865000 in chips)
+EVESLAGE: posts the ante 50000
+KUPIN: posts small blind 25000
+EVESLAGE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WANG [Kh Jc]
+Dealt to RIORDAN [As 5h]
+Dealt to NEGREANU [4s 3s]
+Dealt to LICHTENBERGER [9s 6d]
+Dealt to KUPIN [Ad Qh]
+Dealt to EVESLAGE [Td 2d]
+WANG: raises 100000 to 100000
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: raises 400000 to 400000
+EVESLAGE: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Kh Jc]
+Seat 2: RIORDAN showed [As 5h]
+Seat 3: NEGREANU showed [4s 3s]
+Seat 4: LICHTENBERGER showed [9s 6d]
+Seat 5: KUPIN showed [Ad Qh]
+Seat 6: EVESLAGE showed [Td 2d]
+
+PokerStars Hand #eesRYPYXEdY-0028: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 4334s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (885000 in chips)
+Seat 2: NEGREANU (1195000 in chips)
+Seat 3: LICHTENBERGER (2865000 in chips)
+Seat 4: KUPIN (2425000 in chips)
+Seat 5: EVESLAGE (765000 in chips)
+Seat 6: WANG (2590000 in chips)
+WANG: posts the ante 50000
+EVESLAGE: posts small blind 25000
+WANG: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Js Tc]
+Dealt to LICHTENBERGER [6s 3s]
+Dealt to KUPIN [8h 4d]
+Dealt to EVESLAGE [Kd Qh]
+Dealt to WANG [As Kc]
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: raises 765000 to 765000 and is all-in
+WANG: calls 715000
+*** FLOP *** [9c 2s Qd]
+WANG: checks
+*** TURN *** [9c 2s Qd] [7d]
+WANG: checks
+*** SUMMARY ***
+Board [9c 2s Qd 7d]
+Seat 1: RIORDAN
+Seat 2: NEGREANU showed [Js Tc]
+Seat 3: LICHTENBERGER showed [6s 3s]
+Seat 4: KUPIN showed [8h 4d]
+Seat 5: EVESLAGE showed [Kd Qh]
+Seat 6: WANG showed [As Kc]
+
+PokerStars Hand #eesRYPYXEdY-0029: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 4507s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (1195000 in chips)
+Seat 2: LICHTENBERGER (2865000 in chips)
+Seat 3: KUPIN (2425000 in chips)
+Seat 4: EVESLAGE (1580000 in chips)
+Seat 5: WANG (1775000 in chips)
+Seat 6: RIORDAN (885000 in chips)
+RIORDAN: posts the ante 50000
+WANG: posts small blind 25000
+RIORDAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Qc 9d]
+Dealt to LICHTENBERGER [Ts 5s]
+Dealt to KUPIN [Jh 6h]
+Dealt to EVESLAGE [9h 6d]
+Dealt to WANG [Qh 8h]
+Dealt to RIORDAN [Tc 4d]
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: calls 25000
+RIORDAN: raises 150000 to 150000
+WANG: calls 100000
+*** FLOP *** [7d Ah 7s]
+WANG: checks
+RIORDAN: checks
+*** TURN *** [7d Ah 7s] [2h]
+WANG: checks
+RIORDAN: bets 85000
+WANG: calls 85000
+*** RIVER *** [7d Ah 7s 2h] [Th]
+WANG: checks
+RIORDAN: checks
+*** SUMMARY ***
+Board [7d Ah 7s 2h Th]
+Seat 1: NEGREANU showed [Qc 9d]
+Seat 2: LICHTENBERGER showed [Ts 5s]
+Seat 3: KUPIN showed [Jh 6h]
+Seat 4: EVESLAGE showed [9h 6d]
+Seat 5: WANG showed [Qh 8h]
+Seat 6: RIORDAN showed [Tc 4d]
+
+PokerStars Hand #eesRYPYXEdY-0030: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 4806s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2865000 in chips)
+Seat 2: KUPIN (2425000 in chips)
+Seat 3: EVESLAGE (1580000 in chips)
+Seat 4: WANG (2060000 in chips)
+Seat 5: RIORDAN (600000 in chips)
+Seat 6: NEGREANU (1195000 in chips)
+NEGREANU: posts the ante 50000
+RIORDAN: posts small blind 25000
+NEGREANU: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qc 4c]
+Dealt to KUPIN [Ad 9s]
+Dealt to EVESLAGE [7h 6s]
+Dealt to WANG [Kd 8s]
+Dealt to RIORDAN [Qs Jh]
+Dealt to NEGREANU [Kh Jc]
+LICHTENBERGER: folds
+KUPIN: raises 100000 to 100000
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: raises 325000 to 325000
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Qc 4c]
+Seat 2: KUPIN showed [Ad 9s]
+Seat 3: EVESLAGE showed [7h 6s]
+Seat 4: WANG showed [Kd 8s]
+Seat 5: RIORDAN showed [Qs Jh]
+Seat 6: NEGREANU showed [Kh Jc]
+
+PokerStars Hand #eesRYPYXEdY-0031: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 4933s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KUPIN (2325000 in chips)
+Seat 2: EVESLAGE (1580000 in chips)
+Seat 3: WANG (2060000 in chips)
+Seat 4: RIORDAN (575000 in chips)
+Seat 5: NEGREANU (1320000 in chips)
+Seat 6: LICHTENBERGER (2865000 in chips)
+LICHTENBERGER: posts the ante 50000
+NEGREANU: posts small blind 25000
+LICHTENBERGER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to RIORDAN [As 2h]
+Dealt to NEGREANU [8s 7h]
+Dealt to LICHTENBERGER [Ad Ks]
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+RIORDAN: folds
+NEGREANU: calls 25000
+LICHTENBERGER: raises 150000 to 150000
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: KUPIN
+Seat 2: EVESLAGE
+Seat 3: WANG
+Seat 4: RIORDAN showed [As 2h]
+Seat 5: NEGREANU showed [8s 7h]
+Seat 6: LICHTENBERGER showed [Ad Ks]
+
+PokerStars Hand #eesRYPYXEdY-0032: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 5020s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (1580000 in chips)
+Seat 2: WANG (2060000 in chips)
+Seat 3: RIORDAN (575000 in chips)
+Seat 4: NEGREANU (1270000 in chips)
+Seat 5: LICHTENBERGER (2915000 in chips)
+Seat 6: KUPIN (2325000 in chips)
+KUPIN: posts the ante 50000
+LICHTENBERGER: posts small blind 25000
+KUPIN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [8c 5h]
+Dealt to WANG [Js 7c]
+Dealt to RIORDAN [Ah Ks]
+Dealt to NEGREANU [Qc 7h]
+Dealt to LICHTENBERGER [Kh 8d]
+Dealt to KUPIN [8h 4c]
+EVESLAGE: folds
+WANG: folds
+RIORDAN: raises 100000 to 100000
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [8c 5h]
+Seat 2: WANG showed [Js 7c]
+Seat 3: RIORDAN showed [Ah Ks]
+Seat 4: NEGREANU showed [Qc 7h]
+Seat 5: LICHTENBERGER showed [Kh 8d]
+Seat 6: KUPIN showed [8h 4c]
+
+PokerStars Hand #eesRYPYXEdY-0033: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 5095s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANG (2060000 in chips)
+Seat 2: RIORDAN (700000 in chips)
+Seat 3: NEGREANU (1270000 in chips)
+Seat 4: LICHTENBERGER (2890000 in chips)
+Seat 5: KUPIN (2225000 in chips)
+Seat 6: EVESLAGE (1580000 in chips)
+EVESLAGE: posts the ante 50000
+KUPIN: posts small blind 25000
+EVESLAGE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WANG [8h 4s]
+Dealt to RIORDAN [Jd 4h]
+Dealt to NEGREANU [9h 5c]
+Dealt to LICHTENBERGER [Qh 3c]
+Dealt to KUPIN [2s 2c]
+Dealt to EVESLAGE [Ad Jh]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: calls 25000
+EVESLAGE: raises 175000 to 175000
+KUPIN: raises 1530000 to 1530000
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: WANG showed [8h 4s]
+Seat 2: RIORDAN showed [Jd 4h]
+Seat 3: NEGREANU showed [9h 5c]
+Seat 4: LICHTENBERGER showed [Qh 3c]
+Seat 5: KUPIN showed [2s 2c]
+Seat 6: EVESLAGE showed [Ad Jh]
+
+PokerStars Hand #eesRYPYXEdY-0034: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (25000/50000) - video 5267s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (700000 in chips)
+Seat 2: NEGREANU (1270000 in chips)
+Seat 3: LICHTENBERGER (2890000 in chips)
+Seat 4: KUPIN (2450000 in chips)
+Seat 5: EVESLAGE (1355000 in chips)
+Seat 6: WANG (2060000 in chips)
+WANG: posts the ante 50000
+EVESLAGE: posts small blind 25000
+WANG: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Kc 4c]
+Dealt to NEGREANU [3s 3c]
+Dealt to LICHTENBERGER [Qc 8d]
+Dealt to KUPIN [Kd Td]
+Dealt to EVESLAGE [Ad 7h]
+Dealt to WANG [Qh Tc]
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: raises 100000 to 100000
+EVESLAGE: raises 325000 to 325000
+WANG: folds
+KUPIN: calls 225000
+*** FLOP *** [9s 6h 2s]
+EVESLAGE: bets 250000
+KUPIN: folds
+*** SUMMARY ***
+Board [9s 6h 2s]
+Seat 1: RIORDAN showed [Kc 4c]
+Seat 2: NEGREANU showed [3s 3c]
+Seat 3: LICHTENBERGER showed [Qc 8d]
+Seat 4: KUPIN showed [Kd Td]
+Seat 5: EVESLAGE showed [Ad 7h]
+Seat 6: WANG showed [Qh Tc]
+
+PokerStars Hand #eesRYPYXEdY-0035: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 5783s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (1270000 in chips)
+Seat 2: LICHTENBERGER (2890000 in chips)
+Seat 3: KUPIN (2125000 in chips)
+Seat 4: EVESLAGE (1780000 in chips)
+Seat 5: WANG (1960000 in chips)
+Seat 6: RIORDAN (700000 in chips)
+RIORDAN: posts the ante 60000
+WANG: posts small blind 30000
+RIORDAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [4s 3c]
+Dealt to KUPIN [Qh 7s]
+Dealt to EVESLAGE [Tc 7d]
+Dealt to WANG [8s 6c]
+Dealt to RIORDAN [Ks 4c]
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 120000 to 120000
+RIORDAN: calls 60000
+*** FLOP *** [3h 4h 9d]
+WANG: bets 100000
+RIORDAN: calls 100000
+*** TURN *** [3h 4h 9d] [Ad]
+WANG: checks
+RIORDAN: checks
+*** RIVER *** [3h 4h 9d Ad] [5c]
+WANG: checks
+RIORDAN: checks
+*** SUMMARY ***
+Board [3h 4h 9d Ad 5c]
+Seat 1: NEGREANU
+Seat 2: LICHTENBERGER showed [4s 3c]
+Seat 3: KUPIN showed [Qh 7s]
+Seat 4: EVESLAGE showed [Tc 7d]
+Seat 5: WANG showed [8s 6c]
+Seat 6: RIORDAN showed [Ks 4c]
+
+PokerStars Hand #eesRYPYXEdY-0036: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 6049s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2890000 in chips)
+Seat 2: KUPIN (2125000 in chips)
+Seat 3: EVESLAGE (1780000 in chips)
+Seat 4: WANG (1740000 in chips)
+Seat 5: RIORDAN (920000 in chips)
+Seat 6: NEGREANU (1270000 in chips)
+NEGREANU: posts the ante 60000
+RIORDAN: posts small blind 30000
+NEGREANU: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8h 2c]
+Dealt to KUPIN [8d 2s]
+Dealt to EVESLAGE [Ah 6s]
+Dealt to WANG [As 2h]
+Dealt to RIORDAN [Qh 3d]
+Dealt to NEGREANU [Qc 4h]
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: raises 125000 to 125000
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [8h 2c]
+Seat 2: KUPIN showed [8d 2s]
+Seat 3: EVESLAGE showed [Ah 6s]
+Seat 4: WANG showed [As 2h]
+Seat 5: RIORDAN showed [Qh 3d]
+Seat 6: NEGREANU showed [Qc 4h]
+
+PokerStars Hand #eesRYPYXEdY-0037: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 6135s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KUPIN (2125000 in chips)
+Seat 2: EVESLAGE (1930000 in chips)
+Seat 3: WANG (1740000 in chips)
+Seat 4: RIORDAN (890000 in chips)
+Seat 5: NEGREANU (1150000 in chips)
+Seat 6: LICHTENBERGER (2890000 in chips)
+LICHTENBERGER: posts the ante 60000
+NEGREANU: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to KUPIN [Ah 9h]
+Dealt to EVESLAGE [Ks Kh]
+Dealt to WANG [9s 3c]
+Dealt to RIORDAN [8h 6s]
+Dealt to NEGREANU [As Th]
+Dealt to LICHTENBERGER [Td 6c]
+KUPIN: raises 120000 to 120000
+EVESLAGE: raises 300000 to 300000
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: KUPIN showed [Ah 9h]
+Seat 2: EVESLAGE showed [Ks Kh]
+Seat 3: WANG showed [9s 3c]
+Seat 4: RIORDAN showed [8h 6s]
+Seat 5: NEGREANU showed [As Th]
+Seat 6: LICHTENBERGER showed [Td 6c]
+
+PokerStars Hand #eesRYPYXEdY-0038: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 6248s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: EVESLAGE (2200000 in chips)
+Seat 2: WANG (1740000 in chips)
+Seat 3: RIORDAN (890000 in chips)
+Seat 4: NEGREANU (1120000 in chips)
+Seat 5: LICHTENBERGER (2770000 in chips)
+Seat 6: KUPIN (2005000 in chips)
+KUPIN: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+KUPIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Qd Js]
+Dealt to WANG [Ts 5h]
+Dealt to RIORDAN [Ks Kc]
+Dealt to NEGREANU [Qc 8c]
+Dealt to LICHTENBERGER [As 9s]
+Dealt to KUPIN [Ad 5d]
+EVESLAGE: raises 125000 to 125000
+WANG: folds
+RIORDAN: raises 275000 to 275000
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Qd Js]
+Seat 2: WANG showed [Ts 5h]
+Seat 3: RIORDAN showed [Ks Kc]
+Seat 4: NEGREANU showed [Qc 8c]
+Seat 5: LICHTENBERGER showed [As 9s]
+Seat 6: KUPIN showed [Ad 5d]
+
+PokerStars Hand #eesRYPYXEdY-0039: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 6347s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANG (1740000 in chips)
+Seat 2: RIORDAN (1165000 in chips)
+Seat 3: NEGREANU (1120000 in chips)
+Seat 4: LICHTENBERGER (2740000 in chips)
+Seat 5: KUPIN (1885000 in chips)
+Seat 6: EVESLAGE (2075000 in chips)
+EVESLAGE: posts the ante 60000
+KUPIN: posts small blind 30000
+EVESLAGE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WANG [Jh 7d]
+Dealt to RIORDAN [Kc 7h]
+Dealt to NEGREANU [6d 3d]
+Dealt to LICHTENBERGER [9c 2d]
+Dealt to KUPIN [Ts 6c]
+Dealt to EVESLAGE [Kh 6h]
+WANG: folds
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: calls 30000
+EVESLAGE: checks
+*** FLOP *** [4h 9h Jc]
+KUPIN: checks
+EVESLAGE: checks
+*** TURN *** [4h 9h Jc] [As]
+KUPIN: bets 90000
+EVESLAGE: calls 90000
+*** RIVER *** [4h 9h Jc As] [5d]
+KUPIN: checks
+EVESLAGE: checks
+*** SUMMARY ***
+Board [4h 9h Jc As 5d]
+Seat 1: WANG showed [Jh 7d]
+Seat 2: RIORDAN showed [Kc 7h]
+Seat 3: NEGREANU showed [6d 3d]
+Seat 4: LICHTENBERGER showed [9c 2d]
+Seat 5: KUPIN showed [Ts 6c]
+Seat 6: EVESLAGE showed [Kh 6h]
+
+PokerStars Hand #eesRYPYXEdY-0040: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 6552s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RIORDAN (1165000 in chips)
+Seat 2: NEGREANU (1120000 in chips)
+Seat 3: LICHTENBERGER (2740000 in chips)
+Seat 4: KUPIN (1735000 in chips)
+Seat 5: EVESLAGE (2225000 in chips)
+Seat 6: WANG (1740000 in chips)
+WANG: posts the ante 60000
+EVESLAGE: posts small blind 30000
+WANG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to RIORDAN [Jd 4d]
+Dealt to NEGREANU [7h 6d]
+Dealt to LICHTENBERGER [As 9c]
+Dealt to KUPIN [Ah Js]
+Dealt to EVESLAGE [5h 4s]
+Dealt to WANG [3s 3d]
+RIORDAN: folds
+NEGREANU: folds
+LICHTENBERGER: raises 125000 to 125000
+KUPIN: raises 375000 to 375000
+EVESLAGE: folds
+WANG: folds
+LICHTENBERGER: raises 625000 to 625000
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: RIORDAN showed [Jd 4d]
+Seat 2: NEGREANU showed [7h 6d]
+Seat 3: LICHTENBERGER showed [As 9c]
+Seat 4: KUPIN showed [Ah Js]
+Seat 5: EVESLAGE showed [5h 4s]
+Seat 6: WANG showed [3s 3d]
+
+PokerStars Hand #eesRYPYXEdY-0041: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7102s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (3265000 in chips)
+Seat 2: KUPIN (1360000 in chips)
+Seat 3: EVESLAGE (3390000 in chips)
+Seat 4: WANG (1590000 in chips)
+Seat 5: NEGREANU (1120000 in chips)
+NEGREANU: posts the ante 60000
+NEGREANU: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ac 7s]
+Dealt to KUPIN [6d 2h]
+Dealt to EVESLAGE [Qh 5s]
+Dealt to WANG [6s 6h]
+Dealt to NEGREANU [9c 2s]
+LICHTENBERGER: raises 125000 to 125000
+KUPIN: folds
+EVESLAGE: folds
+WANG: calls 125000
+NEGREANU: folds
+*** FLOP *** [9s 5h Ks]
+LICHTENBERGER: checks
+WANG: checks
+*** TURN *** [9s 5h Ks] [Jh]
+LICHTENBERGER: checks
+WANG: checks
+*** RIVER *** [9s 5h Ks Jh] [5d]
+LICHTENBERGER: checks
+WANG: checks
+*** SUMMARY ***
+Board [9s 5h Ks Jh 5d]
+Seat 1: LICHTENBERGER showed [Ac 7s]
+Seat 2: KUPIN showed [6d 2h]
+Seat 3: EVESLAGE showed [Qh 5s]
+Seat 4: WANG showed [6s 6h]
+Seat 5: NEGREANU showed [9c 2s]
+
+PokerStars Hand #eesRYPYXEdY-0042: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7271s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KUPIN (1360000 in chips)
+Seat 2: EVESLAGE (3390000 in chips)
+Seat 3: WANG (1835000 in chips)
+Seat 4: NEGREANU (1000000 in chips)
+Seat 5: LICHTENBERGER (3140000 in chips)
+LICHTENBERGER: posts the ante 60000
+NEGREANU: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to KUPIN [Ts 2s]
+Dealt to EVESLAGE [Ks 6s]
+Dealt to WANG [Ac Kc]
+Dealt to NEGREANU [5s 3h]
+Dealt to LICHTENBERGER [Td 8h]
+KUPIN: folds
+EVESLAGE: raises 125000 to 125000
+WANG: raises 350000 to 350000
+NEGREANU: folds
+LICHTENBERGER: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: KUPIN showed [Ts 2s]
+Seat 2: EVESLAGE showed [Ks 6s]
+Seat 3: WANG showed [Ac Kc]
+Seat 4: NEGREANU showed [5s 3h]
+Seat 5: LICHTENBERGER showed [Td 8h]
+
+PokerStars Hand #eesRYPYXEdY-0043: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7358s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: EVESLAGE (3265000 in chips)
+Seat 2: WANG (2110000 in chips)
+Seat 3: NEGREANU (970000 in chips)
+Seat 4: LICHTENBERGER (3020000 in chips)
+Seat 5: KUPIN (1360000 in chips)
+KUPIN: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+KUPIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Js 6s]
+Dealt to WANG [As Qs]
+Dealt to NEGREANU [Jh 2s]
+Dealt to LICHTENBERGER [Td 5h]
+Dealt to KUPIN [Qd 7h]
+EVESLAGE: folds
+WANG: raises 120000 to 120000
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: calls 60000
+*** FLOP *** [6h 5s Jc]
+KUPIN: checks
+WANG: bets 110000
+KUPIN: folds
+*** SUMMARY ***
+Board [6h 5s Jc]
+Seat 1: EVESLAGE showed [Js 6s]
+Seat 2: WANG showed [As Qs]
+Seat 3: NEGREANU showed [Jh 2s]
+Seat 4: LICHTENBERGER showed [Td 5h]
+Seat 5: KUPIN showed [Qd 7h]
+
+PokerStars Hand #eesRYPYXEdY-0044: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7470s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANG (2320000 in chips)
+Seat 2: NEGREANU (970000 in chips)
+Seat 3: LICHTENBERGER (2990000 in chips)
+Seat 4: KUPIN (1180000 in chips)
+Seat 5: EVESLAGE (3265000 in chips)
+EVESLAGE: posts the ante 60000
+KUPIN: posts small blind 30000
+EVESLAGE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Th 9c]
+Dealt to LICHTENBERGER [Ah Tc]
+Dealt to KUPIN [Js 3d]
+Dealt to EVESLAGE [9s 7d]
+WANG: folds
+NEGREANU: folds
+LICHTENBERGER: raises 140000 to 140000
+KUPIN: folds
+EVESLAGE: calls 80000
+*** FLOP *** [Ts 5h Qh]
+EVESLAGE: checks
+LICHTENBERGER: bets 90000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [Ts 5h Qh]
+Seat 1: WANG
+Seat 2: NEGREANU showed [Th 9c]
+Seat 3: LICHTENBERGER showed [Ah Tc]
+Seat 4: KUPIN showed [Js 3d]
+Seat 5: EVESLAGE showed [9s 7d]
+
+PokerStars Hand #eesRYPYXEdY-0045: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7588s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (970000 in chips)
+Seat 2: LICHTENBERGER (3220000 in chips)
+Seat 3: KUPIN (1150000 in chips)
+Seat 4: EVESLAGE (3065000 in chips)
+Seat 5: WANG (2320000 in chips)
+WANG: posts the ante 60000
+EVESLAGE: posts small blind 30000
+WANG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Qs 6c]
+Dealt to LICHTENBERGER [As Td]
+Dealt to KUPIN [8c 5c]
+Dealt to EVESLAGE [Ks 4c]
+Dealt to WANG [9d 6s]
+NEGREANU: folds
+LICHTENBERGER: raises 125000 to 125000
+KUPIN: folds
+EVESLAGE: folds
+WANG: calls 65000
+*** FLOP *** [Qc 4h 5h]
+WANG: checks
+LICHTENBERGER: checks
+*** TURN *** [Qc 4h 5h] [Jc]
+WANG: checks
+LICHTENBERGER: checks
+*** RIVER *** [Qc 4h 5h Jc] [3c]
+WANG: checks
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [Qc 4h 5h Jc 3c]
+Seat 1: NEGREANU showed [Qs 6c]
+Seat 2: LICHTENBERGER showed [As Td]
+Seat 3: KUPIN showed [8c 5c]
+Seat 4: EVESLAGE showed [Ks 4c]
+Seat 5: WANG showed [9d 6s]
+
+PokerStars Hand #eesRYPYXEdY-0046: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7734s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LICHTENBERGER (3435000 in chips)
+Seat 2: KUPIN (1150000 in chips)
+Seat 3: EVESLAGE (3035000 in chips)
+Seat 4: WANG (2135000 in chips)
+Seat 5: NEGREANU (970000 in chips)
+NEGREANU: posts the ante 60000
+WANG: posts small blind 30000
+NEGREANU: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Kd 6s]
+Dealt to KUPIN [7h 5d]
+Dealt to EVESLAGE [8s 3d]
+Dealt to WANG [Jh Th]
+Dealt to NEGREANU [9h 6d]
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: folds
+WANG: raises 910000 to 910000
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Kd 6s]
+Seat 2: KUPIN showed [7h 5d]
+Seat 3: EVESLAGE showed [8s 3d]
+Seat 4: WANG showed [Jh Th]
+Seat 5: NEGREANU showed [9h 6d]
+
+PokerStars Hand #eesRYPYXEdY-0047: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7812s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KUPIN (1150000 in chips)
+Seat 2: EVESLAGE (3035000 in chips)
+Seat 3: WANG (2255000 in chips)
+Seat 4: NEGREANU (850000 in chips)
+Seat 5: LICHTENBERGER (3435000 in chips)
+LICHTENBERGER: posts the ante 60000
+NEGREANU: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to KUPIN [3h 2s]
+Dealt to WANG [Jc 6h]
+Dealt to NEGREANU [Kc 3d]
+Dealt to LICHTENBERGER [6d 4d]
+KUPIN: folds
+EVESLAGE: folds
+WANG: folds
+NEGREANU: raises 850000 to 850000 and is all-in
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: KUPIN showed [3h 2s]
+Seat 2: EVESLAGE
+Seat 3: WANG showed [Jc 6h]
+Seat 4: NEGREANU showed [Kc 3d]
+Seat 5: LICHTENBERGER showed [6d 4d]
+
+PokerStars Hand #eesRYPYXEdY-0048: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 7902s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: EVESLAGE (3035000 in chips)
+Seat 2: WANG (2255000 in chips)
+Seat 3: NEGREANU (970000 in chips)
+Seat 4: LICHTENBERGER (3315000 in chips)
+Seat 5: KUPIN (1150000 in chips)
+KUPIN: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+KUPIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WANG [Ac Jh]
+Dealt to NEGREANU [Js 8s]
+Dealt to LICHTENBERGER [Ks Qd]
+Dealt to KUPIN [Ah Jc]
+EVESLAGE: folds
+WANG: raises 120000 to 120000
+NEGREANU: folds
+LICHTENBERGER: raises 425000 to 425000
+KUPIN: folds
+WANG: calls 305000
+*** FLOP *** [3s Th 6h]
+LICHTENBERGER: checks
+WANG: checks
+*** TURN *** [3s Th 6h] [7s]
+LICHTENBERGER: checks
+WANG: checks
+*** RIVER *** [3s Th 6h 7s] [3d]
+LICHTENBERGER: bets 250000
+WANG: folds
+*** SUMMARY ***
+Board [3s Th 6h 7s 3d]
+Seat 1: EVESLAGE
+Seat 2: WANG showed [Ac Jh]
+Seat 3: NEGREANU showed [Js 8s]
+Seat 4: LICHTENBERGER showed [Ks Qd]
+Seat 5: KUPIN showed [Ah Jc]
+
+PokerStars Hand #eesRYPYXEdY-0049: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 8341s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANG (1830000 in chips)
+Seat 2: NEGREANU (970000 in chips)
+Seat 3: LICHTENBERGER (3860000 in chips)
+Seat 4: KUPIN (1030000 in chips)
+Seat 5: EVESLAGE (3035000 in chips)
+EVESLAGE: posts the ante 60000
+KUPIN: posts small blind 30000
+EVESLAGE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WANG [6c 4s]
+Dealt to NEGREANU [Qh 9c]
+Dealt to LICHTENBERGER [7s 3h]
+Dealt to KUPIN [8d 2h]
+Dealt to EVESLAGE [3s 2c]
+WANG: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+*** SUMMARY ***
+Seat 1: WANG showed [6c 4s]
+Seat 2: NEGREANU showed [Qh 9c]
+Seat 3: LICHTENBERGER showed [7s 3h]
+Seat 4: KUPIN showed [8d 2h]
+Seat 5: EVESLAGE showed [3s 2c]
+
+PokerStars Hand #eesRYPYXEdY-0050: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (30000/60000) - video 8402s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (970000 in chips)
+Seat 2: LICHTENBERGER (3860000 in chips)
+Seat 3: KUPIN (1000000 in chips)
+Seat 4: EVESLAGE (3065000 in chips)
+Seat 5: WANG (1830000 in chips)
+WANG: posts the ante 60000
+EVESLAGE: posts small blind 30000
+WANG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Th 5d]
+Dealt to LICHTENBERGER [5c 3h]
+Dealt to KUPIN [9c 5s]
+Dealt to EVESLAGE [9s 6h]
+Dealt to WANG [9d 4d]
+NEGREANU: folds
+LICHTENBERGER: folds
+KUPIN: folds
+EVESLAGE: calls 30000
+WANG: checks
+*** FLOP *** [3c 9h Tc]
+EVESLAGE: bets 60000
+WANG: calls 60000
+*** TURN *** [3c 9h Tc] [Td]
+EVESLAGE: checks
+WANG: bets 175000
+EVESLAGE: calls 175000
+*** RIVER *** [3c 9h Tc Td] [Jd]
+EVESLAGE: checks
+WANG: checks
+*** SUMMARY ***
+Board [3c 9h Tc Td Jd]
+Seat 1: NEGREANU showed [Th 5d]
+Seat 2: LICHTENBERGER showed [5c 3h]
+Seat 3: KUPIN showed [9c 5s]
+Seat 4: EVESLAGE showed [9s 6h]
+Seat 5: WANG showed [9d 4d]
+
+PokerStars Hand #eesRYPYXEdY-0051: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 8678s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LICHTENBERGER (3860000 in chips)
+Seat 2: KUPIN (1000000 in chips)
+Seat 3: EVESLAGE (3095000 in chips)
+Seat 4: WANG (1800000 in chips)
+Seat 5: NEGREANU (970000 in chips)
+NEGREANU: posts the ante 80000
+WANG: posts small blind 40000
+NEGREANU: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Js 3d]
+Dealt to KUPIN [5h 5d]
+Dealt to EVESLAGE [9s 7s]
+Dealt to WANG [Td 8c]
+Dealt to NEGREANU [Jh 9h]
+LICHTENBERGER: folds
+KUPIN: raises 900000 to 900000
+EVESLAGE: folds
+WANG: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Js 3d]
+Seat 2: KUPIN showed [5h 5d]
+Seat 3: EVESLAGE showed [9s 7s]
+Seat 4: WANG showed [Td 8c]
+Seat 5: NEGREANU showed [Jh 9h]
+
+PokerStars Hand #eesRYPYXEdY-0052: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 8762s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KUPIN (1200000 in chips)
+Seat 2: EVESLAGE (3095000 in chips)
+Seat 3: WANG (1760000 in chips)
+Seat 4: NEGREANU (810000 in chips)
+Seat 5: LICHTENBERGER (3860000 in chips)
+LICHTENBERGER: posts the ante 80000
+NEGREANU: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ks 2s]
+Dealt to WANG [As 3s]
+Dealt to NEGREANU [Kd 5c]
+Dealt to LICHTENBERGER [Jh 8d]
+KUPIN: folds
+EVESLAGE: raises 160000 to 160000
+WANG: raises 400000 to 400000
+NEGREANU: folds
+LICHTENBERGER: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: KUPIN
+Seat 2: EVESLAGE showed [Ks 2s]
+Seat 3: WANG showed [As 3s]
+Seat 4: NEGREANU showed [Kd 5c]
+Seat 5: LICHTENBERGER showed [Jh 8d]
+
+PokerStars Hand #eesRYPYXEdY-0053: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 8837s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: EVESLAGE (2935000 in chips)
+Seat 2: WANG (2120000 in chips)
+Seat 3: NEGREANU (770000 in chips)
+Seat 4: LICHTENBERGER (3700000 in chips)
+Seat 5: KUPIN (1200000 in chips)
+KUPIN: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+KUPIN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [9s 4s]
+Dealt to WANG [6h 4d]
+Dealt to NEGREANU [6d 2c]
+Dealt to LICHTENBERGER [Td 9d]
+Dealt to KUPIN [Ah 8s]
+EVESLAGE: folds
+WANG: folds
+NEGREANU: folds
+LICHTENBERGER: raises 1120000 to 1120000
+KUPIN: calls 1040000 and is all-in
+*** FLOP *** [Js 5h Tc]
+LICHTENBERGER: checks
+*** TURN *** [Js 5h Tc] [Kh]
+LICHTENBERGER: checks
+*** RIVER *** [Js 5h Tc Kh] [9h]
+*** SUMMARY ***
+Board [Js 5h Tc Kh 9h]
+Seat 1: EVESLAGE showed [9s 4s]
+Seat 2: WANG showed [6h 4d]
+Seat 3: NEGREANU showed [6d 2c]
+Seat 4: LICHTENBERGER showed [Td 9d]
+Seat 5: KUPIN showed [Ah 8s]
+
+PokerStars Hand #eesRYPYXEdY-0054: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 9003s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANG (2120000 in chips)
+Seat 2: NEGREANU (770000 in chips)
+Seat 3: LICHTENBERGER (4900000 in chips)
+Seat 4: EVESLAGE (2935000 in chips)
+EVESLAGE: posts the ante 80000
+EVESLAGE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Kc 4d]
+Dealt to EVESLAGE [Jc 8c]
+WANG: folds
+NEGREANU: folds
+LICHTENBERGER: raises 175000 to 175000
+EVESLAGE: calls 95000
+*** FLOP *** [3s 6c 4h]
+EVESLAGE: checks
+LICHTENBERGER: checks
+*** TURN *** [3s 6c 4h] [8d]
+EVESLAGE: bets 215000
+LICHTENBERGER: calls 215000
+*** RIVER *** [3s 6c 4h 8d] [Ac]
+EVESLAGE: bets 215000
+LICHTENBERGER: calls 215000
+*** SUMMARY ***
+Board [3s 6c 4h 8d Ac]
+Seat 1: WANG
+Seat 2: NEGREANU
+Seat 3: LICHTENBERGER showed [Kc 4d]
+Seat 4: EVESLAGE showed [Jc 8c]
+
+PokerStars Hand #eesRYPYXEdY-0055: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 9250s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: NEGREANU (770000 in chips)
+Seat 2: LICHTENBERGER (4295000 in chips)
+Seat 3: EVESLAGE (3540000 in chips)
+Seat 4: WANG (2120000 in chips)
+WANG: posts the ante 80000
+EVESLAGE: posts small blind 40000
+WANG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NEGREANU [7h 4h]
+Dealt to LICHTENBERGER [8d 7d]
+Dealt to EVESLAGE [Js 9s]
+Dealt to WANG [Jc 6c]
+NEGREANU: folds
+LICHTENBERGER: raises 160000 to 160000
+EVESLAGE: raises 550000 to 550000
+WANG: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [7h 4h]
+Seat 2: LICHTENBERGER showed [8d 7d]
+Seat 3: EVESLAGE showed [Js 9s]
+Seat 4: WANG showed [Jc 6c]
+
+PokerStars Hand #eesRYPYXEdY-0056: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 9367s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (4135000 in chips)
+Seat 2: EVESLAGE (3860000 in chips)
+Seat 3: WANG (1960000 in chips)
+Seat 4: NEGREANU (770000 in chips)
+NEGREANU: posts the ante 80000
+WANG: posts small blind 40000
+NEGREANU: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ah 4h]
+Dealt to WANG [Kd 2c]
+Dealt to NEGREANU [Qc 4c]
+LICHTENBERGER: folds
+EVESLAGE: raises 160000 to 160000
+WANG: folds
+NEGREANU: calls 80000
+*** FLOP *** [Qd 6c 2d]
+NEGREANU: checks
+EVESLAGE: bets 80000
+NEGREANU: raises 180000 to 180000
+EVESLAGE: calls 100000
+*** TURN *** [Qd 6c 2d] [8c]
+NEGREANU: checks
+EVESLAGE: bets 350000
+*** SUMMARY ***
+Board [Qd 6c 2d 8c]
+Seat 1: LICHTENBERGER
+Seat 2: EVESLAGE showed [Ah 4h]
+Seat 3: WANG showed [Kd 2c]
+Seat 4: NEGREANU showed [Qc 4c]
+
+PokerStars Hand #eesRYPYXEdY-0057: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 9560s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: EVESLAGE (3520000 in chips)
+Seat 2: WANG (1920000 in chips)
+Seat 3: NEGREANU (1150000 in chips)
+Seat 4: LICHTENBERGER (4135000 in chips)
+LICHTENBERGER: posts the ante 80000
+NEGREANU: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Qh 7d]
+Dealt to WANG [As 4d]
+Dealt to NEGREANU [4s 3c]
+Dealt to LICHTENBERGER [Ad 7h]
+EVESLAGE: folds
+WANG: raises 160000 to 160000
+NEGREANU: folds
+LICHTENBERGER: calls 80000
+*** FLOP *** [6s 3s 5h]
+LICHTENBERGER: bets 80000
+WANG: calls 80000
+*** TURN *** [6s 3s 5h] [6h]
+LICHTENBERGER: bets 300000
+WANG: calls 300000
+*** RIVER *** [6s 3s 5h 6h] [7s]
+LICHTENBERGER: bets 80000
+WANG: raises 1300000 to 1300000
+LICHTENBERGER: calls 1220000
+*** SUMMARY ***
+Board [6s 3s 5h 6h 7s]
+Seat 1: EVESLAGE showed [Qh 7d]
+Seat 2: WANG showed [As 4d]
+Seat 3: NEGREANU showed [4s 3c]
+Seat 4: LICHTENBERGER showed [Ad 7h]
+
+PokerStars Hand #eesRYPYXEdY-0058: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 9977s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WANG (3880000 in chips)
+Seat 2: NEGREANU (1110000 in chips)
+Seat 3: LICHTENBERGER (2215000 in chips)
+Seat 4: EVESLAGE (3520000 in chips)
+EVESLAGE: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+EVESLAGE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WANG [5s 3c]
+Dealt to NEGREANU [Ts 2d]
+Dealt to LICHTENBERGER [Jc 3h]
+Dealt to EVESLAGE [Qh 6d]
+WANG: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG showed [5s 3c]
+Seat 2: NEGREANU showed [Ts 2d]
+Seat 3: LICHTENBERGER showed [Jc 3h]
+Seat 4: EVESLAGE showed [Qh 6d]
+
+PokerStars Hand #eesRYPYXEdY-0059: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10021s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: NEGREANU (1110000 in chips)
+Seat 2: LICHTENBERGER (2175000 in chips)
+Seat 3: EVESLAGE (3560000 in chips)
+Seat 4: WANG (3880000 in chips)
+WANG: posts the ante 80000
+EVESLAGE: posts small blind 40000
+WANG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Td 6h]
+Dealt to LICHTENBERGER [4s 2s]
+Dealt to EVESLAGE [9h 6s]
+Dealt to WANG [8c 2c]
+NEGREANU: folds
+LICHTENBERGER: folds
+EVESLAGE: calls 40000
+WANG: raises 280000 to 280000
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Td 6h]
+Seat 2: LICHTENBERGER showed [4s 2s]
+Seat 3: EVESLAGE showed [9h 6s]
+Seat 4: WANG showed [8c 2c]
+
+PokerStars Hand #eesRYPYXEdY-0060: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10097s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (2175000 in chips)
+Seat 2: EVESLAGE (3480000 in chips)
+Seat 3: WANG (3960000 in chips)
+Seat 4: NEGREANU (1110000 in chips)
+NEGREANU: posts the ante 80000
+WANG: posts small blind 40000
+NEGREANU: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ac 2d]
+Dealt to EVESLAGE [Qs Qh]
+Dealt to WANG [9c 5h]
+Dealt to NEGREANU [7h 2s]
+LICHTENBERGER: folds
+EVESLAGE: raises 160000 to 160000
+WANG: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Ac 2d]
+Seat 2: EVESLAGE showed [Qs Qh]
+Seat 3: WANG showed [9c 5h]
+Seat 4: NEGREANU showed [7h 2s]
+
+PokerStars Hand #eesRYPYXEdY-0061: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10158s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: EVESLAGE (3680000 in chips)
+Seat 2: WANG (3920000 in chips)
+Seat 3: NEGREANU (950000 in chips)
+Seat 4: LICHTENBERGER (2175000 in chips)
+LICHTENBERGER: posts the ante 80000
+NEGREANU: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Kd 2s]
+Dealt to WANG [7c 6h]
+Dealt to NEGREANU [Js 2h]
+Dealt to LICHTENBERGER [Qc 7d]
+EVESLAGE: folds
+WANG: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Kd 2s]
+Seat 2: WANG showed [7c 6h]
+Seat 3: NEGREANU showed [Js 2h]
+Seat 4: LICHTENBERGER showed [Qc 7d]
+
+PokerStars Hand #eesRYPYXEdY-0062: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10208s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WANG (3920000 in chips)
+Seat 2: NEGREANU (910000 in chips)
+Seat 3: LICHTENBERGER (2215000 in chips)
+Seat 4: EVESLAGE (3680000 in chips)
+EVESLAGE: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+EVESLAGE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WANG [Qh 8d]
+Dealt to NEGREANU [As Kh]
+Dealt to LICHTENBERGER [Js Ts]
+Dealt to EVESLAGE [Th 4d]
+WANG: folds
+NEGREANU: raises 300000 to 300000
+LICHTENBERGER: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Qh 8d]
+Seat 2: NEGREANU showed [As Kh]
+Seat 3: LICHTENBERGER showed [Js Ts]
+Seat 4: EVESLAGE showed [Th 4d]
+
+PokerStars Hand #eesRYPYXEdY-0063: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10328s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (2175000 in chips)
+Seat 2: EVESLAGE (3480000 in chips)
+Seat 3: WANG (3960000 in chips)
+Seat 4: NEGREANU (1110000 in chips)
+NEGREANU: posts the ante 80000
+WANG: posts small blind 40000
+NEGREANU: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qh 3c]
+Dealt to EVESLAGE [Ah 8c]
+Dealt to WANG [Th 6d]
+Dealt to NEGREANU [8s 2c]
+LICHTENBERGER: folds
+EVESLAGE: raises 160000 to 160000
+WANG: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Qh 3c]
+Seat 2: EVESLAGE showed [Ah 8c]
+Seat 3: WANG showed [Th 6d]
+Seat 4: NEGREANU showed [8s 2c]
+
+PokerStars Hand #eesRYPYXEdY-0064: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10378s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: EVESLAGE (3680000 in chips)
+Seat 2: WANG (3920000 in chips)
+Seat 3: NEGREANU (950000 in chips)
+Seat 4: LICHTENBERGER (2175000 in chips)
+LICHTENBERGER: posts the ante 80000
+NEGREANU: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [7c 2d]
+Dealt to WANG [9c 8c]
+Dealt to NEGREANU [Qc 5s]
+Dealt to LICHTENBERGER [Qd 4h]
+EVESLAGE: folds
+WANG: raises 160000 to 160000
+NEGREANU: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [7c 2d]
+Seat 2: WANG showed [9c 8c]
+Seat 3: NEGREANU showed [Qc 5s]
+Seat 4: LICHTENBERGER showed [Qd 4h]
+
+PokerStars Hand #eesRYPYXEdY-0065: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10446s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WANG (4120000 in chips)
+Seat 2: NEGREANU (910000 in chips)
+Seat 3: LICHTENBERGER (2015000 in chips)
+Seat 4: EVESLAGE (3680000 in chips)
+EVESLAGE: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+EVESLAGE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WANG [6h 5c]
+Dealt to NEGREANU [Ks Th]
+Dealt to LICHTENBERGER [As 3c]
+Dealt to EVESLAGE [Qc 8h]
+WANG: folds
+NEGREANU: raises 300000 to 300000
+LICHTENBERGER: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: WANG showed [6h 5c]
+Seat 2: NEGREANU showed [Ks Th]
+Seat 3: LICHTENBERGER showed [As 3c]
+Seat 4: EVESLAGE showed [Qc 8h]
+
+PokerStars Hand #eesRYPYXEdY-0066: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10509s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: NEGREANU (1110000 in chips)
+Seat 2: LICHTENBERGER (1975000 in chips)
+Seat 3: EVESLAGE (3520000 in chips)
+Seat 4: WANG (4120000 in chips)
+WANG: posts the ante 80000
+EVESLAGE: posts small blind 40000
+WANG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Jd 3c]
+Dealt to LICHTENBERGER [Ks 9d]
+Dealt to EVESLAGE [7d 3s]
+Dealt to WANG [As Tc]
+NEGREANU: folds
+LICHTENBERGER: raises 180000 to 180000
+EVESLAGE: folds
+WANG: raises 1975000 to 1975000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Jd 3c]
+Seat 2: LICHTENBERGER showed [Ks 9d]
+Seat 3: EVESLAGE showed [7d 3s]
+Seat 4: WANG showed [As Tc]
+
+PokerStars Hand #eesRYPYXEdY-0067: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10591s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (1795000 in chips)
+Seat 2: EVESLAGE (3480000 in chips)
+Seat 3: WANG (4340000 in chips)
+Seat 4: NEGREANU (1110000 in chips)
+NEGREANU: posts the ante 80000
+WANG: posts small blind 40000
+NEGREANU: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [6c 5s]
+Dealt to EVESLAGE [Jd 6s]
+Dealt to WANG [Qc 9s]
+Dealt to NEGREANU [4d 2h]
+LICHTENBERGER: folds
+EVESLAGE: folds
+WANG: raises 1030000 to 1030000
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [6c 5s]
+Seat 2: EVESLAGE showed [Jd 6s]
+Seat 3: WANG showed [Qc 9s]
+Seat 4: NEGREANU showed [4d 2h]
+
+PokerStars Hand #eesRYPYXEdY-0068: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10659s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: EVESLAGE (3480000 in chips)
+Seat 2: WANG (4500000 in chips)
+Seat 3: NEGREANU (950000 in chips)
+Seat 4: LICHTENBERGER (1795000 in chips)
+LICHTENBERGER: posts the ante 80000
+NEGREANU: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ac 4s]
+Dealt to WANG [Ks Jd]
+Dealt to NEGREANU [4d 2d]
+Dealt to LICHTENBERGER [Kd Qd]
+EVESLAGE: raises 160000 to 160000
+WANG: raises 480000 to 480000
+NEGREANU: folds
+LICHTENBERGER: raises 1715000 to 1715000 and is all-in
+EVESLAGE: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Ac 4s]
+Seat 2: WANG showed [Ks Jd]
+Seat 3: NEGREANU showed [4d 2d]
+Seat 4: LICHTENBERGER showed [Kd Qd]
+
+PokerStars Hand #eesRYPYXEdY-0069: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10753s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WANG (4020000 in chips)
+Seat 2: NEGREANU (910000 in chips)
+Seat 3: LICHTENBERGER (2475000 in chips)
+Seat 4: EVESLAGE (3320000 in chips)
+EVESLAGE: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+EVESLAGE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WANG [Jc 4c]
+Dealt to NEGREANU [Ac 6c]
+Dealt to LICHTENBERGER [5c 4d]
+Dealt to EVESLAGE [9s 6d]
+WANG: folds
+NEGREANU: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Jc 4c]
+Seat 2: NEGREANU showed [Ac 6c]
+Seat 3: LICHTENBERGER showed [5c 4d]
+Seat 4: EVESLAGE showed [9s 6d]
+
+PokerStars Hand #eesRYPYXEdY-0070: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (40000/80000) - video 10837s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: NEGREANU (910000 in chips)
+Seat 2: LICHTENBERGER (2435000 in chips)
+Seat 3: EVESLAGE (3360000 in chips)
+Seat 4: WANG (4020000 in chips)
+WANG: posts the ante 80000
+EVESLAGE: posts small blind 40000
+WANG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Ac 6c]
+Dealt to LICHTENBERGER [Qc 7h]
+Dealt to EVESLAGE [Jh Jd]
+Dealt to WANG [8d 2c]
+NEGREANU: raises 300000 to 300000
+LICHTENBERGER: folds
+EVESLAGE: raises 750000 to 750000
+WANG: folds
+NEGREANU: calls 450000
+*** FLOP *** [5s 3s 4d]
+EVESLAGE: bets 160000
+NEGREANU: calls 160000 and is all-in
+*** TURN *** [5s 3s 4d] [Tc]
+EVESLAGE: checks
+*** SUMMARY ***
+Board [5s 3s 4d Tc]
+Seat 1: NEGREANU showed [Ac 6c]
+Seat 2: LICHTENBERGER showed [Qc 7h]
+Seat 3: EVESLAGE showed [Jh Jd]
+Seat 4: WANG showed [8d 2c]
+
+PokerStars Hand #eesRYPYXEdY-0071: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 11379s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4425000 in chips)
+Seat 2: WANG (3875000 in chips)
+Seat 3: LICHTENBERGER (2425000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Ts 9c]
+Dealt to WANG [Ac 2c]
+Dealt to LICHTENBERGER [9h 8h]
+EVESLAGE: raises 200000 to 200000
+WANG: raises 650000 to 650000
+LICHTENBERGER: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Ts 9c]
+Seat 2: WANG showed [Ac 2c]
+Seat 3: LICHTENBERGER showed [9h 8h]
+
+PokerStars Hand #eesRYPYXEdY-0072: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 11456s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (4275000 in chips)
+Seat 2: LICHTENBERGER (2225000 in chips)
+Seat 3: EVESLAGE (4225000 in chips)
+EVESLAGE: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+EVESLAGE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WANG [5c 4d]
+Dealt to LICHTENBERGER [Ah Jc]
+Dealt to EVESLAGE [Qh 7c]
+WANG: folds
+LICHTENBERGER: calls 50000
+EVESLAGE: checks
+*** FLOP *** [Js 8c Qd]
+LICHTENBERGER: bets 100000
+EVESLAGE: calls 100000
+*** TURN *** [Js 8c Qd] [6d]
+LICHTENBERGER: bets 375000
+EVESLAGE: calls 375000
+*** RIVER *** [Js 8c Qd 6d] [3c]
+LICHTENBERGER: checks
+EVESLAGE: bets 375000
+LICHTENBERGER: calls 375000
+*** SUMMARY ***
+Board [Js 8c Qd 6d 3c]
+Seat 1: WANG showed [5c 4d]
+Seat 2: LICHTENBERGER showed [Ah Jc]
+Seat 3: EVESLAGE showed [Qh 7c]
+
+PokerStars Hand #eesRYPYXEdY-0073: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 11681s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1275000 in chips)
+Seat 2: EVESLAGE (5175000 in chips)
+Seat 3: WANG (4275000 in chips)
+WANG: posts the ante 100000
+EVESLAGE: posts small blind 50000
+WANG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qd 6c]
+Dealt to EVESLAGE [7c 5h]
+Dealt to WANG [6s 2c]
+LICHTENBERGER: folds
+EVESLAGE: calls 50000
+WANG: checks
+*** FLOP *** [3h 5c Qh]
+EVESLAGE: bets 100000
+WANG: calls 100000
+*** TURN *** [3h 5c Qh] [Qc]
+EVESLAGE: bets 175000
+WANG: raises 575000 to 575000
+EVESLAGE: calls 400000
+*** RIVER *** [3h 5c Qh Qc] [Kd]
+EVESLAGE: checks
+WANG: bets 850000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [3h 5c Qh Qc Kd]
+Seat 1: LICHTENBERGER showed [Qd 6c]
+Seat 2: EVESLAGE showed [7c 5h]
+Seat 3: WANG showed [6s 2c]
+
+PokerStars Hand #eesRYPYXEdY-0074: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12025s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4400000 in chips)
+Seat 2: WANG (5050000 in chips)
+Seat 3: LICHTENBERGER (1275000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Js 2c]
+Dealt to WANG [Qc 8c]
+Dealt to LICHTENBERGER [Th 4h]
+EVESLAGE: folds
+WANG: raises 300000 to 300000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Js 2c]
+Seat 2: WANG showed [Qc 8c]
+Seat 3: LICHTENBERGER showed [Th 4h]
+
+PokerStars Hand #eesRYPYXEdY-0075: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12092s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (5250000 in chips)
+Seat 2: LICHTENBERGER (1075000 in chips)
+Seat 3: EVESLAGE (4400000 in chips)
+EVESLAGE: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+EVESLAGE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WANG [8d 4d]
+Dealt to LICHTENBERGER [Tc 3s]
+Dealt to EVESLAGE [Jc 7c]
+WANG: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG showed [8d 4d]
+Seat 2: LICHTENBERGER showed [Tc 3s]
+Seat 3: EVESLAGE showed [Jc 7c]
+
+PokerStars Hand #eesRYPYXEdY-0076: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12141s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1025000 in chips)
+Seat 2: EVESLAGE (4450000 in chips)
+Seat 3: WANG (5250000 in chips)
+WANG: posts the ante 100000
+EVESLAGE: posts small blind 50000
+WANG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Th 3h]
+Dealt to EVESLAGE [Jh 2d]
+Dealt to WANG [Jd 4d]
+LICHTENBERGER: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Th 3h]
+Seat 2: EVESLAGE showed [Jh 2d]
+Seat 3: WANG showed [Jd 4d]
+
+PokerStars Hand #eesRYPYXEdY-0077: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12190s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4400000 in chips)
+Seat 2: WANG (5300000 in chips)
+Seat 3: LICHTENBERGER (1025000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [3d 3c]
+Dealt to WANG [Kh Tc]
+Dealt to LICHTENBERGER [Ah Qd]
+EVESLAGE: raises 200000 to 200000
+WANG: raises 600000 to 600000
+LICHTENBERGER: raises 925000 to 925000 and is all-in
+EVESLAGE: folds
+WANG: calls 325000
+*** FLOP *** [Td 5c 6s]
+WANG: checks
+*** TURN *** [Td 5c 6s] [Ac]
+WANG: checks
+*** RIVER *** [Td 5c 6s Ac] [8s]
+*** SUMMARY ***
+Board [Td 5c 6s Ac 8s]
+Seat 1: EVESLAGE showed [3d 3c]
+Seat 2: WANG showed [Kh Tc]
+Seat 3: LICHTENBERGER showed [Ah Qd]
+
+PokerStars Hand #eesRYPYXEdY-0078: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12347s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (4375000 in chips)
+Seat 2: LICHTENBERGER (2150000 in chips)
+Seat 3: EVESLAGE (4200000 in chips)
+EVESLAGE: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+EVESLAGE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WANG [6d 6c]
+Dealt to LICHTENBERGER [Jh 9d]
+Dealt to EVESLAGE [Ks 8h]
+WANG: raises 200000 to 200000
+LICHTENBERGER: folds
+EVESLAGE: calls 100000
+*** FLOP *** [Ac Td 6h]
+EVESLAGE: checks
+WANG: bets 175000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [Ac Td 6h]
+Seat 1: WANG showed [6d 6c]
+Seat 2: LICHTENBERGER showed [Jh 9d]
+Seat 3: EVESLAGE showed [Ks 8h]
+
+PokerStars Hand #eesRYPYXEdY-0079: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12614s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (3950000 in chips)
+Seat 2: WANG (4675000 in chips)
+Seat 3: LICHTENBERGER (2100000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Qc 2c]
+Dealt to WANG [8s 3h]
+Dealt to LICHTENBERGER [Jc 2h]
+EVESLAGE: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Qc 2c]
+Seat 2: WANG showed [8s 3h]
+Seat 3: LICHTENBERGER showed [Jc 2h]
+
+PokerStars Hand #eesRYPYXEdY-0080: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12671s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (4625000 in chips)
+Seat 2: LICHTENBERGER (2150000 in chips)
+Seat 3: EVESLAGE (3950000 in chips)
+EVESLAGE: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+EVESLAGE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WANG [Tc 6c]
+Dealt to LICHTENBERGER [8c 7c]
+Dealt to EVESLAGE [Ad 4c]
+WANG: folds
+LICHTENBERGER: calls 50000
+EVESLAGE: raises 2150000 to 2150000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Tc 6c]
+Seat 2: LICHTENBERGER showed [8c 7c]
+Seat 3: EVESLAGE showed [Ad 4c]
+
+PokerStars Hand #eesRYPYXEdY-0081: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12792s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4000000 in chips)
+Seat 2: WANG (4675000 in chips)
+Seat 3: LICHTENBERGER (2050000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [8d 7c]
+Dealt to WANG [9d 5s]
+Dealt to LICHTENBERGER [Kc Jd]
+EVESLAGE: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [8d 7c]
+Seat 2: WANG showed [9d 5s]
+Seat 3: LICHTENBERGER showed [Kc Jd]
+
+PokerStars Hand #eesRYPYXEdY-0082: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12854s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (4625000 in chips)
+Seat 2: LICHTENBERGER (2100000 in chips)
+Seat 3: EVESLAGE (4000000 in chips)
+EVESLAGE: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+EVESLAGE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [6s 5h]
+Dealt to EVESLAGE [Tc 4h]
+WANG: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG
+Seat 2: LICHTENBERGER showed [6s 5h]
+Seat 3: EVESLAGE showed [Tc 4h]
+
+PokerStars Hand #eesRYPYXEdY-0083: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13071s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4000000 in chips)
+Seat 2: WANG (4175000 in chips)
+Seat 3: LICHTENBERGER (2550000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [As Kd]
+Dealt to WANG [Jc 3h]
+Dealt to LICHTENBERGER [9d 6h]
+EVESLAGE: raises 200000 to 200000
+WANG: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [As Kd]
+Seat 2: WANG showed [Jc 3h]
+Seat 3: LICHTENBERGER showed [9d 6h]
+
+PokerStars Hand #eesRYPYXEdY-0084: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13203s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (2550000 in chips)
+Seat 2: EVESLAGE (4050000 in chips)
+Seat 3: WANG (4125000 in chips)
+WANG: posts the ante 100000
+EVESLAGE: posts small blind 50000
+WANG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ah 7d]
+Dealt to EVESLAGE [Qs Qh]
+Dealt to WANG [Kh 3d]
+LICHTENBERGER: raises 225000 to 225000
+EVESLAGE: raises 650000 to 650000
+WANG: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Ah 7d]
+Seat 2: EVESLAGE showed [Qs Qh]
+Seat 3: WANG showed [Kh 3d]
+
+PokerStars Hand #eesRYPYXEdY-0085: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13277s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4475000 in chips)
+Seat 2: WANG (3925000 in chips)
+Seat 3: LICHTENBERGER (2325000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [5c 2h]
+Dealt to WANG [6h 6c]
+Dealt to LICHTENBERGER [8c 5h]
+EVESLAGE: folds
+WANG: calls 50000
+LICHTENBERGER: checks
+*** FLOP *** [8d 9s Jc]
+WANG: checks
+LICHTENBERGER: checks
+*** TURN *** [8d 9s Jc] [4s]
+WANG: checks
+LICHTENBERGER: checks
+*** RIVER *** [8d 9s Jc 4s] [Qh]
+WANG: checks
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [8d 9s Jc 4s Qh]
+Seat 1: EVESLAGE showed [5c 2h]
+Seat 2: WANG showed [6h 6c]
+Seat 3: LICHTENBERGER showed [8c 5h]
+
+PokerStars Hand #eesRYPYXEdY-0086: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13410s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (3825000 in chips)
+Seat 2: LICHTENBERGER (2425000 in chips)
+Seat 3: EVESLAGE (4475000 in chips)
+EVESLAGE: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+EVESLAGE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WANG [Ad 3d]
+Dealt to LICHTENBERGER [7s 2d]
+Dealt to EVESLAGE [Kd Jh]
+WANG: raises 200000 to 200000
+LICHTENBERGER: folds
+EVESLAGE: calls 100000
+*** FLOP *** [7c 2c 4c]
+EVESLAGE: checks
+WANG: bets 150000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [7c 2c 4c]
+Seat 1: WANG showed [Ad 3d]
+Seat 2: LICHTENBERGER showed [7s 2d]
+Seat 3: EVESLAGE showed [Kd Jh]
+
+PokerStars Hand #eesRYPYXEdY-0087: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13611s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4375000 in chips)
+Seat 2: WANG (3975000 in chips)
+Seat 3: LICHTENBERGER (2375000 in chips)
+LICHTENBERGER: posts the ante 100000
+WANG: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [6h 2h]
+Dealt to WANG [9s 8h]
+Dealt to LICHTENBERGER [Qd 4s]
+EVESLAGE: folds
+WANG: calls 50000
+LICHTENBERGER: raises 300000 to 300000
+WANG: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [6h 2h]
+Seat 2: WANG showed [9s 8h]
+Seat 3: LICHTENBERGER showed [Qd 4s]
+
+PokerStars Hand #eesRYPYXEdY-0088: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 13764s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (3875000 in chips)
+Seat 2: LICHTENBERGER (2475000 in chips)
+Seat 3: EVESLAGE (4375000 in chips)
+EVESLAGE: posts the ante 125000
+LICHTENBERGER: posts small blind 75000
+EVESLAGE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WANG [Qh 3h]
+Dealt to LICHTENBERGER [6h 5s]
+Dealt to EVESLAGE [7s 7c]
+WANG: folds
+LICHTENBERGER: calls 50000
+EVESLAGE: raises 500000 to 500000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: WANG showed [Qh 3h]
+Seat 2: LICHTENBERGER showed [6h 5s]
+Seat 3: EVESLAGE showed [7s 7c]
+
+PokerStars Hand #eesRYPYXEdY-0089: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 13837s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (2350000 in chips)
+Seat 2: EVESLAGE (4500000 in chips)
+Seat 3: WANG (3875000 in chips)
+WANG: posts the ante 125000
+EVESLAGE: posts small blind 75000
+WANG: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9s 7h]
+Dealt to EVESLAGE [Ac 9d]
+Dealt to WANG [Jc 9c]
+LICHTENBERGER: folds
+EVESLAGE: calls 50000
+WANG: checks
+*** FLOP *** [7s 3h 6s]
+EVESLAGE: checks
+WANG: checks
+*** TURN *** [7s 3h 6s] [5d]
+EVESLAGE: checks
+WANG: checks
+*** RIVER *** [7s 3h 6s 5d] [Qc]
+EVESLAGE: bets 125000
+WANG: folds
+*** SUMMARY ***
+Board [7s 3h 6s 5d Qc]
+Seat 1: LICHTENBERGER showed [9s 7h]
+Seat 2: EVESLAGE showed [Ac 9d]
+Seat 3: WANG showed [Jc 9c]
+
+PokerStars Hand #eesRYPYXEdY-0090: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14013s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (4750000 in chips)
+Seat 2: WANG (3625000 in chips)
+Seat 3: LICHTENBERGER (2350000 in chips)
+LICHTENBERGER: posts the ante 125000
+WANG: posts small blind 75000
+LICHTENBERGER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [2d 2c]
+Dealt to WANG [Ks 5d]
+Dealt to LICHTENBERGER [Kh 6c]
+EVESLAGE: raises 250000 to 250000
+WANG: folds
+LICHTENBERGER: raises 675000 to 675000
+EVESLAGE: raises 2225000 to 2225000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [2d 2c]
+Seat 2: WANG showed [Ks 5d]
+Seat 3: LICHTENBERGER showed [Kh 6c]
+
+PokerStars Hand #eesRYPYXEdY-0091: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14115s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (3550000 in chips)
+Seat 2: LICHTENBERGER (1550000 in chips)
+Seat 3: EVESLAGE (5625000 in chips)
+EVESLAGE: posts the ante 125000
+LICHTENBERGER: posts small blind 75000
+EVESLAGE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WANG [4d 2s]
+Dealt to LICHTENBERGER [Qh 5h]
+Dealt to EVESLAGE [Jd 4s]
+WANG: folds
+LICHTENBERGER: calls 50000
+EVESLAGE: checks
+*** FLOP *** [6d 6h 9d]
+LICHTENBERGER: checks
+EVESLAGE: checks
+*** TURN *** [6d 6h 9d] [Jh]
+LICHTENBERGER: bets 125000
+EVESLAGE: calls 125000
+*** RIVER *** [6d 6h 9d Jh] [Kc]
+LICHTENBERGER: checks
+EVESLAGE: bets 450000
+LICHTENBERGER: calls 450000
+*** SUMMARY ***
+Board [6d 6h 9d Jh Kc]
+Seat 1: WANG showed [4d 2s]
+Seat 2: LICHTENBERGER showed [Qh 5h]
+Seat 3: EVESLAGE showed [Jd 4s]
+
+PokerStars Hand #eesRYPYXEdY-0092: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14585s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (7100000 in chips)
+Seat 2: WANG (2775000 in chips)
+Seat 3: LICHTENBERGER (850000 in chips)
+LICHTENBERGER: posts the ante 125000
+WANG: posts small blind 75000
+LICHTENBERGER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Qc 2s]
+Dealt to WANG [8d 4h]
+Dealt to LICHTENBERGER [Jh 5c]
+EVESLAGE: folds
+WANG: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [Qc 2s]
+Seat 2: WANG showed [8d 4h]
+Seat 3: LICHTENBERGER showed [Jh 5c]
+
+PokerStars Hand #eesRYPYXEdY-0093: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14634s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (2700000 in chips)
+Seat 2: LICHTENBERGER (925000 in chips)
+Seat 3: EVESLAGE (7100000 in chips)
+EVESLAGE: posts the ante 125000
+LICHTENBERGER: posts small blind 75000
+EVESLAGE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WANG [8d 3d]
+Dealt to LICHTENBERGER [Ac 8c]
+Dealt to EVESLAGE [Js Jd]
+WANG: folds
+LICHTENBERGER: raises 925000 to 925000 and is all-in
+EVESLAGE: calls 800000
+*** FLOP *** [Ad 4s 6h]
+EVESLAGE: checks
+*** TURN *** [Ad 4s 6h] [6d]
+EVESLAGE: checks
+*** RIVER *** [Ad 4s 6h 6d] [Ks]
+*** SUMMARY ***
+Board [Ad 4s 6h 6d Ks]
+Seat 1: WANG showed [8d 3d]
+Seat 2: LICHTENBERGER showed [Ac 8c]
+Seat 3: EVESLAGE showed [Js Jd]
+
+PokerStars Hand #eesRYPYXEdY-0094: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14765s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1975000 in chips)
+Seat 2: EVESLAGE (6050000 in chips)
+Seat 3: WANG (2700000 in chips)
+WANG: posts the ante 125000
+EVESLAGE: posts small blind 75000
+WANG: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9d 4c]
+Dealt to EVESLAGE [5s 5c]
+Dealt to WANG [6h 3h]
+LICHTENBERGER: folds
+EVESLAGE: raises 2575000 to 2575000
+WANG: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [9d 4c]
+Seat 2: EVESLAGE showed [5s 5c]
+Seat 3: WANG showed [6h 3h]
+
+PokerStars Hand #eesRYPYXEdY-0095: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14820s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (6300000 in chips)
+Seat 2: WANG (2450000 in chips)
+Seat 3: LICHTENBERGER (1975000 in chips)
+LICHTENBERGER: posts the ante 125000
+WANG: posts small blind 75000
+LICHTENBERGER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [6s 3d]
+Dealt to WANG [Qh 9s]
+Dealt to LICHTENBERGER [Ah Tc]
+EVESLAGE: folds
+WANG: calls 50000
+LICHTENBERGER: raises 1850000 to 1850000 and is all-in
+WANG: folds
+*** SUMMARY ***
+Seat 1: EVESLAGE showed [6s 3d]
+Seat 2: WANG showed [Qh 9s]
+Seat 3: LICHTENBERGER showed [Ah Tc]
+
+PokerStars Hand #eesRYPYXEdY-0096: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14860s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WANG (2325000 in chips)
+Seat 2: LICHTENBERGER (2100000 in chips)
+Seat 3: EVESLAGE (6300000 in chips)
+EVESLAGE: posts the ante 125000
+LICHTENBERGER: posts small blind 75000
+EVESLAGE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WANG [Th 9h]
+Dealt to LICHTENBERGER [As 5c]
+Dealt to EVESLAGE [Kh Kd]
+WANG: raises 250000 to 250000
+LICHTENBERGER: folds
+EVESLAGE: raises 675000 to 675000
+WANG: calls 425000
+*** FLOP *** [9c Td 8s]
+EVESLAGE: bets 1650000
+WANG: calls 1650000 and is all-in
+*** TURN *** [9c Td 8s] [2c]
+EVESLAGE: checks
+*** RIVER *** [9c Td 8s 2c] [8d]
+*** SUMMARY ***
+Board [9c Td 8s 2c 8d]
+Seat 1: WANG showed [Th 9h]
+Seat 2: LICHTENBERGER showed [As 5c]
+Seat 3: EVESLAGE showed [Kh Kd]
+
+PokerStars Hand #eesRYPYXEdY-0097: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15684s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (8700000 in chips)
+Seat 2: LICHTENBERGER (2025000 in chips)
+LICHTENBERGER: posts the ante 125000
+EVESLAGE: posts small blind 75000
+LICHTENBERGER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [Qh 5d]
+Dealt to LICHTENBERGER [Jd 8h]
+EVESLAGE: calls 50000
+LICHTENBERGER: checks
+*** FLOP *** [Kh 2d 6s]
+LICHTENBERGER: checks
+EVESLAGE: checks
+*** TURN *** [Kh 2d 6s] [Td]
+LICHTENBERGER: checks
+EVESLAGE: checks
+*** RIVER *** [Kh 2d 6s Td] [5h]
+LICHTENBERGER: checks
+EVESLAGE: bets 200000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [Kh 2d 6s Td 5h]
+Seat 1: EVESLAGE showed [Qh 5d]
+Seat 2: LICHTENBERGER showed [Jd 8h]
+
+PokerStars Hand #eesRYPYXEdY-0098: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15790s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1775000 in chips)
+Seat 2: EVESLAGE (8950000 in chips)
+EVESLAGE: posts the ante 125000
+LICHTENBERGER: posts small blind 75000
+EVESLAGE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qs Qc]
+Dealt to EVESLAGE [Jc 5s]
+LICHTENBERGER: calls 50000
+EVESLAGE: checks
+*** FLOP *** [6c Kc Td]
+EVESLAGE: checks
+LICHTENBERGER: checks
+*** TURN *** [6c Kc Td] [Tc]
+EVESLAGE: checks
+LICHTENBERGER: checks
+*** RIVER *** [6c Kc Td Tc] [7h]
+EVESLAGE: checks
+LICHTENBERGER: bets 375000
+EVESLAGE: folds
+*** SUMMARY ***
+Board [6c Kc Td Tc 7h]
+Seat 1: LICHTENBERGER showed [Qs Qc]
+Seat 2: EVESLAGE showed [Jc 5s]
+
+PokerStars Hand #eesRYPYXEdY-0099: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15945s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: EVESLAGE (8700000 in chips)
+Seat 2: LICHTENBERGER (2025000 in chips)
+LICHTENBERGER: posts the ante 125000
+EVESLAGE: posts small blind 75000
+LICHTENBERGER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to EVESLAGE [9d 8c]
+Dealt to LICHTENBERGER [Qc 3h]
+EVESLAGE: calls 50000
+LICHTENBERGER: checks
+*** FLOP *** [2h 4s Ah]
+LICHTENBERGER: checks
+EVESLAGE: bets 125000
+LICHTENBERGER: calls 125000
+*** TURN *** [2h 4s Ah] [7h]
+LICHTENBERGER: checks
+EVESLAGE: bets 350000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [2h 4s Ah 7h]
+Seat 1: EVESLAGE showed [9d 8c]
+Seat 2: LICHTENBERGER showed [Qc 3h]
+
+PokerStars Hand #eesRYPYXEdY-0100: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 16071s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1650000 in chips)
+Seat 2: EVESLAGE (9075000 in chips)
+EVESLAGE: posts the ante 125000
+LICHTENBERGER: posts small blind 75000
+EVESLAGE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8c 6c]
+Dealt to EVESLAGE [Js Jd]
+LICHTENBERGER: raises 1650000 to 1650000 and is all-in
+EVESLAGE: calls 1525000
+*** FLOP *** [2d Qd 4s]
+EVESLAGE: checks
+*** TURN *** [2d Qd 4s] [Jh]
+EVESLAGE: checks
+*** SUMMARY ***
+Board [2d Qd 4s Jh]
+Seat 1: LICHTENBERGER showed [8c 6c]
+Seat 2: EVESLAGE showed [Js Jd]
+

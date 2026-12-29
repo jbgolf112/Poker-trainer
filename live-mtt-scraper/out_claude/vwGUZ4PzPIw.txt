@@ -1,0 +1,884 @@
+PokerStars Hand #vwGUZ4PzPIw-0001: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 248s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WINTER (735000 in chips)
+Seat 2: TICE (3115000 in chips)
+Seat 3: PAN (1250000 in chips)
+Seat 4: BERK (2610000 in chips)
+Seat 5: LASKOWITZ (305000 in chips)
+Seat 6: HUNICHEN (610000 in chips)
+HUNICHEN: posts the ante 50000
+LASKOWITZ: posts small blind 25000
+HUNICHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WINTER [Jc 4h]
+Dealt to TICE [Kc Jd]
+Dealt to PAN [9d 3h]
+Dealt to BERK [Qc Td]
+Dealt to LASKOWITZ [8s 6s]
+Dealt to HUNICHEN [Ah Qd]
+WINTER: folds
+TICE: raises 105000 to 105000
+PAN: folds
+BERK: folds
+LASKOWITZ: folds
+HUNICHEN: raises 560000 to 560000 and is all-in
+TICE: folds
+*** SUMMARY ***
+Seat 1: WINTER showed [Jc 4h]
+Seat 2: TICE showed [Kc Jd]
+Seat 3: PAN showed [9d 3h]
+Seat 4: BERK showed [Qc Td]
+Seat 5: LASKOWITZ showed [8s 6s]
+Seat 6: HUNICHEN showed [Ah Qd]
+
+PokerStars Hand #vwGUZ4PzPIw-0002: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 360s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: TICE (3010000 in chips)
+Seat 2: PAN (1250000 in chips)
+Seat 3: BERK (2610000 in chips)
+Seat 4: LASKOWITZ (280000 in chips)
+Seat 5: HUNICHEN (740000 in chips)
+Seat 6: WINTER (735000 in chips)
+WINTER: posts the ante 50000
+HUNICHEN: posts small blind 25000
+WINTER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to TICE [7d 2h]
+Dealt to PAN [9c 5d]
+Dealt to BERK [Ah Qd]
+Dealt to LASKOWITZ [Qc Td]
+Dealt to HUNICHEN [Kd 3d]
+Dealt to WINTER [Qh Js]
+TICE: folds
+PAN: folds
+BERK: raises 740000 to 740000
+LASKOWITZ: folds
+HUNICHEN: folds
+WINTER: folds
+*** SUMMARY ***
+Seat 1: TICE showed [7d 2h]
+Seat 2: PAN showed [9c 5d]
+Seat 3: BERK showed [Ah Qd]
+Seat 4: LASKOWITZ showed [Qc Td]
+Seat 5: HUNICHEN showed [Kd 3d]
+Seat 6: WINTER showed [Qh Js]
+
+PokerStars Hand #vwGUZ4PzPIw-0003: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 495s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PAN (1250000 in chips)
+Seat 2: BERK (2735000 in chips)
+Seat 3: LASKOWITZ (280000 in chips)
+Seat 4: HUNICHEN (715000 in chips)
+Seat 5: WINTER (635000 in chips)
+Seat 6: TICE (3010000 in chips)
+TICE: posts the ante 50000
+WINTER: posts small blind 25000
+TICE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PAN [Jh 2h]
+Dealt to BERK [6d 5d]
+Dealt to LASKOWITZ [Ac 6h]
+Dealt to HUNICHEN [Qs 7s]
+Dealt to WINTER [4d 4c]
+Dealt to TICE [9d 7c]
+PAN: folds
+BERK: folds
+LASKOWITZ: raises 275000 to 275000
+HUNICHEN: folds
+WINTER: calls 250000
+TICE: folds
+*** FLOP *** [Qc Qh 4h]
+WINTER: bets 5000
+LASKOWITZ: calls 5000 and is all-in
+*** TURN *** [Qc Qh 4h] [9h]
+WINTER: checks
+*** SUMMARY ***
+Board [Qc Qh 4h 9h]
+Seat 1: PAN showed [Jh 2h]
+Seat 2: BERK showed [6d 5d]
+Seat 3: LASKOWITZ showed [Ac 6h]
+Seat 4: HUNICHEN showed [Qs 7s]
+Seat 5: WINTER showed [4d 4c]
+Seat 6: TICE showed [9d 7c]
+
+PokerStars Hand #vwGUZ4PzPIw-0004: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 704s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (2735000 in chips)
+Seat 2: HUNICHEN (715000 in chips)
+Seat 3: WINTER (1015000 in chips)
+Seat 4: TICE (2910000 in chips)
+Seat 5: PAN (1250000 in chips)
+PAN: posts the ante 50000
+TICE: posts small blind 25000
+PAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BERK [6d 5h]
+Dealt to HUNICHEN [3d 2s]
+Dealt to WINTER [Th 5d]
+Dealt to TICE [6h 4d]
+Dealt to PAN [7h 3h]
+BERK: folds
+HUNICHEN: folds
+WINTER: folds
+TICE: raises 150000 to 150000
+PAN: folds
+*** SUMMARY ***
+Seat 1: BERK showed [6d 5h]
+Seat 2: HUNICHEN showed [3d 2s]
+Seat 3: WINTER showed [Th 5d]
+Seat 4: TICE showed [6h 4d]
+Seat 5: PAN showed [7h 3h]
+
+PokerStars Hand #vwGUZ4PzPIw-0005: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 793s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: HUNICHEN (715000 in chips)
+Seat 2: WINTER (1015000 in chips)
+Seat 3: TICE (3010000 in chips)
+Seat 4: PAN (1150000 in chips)
+Seat 5: BERK (2735000 in chips)
+BERK: posts the ante 50000
+PAN: posts small blind 25000
+BERK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HUNICHEN [7h 4h]
+Dealt to WINTER [8d 7s]
+Dealt to TICE [8c 5h]
+Dealt to PAN [Ah Ts]
+Dealt to BERK [Jh 3h]
+HUNICHEN: folds
+WINTER: folds
+TICE: folds
+PAN: raises 150000 to 150000
+BERK: calls 100000
+*** FLOP *** [4s Kd 6h]
+PAN: bets 150000
+BERK: calls 150000
+*** TURN *** [4s Kd 6h] [9h]
+PAN: checks
+BERK: bets 230000
+PAN: folds
+*** SUMMARY ***
+Board [4s Kd 6h 9h]
+Seat 1: HUNICHEN showed [7h 4h]
+Seat 2: WINTER showed [8d 7s]
+Seat 3: TICE showed [8c 5h]
+Seat 4: PAN showed [Ah Ts]
+Seat 5: BERK showed [Jh 3h]
+
+PokerStars Hand #vwGUZ4PzPIw-0006: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 1002s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WINTER (1015000 in chips)
+Seat 2: TICE (3010000 in chips)
+Seat 3: PAN (850000 in chips)
+Seat 4: BERK (3035000 in chips)
+Seat 5: HUNICHEN (715000 in chips)
+HUNICHEN: posts the ante 50000
+BERK: posts small blind 25000
+HUNICHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WINTER [Ks Qs]
+Dealt to TICE [9h 2d]
+Dealt to PAN [9s 4d]
+Dealt to BERK [8s 3s]
+Dealt to HUNICHEN [7c 5d]
+WINTER: raises 100000 to 100000
+TICE: folds
+PAN: folds
+BERK: folds
+HUNICHEN: folds
+*** SUMMARY ***
+Seat 1: WINTER showed [Ks Qs]
+Seat 2: TICE showed [9h 2d]
+Seat 3: PAN showed [9s 4d]
+Seat 4: BERK showed [8s 3s]
+Seat 5: HUNICHEN showed [7c 5d]
+
+PokerStars Hand #vwGUZ4PzPIw-0007: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 1068s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: TICE (3010000 in chips)
+Seat 2: PAN (850000 in chips)
+Seat 3: BERK (3010000 in chips)
+Seat 4: HUNICHEN (615000 in chips)
+Seat 5: WINTER (1140000 in chips)
+WINTER: posts the ante 50000
+HUNICHEN: posts small blind 25000
+WINTER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to TICE [Ah 3d]
+Dealt to PAN [8s 5s]
+Dealt to BERK [9c 3c]
+Dealt to HUNICHEN [Jd 2c]
+Dealt to WINTER [7h 7c]
+TICE: folds
+PAN: folds
+BERK: folds
+HUNICHEN: folds
+*** SUMMARY ***
+Seat 1: TICE showed [Ah 3d]
+Seat 2: PAN showed [8s 5s]
+Seat 3: BERK showed [9c 3c]
+Seat 4: HUNICHEN showed [Jd 2c]
+Seat 5: WINTER showed [7h 7c]
+
+PokerStars Hand #vwGUZ4PzPIw-0008: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 1147s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PAN (850000 in chips)
+Seat 2: BERK (3010000 in chips)
+Seat 3: HUNICHEN (590000 in chips)
+Seat 4: WINTER (1165000 in chips)
+Seat 5: TICE (3010000 in chips)
+TICE: posts the ante 50000
+WINTER: posts small blind 25000
+TICE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PAN [Ts 9h]
+Dealt to BERK [Jc 4s]
+Dealt to HUNICHEN [Qh Qc]
+Dealt to WINTER [6d 5c]
+Dealt to TICE [Th 7c]
+PAN: folds
+BERK: folds
+HUNICHEN: raises 100000 to 100000
+WINTER: folds
+TICE: folds
+*** SUMMARY ***
+Seat 1: PAN showed [Ts 9h]
+Seat 2: BERK showed [Jc 4s]
+Seat 3: HUNICHEN showed [Qh Qc]
+Seat 4: WINTER showed [6d 5c]
+Seat 5: TICE showed [Th 7c]
+
+PokerStars Hand #vwGUZ4PzPIw-0009: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 1232s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (3010000 in chips)
+Seat 2: HUNICHEN (715000 in chips)
+Seat 3: WINTER (1140000 in chips)
+Seat 4: TICE (2910000 in chips)
+Seat 5: PAN (850000 in chips)
+PAN: posts the ante 50000
+TICE: posts small blind 25000
+PAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WINTER [5s 4h]
+Dealt to TICE [8s 3c]
+Dealt to PAN [Ts 5d]
+BERK: folds
+HUNICHEN: folds
+WINTER: folds
+TICE: raises 150000 to 150000
+PAN: folds
+*** SUMMARY ***
+Seat 1: BERK
+Seat 2: HUNICHEN
+Seat 3: WINTER showed [5s 4h]
+Seat 4: TICE showed [8s 3c]
+Seat 5: PAN showed [Ts 5d]
+
+PokerStars Hand #vwGUZ4PzPIw-0010: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 1307s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: HUNICHEN (715000 in chips)
+Seat 2: WINTER (1140000 in chips)
+Seat 3: TICE (3010000 in chips)
+Seat 4: PAN (750000 in chips)
+Seat 5: BERK (3010000 in chips)
+BERK: posts the ante 50000
+PAN: posts small blind 25000
+BERK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HUNICHEN [5s 4h]
+Dealt to WINTER [8s 6c]
+Dealt to TICE [7d 7c]
+Dealt to PAN [Ah Kc]
+Dealt to BERK [Jc 9d]
+HUNICHEN: folds
+WINTER: folds
+TICE: raises 110000 to 110000
+PAN: raises 750000 to 750000 and is all-in
+BERK: folds
+TICE: calls 640000
+*** FLOP *** [Ks 7s Jh]
+TICE: checks
+*** TURN *** [Ks 7s Jh] [2s]
+TICE: checks
+*** SUMMARY ***
+Board [Ks 7s Jh 2s]
+Seat 1: HUNICHEN showed [5s 4h]
+Seat 2: WINTER showed [8s 6c]
+Seat 3: TICE showed [7d 7c]
+Seat 4: PAN showed [Ah Kc]
+Seat 5: BERK showed [Jc 9d]
+
+PokerStars Hand #vwGUZ4PzPIw-0011: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 1455s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WINTER (1140000 in chips)
+Seat 2: TICE (3860000 in chips)
+Seat 3: BERK (2910000 in chips)
+Seat 4: HUNICHEN (715000 in chips)
+HUNICHEN: posts the ante 50000
+BERK: posts small blind 25000
+HUNICHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BERK [5d 5c]
+Dealt to HUNICHEN [Ah 8d]
+WINTER: folds
+TICE: folds
+BERK: raises 665000 to 665000
+HUNICHEN: calls 615000 and is all-in
+*** FLOP *** [3h 3s 9c]
+BERK: checks
+*** TURN *** [3h 3s 9c] [Th]
+BERK: checks
+*** SUMMARY ***
+Board [3h 3s 9c Th]
+Seat 1: WINTER
+Seat 2: TICE
+Seat 3: BERK showed [5d 5c]
+Seat 4: HUNICHEN showed [Ah 8d]
+
+PokerStars Hand #vwGUZ4PzPIw-0012: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 1783s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (3915000 in chips)
+Seat 2: WINTER (1040000 in chips)
+Seat 3: TICE (3670000 in chips)
+TICE: posts the ante 50000
+WINTER: posts small blind 25000
+TICE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BERK [7h 3h]
+Dealt to WINTER [Jd 8d]
+Dealt to TICE [Th 3d]
+BERK: folds
+WINTER: calls 25000
+TICE: raises 150000 to 150000
+WINTER: calls 100000
+*** FLOP *** [6c 7c 3c]
+WINTER: checks
+TICE: checks
+*** TURN *** [6c 7c 3c] [5d]
+WINTER: bets 100000
+TICE: calls 100000
+*** RIVER *** [6c 7c 3c 5d] [4s]
+WINTER: bets 275000
+TICE: calls 275000
+*** SUMMARY ***
+Board [6c 7c 3c 5d 4s]
+Seat 1: BERK showed [7h 3h]
+Seat 2: WINTER showed [Jd 8d]
+Seat 3: TICE showed [Th 3d]
+
+PokerStars Hand #vwGUZ4PzPIw-0013: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 2021s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (1615000 in chips)
+Seat 2: TICE (3095000 in chips)
+Seat 3: BERK (3915000 in chips)
+BERK: posts the ante 50000
+TICE: posts small blind 25000
+BERK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WINTER [Ts 5c]
+Dealt to TICE [Js 6s]
+Dealt to BERK [Qd 3d]
+WINTER: folds
+TICE: calls 25000
+BERK: checks
+*** FLOP *** [9d 3s Kh]
+TICE: bets 50000
+BERK: calls 50000
+*** TURN *** [9d 3s Kh] [Qs]
+TICE: checks
+BERK: bets 175000
+TICE: raises 800000 to 800000
+BERK: calls 625000
+*** RIVER *** [9d 3s Kh Qs] [5d]
+TICE: bets 1300000
+BERK: calls 1300000
+*** SUMMARY ***
+Board [9d 3s Kh Qs 5d]
+Seat 1: WINTER showed [Ts 5c]
+Seat 2: TICE showed [Js 6s]
+Seat 3: BERK showed [Qd 3d]
+
+PokerStars Hand #vwGUZ4PzPIw-0014: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 2523s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (895000 in chips)
+Seat 2: BERK (6115000 in chips)
+Seat 3: WINTER (1615000 in chips)
+WINTER: posts the ante 50000
+BERK: posts small blind 25000
+WINTER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to TICE [Qs Qd]
+Dealt to BERK [6h 3h]
+Dealt to WINTER [Ah 5c]
+TICE: raises 100000 to 100000
+BERK: folds
+WINTER: calls 50000
+*** FLOP *** [Jd Th 7h]
+WINTER: checks
+TICE: bets 795000 and is all-in
+WINTER: folds
+*** SUMMARY ***
+Board [Jd Th 7h]
+Seat 1: TICE showed [Qs Qd]
+Seat 2: BERK showed [6h 3h]
+Seat 3: WINTER showed [Ah 5c]
+
+PokerStars Hand #vwGUZ4PzPIw-0015: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (25000/50000) - video 2636s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (6090000 in chips)
+Seat 2: WINTER (1465000 in chips)
+Seat 3: TICE (1070000 in chips)
+TICE: posts the ante 50000
+WINTER: posts small blind 25000
+TICE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BERK [Ts 9s]
+Dealt to WINTER [3d 2d]
+Dealt to TICE [7h 4s]
+BERK: raises 1465000 to 1465000
+WINTER: folds
+TICE: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Ts 9s]
+Seat 2: WINTER showed [3d 2d]
+Seat 3: TICE showed [7h 4s]
+
+PokerStars Hand #vwGUZ4PzPIw-0016: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 2715s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (1440000 in chips)
+Seat 2: TICE (970000 in chips)
+Seat 3: BERK (6215000 in chips)
+BERK: posts the ante 60000
+TICE: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WINTER [Ts 5c]
+Dealt to TICE [Ad 8c]
+Dealt to BERK [4h 2h]
+WINTER: folds
+TICE: raises 950000 to 950000
+BERK: folds
+*** SUMMARY ***
+Seat 1: WINTER showed [Ts 5c]
+Seat 2: TICE showed [Ad 8c]
+Seat 3: BERK showed [4h 2h]
+
+PokerStars Hand #vwGUZ4PzPIw-0017: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 2851s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (1090000 in chips)
+Seat 2: BERK (6095000 in chips)
+Seat 3: WINTER (1440000 in chips)
+WINTER: posts the ante 60000
+BERK: posts small blind 30000
+WINTER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BERK [Td 4h]
+Dealt to WINTER [7h 5d]
+TICE: folds
+BERK: raises 160000 to 160000
+WINTER: folds
+*** SUMMARY ***
+Seat 1: TICE
+Seat 2: BERK showed [Td 4h]
+Seat 3: WINTER showed [7h 5d]
+
+PokerStars Hand #vwGUZ4PzPIw-0018: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 3081s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (1260000 in chips)
+Seat 2: TICE (1150000 in chips)
+Seat 3: BERK (6215000 in chips)
+BERK: posts the ante 60000
+TICE: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WINTER [7h 6d]
+Dealt to TICE [6h 3d]
+Dealt to BERK [Ah 3h]
+WINTER: folds
+TICE: folds
+*** SUMMARY ***
+Seat 1: WINTER showed [7h 6d]
+Seat 2: TICE showed [6h 3d]
+Seat 3: BERK showed [Ah 3h]
+
+PokerStars Hand #vwGUZ4PzPIw-0019: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 3126s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (1120000 in chips)
+Seat 2: BERK (6245000 in chips)
+Seat 3: WINTER (1260000 in chips)
+WINTER: posts the ante 60000
+BERK: posts small blind 30000
+WINTER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to TICE [Ah Ts]
+Dealt to BERK [4s 2s]
+Dealt to WINTER [Qs 6h]
+TICE: raises 700000 to 700000
+BERK: folds
+WINTER: folds
+*** SUMMARY ***
+Seat 1: TICE showed [Ah Ts]
+Seat 2: BERK showed [4s 2s]
+Seat 3: WINTER showed [Qs 6h]
+
+PokerStars Hand #vwGUZ4PzPIw-0020: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 3195s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (6215000 in chips)
+Seat 2: WINTER (1140000 in chips)
+Seat 3: TICE (1270000 in chips)
+TICE: posts the ante 60000
+WINTER: posts small blind 30000
+TICE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BERK [Js 8d]
+Dealt to WINTER [9s 8s]
+Dealt to TICE [Jd 7s]
+BERK: raises 1210000 to 1210000
+WINTER: folds
+TICE: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Js 8d]
+Seat 2: WINTER showed [9s 8s]
+Seat 3: TICE showed [Jd 7s]
+
+PokerStars Hand #vwGUZ4PzPIw-0021: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 3277s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (1110000 in chips)
+Seat 2: TICE (1150000 in chips)
+Seat 3: BERK (6365000 in chips)
+BERK: posts the ante 60000
+TICE: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WINTER [Kc 7c]
+Dealt to TICE [6h 3h]
+Dealt to BERK [5d 2c]
+WINTER: raises 120000 to 120000
+TICE: folds
+BERK: calls 60000
+*** FLOP *** [7s 5c Jd]
+BERK: checks
+WINTER: checks
+*** TURN *** [7s 5c Jd] [9h]
+BERK: bets 130000
+WINTER: calls 130000
+*** RIVER *** [7s 5c Jd 9h] [7h]
+BERK: checks
+WINTER: bets 720000
+BERK: folds
+*** SUMMARY ***
+Board [7s 5c Jd 9h 7h]
+Seat 1: WINTER showed [Kc 7c]
+Seat 2: TICE showed [6h 3h]
+Seat 3: BERK showed [5d 2c]
+
+PokerStars Hand #vwGUZ4PzPIw-0022: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 3589s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (1120000 in chips)
+Seat 2: BERK (6055000 in chips)
+Seat 3: WINTER (1450000 in chips)
+WINTER: posts the ante 60000
+BERK: posts small blind 30000
+WINTER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to TICE [Th 8h]
+Dealt to BERK [9d 3h]
+Dealt to WINTER [Ks 2s]
+TICE: raises 120000 to 120000
+BERK: folds
+WINTER: calls 60000
+*** FLOP *** [Qs Kc Tc]
+WINTER: checks
+TICE: bets 150000
+WINTER: calls 150000
+*** TURN *** [Qs Kc Tc] [Ac]
+WINTER: checks
+TICE: checks
+*** RIVER *** [Qs Kc Tc Ac] [8c]
+WINTER: bets 630000
+TICE: folds
+*** SUMMARY ***
+Board [Qs Kc Tc Ac 8c]
+Seat 1: TICE showed [Th 8h]
+Seat 2: BERK showed [9d 3h]
+Seat 3: WINTER showed [Ks 2s]
+
+PokerStars Hand #vwGUZ4PzPIw-0023: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 3864s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (6025000 in chips)
+Seat 2: WINTER (1750000 in chips)
+Seat 3: TICE (850000 in chips)
+TICE: posts the ante 60000
+WINTER: posts small blind 30000
+TICE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BERK [8h 3c]
+Dealt to WINTER [Qd Qc]
+Dealt to TICE [8s 7c]
+BERK: folds
+WINTER: raises 150000 to 150000
+TICE: calls 90000
+*** FLOP *** [Th 5d Jd]
+WINTER: checks
+TICE: checks
+*** TURN *** [Th 5d Jd] [Td]
+WINTER: checks
+TICE: checks
+*** RIVER *** [Th 5d Jd Td] [9h]
+WINTER: bets 640000
+TICE: calls 640000 and is all-in
+*** SUMMARY ***
+Board [Th 5d Jd Td 9h]
+Seat 1: BERK showed [8h 3c]
+Seat 2: WINTER showed [Qd Qc]
+Seat 3: TICE showed [8s 7c]
+
+PokerStars Hand #vwGUZ4PzPIw-0024: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 4156s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (960000 in chips)
+Seat 2: TICE (1640000 in chips)
+Seat 3: BERK (6025000 in chips)
+BERK: posts the ante 60000
+TICE: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WINTER [8c 6h]
+Dealt to TICE [4s 2h]
+Dealt to BERK [Tc 5d]
+WINTER: folds
+TICE: folds
+*** SUMMARY ***
+Seat 1: WINTER showed [8c 6h]
+Seat 2: TICE showed [4s 2h]
+Seat 3: BERK showed [Tc 5d]
+
+PokerStars Hand #vwGUZ4PzPIw-0025: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 4204s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (1610000 in chips)
+Seat 2: BERK (6055000 in chips)
+Seat 3: WINTER (960000 in chips)
+WINTER: posts the ante 60000
+BERK: posts small blind 30000
+WINTER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to TICE [Ah 2h]
+Dealt to BERK [Th 6s]
+Dealt to WINTER [4h 2c]
+TICE: raises 120000 to 120000
+BERK: folds
+WINTER: folds
+*** SUMMARY ***
+Seat 1: TICE showed [Ah 2h]
+Seat 2: BERK showed [Th 6s]
+Seat 3: WINTER showed [4h 2c]
+
+PokerStars Hand #vwGUZ4PzPIw-0026: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 4266s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (6025000 in chips)
+Seat 2: WINTER (840000 in chips)
+Seat 3: TICE (1760000 in chips)
+TICE: posts the ante 60000
+WINTER: posts small blind 30000
+TICE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BERK [Jd 2s]
+Dealt to WINTER [Qh 8d]
+Dealt to TICE [Js 5h]
+BERK: folds
+WINTER: calls 30000
+TICE: checks
+*** FLOP *** [Ks 3h 3c]
+WINTER: checks
+TICE: bets 60000
+WINTER: calls 60000
+*** TURN *** [Ks 3h 3c] [Kd]
+WINTER: checks
+TICE: checks
+*** RIVER *** [Ks 3h 3c Kd] [6d]
+WINTER: checks
+TICE: checks
+*** SUMMARY ***
+Board [Ks 3h 3c Kd 6d]
+Seat 1: BERK showed [Jd 2s]
+Seat 2: WINTER showed [Qh 8d]
+Seat 3: TICE showed [Js 5h]
+
+PokerStars Hand #vwGUZ4PzPIw-0027: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (30000/60000) - video 4492s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (1020000 in chips)
+Seat 2: TICE (1580000 in chips)
+Seat 3: BERK (6025000 in chips)
+BERK: posts the ante 60000
+TICE: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WINTER [Tc 7c]
+Dealt to TICE [Kc Jc]
+Dealt to BERK [9d 6s]
+WINTER: folds
+TICE: calls 30000
+BERK: raises 200000 to 200000
+TICE: calls 140000
+*** FLOP *** [Qs Ks 9s]
+TICE: checks
+BERK: checks
+*** TURN *** [Qs Ks 9s] [3d]
+TICE: checks
+BERK: checks
+*** RIVER *** [Qs Ks 9s 3d] [Ad]
+TICE: bets 125000
+BERK: calls 125000
+*** SUMMARY ***
+Board [Qs Ks 9s 3d Ad]
+Seat 1: WINTER showed [Tc 7c]
+Seat 2: TICE showed [Kc Jc]
+Seat 3: BERK showed [9d 6s]
+
+PokerStars Hand #vwGUZ4PzPIw-0028: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5068s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (1965000 in chips)
+Seat 2: BERK (5640000 in chips)
+Seat 3: WINTER (1020000 in chips)
+WINTER: posts the ante 80000
+BERK: posts small blind 40000
+WINTER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TICE [Jc 7c]
+Dealt to BERK [Qd 8c]
+Dealt to WINTER [Ad 4d]
+TICE: folds
+BERK: raises 940000 to 940000
+WINTER: calls 860000 and is all-in
+*** FLOP *** [Qc Kc Th]
+BERK: checks
+*** TURN *** [Qc Kc Th] [7h]
+BERK: checks
+*** RIVER *** [Qc Kc Th 7h] [Kh]
+*** SUMMARY ***
+Board [Qc Kc Th 7h Kh]
+Seat 1: TICE showed [Jc 7c]
+Seat 2: BERK showed [Qd 8c]
+Seat 3: WINTER showed [Ad 4d]
+
+PokerStars Hand #vwGUZ4PzPIw-0029: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5257s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (6660000 in chips)
+Seat 2: TICE (1965000 in chips)
+TICE: posts the ante 80000
+BERK: posts small blind 40000
+TICE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [Kc Th]
+Dealt to TICE [Jd 2d]
+BERK: calls 40000
+TICE: checks
+*** FLOP *** [Qc 4h 3s]
+TICE: checks
+BERK: checks
+*** TURN *** [Qc 4h 3s] [8c]
+TICE: checks
+BERK: bets 165000
+TICE: folds
+*** SUMMARY ***
+Board [Qc 4h 3s 8c]
+Seat 1: BERK showed [Kc Th]
+Seat 2: TICE showed [Jd 2d]
+
+PokerStars Hand #vwGUZ4PzPIw-0030: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5384s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (1805000 in chips)
+Seat 2: BERK (6820000 in chips)
+BERK: posts the ante 80000
+TICE: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TICE [Th 8c]
+Dealt to BERK [Ac 7c]
+TICE: calls 40000
+BERK: raises 350000 to 350000
+TICE: folds
+*** SUMMARY ***
+Seat 1: TICE showed [Th 8c]
+Seat 2: BERK showed [Ac 7c]
+
+PokerStars Hand #vwGUZ4PzPIw-0031: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5483s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (6900000 in chips)
+Seat 2: TICE (1725000 in chips)
+TICE: posts the ante 80000
+BERK: posts small blind 40000
+TICE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [Qc 8s]
+Dealt to TICE [Ts 7c]
+BERK: calls 40000
+TICE: raises 240000 to 240000
+BERK: calls 160000
+*** FLOP *** [Kd 5h 9c]
+TICE: bets 125000
+BERK: calls 125000
+*** TURN *** [Kd 5h 9c] [As]
+TICE: checks
+BERK: checks
+*** RIVER *** [Kd 5h 9c As] [2s]
+TICE: bets 225000
+BERK: folds
+*** SUMMARY ***
+Board [Kd 5h 9c As 2s]
+Seat 1: BERK showed [Qc 8s]
+Seat 2: TICE showed [Ts 7c]
+
+PokerStars Hand #vwGUZ4PzPIw-0032: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5691s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: TICE (2090000 in chips)
+Seat 2: BERK (6535000 in chips)
+BERK: posts the ante 80000
+TICE: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TICE [Jd 4h]
+Dealt to BERK [Jc 6d]
+TICE: calls 40000
+BERK: checks
+*** FLOP *** [Qs Tc Th]
+BERK: checks
+TICE: checks
+*** TURN *** [Qs Tc Th] [3h]
+BERK: checks
+TICE: checks
+*** RIVER *** [Qs Tc Th 3h] [3d]
+BERK: checks
+TICE: checks
+*** SUMMARY ***
+Board [Qs Tc Th 3h 3d]
+Seat 1: TICE showed [Jd 4h]
+Seat 2: BERK showed [Jc 6d]
+
+PokerStars Hand #vwGUZ4PzPIw-0033: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5880s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (6495000 in chips)
+Seat 2: TICE (2130000 in chips)
+TICE: posts the ante 80000
+BERK: posts small blind 40000
+TICE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [As 4s]
+Dealt to TICE [Ks 8d]
+BERK: calls 40000
+TICE: raises 240000 to 240000
+BERK: calls 160000
+*** FLOP *** [4d 4h 8s]
+TICE: bets 125000
+BERK: calls 125000
+*** TURN *** [4d 4h 8s] [Kh]
+TICE: bets 600000
+BERK: calls 600000
+*** RIVER *** [4d 4h 8s Kh] [7d]
+TICE: checks
+BERK: bets 1085000
+TICE: calls 1085000 and is all-in
+*** SUMMARY ***
+Board [4d 4h 8s Kh 7d]
+Seat 1: BERK showed [As 4s]
+Seat 2: TICE showed [Ks 8d]
+
