@@ -1,0 +1,3446 @@
+PokerStars Hand #PXGuoYKE2uw-0001: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 527s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANTMAN (440000 in chips)
+Seat 2: LONIS (186000 in chips)
+Seat 3: RHEEM (284000 in chips)
+Seat 4: SIMAO (142000 in chips)
+Seat 5: GHEBA (381000 in chips)
+Seat 6: DENG (376000 in chips)
+DENG: posts the ante 6000
+GHEBA: posts small blind 3000
+DENG: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WANTMAN [Ts Td]
+Dealt to LONIS [Kh 4h]
+Dealt to RHEEM [Kc 3c]
+Dealt to SIMAO [Ks 9c]
+Dealt to GHEBA [9d 2c]
+Dealt to DENG [Jd 2s]
+WANTMAN: raises 13000 to 13000
+LONIS: folds
+RHEEM: folds
+SIMAO: folds
+GHEBA: folds
+DENG: folds
+*** SUMMARY ***
+Seat 1: WANTMAN showed [Ts Td]
+Seat 2: LONIS showed [Kh 4h]
+Seat 3: RHEEM showed [Kc 3c]
+Seat 4: SIMAO showed [Ks 9c]
+Seat 5: GHEBA showed [9d 2c]
+Seat 6: DENG showed [Jd 2s]
+
+PokerStars Hand #PXGuoYKE2uw-0002: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 579s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LONIS (186000 in chips)
+Seat 2: RHEEM (284000 in chips)
+Seat 3: SIMAO (142000 in chips)
+Seat 4: GHEBA (378000 in chips)
+Seat 5: DENG (364000 in chips)
+Seat 6: WANTMAN (455000 in chips)
+WANTMAN: posts the ante 6000
+DENG: posts small blind 3000
+WANTMAN: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to LONIS [6d 5h]
+Dealt to RHEEM [7c 3d]
+Dealt to SIMAO [5d 3s]
+Dealt to GHEBA [8h 3c]
+Dealt to DENG [Js 5c]
+Dealt to WANTMAN [Qh 5s]
+LONIS: folds
+RHEEM: folds
+SIMAO: folds
+GHEBA: folds
+DENG: calls 3000
+WANTMAN: checks
+*** FLOP *** [Kc 9c Qd]
+DENG: bets 6000
+WANTMAN: calls 6000
+*** TURN *** [Kc 9c Qd] [7d]
+DENG: checks
+WANTMAN: checks
+*** RIVER *** [Kc 9c Qd 7d] [8d]
+DENG: checks
+WANTMAN: bets 20000
+DENG: folds
+*** SUMMARY ***
+Board [Kc 9c Qd 7d 8d]
+Seat 1: LONIS showed [6d 5h]
+Seat 2: RHEEM showed [7c 3d]
+Seat 3: SIMAO showed [5d 3s]
+Seat 4: GHEBA showed [8h 3c]
+Seat 5: DENG showed [Js 5c]
+Seat 6: WANTMAN showed [Qh 5s]
+
+PokerStars Hand #PXGuoYKE2uw-0003: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 800s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RHEEM (284000 in chips)
+Seat 2: SIMAO (142000 in chips)
+Seat 3: GHEBA (378000 in chips)
+Seat 4: DENG (352000 in chips)
+Seat 5: WANTMAN (467000 in chips)
+Seat 6: LONIS (186000 in chips)
+LONIS: posts the ante 6000
+WANTMAN: posts small blind 3000
+LONIS: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to RHEEM [Qs 9h]
+Dealt to SIMAO [8h 5s]
+Dealt to GHEBA [Th 7d]
+Dealt to DENG [Qd 2d]
+Dealt to WANTMAN [Qh 9d]
+Dealt to LONIS [Jc 5c]
+RHEEM: folds
+SIMAO: folds
+GHEBA: folds
+DENG: raises 12000 to 12000
+WANTMAN: folds
+LONIS: calls 6000
+*** FLOP *** [6d Ts 2c]
+LONIS: checks
+DENG: checks
+*** TURN *** [6d Ts 2c] [3s]
+LONIS: bets 18000
+DENG: calls 18000
+*** RIVER *** [6d Ts 2c 3s] [6s]
+LONIS: bets 42000
+DENG: folds
+*** SUMMARY ***
+Board [6d Ts 2c 3s 6s]
+Seat 1: RHEEM showed [Qs 9h]
+Seat 2: SIMAO showed [8h 5s]
+Seat 3: GHEBA showed [Th 7d]
+Seat 4: DENG showed [Qd 2d]
+Seat 5: WANTMAN showed [Qh 9d]
+Seat 6: LONIS showed [Jc 5c]
+
+PokerStars Hand #PXGuoYKE2uw-0004: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 1066s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SIMAO (142000 in chips)
+Seat 2: GHEBA (378000 in chips)
+Seat 3: DENG (322000 in chips)
+Seat 4: WANTMAN (464000 in chips)
+Seat 5: LONIS (219000 in chips)
+Seat 6: RHEEM (284000 in chips)
+RHEEM: posts the ante 6000
+LONIS: posts small blind 3000
+RHEEM: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qc 5d]
+Dealt to GHEBA [Qs Qh]
+Dealt to DENG [Tc 4c]
+Dealt to WANTMAN [Ad 3d]
+Dealt to LONIS [Qd 5s]
+Dealt to RHEEM [Js 9d]
+SIMAO: folds
+GHEBA: raises 12000 to 12000
+DENG: folds
+WANTMAN: calls 12000
+LONIS: folds
+RHEEM: calls 6000
+*** FLOP *** [7d 5h 8s]
+RHEEM: checks
+GHEBA: checks
+WANTMAN: checks
+*** TURN *** [7d 5h 8s] [9c]
+RHEEM: bets 16000
+GHEBA: folds
+WANTMAN: folds
+*** SUMMARY ***
+Board [7d 5h 8s 9c]
+Seat 1: SIMAO showed [Qc 5d]
+Seat 2: GHEBA showed [Qs Qh]
+Seat 3: DENG showed [Tc 4c]
+Seat 4: WANTMAN showed [Ad 3d]
+Seat 5: LONIS showed [Qd 5s]
+Seat 6: RHEEM showed [Js 9d]
+
+PokerStars Hand #PXGuoYKE2uw-0005: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 1219s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (366000 in chips)
+Seat 2: DENG (322000 in chips)
+Seat 3: WANTMAN (452000 in chips)
+Seat 4: LONIS (216000 in chips)
+Seat 5: RHEEM (311000 in chips)
+Seat 6: SIMAO (142000 in chips)
+SIMAO: posts the ante 6000
+RHEEM: posts small blind 3000
+SIMAO: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to GHEBA [5s 4c]
+Dealt to DENG [Ac Jc]
+Dealt to WANTMAN [Jd 9h]
+Dealt to LONIS [As 8d]
+Dealt to RHEEM [Ks 5d]
+Dealt to SIMAO [Tc 5c]
+GHEBA: folds
+DENG: raises 12000 to 12000
+WANTMAN: folds
+LONIS: folds
+RHEEM: folds
+SIMAO: calls 6000
+*** FLOP *** [3c 4h 3s]
+SIMAO: checks
+DENG: bets 8000
+SIMAO: raises 22000 to 22000
+DENG: calls 14000
+*** TURN *** [3c 4h 3s] [Qs]
+SIMAO: checks
+DENG: checks
+*** RIVER *** [3c 4h 3s Qs] [7s]
+SIMAO: bets 27000
+DENG: calls 27000
+*** SUMMARY ***
+Board [3c 4h 3s Qs 7s]
+Seat 1: GHEBA showed [5s 4c]
+Seat 2: DENG showed [Ac Jc]
+Seat 3: WANTMAN showed [Jd 9h]
+Seat 4: LONIS showed [As 8d]
+Seat 5: RHEEM showed [Ks 5d]
+Seat 6: SIMAO showed [Tc 5c]
+
+PokerStars Hand #PXGuoYKE2uw-0006: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 1498s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: DENG (392000 in chips)
+Seat 2: WANTMAN (452000 in chips)
+Seat 3: LONIS (216000 in chips)
+Seat 4: RHEEM (308000 in chips)
+Seat 5: SIMAO (75000 in chips)
+Seat 6: GHEBA (366000 in chips)
+GHEBA: posts the ante 6000
+SIMAO: posts small blind 3000
+GHEBA: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to DENG [As Qs]
+Dealt to WANTMAN [Qh 8s]
+Dealt to LONIS [4s 3d]
+Dealt to RHEEM [Ts 3c]
+Dealt to SIMAO [Ad 8d]
+Dealt to GHEBA [5d 4c]
+DENG: raises 12000 to 12000
+WANTMAN: folds
+LONIS: folds
+RHEEM: folds
+SIMAO: raises 75000 to 75000 and is all-in
+GHEBA: folds
+DENG: calls 63000
+*** FLOP *** [Js 9h Jh]
+DENG: checks
+*** TURN *** [Js 9h Jh] [Jd]
+DENG: checks
+*** RIVER *** [Js 9h Jh Jd] [9d]
+DENG: checks
+*** SUMMARY ***
+Board [Js 9h Jh Jd 9d]
+Seat 1: DENG showed [As Qs]
+Seat 2: WANTMAN showed [Qh 8s]
+Seat 3: LONIS showed [4s 3d]
+Seat 4: RHEEM showed [Ts 3c]
+Seat 5: SIMAO showed [Ad 8d]
+Seat 6: GHEBA showed [5d 4c]
+
+PokerStars Hand #PXGuoYKE2uw-0007: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 1602s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANTMAN (452000 in chips)
+Seat 2: LONIS (216000 in chips)
+Seat 3: RHEEM (308000 in chips)
+Seat 4: SIMAO (81000 in chips)
+Seat 5: GHEBA (354000 in chips)
+Seat 6: DENG (398000 in chips)
+DENG: posts the ante 6000
+GHEBA: posts small blind 3000
+DENG: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WANTMAN [8h 7h]
+Dealt to LONIS [Ah Ad]
+Dealt to RHEEM [7s 5h]
+Dealt to SIMAO [Ks 3s]
+Dealt to GHEBA [9h 2d]
+Dealt to DENG [Qh Tc]
+WANTMAN: raises 13000 to 13000
+LONIS: raises 34000 to 34000
+RHEEM: folds
+SIMAO: folds
+GHEBA: folds
+DENG: folds
+WANTMAN: calls 21000
+*** FLOP *** [8c 2c 4s]
+WANTMAN: checks
+LONIS: bets 37000
+WANTMAN: calls 37000
+*** TURN *** [8c 2c 4s] [4c]
+WANTMAN: checks
+LONIS: bets 54000
+WANTMAN: folds
+*** SUMMARY ***
+Board [8c 2c 4s 4c]
+Seat 1: WANTMAN showed [8h 7h]
+Seat 2: LONIS showed [Ah Ad]
+Seat 3: RHEEM showed [7s 5h]
+Seat 4: SIMAO showed [Ks 3s]
+Seat 5: GHEBA showed [9h 2d]
+Seat 6: DENG showed [Qh Tc]
+
+PokerStars Hand #PXGuoYKE2uw-0008: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 1849s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LONIS (302000 in chips)
+Seat 2: RHEEM (308000 in chips)
+Seat 3: SIMAO (81000 in chips)
+Seat 4: GHEBA (351000 in chips)
+Seat 5: DENG (386000 in chips)
+Seat 6: WANTMAN (381000 in chips)
+WANTMAN: posts the ante 6000
+DENG: posts small blind 3000
+WANTMAN: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to LONIS [Qh Jd]
+Dealt to RHEEM [Qd 9c]
+Dealt to SIMAO [Kh Tc]
+Dealt to GHEBA [Ac Js]
+Dealt to DENG [4d 4c]
+Dealt to WANTMAN [9s 9h]
+LONIS: raises 13000 to 13000
+RHEEM: folds
+SIMAO: folds
+GHEBA: raises 33000 to 33000
+DENG: folds
+WANTMAN: folds
+LONIS: folds
+*** SUMMARY ***
+Seat 1: LONIS showed [Qh Jd]
+Seat 2: RHEEM showed [Qd 9c]
+Seat 3: SIMAO showed [Kh Tc]
+Seat 4: GHEBA showed [Ac Js]
+Seat 5: DENG showed [4d 4c]
+Seat 6: WANTMAN showed [9s 9h]
+
+PokerStars Hand #PXGuoYKE2uw-0009: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 1932s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: RHEEM (308000 in chips)
+Seat 2: SIMAO (81000 in chips)
+Seat 3: GHEBA (379000 in chips)
+Seat 4: DENG (383000 in chips)
+Seat 5: WANTMAN (369000 in chips)
+Seat 6: LONIS (289000 in chips)
+LONIS: posts the ante 6000
+WANTMAN: posts small blind 3000
+LONIS: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to RHEEM [8s 6h]
+Dealt to SIMAO [9h 9d]
+Dealt to GHEBA [7c 3d]
+Dealt to DENG [As 5d]
+Dealt to WANTMAN [Js 3s]
+Dealt to LONIS [Ts 7s]
+RHEEM: folds
+SIMAO: raises 12000 to 12000
+GHEBA: folds
+DENG: folds
+WANTMAN: folds
+LONIS: calls 6000
+*** FLOP *** [6s 8d Tc]
+LONIS: bets 18000
+SIMAO: calls 18000
+*** TURN *** [6s 8d Tc] [Ad]
+LONIS: checks
+SIMAO: checks
+*** RIVER *** [6s 8d Tc Ad] [3c]
+LONIS: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [6s 8d Tc Ad 3c]
+Seat 1: RHEEM showed [8s 6h]
+Seat 2: SIMAO showed [9h 9d]
+Seat 3: GHEBA showed [7c 3d]
+Seat 4: DENG showed [As 5d]
+Seat 5: WANTMAN showed [Js 3s]
+Seat 6: LONIS showed [Ts 7s]
+
+PokerStars Hand #PXGuoYKE2uw-0010: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 2124s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SIMAO (51000 in chips)
+Seat 2: GHEBA (379000 in chips)
+Seat 3: DENG (383000 in chips)
+Seat 4: WANTMAN (366000 in chips)
+Seat 5: LONIS (322000 in chips)
+Seat 6: RHEEM (308000 in chips)
+RHEEM: posts the ante 6000
+LONIS: posts small blind 3000
+RHEEM: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qc 5c]
+Dealt to GHEBA [Ts 2s]
+Dealt to DENG [Ad 9s]
+Dealt to WANTMAN [5s 5d]
+Dealt to LONIS [Js Th]
+Dealt to RHEEM [Td 4c]
+SIMAO: folds
+GHEBA: folds
+DENG: raises 12000 to 12000
+WANTMAN: calls 12000
+LONIS: folds
+RHEEM: folds
+*** FLOP *** [Jh 9h 2c]
+DENG: bets 12000
+WANTMAN: calls 12000
+*** TURN *** [Jh 9h 2c] [6s]
+DENG: bets 20000
+WANTMAN: folds
+*** SUMMARY ***
+Board [Jh 9h 2c 6s]
+Seat 1: SIMAO showed [Qc 5c]
+Seat 2: GHEBA showed [Ts 2s]
+Seat 3: DENG showed [Ad 9s]
+Seat 4: WANTMAN showed [5s 5d]
+Seat 5: LONIS showed [Js Th]
+Seat 6: RHEEM showed [Td 4c]
+
+PokerStars Hand #PXGuoYKE2uw-0011: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 2321s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (379000 in chips)
+Seat 2: DENG (422000 in chips)
+Seat 3: WANTMAN (342000 in chips)
+Seat 4: LONIS (319000 in chips)
+Seat 5: RHEEM (296000 in chips)
+Seat 6: SIMAO (51000 in chips)
+SIMAO: posts the ante 6000
+RHEEM: posts small blind 3000
+SIMAO: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to GHEBA [Ac 6s]
+Dealt to DENG [Qh 5h]
+Dealt to WANTMAN [Kc 4c]
+Dealt to LONIS [Ks 5c]
+Dealt to RHEEM [As Jd]
+Dealt to SIMAO [Jh 9h]
+GHEBA: folds
+DENG: folds
+WANTMAN: folds
+LONIS: raises 13000 to 13000
+RHEEM: raises 44000 to 44000
+SIMAO: folds
+LONIS: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [Ac 6s]
+Seat 2: DENG showed [Qh 5h]
+Seat 3: WANTMAN showed [Kc 4c]
+Seat 4: LONIS showed [Ks 5c]
+Seat 5: RHEEM showed [As Jd]
+Seat 6: SIMAO showed [Jh 9h]
+
+PokerStars Hand #PXGuoYKE2uw-0012: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (3000/6000) - video 2438s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: DENG (422000 in chips)
+Seat 2: WANTMAN (342000 in chips)
+Seat 3: LONIS (306000 in chips)
+Seat 4: RHEEM (321000 in chips)
+Seat 5: SIMAO (39000 in chips)
+Seat 6: GHEBA (379000 in chips)
+GHEBA: posts the ante 6000
+SIMAO: posts small blind 3000
+GHEBA: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to DENG [9s 8d]
+Dealt to WANTMAN [Kc Qh]
+Dealt to LONIS [Qd 3h]
+Dealt to RHEEM [Ac 6s]
+Dealt to SIMAO [8s 6h]
+Dealt to GHEBA [Qc 2c]
+DENG: folds
+WANTMAN: raises 13000 to 13000
+LONIS: folds
+RHEEM: folds
+SIMAO: folds
+GHEBA: calls 7000
+*** FLOP *** [Kd As Jc]
+GHEBA: checks
+WANTMAN: bets 20000
+GHEBA: folds
+*** SUMMARY ***
+Board [Kd As Jc]
+Seat 1: DENG showed [9s 8d]
+Seat 2: WANTMAN showed [Kc Qh]
+Seat 3: LONIS showed [Qd 3h]
+Seat 4: RHEEM showed [Ac 6s]
+Seat 5: SIMAO showed [8s 6h]
+Seat 6: GHEBA showed [Qc 2c]
+
+PokerStars Hand #PXGuoYKE2uw-0013: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (4000/8000) - video 2791s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LONIS (306000 in chips)
+Seat 2: RHEEM (308000 in chips)
+Seat 3: SIMAO (36000 in chips)
+Seat 4: GHEBA (392000 in chips)
+Seat 5: DENG (403000 in chips)
+Seat 6: WANTMAN (364000 in chips)
+WANTMAN: posts the ante 8000
+DENG: posts small blind 4000
+WANTMAN: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to LONIS [Qd Qc]
+Dealt to RHEEM [8s 7c]
+Dealt to SIMAO [4c 2c]
+Dealt to GHEBA [Kd 3s]
+Dealt to DENG [6d 6c]
+Dealt to WANTMAN [5s 5d]
+LONIS: calls 8000
+RHEEM: folds
+DENG: calls 4000
+WANTMAN: checks
+LONIS: raises 17000 to 17000
+SIMAO: folds
+GHEBA: folds
+DENG: calls 9000
+WANTMAN: calls 9000
+*** FLOP *** [7h 5c 4d]
+DENG: bets 14000
+WANTMAN: calls 14000
+LONIS: calls 14000
+*** TURN *** [7h 5c 4d] [3h]
+DENG: checks
+WANTMAN: checks
+LONIS: checks
+*** RIVER *** [7h 5c 4d 3h] [5h]
+DENG: bets 60000
+WANTMAN: raises 220000 to 220000
+LONIS: folds
+DENG: calls 160000
+*** SUMMARY ***
+Board [7h 5c 4d 3h 5h]
+Seat 1: LONIS showed [Qd Qc]
+Seat 2: RHEEM showed [8s 7c]
+Seat 3: SIMAO showed [4c 2c]
+Seat 4: GHEBA showed [Kd 3s]
+Seat 5: DENG showed [6d 6c]
+Seat 6: WANTMAN showed [5s 5d]
+
+PokerStars Hand #PXGuoYKE2uw-0014: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (4000/8000) - video 3348s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SIMAO (36000 in chips)
+Seat 2: GHEBA (392000 in chips)
+Seat 3: DENG (152000 in chips)
+Seat 4: WANTMAN (610000 in chips)
+Seat 5: LONIS (249000 in chips)
+Seat 6: RHEEM (370000 in chips)
+RHEEM: posts the ante 8000
+LONIS: posts small blind 4000
+RHEEM: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to SIMAO [Ts 2h]
+Dealt to GHEBA [8c 6d]
+Dealt to DENG [As Tc]
+Dealt to WANTMAN [4s 4h]
+Dealt to LONIS [Qd 9d]
+Dealt to RHEEM [9h 5c]
+SIMAO: folds
+GHEBA: folds
+DENG: raises 16000 to 16000
+WANTMAN: raises 56000 to 56000
+LONIS: folds
+RHEEM: folds
+DENG: calls 40000
+*** FLOP *** [3h Js Qh]
+DENG: checks
+WANTMAN: checks
+*** TURN *** [3h Js Qh] [Jd]
+DENG: checks
+WANTMAN: checks
+*** RIVER *** [3h Js Qh Jd] [7s]
+DENG: checks
+WANTMAN: checks
+*** SUMMARY ***
+Board [3h Js Qh Jd 7s]
+Seat 1: SIMAO showed [Ts 2h]
+Seat 2: GHEBA showed [8c 6d]
+Seat 3: DENG showed [As Tc]
+Seat 4: WANTMAN showed [4s 4h]
+Seat 5: LONIS showed [Qd 9d]
+Seat 6: RHEEM showed [9h 5c]
+
+PokerStars Hand #PXGuoYKE2uw-0015: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (4000/8000) - video 3587s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (392000 in chips)
+Seat 2: DENG (96000 in chips)
+Seat 3: WANTMAN (686000 in chips)
+Seat 4: LONIS (245000 in chips)
+Seat 5: RHEEM (354000 in chips)
+Seat 6: SIMAO (36000 in chips)
+SIMAO: posts the ante 8000
+RHEEM: posts small blind 4000
+SIMAO: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to GHEBA [Th 4d]
+Dealt to DENG [Ac Ks]
+Dealt to WANTMAN [6c 2h]
+Dealt to LONIS [9h 6h]
+Dealt to RHEEM [Kd 8d]
+Dealt to SIMAO [Kc Qc]
+GHEBA: folds
+DENG: raises 96000 to 96000 and is all-in
+WANTMAN: folds
+LONIS: folds
+RHEEM: folds
+SIMAO: calls 20000 and is all-in
+*** FLOP *** [4c 5c 7s]
+*** TURN *** [4c 5c 7s] [Js]
+*** RIVER *** [4c 5c 7s Js] [Jd]
+*** SUMMARY ***
+Board [4c 5c 7s Js Jd]
+Seat 1: GHEBA showed [Th 4d]
+Seat 2: DENG showed [Ac Ks]
+Seat 3: WANTMAN showed [6c 2h]
+Seat 4: LONIS showed [9h 6h]
+Seat 5: RHEEM showed [Kd 8d]
+Seat 6: SIMAO showed [Kc Qc]
+
+PokerStars Hand #PXGuoYKE2uw-0016: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 3863s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LONIS (218000 in chips)
+Seat 2: COLEMAN (418000 in chips)
+Seat 3: SCHULMAN (208000 in chips)
+Seat 4: WILSON (1037000 in chips)
+Seat 5: WANTMAN (748000 in chips)
+Seat 6: NEGREANU (343000 in chips)
+Seat 7: LEHR (360000 in chips)
+LEHR: posts the ante 10000
+NEGREANU: posts small blind 5000
+LEHR: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Js 9s]
+Dealt to LEHR [9h 6s]
+LONIS: folds
+COLEMAN: folds
+SCHULMAN: folds
+WILSON: folds
+WANTMAN: folds
+NEGREANU: calls 5000
+LEHR: checks
+*** FLOP *** [3s 5d Ad]
+NEGREANU: checks
+LEHR: checks
+*** TURN *** [3s 5d Ad] [Ac]
+NEGREANU: checks
+LEHR: checks
+*** RIVER *** [3s 5d Ad Ac] [7c]
+NEGREANU: checks
+LEHR: checks
+*** SUMMARY ***
+Board [3s 5d Ad Ac 7c]
+Seat 1: LONIS
+Seat 2: COLEMAN
+Seat 3: SCHULMAN
+Seat 4: WILSON
+Seat 5: WANTMAN
+Seat 6: NEGREANU showed [Js 9s]
+Seat 7: LEHR showed [9h 6s]
+
+PokerStars Hand #PXGuoYKE2uw-0017: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 3955s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: COLEMAN (418000 in chips)
+Seat 2: SCHULMAN (208000 in chips)
+Seat 3: WILSON (1037000 in chips)
+Seat 4: WANTMAN (748000 in chips)
+Seat 5: NEGREANU (363000 in chips)
+Seat 6: LEHR (340000 in chips)
+Seat 7: LONIS (218000 in chips)
+LONIS: posts the ante 10000
+LEHR: posts small blind 5000
+LONIS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Kd Tc]
+Dealt to SCHULMAN [6d 2c]
+Dealt to WILSON [Qs 5d]
+Dealt to WANTMAN [6c 3c]
+Dealt to NEGREANU [Ac 9s]
+Dealt to LEHR [8d 2s]
+Dealt to LONIS [Td 4s]
+COLEMAN: folds
+SCHULMAN: folds
+WILSON: folds
+WANTMAN: folds
+NEGREANU: raises 20000 to 20000
+LEHR: folds
+LONIS: folds
+*** SUMMARY ***
+Seat 1: COLEMAN showed [Kd Tc]
+Seat 2: SCHULMAN showed [6d 2c]
+Seat 3: WILSON showed [Qs 5d]
+Seat 4: WANTMAN showed [6c 3c]
+Seat 5: NEGREANU showed [Ac 9s]
+Seat 6: LEHR showed [8d 2s]
+Seat 7: LONIS showed [Td 4s]
+
+PokerStars Hand #PXGuoYKE2uw-0018: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 4015s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SCHULMAN (208000 in chips)
+Seat 2: WILSON (1037000 in chips)
+Seat 3: WANTMAN (748000 in chips)
+Seat 4: NEGREANU (388000 in chips)
+Seat 5: LEHR (335000 in chips)
+Seat 6: LONIS (198000 in chips)
+Seat 7: COLEMAN (418000 in chips)
+COLEMAN: posts the ante 10000
+LONIS: posts small blind 5000
+COLEMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [2h 2c]
+Dealt to WILSON [6d 2d]
+Dealt to WANTMAN [4h 2s]
+Dealt to NEGREANU [Ac 3d]
+Dealt to LEHR [6c 5d]
+Dealt to LONIS [Kh Ts]
+Dealt to COLEMAN [6h 5s]
+SCHULMAN: folds
+WILSON: folds
+WANTMAN: folds
+NEGREANU: raises 20000 to 20000
+LEHR: folds
+LONIS: calls 15000
+COLEMAN: calls 10000
+*** FLOP *** [7h 4d 9h]
+LONIS: checks
+COLEMAN: checks
+NEGREANU: checks
+*** TURN *** [7h 4d 9h] [3c]
+LONIS: checks
+COLEMAN: bets 18000
+NEGREANU: calls 18000
+LONIS: folds
+*** RIVER *** [7h 4d 9h 3c] [6s]
+COLEMAN: bets 26000
+NEGREANU: folds
+*** SUMMARY ***
+Board [7h 4d 9h 3c 6s]
+Seat 1: SCHULMAN showed [2h 2c]
+Seat 2: WILSON showed [6d 2d]
+Seat 3: WANTMAN showed [4h 2s]
+Seat 4: NEGREANU showed [Ac 3d]
+Seat 5: LEHR showed [6c 5d]
+Seat 6: LONIS showed [Kh Ts]
+Seat 7: COLEMAN showed [6h 5s]
+
+PokerStars Hand #PXGuoYKE2uw-0019: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 4259s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (1037000 in chips)
+Seat 2: WANTMAN (748000 in chips)
+Seat 3: NEGREANU (350000 in chips)
+Seat 4: LEHR (335000 in chips)
+Seat 5: LONIS (178000 in chips)
+Seat 6: COLEMAN (476000 in chips)
+Seat 7: SCHULMAN (208000 in chips)
+SCHULMAN: posts the ante 10000
+COLEMAN: posts small blind 5000
+SCHULMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WILSON [8d 2c]
+Dealt to WANTMAN [Kh 4d]
+Dealt to NEGREANU [Ks Td]
+Dealt to LEHR [Kd Jd]
+Dealt to LONIS [9d 8h]
+Dealt to COLEMAN [Qs 6s]
+Dealt to SCHULMAN [As 2d]
+WILSON: folds
+WANTMAN: folds
+NEGREANU: raises 20000 to 20000
+LEHR: calls 20000
+LONIS: folds
+COLEMAN: folds
+SCHULMAN: folds
+*** FLOP *** [3d 8s Ts]
+NEGREANU: checks
+LEHR: checks
+*** TURN *** [3d 8s Ts] [9c]
+NEGREANU: checks
+LEHR: bets 20000
+NEGREANU: calls 20000
+*** RIVER *** [3d 8s Ts 9c] [3c]
+NEGREANU: checks
+LEHR: bets 70000
+NEGREANU: calls 70000
+*** SUMMARY ***
+Board [3d 8s Ts 9c 3c]
+Seat 1: WILSON showed [8d 2c]
+Seat 2: WANTMAN showed [Kh 4d]
+Seat 3: NEGREANU showed [Ks Td]
+Seat 4: LEHR showed [Kd Jd]
+Seat 5: LONIS showed [9d 8h]
+Seat 6: COLEMAN showed [Qs 6s]
+Seat 7: SCHULMAN showed [As 2d]
+
+PokerStars Hand #PXGuoYKE2uw-0020: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 4410s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANTMAN (748000 in chips)
+Seat 2: NEGREANU (485000 in chips)
+Seat 3: LEHR (225000 in chips)
+Seat 4: LONIS (178000 in chips)
+Seat 5: COLEMAN (471000 in chips)
+Seat 6: SCHULMAN (188000 in chips)
+Seat 7: WILSON (1037000 in chips)
+WILSON: posts the ante 10000
+SCHULMAN: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WANTMAN [7c 3c]
+Dealt to NEGREANU [Ah 2s]
+Dealt to LEHR [Tc 6c]
+Dealt to LONIS [Kc 5c]
+Dealt to COLEMAN [Jd 8c]
+Dealt to SCHULMAN [Ad Ks]
+Dealt to WILSON [Th 6d]
+WANTMAN: folds
+NEGREANU: folds
+LEHR: folds
+LONIS: raises 22000 to 22000
+COLEMAN: folds
+SCHULMAN: raises 188000 to 188000 and is all-in
+WILSON: folds
+LONIS: folds
+*** SUMMARY ***
+Seat 1: WANTMAN showed [7c 3c]
+Seat 2: NEGREANU showed [Ah 2s]
+Seat 3: LEHR showed [Tc 6c]
+Seat 4: LONIS showed [Kc 5c]
+Seat 5: COLEMAN showed [Jd 8c]
+Seat 6: SCHULMAN showed [Ad Ks]
+Seat 7: WILSON showed [Th 6d]
+
+PokerStars Hand #PXGuoYKE2uw-0021: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 4593s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LEHR (225000 in chips)
+Seat 2: LONIS (156000 in chips)
+Seat 3: COLEMAN (449000 in chips)
+Seat 4: SCHULMAN (230000 in chips)
+Seat 5: WILSON (1012000 in chips)
+Seat 6: WANTMAN (775000 in chips)
+Seat 7: NEGREANU (485000 in chips)
+NEGREANU: posts the ante 10000
+WANTMAN: posts small blind 5000
+NEGREANU: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LEHR [Ks Tc]
+Dealt to LONIS [Kh 9d]
+Dealt to COLEMAN [Qd 7s]
+Dealt to SCHULMAN [4h 3s]
+Dealt to WILSON [5c 3h]
+Dealt to WANTMAN [Ac Jd]
+Dealt to NEGREANU [6c 5d]
+LEHR: folds
+LONIS: folds
+COLEMAN: folds
+SCHULMAN: folds
+WILSON: folds
+WANTMAN: raises 35000 to 35000
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LEHR showed [Ks Tc]
+Seat 2: LONIS showed [Kh 9d]
+Seat 3: COLEMAN showed [Qd 7s]
+Seat 4: SCHULMAN showed [4h 3s]
+Seat 5: WILSON showed [5c 3h]
+Seat 6: WANTMAN showed [Ac Jd]
+Seat 7: NEGREANU showed [6c 5d]
+
+PokerStars Hand #PXGuoYKE2uw-0022: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 4757s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LONIS (156000 in chips)
+Seat 2: COLEMAN (449000 in chips)
+Seat 3: SCHULMAN (230000 in chips)
+Seat 4: WILSON (1012000 in chips)
+Seat 5: WANTMAN (795000 in chips)
+Seat 6: NEGREANU (465000 in chips)
+Seat 7: LEHR (225000 in chips)
+LEHR: posts the ante 10000
+NEGREANU: posts small blind 5000
+LEHR: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LONIS [7s 2d]
+Dealt to COLEMAN [6d 4s]
+Dealt to SCHULMAN [As Qs]
+Dealt to WILSON [Ac 3d]
+Dealt to WANTMAN [5s 4d]
+Dealt to NEGREANU [Qd 2s]
+Dealt to LEHR [9d 3c]
+LONIS: folds
+COLEMAN: folds
+SCHULMAN: raises 20000 to 20000
+WILSON: folds
+WANTMAN: folds
+NEGREANU: folds
+LEHR: folds
+*** SUMMARY ***
+Seat 1: LONIS showed [7s 2d]
+Seat 2: COLEMAN showed [6d 4s]
+Seat 3: SCHULMAN showed [As Qs]
+Seat 4: WILSON showed [Ac 3d]
+Seat 5: WANTMAN showed [5s 4d]
+Seat 6: NEGREANU showed [Qd 2s]
+Seat 7: LEHR showed [9d 3c]
+
+PokerStars Hand #PXGuoYKE2uw-0023: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 4848s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: COLEMAN (449000 in chips)
+Seat 2: WILSON (1012000 in chips)
+Seat 3: WANTMAN (795000 in chips)
+Seat 4: NEGREANU (460000 in chips)
+Seat 5: LEHR (205000 in chips)
+Seat 6: LONIS (156000 in chips)
+LONIS: posts the ante 10000
+LEHR: posts small blind 5000
+LONIS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to COLEMAN [7d 4c]
+Dealt to WILSON [3c 2d]
+Dealt to WANTMAN [Ad Th]
+Dealt to NEGREANU [Qh 8h]
+Dealt to LEHR [Js 5d]
+Dealt to LONIS [Ah 9d]
+COLEMAN: folds
+WILSON: folds
+WANTMAN: raises 22000 to 22000
+NEGREANU: calls 22000
+LEHR: folds
+LONIS: raises 146000 to 146000 and is all-in
+WANTMAN: calls 124000
+NEGREANU: folds
+*** FLOP *** [6c 6d 3h]
+WANTMAN: checks
+*** TURN *** [6c 6d 3h] [Qc]
+WANTMAN: checks
+*** RIVER *** [6c 6d 3h Qc] [Ac]
+WANTMAN: checks
+*** SUMMARY ***
+Board [6c 6d 3h Qc Ac]
+Seat 1: COLEMAN showed [7d 4c]
+Seat 2: WILSON showed [3c 2d]
+Seat 3: WANTMAN showed [Ad Th]
+Seat 4: NEGREANU showed [Qh 8h]
+Seat 5: LEHR showed [Js 5d]
+Seat 6: LONIS showed [Ah 9d]
+
+PokerStars Hand #PXGuoYKE2uw-0024: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 5051s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (1012000 in chips)
+Seat 2: WANTMAN (813000 in chips)
+Seat 3: NEGREANU (438000 in chips)
+Seat 4: LEHR (200000 in chips)
+Seat 5: LONIS (165000 in chips)
+Seat 6: COLEMAN (449000 in chips)
+COLEMAN: posts the ante 10000
+LONIS: posts small blind 5000
+COLEMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WILSON [4s 3s]
+Dealt to WANTMAN [As 4c]
+Dealt to NEGREANU [8d 7d]
+Dealt to LEHR [Th 6s]
+Dealt to LONIS [9h 7s]
+Dealt to COLEMAN [7h 2d]
+WILSON: folds
+WANTMAN: folds
+NEGREANU: raises 20000 to 20000
+LEHR: folds
+LONIS: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [4s 3s]
+Seat 2: WANTMAN showed [As 4c]
+Seat 3: NEGREANU showed [8d 7d]
+Seat 4: LEHR showed [Th 6s]
+Seat 5: LONIS showed [9h 7s]
+Seat 6: COLEMAN showed [7h 2d]
+
+PokerStars Hand #PXGuoYKE2uw-0025: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 5120s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANTMAN (813000 in chips)
+Seat 2: NEGREANU (463000 in chips)
+Seat 3: LEHR (200000 in chips)
+Seat 4: LONIS (160000 in chips)
+Seat 5: COLEMAN (429000 in chips)
+Seat 6: WILSON (1012000 in chips)
+WILSON: posts the ante 10000
+COLEMAN: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WANTMAN [9d 4s]
+Dealt to NEGREANU [Js 5h]
+Dealt to LEHR [As Kd]
+Dealt to LONIS [8c 3c]
+Dealt to COLEMAN [Tc 8s]
+Dealt to WILSON [7s 3h]
+WANTMAN: folds
+NEGREANU: folds
+LEHR: raises 20000 to 20000
+LONIS: folds
+COLEMAN: folds
+WILSON: calls 10000
+*** FLOP *** [5c 7d 4c]
+WILSON: bets 14000
+LEHR: calls 14000
+*** TURN *** [5c 7d 4c] [Qc]
+WILSON: checks
+LEHR: checks
+*** RIVER *** [5c 7d 4c Qc] [3d]
+WILSON: bets 21000
+LEHR: folds
+*** SUMMARY ***
+Board [5c 7d 4c Qc 3d]
+Seat 1: WANTMAN showed [9d 4s]
+Seat 2: NEGREANU showed [Js 5h]
+Seat 3: LEHR showed [As Kd]
+Seat 4: LONIS showed [8c 3c]
+Seat 5: COLEMAN showed [Tc 8s]
+Seat 6: WILSON showed [7s 3h]
+
+PokerStars Hand #PXGuoYKE2uw-0026: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 5278s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (463000 in chips)
+Seat 2: LEHR (166000 in chips)
+Seat 3: LONIS (160000 in chips)
+Seat 4: COLEMAN (424000 in chips)
+Seat 5: WILSON (1051000 in chips)
+Seat 6: WANTMAN (813000 in chips)
+WANTMAN: posts the ante 10000
+WILSON: posts small blind 5000
+WANTMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to NEGREANU [8d 4c]
+Dealt to LEHR [Ts Td]
+Dealt to LONIS [As 4s]
+Dealt to COLEMAN [6h 6c]
+Dealt to WILSON [Ad 6d]
+Dealt to WANTMAN [Ah Tc]
+NEGREANU: folds
+LEHR: raises 166000 to 166000 and is all-in
+LONIS: folds
+COLEMAN: folds
+WILSON: folds
+WANTMAN: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [8d 4c]
+Seat 2: LEHR showed [Ts Td]
+Seat 3: LONIS showed [As 4s]
+Seat 4: COLEMAN showed [6h 6c]
+Seat 5: WILSON showed [Ad 6d]
+Seat 6: WANTMAN showed [Ah Tc]
+
+PokerStars Hand #PXGuoYKE2uw-0027: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 5537s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LONIS (160000 in chips)
+Seat 2: COLEMAN (424000 in chips)
+Seat 3: WILSON (1025000 in chips)
+Seat 4: WANTMAN (834000 in chips)
+Seat 5: NEGREANU (443000 in chips)
+Seat 6: LEHR (191000 in chips)
+LEHR: posts the ante 10000
+NEGREANU: posts small blind 5000
+LEHR: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LONIS [Qh 4d]
+Dealt to COLEMAN [Qd 8c]
+Dealt to WILSON [4s 3d]
+Dealt to WANTMAN [Jh 9c]
+Dealt to NEGREANU [4h 2s]
+Dealt to LEHR [Ac 6d]
+LONIS: folds
+COLEMAN: folds
+WILSON: folds
+WANTMAN: raises 20000 to 20000
+NEGREANU: folds
+LEHR: calls 10000
+*** FLOP *** [6s Kh 7d]
+LEHR: checks
+WANTMAN: bets 16000
+LEHR: calls 16000
+*** TURN *** [6s Kh 7d] [6c]
+LEHR: checks
+WANTMAN: checks
+*** RIVER *** [6s Kh 7d 6c] [8h]
+LEHR: bets 35000
+WANTMAN: folds
+*** SUMMARY ***
+Board [6s Kh 7d 6c 8h]
+Seat 1: LONIS showed [Qh 4d]
+Seat 2: COLEMAN showed [Qd 8c]
+Seat 3: WILSON showed [4s 3d]
+Seat 4: WANTMAN showed [Jh 9c]
+Seat 5: NEGREANU showed [4h 2s]
+Seat 6: LEHR showed [Ac 6d]
+
+PokerStars Hand #PXGuoYKE2uw-0028: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 5723s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: COLEMAN (424000 in chips)
+Seat 2: WILSON (1025000 in chips)
+Seat 3: WANTMAN (798000 in chips)
+Seat 4: NEGREANU (438000 in chips)
+Seat 5: LEHR (232000 in chips)
+Seat 6: LONIS (160000 in chips)
+LONIS: posts the ante 10000
+LEHR: posts small blind 5000
+LONIS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Tc 9d]
+Dealt to WILSON [As 4d]
+Dealt to WANTMAN [Ad Ts]
+Dealt to NEGREANU [4s 2h]
+Dealt to LEHR [5c 2c]
+Dealt to LONIS [Ac 3d]
+COLEMAN: folds
+WILSON: folds
+WANTMAN: raises 22000 to 22000
+NEGREANU: folds
+LEHR: folds
+LONIS: calls 12000
+*** FLOP *** [5h Qh 8c]
+LONIS: checks
+WANTMAN: checks
+*** TURN *** [5h Qh 8c] [Ks]
+LONIS: checks
+WANTMAN: checks
+*** RIVER *** [5h Qh 8c Ks] [Td]
+LONIS: checks
+WANTMAN: bets 20000
+LONIS: folds
+*** SUMMARY ***
+Board [5h Qh 8c Ks Td]
+Seat 1: COLEMAN showed [Tc 9d]
+Seat 2: WILSON showed [As 4d]
+Seat 3: WANTMAN showed [Ad Ts]
+Seat 4: NEGREANU showed [4s 2h]
+Seat 5: LEHR showed [5c 2c]
+Seat 6: LONIS showed [Ac 3d]
+
+PokerStars Hand #PXGuoYKE2uw-0029: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 5900s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (1025000 in chips)
+Seat 2: WANTMAN (835000 in chips)
+Seat 3: NEGREANU (438000 in chips)
+Seat 4: LEHR (227000 in chips)
+Seat 5: LONIS (128000 in chips)
+Seat 6: COLEMAN (424000 in chips)
+COLEMAN: posts the ante 10000
+LONIS: posts small blind 5000
+COLEMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WILSON [Jd 2s]
+Dealt to WANTMAN [Ks 6c]
+Dealt to NEGREANU [Ts Tc]
+Dealt to LEHR [9c 7h]
+Dealt to LONIS [Th 2h]
+Dealt to COLEMAN [8h 5s]
+WILSON: folds
+WANTMAN: folds
+NEGREANU: raises 20000 to 20000
+LEHR: folds
+LONIS: folds
+COLEMAN: calls 10000
+*** FLOP *** [6d 7c Qc]
+COLEMAN: checks
+NEGREANU: checks
+*** TURN *** [6d 7c Qc] [2d]
+COLEMAN: bets 65000
+NEGREANU: folds
+*** SUMMARY ***
+Board [6d 7c Qc 2d]
+Seat 1: WILSON showed [Jd 2s]
+Seat 2: WANTMAN showed [Ks 6c]
+Seat 3: NEGREANU showed [Ts Tc]
+Seat 4: LEHR showed [9c 7h]
+Seat 5: LONIS showed [Th 2h]
+Seat 6: COLEMAN showed [8h 5s]
+
+PokerStars Hand #PXGuoYKE2uw-0030: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (5000/10000) - video 6109s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANTMAN (835000 in chips)
+Seat 2: LEHR (227000 in chips)
+Seat 3: LONIS (123000 in chips)
+Seat 4: COLEMAN (449000 in chips)
+Seat 5: WILSON (1025000 in chips)
+WILSON: posts the ante 10000
+COLEMAN: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WANTMAN [Jc 3d]
+Dealt to LEHR [Jd 6c]
+Dealt to LONIS [Kd 7d]
+Dealt to WILSON [Ks 2c]
+WANTMAN: folds
+LEHR: folds
+LONIS: raises 22000 to 22000
+COLEMAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: WANTMAN showed [Jc 3d]
+Seat 2: LEHR showed [Jd 6c]
+Seat 3: LONIS showed [Kd 7d]
+Seat 4: COLEMAN
+Seat 5: WILSON showed [Ks 2c]
+
+PokerStars Hand #PXGuoYKE2uw-0031: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 6912s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: JIVANI (135000 in chips)
+Seat 2: KATZ (260000 in chips)
+Seat 3: PALMA (408000 in chips)
+Seat 4: LEHR (227000 in chips)
+Seat 5: NEGREANU (442000 in chips)
+Seat 6: GHEBA (1129000 in chips)
+Seat 7: WANTMAN (815000 in chips)
+WANTMAN: posts the ante 12000
+GHEBA: posts small blind 6000
+WANTMAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to JIVANI [Td 3d]
+Dealt to KATZ [Qc 6d]
+Dealt to PALMA [Ah 3h]
+Dealt to NEGREANU [9s 9h]
+Dealt to GHEBA [6s 2c]
+Dealt to WANTMAN [7d 5d]
+JIVANI: folds
+KATZ: folds
+PALMA: raises 26000 to 26000
+LEHR: folds
+NEGREANU: calls 26000
+GHEBA: folds
+WANTMAN: calls 14000
+*** FLOP *** [Ts 7h Qd]
+WANTMAN: checks
+PALMA: checks
+NEGREANU: bets 25000
+WANTMAN: folds
+PALMA: folds
+*** SUMMARY ***
+Board [Ts 7h Qd]
+Seat 1: JIVANI showed [Td 3d]
+Seat 2: KATZ showed [Qc 6d]
+Seat 3: PALMA showed [Ah 3h]
+Seat 4: LEHR
+Seat 5: NEGREANU showed [9s 9h]
+Seat 6: GHEBA showed [6s 2c]
+Seat 7: WANTMAN showed [7d 5d]
+
+PokerStars Hand #PXGuoYKE2uw-0032: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 7061s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KATZ (260000 in chips)
+Seat 2: PALMA (382000 in chips)
+Seat 3: LEHR (227000 in chips)
+Seat 4: NEGREANU (512000 in chips)
+Seat 5: GHEBA (1123000 in chips)
+Seat 6: WANTMAN (777000 in chips)
+Seat 7: JIVANI (135000 in chips)
+JIVANI: posts the ante 12000
+WANTMAN: posts small blind 6000
+JIVANI: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KATZ [Ac 8s]
+Dealt to PALMA [As 8c]
+Dealt to LEHR [Kd 2h]
+Dealt to NEGREANU [Jh 7d]
+Dealt to GHEBA [4c 2s]
+Dealt to WANTMAN [Qs 7c]
+Dealt to JIVANI [Jc 6c]
+KATZ: folds
+PALMA: raises 26000 to 26000
+LEHR: folds
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: folds
+JIVANI: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [Ac 8s]
+Seat 2: PALMA showed [As 8c]
+Seat 3: LEHR showed [Kd 2h]
+Seat 4: NEGREANU showed [Jh 7d]
+Seat 5: GHEBA showed [4c 2s]
+Seat 6: WANTMAN showed [Qs 7c]
+Seat 7: JIVANI showed [Jc 6c]
+
+PokerStars Hand #PXGuoYKE2uw-0033: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 7125s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PALMA (412000 in chips)
+Seat 2: LEHR (227000 in chips)
+Seat 3: NEGREANU (512000 in chips)
+Seat 4: GHEBA (1123000 in chips)
+Seat 5: WANTMAN (771000 in chips)
+Seat 6: JIVANI (111000 in chips)
+Seat 7: KATZ (260000 in chips)
+KATZ: posts the ante 12000
+JIVANI: posts small blind 6000
+KATZ: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PALMA [Jd 8h]
+Dealt to LEHR [Td 6h]
+Dealt to NEGREANU [3h 2d]
+Dealt to GHEBA [Js 7h]
+Dealt to WANTMAN [9c 6c]
+Dealt to JIVANI [9s 8d]
+Dealt to KATZ [Kc 2h]
+PALMA: folds
+LEHR: folds
+NEGREANU: folds
+GHEBA: raises 25000 to 25000
+WANTMAN: folds
+JIVANI: folds
+KATZ: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Jd 8h]
+Seat 2: LEHR showed [Td 6h]
+Seat 3: NEGREANU showed [3h 2d]
+Seat 4: GHEBA showed [Js 7h]
+Seat 5: WANTMAN showed [9c 6c]
+Seat 6: JIVANI showed [9s 8d]
+Seat 7: KATZ showed [Kc 2h]
+
+PokerStars Hand #PXGuoYKE2uw-0034: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 7210s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LEHR (227000 in chips)
+Seat 2: NEGREANU (512000 in chips)
+Seat 3: GHEBA (1153000 in chips)
+Seat 4: WANTMAN (771000 in chips)
+Seat 5: JIVANI (105000 in chips)
+Seat 6: KATZ (236000 in chips)
+Seat 7: PALMA (412000 in chips)
+PALMA: posts the ante 12000
+KATZ: posts small blind 6000
+PALMA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LEHR [Tc 3s]
+Dealt to NEGREANU [8c 5h]
+Dealt to GHEBA [As 6d]
+Dealt to WANTMAN [9c 5s]
+Dealt to JIVANI [Jh Jd]
+Dealt to KATZ [Js 3h]
+Dealt to PALMA [Ac 4c]
+LEHR: folds
+NEGREANU: folds
+GHEBA: raises 25000 to 25000
+WANTMAN: folds
+JIVANI: raises 105000 to 105000 and is all-in
+KATZ: folds
+PALMA: folds
+GHEBA: calls 80000
+*** FLOP *** [9d Qc Ts]
+GHEBA: checks
+*** TURN *** [9d Qc Ts] [8d]
+GHEBA: checks
+*** SUMMARY ***
+Board [9d Qc Ts 8d]
+Seat 1: LEHR showed [Tc 3s]
+Seat 2: NEGREANU showed [8c 5h]
+Seat 3: GHEBA showed [As 6d]
+Seat 4: WANTMAN showed [9c 5s]
+Seat 5: JIVANI showed [Jh Jd]
+Seat 6: KATZ showed [Js 3h]
+Seat 7: PALMA showed [Ac 4c]
+
+PokerStars Hand #PXGuoYKE2uw-0035: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 7390s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: GHEBA (1048000 in chips)
+Seat 2: WANTMAN (771000 in chips)
+Seat 3: JIVANI (240000 in chips)
+Seat 4: KATZ (230000 in chips)
+Seat 5: PALMA (388000 in chips)
+Seat 6: LEHR (227000 in chips)
+Seat 7: NEGREANU (512000 in chips)
+NEGREANU: posts the ante 12000
+LEHR: posts small blind 6000
+NEGREANU: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to GHEBA [Kh Jc]
+Dealt to WANTMAN [Th Tc]
+Dealt to PALMA [Kd 2d]
+Dealt to LEHR [5d 4d]
+Dealt to NEGREANU [Jh Ts]
+GHEBA: raises 25000 to 25000
+WANTMAN: calls 25000
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+LEHR: folds
+NEGREANU: calls 13000
+*** FLOP *** [8h 9d 4c]
+NEGREANU: checks
+GHEBA: checks
+WANTMAN: bets 31000
+NEGREANU: calls 31000
+GHEBA: folds
+*** TURN *** [8h 9d 4c] [7d]
+NEGREANU: bets 56000
+WANTMAN: calls 56000
+*** RIVER *** [8h 9d 4c 7d] [3s]
+NEGREANU: bets 195000
+WANTMAN: calls 195000
+*** SUMMARY ***
+Board [8h 9d 4c 7d 3s]
+Seat 1: GHEBA showed [Kh Jc]
+Seat 2: WANTMAN showed [Th Tc]
+Seat 3: JIVANI
+Seat 4: KATZ
+Seat 5: PALMA showed [Kd 2d]
+Seat 6: LEHR showed [5d 4d]
+Seat 7: NEGREANU showed [Jh Ts]
+
+PokerStars Hand #PXGuoYKE2uw-0036: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 7778s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANTMAN (464000 in chips)
+Seat 2: JIVANI (240000 in chips)
+Seat 3: KATZ (230000 in chips)
+Seat 4: PALMA (388000 in chips)
+Seat 5: LEHR (221000 in chips)
+Seat 6: NEGREANU (850000 in chips)
+Seat 7: GHEBA (1023000 in chips)
+GHEBA: posts the ante 12000
+NEGREANU: posts small blind 6000
+GHEBA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WANTMAN [7s 5s]
+Dealt to JIVANI [Kd 8d]
+Dealt to KATZ [6c 2s]
+Dealt to PALMA [7h 4h]
+Dealt to LEHR [Ah Kh]
+Dealt to NEGREANU [Js 2h]
+Dealt to GHEBA [As 7d]
+WANTMAN: folds
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+LEHR: raises 200000 to 200000
+NEGREANU: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: WANTMAN showed [7s 5s]
+Seat 2: JIVANI showed [Kd 8d]
+Seat 3: KATZ showed [6c 2s]
+Seat 4: PALMA showed [7h 4h]
+Seat 5: LEHR showed [Ah Kh]
+Seat 6: NEGREANU showed [Js 2h]
+Seat 7: GHEBA showed [As 7d]
+
+PokerStars Hand #PXGuoYKE2uw-0037: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 7852s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: JIVANI (240000 in chips)
+Seat 2: KATZ (230000 in chips)
+Seat 3: PALMA (388000 in chips)
+Seat 4: LEHR (251000 in chips)
+Seat 5: NEGREANU (844000 in chips)
+Seat 6: GHEBA (999000 in chips)
+Seat 7: WANTMAN (464000 in chips)
+WANTMAN: posts the ante 12000
+GHEBA: posts small blind 6000
+WANTMAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to JIVANI [Jd 6s]
+Dealt to KATZ [9c 2d]
+Dealt to PALMA [8c 3c]
+Dealt to LEHR [Jc 2c]
+Dealt to NEGREANU [As 4s]
+Dealt to GHEBA [6h 5d]
+Dealt to WANTMAN [7c 4d]
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+LEHR: folds
+NEGREANU: raises 27000 to 27000
+GHEBA: folds
+WANTMAN: calls 15000
+*** FLOP *** [3h 5s Qs]
+WANTMAN: checks
+NEGREANU: bets 35000
+WANTMAN: folds
+*** SUMMARY ***
+Board [3h 5s Qs]
+Seat 1: JIVANI showed [Jd 6s]
+Seat 2: KATZ showed [9c 2d]
+Seat 3: PALMA showed [8c 3c]
+Seat 4: LEHR showed [Jc 2c]
+Seat 5: NEGREANU showed [As 4s]
+Seat 6: GHEBA showed [6h 5d]
+Seat 7: WANTMAN showed [7c 4d]
+
+PokerStars Hand #PXGuoYKE2uw-0038: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 7972s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KATZ (230000 in chips)
+Seat 2: PALMA (388000 in chips)
+Seat 3: LEHR (251000 in chips)
+Seat 4: NEGREANU (889000 in chips)
+Seat 5: GHEBA (993000 in chips)
+Seat 6: WANTMAN (425000 in chips)
+Seat 7: JIVANI (240000 in chips)
+JIVANI: posts the ante 12000
+WANTMAN: posts small blind 6000
+JIVANI: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KATZ [Ac 5c]
+Dealt to PALMA [Kc 7c]
+Dealt to LEHR [Ks Kh]
+Dealt to NEGREANU [5s 3s]
+Dealt to GHEBA [7d 6d]
+Dealt to WANTMAN [Qs Jc]
+Dealt to JIVANI [Ah Js]
+KATZ: calls 12000
+PALMA: folds
+LEHR: raises 44000 to 44000
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: folds
+JIVANI: folds
+KATZ: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [Ac 5c]
+Seat 2: PALMA showed [Kc 7c]
+Seat 3: LEHR showed [Ks Kh]
+Seat 4: NEGREANU showed [5s 3s]
+Seat 5: GHEBA showed [7d 6d]
+Seat 6: WANTMAN showed [Qs Jc]
+Seat 7: JIVANI showed [Ah Js]
+
+PokerStars Hand #PXGuoYKE2uw-0039: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 8116s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PALMA (388000 in chips)
+Seat 2: LEHR (293000 in chips)
+Seat 3: NEGREANU (889000 in chips)
+Seat 4: GHEBA (993000 in chips)
+Seat 5: WANTMAN (419000 in chips)
+Seat 6: JIVANI (216000 in chips)
+Seat 7: KATZ (218000 in chips)
+KATZ: posts the ante 12000
+JIVANI: posts small blind 6000
+KATZ: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PALMA [Ah 9s]
+Dealt to LEHR [Kd Qd]
+Dealt to NEGREANU [Qc 6s]
+Dealt to GHEBA [Ac Jh]
+Dealt to KATZ [Kc 7s]
+PALMA: raises 25000 to 25000
+LEHR: calls 25000
+NEGREANU: folds
+GHEBA: raises 75000 to 75000
+WANTMAN: folds
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+LEHR: calls 50000
+*** FLOP *** [8c 3c Td]
+LEHR: checks
+GHEBA: checks
+*** TURN *** [8c 3c Td] [Th]
+LEHR: checks
+GHEBA: checks
+*** RIVER *** [8c 3c Td Th] [Jc]
+LEHR: checks
+GHEBA: bets 100000
+LEHR: folds
+*** SUMMARY ***
+Board [8c 3c Td Th Jc]
+Seat 1: PALMA showed [Ah 9s]
+Seat 2: LEHR showed [Kd Qd]
+Seat 3: NEGREANU showed [Qc 6s]
+Seat 4: GHEBA showed [Ac Jh]
+Seat 5: WANTMAN
+Seat 6: JIVANI
+Seat 7: KATZ showed [Kc 7s]
+
+PokerStars Hand #PXGuoYKE2uw-0040: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 8336s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LEHR (218000 in chips)
+Seat 2: NEGREANU (889000 in chips)
+Seat 3: GHEBA (1123000 in chips)
+Seat 4: WANTMAN (419000 in chips)
+Seat 5: JIVANI (210000 in chips)
+Seat 6: KATZ (194000 in chips)
+Seat 7: PALMA (363000 in chips)
+PALMA: posts the ante 12000
+KATZ: posts small blind 6000
+PALMA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LEHR [Qc 4d]
+Dealt to NEGREANU [Qd Jc]
+Dealt to GHEBA [Ah Td]
+Dealt to WANTMAN [8h 2s]
+Dealt to JIVANI [Kh 5s]
+Dealt to KATZ [7s 5d]
+Dealt to PALMA [Ad Jh]
+LEHR: folds
+NEGREANU: raises 27000 to 27000
+GHEBA: raises 72000 to 72000
+WANTMAN: folds
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: LEHR showed [Qc 4d]
+Seat 2: NEGREANU showed [Qd Jc]
+Seat 3: GHEBA showed [Ah Td]
+Seat 4: WANTMAN showed [8h 2s]
+Seat 5: JIVANI showed [Kh 5s]
+Seat 6: KATZ showed [7s 5d]
+Seat 7: PALMA showed [Ad Jh]
+
+PokerStars Hand #PXGuoYKE2uw-0041: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 8428s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (862000 in chips)
+Seat 2: GHEBA (1180000 in chips)
+Seat 3: WANTMAN (419000 in chips)
+Seat 4: JIVANI (210000 in chips)
+Seat 5: KATZ (188000 in chips)
+Seat 6: PALMA (339000 in chips)
+Seat 7: LEHR (218000 in chips)
+LEHR: posts the ante 12000
+PALMA: posts small blind 6000
+LEHR: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to NEGREANU [7c 4c]
+Dealt to GHEBA [Jc Td]
+Dealt to WANTMAN [Jh 4d]
+Dealt to JIVANI [Kd 8d]
+Dealt to KATZ [Ac 5s]
+Dealt to PALMA [6h 2d]
+Dealt to LEHR [Qd 6s]
+NEGREANU: folds
+GHEBA: raises 24000 to 24000
+WANTMAN: folds
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+LEHR: calls 12000
+*** FLOP *** [9c 5d 2h]
+LEHR: checks
+GHEBA: bets 30000
+LEHR: folds
+*** SUMMARY ***
+Board [9c 5d 2h]
+Seat 1: NEGREANU showed [7c 4c]
+Seat 2: GHEBA showed [Jc Td]
+Seat 3: WANTMAN showed [Jh 4d]
+Seat 4: JIVANI showed [Kd 8d]
+Seat 5: KATZ showed [Ac 5s]
+Seat 6: PALMA showed [6h 2d]
+Seat 7: LEHR showed [Qd 6s]
+
+PokerStars Hand #PXGuoYKE2uw-0042: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 8540s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: GHEBA (1222000 in chips)
+Seat 2: WANTMAN (419000 in chips)
+Seat 3: JIVANI (210000 in chips)
+Seat 4: KATZ (188000 in chips)
+Seat 5: PALMA (333000 in chips)
+Seat 6: LEHR (182000 in chips)
+Seat 7: NEGREANU (862000 in chips)
+NEGREANU: posts the ante 12000
+LEHR: posts small blind 6000
+NEGREANU: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to GHEBA [Td 6c]
+Dealt to WANTMAN [Kc 6d]
+Dealt to JIVANI [5h 2h]
+Dealt to KATZ [Qd 6s]
+Dealt to PALMA [8c 7c]
+Dealt to LEHR [8s 5s]
+Dealt to NEGREANU [Ts 3h]
+GHEBA: folds
+WANTMAN: folds
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+LEHR: calls 6000
+NEGREANU: checks
+*** FLOP *** [4d 2d Ad]
+LEHR: bets 12000
+NEGREANU: folds
+*** SUMMARY ***
+Board [4d 2d Ad]
+Seat 1: GHEBA showed [Td 6c]
+Seat 2: WANTMAN showed [Kc 6d]
+Seat 3: JIVANI showed [5h 2h]
+Seat 4: KATZ showed [Qd 6s]
+Seat 5: PALMA showed [8c 7c]
+Seat 6: LEHR showed [8s 5s]
+Seat 7: NEGREANU showed [Ts 3h]
+
+PokerStars Hand #PXGuoYKE2uw-0043: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 8677s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WANTMAN (419000 in chips)
+Seat 2: JIVANI (210000 in chips)
+Seat 3: KATZ (188000 in chips)
+Seat 4: PALMA (333000 in chips)
+Seat 5: LEHR (206000 in chips)
+Seat 6: NEGREANU (838000 in chips)
+Seat 7: GHEBA (1222000 in chips)
+GHEBA: posts the ante 12000
+NEGREANU: posts small blind 6000
+GHEBA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to JIVANI [Kh Qd]
+Dealt to LEHR [9h 6h]
+Dealt to NEGREANU [7d 5h]
+Dealt to GHEBA [Td 6s]
+WANTMAN: folds
+JIVANI: raises 26000 to 26000
+KATZ: folds
+PALMA: folds
+LEHR: folds
+NEGREANU: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: WANTMAN
+Seat 2: JIVANI showed [Kh Qd]
+Seat 3: KATZ
+Seat 4: PALMA
+Seat 5: LEHR showed [9h 6h]
+Seat 6: NEGREANU showed [7d 5h]
+Seat 7: GHEBA showed [Td 6s]
+
+PokerStars Hand #PXGuoYKE2uw-0044: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 8732s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: JIVANI (240000 in chips)
+Seat 2: KATZ (188000 in chips)
+Seat 3: PALMA (333000 in chips)
+Seat 4: LEHR (206000 in chips)
+Seat 5: NEGREANU (832000 in chips)
+Seat 6: GHEBA (1198000 in chips)
+Seat 7: WANTMAN (419000 in chips)
+WANTMAN: posts the ante 12000
+GHEBA: posts small blind 6000
+WANTMAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to JIVANI [7h 5h]
+Dealt to KATZ [Js 4d]
+Dealt to PALMA [Qh 3s]
+Dealt to LEHR [Td 5c]
+Dealt to NEGREANU [4h 3h]
+Dealt to GHEBA [Jc Th]
+Dealt to WANTMAN [9c 3d]
+JIVANI: folds
+KATZ: folds
+PALMA: folds
+LEHR: folds
+NEGREANU: raises 27000 to 27000
+GHEBA: calls 21000
+WANTMAN: folds
+*** FLOP *** [Kd 7c 2h]
+GHEBA: checks
+NEGREANU: bets 35000
+GHEBA: folds
+*** SUMMARY ***
+Board [Kd 7c 2h]
+Seat 1: JIVANI showed [7h 5h]
+Seat 2: KATZ showed [Js 4d]
+Seat 3: PALMA showed [Qh 3s]
+Seat 4: LEHR showed [Td 5c]
+Seat 5: NEGREANU showed [4h 3h]
+Seat 6: GHEBA showed [Jc Th]
+Seat 7: WANTMAN showed [9c 3d]
+
+PokerStars Hand #PXGuoYKE2uw-0045: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 8831s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KATZ (188000 in chips)
+Seat 2: PALMA (333000 in chips)
+Seat 3: LEHR (206000 in chips)
+Seat 4: NEGREANU (883000 in chips)
+Seat 5: GHEBA (1171000 in chips)
+Seat 6: WANTMAN (395000 in chips)
+Seat 7: JIVANI (240000 in chips)
+JIVANI: posts the ante 12000
+WANTMAN: posts small blind 6000
+JIVANI: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KATZ [8h 3h]
+Dealt to PALMA [Jh Ts]
+Dealt to LEHR [6c 4d]
+Dealt to NEGREANU [Kd 3s]
+Dealt to GHEBA [Qs 2s]
+Dealt to WANTMAN [Qc 6h]
+Dealt to JIVANI [6s 4s]
+KATZ: folds
+PALMA: folds
+LEHR: folds
+NEGREANU: folds
+GHEBA: raises 25000 to 25000
+WANTMAN: folds
+JIVANI: calls 13000
+*** FLOP *** [2d Jc 5c]
+JIVANI: checks
+GHEBA: bets 22000
+JIVANI: calls 22000
+*** TURN *** [2d Jc 5c] [5d]
+JIVANI: checks
+GHEBA: checks
+*** RIVER *** [2d Jc 5c 5d] [2h]
+JIVANI: bets 50000
+GHEBA: calls 50000
+*** SUMMARY ***
+Board [2d Jc 5c 5d 2h]
+Seat 1: KATZ showed [8h 3h]
+Seat 2: PALMA showed [Jh Ts]
+Seat 3: LEHR showed [6c 4d]
+Seat 4: NEGREANU showed [Kd 3s]
+Seat 5: GHEBA showed [Qs 2s]
+Seat 6: WANTMAN showed [Qc 6h]
+Seat 7: JIVANI showed [6s 4s]
+
+PokerStars Hand #PXGuoYKE2uw-0046: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 9017s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PALMA (333000 in chips)
+Seat 2: LEHR (206000 in chips)
+Seat 3: NEGREANU (883000 in chips)
+Seat 4: GHEBA (1286000 in chips)
+Seat 5: WANTMAN (389000 in chips)
+Seat 6: JIVANI (131000 in chips)
+Seat 7: KATZ (188000 in chips)
+KATZ: posts the ante 12000
+JIVANI: posts small blind 6000
+KATZ: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PALMA [9h 4d]
+Dealt to LEHR [5h 3c]
+Dealt to NEGREANU [Qs 3s]
+Dealt to GHEBA [Jd 8h]
+Dealt to WANTMAN [Ac 5s]
+Dealt to JIVANI [8c 3d]
+Dealt to KATZ [Ad Js]
+PALMA: folds
+LEHR: folds
+NEGREANU: raises 27000 to 27000
+GHEBA: folds
+WANTMAN: folds
+JIVANI: folds
+KATZ: raises 176000 to 176000 and is all-in
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [9h 4d]
+Seat 2: LEHR showed [5h 3c]
+Seat 3: NEGREANU showed [Qs 3s]
+Seat 4: GHEBA showed [Jd 8h]
+Seat 5: WANTMAN showed [Ac 5s]
+Seat 6: JIVANI showed [8c 3d]
+Seat 7: KATZ showed [Ad Js]
+
+PokerStars Hand #PXGuoYKE2uw-0047: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (6000/12000) - video 9106s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LEHR (206000 in chips)
+Seat 2: NEGREANU (856000 in chips)
+Seat 3: GHEBA (1286000 in chips)
+Seat 4: WANTMAN (389000 in chips)
+Seat 5: JIVANI (125000 in chips)
+Seat 6: KATZ (221000 in chips)
+Seat 7: PALMA (333000 in chips)
+PALMA: posts the ante 12000
+KATZ: posts small blind 6000
+PALMA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LEHR [4s 2d]
+Dealt to NEGREANU [Ts 5d]
+Dealt to GHEBA [5c 2c]
+Dealt to WANTMAN [Kc Qd]
+Dealt to JIVANI [Ah Js]
+Dealt to KATZ [8c 3s]
+Dealt to PALMA [Kh 9h]
+LEHR: folds
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: raises 24000 to 24000
+JIVANI: raises 125000 to 125000 and is all-in
+KATZ: folds
+PALMA: folds
+WANTMAN: calls 101000
+*** FLOP *** [9c Ks 4c]
+WANTMAN: checks
+*** TURN *** [9c Ks 4c] [Th]
+WANTMAN: checks
+*** SUMMARY ***
+Board [9c Ks 4c Th]
+Seat 1: LEHR showed [4s 2d]
+Seat 2: NEGREANU showed [Ts 5d]
+Seat 3: GHEBA showed [5c 2c]
+Seat 4: WANTMAN showed [Kc Qd]
+Seat 5: JIVANI showed [Ah Js]
+Seat 6: KATZ showed [8c 3s]
+Seat 7: PALMA showed [Kh 9h]
+
+PokerStars Hand #PXGuoYKE2uw-0048: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10018s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (1285000 in chips)
+Seat 2: WANTMAN (515000 in chips)
+Seat 3: KATZ (285000 in chips)
+Seat 4: PALMA (300000 in chips)
+Seat 5: LEHR (180000 in chips)
+Seat 6: NEGREANU (855000 in chips)
+NEGREANU: posts the ante 15000
+LEHR: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to GHEBA [6s 4s]
+Dealt to WANTMAN [Js 3s]
+Dealt to KATZ [5s 5c]
+Dealt to NEGREANU [7h 4h]
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+LEHR: raises 180000 to 180000 and is all-in
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [6s 4s]
+Seat 2: WANTMAN showed [Js 3s]
+Seat 3: KATZ showed [5s 5c]
+Seat 4: PALMA
+Seat 5: LEHR
+Seat 6: NEGREANU showed [7h 4h]
+
+PokerStars Hand #PXGuoYKE2uw-0049: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10085s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WANTMAN (515000 in chips)
+Seat 2: KATZ (285000 in chips)
+Seat 3: PALMA (300000 in chips)
+Seat 4: LEHR (210000 in chips)
+Seat 5: NEGREANU (825000 in chips)
+Seat 6: GHEBA (1285000 in chips)
+GHEBA: posts the ante 15000
+NEGREANU: posts small blind 10000
+GHEBA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WANTMAN [Kh 7s]
+Dealt to KATZ [Ts 6s]
+Dealt to PALMA [7c 3s]
+Dealt to LEHR [5h 3d]
+Dealt to NEGREANU [Jc 9c]
+Dealt to GHEBA [Ac 6d]
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+LEHR: folds
+NEGREANU: calls 5000
+GHEBA: raises 50000 to 50000
+NEGREANU: calls 35000
+*** FLOP *** [Kd Ah 8d]
+NEGREANU: checks
+GHEBA: bets 25000
+NEGREANU: folds
+*** SUMMARY ***
+Board [Kd Ah 8d]
+Seat 1: WANTMAN showed [Kh 7s]
+Seat 2: KATZ showed [Ts 6s]
+Seat 3: PALMA showed [7c 3s]
+Seat 4: LEHR showed [5h 3d]
+Seat 5: NEGREANU showed [Jc 9c]
+Seat 6: GHEBA showed [Ac 6d]
+
+PokerStars Hand #PXGuoYKE2uw-0050: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10304s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PALMA (410000 in chips)
+Seat 2: LEHR (210000 in chips)
+Seat 3: NEGREANU (705000 in chips)
+Seat 4: GHEBA (1325000 in chips)
+Seat 5: WANTMAN (485000 in chips)
+Seat 6: KATZ (285000 in chips)
+KATZ: posts the ante 15000
+WANTMAN: posts small blind 10000
+KATZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PALMA [4d 3c]
+Dealt to LEHR [Th 3d]
+Dealt to NEGREANU [Kc 8d]
+Dealt to GHEBA [Qc 4s]
+Dealt to WANTMAN [Ah 6c]
+Dealt to KATZ [Qh 2c]
+PALMA: folds
+LEHR: folds
+NEGREANU: raises 30000 to 30000
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [4d 3c]
+Seat 2: LEHR showed [Th 3d]
+Seat 3: NEGREANU showed [Kc 8d]
+Seat 4: GHEBA showed [Qc 4s]
+Seat 5: WANTMAN showed [Ah 6c]
+Seat 6: KATZ showed [Qh 2c]
+
+PokerStars Hand #PXGuoYKE2uw-0051: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10372s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LEHR (210000 in chips)
+Seat 2: NEGREANU (745000 in chips)
+Seat 3: GHEBA (1325000 in chips)
+Seat 4: WANTMAN (475000 in chips)
+Seat 5: KATZ (255000 in chips)
+Seat 6: PALMA (410000 in chips)
+PALMA: posts the ante 15000
+KATZ: posts small blind 10000
+PALMA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to LEHR [Qc 2s]
+Dealt to NEGREANU [Kh 4h]
+Dealt to GHEBA [8d 4c]
+Dealt to KATZ [2h 2d]
+Dealt to PALMA [Td 5c]
+LEHR: folds
+NEGREANU: raises 30000 to 30000
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: LEHR showed [Qc 2s]
+Seat 2: NEGREANU showed [Kh 4h]
+Seat 3: GHEBA showed [8d 4c]
+Seat 4: WANTMAN
+Seat 5: KATZ showed [2h 2d]
+Seat 6: PALMA showed [Td 5c]
+
+PokerStars Hand #PXGuoYKE2uw-0052: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10437s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (785000 in chips)
+Seat 2: GHEBA (1325000 in chips)
+Seat 3: WANTMAN (475000 in chips)
+Seat 4: KATZ (245000 in chips)
+Seat 5: PALMA (380000 in chips)
+Seat 6: LEHR (210000 in chips)
+LEHR: posts the ante 15000
+PALMA: posts small blind 10000
+LEHR: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Kh 2h]
+Dealt to GHEBA [Ks 4d]
+Dealt to WANTMAN [6d 5d]
+Dealt to KATZ [Ad 3h]
+Dealt to PALMA [Qh 7d]
+Dealt to LEHR [6s 5s]
+NEGREANU: raises 30000 to 30000
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+LEHR: calls 15000
+*** FLOP *** [Td 2d 2c]
+LEHR: checks
+NEGREANU: bets 15000
+LEHR: folds
+*** SUMMARY ***
+Board [Td 2d 2c]
+Seat 1: NEGREANU showed [Kh 2h]
+Seat 2: GHEBA showed [Ks 4d]
+Seat 3: WANTMAN showed [6d 5d]
+Seat 4: KATZ showed [Ad 3h]
+Seat 5: PALMA showed [Qh 7d]
+Seat 6: LEHR showed [6s 5s]
+
+PokerStars Hand #PXGuoYKE2uw-0053: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10895s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (370000 in chips)
+Seat 2: NEGREANU (1090000 in chips)
+Seat 3: GHEBA (1270000 in chips)
+Seat 4: WANTMAN (445000 in chips)
+Seat 5: KATZ (245000 in chips)
+KATZ: posts the ante 15000
+WANTMAN: posts small blind 10000
+KATZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PALMA [Td 6s]
+Dealt to NEGREANU [Ad Ac]
+Dealt to GHEBA [8s 8c]
+Dealt to WANTMAN [Qh 9c]
+Dealt to KATZ [4s 2s]
+PALMA: folds
+NEGREANU: raises 30000 to 30000
+GHEBA: calls 30000
+WANTMAN: folds
+KATZ: calls 15000
+*** FLOP *** [Jc 9d 2c]
+KATZ: checks
+NEGREANU: bets 30000
+GHEBA: folds
+KATZ: folds
+*** SUMMARY ***
+Board [Jc 9d 2c]
+Seat 1: PALMA showed [Td 6s]
+Seat 2: NEGREANU showed [Ad Ac]
+Seat 3: GHEBA showed [8s 8c]
+Seat 4: WANTMAN showed [Qh 9c]
+Seat 5: KATZ showed [4s 2s]
+
+PokerStars Hand #PXGuoYKE2uw-0054: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11025s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1175000 in chips)
+Seat 2: GHEBA (1240000 in chips)
+Seat 3: WANTMAN (435000 in chips)
+Seat 4: KATZ (200000 in chips)
+Seat 5: PALMA (370000 in chips)
+PALMA: posts the ante 15000
+KATZ: posts small blind 10000
+PALMA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to GHEBA [8c 3s]
+Dealt to WANTMAN [Kd 9s]
+Dealt to KATZ [9h 2h]
+Dealt to PALMA [Ad 4s]
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: raises 30000 to 30000
+KATZ: folds
+PALMA: raises 105000 to 105000
+WANTMAN: folds
+*** SUMMARY ***
+Seat 1: NEGREANU
+Seat 2: GHEBA showed [8c 3s]
+Seat 3: WANTMAN showed [Kd 9s]
+Seat 4: KATZ showed [9h 2h]
+Seat 5: PALMA showed [Ad 4s]
+
+PokerStars Hand #PXGuoYKE2uw-0055: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11099s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (1240000 in chips)
+Seat 2: WANTMAN (405000 in chips)
+Seat 3: KATZ (190000 in chips)
+Seat 4: PALMA (410000 in chips)
+Seat 5: NEGREANU (1175000 in chips)
+NEGREANU: posts the ante 15000
+PALMA: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to GHEBA [Ac 8s]
+Dealt to WANTMAN [Jd 2h]
+Dealt to KATZ [Qs 6d]
+Dealt to PALMA [Kc 3h]
+Dealt to NEGREANU [Qh 7d]
+GHEBA: raises 30000 to 30000
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [Ac 8s]
+Seat 2: WANTMAN showed [Jd 2h]
+Seat 3: KATZ showed [Qs 6d]
+Seat 4: PALMA showed [Kc 3h]
+Seat 5: NEGREANU showed [Qh 7d]
+
+PokerStars Hand #PXGuoYKE2uw-0056: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11170s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANTMAN (405000 in chips)
+Seat 2: KATZ (190000 in chips)
+Seat 3: PALMA (400000 in chips)
+Seat 4: NEGREANU (1145000 in chips)
+Seat 5: GHEBA (1280000 in chips)
+GHEBA: posts the ante 15000
+NEGREANU: posts small blind 10000
+GHEBA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WANTMAN [7c 6s]
+Dealt to KATZ [Ac 5d]
+Dealt to PALMA [Jd 3s]
+Dealt to NEGREANU [5h 5c]
+Dealt to GHEBA [8c 3h]
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+NEGREANU: calls 5000
+GHEBA: raises 50000 to 50000
+NEGREANU: calls 35000
+*** FLOP *** [Tc 6h Jh]
+NEGREANU: checks
+GHEBA: checks
+*** TURN *** [Tc 6h Jh] [Qc]
+NEGREANU: checks
+GHEBA: checks
+*** RIVER *** [Tc 6h Jh Qc] [2d]
+NEGREANU: checks
+GHEBA: checks
+*** SUMMARY ***
+Board [Tc 6h Jh Qc 2d]
+Seat 1: WANTMAN showed [7c 6s]
+Seat 2: KATZ showed [Ac 5d]
+Seat 3: PALMA showed [Jd 3s]
+Seat 4: NEGREANU showed [5h 5c]
+Seat 5: GHEBA showed [8c 3h]
+
+PokerStars Hand #PXGuoYKE2uw-0057: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11344s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (190000 in chips)
+Seat 2: PALMA (400000 in chips)
+Seat 3: NEGREANU (1210000 in chips)
+Seat 4: GHEBA (1215000 in chips)
+Seat 5: WANTMAN (405000 in chips)
+WANTMAN: posts the ante 15000
+GHEBA: posts small blind 10000
+WANTMAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [Kc Tc]
+Dealt to PALMA [Qh 7h]
+Dealt to NEGREANU [As Ah]
+Dealt to GHEBA [7d 5d]
+Dealt to WANTMAN [Jc 6h]
+KATZ: raises 30000 to 30000
+PALMA: folds
+NEGREANU: raises 60000 to 60000
+GHEBA: folds
+WANTMAN: folds
+KATZ: calls 30000
+*** FLOP *** [9h Jh 2c]
+KATZ: checks
+NEGREANU: bets 130000
+KATZ: folds
+*** SUMMARY ***
+Board [9h Jh 2c]
+Seat 1: KATZ showed [Kc Tc]
+Seat 2: PALMA showed [Qh 7h]
+Seat 3: NEGREANU showed [As Ah]
+Seat 4: GHEBA showed [7d 5d]
+Seat 5: WANTMAN showed [Jc 6h]
+
+PokerStars Hand #PXGuoYKE2uw-0058: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11462s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (400000 in chips)
+Seat 2: NEGREANU (1310000 in chips)
+Seat 3: GHEBA (1205000 in chips)
+Seat 4: WANTMAN (375000 in chips)
+Seat 5: KATZ (130000 in chips)
+KATZ: posts the ante 15000
+WANTMAN: posts small blind 10000
+KATZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PALMA [Ah 9d]
+Dealt to NEGREANU [9c 8h]
+Dealt to GHEBA [Kc Ts]
+Dealt to WANTMAN [Ks Qc]
+Dealt to KATZ [Ac 8s]
+PALMA: raises 30000 to 30000
+NEGREANU: folds
+GHEBA: calls 30000
+WANTMAN: raises 375000 to 375000 and is all-in
+KATZ: folds
+PALMA: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Ah 9d]
+Seat 2: NEGREANU showed [9c 8h]
+Seat 3: GHEBA showed [Kc Ts]
+Seat 4: WANTMAN showed [Ks Qc]
+Seat 5: KATZ showed [Ac 8s]
+
+PokerStars Hand #PXGuoYKE2uw-0059: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11558s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1310000 in chips)
+Seat 2: GHEBA (1175000 in chips)
+Seat 3: WANTMAN (465000 in chips)
+Seat 4: KATZ (100000 in chips)
+Seat 5: PALMA (370000 in chips)
+PALMA: posts the ante 15000
+KATZ: posts small blind 10000
+PALMA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Jc 3s]
+Dealt to GHEBA [Qd 6h]
+Dealt to WANTMAN [Jh 9s]
+Dealt to KATZ [Kd 9c]
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: folds
+KATZ: raises 100000 to 100000 and is all-in
+PALMA: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Jc 3s]
+Seat 2: GHEBA showed [Qd 6h]
+Seat 3: WANTMAN showed [Jh 9s]
+Seat 4: KATZ showed [Kd 9c]
+Seat 5: PALMA
+
+PokerStars Hand #PXGuoYKE2uw-0060: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11628s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (1175000 in chips)
+Seat 2: WANTMAN (465000 in chips)
+Seat 3: KATZ (130000 in chips)
+Seat 4: PALMA (340000 in chips)
+Seat 5: NEGREANU (1310000 in chips)
+NEGREANU: posts the ante 15000
+PALMA: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to GHEBA [Ad 9c]
+Dealt to WANTMAN [9h 6c]
+Dealt to KATZ [7d 5s]
+Dealt to PALMA [Ah 8s]
+Dealt to NEGREANU [Qh 6d]
+GHEBA: raises 30000 to 30000
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [Ad 9c]
+Seat 2: WANTMAN showed [9h 6c]
+Seat 3: KATZ showed [7d 5s]
+Seat 4: PALMA showed [Ah 8s]
+Seat 5: NEGREANU showed [Qh 6d]
+
+PokerStars Hand #PXGuoYKE2uw-0061: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11683s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANTMAN (465000 in chips)
+Seat 2: KATZ (130000 in chips)
+Seat 3: PALMA (330000 in chips)
+Seat 4: NEGREANU (1280000 in chips)
+Seat 5: GHEBA (1215000 in chips)
+GHEBA: posts the ante 15000
+NEGREANU: posts small blind 10000
+GHEBA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WANTMAN [Kc Qs]
+Dealt to KATZ [As 4d]
+Dealt to PALMA [7c 5h]
+Dealt to NEGREANU [Qc Jc]
+Dealt to GHEBA [Kd Qh]
+WANTMAN: raises 35000 to 35000
+KATZ: folds
+PALMA: folds
+NEGREANU: calls 25000
+GHEBA: calls 20000
+*** FLOP *** [9d Th 4c]
+NEGREANU: checks
+GHEBA: checks
+WANTMAN: bets 50000
+NEGREANU: calls 50000
+GHEBA: calls 50000
+*** TURN *** [9d Th 4c] [8d]
+NEGREANU: checks
+GHEBA: checks
+WANTMAN: checks
+*** RIVER *** [9d Th 4c 8d] [Kh]
+NEGREANU: checks
+GHEBA: bets 90000
+WANTMAN: calls 90000
+NEGREANU: raises 475000 to 475000
+GHEBA: folds
+WANTMAN: folds
+*** SUMMARY ***
+Board [9d Th 4c 8d Kh]
+Seat 1: WANTMAN showed [Kc Qs]
+Seat 2: KATZ showed [As 4d]
+Seat 3: PALMA showed [7c 5h]
+Seat 4: NEGREANU showed [Qc Jc]
+Seat 5: GHEBA showed [Kd Qh]
+
+PokerStars Hand #PXGuoYKE2uw-0062: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12043s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (130000 in chips)
+Seat 2: PALMA (330000 in chips)
+Seat 3: NEGREANU (1645000 in chips)
+Seat 4: GHEBA (1025000 in chips)
+Seat 5: WANTMAN (290000 in chips)
+WANTMAN: posts the ante 15000
+GHEBA: posts small blind 10000
+WANTMAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [Ac Qs]
+Dealt to PALMA [Ts 9c]
+Dealt to NEGREANU [5d 3c]
+Dealt to GHEBA [As 3h]
+Dealt to WANTMAN [Kh 8d]
+KATZ: raises 130000 to 130000 and is all-in
+PALMA: folds
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [Ac Qs]
+Seat 2: PALMA showed [Ts 9c]
+Seat 3: NEGREANU showed [5d 3c]
+Seat 4: GHEBA showed [As 3h]
+Seat 5: WANTMAN showed [Kh 8d]
+
+PokerStars Hand #PXGuoYKE2uw-0063: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12117s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (330000 in chips)
+Seat 2: NEGREANU (1645000 in chips)
+Seat 3: GHEBA (1015000 in chips)
+Seat 4: WANTMAN (260000 in chips)
+Seat 5: KATZ (170000 in chips)
+KATZ: posts the ante 15000
+WANTMAN: posts small blind 10000
+KATZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PALMA [Ac 8d]
+Dealt to NEGREANU [6h 3s]
+Dealt to GHEBA [Td 4c]
+Dealt to WANTMAN [Ah 8s]
+Dealt to KATZ [4h 2d]
+PALMA: raises 35000 to 35000
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Ac 8d]
+Seat 2: NEGREANU showed [6h 3s]
+Seat 3: GHEBA showed [Td 4c]
+Seat 4: WANTMAN showed [Ah 8s]
+Seat 5: KATZ showed [4h 2d]
+
+PokerStars Hand #PXGuoYKE2uw-0064: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12166s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1645000 in chips)
+Seat 2: GHEBA (1015000 in chips)
+Seat 3: WANTMAN (250000 in chips)
+Seat 4: KATZ (140000 in chips)
+Seat 5: PALMA (370000 in chips)
+PALMA: posts the ante 15000
+KATZ: posts small blind 10000
+PALMA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Kd 5s]
+Dealt to GHEBA [Qh 9h]
+Dealt to WANTMAN [7h 2d]
+Dealt to KATZ [7d 3c]
+Dealt to PALMA [Js 6c]
+NEGREANU: folds
+GHEBA: raises 30000 to 30000
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [Kd 5s]
+Seat 2: GHEBA showed [Qh 9h]
+Seat 3: WANTMAN showed [7h 2d]
+Seat 4: KATZ showed [7d 3c]
+Seat 5: PALMA showed [Js 6c]
+
+PokerStars Hand #PXGuoYKE2uw-0065: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12228s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (1055000 in chips)
+Seat 2: WANTMAN (250000 in chips)
+Seat 3: KATZ (130000 in chips)
+Seat 4: PALMA (340000 in chips)
+Seat 5: NEGREANU (1645000 in chips)
+NEGREANU: posts the ante 15000
+PALMA: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to GHEBA [5d 2s]
+Dealt to WANTMAN [Ad 3h]
+Dealt to KATZ [9d 4d]
+Dealt to PALMA [6c 2d]
+Dealt to NEGREANU [7s 7c]
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [5d 2s]
+Seat 2: WANTMAN showed [Ad 3h]
+Seat 3: KATZ showed [9d 4d]
+Seat 4: PALMA showed [6c 2d]
+Seat 5: NEGREANU showed [7s 7c]
+
+PokerStars Hand #PXGuoYKE2uw-0066: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12277s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANTMAN (250000 in chips)
+Seat 2: KATZ (130000 in chips)
+Seat 3: PALMA (330000 in chips)
+Seat 4: NEGREANU (1655000 in chips)
+Seat 5: GHEBA (1055000 in chips)
+GHEBA: posts the ante 15000
+NEGREANU: posts small blind 10000
+GHEBA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WANTMAN [Jd 9h]
+Dealt to KATZ [Qs Td]
+Dealt to PALMA [Th 7d]
+Dealt to NEGREANU [Ts 3d]
+Dealt to GHEBA [Qd Tc]
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+NEGREANU: calls 5000
+GHEBA: checks
+*** FLOP *** [4h 8s 3c]
+NEGREANU: checks
+GHEBA: bets 30000
+NEGREANU: calls 30000
+*** TURN *** [4h 8s 3c] [Js]
+NEGREANU: checks
+GHEBA: bets 90000
+NEGREANU: folds
+*** SUMMARY ***
+Board [4h 8s 3c Js]
+Seat 1: WANTMAN showed [Jd 9h]
+Seat 2: KATZ showed [Qs Td]
+Seat 3: PALMA showed [Th 7d]
+Seat 4: NEGREANU showed [Ts 3d]
+Seat 5: GHEBA showed [Qd Tc]
+
+PokerStars Hand #PXGuoYKE2uw-0067: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13171s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (330000 in chips)
+Seat 2: NEGREANU (1610000 in chips)
+Seat 3: GHEBA (895000 in chips)
+Seat 4: WANTMAN (455000 in chips)
+Seat 5: KATZ (130000 in chips)
+KATZ: posts the ante 20000
+WANTMAN: posts small blind 10000
+KATZ: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PALMA [Qd 7h]
+Dealt to NEGREANU [Kd Th]
+Dealt to GHEBA [6c 4h]
+Dealt to WANTMAN [Kh 5c]
+Dealt to KATZ [9d 8d]
+PALMA: folds
+NEGREANU: raises 40000 to 40000
+GHEBA: folds
+WANTMAN: folds
+KATZ: calls 20000
+*** FLOP *** [Ks 3d 5d]
+KATZ: bets 70000 and is all-in
+NEGREANU: calls 70000
+*** TURN *** [Ks 3d 5d] [9c]
+NEGREANU: checks
+*** RIVER *** [Ks 3d 5d 9c] [Ad]
+*** SUMMARY ***
+Board [Ks 3d 5d 9c Ad]
+Seat 1: PALMA showed [Qd 7h]
+Seat 2: NEGREANU showed [Kd Th]
+Seat 3: GHEBA showed [6c 4h]
+Seat 4: WANTMAN showed [Kh 5c]
+Seat 5: KATZ showed [9d 8d]
+
+PokerStars Hand #PXGuoYKE2uw-0068: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13323s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1500000 in chips)
+Seat 2: GHEBA (890000 in chips)
+Seat 3: WANTMAN (450000 in chips)
+Seat 4: KATZ (250000 in chips)
+Seat 5: PALMA (330000 in chips)
+PALMA: posts the ante 20000
+KATZ: posts small blind 10000
+PALMA: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Th 9h]
+Dealt to GHEBA [Ks Qc]
+Dealt to WANTMAN [Kd Js]
+Dealt to KATZ [7c 6c]
+Dealt to PALMA [Ac Td]
+NEGREANU: raises 40000 to 40000
+GHEBA: calls 40000
+WANTMAN: folds
+KATZ: calls 30000
+PALMA: raises 295000 to 295000
+NEGREANU: folds
+GHEBA: raises 310000 to 310000
+KATZ: folds
+PALMA: calls 15000 and is all-in
+*** FLOP *** [7s Ad 7d]
+GHEBA: checks
+*** TURN *** [7s Ad 7d] [6h]
+GHEBA: checks
+*** RIVER *** [7s Ad 7d 6h] [As]
+*** SUMMARY ***
+Board [7s Ad 7d 6h As]
+Seat 1: NEGREANU showed [Th 9h]
+Seat 2: GHEBA showed [Ks Qc]
+Seat 3: WANTMAN showed [Kd Js]
+Seat 4: KATZ showed [7c 6c]
+Seat 5: PALMA showed [Ac Td]
+
+PokerStars Hand #PXGuoYKE2uw-0069: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13543s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (580000 in chips)
+Seat 2: WANTMAN (450000 in chips)
+Seat 3: KATZ (210000 in chips)
+Seat 4: PALMA (720000 in chips)
+Seat 5: NEGREANU (1460000 in chips)
+NEGREANU: posts the ante 20000
+PALMA: posts small blind 10000
+NEGREANU: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to GHEBA [5d 4h]
+Dealt to WANTMAN [5h 4s]
+Dealt to KATZ [9h 6h]
+Dealt to PALMA [Qd 2c]
+Dealt to NEGREANU [Qc Td]
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [5d 4h]
+Seat 2: WANTMAN showed [5h 4s]
+Seat 3: KATZ showed [9h 6h]
+Seat 4: PALMA showed [Qd 2c]
+Seat 5: NEGREANU showed [Qc Td]
+
+PokerStars Hand #PXGuoYKE2uw-0070: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13620s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANTMAN (450000 in chips)
+Seat 2: KATZ (210000 in chips)
+Seat 3: PALMA (710000 in chips)
+Seat 4: NEGREANU (1470000 in chips)
+Seat 5: GHEBA (580000 in chips)
+GHEBA: posts the ante 20000
+NEGREANU: posts small blind 10000
+GHEBA: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PALMA [Js Tc]
+Dealt to NEGREANU [Kc 9h]
+Dealt to GHEBA [8s 5s]
+WANTMAN: folds
+KATZ: folds
+PALMA: raises 40000 to 40000
+NEGREANU: folds
+GHEBA: calls 20000
+*** FLOP *** [As Td 8h]
+GHEBA: checks
+PALMA: bets 30000
+GHEBA: calls 30000
+*** TURN *** [As Td 8h] [7h]
+GHEBA: checks
+PALMA: checks
+*** RIVER *** [As Td 8h 7h] [9s]
+GHEBA: checks
+PALMA: bets 140000
+GHEBA: folds
+*** SUMMARY ***
+Board [As Td 8h 7h 9s]
+Seat 1: WANTMAN
+Seat 2: KATZ
+Seat 3: PALMA showed [Js Tc]
+Seat 4: NEGREANU showed [Kc 9h]
+Seat 5: GHEBA showed [8s 5s]
+
+PokerStars Hand #PXGuoYKE2uw-0071: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13780s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (210000 in chips)
+Seat 2: PALMA (810000 in chips)
+Seat 3: NEGREANU (1460000 in chips)
+Seat 4: GHEBA (490000 in chips)
+Seat 5: WANTMAN (450000 in chips)
+WANTMAN: posts the ante 20000
+GHEBA: posts small blind 10000
+WANTMAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to KATZ [Qh 9c]
+Dealt to PALMA [Th 7h]
+Dealt to NEGREANU [Qc Tc]
+Dealt to GHEBA [Qs 3h]
+Dealt to WANTMAN [Kd 4c]
+KATZ: folds
+PALMA: raises 40000 to 40000
+NEGREANU: calls 40000
+GHEBA: folds
+WANTMAN: folds
+*** FLOP *** [6c Ah 2c]
+PALMA: bets 30000
+NEGREANU: calls 30000
+*** TURN *** [6c Ah 2c] [Td]
+PALMA: checks
+NEGREANU: checks
+*** RIVER *** [6c Ah 2c Td] [9h]
+PALMA: checks
+NEGREANU: checks
+*** SUMMARY ***
+Board [6c Ah 2c Td 9h]
+Seat 1: KATZ showed [Qh 9c]
+Seat 2: PALMA showed [Th 7h]
+Seat 3: NEGREANU showed [Qc Tc]
+Seat 4: GHEBA showed [Qs 3h]
+Seat 5: WANTMAN showed [Kd 4c]
+
+PokerStars Hand #PXGuoYKE2uw-0072: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13971s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (740000 in chips)
+Seat 2: NEGREANU (1580000 in chips)
+Seat 3: GHEBA (480000 in chips)
+Seat 4: WANTMAN (410000 in chips)
+Seat 5: KATZ (210000 in chips)
+KATZ: posts the ante 20000
+WANTMAN: posts small blind 10000
+KATZ: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PALMA [9d 5c]
+Dealt to NEGREANU [5h 2d]
+Dealt to GHEBA [Kh 8d]
+Dealt to WANTMAN [Ah 4h]
+Dealt to KATZ [Ks 5s]
+PALMA: folds
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: raises 190000 to 190000
+KATZ: calls 170000 and is all-in
+*** FLOP *** [4d Kd 9h]
+WANTMAN: checks
+*** TURN *** [4d Kd 9h] [Ac]
+WANTMAN: checks
+*** SUMMARY ***
+Board [4d Kd 9h Ac]
+Seat 1: PALMA showed [9d 5c]
+Seat 2: NEGREANU showed [5h 2d]
+Seat 3: GHEBA showed [Kh 8d]
+Seat 4: WANTMAN showed [Ah 4h]
+Seat 5: KATZ showed [Ks 5s]
+
+PokerStars Hand #PXGuoYKE2uw-0073: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14274s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1640000 in chips)
+Seat 2: GHEBA (480000 in chips)
+Seat 3: WANTMAN (620000 in chips)
+Seat 4: PALMA (680000 in chips)
+Seat 5: MATEOS (445000 in chips)
+MATEOS: posts the ante 20000
+PALMA: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Tc 3s]
+Dealt to GHEBA [Ah Qd]
+Dealt to WANTMAN [6d 2s]
+Dealt to PALMA [Jh Jd]
+Dealt to MATEOS [6h 5h]
+NEGREANU: folds
+GHEBA: raises 40000 to 40000
+WANTMAN: folds
+PALMA: raises 130000 to 130000
+MATEOS: folds
+GHEBA: raises 480000 to 480000 and is all-in
+PALMA: calls 350000
+*** FLOP *** [8h 9c 5s]
+PALMA: checks
+*** TURN *** [8h 9c 5s] [Kh]
+PALMA: checks
+*** RIVER *** [8h 9c 5s Kh] [As]
+*** SUMMARY ***
+Board [8h 9c 5s Kh As]
+Seat 1: NEGREANU showed [Tc 3s]
+Seat 2: GHEBA showed [Ah Qd]
+Seat 3: WANTMAN showed [6d 2s]
+Seat 4: PALMA showed [Jh Jd]
+Seat 5: MATEOS showed [6h 5h]
+
+PokerStars Hand #PXGuoYKE2uw-0074: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14441s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (1000000 in chips)
+Seat 2: WANTMAN (620000 in chips)
+Seat 3: PALMA (200000 in chips)
+Seat 4: MATEOS (405000 in chips)
+Seat 5: NEGREANU (1640000 in chips)
+NEGREANU: posts the ante 20000
+MATEOS: posts small blind 10000
+NEGREANU: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to GHEBA [8c 7h]
+Dealt to WANTMAN [8s 5h]
+Dealt to PALMA [5s 3c]
+Dealt to MATEOS [Ac 9s]
+Dealt to NEGREANU [7s 2d]
+GHEBA: folds
+WANTMAN: folds
+PALMA: folds
+MATEOS: raises 405000 to 405000 and is all-in
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [8c 7h]
+Seat 2: WANTMAN showed [8s 5h]
+Seat 3: PALMA showed [5s 3c]
+Seat 4: MATEOS showed [Ac 9s]
+Seat 5: NEGREANU showed [7s 2d]
+
+PokerStars Hand #PXGuoYKE2uw-0075: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14501s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WANTMAN (620000 in chips)
+Seat 2: PALMA (200000 in chips)
+Seat 3: MATEOS (445000 in chips)
+Seat 4: NEGREANU (1600000 in chips)
+Seat 5: GHEBA (1000000 in chips)
+GHEBA: posts the ante 20000
+NEGREANU: posts small blind 10000
+GHEBA: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WANTMAN [Ad 5d]
+Dealt to PALMA [Ah 9d]
+Dealt to MATEOS [Kc Js]
+Dealt to NEGREANU [7c 2c]
+Dealt to GHEBA [8d 6s]
+WANTMAN: raises 40000 to 40000
+PALMA: folds
+MATEOS: folds
+NEGREANU: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: WANTMAN showed [Ad 5d]
+Seat 2: PALMA showed [Ah 9d]
+Seat 3: MATEOS showed [Kc Js]
+Seat 4: NEGREANU showed [7c 2c]
+Seat 5: GHEBA showed [8d 6s]
+
+PokerStars Hand #PXGuoYKE2uw-0076: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14577s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (200000 in chips)
+Seat 2: MATEOS (445000 in chips)
+Seat 3: NEGREANU (1590000 in chips)
+Seat 4: GHEBA (960000 in chips)
+Seat 5: WANTMAN (670000 in chips)
+WANTMAN: posts the ante 20000
+GHEBA: posts small blind 10000
+WANTMAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PALMA [Qd Td]
+Dealt to MATEOS [Tc 5s]
+Dealt to NEGREANU [Jh 3d]
+Dealt to GHEBA [Ah 8s]
+Dealt to WANTMAN [As 3h]
+PALMA: raises 20500 to 20500
+PALMA: raises 195000 to 195000
+MATEOS: folds
+NEGREANU: folds
+GHEBA: folds
+WANTMAN: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Qd Td]
+Seat 2: MATEOS showed [Tc 5s]
+Seat 3: NEGREANU showed [Jh 3d]
+Seat 4: GHEBA showed [Ah 8s]
+Seat 5: WANTMAN showed [As 3h]
+
+PokerStars Hand #PXGuoYKE2uw-0077: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14659s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (445000 in chips)
+Seat 2: NEGREANU (1590000 in chips)
+Seat 3: GHEBA (950000 in chips)
+Seat 4: WANTMAN (630000 in chips)
+Seat 5: PALMA (250000 in chips)
+PALMA: posts the ante 20000
+WANTMAN: posts small blind 10000
+PALMA: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [Td 9d]
+Dealt to NEGREANU [Ad 7h]
+Dealt to GHEBA [9h 5d]
+Dealt to WANTMAN [Qh 6s]
+Dealt to PALMA [Ac Js]
+MATEOS: raises 40000 to 40000
+GHEBA: folds
+NEGREANU: raises 90000 to 90000
+WANTMAN: folds
+PALMA: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Td 9d]
+Seat 2: NEGREANU showed [Ad 7h]
+Seat 3: GHEBA showed [9h 5d]
+Seat 4: WANTMAN showed [Qh 6s]
+Seat 5: PALMA showed [Ac Js]
+
+PokerStars Hand #PXGuoYKE2uw-0078: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14735s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (1680000 in chips)
+Seat 2: GHEBA (950000 in chips)
+Seat 3: WANTMAN (620000 in chips)
+Seat 4: PALMA (210000 in chips)
+Seat 5: MATEOS (405000 in chips)
+MATEOS: posts the ante 20000
+PALMA: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to NEGREANU [6s 6h]
+Dealt to GHEBA [Jc 4s]
+Dealt to WANTMAN [Js 5c]
+Dealt to PALMA [As Qd]
+Dealt to MATEOS [Ad 4h]
+NEGREANU: raises 40000 to 40000
+GHEBA: folds
+WANTMAN: folds
+PALMA: raises 205000 to 205000
+MATEOS: folds
+NEGREANU: calls 165000
+*** FLOP *** [Jh 3d 2d]
+PALMA: checks
+NEGREANU: checks
+*** TURN *** [Jh 3d 2d] [2s]
+PALMA: checks
+NEGREANU: bets 5000
+PALMA: calls 5000 and is all-in
+*** RIVER *** [Jh 3d 2d 2s] [6d]
+*** SUMMARY ***
+Board [Jh 3d 2d 2s 6d]
+Seat 1: NEGREANU showed [6s 6h]
+Seat 2: GHEBA showed [Jc 4s]
+Seat 3: WANTMAN showed [Js 5c]
+Seat 4: PALMA showed [As Qd]
+Seat 5: MATEOS showed [Ad 4h]
+
+PokerStars Hand #PXGuoYKE2uw-0079: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15230s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: GHEBA (950000 in chips)
+Seat 2: WANTMAN (620000 in chips)
+Seat 3: MATEOS (365000 in chips)
+Seat 4: NEGREANU (1930000 in chips)
+NEGREANU: posts the ante 20000
+MATEOS: posts small blind 10000
+NEGREANU: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to GHEBA [Qs Jd]
+Dealt to WANTMAN [Ad Tc]
+Dealt to MATEOS [Jc 7h]
+Dealt to NEGREANU [7c 3d]
+GHEBA: folds
+WANTMAN: raises 50000 to 50000
+MATEOS: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [Qs Jd]
+Seat 2: WANTMAN showed [Ad Tc]
+Seat 3: MATEOS showed [Jc 7h]
+Seat 4: NEGREANU showed [7c 3d]
+
+PokerStars Hand #PXGuoYKE2uw-0080: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15339s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: WANTMAN (670000 in chips)
+Seat 2: MATEOS (355000 in chips)
+Seat 3: NEGREANU (1890000 in chips)
+Seat 4: GHEBA (950000 in chips)
+GHEBA: posts the ante 20000
+NEGREANU: posts small blind 10000
+GHEBA: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WANTMAN [Kh 9c]
+Dealt to MATEOS [Ac Th]
+Dealt to NEGREANU [Ah 6c]
+Dealt to GHEBA [5h 2s]
+WANTMAN: folds
+MATEOS: raises 40000 to 40000
+NEGREANU: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: WANTMAN showed [Kh 9c]
+Seat 2: MATEOS showed [Ac Th]
+Seat 3: NEGREANU showed [Ah 6c]
+Seat 4: GHEBA showed [5h 2s]
+
+PokerStars Hand #PXGuoYKE2uw-0081: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15419s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MATEOS (405000 in chips)
+Seat 2: NEGREANU (1880000 in chips)
+Seat 3: GHEBA (910000 in chips)
+Seat 4: WANTMAN (670000 in chips)
+WANTMAN: posts the ante 20000
+GHEBA: posts small blind 10000
+WANTMAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ad 7s]
+Dealt to NEGREANU [As 5s]
+Dealt to GHEBA [6s 4s]
+Dealt to WANTMAN [Tc 8s]
+MATEOS: folds
+NEGREANU: raises 40000 to 40000
+GHEBA: folds
+WANTMAN: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Ad 7s]
+Seat 2: NEGREANU showed [As 5s]
+Seat 3: GHEBA showed [6s 4s]
+Seat 4: WANTMAN showed [Tc 8s]
+
+PokerStars Hand #PXGuoYKE2uw-0082: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15527s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: NEGREANU (1930000 in chips)
+Seat 2: GHEBA (900000 in chips)
+Seat 3: WANTMAN (630000 in chips)
+Seat 4: MATEOS (405000 in chips)
+MATEOS: posts the ante 20000
+WANTMAN: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to NEGREANU [5h 4s]
+Dealt to GHEBA [Ad 8d]
+Dealt to WANTMAN [As 7h]
+Dealt to MATEOS [Qc Ts]
+NEGREANU: folds
+GHEBA: raises 50000 to 50000
+WANTMAN: folds
+MATEOS: calls 30000
+*** FLOP *** [7s 7d 7c]
+MATEOS: checks
+GHEBA: bets 20000
+MATEOS: calls 20000
+*** TURN *** [7s 7d 7c] [6d]
+MATEOS: checks
+GHEBA: bets 35000
+MATEOS: calls 35000
+*** RIVER *** [7s 7d 7c 6d] [6h]
+MATEOS: checks
+GHEBA: bets 280000
+MATEOS: folds
+*** SUMMARY ***
+Board [7s 7d 7c 6d 6h]
+Seat 1: NEGREANU showed [5h 4s]
+Seat 2: GHEBA showed [Ad 8d]
+Seat 3: WANTMAN showed [As 7h]
+Seat 4: MATEOS showed [Qc Ts]
+
+PokerStars Hand #PXGuoYKE2uw-0083: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15831s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: GHEBA (1035000 in chips)
+Seat 2: WANTMAN (620000 in chips)
+Seat 3: MATEOS (280000 in chips)
+Seat 4: NEGREANU (1930000 in chips)
+NEGREANU: posts the ante 20000
+MATEOS: posts small blind 10000
+NEGREANU: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to GHEBA [4d 2d]
+Dealt to WANTMAN [Th 9h]
+Dealt to MATEOS [Jc 6c]
+Dealt to NEGREANU [Ts 7d]
+GHEBA: folds
+WANTMAN: folds
+MATEOS: raises 50000 to 50000
+NEGREANU: calls 30000
+*** FLOP *** [4s Qc 6h]
+MATEOS: checks
+NEGREANU: checks
+*** TURN *** [4s Qc 6h] [7s]
+MATEOS: checks
+NEGREANU: checks
+*** RIVER *** [4s Qc 6h 7s] [Kc]
+MATEOS: checks
+NEGREANU: bets 75000
+MATEOS: folds
+*** SUMMARY ***
+Board [4s Qc 6h 7s Kc]
+Seat 1: GHEBA showed [4d 2d]
+Seat 2: WANTMAN showed [Th 9h]
+Seat 3: MATEOS showed [Jc 6c]
+Seat 4: NEGREANU showed [Ts 7d]
+
+PokerStars Hand #PXGuoYKE2uw-0084: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16790s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (140000 in chips)
+Seat 2: WILSON (665000 in chips)
+Seat 3: SEWARD (1615000 in chips)
+Seat 4: LONIS (635000 in chips)
+Seat 5: PERRY (585000 in chips)
+PERRY: posts the ante 25000
+LONIS: posts small blind 15000
+PERRY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SEWARD [As Ac]
+Dealt to LONIS [Ts 6h]
+Dealt to PERRY [Ah 4h]
+COLEMAN: folds
+WILSON: folds
+SEWARD: raises 50000 to 50000
+LONIS: folds
+PERRY: folds
+*** SUMMARY ***
+Seat 1: COLEMAN
+Seat 2: WILSON
+Seat 3: SEWARD showed [As Ac]
+Seat 4: LONIS showed [Ts 6h]
+Seat 5: PERRY showed [Ah 4h]
+
+PokerStars Hand #PXGuoYKE2uw-0085: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16864s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WILSON (665000 in chips)
+Seat 2: SEWARD (1680000 in chips)
+Seat 3: LONIS (620000 in chips)
+Seat 4: PERRY (535000 in chips)
+Seat 5: COLEMAN (140000 in chips)
+COLEMAN: posts the ante 25000
+PERRY: posts small blind 15000
+COLEMAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WILSON [8c 7s]
+Dealt to SEWARD [4h 2d]
+Dealt to LONIS [Ad Td]
+Dealt to PERRY [8s 3c]
+Dealt to COLEMAN [8h 7c]
+WILSON: folds
+SEWARD: folds
+LONIS: raises 60000 to 60000
+PERRY: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [8c 7s]
+Seat 2: SEWARD showed [4h 2d]
+Seat 3: LONIS showed [Ad Td]
+Seat 4: PERRY showed [8s 3c]
+Seat 5: COLEMAN showed [8h 7c]
+
+PokerStars Hand #PXGuoYKE2uw-0086: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16994s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (1680000 in chips)
+Seat 2: LONIS (685000 in chips)
+Seat 3: PERRY (520000 in chips)
+Seat 4: COLEMAN (90000 in chips)
+Seat 5: WILSON (665000 in chips)
+WILSON: posts the ante 25000
+COLEMAN: posts small blind 15000
+WILSON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SEWARD [Qc 9s]
+Dealt to LONIS [Jc 9d]
+Dealt to COLEMAN [8d 6h]
+Dealt to WILSON [7d 4s]
+SEWARD: raises 50000 to 50000
+LONIS: folds
+PERRY: folds
+COLEMAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Qc 9s]
+Seat 2: LONIS showed [Jc 9d]
+Seat 3: PERRY
+Seat 4: COLEMAN showed [8d 6h]
+Seat 5: WILSON showed [7d 4s]
+
+PokerStars Hand #PXGuoYKE2uw-0087: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17045s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LONIS (685000 in chips)
+Seat 2: PERRY (520000 in chips)
+Seat 3: COLEMAN (75000 in chips)
+Seat 4: WILSON (615000 in chips)
+Seat 5: SEWARD (1745000 in chips)
+SEWARD: posts the ante 25000
+WILSON: posts small blind 15000
+SEWARD: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LONIS [As 6c]
+Dealt to PERRY [Ts 4c]
+Dealt to COLEMAN [Kh 4d]
+Dealt to WILSON [9c 4h]
+Dealt to SEWARD [Qh 8h]
+LONIS: folds
+PERRY: folds
+COLEMAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: LONIS showed [As 6c]
+Seat 2: PERRY showed [Ts 4c]
+Seat 3: COLEMAN showed [Kh 4d]
+Seat 4: WILSON showed [9c 4h]
+Seat 5: SEWARD showed [Qh 8h]
+
+PokerStars Hand #PXGuoYKE2uw-0088: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17148s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PERRY (520000 in chips)
+Seat 2: COLEMAN (75000 in chips)
+Seat 3: WILSON (600000 in chips)
+Seat 4: SEWARD (1760000 in chips)
+Seat 5: LONIS (685000 in chips)
+LONIS: posts the ante 25000
+SEWARD: posts small blind 15000
+LONIS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PERRY [Kc 8h]
+Dealt to COLEMAN [Jc 8s]
+Dealt to WILSON [Ad 7h]
+Dealt to SEWARD [Kh 4c]
+Dealt to LONIS [Ah 4s]
+PERRY: folds
+COLEMAN: folds
+WILSON: folds
+SEWARD: raises 75000 to 75000
+LONIS: calls 50000
+*** FLOP *** [8c 2d 5s]
+SEWARD: bets 45000
+LONIS: calls 45000
+*** TURN *** [8c 2d 5s] [Jd]
+SEWARD: checks
+LONIS: checks
+*** RIVER *** [8c 2d 5s Jd] [9h]
+SEWARD: checks
+LONIS: checks
+*** SUMMARY ***
+Board [8c 2d 5s Jd 9h]
+Seat 1: PERRY showed [Kc 8h]
+Seat 2: COLEMAN showed [Jc 8s]
+Seat 3: WILSON showed [Ad 7h]
+Seat 4: SEWARD showed [Kh 4c]
+Seat 5: LONIS showed [Ah 4s]
+
+PokerStars Hand #PXGuoYKE2uw-0089: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17379s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (75000 in chips)
+Seat 2: WILSON (600000 in chips)
+Seat 3: SEWARD (1640000 in chips)
+Seat 4: LONIS (805000 in chips)
+Seat 5: PERRY (520000 in chips)
+PERRY: posts the ante 25000
+LONIS: posts small blind 15000
+PERRY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Kh 8d]
+Dealt to WILSON [7d 2h]
+Dealt to SEWARD [5d 2c]
+Dealt to LONIS [Kd 7c]
+Dealt to PERRY [8h 4d]
+COLEMAN: raises 70000 to 70000
+WILSON: folds
+SEWARD: folds
+LONIS: calls 55000
+PERRY: folds
+*** FLOP *** [Th 5h Qs]
+LONIS: bets 5000
+COLEMAN: calls 5000 and is all-in
+*** TURN *** [Th 5h Qs] [Qd]
+LONIS: checks
+*** SUMMARY ***
+Board [Th 5h Qs Qd]
+Seat 1: COLEMAN showed [Kh 8d]
+Seat 2: WILSON showed [7d 2h]
+Seat 3: SEWARD showed [5d 2c]
+Seat 4: LONIS showed [Kd 7c]
+Seat 5: PERRY showed [8h 4d]
+
+PokerStars Hand #PXGuoYKE2uw-0090: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17530s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WILSON (600000 in chips)
+Seat 2: SEWARD (1640000 in chips)
+Seat 3: LONIS (730000 in chips)
+Seat 4: PERRY (470000 in chips)
+Seat 5: COLEMAN (200000 in chips)
+COLEMAN: posts the ante 25000
+PERRY: posts small blind 15000
+COLEMAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WILSON [8d 5d]
+Dealt to SEWARD [Jd 3h]
+Dealt to LONIS [Td Tc]
+Dealt to COLEMAN [6c 4d]
+WILSON: folds
+SEWARD: folds
+LONIS: raises 60000 to 60000
+PERRY: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [8d 5d]
+Seat 2: SEWARD showed [Jd 3h]
+Seat 3: LONIS showed [Td Tc]
+Seat 4: PERRY
+Seat 5: COLEMAN showed [6c 4d]
+
+PokerStars Hand #PXGuoYKE2uw-0091: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17683s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (1640000 in chips)
+Seat 2: LONIS (795000 in chips)
+Seat 3: PERRY (455000 in chips)
+Seat 4: COLEMAN (150000 in chips)
+Seat 5: WILSON (600000 in chips)
+WILSON: posts the ante 25000
+COLEMAN: posts small blind 15000
+WILSON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ad Qs]
+Dealt to LONIS [Js 8s]
+Dealt to PERRY [Ts Tc]
+Dealt to COLEMAN [Ah 4h]
+Dealt to WILSON [Kh 8d]
+SEWARD: raises 50000 to 50000
+LONIS: calls 50000
+PERRY: folds
+COLEMAN: folds
+WILSON: folds
+*** FLOP *** [Ks Qh 5c]
+SEWARD: checks
+LONIS: checks
+*** TURN *** [Ks Qh 5c] [Th]
+SEWARD: checks
+LONIS: bets 65000
+SEWARD: calls 65000
+*** RIVER *** [Ks Qh 5c Th] [5s]
+SEWARD: checks
+LONIS: checks
+*** SUMMARY ***
+Board [Ks Qh 5c Th 5s]
+Seat 1: SEWARD showed [Ad Qs]
+Seat 2: LONIS showed [Js 8s]
+Seat 3: PERRY showed [Ts Tc]
+Seat 4: COLEMAN showed [Ah 4h]
+Seat 5: WILSON showed [Kh 8d]
+
+PokerStars Hand #PXGuoYKE2uw-0092: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17905s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LONIS (680000 in chips)
+Seat 2: PERRY (455000 in chips)
+Seat 3: COLEMAN (135000 in chips)
+Seat 4: WILSON (550000 in chips)
+Seat 5: SEWARD (1820000 in chips)
+SEWARD: posts the ante 25000
+WILSON: posts small blind 15000
+SEWARD: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LONIS [4d 3d]
+Dealt to PERRY [Ac Th]
+Dealt to COLEMAN [As Ks]
+Dealt to WILSON [Kd 5s]
+Dealt to SEWARD [Ah Qs]
+LONIS: folds
+PERRY: folds
+COLEMAN: raises 130000 to 130000
+WILSON: folds
+SEWARD: calls 105000
+*** FLOP *** [Qc Jh Ts]
+SEWARD: checks
+COLEMAN: checks
+*** TURN *** [Qc Jh Ts] [2c]
+SEWARD: bets 5000
+COLEMAN: calls 5000 and is all-in
+*** SUMMARY ***
+Board [Qc Jh Ts 2c]
+Seat 1: LONIS showed [4d 3d]
+Seat 2: PERRY showed [Ac Th]
+Seat 3: COLEMAN showed [As Ks]
+Seat 4: WILSON showed [Kd 5s]
+Seat 5: SEWARD showed [Ah Qs]
+
+PokerStars Hand #PXGuoYKE2uw-0093: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18051s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PERRY (455000 in chips)
+Seat 2: COLEMAN (310000 in chips)
+Seat 3: WILSON (535000 in chips)
+Seat 4: SEWARD (1660000 in chips)
+Seat 5: LONIS (680000 in chips)
+LONIS: posts the ante 25000
+SEWARD: posts small blind 15000
+LONIS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PERRY [Qh Td]
+Dealt to COLEMAN [Qc Th]
+Dealt to WILSON [Qd 9c]
+Dealt to SEWARD [Jh 7d]
+Dealt to LONIS [7s 3h]
+PERRY: folds
+COLEMAN: folds
+WILSON: folds
+SEWARD: raises 75000 to 75000
+LONIS: folds
+*** SUMMARY ***
+Seat 1: PERRY showed [Qh Td]
+Seat 2: COLEMAN showed [Qc Th]
+Seat 3: WILSON showed [Qd 9c]
+Seat 4: SEWARD showed [Jh 7d]
+Seat 5: LONIS showed [7s 3h]
+
+PokerStars Hand #PXGuoYKE2uw-0094: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18148s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (310000 in chips)
+Seat 2: WILSON (535000 in chips)
+Seat 3: SEWARD (1710000 in chips)
+Seat 4: LONIS (630000 in chips)
+Seat 5: PERRY (455000 in chips)
+PERRY: posts the ante 25000
+LONIS: posts small blind 15000
+PERRY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to COLEMAN [7d 6c]
+Dealt to WILSON [5s 4h]
+Dealt to SEWARD [Ac Jd]
+Dealt to PERRY [Qs 6h]
+WILSON: folds
+SEWARD: raises 50000 to 50000
+LONIS: folds
+PERRY: folds
+SEWARD: raises 405000 to 405000
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: COLEMAN showed [7d 6c]
+Seat 2: WILSON showed [5s 4h]
+Seat 3: SEWARD showed [Ac Jd]
+Seat 4: LONIS
+Seat 5: PERRY showed [Qs 6h]
+
+PokerStars Hand #PXGuoYKE2uw-0095: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18358s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SEWARD (1840000 in chips)
+Seat 2: PERRY (390000 in chips)
+Seat 3: COLEMAN (260000 in chips)
+Seat 4: WILSON (535000 in chips)
+WILSON: posts the ante 25000
+COLEMAN: posts small blind 15000
+WILSON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ks 8s]
+Dealt to PERRY [6d 3d]
+Dealt to COLEMAN [9s 7s]
+Dealt to WILSON [6s 5s]
+SEWARD: calls 25000
+COLEMAN: folds
+WILSON: checks
+SEWARD: raises 50000 to 50000
+PERRY: folds
+WILSON: calls 25000
+*** FLOP *** [Ad 4c Ts]
+WILSON: checks
+SEWARD: bets 55000
+WILSON: folds
+*** SUMMARY ***
+Board [Ad 4c Ts]
+Seat 1: SEWARD showed [Ks 8s]
+Seat 2: PERRY showed [6d 3d]
+Seat 3: COLEMAN showed [9s 7s]
+Seat 4: WILSON showed [6s 5s]
+
+PokerStars Hand #PXGuoYKE2uw-0096: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18505s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: PERRY (390000 in chips)
+Seat 2: COLEMAN (245000 in chips)
+Seat 3: WILSON (460000 in chips)
+Seat 4: SEWARD (1930000 in chips)
+SEWARD: posts the ante 25000
+WILSON: posts small blind 15000
+SEWARD: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PERRY [Ad Ac]
+Dealt to COLEMAN [7c 2s]
+Dealt to WILSON [2d 2c]
+Dealt to SEWARD [8d 6c]
+PERRY: raises 50000 to 50000
+COLEMAN: folds
+WILSON: folds
+SEWARD: calls 25000
+*** FLOP *** [7s Ks Kh]
+SEWARD: checks
+PERRY: checks
+*** TURN *** [7s Ks Kh] [As]
+SEWARD: checks
+PERRY: checks
+*** RIVER *** [7s Ks Kh As] [9c]
+SEWARD: bets 140000
+PERRY: raises 335000 to 335000
+SEWARD: folds
+*** SUMMARY ***
+Board [7s Ks Kh As 9c]
+Seat 1: PERRY showed [Ad Ac]
+Seat 2: COLEMAN showed [7c 2s]
+Seat 3: WILSON showed [2d 2c]
+Seat 4: SEWARD showed [8d 6c]
+
+PokerStars Hand #PXGuoYKE2uw-0097: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18709s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: COLEMAN (245000 in chips)
+Seat 2: WILSON (445000 in chips)
+Seat 3: SEWARD (1715000 in chips)
+Seat 4: PERRY (620000 in chips)
+PERRY: posts the ante 25000
+SEWARD: posts small blind 15000
+PERRY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Kd Jh]
+Dealt to WILSON [7h 7d]
+Dealt to SEWARD [4c 3d]
+Dealt to PERRY [Js 8d]
+COLEMAN: raises 240000 to 240000
+WILSON: calls 240000
+SEWARD: folds
+PERRY: folds
+*** FLOP *** [5d 5s 8h]
+COLEMAN: checks
+WILSON: bets 5000
+COLEMAN: calls 5000 and is all-in
+*** TURN *** [5d 5s 8h] [4d]
+WILSON: checks
+*** RIVER *** [5d 5s 8h 4d] [6s]
+*** SUMMARY ***
+Board [5d 5s 8h 4d 6s]
+Seat 1: COLEMAN showed [Kd Jh]
+Seat 2: WILSON showed [7h 7d]
+Seat 3: SEWARD showed [4c 3d]
+Seat 4: PERRY showed [Js 8d]
+
