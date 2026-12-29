@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-29T09:52:51-07:00",
+ "updated": "2026-12-29T10:12:47-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 28,
+  "done": 29,
   "skipped": 2,
   "downloaded": 2,
-  "pending": 11
+  "pending": 10
  },
  "overall": {
-  "streams_done": 28,
-  "hours_scraped": 119.31,
-  "hands_exported": 2786,
-  "hands_parsed_ok": 2786,
-  "headers_ok": 2786,
+  "streams_done": 29,
+  "hours_scraped": 121.31,
+  "hands_exported": 2832,
+  "hands_parsed_ok": 2832,
+  "headers_ok": 2832,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 23.35,
+  "hands_per_video_hour": 23.34,
   "streets": {
-   "flop": 1361,
-   "turn": 1008,
-   "river": 677,
-   "preflop_only": 1425
+   "flop": 1389,
+   "turn": 1029,
+   "river": 692,
+   "preflop_only": 1443
   },
   "vpip": {
-   "player_hands": 12502,
-   "vpip": 4198,
+   "player_hands": 12677,
+   "vpip": 4264,
    "pct": 33.6
   },
   "rfi": {
-   "opps": 8071,
-   "raises": 3592,
+   "opps": 8195,
+   "raises": 3650,
    "pct": 44.5
   },
   "threebet_vs_rfi": {
-   "opps": 4747,
-   "threebets": 507,
+   "opps": 4807,
+   "threebets": 513,
    "pct": 10.7
   },
   "flop_cbet": {
-   "opps": 1339,
-   "cbets": 845,
-   "pct": 63.1
+   "opps": 1362,
+   "cbets": 861,
+   "pct": 63.2
   }
  },
  "by_tier": {
@@ -125,81 +125,81 @@
    }
   },
   "unknown_buyin": {
-   "streams_done": 16,
-   "hours_scraped": 60.03,
-   "hands_exported": 1417,
-   "hands_parsed_ok": 1417,
-   "headers_ok": 1417,
+   "streams_done": 17,
+   "hours_scraped": 62.04,
+   "hands_exported": 1463,
+   "hands_parsed_ok": 1463,
+   "headers_ok": 1463,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.6,
+   "hands_per_video_hour": 23.58,
    "streets": {
-    "flop": 661,
-    "turn": 489,
-    "preflop_only": 756,
-    "river": 319
+    "flop": 689,
+    "turn": 510,
+    "preflop_only": 774,
+    "river": 334
    },
    "vpip": {
-    "player_hands": 5961,
-    "vpip": 2046,
-    "pct": 34.3
+    "player_hands": 6136,
+    "vpip": 2112,
+    "pct": 34.4
    },
    "rfi": {
-    "opps": 3902,
-    "raises": 1726,
-    "pct": 44.2
+    "opps": 4026,
+    "raises": 1784,
+    "pct": 44.3
    },
    "threebet_vs_rfi": {
-    "opps": 2157,
-    "threebets": 233,
+    "opps": 2217,
+    "threebets": 239,
     "pct": 10.8
    },
    "flop_cbet": {
-    "opps": 669,
-    "cbets": 415,
-    "pct": 62.0
+    "opps": 692,
+    "cbets": 431,
+    "pct": 62.3
    }
   }
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 28,
-   "hours_scraped": 119.31,
-   "hands_exported": 2786,
-   "hands_parsed_ok": 2786,
-   "headers_ok": 2786,
+   "streams_done": 29,
+   "hours_scraped": 121.31,
+   "hands_exported": 2832,
+   "hands_parsed_ok": 2832,
+   "headers_ok": 2832,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.35,
+   "hands_per_video_hour": 23.34,
    "streets": {
-    "flop": 1361,
-    "turn": 1008,
-    "river": 677,
-    "preflop_only": 1425
+    "flop": 1389,
+    "turn": 1029,
+    "river": 692,
+    "preflop_only": 1443
    },
    "vpip": {
-    "player_hands": 12502,
-    "vpip": 4198,
+    "player_hands": 12677,
+    "vpip": 4264,
     "pct": 33.6
    },
    "rfi": {
-    "opps": 8071,
-    "raises": 3592,
+    "opps": 8195,
+    "raises": 3650,
     "pct": 44.5
    },
    "threebet_vs_rfi": {
-    "opps": 4747,
-    "threebets": 507,
+    "opps": 4807,
+    "threebets": 513,
     "pct": 10.7
    },
    "flop_cbet": {
-    "opps": 1339,
-    "cbets": 845,
-    "pct": 63.1
+    "opps": 1362,
+    "cbets": 861,
+    "pct": 63.2
    }
   }
  },
@@ -1085,12 +1085,44 @@
     "T": 3953
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 31,
+   "video_id": "v0GHqjoS6Go",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Poker Masters 2026 | Event #4 - Final Table with Nick Palma & Andrew Lichtenberger",
+   "hours": 2.0,
+   "hands_exported": 46,
+   "hands_parsed_ok": 46,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 37.7,
+   "rfi_pct": 46.8,
+   "threebet_pct": 10.0,
+   "flop_cbet_pct": 69.6,
+   "card_rank_counts": {
+    "2": 1285,
+    "3": 1135,
+    "4": 2296,
+    "5": 1646,
+    "6": 1417,
+    "7": 2210,
+    "8": 1733,
+    "9": 2162,
+    "A": 2781,
+    "J": 2756,
+    "K": 2241,
+    "Q": 3141,
+    "T": 2152
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 28,
- "hours_scraped": 119.31,
- "hands_exported": 2786,
- "hands_parsed": 2786,
+ "total_streams_done": 29,
+ "hours_scraped": 121.31,
+ "hands_exported": 2832,
+ "hands_parsed": 2832,
  "duplicate_card_count": 0
 }
