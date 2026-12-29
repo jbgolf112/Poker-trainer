@@ -1,0 +1,3283 @@
+PokerStars Hand #DdKOB_X5BA8-0001: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 558s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (409000 in chips)
+Seat 2: BRO. WILSON (112000 in chips)
+Seat 3: SEWARD (114000 in chips)
+Seat 4: PERRY (565000 in chips)
+Seat 5: NEGREANU (358000 in chips)
+Seat 6: LIVSCHITZ (85000 in chips)
+Seat 7: ZAVOROTNIJS (479000 in chips)
+ZAVOROTNIJS: posts the ante 8000
+LIVSCHITZ: posts small blind 4000
+ZAVOROTNIJS: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to AUSMUS [9c 6h]
+Dealt to BRO. WILSON [Js 6d]
+Dealt to SEWARD [9d 2s]
+Dealt to PERRY [Qd 5c]
+Dealt to NEGREANU [Kc 2c]
+Dealt to LIVSCHITZ [Qh 6c]
+Dealt to ZAVOROTNIJS [8s 4c]
+AUSMUS: folds
+BRO. WILSON: folds
+SEWARD: folds
+PERRY: folds
+NEGREANU: raises 16000 to 16000
+LIVSCHITZ: folds
+ZAVOROTNIJS: calls 8000
+*** FLOP *** [Jc Ks 9h]
+ZAVOROTNIJS: checks
+NEGREANU: checks
+*** TURN *** [Jc Ks 9h] [Jd]
+ZAVOROTNIJS: checks
+NEGREANU: bets 11000
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Board [Jc Ks 9h Jd]
+Seat 1: AUSMUS showed [9c 6h]
+Seat 2: BRO. WILSON showed [Js 6d]
+Seat 3: SEWARD showed [9d 2s]
+Seat 4: PERRY showed [Qd 5c]
+Seat 5: NEGREANU showed [Kc 2c]
+Seat 6: LIVSCHITZ showed [Qh 6c]
+Seat 7: ZAVOROTNIJS showed [8s 4c]
+
+PokerStars Hand #DdKOB_X5BA8-0002: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 685s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BRO. WILSON (112000 in chips)
+Seat 2: SEWARD (114000 in chips)
+Seat 3: PERRY (565000 in chips)
+Seat 4: NEGREANU (386000 in chips)
+Seat 5: LIVSCHITZ (81000 in chips)
+Seat 6: ZAVOROTNIJS (455000 in chips)
+Seat 7: AUSMUS (409000 in chips)
+AUSMUS: posts the ante 8000
+ZAVOROTNIJS: posts small blind 4000
+AUSMUS: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [5d 2h]
+Dealt to SEWARD [8s 2s]
+Dealt to PERRY [6c 5h]
+Dealt to NEGREANU [6s 5c]
+Dealt to LIVSCHITZ [Qc Ts]
+Dealt to ZAVOROTNIJS [Qd 3d]
+Dealt to AUSMUS [Kc Qh]
+BRO. WILSON: folds
+SEWARD: folds
+PERRY: folds
+NEGREANU: folds
+LIVSCHITZ: raises 81000 to 81000 and is all-in
+ZAVOROTNIJS: folds
+AUSMUS: calls 73000
+*** FLOP *** [9c 7c 7d]
+AUSMUS: checks
+*** TURN *** [9c 7c 7d] [Ad]
+AUSMUS: checks
+*** RIVER *** [9c 7c 7d Ad] [7s]
+*** SUMMARY ***
+Board [9c 7c 7d Ad 7s]
+Seat 1: BRO. WILSON showed [5d 2h]
+Seat 2: SEWARD showed [8s 2s]
+Seat 3: PERRY showed [6c 5h]
+Seat 4: NEGREANU showed [6s 5c]
+Seat 5: LIVSCHITZ showed [Qc Ts]
+Seat 6: ZAVOROTNIJS showed [Qd 3d]
+Seat 7: AUSMUS showed [Kc Qh]
+
+PokerStars Hand #DdKOB_X5BA8-0003: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 931s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PERRY (565000 in chips)
+Seat 2: NEGREANU (386000 in chips)
+Seat 3: ZAVOROTNIJS (451000 in chips)
+Seat 4: AUSMUS (490000 in chips)
+Seat 5: BRO. WILSON (220000 in chips)
+Seat 6: SEWARD (10000 in chips)
+SEWARD: posts the ante 8000
+BRO. WILSON: posts small blind 4000
+SEWARD: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to PERRY [Kd 2s]
+Dealt to NEGREANU [Js 5s]
+Dealt to ZAVOROTNIJS [Qh Td]
+Dealt to AUSMUS [Ad Ks]
+Dealt to BRO. WILSON [8d 6s]
+Dealt to SEWARD [Ac 8c]
+AUSMUS: calls 8000
+PERRY: folds
+NEGREANU: folds
+ZAVOROTNIJS: raises 16000 to 16000
+AUSMUS: raises 48000 to 48000
+BRO. WILSON: folds
+SEWARD: calls -6000
+ZAVOROTNIJS: folds
+*** FLOP *** [3c Jd 4h]
+SEWARD: checks
+AUSMUS: checks
+*** TURN *** [3c Jd 4h] [8s]
+SEWARD: checks
+AUSMUS: checks
+*** RIVER *** [3c Jd 4h 8s] [Jh]
+*** SUMMARY ***
+Board [3c Jd 4h 8s Jh]
+Seat 1: PERRY showed [Kd 2s]
+Seat 2: NEGREANU showed [Js 5s]
+Seat 3: ZAVOROTNIJS showed [Qh Td]
+Seat 4: AUSMUS showed [Ad Ks]
+Seat 5: BRO. WILSON showed [8d 6s]
+Seat 6: SEWARD showed [Ac 8c]
+
+PokerStars Hand #DdKOB_X5BA8-0004: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1062s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (386000 in chips)
+Seat 2: ZAVOROTNIJS (435000 in chips)
+Seat 3: AUSMUS (490000 in chips)
+Seat 4: BRO. WILSON (216000 in chips)
+Seat 5: SEWARD (30000 in chips)
+Seat 6: PERRY (565000 in chips)
+PERRY: posts the ante 8000
+SEWARD: posts small blind 4000
+PERRY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to NEGREANU [9h 7d]
+Dealt to ZAVOROTNIJS [6d 2c]
+Dealt to AUSMUS [6c 3d]
+Dealt to BRO. WILSON [Qd Qc]
+Dealt to SEWARD [Kh 8d]
+Dealt to PERRY [Jc 5d]
+NEGREANU: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: raises 18000 to 18000
+SEWARD: raises 30000 to 30000 and is all-in
+PERRY: folds
+BRO. WILSON: calls 12000
+*** FLOP *** [6h Js 9s]
+BRO. WILSON: checks
+*** TURN *** [6h Js 9s] [Tc]
+BRO. WILSON: checks
+*** SUMMARY ***
+Board [6h Js 9s Tc]
+Seat 1: NEGREANU showed [9h 7d]
+Seat 2: ZAVOROTNIJS showed [6d 2c]
+Seat 3: AUSMUS showed [6c 3d]
+Seat 4: BRO. WILSON showed [Qd Qc]
+Seat 5: SEWARD showed [Kh 8d]
+Seat 6: PERRY showed [Jc 5d]
+
+PokerStars Hand #DdKOB_X5BA8-0005: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1194s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAVOROTNIJS (435000 in chips)
+Seat 2: AUSMUS (490000 in chips)
+Seat 3: BRO. WILSON (262000 in chips)
+Seat 4: PERRY (549000 in chips)
+Seat 5: NEGREANU (386000 in chips)
+NEGREANU: posts the ante 8000
+PERRY: posts small blind 4000
+NEGREANU: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [Kh 7h]
+Dealt to AUSMUS [8c 6c]
+Dealt to BRO. WILSON [9h 5d]
+Dealt to PERRY [Qd 8s]
+Dealt to NEGREANU [As 2c]
+ZAVOROTNIJS: raises 16000 to 16000
+AUSMUS: folds
+BRO. WILSON: folds
+PERRY: folds
+NEGREANU: raises 60000 to 60000
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Seat 1: ZAVOROTNIJS showed [Kh 7h]
+Seat 2: AUSMUS showed [8c 6c]
+Seat 3: BRO. WILSON showed [9h 5d]
+Seat 4: PERRY showed [Qd 8s]
+Seat 5: NEGREANU showed [As 2c]
+
+PokerStars Hand #DdKOB_X5BA8-0006: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1297s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ZAVOROTNIJS (419000 in chips)
+Seat 2: AUSMUS (490000 in chips)
+Seat 3: BRO. WILSON (262000 in chips)
+Seat 4: PERRY (545000 in chips)
+Seat 5: NEGREANU (406000 in chips)
+Seat 6: LEHR (218000 in chips)
+LEHR: posts the ante 8000
+NEGREANU: posts small blind 4000
+LEHR: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [Qd 8c]
+Dealt to AUSMUS [9d 5d]
+Dealt to BRO. WILSON [Jh 6d]
+Dealt to PERRY [Ad 2c]
+Dealt to NEGREANU [7s 7h]
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: folds
+PERRY: raises 16000 to 16000
+NEGREANU: calls 12000
+LEHR: folds
+*** FLOP *** [4c As Qc]
+NEGREANU: checks
+PERRY: checks
+*** TURN *** [4c As Qc] [7c]
+NEGREANU: bets 20000
+PERRY: calls 20000
+*** RIVER *** [4c As Qc 7c] [Th]
+NEGREANU: bets 40000
+PERRY: calls 40000
+*** SUMMARY ***
+Board [4c As Qc 7c Th]
+Seat 1: ZAVOROTNIJS showed [Qd 8c]
+Seat 2: AUSMUS showed [9d 5d]
+Seat 3: BRO. WILSON showed [Jh 6d]
+Seat 4: PERRY showed [Ad 2c]
+Seat 5: NEGREANU showed [7s 7h]
+Seat 6: LEHR
+
+PokerStars Hand #DdKOB_X5BA8-0007: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1549s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (490000 in chips)
+Seat 2: BRO. WILSON (262000 in chips)
+Seat 3: PERRY (469000 in chips)
+Seat 4: NEGREANU (498000 in chips)
+Seat 5: LEHR (202000 in chips)
+Seat 6: ZAVOROTNIJS (419000 in chips)
+ZAVOROTNIJS: posts the ante 8000
+LEHR: posts small blind 4000
+ZAVOROTNIJS: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Ac 8h]
+Dealt to BRO. WILSON [9s 3s]
+Dealt to PERRY [Ah Kh]
+Dealt to NEGREANU [8d 3h]
+Dealt to LEHR [Qs 4d]
+AUSMUS: folds
+BRO. WILSON: folds
+PERRY: raises 16000 to 16000
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: calls 8000
+*** FLOP *** [Tc 2c 5s]
+ZAVOROTNIJS: checks
+PERRY: bets 12000
+ZAVOROTNIJS: calls 12000
+*** TURN *** [Tc 2c 5s] [Ks]
+ZAVOROTNIJS: checks
+PERRY: bets 68000
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Board [Tc 2c 5s Ks]
+Seat 1: AUSMUS showed [Ac 8h]
+Seat 2: BRO. WILSON showed [9s 3s]
+Seat 3: PERRY showed [Ah Kh]
+Seat 4: NEGREANU showed [8d 3h]
+Seat 5: LEHR showed [Qs 4d]
+Seat 6: ZAVOROTNIJS
+
+PokerStars Hand #DdKOB_X5BA8-0008: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1744s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BRO. WILSON (262000 in chips)
+Seat 2: PERRY (509000 in chips)
+Seat 3: NEGREANU (498000 in chips)
+Seat 4: LEHR (198000 in chips)
+Seat 5: ZAVOROTNIJS (383000 in chips)
+Seat 6: AUSMUS (490000 in chips)
+AUSMUS: posts the ante 8000
+ZAVOROTNIJS: posts small blind 4000
+AUSMUS: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [Th Td]
+Dealt to PERRY [Kc 5c]
+Dealt to NEGREANU [Ks 7c]
+Dealt to LEHR [Qh Js]
+Dealt to ZAVOROTNIJS [Qs 4s]
+Dealt to AUSMUS [6s 5d]
+BRO. WILSON: raises 17000 to 17000
+PERRY: folds
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: calls 9000
+*** FLOP *** [8d 5s 9h]
+AUSMUS: checks
+BRO. WILSON: bets 35000
+AUSMUS: calls 35000
+*** TURN *** [8d 5s 9h] [Jd]
+AUSMUS: checks
+BRO. WILSON: bets 55000
+AUSMUS: folds
+*** SUMMARY ***
+Board [8d 5s 9h Jd]
+Seat 1: BRO. WILSON showed [Th Td]
+Seat 2: PERRY showed [Kc 5c]
+Seat 3: NEGREANU showed [Ks 7c]
+Seat 4: LEHR showed [Qh Js]
+Seat 5: ZAVOROTNIJS showed [Qs 4s]
+Seat 6: AUSMUS showed [6s 5d]
+
+PokerStars Hand #DdKOB_X5BA8-0009: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1941s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PERRY (509000 in chips)
+Seat 2: NEGREANU (498000 in chips)
+Seat 3: LEHR (198000 in chips)
+Seat 4: ZAVOROTNIJS (379000 in chips)
+Seat 5: AUSMUS (430000 in chips)
+Seat 6: BRO. WILSON (326000 in chips)
+BRO. WILSON: posts the ante 8000
+AUSMUS: posts small blind 4000
+BRO. WILSON: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to PERRY [6s 4d]
+Dealt to NEGREANU [8h 7h]
+Dealt to LEHR [Qc 7s]
+Dealt to ZAVOROTNIJS [9h 3d]
+Dealt to AUSMUS [Kc 5s]
+PERRY: folds
+NEGREANU: raises 16000 to 16000
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: calls 8000
+*** FLOP *** [8c Ks Jd]
+BRO. WILSON: checks
+NEGREANU: bets 16000
+BRO. WILSON: folds
+*** SUMMARY ***
+Board [8c Ks Jd]
+Seat 1: PERRY showed [6s 4d]
+Seat 2: NEGREANU showed [8h 7h]
+Seat 3: LEHR showed [Qc 7s]
+Seat 4: ZAVOROTNIJS showed [9h 3d]
+Seat 5: AUSMUS showed [Kc 5s]
+Seat 6: BRO. WILSON
+
+PokerStars Hand #DdKOB_X5BA8-0010: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2030s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: NEGREANU (526000 in chips)
+Seat 2: LEHR (198000 in chips)
+Seat 3: ZAVOROTNIJS (379000 in chips)
+Seat 4: AUSMUS (426000 in chips)
+Seat 5: BRO. WILSON (302000 in chips)
+Seat 6: PERRY (509000 in chips)
+PERRY: posts the ante 8000
+BRO. WILSON: posts small blind 4000
+PERRY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Qd 2c]
+Dealt to LEHR [Kh 3c]
+Dealt to ZAVOROTNIJS [9c 5h]
+Dealt to AUSMUS [Ts 3d]
+Dealt to BRO. WILSON [7s 6d]
+Dealt to PERRY [7c 5c]
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: calls 4000
+PERRY: checks
+*** FLOP *** [8s 6s Tc]
+BRO. WILSON: checks
+PERRY: bets 24000
+BRO. WILSON: calls 24000
+*** TURN *** [8s 6s Tc] [4h]
+BRO. WILSON: checks
+PERRY: bets 72000
+BRO. WILSON: folds
+*** SUMMARY ***
+Board [8s 6s Tc 4h]
+Seat 1: NEGREANU showed [Qd 2c]
+Seat 2: LEHR showed [Kh 3c]
+Seat 3: ZAVOROTNIJS showed [9c 5h]
+Seat 4: AUSMUS showed [Ts 3d]
+Seat 5: BRO. WILSON showed [7s 6d]
+Seat 6: PERRY showed [7c 5c]
+
+PokerStars Hand #DdKOB_X5BA8-0011: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2296s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LEHR (198000 in chips)
+Seat 2: ZAVOROTNIJS (379000 in chips)
+Seat 3: AUSMUS (426000 in chips)
+Seat 4: BRO. WILSON (270000 in chips)
+Seat 5: PERRY (541000 in chips)
+Seat 6: NEGREANU (526000 in chips)
+NEGREANU: posts the ante 8000
+PERRY: posts small blind 4000
+NEGREANU: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [Ad Ts]
+Dealt to AUSMUS [6s 3d]
+Dealt to BRO. WILSON [Qh 8d]
+Dealt to PERRY [Tc 2h]
+Dealt to NEGREANU [Jh 8s]
+LEHR: folds
+ZAVOROTNIJS: raises 16000 to 16000
+AUSMUS: folds
+BRO. WILSON: folds
+PERRY: folds
+NEGREANU: calls 8000
+*** FLOP *** [Th Jd 7d]
+NEGREANU: checks
+ZAVOROTNIJS: bets 24000
+NEGREANU: calls 24000
+*** TURN *** [Th Jd 7d] [Qd]
+NEGREANU: checks
+ZAVOROTNIJS: checks
+*** RIVER *** [Th Jd 7d Qd] [6c]
+NEGREANU: bets 10000
+ZAVOROTNIJS: calls 10000
+*** SUMMARY ***
+Board [Th Jd 7d Qd 6c]
+Seat 1: LEHR
+Seat 2: ZAVOROTNIJS showed [Ad Ts]
+Seat 3: AUSMUS showed [6s 3d]
+Seat 4: BRO. WILSON showed [Qh 8d]
+Seat 5: PERRY showed [Tc 2h]
+Seat 6: NEGREANU showed [Jh 8s]
+
+PokerStars Hand #DdKOB_X5BA8-0012: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2512s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ZAVOROTNIJS (329000 in chips)
+Seat 2: AUSMUS (426000 in chips)
+Seat 3: BRO. WILSON (270000 in chips)
+Seat 4: PERRY (537000 in chips)
+Seat 5: NEGREANU (580000 in chips)
+Seat 6: LEHR (198000 in chips)
+LEHR: posts the ante 8000
+NEGREANU: posts small blind 4000
+LEHR: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [7h 3d]
+Dealt to AUSMUS [Ts 9c]
+Dealt to BRO. WILSON [Qd Js]
+Dealt to PERRY [Tc 6d]
+Dealt to NEGREANU [Qs 5s]
+Dealt to LEHR [Kh 5c]
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: raises 17000 to 17000
+PERRY: folds
+NEGREANU: folds
+LEHR: calls 9000
+*** FLOP *** [Ac 4c 9h]
+LEHR: checks
+BRO. WILSON: bets 13000
+LEHR: folds
+*** SUMMARY ***
+Board [Ac 4c 9h]
+Seat 1: ZAVOROTNIJS showed [7h 3d]
+Seat 2: AUSMUS showed [Ts 9c]
+Seat 3: BRO. WILSON showed [Qd Js]
+Seat 4: PERRY showed [Tc 6d]
+Seat 5: NEGREANU showed [Qs 5s]
+Seat 6: LEHR showed [Kh 5c]
+
+PokerStars Hand #DdKOB_X5BA8-0013: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2623s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (426000 in chips)
+Seat 2: BRO. WILSON (299000 in chips)
+Seat 3: PERRY (537000 in chips)
+Seat 4: NEGREANU (576000 in chips)
+Seat 5: LEHR (173000 in chips)
+Seat 6: ZAVOROTNIJS (329000 in chips)
+ZAVOROTNIJS: posts the ante 8000
+LEHR: posts small blind 4000
+ZAVOROTNIJS: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to AUSMUS [5s 3s]
+Dealt to BRO. WILSON [Qc 7c]
+Dealt to PERRY [8h 2h]
+Dealt to NEGREANU [6d 4s]
+Dealt to LEHR [Js 6h]
+Dealt to ZAVOROTNIJS [Kd 4d]
+AUSMUS: folds
+BRO. WILSON: folds
+PERRY: folds
+NEGREANU: folds
+LEHR: calls 4000
+ZAVOROTNIJS: checks
+*** FLOP *** [Qd Jd 9d]
+LEHR: bets 9000
+ZAVOROTNIJS: calls 9000
+*** TURN *** [Qd Jd 9d] [3c]
+LEHR: checks
+ZAVOROTNIJS: bets 30000
+LEHR: folds
+*** SUMMARY ***
+Board [Qd Jd 9d 3c]
+Seat 1: AUSMUS showed [5s 3s]
+Seat 2: BRO. WILSON showed [Qc 7c]
+Seat 3: PERRY showed [8h 2h]
+Seat 4: NEGREANU showed [6d 4s]
+Seat 5: LEHR showed [Js 6h]
+Seat 6: ZAVOROTNIJS showed [Kd 4d]
+
+PokerStars Hand #DdKOB_X5BA8-0014: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 2773s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BRO. WILSON (299000 in chips)
+Seat 2: PERRY (537000 in chips)
+Seat 3: NEGREANU (576000 in chips)
+Seat 4: LEHR (156000 in chips)
+Seat 5: ZAVOROTNIJS (346000 in chips)
+Seat 6: AUSMUS (426000 in chips)
+AUSMUS: posts the ante 10000
+ZAVOROTNIJS: posts small blind 5000
+AUSMUS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [Tc 9c]
+Dealt to PERRY [3d 2h]
+Dealt to NEGREANU [Ac 9s]
+Dealt to LEHR [Kd 8c]
+Dealt to ZAVOROTNIJS [As 6s]
+Dealt to AUSMUS [Qs 8d]
+BRO. WILSON: raises 20000 to 20000
+PERRY: folds
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: calls 10000
+*** FLOP *** [4s Ad 6d]
+AUSMUS: checks
+BRO. WILSON: bets 25000
+AUSMUS: folds
+*** SUMMARY ***
+Board [4s Ad 6d]
+Seat 1: BRO. WILSON showed [Tc 9c]
+Seat 2: PERRY showed [3d 2h]
+Seat 3: NEGREANU showed [Ac 9s]
+Seat 4: LEHR showed [Kd 8c]
+Seat 5: ZAVOROTNIJS showed [As 6s]
+Seat 6: AUSMUS showed [Qs 8d]
+
+PokerStars Hand #DdKOB_X5BA8-0015: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3009s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KATZ (174000 in chips)
+Seat 2: PERRY (537000 in chips)
+Seat 3: NEGREANU (576000 in chips)
+Seat 4: LEHR (156000 in chips)
+Seat 5: ZAVOROTNIJS (341000 in chips)
+Seat 6: AUSMUS (396000 in chips)
+Seat 7: BRO. WILSON (334000 in chips)
+BRO. WILSON: posts the ante 10000
+AUSMUS: posts small blind 5000
+BRO. WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LEHR [8c 6c]
+Dealt to ZAVOROTNIJS [Ah 7d]
+Dealt to AUSMUS [Kc Qh]
+Dealt to BRO. WILSON [As 7s]
+KATZ: folds
+PERRY: folds
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: raises 23000 to 23000
+AUSMUS: calls 18000
+BRO. WILSON: calls 13000
+*** FLOP *** [7h 5c Kd]
+AUSMUS: checks
+BRO. WILSON: checks
+ZAVOROTNIJS: bets 21000
+AUSMUS: raises 62000 to 62000
+BRO. WILSON: folds
+ZAVOROTNIJS: calls 41000
+*** TURN *** [7h 5c Kd] [8d]
+AUSMUS: bets 77000
+ZAVOROTNIJS: calls 77000
+*** RIVER *** [7h 5c Kd 8d] [Js]
+AUSMUS: bets 179000
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Board [7h 5c Kd 8d Js]
+Seat 1: KATZ
+Seat 2: PERRY
+Seat 3: NEGREANU
+Seat 4: LEHR showed [8c 6c]
+Seat 5: ZAVOROTNIJS showed [Ah 7d]
+Seat 6: AUSMUS showed [Kc Qh]
+Seat 7: BRO. WILSON showed [As 7s]
+
+PokerStars Hand #DdKOB_X5BA8-0016: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3381s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PERRY (537000 in chips)
+Seat 2: NEGREANU (576000 in chips)
+Seat 3: LEHR (156000 in chips)
+Seat 4: ZAVOROTNIJS (179000 in chips)
+Seat 5: AUSMUS (591000 in chips)
+Seat 6: BRO. WILSON (301000 in chips)
+Seat 7: KATZ (174000 in chips)
+KATZ: posts the ante 10000
+BRO. WILSON: posts small blind 5000
+KATZ: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to PERRY [Qc 2d]
+Dealt to NEGREANU [Jh Jc]
+Dealt to LEHR [9s 3h]
+Dealt to ZAVOROTNIJS [6c 4h]
+Dealt to AUSMUS [5h 5c]
+Dealt to BRO. WILSON [Kc 7d]
+Dealt to KATZ [Js 8c]
+PERRY: folds
+NEGREANU: raises 20000 to 20000
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: calls 20000
+BRO. WILSON: folds
+KATZ: calls 10000
+*** FLOP *** [8h 4c 9h]
+KATZ: checks
+NEGREANU: bets 25000
+AUSMUS: calls 25000
+KATZ: folds
+*** TURN *** [8h 4c 9h] [7h]
+NEGREANU: checks
+AUSMUS: checks
+*** RIVER *** [8h 4c 9h 7h] [4s]
+NEGREANU: bets 30000
+AUSMUS: folds
+*** SUMMARY ***
+Board [8h 4c 9h 7h 4s]
+Seat 1: PERRY showed [Qc 2d]
+Seat 2: NEGREANU showed [Jh Jc]
+Seat 3: LEHR showed [9s 3h]
+Seat 4: ZAVOROTNIJS showed [6c 4h]
+Seat 5: AUSMUS showed [5h 5c]
+Seat 6: BRO. WILSON showed [Kc 7d]
+Seat 7: KATZ showed [Js 8c]
+
+PokerStars Hand #DdKOB_X5BA8-0017: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3627s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (656000 in chips)
+Seat 2: LEHR (156000 in chips)
+Seat 3: ZAVOROTNIJS (179000 in chips)
+Seat 4: AUSMUS (546000 in chips)
+Seat 5: BRO. WILSON (296000 in chips)
+Seat 6: KATZ (144000 in chips)
+Seat 7: PERRY (537000 in chips)
+PERRY: posts the ante 10000
+KATZ: posts small blind 5000
+PERRY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to NEGREANU [7s 5d]
+Dealt to ZAVOROTNIJS [Jh 7d]
+Dealt to AUSMUS [Js 2h]
+Dealt to BRO. WILSON [Ac 3h]
+Dealt to KATZ [Ks 2s]
+Dealt to PERRY [9c 8h]
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: raises 22000 to 22000
+KATZ: folds
+PERRY: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [7s 5d]
+Seat 2: LEHR
+Seat 3: ZAVOROTNIJS showed [Jh 7d]
+Seat 4: AUSMUS showed [Js 2h]
+Seat 5: BRO. WILSON showed [Ac 3h]
+Seat 6: KATZ showed [Ks 2s]
+Seat 7: PERRY showed [9c 8h]
+
+PokerStars Hand #DdKOB_X5BA8-0018: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3718s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LEHR (156000 in chips)
+Seat 2: ZAVOROTNIJS (179000 in chips)
+Seat 3: AUSMUS (546000 in chips)
+Seat 4: BRO. WILSON (321000 in chips)
+Seat 5: KATZ (139000 in chips)
+Seat 6: PERRY (517000 in chips)
+Seat 7: NEGREANU (656000 in chips)
+NEGREANU: posts the ante 10000
+PERRY: posts small blind 5000
+NEGREANU: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LEHR [Js 2h]
+Dealt to ZAVOROTNIJS [8d 5d]
+Dealt to AUSMUS [9s 5s]
+Dealt to BRO. WILSON [8h 8c]
+Dealt to KATZ [Kd 6d]
+Dealt to PERRY [Th 6s]
+Dealt to NEGREANU [7h 4s]
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: raises 20000 to 20000
+KATZ: folds
+PERRY: folds
+NEGREANU: raises 75000 to 75000
+BRO. WILSON: calls 55000
+*** FLOP *** [Jd As 9h]
+NEGREANU: checks
+BRO. WILSON: checks
+*** TURN *** [Jd As 9h] [Ad]
+NEGREANU: bets 50000
+BRO. WILSON: folds
+*** SUMMARY ***
+Board [Jd As 9h Ad]
+Seat 1: LEHR showed [Js 2h]
+Seat 2: ZAVOROTNIJS showed [8d 5d]
+Seat 3: AUSMUS showed [9s 5s]
+Seat 4: BRO. WILSON showed [8h 8c]
+Seat 5: KATZ showed [Kd 6d]
+Seat 6: PERRY showed [Th 6s]
+Seat 7: NEGREANU showed [7h 4s]
+
+PokerStars Hand #DdKOB_X5BA8-0019: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3897s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZAVOROTNIJS (179000 in chips)
+Seat 2: AUSMUS (546000 in chips)
+Seat 3: BRO. WILSON (246000 in chips)
+Seat 4: KATZ (139000 in chips)
+Seat 5: PERRY (512000 in chips)
+Seat 6: NEGREANU (736000 in chips)
+Seat 7: LEHR (156000 in chips)
+LEHR: posts the ante 10000
+NEGREANU: posts small blind 5000
+LEHR: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [Ac Jd]
+Dealt to AUSMUS [6d 6c]
+Dealt to BRO. WILSON [Th 3s]
+Dealt to KATZ [8h 7h]
+Dealt to PERRY [8c 3d]
+Dealt to NEGREANU [As 9d]
+Dealt to LEHR [Qc 5s]
+ZAVOROTNIJS: raises 20000 to 20000
+AUSMUS: calls 20000
+BRO. WILSON: folds
+KATZ: calls 20000
+PERRY: folds
+NEGREANU: folds
+LEHR: calls 10000
+*** FLOP *** [4c Ah 6s]
+LEHR: checks
+ZAVOROTNIJS: bets 13000
+AUSMUS: calls 13000
+KATZ: calls 13000
+LEHR: folds
+*** TURN *** [4c Ah 6s] [4s]
+ZAVOROTNIJS: bets 30000
+AUSMUS: calls 30000
+KATZ: folds
+*** RIVER *** [4c Ah 6s 4s] [2h]
+ZAVOROTNIJS: bets 45000
+AUSMUS: raises 116000 to 116000
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Board [4c Ah 6s 4s 2h]
+Seat 1: ZAVOROTNIJS showed [Ac Jd]
+Seat 2: AUSMUS showed [6d 6c]
+Seat 3: BRO. WILSON showed [Th 3s]
+Seat 4: KATZ showed [8h 7h]
+Seat 5: PERRY showed [8c 3d]
+Seat 6: NEGREANU showed [As 9d]
+Seat 7: LEHR showed [Qc 5s]
+
+PokerStars Hand #DdKOB_X5BA8-0020: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4265s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (722000 in chips)
+Seat 2: BRO. WILSON (246000 in chips)
+Seat 3: KATZ (106000 in chips)
+Seat 4: PERRY (512000 in chips)
+Seat 5: NEGREANU (731000 in chips)
+Seat 6: LEHR (126000 in chips)
+Seat 7: ZAVOROTNIJS (71000 in chips)
+ZAVOROTNIJS: posts the ante 10000
+LEHR: posts small blind 5000
+ZAVOROTNIJS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Ah 6s]
+Dealt to BRO. WILSON [Js 5s]
+Dealt to KATZ [Qd Th]
+Dealt to PERRY [Qc 2d]
+Dealt to NEGREANU [Kd 7d]
+Dealt to LEHR [Ad 4d]
+Dealt to ZAVOROTNIJS [9h 2s]
+AUSMUS: folds
+BRO. WILSON: folds
+KATZ: folds
+PERRY: folds
+NEGREANU: raises 20000 to 20000
+LEHR: raises 105000 to 105000
+ZAVOROTNIJS: folds
+LEHR: raises 115000 to 115000
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: AUSMUS showed [Ah 6s]
+Seat 2: BRO. WILSON showed [Js 5s]
+Seat 3: KATZ showed [Qd Th]
+Seat 4: PERRY showed [Qc 2d]
+Seat 5: NEGREANU showed [Kd 7d]
+Seat 6: LEHR showed [Ad 4d]
+Seat 7: ZAVOROTNIJS showed [9h 2s]
+
+PokerStars Hand #DdKOB_X5BA8-0021: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4380s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BRO. WILSON (246000 in chips)
+Seat 2: KATZ (106000 in chips)
+Seat 3: PERRY (512000 in chips)
+Seat 4: NEGREANU (711000 in chips)
+Seat 5: LEHR (166000 in chips)
+Seat 6: ZAVOROTNIJS (51000 in chips)
+Seat 7: AUSMUS (722000 in chips)
+AUSMUS: posts the ante 10000
+ZAVOROTNIJS: posts small blind 5000
+AUSMUS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to PERRY [Th 2s]
+Dealt to ZAVOROTNIJS [8c 5s]
+Dealt to AUSMUS [Qh 9s]
+BRO. WILSON: folds
+KATZ: folds
+PERRY: folds
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Seat 1: BRO. WILSON
+Seat 2: KATZ
+Seat 3: PERRY showed [Th 2s]
+Seat 4: NEGREANU
+Seat 5: LEHR
+Seat 6: ZAVOROTNIJS showed [8c 5s]
+Seat 7: AUSMUS showed [Qh 9s]
+
+PokerStars Hand #DdKOB_X5BA8-0022: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4454s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KATZ (106000 in chips)
+Seat 2: PERRY (512000 in chips)
+Seat 3: NEGREANU (711000 in chips)
+Seat 4: LEHR (166000 in chips)
+Seat 5: ZAVOROTNIJS (46000 in chips)
+Seat 6: AUSMUS (727000 in chips)
+Seat 7: BRO. WILSON (246000 in chips)
+BRO. WILSON: posts the ante 10000
+AUSMUS: posts small blind 5000
+BRO. WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KATZ [Kc 6d]
+Dealt to PERRY [Qh 2d]
+Dealt to NEGREANU [Tc 8s]
+Dealt to ZAVOROTNIJS [Ah 5d]
+Dealt to AUSMUS [Qd 5c]
+Dealt to BRO. WILSON [7s 6c]
+KATZ: folds
+PERRY: folds
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: raises 46000 to 46000 and is all-in
+AUSMUS: folds
+BRO. WILSON: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [Kc 6d]
+Seat 2: PERRY showed [Qh 2d]
+Seat 3: NEGREANU showed [Tc 8s]
+Seat 4: LEHR
+Seat 5: ZAVOROTNIJS showed [Ah 5d]
+Seat 6: AUSMUS showed [Qd 5c]
+Seat 7: BRO. WILSON showed [7s 6c]
+
+PokerStars Hand #DdKOB_X5BA8-0023: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4552s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PERRY (512000 in chips)
+Seat 2: NEGREANU (711000 in chips)
+Seat 3: LEHR (166000 in chips)
+Seat 4: ZAVOROTNIJS (71000 in chips)
+Seat 5: AUSMUS (722000 in chips)
+Seat 6: BRO. WILSON (226000 in chips)
+Seat 7: KATZ (106000 in chips)
+KATZ: posts the ante 10000
+BRO. WILSON: posts small blind 5000
+KATZ: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to PERRY [Qs Td]
+Dealt to NEGREANU [Kc 6h]
+Dealt to LEHR [Js 7c]
+Dealt to ZAVOROTNIJS [5s 4d]
+Dealt to AUSMUS [4h 3s]
+Dealt to BRO. WILSON [3h 2h]
+Dealt to KATZ [Qd Jd]
+PERRY: folds
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: calls 5000
+KATZ: raises 96000 to 96000 and is all-in
+BRO. WILSON: folds
+*** SUMMARY ***
+Seat 1: PERRY showed [Qs Td]
+Seat 2: NEGREANU showed [Kc 6h]
+Seat 3: LEHR showed [Js 7c]
+Seat 4: ZAVOROTNIJS showed [5s 4d]
+Seat 5: AUSMUS showed [4h 3s]
+Seat 6: BRO. WILSON showed [3h 2h]
+Seat 7: KATZ showed [Qd Jd]
+
+PokerStars Hand #DdKOB_X5BA8-0024: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4637s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: NEGREANU (711000 in chips)
+Seat 2: LEHR (166000 in chips)
+Seat 3: ZAVOROTNIJS (71000 in chips)
+Seat 4: AUSMUS (722000 in chips)
+Seat 5: BRO. WILSON (216000 in chips)
+Seat 6: KATZ (116000 in chips)
+Seat 7: PERRY (512000 in chips)
+PERRY: posts the ante 10000
+KATZ: posts small blind 5000
+PERRY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to NEGREANU [7c 2h]
+Dealt to LEHR [5d 4d]
+Dealt to ZAVOROTNIJS [Qs 6h]
+Dealt to AUSMUS [Ah 8c]
+Dealt to BRO. WILSON [Ts 7s]
+Dealt to KATZ [8h 6d]
+Dealt to PERRY [Qc Jd]
+NEGREANU: folds
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: raises 20000 to 20000
+BRO. WILSON: folds
+KATZ: folds
+PERRY: calls 10000
+*** FLOP *** [6c Qd 9c]
+PERRY: checks
+AUSMUS: bets 12000
+PERRY: calls 12000
+*** TURN *** [6c Qd 9c] [Ks]
+PERRY: checks
+AUSMUS: checks
+*** RIVER *** [6c Qd 9c Ks] [7d]
+PERRY: bets 23000
+AUSMUS: folds
+*** SUMMARY ***
+Board [6c Qd 9c Ks 7d]
+Seat 1: NEGREANU showed [7c 2h]
+Seat 2: LEHR showed [5d 4d]
+Seat 3: ZAVOROTNIJS showed [Qs 6h]
+Seat 4: AUSMUS showed [Ah 8c]
+Seat 5: BRO. WILSON showed [Ts 7s]
+Seat 6: KATZ showed [8h 6d]
+Seat 7: PERRY showed [Qc Jd]
+
+PokerStars Hand #DdKOB_X5BA8-0025: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4853s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LEHR (166000 in chips)
+Seat 2: ZAVOROTNIJS (71000 in chips)
+Seat 3: AUSMUS (690000 in chips)
+Seat 4: BRO. WILSON (216000 in chips)
+Seat 5: KATZ (111000 in chips)
+Seat 6: PERRY (549000 in chips)
+Seat 7: NEGREANU (711000 in chips)
+NEGREANU: posts the ante 10000
+PERRY: posts small blind 5000
+NEGREANU: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LEHR [Ad 2d]
+Dealt to ZAVOROTNIJS [5s 4c]
+Dealt to AUSMUS [Kc 8d]
+Dealt to BRO. WILSON [Th 4d]
+Dealt to KATZ [6d 3s]
+Dealt to PERRY [Tc 9d]
+Dealt to NEGREANU [Qh 8c]
+LEHR: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: folds
+KATZ: folds
+PERRY: calls 5000
+NEGREANU: checks
+*** FLOP *** [Kd Ah Js]
+PERRY: bets 10000
+NEGREANU: calls 10000
+*** TURN *** [Kd Ah Js] [7c]
+PERRY: bets 50000
+NEGREANU: folds
+*** SUMMARY ***
+Board [Kd Ah Js 7c]
+Seat 1: LEHR showed [Ad 2d]
+Seat 2: ZAVOROTNIJS showed [5s 4c]
+Seat 3: AUSMUS showed [Kc 8d]
+Seat 4: BRO. WILSON showed [Th 4d]
+Seat 5: KATZ showed [6d 3s]
+Seat 6: PERRY showed [Tc 9d]
+Seat 7: NEGREANU showed [Qh 8c]
+
+PokerStars Hand #DdKOB_X5BA8-0026: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5047s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZAVOROTNIJS (71000 in chips)
+Seat 2: AUSMUS (690000 in chips)
+Seat 3: BRO. WILSON (216000 in chips)
+Seat 4: KATZ (111000 in chips)
+Seat 5: PERRY (579000 in chips)
+Seat 6: NEGREANU (681000 in chips)
+Seat 7: LEHR (166000 in chips)
+LEHR: posts the ante 10000
+NEGREANU: posts small blind 5000
+LEHR: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [8c 3s]
+Dealt to AUSMUS [6d 4s]
+Dealt to BRO. WILSON [5h 3d]
+Dealt to KATZ [Ad 4h]
+Dealt to PERRY [Kh 5c]
+Dealt to NEGREANU [Qs 5s]
+Dealt to LEHR [7h 2d]
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: folds
+KATZ: folds
+PERRY: folds
+NEGREANU: calls 5000
+LEHR: checks
+*** FLOP *** [Td 2s 2c]
+NEGREANU: checks
+LEHR: bets 10000
+NEGREANU: folds
+*** SUMMARY ***
+Board [Td 2s 2c]
+Seat 1: ZAVOROTNIJS showed [8c 3s]
+Seat 2: AUSMUS showed [6d 4s]
+Seat 3: BRO. WILSON showed [5h 3d]
+Seat 4: KATZ showed [Ad 4h]
+Seat 5: PERRY showed [Kh 5c]
+Seat 6: NEGREANU showed [Qs 5s]
+Seat 7: LEHR showed [7h 2d]
+
+PokerStars Hand #DdKOB_X5BA8-0027: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5151s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (690000 in chips)
+Seat 2: BRO. WILSON (216000 in chips)
+Seat 3: KATZ (111000 in chips)
+Seat 4: PERRY (579000 in chips)
+Seat 5: NEGREANU (671000 in chips)
+Seat 6: LEHR (176000 in chips)
+Seat 7: ZAVOROTNIJS (71000 in chips)
+ZAVOROTNIJS: posts the ante 10000
+LEHR: posts small blind 5000
+ZAVOROTNIJS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Th 7h]
+Dealt to BRO. WILSON [Qd 3d]
+Dealt to KATZ [Jc 8h]
+Dealt to PERRY [Kc 6d]
+Dealt to NEGREANU [As Tc]
+Dealt to LEHR [7s 3h]
+AUSMUS: folds
+BRO. WILSON: folds
+KATZ: folds
+PERRY: folds
+NEGREANU: raises 20000 to 20000
+LEHR: folds
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Seat 1: AUSMUS showed [Th 7h]
+Seat 2: BRO. WILSON showed [Qd 3d]
+Seat 3: KATZ showed [Jc 8h]
+Seat 4: PERRY showed [Kc 6d]
+Seat 5: NEGREANU showed [As Tc]
+Seat 6: LEHR showed [7s 3h]
+Seat 7: ZAVOROTNIJS
+
+PokerStars Hand #DdKOB_X5BA8-0028: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5229s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BRO. WILSON (216000 in chips)
+Seat 2: KATZ (111000 in chips)
+Seat 3: PERRY (579000 in chips)
+Seat 4: NEGREANU (696000 in chips)
+Seat 5: LEHR (171000 in chips)
+Seat 6: ZAVOROTNIJS (51000 in chips)
+Seat 7: AUSMUS (690000 in chips)
+AUSMUS: posts the ante 10000
+ZAVOROTNIJS: posts small blind 5000
+AUSMUS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [Js 5c]
+Dealt to KATZ [Kd 3d]
+Dealt to PERRY [Ah 2d]
+Dealt to NEGREANU [As 5h]
+Dealt to LEHR [Jd Jc]
+Dealt to ZAVOROTNIJS [Qh 8s]
+Dealt to AUSMUS [Ad Ac]
+BRO. WILSON: folds
+KATZ: folds
+PERRY: folds
+NEGREANU: raises 25000 to 25000
+LEHR: raises 160000 to 160000
+ZAVOROTNIJS: folds
+AUSMUS: calls 150000
+NEGREANU: folds
+*** FLOP *** [7d 3h Ts]
+AUSMUS: bets 11000
+LEHR: calls 11000 and is all-in
+*** TURN *** [7d 3h Ts] [Tc]
+AUSMUS: checks
+*** RIVER *** [7d 3h Ts Tc] [8d]
+*** SUMMARY ***
+Board [7d 3h Ts Tc 8d]
+Seat 1: BRO. WILSON showed [Js 5c]
+Seat 2: KATZ showed [Kd 3d]
+Seat 3: PERRY showed [Ah 2d]
+Seat 4: NEGREANU showed [As 5h]
+Seat 5: LEHR showed [Jd Jc]
+Seat 6: ZAVOROTNIJS showed [Qh 8s]
+Seat 7: AUSMUS showed [Ad Ac]
+
+PokerStars Hand #DdKOB_X5BA8-0029: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5414s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KATZ (111000 in chips)
+Seat 2: PERRY (579000 in chips)
+Seat 3: NEGREANU (671000 in chips)
+Seat 4: ZAVOROTNIJS (46000 in chips)
+Seat 5: AUSMUS (891000 in chips)
+Seat 6: BRO. WILSON (216000 in chips)
+BRO. WILSON: posts the ante 10000
+AUSMUS: posts small blind 5000
+BRO. WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KATZ [8h 8c]
+Dealt to PERRY [Ks 2s]
+Dealt to NEGREANU [As 3h]
+Dealt to ZAVOROTNIJS [8s 7d]
+Dealt to AUSMUS [Js 3s]
+Dealt to BRO. WILSON [6s 2d]
+KATZ: raises 111000 to 111000 and is all-in
+PERRY: folds
+NEGREANU: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [8h 8c]
+Seat 2: PERRY showed [Ks 2s]
+Seat 3: NEGREANU showed [As 3h]
+Seat 4: ZAVOROTNIJS showed [8s 7d]
+Seat 5: AUSMUS showed [Js 3s]
+Seat 6: BRO. WILSON showed [6s 2d]
+
+PokerStars Hand #DdKOB_X5BA8-0030: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 5762s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: AUSMUS (1073000 in chips)
+Seat 2: BRO. WILSON (190000 in chips)
+Seat 3: BRA. WILSON (473000 in chips)
+Seat 4: PERRY (610000 in chips)
+Seat 5: NEGREANU (646000 in chips)
+NEGREANU: posts the ante 12000
+PERRY: posts small blind 6000
+NEGREANU: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [5d 4c]
+Dealt to BRA. WILSON [9c 4s]
+Dealt to PERRY [Qd 7c]
+Dealt to NEGREANU [Jd Ts]
+AUSMUS: folds
+BRO. WILSON: folds
+BRA. WILSON: folds
+PERRY: calls 6000
+NEGREANU: checks
+*** FLOP *** [6h 2d As]
+PERRY: checks
+NEGREANU: checks
+*** TURN *** [6h 2d As] [8h]
+PERRY: checks
+NEGREANU: checks
+*** RIVER *** [6h 2d As 8h] [5h]
+PERRY: checks
+NEGREANU: checks
+*** SUMMARY ***
+Board [6h 2d As 8h 5h]
+Seat 1: AUSMUS
+Seat 2: BRO. WILSON showed [5d 4c]
+Seat 3: BRA. WILSON showed [9c 4s]
+Seat 4: PERRY showed [Qd 7c]
+Seat 5: NEGREANU showed [Jd Ts]
+
+PokerStars Hand #DdKOB_X5BA8-0031: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 5966s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRO. WILSON (190000 in chips)
+Seat 2: BRA. WILSON (473000 in chips)
+Seat 3: PERRY (634000 in chips)
+Seat 4: NEGREANU (622000 in chips)
+Seat 5: AUSMUS (1073000 in chips)
+AUSMUS: posts the ante 12000
+NEGREANU: posts small blind 6000
+AUSMUS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [Ah 6s]
+Dealt to BRA. WILSON [8s 5d]
+Dealt to PERRY [8d 3h]
+Dealt to NEGREANU [Kd 7d]
+Dealt to AUSMUS [Jc 7c]
+BRO. WILSON: folds
+BRA. WILSON: folds
+PERRY: folds
+NEGREANU: calls 6000
+AUSMUS: checks
+*** FLOP *** [4c 3s Th]
+NEGREANU: checks
+AUSMUS: checks
+*** TURN *** [4c 3s Th] [Tc]
+NEGREANU: checks
+AUSMUS: checks
+*** RIVER *** [4c 3s Th Tc] [Kc]
+NEGREANU: bets 12000
+AUSMUS: raises 60000 to 60000
+NEGREANU: calls 48000
+*** SUMMARY ***
+Board [4c 3s Th Tc Kc]
+Seat 1: BRO. WILSON showed [Ah 6s]
+Seat 2: BRA. WILSON showed [8s 5d]
+Seat 3: PERRY showed [8d 3h]
+Seat 4: NEGREANU showed [Kd 7d]
+Seat 5: AUSMUS showed [Jc 7c]
+
+PokerStars Hand #DdKOB_X5BA8-0032: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6157s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRA. WILSON (473000 in chips)
+Seat 2: PERRY (634000 in chips)
+Seat 3: NEGREANU (550000 in chips)
+Seat 4: AUSMUS (1145000 in chips)
+Seat 5: BRO. WILSON (190000 in chips)
+BRO. WILSON: posts the ante 12000
+AUSMUS: posts small blind 6000
+BRO. WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BRA. WILSON [8c 6h]
+Dealt to PERRY [Jh 4h]
+Dealt to NEGREANU [7c 3d]
+Dealt to AUSMUS [Th 4s]
+Dealt to BRO. WILSON [Js Jc]
+BRA. WILSON: folds
+PERRY: folds
+NEGREANU: folds
+AUSMUS: folds
+*** SUMMARY ***
+Seat 1: BRA. WILSON showed [8c 6h]
+Seat 2: PERRY showed [Jh 4h]
+Seat 3: NEGREANU showed [7c 3d]
+Seat 4: AUSMUS showed [Th 4s]
+Seat 5: BRO. WILSON showed [Js Jc]
+
+PokerStars Hand #DdKOB_X5BA8-0033: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6242s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PERRY (634000 in chips)
+Seat 2: NEGREANU (550000 in chips)
+Seat 3: AUSMUS (1139000 in chips)
+Seat 4: BRO. WILSON (196000 in chips)
+Seat 5: BRA. WILSON (473000 in chips)
+BRA. WILSON: posts the ante 12000
+BRO. WILSON: posts small blind 6000
+BRA. WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PERRY [7c 4c]
+Dealt to NEGREANU [Jd Jc]
+Dealt to AUSMUS [Ac 8s]
+Dealt to BRO. WILSON [5s 2c]
+Dealt to BRA. WILSON [Qs 6s]
+PERRY: folds
+NEGREANU: raises 25000 to 25000
+AUSMUS: folds
+BRO. WILSON: folds
+BRA. WILSON: calls 13000
+*** FLOP *** [7h 3h Js]
+BRA. WILSON: checks
+NEGREANU: bets 18000
+BRA. WILSON: raises 70000 to 70000
+NEGREANU: calls 52000
+*** TURN *** [7h 3h Js] [2h]
+BRA. WILSON: checks
+NEGREANU: checks
+*** RIVER *** [7h 3h Js 2h] [7s]
+BRA. WILSON: checks
+NEGREANU: bets 70000
+BRA. WILSON: folds
+*** SUMMARY ***
+Board [7h 3h Js 2h 7s]
+Seat 1: PERRY showed [7c 4c]
+Seat 2: NEGREANU showed [Jd Jc]
+Seat 3: AUSMUS showed [Ac 8s]
+Seat 4: BRO. WILSON showed [5s 2c]
+Seat 5: BRA. WILSON showed [Qs 6s]
+
+PokerStars Hand #DdKOB_X5BA8-0034: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6587s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (663000 in chips)
+Seat 2: AUSMUS (1139000 in chips)
+Seat 3: BRO. WILSON (190000 in chips)
+Seat 4: BRA. WILSON (366000 in chips)
+Seat 5: PERRY (634000 in chips)
+PERRY: posts the ante 12000
+BRA. WILSON: posts small blind 6000
+PERRY: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Ts 2c]
+Dealt to AUSMUS [9h 3s]
+Dealt to BRO. WILSON [9c 8d]
+Dealt to BRA. WILSON [5d 4s]
+Dealt to PERRY [Kd 8s]
+NEGREANU: folds
+AUSMUS: folds
+BRO. WILSON: folds
+BRA. WILSON: calls 6000
+PERRY: checks
+*** FLOP *** [Js Ks Ac]
+BRA. WILSON: bets 24000
+PERRY: calls 24000
+*** TURN *** [Js Ks Ac] [Jc]
+BRA. WILSON: checks
+PERRY: bets 22000
+BRA. WILSON: folds
+*** SUMMARY ***
+Board [Js Ks Ac Jc]
+Seat 1: NEGREANU showed [Ts 2c]
+Seat 2: AUSMUS showed [9h 3s]
+Seat 3: BRO. WILSON showed [9c 8d]
+Seat 4: BRA. WILSON showed [5d 4s]
+Seat 5: PERRY showed [Kd 8s]
+
+PokerStars Hand #DdKOB_X5BA8-0035: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6816s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: AUSMUS (1139000 in chips)
+Seat 2: BRO. WILSON (190000 in chips)
+Seat 3: BRA. WILSON (330000 in chips)
+Seat 4: PERRY (670000 in chips)
+Seat 5: NEGREANU (663000 in chips)
+NEGREANU: posts the ante 12000
+PERRY: posts small blind 6000
+NEGREANU: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUSMUS [5d 3c]
+Dealt to BRO. WILSON [Tc 7c]
+Dealt to BRA. WILSON [6c 5h]
+Dealt to PERRY [As 7s]
+Dealt to NEGREANU [Ts 4s]
+AUSMUS: folds
+BRO. WILSON: folds
+BRA. WILSON: folds
+PERRY: calls 6000
+NEGREANU: checks
+*** FLOP *** [8s 8c 3s]
+PERRY: bets 12000
+NEGREANU: calls 12000
+*** TURN *** [8s 8c 3s] [Ac]
+PERRY: bets 40000
+NEGREANU: folds
+*** SUMMARY ***
+Board [8s 8c 3s Ac]
+Seat 1: AUSMUS showed [5d 3c]
+Seat 2: BRO. WILSON showed [Tc 7c]
+Seat 3: BRA. WILSON showed [6c 5h]
+Seat 4: PERRY showed [As 7s]
+Seat 5: NEGREANU showed [Ts 4s]
+
+PokerStars Hand #DdKOB_X5BA8-0036: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 7017s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRO. WILSON (190000 in chips)
+Seat 2: BRA. WILSON (330000 in chips)
+Seat 3: PERRY (706000 in chips)
+Seat 4: NEGREANU (627000 in chips)
+Seat 5: AUSMUS (1139000 in chips)
+AUSMUS: posts the ante 12000
+NEGREANU: posts small blind 6000
+AUSMUS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BRA. WILSON [7d 7c]
+Dealt to AUSMUS [6c 4s]
+BRO. WILSON: folds
+BRA. WILSON: raises 25000 to 25000
+PERRY: folds
+NEGREANU: folds
+AUSMUS: calls 13000
+*** FLOP *** [Js Ts 5h]
+AUSMUS: checks
+BRA. WILSON: checks
+*** TURN *** [Js Ts 5h] [3c]
+AUSMUS: bets 75000
+BRA. WILSON: folds
+*** SUMMARY ***
+Board [Js Ts 5h 3c]
+Seat 1: BRO. WILSON
+Seat 2: BRA. WILSON showed [7d 7c]
+Seat 3: PERRY
+Seat 4: NEGREANU
+Seat 5: AUSMUS showed [6c 4s]
+
+PokerStars Hand #DdKOB_X5BA8-0037: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 7130s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BRA. WILSON (305000 in chips)
+Seat 2: PERRY (706000 in chips)
+Seat 3: NEGREANU (621000 in chips)
+Seat 4: AUSMUS (1170000 in chips)
+Seat 5: BRO. WILSON (190000 in chips)
+BRO. WILSON: posts the ante 12000
+AUSMUS: posts small blind 6000
+BRO. WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BRA. WILSON [Ac Qc]
+Dealt to PERRY [8c 3d]
+Dealt to NEGREANU [Qh 7s]
+Dealt to AUSMUS [9d 4d]
+Dealt to BRO. WILSON [Jh 9h]
+BRA. WILSON: raises 24000 to 24000
+PERRY: folds
+NEGREANU: folds
+AUSMUS: folds
+BRO. WILSON: calls 12000
+*** FLOP *** [3s 6h 3h]
+BRO. WILSON: checks
+BRA. WILSON: bets 16000
+BRO. WILSON: raises 40000 to 40000
+BRA. WILSON: calls 24000
+*** TURN *** [3s 6h 3h] [Kh]
+BRO. WILSON: checks
+BRA. WILSON: bets 35000
+BRO. WILSON: calls 35000
+*** RIVER *** [3s 6h 3h Kh] [9s]
+BRO. WILSON: checks
+BRA. WILSON: checks
+*** SUMMARY ***
+Board [3s 6h 3h Kh 9s]
+Seat 1: BRA. WILSON showed [Ac Qc]
+Seat 2: PERRY showed [8c 3d]
+Seat 3: NEGREANU showed [Qh 7s]
+Seat 4: AUSMUS showed [9d 4d]
+Seat 5: BRO. WILSON showed [Jh 9h]
+
+PokerStars Hand #DdKOB_X5BA8-0038: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7516s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BECKER (105000 in chips)
+Seat 2: ANDREWS (200000 in chips)
+Seat 3: MATEOS (1465000 in chips)
+Seat 4: PALMA (865000 in chips)
+Seat 5: MCKEEHEN (380000 in chips)
+Seat 6: WINTER (375000 in chips)
+WINTER: posts the ante 15000
+MCKEEHEN: posts small blind 10000
+WINTER: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Ts 6h]
+Dealt to WINTER [Jh 4h]
+BECKER: folds
+ANDREWS: folds
+MATEOS: folds
+PALMA: folds
+MCKEEHEN: calls 5000
+WINTER: raises 55000 to 55000
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: BECKER
+Seat 2: ANDREWS
+Seat 3: MATEOS
+Seat 4: PALMA
+Seat 5: MCKEEHEN showed [Ts 6h]
+Seat 6: WINTER showed [Jh 4h]
+
+PokerStars Hand #DdKOB_X5BA8-0039: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7569s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ANDREWS (200000 in chips)
+Seat 2: MATEOS (1465000 in chips)
+Seat 3: PALMA (865000 in chips)
+Seat 4: MCKEEHEN (365000 in chips)
+Seat 5: WINTER (390000 in chips)
+Seat 6: BECKER (105000 in chips)
+BECKER: posts the ante 15000
+WINTER: posts small blind 10000
+BECKER: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to ANDREWS [As 4h]
+Dealt to MATEOS [6c 4d]
+Dealt to PALMA [Td 4s]
+Dealt to MCKEEHEN [Js Ts]
+Dealt to WINTER [Th 8c]
+Dealt to BECKER [Tc 8d]
+ANDREWS: folds
+MATEOS: folds
+PALMA: folds
+MCKEEHEN: raises 30000 to 30000
+WINTER: folds
+BECKER: calls 15000
+*** FLOP *** [5c 6s 9s]
+BECKER: bets 60000 and is all-in
+MCKEEHEN: calls 60000
+*** TURN *** [5c 6s 9s] [5h]
+MCKEEHEN: checks
+*** SUMMARY ***
+Board [5c 6s 9s 5h]
+Seat 1: ANDREWS showed [As 4h]
+Seat 2: MATEOS showed [6c 4d]
+Seat 3: PALMA showed [Td 4s]
+Seat 4: MCKEEHEN showed [Js Ts]
+Seat 5: WINTER showed [Th 8c]
+Seat 6: BECKER showed [Tc 8d]
+
+PokerStars Hand #DdKOB_X5BA8-0040: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7814s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (825000 in chips)
+Seat 2: MCKEEHEN (550000 in chips)
+Seat 3: WINTER (380000 in chips)
+Seat 4: ANDREWS (170000 in chips)
+Seat 5: MATEOS (1465000 in chips)
+MATEOS: posts the ante 15000
+ANDREWS: posts small blind 10000
+MATEOS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PALMA [Kd 5d]
+Dealt to MCKEEHEN [Ah Tc]
+Dealt to WINTER [Qs 8s]
+Dealt to ANDREWS [6d 5h]
+Dealt to MATEOS [Jh 7d]
+PALMA: raises 30000 to 30000
+MCKEEHEN: raises 80000 to 80000
+WINTER: folds
+ANDREWS: folds
+MATEOS: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Kd 5d]
+Seat 2: MCKEEHEN showed [Ah Tc]
+Seat 3: WINTER showed [Qs 8s]
+Seat 4: ANDREWS showed [6d 5h]
+Seat 5: MATEOS showed [Jh 7d]
+
+PokerStars Hand #DdKOB_X5BA8-0041: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7911s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MCKEEHEN (620000 in chips)
+Seat 2: WINTER (380000 in chips)
+Seat 3: ANDREWS (160000 in chips)
+Seat 4: MATEOS (1435000 in chips)
+Seat 5: PALMA (795000 in chips)
+PALMA: posts the ante 15000
+MATEOS: posts small blind 10000
+PALMA: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [As 6c]
+Dealt to WINTER [8s 7c]
+Dealt to ANDREWS [Td 8h]
+Dealt to MATEOS [Kh 4s]
+Dealt to PALMA [Qc 9s]
+MCKEEHEN: folds
+WINTER: folds
+ANDREWS: folds
+MATEOS: calls 5000
+PALMA: checks
+*** FLOP *** [2h Ah Kc]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [2h Ah Kc] [Ts]
+MATEOS: bets 25000
+PALMA: folds
+*** SUMMARY ***
+Board [2h Ah Kc Ts]
+Seat 1: MCKEEHEN showed [As 6c]
+Seat 2: WINTER showed [8s 7c]
+Seat 3: ANDREWS showed [Td 8h]
+Seat 4: MATEOS showed [Kh 4s]
+Seat 5: PALMA showed [Qc 9s]
+
+PokerStars Hand #DdKOB_X5BA8-0042: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8052s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WINTER (380000 in chips)
+Seat 2: ANDREWS (160000 in chips)
+Seat 3: MATEOS (1465000 in chips)
+Seat 4: PALMA (765000 in chips)
+Seat 5: MCKEEHEN (620000 in chips)
+MCKEEHEN: posts the ante 15000
+PALMA: posts small blind 10000
+MCKEEHEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WINTER [Td 5c]
+Dealt to ANDREWS [Ah 8s]
+Dealt to MATEOS [6s 6h]
+Dealt to PALMA [7s 4d]
+Dealt to MCKEEHEN [5h 5d]
+WINTER: folds
+ANDREWS: raises 160000 to 160000 and is all-in
+MATEOS: calls 160000
+PALMA: folds
+MCKEEHEN: folds
+*** FLOP *** [2c Js 8c]
+MATEOS: checks
+*** TURN *** [2c Js 8c] [3s]
+MATEOS: checks
+*** RIVER *** [2c Js 8c 3s] [Th]
+*** SUMMARY ***
+Board [2c Js 8c 3s Th]
+Seat 1: WINTER showed [Td 5c]
+Seat 2: ANDREWS showed [Ah 8s]
+Seat 3: MATEOS showed [6s 6h]
+Seat 4: PALMA showed [7s 4d]
+Seat 5: MCKEEHEN showed [5h 5d]
+
+PokerStars Hand #DdKOB_X5BA8-0043: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8187s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ANDREWS (360000 in chips)
+Seat 2: MATEOS (1305000 in chips)
+Seat 3: PALMA (755000 in chips)
+Seat 4: MCKEEHEN (590000 in chips)
+Seat 5: WINTER (380000 in chips)
+WINTER: posts the ante 15000
+MCKEEHEN: posts small blind 10000
+WINTER: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to ANDREWS [4h 2s]
+Dealt to MATEOS [9s 3s]
+Dealt to PALMA [Ah 7d]
+Dealt to MCKEEHEN [6d 4s]
+Dealt to WINTER [Kc 4d]
+ANDREWS: folds
+MATEOS: folds
+PALMA: raises 35000 to 35000
+MCKEEHEN: folds
+WINTER: folds
+*** SUMMARY ***
+Seat 1: ANDREWS showed [4h 2s]
+Seat 2: MATEOS showed [9s 3s]
+Seat 3: PALMA showed [Ah 7d]
+Seat 4: MCKEEHEN showed [6d 4s]
+Seat 5: WINTER showed [Kc 4d]
+
+PokerStars Hand #DdKOB_X5BA8-0044: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8271s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (1305000 in chips)
+Seat 2: PALMA (795000 in chips)
+Seat 3: MCKEEHEN (580000 in chips)
+Seat 4: WINTER (350000 in chips)
+Seat 5: ANDREWS (360000 in chips)
+ANDREWS: posts the ante 15000
+WINTER: posts small blind 10000
+ANDREWS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kh Qs]
+Dealt to PALMA [9c 6h]
+Dealt to WINTER [Ac 7s]
+Dealt to ANDREWS [As 3s]
+MATEOS: calls 15000
+ANDREWS: checks
+MATEOS: raises 30000 to 30000
+PALMA: folds
+MCKEEHEN: folds
+WINTER: folds
+ANDREWS: calls 15000
+*** FLOP *** [2s 8c 5h]
+ANDREWS: checks
+MATEOS: checks
+*** TURN *** [2s 8c 5h] [7h]
+ANDREWS: checks
+MATEOS: checks
+*** RIVER *** [2s 8c 5h 7h] [Qc]
+ANDREWS: checks
+MATEOS: bets 60000
+ANDREWS: folds
+*** SUMMARY ***
+Board [2s 8c 5h 7h Qc]
+Seat 1: MATEOS showed [Kh Qs]
+Seat 2: PALMA showed [9c 6h]
+Seat 3: MCKEEHEN
+Seat 4: WINTER showed [Ac 7s]
+Seat 5: ANDREWS showed [As 3s]
+
+PokerStars Hand #DdKOB_X5BA8-0045: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8543s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WINTER (340000 in chips)
+Seat 2: MULLALY (675000 in chips)
+Seat 3: SMITH (390000 in chips)
+Seat 4: MATEOS (1360000 in chips)
+Seat 5: ZAKI (205000 in chips)
+Seat 6: OGANYAN (245000 in chips)
+Seat 7: WEISSMAN (800000 in chips)
+WEISSMAN: posts the ante 15000
+OGANYAN: posts small blind 10000
+WEISSMAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WINTER [4d 2h]
+Dealt to MULLALY [Jd 3c]
+Dealt to SMITH [8c 5c]
+Dealt to MATEOS [7d 6h]
+Dealt to ZAKI [Ac 5d]
+Dealt to OGANYAN [Tc 8d]
+Dealt to WEISSMAN [9s 9d]
+WINTER: folds
+MULLALY: folds
+SMITH: folds
+MATEOS: folds
+ZAKI: raises 205000 to 205000 and is all-in
+OGANYAN: folds
+WEISSMAN: calls 190000
+*** FLOP *** [Js 9h Jc]
+WEISSMAN: checks
+*** TURN *** [Js 9h Jc] [5s]
+WEISSMAN: checks
+*** SUMMARY ***
+Board [Js 9h Jc 5s]
+Seat 1: WINTER showed [4d 2h]
+Seat 2: MULLALY showed [Jd 3c]
+Seat 3: SMITH showed [8c 5c]
+Seat 4: MATEOS showed [7d 6h]
+Seat 5: ZAKI showed [Ac 5d]
+Seat 6: OGANYAN showed [Tc 8d]
+Seat 7: WEISSMAN showed [9s 9d]
+
+PokerStars Hand #DdKOB_X5BA8-0046: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8695s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MULLALY (675000 in chips)
+Seat 2: SMITH (390000 in chips)
+Seat 3: MATEOS (1360000 in chips)
+Seat 4: OGANYAN (235000 in chips)
+Seat 5: WEISSMAN (1015000 in chips)
+Seat 6: WINTER (340000 in chips)
+WINTER: posts the ante 15000
+WEISSMAN: posts small blind 10000
+WINTER: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MULLALY [7h 4h]
+Dealt to SMITH [Ac 8h]
+Dealt to MATEOS [4c 2d]
+Dealt to OGANYAN [Jh 5h]
+Dealt to WEISSMAN [6h 2c]
+Dealt to WINTER [As 9s]
+MULLALY: folds
+SMITH: raises 30000 to 30000
+MATEOS: folds
+OGANYAN: folds
+WEISSMAN: folds
+WINTER: calls 15000
+*** FLOP *** [Ah 3s 3c]
+WINTER: checks
+SMITH: bets 15000
+WINTER: raises 60000 to 60000
+SMITH: calls 45000
+*** TURN *** [Ah 3s 3c] [Jc]
+WINTER: checks
+SMITH: checks
+*** RIVER *** [Ah 3s 3c Jc] [8c]
+WINTER: checks
+SMITH: bets 140000
+WINTER: calls 140000
+*** SUMMARY ***
+Board [Ah 3s 3c Jc 8c]
+Seat 1: MULLALY showed [7h 4h]
+Seat 2: SMITH showed [Ac 8h]
+Seat 3: MATEOS showed [4c 2d]
+Seat 4: OGANYAN showed [Jh 5h]
+Seat 5: WEISSMAN showed [6h 2c]
+Seat 6: WINTER showed [As 9s]
+
+PokerStars Hand #DdKOB_X5BA8-0047: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9208s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SMITH (645000 in chips)
+Seat 2: MATEOS (1360000 in chips)
+Seat 3: OGANYAN (235000 in chips)
+Seat 4: WEISSMAN (1005000 in chips)
+Seat 5: WINTER (95000 in chips)
+Seat 6: MULLALY (675000 in chips)
+MULLALY: posts the ante 15000
+WINTER: posts small blind 10000
+MULLALY: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to SMITH [Jd 7s]
+Dealt to MATEOS [8d 2h]
+Dealt to OGANYAN [9h 2d]
+Dealt to WEISSMAN [Kc 7d]
+Dealt to WINTER [Tc 7c]
+Dealt to MULLALY [Ah 4d]
+SMITH: folds
+MATEOS: folds
+OGANYAN: folds
+WEISSMAN: raises 35000 to 35000
+WINTER: folds
+MULLALY: raises 145000 to 145000
+WEISSMAN: folds
+*** SUMMARY ***
+Seat 1: SMITH showed [Jd 7s]
+Seat 2: MATEOS showed [8d 2h]
+Seat 3: OGANYAN showed [9h 2d]
+Seat 4: WEISSMAN showed [Kc 7d]
+Seat 5: WINTER showed [Tc 7c]
+Seat 6: MULLALY showed [Ah 4d]
+
+PokerStars Hand #DdKOB_X5BA8-0048: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9370s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (1360000 in chips)
+Seat 2: OGANYAN (235000 in chips)
+Seat 3: WEISSMAN (970000 in chips)
+Seat 4: WINTER (85000 in chips)
+Seat 5: MULLALY (720000 in chips)
+Seat 6: SMITH (645000 in chips)
+SMITH: posts the ante 15000
+MULLALY: posts small blind 10000
+SMITH: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ad 4d]
+Dealt to WINTER [Jd 3s]
+Dealt to MULLALY [As 8d]
+MATEOS: raises 30000 to 30000
+OGANYAN: folds
+WEISSMAN: folds
+WINTER: folds
+MULLALY: folds
+SMITH: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Ad 4d]
+Seat 2: OGANYAN
+Seat 3: WEISSMAN
+Seat 4: WINTER showed [Jd 3s]
+Seat 5: MULLALY showed [As 8d]
+Seat 6: SMITH
+
+PokerStars Hand #DdKOB_X5BA8-0049: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9432s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: OGANYAN (235000 in chips)
+Seat 2: WEISSMAN (970000 in chips)
+Seat 3: WINTER (85000 in chips)
+Seat 4: MULLALY (710000 in chips)
+Seat 5: SMITH (615000 in chips)
+Seat 6: MATEOS (1400000 in chips)
+MATEOS: posts the ante 15000
+SMITH: posts small blind 10000
+MATEOS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to OGANYAN [Qc 2s]
+Dealt to WEISSMAN [5s 2c]
+Dealt to WINTER [Ah 6h]
+Dealt to MULLALY [6c 3s]
+Dealt to SMITH [Ad 9s]
+Dealt to MATEOS [Kd 4c]
+OGANYAN: folds
+WEISSMAN: folds
+WINTER: raises 80000 to 80000
+MULLALY: folds
+SMITH: calls 70000
+MATEOS: folds
+*** FLOP *** [8c Qh 9c]
+SMITH: calls 5000
+WINTER: calls 5000 and is all-in
+*** TURN *** [8c Qh 9c] [5c]
+SMITH: checks
+*** RIVER *** [8c Qh 9c 5c] [9d]
+*** SUMMARY ***
+Board [8c Qh 9c 5c 9d]
+Seat 1: OGANYAN showed [Qc 2s]
+Seat 2: WEISSMAN showed [5s 2c]
+Seat 3: WINTER showed [Ah 6h]
+Seat 4: MULLALY showed [6c 3s]
+Seat 5: SMITH showed [Ad 9s]
+Seat 6: MATEOS showed [Kd 4c]
+
+PokerStars Hand #DdKOB_X5BA8-0050: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9618s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WEISSMAN (970000 in chips)
+Seat 2: MULLALY (710000 in chips)
+Seat 3: SMITH (730000 in chips)
+Seat 4: MATEOS (1370000 in chips)
+Seat 5: OGANYAN (235000 in chips)
+OGANYAN: posts the ante 15000
+MATEOS: posts small blind 10000
+OGANYAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [Jc 6d]
+Dealt to MULLALY [Kc 7d]
+Dealt to SMITH [Js 5d]
+Dealt to MATEOS [Kh 8s]
+Dealt to OGANYAN [Ah 5h]
+WEISSMAN: folds
+MULLALY: folds
+SMITH: folds
+MATEOS: raises 220000 to 220000
+OGANYAN: calls 205000 and is all-in
+*** FLOP *** [9c 3c 4s]
+MATEOS: checks
+*** TURN *** [9c 3c 4s] [2d]
+MATEOS: checks
+*** SUMMARY ***
+Board [9c 3c 4s 2d]
+Seat 1: WEISSMAN showed [Jc 6d]
+Seat 2: MULLALY showed [Kc 7d]
+Seat 3: SMITH showed [Js 5d]
+Seat 4: MATEOS showed [Kh 8s]
+Seat 5: OGANYAN showed [Ah 5h]
+
+PokerStars Hand #DdKOB_X5BA8-0051: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9759s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BRO. WILSON (310000 in chips)
+Seat 2: MULLALY (710000 in chips)
+Seat 3: SMITH (730000 in chips)
+Seat 4: MATEOS (1150000 in chips)
+Seat 5: OGANYAN (455000 in chips)
+Seat 6: WEISSMAN (970000 in chips)
+WEISSMAN: posts the ante 15000
+OGANYAN: posts small blind 10000
+WEISSMAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [Qc 6c]
+Dealt to MULLALY [Tc 4c]
+Dealt to SMITH [4h 2c]
+Dealt to MATEOS [Kh 2d]
+Dealt to OGANYAN [Qs 9c]
+Dealt to WEISSMAN [Ad Jd]
+BRO. WILSON: folds
+MULLALY: folds
+SMITH: folds
+MATEOS: raises 30000 to 30000
+OGANYAN: folds
+WEISSMAN: calls 15000
+*** FLOP *** [Js 8h 6s]
+WEISSMAN: checks
+MATEOS: bets 30000
+WEISSMAN: raises 120000 to 120000
+MATEOS: folds
+*** SUMMARY ***
+Board [Js 8h 6s]
+Seat 1: BRO. WILSON showed [Qc 6c]
+Seat 2: MULLALY showed [Tc 4c]
+Seat 3: SMITH showed [4h 2c]
+Seat 4: MATEOS showed [Kh 2d]
+Seat 5: OGANYAN showed [Qs 9c]
+Seat 6: WEISSMAN showed [Ad Jd]
+
+PokerStars Hand #DdKOB_X5BA8-0052: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9916s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MULLALY (710000 in chips)
+Seat 2: SMITH (730000 in chips)
+Seat 3: MATEOS (1090000 in chips)
+Seat 4: OGANYAN (445000 in chips)
+Seat 5: WEISSMAN (1040000 in chips)
+Seat 6: BRO. WILSON (310000 in chips)
+BRO. WILSON: posts the ante 15000
+WEISSMAN: posts small blind 10000
+BRO. WILSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MULLALY [9s 4c]
+Dealt to SMITH [Td 6h]
+Dealt to MATEOS [Ad 7h]
+Dealt to OGANYAN [Qh Qd]
+Dealt to WEISSMAN [As 4d]
+Dealt to BRO. WILSON [Ks Jd]
+MULLALY: folds
+SMITH: folds
+MATEOS: raises 30000 to 30000
+OGANYAN: raises 85000 to 85000
+WEISSMAN: folds
+BRO. WILSON: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [9s 4c]
+Seat 2: SMITH showed [Td 6h]
+Seat 3: MATEOS showed [Ad 7h]
+Seat 4: OGANYAN showed [Qh Qd]
+Seat 5: WEISSMAN showed [As 4d]
+Seat 6: BRO. WILSON showed [Ks Jd]
+
+PokerStars Hand #DdKOB_X5BA8-0053: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 10012s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SMITH (730000 in chips)
+Seat 2: MATEOS (1060000 in chips)
+Seat 3: OGANYAN (515000 in chips)
+Seat 4: WEISSMAN (1030000 in chips)
+Seat 5: BRO. WILSON (280000 in chips)
+Seat 6: MULLALY (710000 in chips)
+MULLALY: posts the ante 15000
+BRO. WILSON: posts small blind 10000
+MULLALY: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to SMITH [8c 5h]
+Dealt to MATEOS [Qd 4c]
+Dealt to OGANYAN [As 9c]
+Dealt to WEISSMAN [3s 3d]
+Dealt to BRO. WILSON [Qh Td]
+Dealt to MULLALY [Js 4h]
+SMITH: folds
+MATEOS: folds
+OGANYAN: raises 30000 to 30000
+WEISSMAN: calls 30000
+BRO. WILSON: folds
+MULLALY: folds
+*** FLOP *** [Jh 2d 7s]
+OGANYAN: checks
+WEISSMAN: bets 25000
+OGANYAN: folds
+*** SUMMARY ***
+Board [Jh 2d 7s]
+Seat 1: SMITH showed [8c 5h]
+Seat 2: MATEOS showed [Qd 4c]
+Seat 3: OGANYAN showed [As 9c]
+Seat 4: WEISSMAN showed [3s 3d]
+Seat 5: BRO. WILSON showed [Qh Td]
+Seat 6: MULLALY showed [Js 4h]
+
+PokerStars Hand #DdKOB_X5BA8-0054: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10173s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (1060000 in chips)
+Seat 2: OGANYAN (485000 in chips)
+Seat 3: WEISSMAN (1100000 in chips)
+Seat 4: BRO. WILSON (270000 in chips)
+Seat 5: MULLALY (680000 in chips)
+Seat 6: SMITH (730000 in chips)
+SMITH: posts the ante 20000
+MULLALY: posts small blind 10000
+SMITH: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [9c 8d]
+Dealt to OGANYAN [Tc 4h]
+Dealt to WEISSMAN [Qh Qc]
+Dealt to BRO. WILSON [8h 3d]
+Dealt to MULLALY [Jc 7h]
+Dealt to SMITH [Ad Jh]
+MATEOS: folds
+OGANYAN: folds
+WEISSMAN: raises 40000 to 40000
+BRO. WILSON: folds
+MULLALY: folds
+SMITH: calls 20000
+*** FLOP *** [3c Kc 9d]
+SMITH: checks
+WEISSMAN: bets 25000
+SMITH: calls 25000
+*** TURN *** [3c Kc 9d] [5d]
+SMITH: checks
+WEISSMAN: checks
+*** RIVER *** [3c Kc 9d 5d] [9h]
+SMITH: checks
+WEISSMAN: bets 80000
+SMITH: folds
+*** SUMMARY ***
+Board [3c Kc 9d 5d 9h]
+Seat 1: MATEOS showed [9c 8d]
+Seat 2: OGANYAN showed [Tc 4h]
+Seat 3: WEISSMAN showed [Qh Qc]
+Seat 4: BRO. WILSON showed [8h 3d]
+Seat 5: MULLALY showed [Jc 7h]
+Seat 6: SMITH showed [Ad Jh]
+
+PokerStars Hand #DdKOB_X5BA8-0055: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10486s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: OGANYAN (485000 in chips)
+Seat 2: WEISSMAN (1195000 in chips)
+Seat 3: BRO. WILSON (270000 in chips)
+Seat 4: MULLALY (670000 in chips)
+Seat 5: SMITH (645000 in chips)
+Seat 6: MATEOS (1060000 in chips)
+MATEOS: posts the ante 20000
+SMITH: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to OGANYAN [Qc Jd]
+Dealt to WEISSMAN [7d 4h]
+Dealt to BRO. WILSON [Js 5s]
+Dealt to MULLALY [8h 6c]
+Dealt to SMITH [Ts Tc]
+Dealt to MATEOS [Ac 9s]
+OGANYAN: folds
+WEISSMAN: folds
+BRO. WILSON: folds
+MULLALY: folds
+SMITH: raises 70000 to 70000
+MATEOS: calls 50000
+*** FLOP *** [2s 7c 6s]
+SMITH: bets 90000
+MATEOS: calls 90000
+*** TURN *** [2s 7c 6s] [Kd]
+SMITH: bets 170000
+MATEOS: folds
+*** SUMMARY ***
+Board [2s 7c 6s Kd]
+Seat 1: OGANYAN showed [Qc Jd]
+Seat 2: WEISSMAN showed [7d 4h]
+Seat 3: BRO. WILSON showed [Js 5s]
+Seat 4: MULLALY showed [8h 6c]
+Seat 5: SMITH showed [Ts Tc]
+Seat 6: MATEOS showed [Ac 9s]
+
+PokerStars Hand #DdKOB_X5BA8-0056: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10747s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WEISSMAN (1195000 in chips)
+Seat 2: BRO. WILSON (270000 in chips)
+Seat 3: MULLALY (670000 in chips)
+Seat 4: SMITH (825000 in chips)
+Seat 5: MATEOS (880000 in chips)
+Seat 6: OGANYAN (485000 in chips)
+OGANYAN: posts the ante 20000
+MATEOS: posts small blind 10000
+OGANYAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [9h 2h]
+Dealt to BRO. WILSON [Qs 3d]
+Dealt to MULLALY [5s 5h]
+Dealt to MATEOS [Ah 7c]
+Dealt to OGANYAN [Qh 8s]
+WEISSMAN: folds
+BRO. WILSON: folds
+MULLALY: raises 45000 to 45000
+SMITH: folds
+MATEOS: folds
+OGANYAN: folds
+*** SUMMARY ***
+Seat 1: WEISSMAN showed [9h 2h]
+Seat 2: BRO. WILSON showed [Qs 3d]
+Seat 3: MULLALY showed [5s 5h]
+Seat 4: SMITH
+Seat 5: MATEOS showed [Ah 7c]
+Seat 6: OGANYAN showed [Qh 8s]
+
+PokerStars Hand #DdKOB_X5BA8-0057: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10836s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BRO. WILSON (270000 in chips)
+Seat 2: MULLALY (720000 in chips)
+Seat 3: SMITH (825000 in chips)
+Seat 4: MATEOS (870000 in chips)
+Seat 5: OGANYAN (445000 in chips)
+Seat 6: WEISSMAN (1195000 in chips)
+WEISSMAN: posts the ante 20000
+OGANYAN: posts small blind 10000
+WEISSMAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [8d 3h]
+Dealt to MULLALY [8s 7h]
+Dealt to SMITH [Jc 5s]
+Dealt to MATEOS [Jh 6d]
+Dealt to OGANYAN [Qd 7d]
+Dealt to WEISSMAN [7s 3c]
+BRO. WILSON: folds
+MULLALY: folds
+SMITH: folds
+MATEOS: folds
+OGANYAN: calls 10000
+WEISSMAN: raises 60000 to 60000
+OGANYAN: calls 40000
+*** FLOP *** [4s Ad 4h]
+OGANYAN: checks
+WEISSMAN: bets 35000
+OGANYAN: calls 35000
+*** TURN *** [4s Ad 4h] [Qh]
+OGANYAN: checks
+WEISSMAN: checks
+*** RIVER *** [4s Ad 4h Qh] [9d]
+OGANYAN: checks
+WEISSMAN: bets 105000
+OGANYAN: calls 105000
+*** SUMMARY ***
+Board [4s Ad 4h Qh 9d]
+Seat 1: BRO. WILSON showed [8d 3h]
+Seat 2: MULLALY showed [8s 7h]
+Seat 3: SMITH showed [Jc 5s]
+Seat 4: MATEOS showed [Jh 6d]
+Seat 5: OGANYAN showed [Qd 7d]
+Seat 6: WEISSMAN showed [7s 3c]
+
+PokerStars Hand #DdKOB_X5BA8-0058: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11392s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SMITH (925000 in chips)
+Seat 2: MATEOS (870000 in chips)
+Seat 3: OGANYAN (665000 in chips)
+Seat 4: WEISSMAN (935000 in chips)
+Seat 5: BRO. WILSON (210000 in chips)
+Seat 6: MULLALY (720000 in chips)
+MULLALY: posts the ante 20000
+BRO. WILSON: posts small blind 10000
+MULLALY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to SMITH [8d 2s]
+Dealt to MATEOS [Ad 5h]
+Dealt to OGANYAN [Th 6h]
+Dealt to WEISSMAN [7d 3c]
+Dealt to BRO. WILSON [8h 6c]
+Dealt to MULLALY [Qh Qd]
+SMITH: folds
+MATEOS: raises 40000 to 40000
+OGANYAN: folds
+WEISSMAN: folds
+BRO. WILSON: folds
+MULLALY: raises 180000 to 180000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: SMITH showed [8d 2s]
+Seat 2: MATEOS showed [Ad 5h]
+Seat 3: OGANYAN showed [Th 6h]
+Seat 4: WEISSMAN showed [7d 3c]
+Seat 5: BRO. WILSON showed [8h 6c]
+Seat 6: MULLALY showed [Qh Qd]
+
+PokerStars Hand #DdKOB_X5BA8-0059: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11508s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (830000 in chips)
+Seat 2: OGANYAN (665000 in chips)
+Seat 3: WEISSMAN (935000 in chips)
+Seat 4: BRO. WILSON (200000 in chips)
+Seat 5: MULLALY (770000 in chips)
+Seat 6: SMITH (925000 in chips)
+SMITH: posts the ante 20000
+MULLALY: posts small blind 10000
+SMITH: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [7s 2c]
+Dealt to OGANYAN [9s 9h]
+Dealt to WEISSMAN [8c 2d]
+Dealt to BRO. WILSON [Jh Tc]
+Dealt to MULLALY [Kd Kc]
+Dealt to SMITH [Qh 4s]
+MATEOS: folds
+OGANYAN: raises 40000 to 40000
+WEISSMAN: folds
+BRO. WILSON: folds
+MULLALY: raises 140000 to 140000
+SMITH: folds
+OGANYAN: raises 665000 to 665000 and is all-in
+MULLALY: calls 525000
+*** FLOP *** [3d Js 4h]
+MULLALY: checks
+*** TURN *** [3d Js 4h] [7h]
+MULLALY: checks
+*** RIVER *** [3d Js 4h 7h] [9d]
+*** SUMMARY ***
+Board [3d Js 4h 7h 9d]
+Seat 1: MATEOS showed [7s 2c]
+Seat 2: OGANYAN showed [9s 9h]
+Seat 3: WEISSMAN showed [8c 2d]
+Seat 4: BRO. WILSON showed [Jh Tc]
+Seat 5: MULLALY showed [Kd Kc]
+Seat 6: SMITH showed [Qh 4s]
+
+PokerStars Hand #DdKOB_X5BA8-0060: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11713s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: OGANYAN (1370000 in chips)
+Seat 2: WEISSMAN (935000 in chips)
+Seat 3: BRO. WILSON (200000 in chips)
+Seat 4: MULLALY (105000 in chips)
+Seat 5: SMITH (885000 in chips)
+Seat 6: MATEOS (830000 in chips)
+MATEOS: posts the ante 20000
+SMITH: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to OGANYAN [9s 6c]
+Dealt to WEISSMAN [Ah Js]
+Dealt to BRO. WILSON [7d 4c]
+Dealt to MULLALY [Tc 2d]
+Dealt to SMITH [6h 4d]
+Dealt to MATEOS [Kd 2s]
+OGANYAN: folds
+WEISSMAN: raises 40000 to 40000
+BRO. WILSON: folds
+MULLALY: folds
+SMITH: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: OGANYAN showed [9s 6c]
+Seat 2: WEISSMAN showed [Ah Js]
+Seat 3: BRO. WILSON showed [7d 4c]
+Seat 4: MULLALY showed [Tc 2d]
+Seat 5: SMITH showed [6h 4d]
+Seat 6: MATEOS showed [Kd 2s]
+
+PokerStars Hand #DdKOB_X5BA8-0061: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11800s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WEISSMAN (985000 in chips)
+Seat 2: BRO. WILSON (200000 in chips)
+Seat 3: MULLALY (105000 in chips)
+Seat 4: SMITH (875000 in chips)
+Seat 5: MATEOS (790000 in chips)
+Seat 6: OGANYAN (1370000 in chips)
+OGANYAN: posts the ante 20000
+MATEOS: posts small blind 10000
+OGANYAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [Ac 7s]
+Dealt to MULLALY [7h 7c]
+Dealt to SMITH [9h 4d]
+Dealt to MATEOS [Kc 2d]
+Dealt to OGANYAN [Jh 3s]
+WEISSMAN: folds
+BRO. WILSON: folds
+MULLALY: raises 100000 to 100000
+SMITH: folds
+MATEOS: folds
+OGANYAN: folds
+*** SUMMARY ***
+Seat 1: WEISSMAN
+Seat 2: BRO. WILSON showed [Ac 7s]
+Seat 3: MULLALY showed [7h 7c]
+Seat 4: SMITH showed [9h 4d]
+Seat 5: MATEOS showed [Kc 2d]
+Seat 6: OGANYAN showed [Jh 3s]
+
+PokerStars Hand #DdKOB_X5BA8-0062: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11858s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: BRO. WILSON (200000 in chips)
+Seat 2: MULLALY (155000 in chips)
+Seat 3: SMITH (875000 in chips)
+Seat 4: MATEOS (780000 in chips)
+Seat 5: OGANYAN (1330000 in chips)
+Seat 6: WEISSMAN (985000 in chips)
+WEISSMAN: posts the ante 20000
+OGANYAN: posts small blind 10000
+WEISSMAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BRO. WILSON [Kd 4h]
+Dealt to MULLALY [Td 2h]
+Dealt to SMITH [Ah 6h]
+Dealt to MATEOS [8d 5h]
+Dealt to OGANYAN [As 4d]
+Dealt to WEISSMAN [8h 2s]
+BRO. WILSON: folds
+MULLALY: folds
+SMITH: raises 50000 to 50000
+MATEOS: folds
+OGANYAN: folds
+WEISSMAN: folds
+*** SUMMARY ***
+Seat 1: BRO. WILSON showed [Kd 4h]
+Seat 2: MULLALY showed [Td 2h]
+Seat 3: SMITH showed [Ah 6h]
+Seat 4: MATEOS showed [8d 5h]
+Seat 5: OGANYAN showed [As 4d]
+Seat 6: WEISSMAN showed [8h 2s]
+
+PokerStars Hand #DdKOB_X5BA8-0063: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11931s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MULLALY (155000 in chips)
+Seat 2: SMITH (925000 in chips)
+Seat 3: MATEOS (780000 in chips)
+Seat 4: OGANYAN (1320000 in chips)
+Seat 5: WEISSMAN (945000 in chips)
+Seat 6: BRO. WILSON (200000 in chips)
+BRO. WILSON: posts the ante 20000
+WEISSMAN: posts small blind 10000
+BRO. WILSON: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qd 6h]
+Dealt to SMITH [9s 8d]
+Dealt to MATEOS [7c 5h]
+Dealt to OGANYAN [Tc 6c]
+Dealt to WEISSMAN [Kh 8h]
+Dealt to BRO. WILSON [Ks 3s]
+MULLALY: folds
+SMITH: folds
+MATEOS: folds
+OGANYAN: raises 40000 to 40000
+WEISSMAN: calls 30000
+BRO. WILSON: calls 20000
+*** FLOP *** [2h 8c Td]
+WEISSMAN: checks
+BRO. WILSON: checks
+OGANYAN: bets 35000
+WEISSMAN: calls 35000
+BRO. WILSON: folds
+*** TURN *** [2h 8c Td] [Th]
+WEISSMAN: checks
+OGANYAN: bets 140000
+WEISSMAN: calls 140000
+*** RIVER *** [2h 8c Td Th] [9c]
+WEISSMAN: checks
+OGANYAN: checks
+*** SUMMARY ***
+Board [2h 8c Td Th 9c]
+Seat 1: MULLALY showed [Qd 6h]
+Seat 2: SMITH showed [9s 8d]
+Seat 3: MATEOS showed [7c 5h]
+Seat 4: OGANYAN showed [Tc 6c]
+Seat 5: WEISSMAN showed [Kh 8h]
+Seat 6: BRO. WILSON showed [Ks 3s]
+
+PokerStars Hand #DdKOB_X5BA8-0064: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 12279s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SMITH (925000 in chips)
+Seat 2: MATEOS (780000 in chips)
+Seat 3: OGANYAN (1595000 in chips)
+Seat 4: WEISSMAN (730000 in chips)
+Seat 5: BRO. WILSON (140000 in chips)
+Seat 6: MULLALY (155000 in chips)
+MULLALY: posts the ante 20000
+BRO. WILSON: posts small blind 10000
+MULLALY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to SMITH [Tc 6c]
+Dealt to MATEOS [8d 5s]
+Dealt to OGANYAN [5d 2h]
+Dealt to WEISSMAN [7s 2s]
+Dealt to BRO. WILSON [7h 3d]
+Dealt to MULLALY [Jh 9c]
+SMITH: folds
+MATEOS: folds
+OGANYAN: folds
+WEISSMAN: folds
+BRO. WILSON: folds
+*** SUMMARY ***
+Seat 1: SMITH showed [Tc 6c]
+Seat 2: MATEOS showed [8d 5s]
+Seat 3: OGANYAN showed [5d 2h]
+Seat 4: WEISSMAN showed [7s 2s]
+Seat 5: BRO. WILSON showed [7h 3d]
+Seat 6: MULLALY showed [Jh 9c]
+
+PokerStars Hand #DdKOB_X5BA8-0065: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 12341s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (780000 in chips)
+Seat 2: OGANYAN (1595000 in chips)
+Seat 3: WEISSMAN (730000 in chips)
+Seat 4: BRO. WILSON (130000 in chips)
+Seat 5: MULLALY (165000 in chips)
+Seat 6: SMITH (925000 in chips)
+SMITH: posts the ante 20000
+MULLALY: posts small blind 10000
+SMITH: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [As 3c]
+Dealt to OGANYAN [Ks 4d]
+Dealt to WEISSMAN [6s 5d]
+Dealt to BRO. WILSON [6c 2c]
+Dealt to MULLALY [Jc 4s]
+Dealt to SMITH [Jd 6d]
+MATEOS: folds
+OGANYAN: folds
+WEISSMAN: folds
+BRO. WILSON: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [As 3c]
+Seat 2: OGANYAN showed [Ks 4d]
+Seat 3: WEISSMAN showed [6s 5d]
+Seat 4: BRO. WILSON showed [6c 2c]
+Seat 5: MULLALY showed [Jc 4s]
+Seat 6: SMITH showed [Jd 6d]
+
+PokerStars Hand #DdKOB_X5BA8-0066: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13007s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ANDREWS (900000 in chips)
+Seat 2: MCKEEHEN (1000000 in chips)
+Seat 3: AUSMUS (1170000 in chips)
+Seat 4: PALMA (715000 in chips)
+Seat 5: NEGREANU (590000 in chips)
+NEGREANU: posts the ante 25000
+PALMA: posts small blind 15000
+NEGREANU: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Ad 6h]
+Dealt to AUSMUS [9c 3d]
+Dealt to PALMA [Qc 4h]
+Dealt to NEGREANU [9s 2c]
+ANDREWS: folds
+MCKEEHEN: raises 50000 to 50000
+AUSMUS: folds
+PALMA: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: ANDREWS
+Seat 2: MCKEEHEN showed [Ad 6h]
+Seat 3: AUSMUS showed [9c 3d]
+Seat 4: PALMA showed [Qc 4h]
+Seat 5: NEGREANU showed [9s 2c]
+
+PokerStars Hand #DdKOB_X5BA8-0067: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13116s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MCKEEHEN (1065000 in chips)
+Seat 2: AUSMUS (1170000 in chips)
+Seat 3: PALMA (700000 in chips)
+Seat 4: NEGREANU (540000 in chips)
+Seat 5: ANDREWS (900000 in chips)
+ANDREWS: posts the ante 25000
+NEGREANU: posts small blind 15000
+ANDREWS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [6d 2s]
+Dealt to AUSMUS [Jc 2c]
+Dealt to PALMA [Ts 7s]
+Dealt to NEGREANU [Jd 6h]
+Dealt to ANDREWS [Kh Td]
+MCKEEHEN: folds
+AUSMUS: folds
+PALMA: folds
+NEGREANU: calls 10000
+ANDREWS: checks
+*** FLOP *** [7h Tc Qh]
+NEGREANU: checks
+ANDREWS: bets 25000
+NEGREANU: folds
+*** SUMMARY ***
+Board [7h Tc Qh]
+Seat 1: MCKEEHEN showed [6d 2s]
+Seat 2: AUSMUS showed [Jc 2c]
+Seat 3: PALMA showed [Ts 7s]
+Seat 4: NEGREANU showed [Jd 6h]
+Seat 5: ANDREWS showed [Kh Td]
+
+PokerStars Hand #DdKOB_X5BA8-0068: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13210s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: AUSMUS (1170000 in chips)
+Seat 2: PALMA (700000 in chips)
+Seat 3: NEGREANU (515000 in chips)
+Seat 4: ANDREWS (925000 in chips)
+Seat 5: MCKEEHEN (1065000 in chips)
+MCKEEHEN: posts the ante 25000
+ANDREWS: posts small blind 15000
+MCKEEHEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Kd 8h]
+Dealt to PALMA [Qs 2c]
+Dealt to NEGREANU [9s 5d]
+Dealt to ANDREWS [8s 8d]
+Dealt to MCKEEHEN [7d 3s]
+AUSMUS: folds
+PALMA: folds
+NEGREANU: folds
+ANDREWS: raises 90000 to 90000
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: AUSMUS showed [Kd 8h]
+Seat 2: PALMA showed [Qs 2c]
+Seat 3: NEGREANU showed [9s 5d]
+Seat 4: ANDREWS showed [8s 8d]
+Seat 5: MCKEEHEN showed [7d 3s]
+
+PokerStars Hand #DdKOB_X5BA8-0069: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13384s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (700000 in chips)
+Seat 2: NEGREANU (515000 in chips)
+Seat 3: ANDREWS (975000 in chips)
+Seat 4: MCKEEHEN (1015000 in chips)
+Seat 5: AUSMUS (1170000 in chips)
+AUSMUS: posts the ante 25000
+MCKEEHEN: posts small blind 15000
+AUSMUS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PALMA [Ad 6s]
+Dealt to NEGREANU [Kc 6c]
+Dealt to ANDREWS [Kh 2c]
+Dealt to MCKEEHEN [Jc 3s]
+Dealt to AUSMUS [7d 5c]
+PALMA: folds
+NEGREANU: raises 50000 to 50000
+ANDREWS: folds
+MCKEEHEN: folds
+AUSMUS: calls 25000
+*** FLOP *** [4s Jd Kd]
+AUSMUS: checks
+NEGREANU: bets 25000
+AUSMUS: folds
+*** SUMMARY ***
+Board [4s Jd Kd]
+Seat 1: PALMA showed [Ad 6s]
+Seat 2: NEGREANU showed [Kc 6c]
+Seat 3: ANDREWS showed [Kh 2c]
+Seat 4: MCKEEHEN showed [Jc 3s]
+Seat 5: AUSMUS showed [7d 5c]
+
+PokerStars Hand #DdKOB_X5BA8-0070: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13512s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (605000 in chips)
+Seat 2: ANDREWS (975000 in chips)
+Seat 3: MCKEEHEN (1000000 in chips)
+Seat 4: AUSMUS (1095000 in chips)
+Seat 5: PALMA (700000 in chips)
+PALMA: posts the ante 25000
+AUSMUS: posts small blind 15000
+PALMA: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to NEGREANU [9c 3h]
+Dealt to ANDREWS [Ks 8s]
+Dealt to MCKEEHEN [Qd 3d]
+Dealt to AUSMUS [Kd 8d]
+Dealt to PALMA [As 4s]
+NEGREANU: folds
+ANDREWS: raises 50000 to 50000
+MCKEEHEN: folds
+AUSMUS: raises 175000 to 175000
+PALMA: folds
+ANDREWS: raises 325000 to 325000
+AUSMUS: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [9c 3h]
+Seat 2: ANDREWS showed [Ks 8s]
+Seat 3: MCKEEHEN showed [Qd 3d]
+Seat 4: AUSMUS showed [Kd 8d]
+Seat 5: PALMA showed [As 4s]
+
+PokerStars Hand #DdKOB_X5BA8-0071: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13626s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ANDREWS (1200000 in chips)
+Seat 2: MCKEEHEN (1000000 in chips)
+Seat 3: AUSMUS (920000 in chips)
+Seat 4: PALMA (650000 in chips)
+Seat 5: NEGREANU (605000 in chips)
+NEGREANU: posts the ante 25000
+PALMA: posts small blind 15000
+NEGREANU: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to ANDREWS [Ah 7s]
+Dealt to MCKEEHEN [Qc 8h]
+Dealt to AUSMUS [Ks Tc]
+Dealt to PALMA [4h 3c]
+Dealt to NEGREANU [4d 2h]
+ANDREWS: raises 50000 to 50000
+MCKEEHEN: folds
+AUSMUS: folds
+PALMA: folds
+NEGREANU: folds
+*** SUMMARY ***
+Seat 1: ANDREWS showed [Ah 7s]
+Seat 2: MCKEEHEN showed [Qc 8h]
+Seat 3: AUSMUS showed [Ks Tc]
+Seat 4: PALMA showed [4h 3c]
+Seat 5: NEGREANU showed [4d 2h]
+
+PokerStars Hand #DdKOB_X5BA8-0072: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13823s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: AUSMUS (920000 in chips)
+Seat 2: PALMA (635000 in chips)
+Seat 3: NEGREANU (530000 in chips)
+Seat 4: ANDREWS (1290000 in chips)
+Seat 5: MCKEEHEN (1000000 in chips)
+MCKEEHEN: posts the ante 25000
+ANDREWS: posts small blind 15000
+MCKEEHEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Th 8c]
+Dealt to PALMA [Ah 8d]
+Dealt to NEGREANU [Ts 2h]
+Dealt to ANDREWS [6c 5s]
+Dealt to MCKEEHEN [6s 2s]
+AUSMUS: folds
+PALMA: raises 50000 to 50000
+NEGREANU: folds
+ANDREWS: folds
+MCKEEHEN: calls 25000
+*** FLOP *** [7h 7s 9h]
+MCKEEHEN: checks
+PALMA: checks
+*** TURN *** [7h 7s 9h] [5c]
+MCKEEHEN: bets 100000
+PALMA: folds
+*** SUMMARY ***
+Board [7h 7s 9h 5c]
+Seat 1: AUSMUS showed [Th 8c]
+Seat 2: PALMA showed [Ah 8d]
+Seat 3: NEGREANU showed [Ts 2h]
+Seat 4: ANDREWS showed [6c 5s]
+Seat 5: MCKEEHEN showed [6s 2s]
+
+PokerStars Hand #DdKOB_X5BA8-0073: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13959s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (585000 in chips)
+Seat 2: NEGREANU (530000 in chips)
+Seat 3: ANDREWS (1275000 in chips)
+Seat 4: MCKEEHEN (1065000 in chips)
+Seat 5: AUSMUS (920000 in chips)
+AUSMUS: posts the ante 25000
+MCKEEHEN: posts small blind 15000
+AUSMUS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PALMA [7c 2d]
+Dealt to NEGREANU [Ah 6d]
+Dealt to ANDREWS [9h 7s]
+Dealt to MCKEEHEN [Td 8d]
+Dealt to AUSMUS [9s 6c]
+PALMA: folds
+NEGREANU: folds
+ANDREWS: folds
+MCKEEHEN: calls 10000
+AUSMUS: raises 90000 to 90000
+MCKEEHEN: calls 65000
+*** FLOP *** [Qd Tc Jc]
+MCKEEHEN: checks
+AUSMUS: bets 100000
+MCKEEHEN: folds
+*** SUMMARY ***
+Board [Qd Tc Jc]
+Seat 1: PALMA showed [7c 2d]
+Seat 2: NEGREANU showed [Ah 6d]
+Seat 3: ANDREWS showed [9h 7s]
+Seat 4: MCKEEHEN showed [Td 8d]
+Seat 5: AUSMUS showed [9s 6c]
+
+PokerStars Hand #DdKOB_X5BA8-0074: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14107s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: NEGREANU (530000 in chips)
+Seat 2: ANDREWS (1275000 in chips)
+Seat 3: MCKEEHEN (975000 in chips)
+Seat 4: AUSMUS (1010000 in chips)
+Seat 5: PALMA (585000 in chips)
+PALMA: posts the ante 25000
+AUSMUS: posts small blind 15000
+PALMA: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to NEGREANU [4s 3d]
+Dealt to ANDREWS [Qc 8c]
+Dealt to MCKEEHEN [6c 2d]
+Dealt to AUSMUS [9d 7h]
+Dealt to PALMA [5c 4h]
+NEGREANU: folds
+ANDREWS: raises 50000 to 50000
+MCKEEHEN: folds
+AUSMUS: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: NEGREANU showed [4s 3d]
+Seat 2: ANDREWS showed [Qc 8c]
+Seat 3: MCKEEHEN showed [6c 2d]
+Seat 4: AUSMUS showed [9d 7h]
+Seat 5: PALMA showed [5c 4h]
+
+PokerStars Hand #DdKOB_X5BA8-0075: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14310s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ANDREWS (1340000 in chips)
+Seat 2: MCKEEHEN (975000 in chips)
+Seat 3: AUSMUS (995000 in chips)
+Seat 4: NEGREANU (530000 in chips)
+NEGREANU: posts the ante 25000
+NEGREANU: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to ANDREWS [9s 4c]
+Dealt to MCKEEHEN [Qs Tc]
+Dealt to AUSMUS [5d 5c]
+Dealt to NEGREANU [Qd 2c]
+ANDREWS: folds
+MCKEEHEN: raises 50000 to 50000
+AUSMUS: calls 50000
+NEGREANU: folds
+*** FLOP *** [2s 5s Jc]
+MCKEEHEN: bets 75000
+AUSMUS: raises 180000 to 180000
+MCKEEHEN: folds
+*** SUMMARY ***
+Board [2s 5s Jc]
+Seat 1: ANDREWS showed [9s 4c]
+Seat 2: MCKEEHEN showed [Qs Tc]
+Seat 3: AUSMUS showed [5d 5c]
+Seat 4: NEGREANU showed [Qd 2c]
+
+PokerStars Hand #DdKOB_X5BA8-0076: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14458s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MCKEEHEN (850000 in chips)
+Seat 2: AUSMUS (1170000 in chips)
+Seat 3: NEGREANU (480000 in chips)
+Seat 4: ANDREWS (1340000 in chips)
+ANDREWS: posts the ante 25000
+NEGREANU: posts small blind 15000
+ANDREWS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to NEGREANU [Ad 8h]
+Dealt to ANDREWS [2s 2h]
+MCKEEHEN: folds
+AUSMUS: folds
+NEGREANU: calls 10000
+ANDREWS: raises 480000 to 480000
+NEGREANU: calls 455000 and is all-in
+*** FLOP *** [2d Kh As]
+ANDREWS: checks
+*** SUMMARY ***
+Board [2d Kh As]
+Seat 1: MCKEEHEN
+Seat 2: AUSMUS
+Seat 3: NEGREANU showed [Ad 8h]
+Seat 4: ANDREWS showed [2s 2h]
+
+PokerStars Hand #DdKOB_X5BA8-0077: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14682s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ANDREWS (1820000 in chips)
+Seat 2: MATEOS (2115000 in chips)
+Seat 3: OGANYAN (2365000 in chips)
+Seat 4: MCKEEHEN (835000 in chips)
+Seat 5: AUSMUS (1120000 in chips)
+Seat 6: WEISSMAN (445000 in chips)
+WEISSMAN: posts the ante 25000
+AUSMUS: posts small blind 15000
+WEISSMAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to ANDREWS [Qd 4h]
+Dealt to MATEOS [Ah 8s]
+Dealt to OGANYAN [Ts 2s]
+Dealt to MCKEEHEN [6s 3d]
+Dealt to AUSMUS [Jh 9d]
+Dealt to WEISSMAN [3s 3c]
+ANDREWS: folds
+MATEOS: raises 50000 to 50000
+OGANYAN: folds
+MCKEEHEN: folds
+AUSMUS: folds
+WEISSMAN: raises 375000 to 375000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: ANDREWS showed [Qd 4h]
+Seat 2: MATEOS showed [Ah 8s]
+Seat 3: OGANYAN showed [Ts 2s]
+Seat 4: MCKEEHEN showed [6s 3d]
+Seat 5: AUSMUS showed [Jh 9d]
+Seat 6: WEISSMAN showed [3s 3c]
+
+PokerStars Hand #DdKOB_X5BA8-0078: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14763s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (2065000 in chips)
+Seat 2: OGANYAN (2365000 in chips)
+Seat 3: MCKEEHEN (835000 in chips)
+Seat 4: AUSMUS (1105000 in chips)
+Seat 5: WEISSMAN (510000 in chips)
+Seat 6: ANDREWS (1820000 in chips)
+ANDREWS: posts the ante 25000
+WEISSMAN: posts small blind 15000
+ANDREWS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ah 8d]
+Dealt to OGANYAN [5c 4c]
+Dealt to MCKEEHEN [Jc 6h]
+Dealt to AUSMUS [6s 5s]
+Dealt to WEISSMAN [Qh 6c]
+Dealt to ANDREWS [Ts 8c]
+MATEOS: raises 50000 to 50000
+OGANYAN: folds
+MCKEEHEN: folds
+AUSMUS: folds
+WEISSMAN: folds
+ANDREWS: calls 25000
+*** FLOP *** [4s 8s 9d]
+ANDREWS: checks
+MATEOS: checks
+*** TURN *** [4s 8s 9d] [5d]
+ANDREWS: checks
+MATEOS: bets 100000
+ANDREWS: calls 100000
+*** RIVER *** [4s 8s 9d 5d] [2s]
+ANDREWS: checks
+MATEOS: bets 260000
+ANDREWS: calls 260000
+*** SUMMARY ***
+Board [4s 8s 9d 5d 2s]
+Seat 1: MATEOS showed [Ah 8d]
+Seat 2: OGANYAN showed [5c 4c]
+Seat 3: MCKEEHEN showed [Jc 6h]
+Seat 4: AUSMUS showed [6s 5s]
+Seat 5: WEISSMAN showed [Qh 6c]
+Seat 6: ANDREWS showed [Ts 8c]
+
+PokerStars Hand #DdKOB_X5BA8-0079: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15031s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: OGANYAN (2365000 in chips)
+Seat 2: MCKEEHEN (835000 in chips)
+Seat 3: AUSMUS (1105000 in chips)
+Seat 4: WEISSMAN (495000 in chips)
+Seat 5: ANDREWS (1385000 in chips)
+Seat 6: MATEOS (2515000 in chips)
+MATEOS: posts the ante 25000
+ANDREWS: posts small blind 15000
+MATEOS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to OGANYAN [6c 4h]
+Dealt to MCKEEHEN [8d 4d]
+Dealt to AUSMUS [9d 7d]
+Dealt to WEISSMAN [Ac 6s]
+Dealt to ANDREWS [Jd 9s]
+Dealt to MATEOS [Ad 8h]
+OGANYAN: folds
+MCKEEHEN: folds
+AUSMUS: raises 60000 to 60000
+WEISSMAN: folds
+ANDREWS: folds
+MATEOS: calls 35000
+*** FLOP *** [As 9h Tc]
+MATEOS: checks
+AUSMUS: bets 40000
+MATEOS: calls 40000
+*** TURN *** [As 9h Tc] [Ts]
+MATEOS: checks
+AUSMUS: checks
+*** RIVER *** [As 9h Tc Ts] [Ks]
+MATEOS: checks
+AUSMUS: checks
+*** SUMMARY ***
+Board [As 9h Tc Ts Ks]
+Seat 1: OGANYAN showed [6c 4h]
+Seat 2: MCKEEHEN showed [8d 4d]
+Seat 3: AUSMUS showed [9d 7d]
+Seat 4: WEISSMAN showed [Ac 6s]
+Seat 5: ANDREWS showed [Jd 9s]
+Seat 6: MATEOS showed [Ad 8h]
+
+PokerStars Hand #DdKOB_X5BA8-0080: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15226s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (835000 in chips)
+Seat 2: AUSMUS (1005000 in chips)
+Seat 3: WEISSMAN (495000 in chips)
+Seat 4: ANDREWS (1370000 in chips)
+Seat 5: MATEOS (2630000 in chips)
+Seat 6: OGANYAN (2365000 in chips)
+OGANYAN: posts the ante 25000
+MATEOS: posts small blind 15000
+OGANYAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [5s 2h]
+Dealt to AUSMUS [Kd Th]
+Dealt to WEISSMAN [4s 3s]
+Dealt to ANDREWS [Ks 3h]
+Dealt to MATEOS [Ah 7s]
+Dealt to OGANYAN [Qd 4d]
+MCKEEHEN: folds
+AUSMUS: raises 60000 to 60000
+WEISSMAN: folds
+ANDREWS: folds
+MATEOS: folds
+OGANYAN: calls 35000
+*** FLOP *** [8s Kc 9s]
+OGANYAN: checks
+AUSMUS: bets 40000
+OGANYAN: folds
+*** SUMMARY ***
+Board [8s Kc 9s]
+Seat 1: MCKEEHEN showed [5s 2h]
+Seat 2: AUSMUS showed [Kd Th]
+Seat 3: WEISSMAN showed [4s 3s]
+Seat 4: ANDREWS showed [Ks 3h]
+Seat 5: MATEOS showed [Ah 7s]
+Seat 6: OGANYAN showed [Qd 4d]
+
+PokerStars Hand #DdKOB_X5BA8-0081: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15351s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (1105000 in chips)
+Seat 2: WEISSMAN (495000 in chips)
+Seat 3: ANDREWS (1370000 in chips)
+Seat 4: MATEOS (2615000 in chips)
+Seat 5: OGANYAN (2280000 in chips)
+Seat 6: MCKEEHEN (835000 in chips)
+MCKEEHEN: posts the ante 25000
+OGANYAN: posts small blind 15000
+MCKEEHEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to AUSMUS [6s 3s]
+Dealt to WEISSMAN [Js 4d]
+Dealt to ANDREWS [Jd 2s]
+Dealt to MATEOS [Tc 7s]
+Dealt to OGANYAN [Ad 5s]
+Dealt to MCKEEHEN [7h 3h]
+AUSMUS: folds
+WEISSMAN: folds
+ANDREWS: folds
+MATEOS: folds
+OGANYAN: raises 85000 to 85000
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: AUSMUS showed [6s 3s]
+Seat 2: WEISSMAN showed [Js 4d]
+Seat 3: ANDREWS showed [Jd 2s]
+Seat 4: MATEOS showed [Tc 7s]
+Seat 5: OGANYAN showed [Ad 5s]
+Seat 6: MCKEEHEN showed [7h 3h]
+
+PokerStars Hand #DdKOB_X5BA8-0082: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15523s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WEISSMAN (495000 in chips)
+Seat 2: ANDREWS (1370000 in chips)
+Seat 3: MATEOS (2615000 in chips)
+Seat 4: OGANYAN (2330000 in chips)
+Seat 5: MCKEEHEN (785000 in chips)
+Seat 6: AUSMUS (1105000 in chips)
+AUSMUS: posts the ante 25000
+MCKEEHEN: posts small blind 15000
+AUSMUS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [Ac Jc]
+Dealt to ANDREWS [9c 6s]
+Dealt to MATEOS [Th 9h]
+Dealt to OGANYAN [Ah 6h]
+Dealt to MCKEEHEN [Ad 4h]
+Dealt to AUSMUS [Js 2h]
+WEISSMAN: raises 50000 to 50000
+ANDREWS: folds
+MATEOS: calls 50000
+OGANYAN: folds
+MCKEEHEN: folds
+AUSMUS: folds
+*** FLOP *** [4c 8s 9d]
+WEISSMAN: checks
+MATEOS: bets 50000
+WEISSMAN: calls 50000
+*** TURN *** [4c 8s 9d] [7h]
+WEISSMAN: checks
+MATEOS: bets 135000
+WEISSMAN: folds
+*** SUMMARY ***
+Board [4c 8s 9d 7h]
+Seat 1: WEISSMAN showed [Ac Jc]
+Seat 2: ANDREWS showed [9c 6s]
+Seat 3: MATEOS showed [Th 9h]
+Seat 4: OGANYAN showed [Ah 6h]
+Seat 5: MCKEEHEN showed [Ad 4h]
+Seat 6: AUSMUS showed [Js 2h]
+
+PokerStars Hand #DdKOB_X5BA8-0083: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15785s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ANDREWS (1370000 in chips)
+Seat 2: MATEOS (2780000 in chips)
+Seat 3: OGANYAN (2330000 in chips)
+Seat 4: MCKEEHEN (770000 in chips)
+Seat 5: AUSMUS (1055000 in chips)
+Seat 6: WEISSMAN (395000 in chips)
+WEISSMAN: posts the ante 25000
+AUSMUS: posts small blind 15000
+WEISSMAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to ANDREWS [Qc 7c]
+Dealt to MATEOS [Tc 2d]
+Dealt to OGANYAN [Ac 9c]
+Dealt to MCKEEHEN [Jc 4d]
+Dealt to AUSMUS [6d 2h]
+Dealt to WEISSMAN [5c 2c]
+ANDREWS: folds
+MATEOS: folds
+OGANYAN: raises 50000 to 50000
+MCKEEHEN: folds
+AUSMUS: folds
+WEISSMAN: calls 25000
+*** FLOP *** [9d Ks 3d]
+WEISSMAN: checks
+OGANYAN: bets 30000
+WEISSMAN: folds
+*** SUMMARY ***
+Board [9d Ks 3d]
+Seat 1: ANDREWS showed [Qc 7c]
+Seat 2: MATEOS showed [Tc 2d]
+Seat 3: OGANYAN showed [Ac 9c]
+Seat 4: MCKEEHEN showed [Jc 4d]
+Seat 5: AUSMUS showed [6d 2h]
+Seat 6: WEISSMAN showed [5c 2c]
+
+PokerStars Hand #DdKOB_X5BA8-0084: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 15976s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (2780000 in chips)
+Seat 2: OGANYAN (2420000 in chips)
+Seat 3: MCKEEHEN (770000 in chips)
+Seat 4: AUSMUS (1040000 in chips)
+Seat 5: WEISSMAN (320000 in chips)
+Seat 6: ANDREWS (1370000 in chips)
+ANDREWS: posts the ante 30000
+WEISSMAN: posts small blind 15000
+ANDREWS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MATEOS [7s 2c]
+Dealt to OGANYAN [Jd Tc]
+Dealt to MCKEEHEN [9c 5s]
+Dealt to AUSMUS [4c 3c]
+Dealt to WEISSMAN [4h 2d]
+Dealt to ANDREWS [Jc 6h]
+MATEOS: folds
+OGANYAN: raises 60000 to 60000
+MCKEEHEN: folds
+AUSMUS: folds
+WEISSMAN: folds
+ANDREWS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [7s 2c]
+Seat 2: OGANYAN showed [Jd Tc]
+Seat 3: MCKEEHEN showed [9c 5s]
+Seat 4: AUSMUS showed [4c 3c]
+Seat 5: WEISSMAN showed [4h 2d]
+Seat 6: ANDREWS showed [Jc 6h]
+
+PokerStars Hand #DdKOB_X5BA8-0085: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16039s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: OGANYAN (2495000 in chips)
+Seat 2: MCKEEHEN (770000 in chips)
+Seat 3: AUSMUS (1040000 in chips)
+Seat 4: WEISSMAN (305000 in chips)
+Seat 5: ANDREWS (1310000 in chips)
+Seat 6: MATEOS (2780000 in chips)
+MATEOS: posts the ante 30000
+ANDREWS: posts small blind 15000
+MATEOS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to OGANYAN [5h 2h]
+Dealt to MCKEEHEN [Ah Ts]
+Dealt to AUSMUS [4s 3h]
+Dealt to WEISSMAN [Js 6h]
+Dealt to ANDREWS [Kh Jd]
+Dealt to MATEOS [7s 6s]
+OGANYAN: folds
+MCKEEHEN: raises 75000 to 75000
+AUSMUS: folds
+WEISSMAN: folds
+ANDREWS: calls 60000
+MATEOS: calls 45000
+*** FLOP *** [Qc Ac Ks]
+ANDREWS: checks
+MATEOS: checks
+MCKEEHEN: bets 65000
+ANDREWS: calls 65000
+MATEOS: folds
+*** TURN *** [Qc Ac Ks] [9d]
+ANDREWS: checks
+MCKEEHEN: checks
+*** RIVER *** [Qc Ac Ks 9d] [7c]
+ANDREWS: checks
+MCKEEHEN: checks
+*** SUMMARY ***
+Board [Qc Ac Ks 9d 7c]
+Seat 1: OGANYAN showed [5h 2h]
+Seat 2: MCKEEHEN showed [Ah Ts]
+Seat 3: AUSMUS showed [4s 3h]
+Seat 4: WEISSMAN showed [Js 6h]
+Seat 5: ANDREWS showed [Kh Jd]
+Seat 6: MATEOS showed [7s 6s]
+
+PokerStars Hand #DdKOB_X5BA8-0086: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16251s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (1015000 in chips)
+Seat 2: AUSMUS (1040000 in chips)
+Seat 3: WEISSMAN (305000 in chips)
+Seat 4: ANDREWS (1170000 in chips)
+Seat 5: MATEOS (2675000 in chips)
+Seat 6: OGANYAN (2495000 in chips)
+OGANYAN: posts the ante 30000
+MATEOS: posts small blind 15000
+OGANYAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Kd 8d]
+Dealt to AUSMUS [7d 3c]
+Dealt to WEISSMAN [8c 5c]
+Dealt to ANDREWS [9s 5d]
+Dealt to MATEOS [9d 5s]
+Dealt to OGANYAN [9h 2h]
+MCKEEHEN: folds
+AUSMUS: folds
+WEISSMAN: folds
+ANDREWS: folds
+MATEOS: calls 15000
+OGANYAN: checks
+*** FLOP *** [Jh As 4h]
+MATEOS: checks
+OGANYAN: checks
+*** TURN *** [Jh As 4h] [Ac]
+MATEOS: bets 50000
+OGANYAN: calls 50000
+*** RIVER *** [Jh As 4h Ac] [Kc]
+MATEOS: checks
+OGANYAN: bets 95000
+MATEOS: raises 365000 to 365000
+OGANYAN: folds
+*** SUMMARY ***
+Board [Jh As 4h Ac Kc]
+Seat 1: MCKEEHEN showed [Kd 8d]
+Seat 2: AUSMUS showed [7d 3c]
+Seat 3: WEISSMAN showed [8c 5c]
+Seat 4: ANDREWS showed [9s 5d]
+Seat 5: MATEOS showed [9d 5s]
+Seat 6: OGANYAN showed [9h 2h]
+
+PokerStars Hand #DdKOB_X5BA8-0087: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16493s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (1040000 in chips)
+Seat 2: WEISSMAN (305000 in chips)
+Seat 3: ANDREWS (1170000 in chips)
+Seat 4: MATEOS (2880000 in chips)
+Seat 5: OGANYAN (2290000 in chips)
+Seat 6: MCKEEHEN (1015000 in chips)
+MCKEEHEN: posts the ante 30000
+OGANYAN: posts small blind 15000
+MCKEEHEN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to AUSMUS [As Ts]
+Dealt to WEISSMAN [5h 4d]
+Dealt to ANDREWS [4s 4c]
+Dealt to MATEOS [Qd 9d]
+Dealt to OGANYAN [Td 3s]
+Dealt to MCKEEHEN [Qc 8d]
+AUSMUS: raises 65000 to 65000
+WEISSMAN: folds
+ANDREWS: folds
+MATEOS: calls 65000
+OGANYAN: folds
+MCKEEHEN: folds
+*** FLOP *** [Th 2h Jc]
+AUSMUS: checks
+MATEOS: bets 150000
+AUSMUS: calls 150000
+*** TURN *** [Th 2h Jc] [Tc]
+AUSMUS: checks
+MATEOS: checks
+*** RIVER *** [Th 2h Jc Tc] [2d]
+AUSMUS: checks
+MATEOS: bets 330000
+AUSMUS: raises 825000 to 825000 and is all-in
+MATEOS: folds
+*** SUMMARY ***
+Board [Th 2h Jc Tc 2d]
+Seat 1: AUSMUS showed [As Ts]
+Seat 2: WEISSMAN showed [5h 4d]
+Seat 3: ANDREWS showed [4s 4c]
+Seat 4: MATEOS showed [Qd 9d]
+Seat 5: OGANYAN showed [Td 3s]
+Seat 6: MCKEEHEN showed [Qc 8d]
+
+PokerStars Hand #DdKOB_X5BA8-0088: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16823s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WEISSMAN (305000 in chips)
+Seat 2: ANDREWS (1170000 in chips)
+Seat 3: MATEOS (2335000 in chips)
+Seat 4: OGANYAN (2275000 in chips)
+Seat 5: MCKEEHEN (955000 in chips)
+Seat 6: AUSMUS (1660000 in chips)
+AUSMUS: posts the ante 30000
+MCKEEHEN: posts small blind 15000
+AUSMUS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to ANDREWS [As Qh]
+Dealt to MATEOS [Ac 3d]
+Dealt to OGANYAN [Td 3s]
+Dealt to MCKEEHEN [Kd 7s]
+Dealt to AUSMUS [Qs Js]
+WEISSMAN: folds
+ANDREWS: raises 60000 to 60000
+MATEOS: folds
+OGANYAN: folds
+MCKEEHEN: folds
+AUSMUS: calls 30000
+*** FLOP *** [7h 2d Ad]
+AUSMUS: checks
+ANDREWS: bets 55000
+AUSMUS: folds
+*** SUMMARY ***
+Board [7h 2d Ad]
+Seat 1: WEISSMAN
+Seat 2: ANDREWS showed [As Qh]
+Seat 3: MATEOS showed [Ac 3d]
+Seat 4: OGANYAN showed [Td 3s]
+Seat 5: MCKEEHEN showed [Kd 7s]
+Seat 6: AUSMUS showed [Qs Js]
+
+PokerStars Hand #DdKOB_X5BA8-0089: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16905s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ANDREWS (1275000 in chips)
+Seat 2: MATEOS (2335000 in chips)
+Seat 3: OGANYAN (2275000 in chips)
+Seat 4: MCKEEHEN (940000 in chips)
+Seat 5: AUSMUS (1570000 in chips)
+Seat 6: WEISSMAN (305000 in chips)
+WEISSMAN: posts the ante 30000
+AUSMUS: posts small blind 15000
+WEISSMAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to ANDREWS [5d 4d]
+Dealt to MATEOS [Js 8c]
+Dealt to OGANYAN [Kc Tc]
+Dealt to MCKEEHEN [Jh 6c]
+Dealt to AUSMUS [Th 9d]
+Dealt to WEISSMAN [Ah Ts]
+ANDREWS: folds
+MATEOS: folds
+OGANYAN: raises 75000 to 75000
+MCKEEHEN: folds
+AUSMUS: folds
+WEISSMAN: raises 270000 to 270000
+OGANYAN: calls 195000
+*** FLOP *** [4s 8h 2d]
+WEISSMAN: checks
+OGANYAN: checks
+*** TURN *** [4s 8h 2d] [Kh]
+WEISSMAN: checks
+OGANYAN: bets 5000
+WEISSMAN: calls 5000 and is all-in
+*** RIVER *** [4s 8h 2d Kh] [Jd]
+*** SUMMARY ***
+Board [4s 8h 2d Kh Jd]
+Seat 1: ANDREWS showed [5d 4d]
+Seat 2: MATEOS showed [Js 8c]
+Seat 3: OGANYAN showed [Kc Tc]
+Seat 4: MCKEEHEN showed [Jh 6c]
+Seat 5: AUSMUS showed [Th 9d]
+Seat 6: WEISSMAN showed [Ah Ts]
+
