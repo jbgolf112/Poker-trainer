@@ -217,6 +217,12 @@ def _cards(rows):
     return {tuple(p["cards"]) for r in rows for p in r["pods"] if all(p["cards"])}
 
 
+def _players(rows):
+    """Seated players, by the start of each name because endings are misread more often."""
+    t = next(r["table"] for r in rows if r.get("table"))
+    return [_key(s["name"])[:3] for s in t]
+
+
 def _partial(table, full):
     names = [_key(s["name"]) for s in table]
     return len(table) < len(full) and names == [_key(s["name"]) for s in full][:len(names)]
@@ -247,12 +253,18 @@ def _segments(rows):
     out = []
     for g in segs:
         s = _sig(next(r["table"] for r in g if r.get("table")))
-        old = next((o for o in reversed(out) if _same(o[0], s)), None)
-        if old is None:
+        at = next((k for k in range(len(out) - 1, -1, -1) if _same(out[k][0], s)), None)
+        if at is None:
             out.append((s, g))
-        elif g[0]["t"] - old[1][-1]["t"] < 120:
-            old[1].extend(g)
-        elif _cards(g) and not any(_cards(g) & _cards(o[1]) for o in out if _same(o[0], s)):
+            continue
+        old = out[at][1]
+        shared = any(_cards(g) & _cards(o[1]) for o in out if _same(o[0], s))
+        # Heads-up stacks often return to an earlier value two hands later. Another hand at the
+        # same table in between means the earlier one is over.
+        moved_on = any(_players(o[1]) == _players(g) for o in out[at + 1:])
+        if (shared or not moved_on) and g[0]["t"] - old[-1]["t"] < 120:
+            old.extend(g)
+        elif _cards(g) and not shared:
             out.append((s, g))  # same stacks again but new cards: a new hand, not a replay
     segs = [g for _, g in out]
     # The ticker moves to the next hand a moment before the old pods clear.
