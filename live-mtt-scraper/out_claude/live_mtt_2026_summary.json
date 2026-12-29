@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-29T13:43:46-07:00",
+ "updated": "2026-12-29T14:04:05-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 35,
+  "done": 36,
   "skipped": 2,
   "downloaded": 2,
-  "pending": 4
+  "pending": 3
  },
  "overall": {
-  "streams_done": 35,
-  "hours_scraped": 146.3,
-  "hands_exported": 3382,
-  "hands_parsed_ok": 3382,
-  "headers_ok": 3382,
+  "streams_done": 36,
+  "hours_scraped": 148.17,
+  "hands_exported": 3434,
+  "hands_parsed_ok": 3434,
+  "headers_ok": 3434,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 23.12,
+  "hands_per_video_hour": 23.18,
   "streets": {
-   "flop": 1680,
-   "turn": 1250,
-   "river": 844,
-   "preflop_only": 1702
+   "flop": 1705,
+   "turn": 1267,
+   "river": 854,
+   "preflop_only": 1729
   },
   "vpip": {
-   "player_hands": 15582,
-   "vpip": 5130,
-   "pct": 32.9
+   "player_hands": 15773,
+   "vpip": 5205,
+   "pct": 33.0
   },
   "rfi": {
-   "opps": 10094,
-   "raises": 4426,
-   "pct": 43.8
+   "opps": 10225,
+   "raises": 4498,
+   "pct": 44.0
   },
   "threebet_vs_rfi": {
-   "opps": 5957,
-   "threebets": 621,
+   "opps": 6035,
+   "threebets": 630,
    "pct": 10.4
   },
   "flop_cbet": {
-   "opps": 1691,
-   "cbets": 1074,
-   "pct": 63.5
+   "opps": 1718,
+   "cbets": 1086,
+   "pct": 63.2
   }
  },
  "by_tier": {
@@ -87,41 +87,41 @@
    }
   },
   "live_mtt_main": {
-   "streams_done": 8,
-   "hours_scraped": 38.65,
-   "hands_exported": 932,
-   "hands_parsed_ok": 932,
-   "headers_ok": 932,
+   "streams_done": 9,
+   "hours_scraped": 40.52,
+   "hands_exported": 984,
+   "hands_parsed_ok": 984,
+   "headers_ok": 984,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 24.11,
+   "hands_per_video_hour": 24.28,
    "streets": {
-    "flop": 466,
-    "turn": 349,
-    "river": 234,
-    "preflop_only": 466
+    "flop": 491,
+    "turn": 366,
+    "river": 244,
+    "preflop_only": 493
    },
    "vpip": {
-    "player_hands": 4197,
-    "vpip": 1431,
-    "pct": 34.1
+    "player_hands": 4388,
+    "vpip": 1506,
+    "pct": 34.3
    },
    "rfi": {
-    "opps": 2688,
-    "raises": 1234,
-    "pct": 45.9
+    "opps": 2819,
+    "raises": 1306,
+    "pct": 46.3
    },
    "threebet_vs_rfi": {
-    "opps": 1622,
-    "threebets": 188,
+    "opps": 1700,
+    "threebets": 197,
     "pct": 11.6
    },
    "flop_cbet": {
-    "opps": 463,
-    "cbets": 284,
-    "pct": 61.3
+    "opps": 490,
+    "cbets": 296,
+    "pct": 60.4
    }
   },
   "unknown_buyin": {
@@ -165,41 +165,41 @@
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 35,
-   "hours_scraped": 146.3,
-   "hands_exported": 3382,
-   "hands_parsed_ok": 3382,
-   "headers_ok": 3382,
+   "streams_done": 36,
+   "hours_scraped": 148.17,
+   "hands_exported": 3434,
+   "hands_parsed_ok": 3434,
+   "headers_ok": 3434,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.12,
+   "hands_per_video_hour": 23.18,
    "streets": {
-    "flop": 1680,
-    "turn": 1250,
-    "river": 844,
-    "preflop_only": 1702
+    "flop": 1705,
+    "turn": 1267,
+    "river": 854,
+    "preflop_only": 1729
    },
    "vpip": {
-    "player_hands": 15582,
-    "vpip": 5130,
-    "pct": 32.9
+    "player_hands": 15773,
+    "vpip": 5205,
+    "pct": 33.0
    },
    "rfi": {
-    "opps": 10094,
-    "raises": 4426,
-    "pct": 43.8
+    "opps": 10225,
+    "raises": 4498,
+    "pct": 44.0
    },
    "threebet_vs_rfi": {
-    "opps": 5957,
-    "threebets": 621,
+    "opps": 6035,
+    "threebets": 630,
     "pct": 10.4
    },
    "flop_cbet": {
-    "opps": 1691,
-    "cbets": 1074,
-    "pct": 63.5
+    "opps": 1718,
+    "cbets": 1086,
+    "pct": 63.2
    }
   }
  },
@@ -1309,12 +1309,44 @@
     "T": 5704
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 38,
+   "video_id": "XaMBUyy_pM0",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE",
+   "hours": 1.87,
+   "hands_exported": 52,
+   "hands_parsed_ok": 52,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 39.3,
+   "rfi_pct": 55.0,
+   "threebet_pct": 11.5,
+   "flop_cbet_pct": 44.4,
+   "card_rank_counts": {
+    "2": 734,
+    "3": 824,
+    "4": 760,
+    "5": 890,
+    "6": 945,
+    "7": 1180,
+    "8": 1606,
+    "9": 1985,
+    "A": 2048,
+    "J": 1872,
+    "K": 2703,
+    "Q": 1858,
+    "T": 1532
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 35,
- "hours_scraped": 146.3,
- "hands_exported": 3382,
- "hands_parsed": 3382,
+ "total_streams_done": 36,
+ "hours_scraped": 148.17,
+ "hands_exported": 3434,
+ "hands_parsed": 3434,
  "duplicate_card_count": 0
 }
