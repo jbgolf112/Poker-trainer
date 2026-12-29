@@ -3341,7 +3341,22 @@ Seat 1: GRISE showed [7s 2d]
 Seat 2: LICHTENBERGER showed [Kd Jc]
 Seat 3: KHAVIN showed [Kc 4s]
 
-PokerStars Hand #BvMl73EoK_Y-0121: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15567s
+PokerStars Hand #BvMl73EoK_Y-0121: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15528s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: KHAVIN (7375000 in chips)
+Seat 2: GRISE (1375000 in chips)
+GRISE: posts the ante 200000
+KHAVIN: posts small blind 100000
+GRISE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KHAVIN [4h 2c]
+Dealt to GRISE [Js 3s]
+KHAVIN: folds
+*** SUMMARY ***
+Seat 1: KHAVIN showed [4h 2c]
+Seat 2: GRISE showed [Js 3s]
+
+PokerStars Hand #BvMl73EoK_Y-0122: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15567s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1475000 in chips)
 Seat 2: KHAVIN (7275000 in chips)
@@ -3356,7 +3371,53 @@ GRISE: folds
 Seat 1: GRISE showed [Th 4h]
 Seat 2: KHAVIN showed [2d 2c]
 
-PokerStars Hand #BvMl73EoK_Y-0122: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15731s
+PokerStars Hand #BvMl73EoK_Y-0123: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15609s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: KHAVIN (7375000 in chips)
+Seat 2: GRISE (1375000 in chips)
+GRISE: posts the ante 200000
+KHAVIN: posts small blind 100000
+GRISE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KHAVIN [7c 2h]
+Dealt to GRISE [8s 3d]
+KHAVIN: folds
+*** SUMMARY ***
+Seat 1: KHAVIN showed [7c 2h]
+Seat 2: GRISE showed [8s 3d]
+
+PokerStars Hand #BvMl73EoK_Y-0124: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15652s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (1475000 in chips)
+Seat 2: KHAVIN (7275000 in chips)
+KHAVIN: posts the ante 200000
+GRISE: posts small blind 100000
+KHAVIN: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to GRISE [8h 2s]
+Dealt to KHAVIN [Ts 5d]
+GRISE: folds
+*** SUMMARY ***
+Seat 1: GRISE showed [8h 2s]
+Seat 2: KHAVIN showed [Ts 5d]
+
+PokerStars Hand #BvMl73EoK_Y-0125: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15692s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: KHAVIN (7375000 in chips)
+Seat 2: GRISE (1375000 in chips)
+GRISE: posts the ante 200000
+KHAVIN: posts small blind 100000
+GRISE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KHAVIN [Ks 6h]
+Dealt to GRISE [7h 6s]
+KHAVIN: raises 1175000 to 1175000
+GRISE: folds
+*** SUMMARY ***
+Seat 1: KHAVIN showed [Ks 6h]
+Seat 2: GRISE showed [7h 6s]
+
+PokerStars Hand #BvMl73EoK_Y-0126: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15731s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (975000 in chips)
 Seat 2: KHAVIN (7775000 in chips)
@@ -3371,7 +3432,7 @@ GRISE: folds
 Seat 1: GRISE showed [7c 2h]
 Seat 2: KHAVIN showed [Qd 8d]
 
-PokerStars Hand #BvMl73EoK_Y-0123: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15770s
+PokerStars Hand #BvMl73EoK_Y-0127: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15770s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: KHAVIN (7875000 in chips)
 Seat 2: GRISE (875000 in chips)
@@ -3393,7 +3454,7 @@ Board [8d 5h Td Js Ts]
 Seat 1: KHAVIN showed [7s 6c]
 Seat 2: GRISE showed [Tc 6h]
 
-PokerStars Hand #BvMl73EoK_Y-0124: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15879s
+PokerStars Hand #BvMl73EoK_Y-0128: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15879s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1550000 in chips)
 Seat 2: KHAVIN (7200000 in chips)
@@ -3409,7 +3470,7 @@ KHAVIN: folds
 Seat 1: GRISE showed [Kc 4c]
 Seat 2: KHAVIN showed [7h 2d]
 
-PokerStars Hand #BvMl73EoK_Y-0125: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15928s
+PokerStars Hand #BvMl73EoK_Y-0129: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 15928s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: KHAVIN (6800000 in chips)
 Seat 2: GRISE (1950000 in chips)
@@ -3437,7 +3498,7 @@ Board [4h 3s 4c 5h 8s]
 Seat 1: KHAVIN showed [6d 5d]
 Seat 2: GRISE showed [Kc 7h]
 
-PokerStars Hand #BvMl73EoK_Y-0126: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16101s
+PokerStars Hand #BvMl73EoK_Y-0130: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16101s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1300000 in chips)
 Seat 2: KHAVIN (7450000 in chips)
@@ -3453,7 +3514,7 @@ KHAVIN: folds
 Seat 1: GRISE showed [Qc 8c]
 Seat 2: KHAVIN showed [4h 2d]
 
-PokerStars Hand #BvMl73EoK_Y-0127: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16147s
+PokerStars Hand #BvMl73EoK_Y-0131: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16147s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: KHAVIN (7050000 in chips)
 Seat 2: GRISE (1700000 in chips)
@@ -3468,7 +3529,7 @@ KHAVIN: folds
 Seat 1: KHAVIN showed [Ts 2h]
 Seat 2: GRISE showed [Ks Qc]
 
-PokerStars Hand #BvMl73EoK_Y-0128: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16184s
+PokerStars Hand #BvMl73EoK_Y-0132: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16184s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1800000 in chips)
 Seat 2: KHAVIN (6950000 in chips)
@@ -3484,7 +3545,7 @@ KHAVIN: folds
 Seat 1: GRISE showed [Ah 5d]
 Seat 2: KHAVIN showed [4h 2d]
 
-PokerStars Hand #BvMl73EoK_Y-0129: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16229s
+PokerStars Hand #BvMl73EoK_Y-0133: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16229s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: KHAVIN (6550000 in chips)
 Seat 2: GRISE (2200000 in chips)
@@ -3502,7 +3563,7 @@ KHAVIN: folds
 Seat 1: KHAVIN showed [8c 7d]
 Seat 2: GRISE showed [Ah 3h]
 
-PokerStars Hand #BvMl73EoK_Y-0130: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16274s
+PokerStars Hand #BvMl73EoK_Y-0134: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16274s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (2400000 in chips)
 Seat 2: KHAVIN (6350000 in chips)
@@ -3524,7 +3585,7 @@ Board [4s 2c 3h]
 Seat 1: GRISE showed [Qd 2h]
 Seat 2: KHAVIN showed [Kc 4d]
 
-PokerStars Hand #BvMl73EoK_Y-0131: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16372s
+PokerStars Hand #BvMl73EoK_Y-0135: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16372s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: KHAVIN (6750000 in chips)
 Seat 2: GRISE (2000000 in chips)
@@ -3533,10 +3594,94 @@ KHAVIN: posts small blind 100000
 GRISE: posts big blind 200000
 *** HOLE CARDS ***
 Dealt to KHAVIN [Ts 8d]
-Dealt to GRISE [6h 5s]
+Dealt to GRISE [8s 2h]
 KHAVIN: raises 1800000 to 1800000
 GRISE: folds
 *** SUMMARY ***
 Seat 1: KHAVIN showed [Ts 8d]
+Seat 2: GRISE showed [8s 2h]
+
+PokerStars Hand #BvMl73EoK_Y-0136: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16412s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (1600000 in chips)
+Seat 2: KHAVIN (7150000 in chips)
+KHAVIN: posts the ante 200000
+GRISE: posts small blind 100000
+KHAVIN: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to GRISE [6d 5d]
+Dealt to KHAVIN [6s 4c]
+GRISE: raises 1600000 to 1600000 and is all-in
+KHAVIN: folds
+*** SUMMARY ***
+Seat 1: GRISE showed [6d 5d]
+Seat 2: KHAVIN showed [6s 4c]
+
+PokerStars Hand #BvMl73EoK_Y-0137: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16465s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: KHAVIN (6750000 in chips)
+Seat 2: GRISE (2000000 in chips)
+GRISE: posts the ante 200000
+KHAVIN: posts small blind 100000
+GRISE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KHAVIN [Tc 9d]
+Dealt to GRISE [6h 5s]
+KHAVIN: raises 1800000 to 1800000
+GRISE: folds
+*** SUMMARY ***
+Seat 1: KHAVIN showed [Tc 9d]
 Seat 2: GRISE showed [6h 5s]
+
+PokerStars Hand #BvMl73EoK_Y-0138: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16505s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (1600000 in chips)
+Seat 2: KHAVIN (7150000 in chips)
+KHAVIN: posts the ante 200000
+GRISE: posts small blind 100000
+KHAVIN: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to GRISE [6c 4d]
+Dealt to KHAVIN [Ks 4s]
+GRISE: folds
+*** SUMMARY ***
+Seat 1: GRISE showed [6c 4d]
+Seat 2: KHAVIN showed [Ks 4s]
+
+PokerStars Hand #BvMl73EoK_Y-0139: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16541s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: KHAVIN (7250000 in chips)
+Seat 2: GRISE (1500000 in chips)
+GRISE: posts the ante 200000
+KHAVIN: posts small blind 100000
+GRISE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KHAVIN [8s 3c]
+Dealt to GRISE [8d 8c]
+KHAVIN: folds
+*** SUMMARY ***
+Seat 1: KHAVIN showed [8s 3c]
+Seat 2: GRISE showed [8d 8c]
+
+PokerStars Hand #BvMl73EoK_Y-0140: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (100000/200000) - video 16577s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (1600000 in chips)
+Seat 2: KHAVIN (7150000 in chips)
+KHAVIN: posts the ante 200000
+GRISE: posts small blind 100000
+KHAVIN: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to GRISE [3s 3d]
+Dealt to KHAVIN [Ah 3c]
+GRISE: raises 1600000 to 1600000 and is all-in
+KHAVIN: calls 1400000
+*** FLOP *** [9d Jc 8c]
+KHAVIN: checks
+*** TURN *** [9d Jc 8c] [7c]
+KHAVIN: checks
+*** RIVER *** [9d Jc 8c 7c] [4c]
+*** SUMMARY ***
+Board [9d Jc 8c 7c 4c]
+Seat 1: GRISE showed [3s 3d]
+Seat 2: KHAVIN showed [Ah 3c]
 

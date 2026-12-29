@@ -2574,7 +2574,26 @@ Seat 1: WANG showed [Tc 6c]
 Seat 2: LICHTENBERGER showed [8c 7c]
 Seat 3: EVESLAGE showed [Ad 4c]
 
-PokerStars Hand #eesRYPYXEdY-0081: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12792s
+PokerStars Hand #eesRYPYXEdY-0081: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12745s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (2050000 in chips)
+Seat 2: EVESLAGE (4050000 in chips)
+Seat 3: WANG (4625000 in chips)
+WANG: posts the ante 100000
+EVESLAGE: posts small blind 50000
+WANG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [7d 2d]
+Dealt to EVESLAGE [Jd 3s]
+Dealt to WANG [Jc 5c]
+LICHTENBERGER: folds
+EVESLAGE: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [7d 2d]
+Seat 2: EVESLAGE showed [Jd 3s]
+Seat 3: WANG showed [Jc 5c]
+
+PokerStars Hand #eesRYPYXEdY-0082: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12792s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (4000000 in chips)
 Seat 2: WANG (4675000 in chips)
@@ -2593,7 +2612,7 @@ Seat 1: EVESLAGE showed [8d 7c]
 Seat 2: WANG showed [9d 5s]
 Seat 3: LICHTENBERGER showed [Kc Jd]
 
-PokerStars Hand #eesRYPYXEdY-0082: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12854s
+PokerStars Hand #eesRYPYXEdY-0083: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12854s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WANG (4625000 in chips)
 Seat 2: LICHTENBERGER (2100000 in chips)
@@ -2611,7 +2630,36 @@ Seat 1: WANG
 Seat 2: LICHTENBERGER showed [6s 5h]
 Seat 3: EVESLAGE showed [Tc 4h]
 
-PokerStars Hand #eesRYPYXEdY-0083: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13071s
+PokerStars Hand #eesRYPYXEdY-0084: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 12904s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (2050000 in chips)
+Seat 2: EVESLAGE (4050000 in chips)
+Seat 3: WANG (4625000 in chips)
+WANG: posts the ante 100000
+EVESLAGE: posts small blind 50000
+WANG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ts 7s]
+Dealt to EVESLAGE [Tc 4d]
+Dealt to WANG [Jc 5d]
+LICHTENBERGER: raises 225000 to 225000
+EVESLAGE: folds
+WANG: calls 125000
+*** FLOP *** [Ah Kc Js]
+WANG: checks
+LICHTENBERGER: bets 125000
+WANG: calls 125000
+*** TURN *** [Ah Kc Js] [Qs]
+WANG: checks
+LICHTENBERGER: bets 175000
+WANG: folds
+*** SUMMARY ***
+Board [Ah Kc Js Qs]
+Seat 1: LICHTENBERGER showed [Ts 7s]
+Seat 2: EVESLAGE showed [Tc 4d]
+Seat 3: WANG showed [Jc 5d]
+
+PokerStars Hand #eesRYPYXEdY-0085: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13071s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (4000000 in chips)
 Seat 2: WANG (4175000 in chips)
@@ -2631,7 +2679,7 @@ Seat 1: EVESLAGE showed [As Kd]
 Seat 2: WANG showed [Jc 3h]
 Seat 3: LICHTENBERGER showed [9d 6h]
 
-PokerStars Hand #eesRYPYXEdY-0084: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13203s
+PokerStars Hand #eesRYPYXEdY-0086: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13203s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (2550000 in chips)
 Seat 2: EVESLAGE (4050000 in chips)
@@ -2652,7 +2700,7 @@ Seat 1: LICHTENBERGER showed [Ah 7d]
 Seat 2: EVESLAGE showed [Qs Qh]
 Seat 3: WANG showed [Kh 3d]
 
-PokerStars Hand #eesRYPYXEdY-0085: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13277s
+PokerStars Hand #eesRYPYXEdY-0087: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13277s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (4475000 in chips)
 Seat 2: WANG (3925000 in chips)
@@ -2682,7 +2730,7 @@ Seat 1: EVESLAGE showed [5c 2h]
 Seat 2: WANG showed [6h 6c]
 Seat 3: LICHTENBERGER showed [8c 5h]
 
-PokerStars Hand #eesRYPYXEdY-0086: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13410s
+PokerStars Hand #eesRYPYXEdY-0088: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13410s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WANG (3825000 in chips)
 Seat 2: LICHTENBERGER (2425000 in chips)
@@ -2707,7 +2755,7 @@ Seat 1: WANG showed [Ad 3d]
 Seat 2: LICHTENBERGER showed [7s 2d]
 Seat 3: EVESLAGE showed [Kd Jh]
 
-PokerStars Hand #eesRYPYXEdY-0087: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13611s
+PokerStars Hand #eesRYPYXEdY-0089: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (50000/100000) - video 13611s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (4375000 in chips)
 Seat 2: WANG (3975000 in chips)
@@ -2728,7 +2776,7 @@ Seat 1: EVESLAGE showed [6h 2h]
 Seat 2: WANG showed [9s 8h]
 Seat 3: LICHTENBERGER showed [Qd 4s]
 
-PokerStars Hand #eesRYPYXEdY-0088: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 13764s
+PokerStars Hand #eesRYPYXEdY-0090: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 13764s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WANG (3875000 in chips)
 Seat 2: LICHTENBERGER (2475000 in chips)
@@ -2749,7 +2797,7 @@ Seat 1: WANG showed [Qh 3h]
 Seat 2: LICHTENBERGER showed [6h 5s]
 Seat 3: EVESLAGE showed [7s 7c]
 
-PokerStars Hand #eesRYPYXEdY-0089: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 13837s
+PokerStars Hand #eesRYPYXEdY-0091: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 13837s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (2350000 in chips)
 Seat 2: EVESLAGE (4500000 in chips)
@@ -2779,7 +2827,7 @@ Seat 1: LICHTENBERGER showed [9s 7h]
 Seat 2: EVESLAGE showed [Ac 9d]
 Seat 3: WANG showed [Jc 9c]
 
-PokerStars Hand #eesRYPYXEdY-0090: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14013s
+PokerStars Hand #eesRYPYXEdY-0092: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14013s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (4750000 in chips)
 Seat 2: WANG (3625000 in chips)
@@ -2801,7 +2849,7 @@ Seat 1: EVESLAGE showed [2d 2c]
 Seat 2: WANG showed [Ks 5d]
 Seat 3: LICHTENBERGER showed [Kh 6c]
 
-PokerStars Hand #eesRYPYXEdY-0091: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14115s
+PokerStars Hand #eesRYPYXEdY-0093: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14115s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WANG (3550000 in chips)
 Seat 2: LICHTENBERGER (1550000 in chips)
@@ -2832,7 +2880,7 @@ Seat 1: WANG showed [4d 2s]
 Seat 2: LICHTENBERGER showed [Qh 5h]
 Seat 3: EVESLAGE showed [Jd 4s]
 
-PokerStars Hand #eesRYPYXEdY-0092: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14585s
+PokerStars Hand #eesRYPYXEdY-0094: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14585s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (7100000 in chips)
 Seat 2: WANG (2775000 in chips)
@@ -2851,7 +2899,7 @@ Seat 1: EVESLAGE showed [Qc 2s]
 Seat 2: WANG showed [8d 4h]
 Seat 3: LICHTENBERGER showed [Jh 5c]
 
-PokerStars Hand #eesRYPYXEdY-0093: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14634s
+PokerStars Hand #eesRYPYXEdY-0095: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14634s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WANG (2700000 in chips)
 Seat 2: LICHTENBERGER (925000 in chips)
@@ -2877,7 +2925,7 @@ Seat 1: WANG showed [8d 3d]
 Seat 2: LICHTENBERGER showed [Ac 8c]
 Seat 3: EVESLAGE showed [Js Jd]
 
-PokerStars Hand #eesRYPYXEdY-0094: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14765s
+PokerStars Hand #eesRYPYXEdY-0096: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14765s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (1975000 in chips)
 Seat 2: EVESLAGE (6050000 in chips)
@@ -2897,7 +2945,7 @@ Seat 1: LICHTENBERGER showed [9d 4c]
 Seat 2: EVESLAGE showed [5s 5c]
 Seat 3: WANG showed [6h 3h]
 
-PokerStars Hand #eesRYPYXEdY-0095: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14820s
+PokerStars Hand #eesRYPYXEdY-0097: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14820s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (6300000 in chips)
 Seat 2: WANG (2450000 in chips)
@@ -2918,7 +2966,7 @@ Seat 1: EVESLAGE showed [6s 3d]
 Seat 2: WANG showed [Qh 9s]
 Seat 3: LICHTENBERGER showed [Ah Tc]
 
-PokerStars Hand #eesRYPYXEdY-0096: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14860s
+PokerStars Hand #eesRYPYXEdY-0098: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 14860s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WANG (2325000 in chips)
 Seat 2: LICHTENBERGER (2100000 in chips)
@@ -2946,7 +2994,7 @@ Seat 1: WANG showed [Th 9h]
 Seat 2: LICHTENBERGER showed [As 5c]
 Seat 3: EVESLAGE showed [Kh Kd]
 
-PokerStars Hand #eesRYPYXEdY-0097: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15684s
+PokerStars Hand #eesRYPYXEdY-0099: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15684s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (8700000 in chips)
 Seat 2: LICHTENBERGER (2025000 in chips)
@@ -2973,7 +3021,7 @@ Board [Kh 2d 6s Td 5h]
 Seat 1: EVESLAGE showed [Qh 5d]
 Seat 2: LICHTENBERGER showed [Jd 8h]
 
-PokerStars Hand #eesRYPYXEdY-0098: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15790s
+PokerStars Hand #eesRYPYXEdY-0100: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15790s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (1775000 in chips)
 Seat 2: EVESLAGE (8950000 in chips)
@@ -3000,7 +3048,7 @@ Board [6c Kc Td Tc 7h]
 Seat 1: LICHTENBERGER showed [Qs Qc]
 Seat 2: EVESLAGE showed [Jc 5s]
 
-PokerStars Hand #eesRYPYXEdY-0099: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15945s
+PokerStars Hand #eesRYPYXEdY-0101: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 15945s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: EVESLAGE (8700000 in chips)
 Seat 2: LICHTENBERGER (2025000 in chips)
@@ -3025,7 +3073,7 @@ Board [2h 4s Ah 7h]
 Seat 1: EVESLAGE showed [9d 8c]
 Seat 2: LICHTENBERGER showed [Qc 3h]
 
-PokerStars Hand #eesRYPYXEdY-0100: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 16071s
+PokerStars Hand #eesRYPYXEdY-0102: Tournament #1, Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship! - Level I (75000/125000) - video 16071s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (1650000 in chips)
 Seat 2: EVESLAGE (9075000 in chips)

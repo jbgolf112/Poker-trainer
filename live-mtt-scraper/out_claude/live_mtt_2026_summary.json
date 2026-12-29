@@ -1,50 +1,51 @@
 {
- "updated": "2026-12-28T21:55:37-07:00",
+ "updated": "2026-12-28T22:04:05-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
   "done": 10,
+  "extracting": 1,
   "downloaded": 2,
-  "pending": 29,
+  "pending": 28,
   "skipped": 2
  },
  "overall": {
   "streams_done": 10,
   "hours_scraped": 45.87,
-  "hands_exported": 1062,
-  "hands_parsed_ok": 1062,
-  "headers_ok": 1062,
+  "hands_exported": 1099,
+  "hands_parsed_ok": 1099,
+  "headers_ok": 1099,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 23.15,
+  "hands_per_video_hour": 23.96,
   "streets": {
-   "flop": 521,
-   "turn": 391,
-   "river": 250,
-   "preflop_only": 541
+   "flop": 534,
+   "turn": 400,
+   "river": 255,
+   "preflop_only": 565
   },
   "vpip": {
-   "player_hands": 4708,
-   "vpip": 1594,
-   "pct": 33.9
+   "player_hands": 4784,
+   "vpip": 1632,
+   "pct": 34.1
   },
   "rfi": {
-   "opps": 3071,
-   "raises": 1320,
-   "pct": 43.0
+   "opps": 3116,
+   "raises": 1334,
+   "pct": 42.8
   },
   "threebet_vs_rfi": {
-   "opps": 1679,
+   "opps": 1696,
    "threebets": 194,
-   "pct": 11.6
+   "pct": 11.4
   },
   "flop_cbet": {
-   "opps": 515,
-   "cbets": 308,
-   "pct": 59.8
+   "opps": 521,
+   "cbets": 310,
+   "pct": 59.5
   }
  },
  "by_tier": {
@@ -89,39 +90,39 @@
   "unknown_buyin": {
    "streams_done": 8,
    "hours_scraped": 34.21,
-   "hands_exported": 809,
-   "hands_parsed_ok": 809,
-   "headers_ok": 809,
+   "hands_exported": 846,
+   "hands_parsed_ok": 846,
+   "headers_ok": 846,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.65,
+   "hands_per_video_hour": 24.73,
    "streets": {
-    "flop": 380,
-    "turn": 288,
-    "preflop_only": 429,
-    "river": 187
+    "flop": 393,
+    "turn": 297,
+    "preflop_only": 453,
+    "river": 192
    },
    "vpip": {
-    "player_hands": 3617,
-    "vpip": 1206,
-    "pct": 33.3
+    "player_hands": 3693,
+    "vpip": 1244,
+    "pct": 33.7
    },
    "rfi": {
-    "opps": 2342,
-    "raises": 996,
-    "pct": 42.5
+    "opps": 2387,
+    "raises": 1010,
+    "pct": 42.3
    },
    "threebet_vs_rfi": {
-    "opps": 1293,
+    "opps": 1310,
     "threebets": 145,
-    "pct": 11.2
+    "pct": 11.1
    },
    "flop_cbet": {
-    "opps": 365,
-    "cbets": 218,
-    "pct": 59.7
+    "opps": 371,
+    "cbets": 220,
+    "pct": 59.3
    }
   }
  },
@@ -129,39 +130,39 @@
   "PokerGO": {
    "streams_done": 10,
    "hours_scraped": 45.87,
-   "hands_exported": 1062,
-   "hands_parsed_ok": 1062,
-   "headers_ok": 1062,
+   "hands_exported": 1099,
+   "hands_parsed_ok": 1099,
+   "headers_ok": 1099,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.15,
+   "hands_per_video_hour": 23.96,
    "streets": {
-    "flop": 521,
-    "turn": 391,
-    "river": 250,
-    "preflop_only": 541
+    "flop": 534,
+    "turn": 400,
+    "river": 255,
+    "preflop_only": 565
    },
    "vpip": {
-    "player_hands": 4708,
-    "vpip": 1594,
-    "pct": 33.9
+    "player_hands": 4784,
+    "vpip": 1632,
+    "pct": 34.1
    },
    "rfi": {
-    "opps": 3071,
-    "raises": 1320,
-    "pct": 43.0
+    "opps": 3116,
+    "raises": 1334,
+    "pct": 42.8
    },
    "threebet_vs_rfi": {
-    "opps": 1679,
+    "opps": 1696,
     "threebets": 194,
-    "pct": 11.6
+    "pct": 11.4
    },
    "flop_cbet": {
-    "opps": 515,
-    "cbets": 308,
-    "pct": 59.8
+    "opps": 521,
+    "cbets": 310,
+    "pct": 59.5
    }
   }
  },
@@ -237,14 +238,14 @@
    "tier": "unknown_buyin",
    "title": "Daniel Negreanu Chases $500,000 at PGT $1,000,000 Championship!",
    "hours": 4.56,
-   "hands_exported": 100,
-   "hands_parsed_ok": 100,
+   "hands_exported": 102,
+   "hands_parsed_ok": 102,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "vpip_pct": 31.4,
-   "rfi_pct": 40.8,
-   "threebet_pct": 15.2,
-   "flop_cbet_pct": 65.1,
+   "rfi_pct": 40.9,
+   "threebet_pct": 15.0,
+   "flop_cbet_pct": 66.7,
    "card_rank_counts": {
     "2": 2412,
     "3": 2357,
@@ -365,13 +366,13 @@
    "tier": "unknown_buyin",
    "title": "$210,000 to the Champion! Big Huni, Shannon Shorr, Darren Elias at PokerGO Cup #6!",
    "hours": 5.26,
-   "hands_exported": 122,
-   "hands_parsed_ok": 122,
+   "hands_exported": 133,
+   "hands_parsed_ok": 133,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 50.1,
-   "rfi_pct": 47.5,
-   "threebet_pct": 16.2,
+   "vpip_pct": 50.4,
+   "rfi_pct": 46.1,
+   "threebet_pct": 15.6,
    "flop_cbet_pct": 64.0,
    "card_rank_counts": {
     "2": 3521,
@@ -397,14 +398,14 @@
    "tier": "unknown_buyin",
    "title": "Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup",
    "hours": 3.17,
-   "hands_exported": 70,
-   "hands_parsed_ok": 70,
+   "hands_exported": 77,
+   "hands_parsed_ok": 77,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 34.3,
-   "rfi_pct": 38.8,
-   "threebet_pct": 12.1,
-   "flop_cbet_pct": 45.5,
+   "vpip_pct": 35.9,
+   "rfi_pct": 39.1,
+   "threebet_pct": 11.1,
+   "flop_cbet_pct": 42.9,
    "card_rank_counts": {
     "2": 1212,
     "3": 2325,
@@ -429,13 +430,13 @@
    "tier": "unknown_buyin",
    "title": "$210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table!",
    "hours": 4.68,
-   "hands_exported": 131,
-   "hands_parsed_ok": 131,
+   "hands_exported": 140,
+   "hands_parsed_ok": 140,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 31.2,
-   "rfi_pct": 41.9,
-   "threebet_pct": 9.4,
+   "vpip_pct": 31.1,
+   "rfi_pct": 41.7,
+   "threebet_pct": 9.2,
    "flop_cbet_pct": 47.9,
    "card_rank_counts": {
     "2": 2221,
@@ -461,14 +462,14 @@
    "tier": "unknown_buyin",
    "title": "THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup!",
    "hours": 4.39,
-   "hands_exported": 121,
-   "hands_parsed_ok": 121,
+   "hands_exported": 129,
+   "hands_parsed_ok": 129,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 33.8,
-   "rfi_pct": 50.3,
+   "vpip_pct": 34.6,
+   "rfi_pct": 49.6,
    "threebet_pct": 10.2,
-   "flop_cbet_pct": 56.2,
+   "flop_cbet_pct": 54.0,
    "card_rank_counts": {
     "2": 2372,
     "3": 2316,
@@ -490,7 +491,7 @@
  "failed": [],
  "total_streams_done": 10,
  "hours_scraped": 45.87,
- "hands_exported": 1062,
- "hands_parsed": 1062,
+ "hands_exported": 1099,
+ "hands_parsed": 1099,
  "duplicate_card_count": 0
 }

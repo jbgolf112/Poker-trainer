@@ -3109,7 +3109,55 @@ SOVEREL: folds
 Seat 1: SOVEREL showed [Kc 3d]
 Seat 2: LICHTENBERGER showed [Ac 8s]
 
-PokerStars Hand #ukdK39Du_4o-0103: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13260s
+PokerStars Hand #ukdK39Du_4o-0103: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13001s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1220000 in chips)
+Seat 2: SOVEREL (6580000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Js 9d]
+Dealt to SOVEREL [Kd 3d]
+LICHTENBERGER: calls 40000
+SOVEREL: checks
+*** FLOP *** [6s 2d 9c]
+SOVEREL: checks
+LICHTENBERGER: bets 120000
+SOVEREL: folds
+*** SUMMARY ***
+Board [6s 2d 9c]
+Seat 1: LICHTENBERGER showed [Js 9d]
+Seat 2: SOVEREL showed [Kd 3d]
+
+PokerStars Hand #ukdK39Du_4o-0104: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13150s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1220000 in chips)
+Seat 2: SOVEREL (6580000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [7s 2s]
+Dealt to SOVEREL [Ks 5d]
+LICHTENBERGER: calls 40000
+SOVEREL: checks
+*** FLOP *** [7c 3c 5h]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** TURN *** [7c 3c 5h] [Th]
+SOVEREL: checks
+LICHTENBERGER: bets 240000
+SOVEREL: calls 240000
+*** RIVER *** [7c 3c 5h Th] [8h]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [7c 3c 5h Th 8h]
+Seat 1: LICHTENBERGER showed [7s 2s]
+Seat 2: SOVEREL showed [Ks 5d]
+
+PokerStars Hand #ukdK39Du_4o-0105: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13260s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (6180000 in chips)
 Seat 2: LICHTENBERGER (1620000 in chips)
@@ -3129,7 +3177,7 @@ Board [9d Qd Qc]
 Seat 1: SOVEREL showed [Ac 5c]
 Seat 2: LICHTENBERGER showed [Ad Qs]
 
-PokerStars Hand #ukdK39Du_4o-0104: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13445s
+PokerStars Hand #ukdK39Du_4o-0106: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13445s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (3160000 in chips)
 Seat 2: SOVEREL (4640000 in chips)
@@ -3157,7 +3205,7 @@ Board [Ts 7h Jc 6d 2d]
 Seat 1: LICHTENBERGER showed [9s 8d]
 Seat 2: SOVEREL showed [As 8c]
 
-PokerStars Hand #ukdK39Du_4o-0105: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13564s
+PokerStars Hand #ukdK39Du_4o-0107: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13564s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (4360000 in chips)
 Seat 2: LICHTENBERGER (3440000 in chips)
@@ -3178,7 +3226,7 @@ Board [4h 4d 7s]
 Seat 1: SOVEREL showed [Kh Jc]
 Seat 2: LICHTENBERGER showed [9c 2c]
 
-PokerStars Hand #ukdK39Du_4o-0106: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13650s
+PokerStars Hand #ukdK39Du_4o-0108: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13650s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (3135000 in chips)
 Seat 2: SOVEREL (4665000 in chips)
@@ -3199,7 +3247,7 @@ Board [Kd 2s 4c]
 Seat 1: LICHTENBERGER showed [Jh 9d]
 Seat 2: SOVEREL showed [Th 5h]
 
-PokerStars Hand #ukdK39Du_4o-0107: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13714s
+PokerStars Hand #ukdK39Du_4o-0109: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13714s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (4385000 in chips)
 Seat 2: LICHTENBERGER (3415000 in chips)
@@ -3220,7 +3268,7 @@ Board [4s Qc Kc]
 Seat 1: SOVEREL showed [5c 2s]
 Seat 2: LICHTENBERGER showed [Ad 3s]
 
-PokerStars Hand #ukdK39Du_4o-0108: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13786s
+PokerStars Hand #ukdK39Du_4o-0110: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13786s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (3110000 in chips)
 Seat 2: SOVEREL (4690000 in chips)
@@ -3250,7 +3298,7 @@ Board [4c Qs 7h 9c Kc]
 Seat 1: LICHTENBERGER showed [Qc 4s]
 Seat 2: SOVEREL showed [8s 6d]
 
-PokerStars Hand #ukdK39Du_4o-0109: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14130s
+PokerStars Hand #ukdK39Du_4o-0111: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14130s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (4220000 in chips)
 Seat 2: SOVEREL (3580000 in chips)
@@ -3271,7 +3319,7 @@ Board [Jh Ac 2s]
 Seat 1: LICHTENBERGER showed [Kh Tc]
 Seat 2: SOVEREL showed [Ks 7h]
 
-PokerStars Hand #ukdK39Du_4o-0110: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14195s
+PokerStars Hand #ukdK39Du_4o-0112: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14195s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (3300000 in chips)
 Seat 2: LICHTENBERGER (4500000 in chips)
@@ -3292,7 +3340,7 @@ Board [9c 6c 4s]
 Seat 1: SOVEREL showed [8d 4d]
 Seat 2: LICHTENBERGER showed [Jd 2d]
 
-PokerStars Hand #ukdK39Du_4o-0111: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14275s
+PokerStars Hand #ukdK39Du_4o-0113: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14275s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (4340000 in chips)
 Seat 2: SOVEREL (3460000 in chips)
@@ -3309,7 +3357,7 @@ LICHTENBERGER: folds
 Seat 1: LICHTENBERGER showed [6c 3s]
 Seat 2: SOVEREL showed [Kd Jd]
 
-PokerStars Hand #ukdK39Du_4o-0112: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14416s
+PokerStars Hand #ukdK39Du_4o-0114: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14416s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (3525000 in chips)
 Seat 2: LICHTENBERGER (4275000 in chips)
@@ -3326,7 +3374,7 @@ SOVEREL: folds
 Seat 1: SOVEREL showed [6c 3s]
 Seat 2: LICHTENBERGER showed [Kh 4d]
 
-PokerStars Hand #ukdK39Du_4o-0113: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14464s
+PokerStars Hand #ukdK39Du_4o-0115: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14464s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (4375000 in chips)
 Seat 2: SOVEREL (3425000 in chips)
@@ -3342,7 +3390,7 @@ SOVEREL: folds
 Seat 1: LICHTENBERGER showed [8s 2s]
 Seat 2: SOVEREL showed [Qd 5s]
 
-PokerStars Hand #ukdK39Du_4o-0114: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14511s
+PokerStars Hand #ukdK39Du_4o-0116: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14511s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (3225000 in chips)
 Seat 2: LICHTENBERGER (4575000 in chips)
@@ -3350,19 +3398,16 @@ LICHTENBERGER: posts the ante 100000
 SOVEREL: posts small blind 50000
 LICHTENBERGER: posts big blind 100000
 *** HOLE CARDS ***
-Dealt to SOVEREL [As 2s]
-Dealt to LICHTENBERGER [7h 4c]
+Dealt to SOVEREL [Ts 5h]
+Dealt to LICHTENBERGER [9c 4d]
 SOVEREL: calls 50000
 LICHTENBERGER: raises 400000 to 400000
 SOVEREL: folds
-LICHTENBERGER: checks
-*** FLOP *** [Jh Kc Ks]
 *** SUMMARY ***
-Board [Jh Kc Ks]
-Seat 1: SOVEREL showed [As 2s]
-Seat 2: LICHTENBERGER showed [7h 4c]
+Seat 1: SOVEREL showed [Ts 5h]
+Seat 2: LICHTENBERGER showed [9c 4d]
 
-PokerStars Hand #ukdK39Du_4o-0115: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14560s
+PokerStars Hand #ukdK39Du_4o-0117: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14560s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (4675000 in chips)
 Seat 2: SOVEREL (3125000 in chips)
@@ -3379,7 +3424,29 @@ LICHTENBERGER: raises 400000 to 400000
 Seat 1: LICHTENBERGER showed [6d 3h]
 Seat 2: SOVEREL showed [Ad 9h]
 
-PokerStars Hand #ukdK39Du_4o-0116: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14660s
+PokerStars Hand #ukdK39Du_4o-0118: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14607s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3225000 in chips)
+Seat 2: LICHTENBERGER (4575000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [As 2s]
+Dealt to LICHTENBERGER [7h 4c]
+SOVEREL: calls 50000
+LICHTENBERGER: checks
+LICHTENBERGER: checks
+*** FLOP *** [Jh Kc Ks]
+LICHTENBERGER: checks
+SOVEREL: bets 100000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [Jh Kc Ks]
+Seat 1: SOVEREL showed [As 2s]
+Seat 2: LICHTENBERGER showed [7h 4c]
+
+PokerStars Hand #ukdK39Du_4o-0119: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14660s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (4375000 in chips)
 Seat 2: SOVEREL (3425000 in chips)
@@ -3402,7 +3469,7 @@ Board [Qh Td 6c]
 Seat 1: LICHTENBERGER showed [4s 4h]
 Seat 2: SOVEREL showed [Qs Jh]
 
-PokerStars Hand #ukdK39Du_4o-0117: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14828s
+PokerStars Hand #ukdK39Du_4o-0120: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14828s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (4550000 in chips)
 Seat 2: SOVEREL (3250000 in chips)
@@ -3419,7 +3486,72 @@ LICHTENBERGER: folds
 Seat 1: LICHTENBERGER showed [7c 4s]
 Seat 2: SOVEREL showed [As Qs]
 
-PokerStars Hand #ukdK39Du_4o-0118: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15155s
+PokerStars Hand #ukdK39Du_4o-0121: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14864s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3350000 in chips)
+Seat 2: LICHTENBERGER (4450000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ts 6d]
+Dealt to LICHTENBERGER [5c 2d]
+SOVEREL: calls 50000
+LICHTENBERGER: checks
+*** FLOP *** [7c Tc Ah]
+LICHTENBERGER: checks
+SOVEREL: bets 100000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [7c Tc Ah]
+Seat 1: SOVEREL showed [Ts 6d]
+Seat 2: LICHTENBERGER showed [5c 2d]
+
+PokerStars Hand #ukdK39Du_4o-0122: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14922s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4250000 in chips)
+Seat 2: SOVEREL (3550000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [4s 4c]
+Dealt to SOVEREL [Js 3h]
+LICHTENBERGER: raises 250000 to 250000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [4s 4c]
+Seat 2: SOVEREL showed [Js 3h]
+
+PokerStars Hand #ukdK39Du_4o-0123: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14964s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3350000 in chips)
+Seat 2: LICHTENBERGER (4450000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [9c 6h]
+Dealt to LICHTENBERGER [8c 7d]
+SOVEREL: calls 50000
+LICHTENBERGER: checks
+*** FLOP *** [6d Kh 2d]
+LICHTENBERGER: checks
+SOVEREL: bets 100000
+LICHTENBERGER: raises 250000 to 250000
+SOVEREL: calls 150000
+*** TURN *** [6d Kh 2d] [Jc]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** RIVER *** [6d Kh 2d Jc] [Qc]
+LICHTENBERGER: bets 600000
+SOVEREL: folds
+*** SUMMARY ***
+Board [6d Kh 2d Jc Qc]
+Seat 1: SOVEREL showed [9c 6h]
+Seat 2: LICHTENBERGER showed [8c 7d]
+
+PokerStars Hand #ukdK39Du_4o-0124: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15155s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (4800000 in chips)
 Seat 2: SOVEREL (3000000 in chips)
@@ -3443,7 +3575,24 @@ Board [5h Js Ah Jc]
 Seat 1: LICHTENBERGER showed [Tc 6s]
 Seat 2: SOVEREL showed [Kc 7h]
 
-PokerStars Hand #ukdK39Du_4o-0119: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15295s
+PokerStars Hand #ukdK39Du_4o-0125: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15250s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (2650000 in chips)
+Seat 2: LICHTENBERGER (5150000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [6c 5d]
+Dealt to LICHTENBERGER [Ks Qd]
+SOVEREL: calls 50000
+LICHTENBERGER: raises 375000 to 375000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [6c 5d]
+Seat 2: LICHTENBERGER showed [Ks Qd]
+
+PokerStars Hand #ukdK39Du_4o-0126: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15295s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (5250000 in chips)
 Seat 2: SOVEREL (2550000 in chips)
@@ -3460,7 +3609,36 @@ LICHTENBERGER: folds
 Seat 1: LICHTENBERGER showed [Th 4c]
 Seat 2: SOVEREL showed [Tc 9s]
 
-PokerStars Hand #ukdK39Du_4o-0120: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15519s
+PokerStars Hand #ukdK39Du_4o-0127: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15342s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (2650000 in chips)
+Seat 2: LICHTENBERGER (5150000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [7s 4s]
+Dealt to LICHTENBERGER [As Ks]
+SOVEREL: calls 50000
+LICHTENBERGER: raises 350000 to 350000
+SOVEREL: calls 250000
+*** FLOP *** [6c Jd 2d]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** TURN *** [6c Jd 2d] [Kd]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** RIVER *** [6c Jd 2d Kd] [9c]
+LICHTENBERGER: checks
+SOVEREL: bets 475000
+LICHTENBERGER: raises 2300000 to 2300000
+SOVEREL: folds
+*** SUMMARY ***
+Board [6c Jd 2d Kd 9c]
+Seat 1: SOVEREL showed [7s 4s]
+Seat 2: LICHTENBERGER showed [As Ks]
+
+PokerStars Hand #ukdK39Du_4o-0128: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15519s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LICHTENBERGER (5975000 in chips)
 Seat 2: SOVEREL (1825000 in chips)
@@ -3477,7 +3655,7 @@ LICHTENBERGER: folds
 Seat 1: LICHTENBERGER showed [Jh 7c]
 Seat 2: SOVEREL showed [Qs Js]
 
-PokerStars Hand #ukdK39Du_4o-0121: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15576s
+PokerStars Hand #ukdK39Du_4o-0129: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15576s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (2050000 in chips)
 Seat 2: LICHTENBERGER (5750000 in chips)

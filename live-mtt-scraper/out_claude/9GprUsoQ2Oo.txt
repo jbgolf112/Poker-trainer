@@ -1098,18 +1098,54 @@ WINTER: posts the ante 100000
 GRISE: posts small blind 50000
 WINTER: posts big blind 100000
 *** HOLE CARDS ***
-Dealt to GRISE [Kh 5s]
-Dealt to WINTER [Tc 9d]
+Dealt to GRISE [Kd Js]
 GRISE: raises 1400000 to 1400000
 WINTER: folds
+*** SUMMARY ***
+Seat 1: GRISE showed [Kd Js]
+Seat 2: WINTER
+
+PokerStars Hand #9GprUsoQ2Oo-0037: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 6396s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (1300000 in chips)
+Seat 2: GRISE (7450000 in chips)
+GRISE: posts the ante 100000
+WINTER: posts small blind 50000
+GRISE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WINTER [Kc 9h]
+Dealt to GRISE [Kh 6h]
+WINTER: raises 1300000 to 1300000 and is all-in
+GRISE: folds
+*** SUMMARY ***
+Seat 1: WINTER showed [Kc 9h]
+Seat 2: GRISE showed [Kh 6h]
+
+PokerStars Hand #9GprUsoQ2Oo-0038: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 6470s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (7250000 in chips)
+Seat 2: WINTER (1500000 in chips)
+WINTER: posts the ante 100000
+GRISE: posts small blind 50000
+WINTER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to GRISE [Kh 5s]
+Dealt to WINTER [Tc 9d]
+GRISE: calls 50000
+WINTER: checks
 *** FLOP *** [As 8d Qd]
+WINTER: checks
+GRISE: bets 100000
+WINTER: calls 100000
 *** TURN *** [As 8d Qd] [3d]
+WINTER: bets 175000
+GRISE: folds
 *** SUMMARY ***
 Board [As 8d Qd 3d]
 Seat 1: GRISE showed [Kh 5s]
 Seat 2: WINTER showed [Tc 9d]
 
-PokerStars Hand #9GprUsoQ2Oo-0037: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 6613s
+PokerStars Hand #9GprUsoQ2Oo-0039: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 6613s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (1700000 in chips)
 Seat 2: GRISE (7050000 in chips)
@@ -1137,7 +1173,7 @@ Board [6h Kh 4h 3d 8c]
 Seat 1: WINTER showed [7s 5h]
 Seat 2: GRISE showed [7d 4s]
 
-PokerStars Hand #9GprUsoQ2Oo-0038: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 6824s
+PokerStars Hand #9GprUsoQ2Oo-0040: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 6824s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (6650000 in chips)
 Seat 2: WINTER (2100000 in chips)
@@ -1154,7 +1190,7 @@ GRISE: folds
 Seat 1: GRISE showed [6s 5c]
 Seat 2: WINTER showed [Qs 8d]
 
-PokerStars Hand #9GprUsoQ2Oo-0039: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7010s
+PokerStars Hand #9GprUsoQ2Oo-0041: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7010s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (6200000 in chips)
 Seat 2: WINTER (2550000 in chips)
@@ -1179,7 +1215,7 @@ Board [Js Ac Ts 6d]
 Seat 1: GRISE showed [Ad 9d]
 Seat 2: WINTER showed [Jc 9c]
 
-PokerStars Hand #9GprUsoQ2Oo-0040: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7233s
+PokerStars Hand #9GprUsoQ2Oo-0042: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7233s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (2075000 in chips)
 Seat 2: GRISE (6675000 in chips)
@@ -1196,7 +1232,7 @@ WINTER: folds
 Seat 1: WINTER showed [Jh 7s]
 Seat 2: GRISE showed [Qd 8d]
 
-PokerStars Hand #9GprUsoQ2Oo-0041: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7293s
+PokerStars Hand #9GprUsoQ2Oo-0043: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7293s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (6775000 in chips)
 Seat 2: WINTER (1975000 in chips)
@@ -1218,7 +1254,7 @@ Board [9h Jh 6s]
 Seat 1: GRISE showed [3d 2d]
 Seat 2: WINTER showed [8h 5d]
 
-PokerStars Hand #9GprUsoQ2Oo-0042: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7412s
+PokerStars Hand #9GprUsoQ2Oo-0044: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7412s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (2225000 in chips)
 Seat 2: GRISE (6525000 in chips)
@@ -1240,7 +1276,7 @@ Board [8d 9s 7d]
 Seat 1: WINTER showed [Ts Th]
 Seat 2: GRISE showed [Ac 6h]
 
-PokerStars Hand #9GprUsoQ2Oo-0043: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7590s
+PokerStars Hand #9GprUsoQ2Oo-0045: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7590s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (5925000 in chips)
 Seat 2: WINTER (2825000 in chips)
@@ -1255,7 +1291,7 @@ GRISE: folds
 Seat 1: GRISE showed [Td 5s]
 Seat 2: WINTER showed [8c 6d]
 
-PokerStars Hand #9GprUsoQ2Oo-0044: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7751s
+PokerStars Hand #9GprUsoQ2Oo-0046: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (50000/100000) - video 7751s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (5675000 in chips)
 Seat 2: WINTER (3075000 in chips)
@@ -1272,7 +1308,7 @@ GRISE: folds
 Seat 1: GRISE showed [9h 5c]
 Seat 2: WINTER showed [Td 5s]
 
-PokerStars Hand #9GprUsoQ2Oo-0045: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 7836s
+PokerStars Hand #9GprUsoQ2Oo-0047: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 7836s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3175000 in chips)
 Seat 2: GRISE (5575000 in chips)
@@ -1296,7 +1332,7 @@ Board [9d Qc 8d 3c]
 Seat 1: WINTER showed [Qs 8h]
 Seat 2: GRISE showed [Ks 6h]
 
-PokerStars Hand #9GprUsoQ2Oo-0046: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8076s
+PokerStars Hand #9GprUsoQ2Oo-0048: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8076s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3350000 in chips)
 Seat 2: GRISE (5400000 in chips)
@@ -1322,7 +1358,7 @@ Board [Th 7d 8d Jc 6d]
 Seat 1: WINTER showed [7c 4h]
 Seat 2: GRISE showed [Tc 6c]
 
-PokerStars Hand #9GprUsoQ2Oo-0047: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8200s
+PokerStars Hand #9GprUsoQ2Oo-0049: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8200s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (5525000 in chips)
 Seat 2: WINTER (3225000 in chips)
@@ -1343,7 +1379,7 @@ Board [8d 7d Js]
 Seat 1: GRISE showed [Qd Qc]
 Seat 2: WINTER showed [Ks Ts]
 
-PokerStars Hand #9GprUsoQ2Oo-0048: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8338s
+PokerStars Hand #9GprUsoQ2Oo-0050: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8338s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (2750000 in chips)
 Seat 2: GRISE (6000000 in chips)
@@ -1364,7 +1400,7 @@ Board [4d 8c Ah]
 Seat 1: WINTER showed [Ad 2d]
 Seat 2: GRISE showed [9h 5c]
 
-PokerStars Hand #9GprUsoQ2Oo-0049: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8424s
+PokerStars Hand #9GprUsoQ2Oo-0051: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8424s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (5750000 in chips)
 Seat 2: WINTER (3000000 in chips)
@@ -1379,7 +1415,7 @@ GRISE: folds
 Seat 1: GRISE showed [8c 2h]
 Seat 2: WINTER showed [Jh 6d]
 
-PokerStars Hand #9GprUsoQ2Oo-0050: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8463s
+PokerStars Hand #9GprUsoQ2Oo-0052: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8463s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3075000 in chips)
 Seat 2: GRISE (5675000 in chips)
@@ -1400,7 +1436,7 @@ Board [Jc Td Qh]
 Seat 1: WINTER showed [Qd 4c]
 Seat 2: GRISE showed [6h 3c]
 
-PokerStars Hand #9GprUsoQ2Oo-0051: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8558s
+PokerStars Hand #9GprUsoQ2Oo-0053: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8558s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (5300000 in chips)
 Seat 2: WINTER (3450000 in chips)
@@ -1417,7 +1453,7 @@ GRISE: folds
 Seat 1: GRISE showed [7d 4h]
 Seat 2: WINTER showed [6h 6d]
 
-PokerStars Hand #9GprUsoQ2Oo-0052: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8640s
+PokerStars Hand #9GprUsoQ2Oo-0054: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8640s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3575000 in chips)
 Seat 2: GRISE (5175000 in chips)
@@ -1438,7 +1474,7 @@ Board [As Qh 8d]
 Seat 1: WINTER showed [Kh Qc]
 Seat 2: GRISE showed [6h 6c]
 
-PokerStars Hand #9GprUsoQ2Oo-0053: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8984s
+PokerStars Hand #9GprUsoQ2Oo-0055: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 8984s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (5325000 in chips)
 Seat 2: WINTER (3425000 in chips)
@@ -1453,7 +1489,7 @@ GRISE: folds
 Seat 1: GRISE showed [Qh 5c]
 Seat 2: WINTER showed [Kc 6h]
 
-PokerStars Hand #9GprUsoQ2Oo-0054: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9025s
+PokerStars Hand #9GprUsoQ2Oo-0056: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9025s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3500000 in chips)
 Seat 2: GRISE (5250000 in chips)
@@ -1476,7 +1512,7 @@ Board [Jc 3c Td 2h Ac]
 Seat 1: WINTER showed [As Jh]
 Seat 2: GRISE showed [Ah Th]
 
-PokerStars Hand #9GprUsoQ2Oo-0055: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9210s
+PokerStars Hand #9GprUsoQ2Oo-0057: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9210s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1625000 in chips)
 Seat 2: WINTER (7125000 in chips)
@@ -1492,7 +1528,60 @@ WINTER: folds
 Seat 1: GRISE showed [Jc 9d]
 Seat 2: WINTER showed [6d 4s]
 
-PokerStars Hand #9GprUsoQ2Oo-0056: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9534s
+PokerStars Hand #9GprUsoQ2Oo-0058: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9275s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (6875000 in chips)
+Seat 2: GRISE (1875000 in chips)
+GRISE: posts the ante 125000
+WINTER: posts small blind 75000
+GRISE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WINTER [Ac 7c]
+Dealt to GRISE [Tc 5h]
+WINTER: raises 250000 to 250000
+GRISE: folds
+*** SUMMARY ***
+Seat 1: WINTER showed [Ac 7c]
+Seat 2: GRISE showed [Tc 5h]
+
+PokerStars Hand #9GprUsoQ2Oo-0059: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9325s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (1625000 in chips)
+Seat 2: WINTER (7125000 in chips)
+WINTER: posts the ante 125000
+GRISE: posts small blind 75000
+WINTER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to GRISE [Ad 4s]
+Dealt to WINTER [Th 2c]
+GRISE: raises 1625000 to 1625000 and is all-in
+WINTER: folds
+*** SUMMARY ***
+Seat 1: GRISE showed [Ad 4s]
+Seat 2: WINTER showed [Th 2c]
+
+PokerStars Hand #9GprUsoQ2Oo-0060: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9383s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: WINTER (6875000 in chips)
+Seat 2: GRISE (1875000 in chips)
+GRISE: posts the ante 125000
+WINTER: posts small blind 75000
+GRISE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WINTER [Ks 3d]
+Dealt to GRISE [Ah Qs]
+WINTER: raises 1750000 to 1750000
+GRISE: calls 1625000 and is all-in
+*** FLOP *** [8h Ts Qd]
+WINTER: checks
+*** TURN *** [8h Ts Qd] [8s]
+WINTER: checks
+*** SUMMARY ***
+Board [8h Ts Qd 8s]
+Seat 1: WINTER showed [Ks 3d]
+Seat 2: GRISE showed [Ah Qs]
+
+PokerStars Hand #9GprUsoQ2Oo-0061: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/125000) - video 9534s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (3625000 in chips)
 Seat 2: WINTER (5125000 in chips)
@@ -1520,7 +1609,7 @@ Board [7c 2h Tc 9s Td]
 Seat 1: GRISE showed [Qs Jc]
 Seat 2: WINTER showed [Ts 8h]
 
-PokerStars Hand #9GprUsoQ2Oo-0057: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 9884s
+PokerStars Hand #9GprUsoQ2Oo-0062: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 9884s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (2275000 in chips)
 Seat 2: WINTER (6475000 in chips)
@@ -1545,7 +1634,7 @@ Board [Qh 8c 4d Jc]
 Seat 1: GRISE showed [8h 7c]
 Seat 2: WINTER showed [Qd 6c]
 
-PokerStars Hand #9GprUsoQ2Oo-0058: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10228s
+PokerStars Hand #9GprUsoQ2Oo-0063: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10228s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1900000 in chips)
 Seat 2: WINTER (6850000 in chips)
@@ -1560,7 +1649,7 @@ GRISE: folds
 Seat 1: GRISE showed [Qs 3c]
 Seat 2: WINTER showed [8s 2h]
 
-PokerStars Hand #9GprUsoQ2Oo-0059: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10278s
+PokerStars Hand #9GprUsoQ2Oo-0064: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10278s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (6925000 in chips)
 Seat 2: GRISE (1825000 in chips)
@@ -1577,7 +1666,7 @@ WINTER: folds
 Seat 1: WINTER showed [8h 6d]
 Seat 2: GRISE showed [4h 4d]
 
-PokerStars Hand #9GprUsoQ2Oo-0060: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10330s
+PokerStars Hand #9GprUsoQ2Oo-0065: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10330s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1975000 in chips)
 Seat 2: WINTER (6775000 in chips)
@@ -1593,7 +1682,7 @@ WINTER: folds
 Seat 1: GRISE showed [Ks 6s]
 Seat 2: WINTER showed [Jd 7s]
 
-PokerStars Hand #9GprUsoQ2Oo-0061: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10385s
+PokerStars Hand #9GprUsoQ2Oo-0066: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10385s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (6475000 in chips)
 Seat 2: GRISE (2275000 in chips)
@@ -1620,7 +1709,7 @@ Board [Ah Jd 2d 5s 3c]
 Seat 1: WINTER showed [7d 6h]
 Seat 2: GRISE showed [Jc 6s]
 
-PokerStars Hand #9GprUsoQ2Oo-0062: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10502s
+PokerStars Hand #9GprUsoQ2Oo-0067: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10502s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (2575000 in chips)
 Seat 2: WINTER (6175000 in chips)
@@ -1643,7 +1732,7 @@ Board [7c 2c Ac 9h]
 Seat 1: GRISE showed [Ks Qc]
 Seat 2: WINTER showed [Ah 6h]
 
-PokerStars Hand #9GprUsoQ2Oo-0063: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10666s
+PokerStars Hand #9GprUsoQ2Oo-0068: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10666s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (6475000 in chips)
 Seat 2: GRISE (2275000 in chips)
@@ -1659,7 +1748,7 @@ GRISE: folds
 Seat 1: WINTER showed [7d 6d]
 Seat 2: GRISE showed [9d 2s]
 
-PokerStars Hand #9GprUsoQ2Oo-0064: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10711s
+PokerStars Hand #9GprUsoQ2Oo-0069: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10711s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1975000 in chips)
 Seat 2: WINTER (6775000 in chips)
@@ -1674,7 +1763,7 @@ GRISE: folds
 Seat 1: GRISE showed [Th 4d]
 Seat 2: WINTER showed [6c 5h]
 
-PokerStars Hand #9GprUsoQ2Oo-0065: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10755s
+PokerStars Hand #9GprUsoQ2Oo-0070: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10755s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (6850000 in chips)
 Seat 2: GRISE (1900000 in chips)
@@ -1698,7 +1787,7 @@ Board [2h 2d 4d 7s]
 Seat 1: WINTER showed [9s 6c]
 Seat 2: GRISE showed [Qd Jh]
 
-PokerStars Hand #9GprUsoQ2Oo-0066: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10856s
+PokerStars Hand #9GprUsoQ2Oo-0071: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10856s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1600000 in chips)
 Seat 2: WINTER (7150000 in chips)
@@ -1713,7 +1802,7 @@ GRISE: folds
 Seat 1: GRISE showed [8s 2s]
 Seat 2: WINTER showed [As 3s]
 
-PokerStars Hand #9GprUsoQ2Oo-0067: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10897s
+PokerStars Hand #9GprUsoQ2Oo-0072: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10897s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (7225000 in chips)
 Seat 2: GRISE (1525000 in chips)
@@ -1729,7 +1818,7 @@ GRISE: folds
 Seat 1: WINTER showed [Kd 3s]
 Seat 2: GRISE showed [Td 8s]
 
-PokerStars Hand #9GprUsoQ2Oo-0068: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10943s
+PokerStars Hand #9GprUsoQ2Oo-0073: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10943s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GRISE (1225000 in chips)
 Seat 2: WINTER (7525000 in chips)
@@ -1744,7 +1833,7 @@ GRISE: folds
 Seat 1: GRISE showed [8h 5c]
 Seat 2: WINTER showed [Qh 8c]
 
-PokerStars Hand #9GprUsoQ2Oo-0069: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10983s
+PokerStars Hand #9GprUsoQ2Oo-0074: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 10983s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (7600000 in chips)
 Seat 2: GRISE (1150000 in chips)
@@ -1761,7 +1850,23 @@ WINTER: folds
 Seat 1: WINTER showed [Qc 3s]
 Seat 2: GRISE showed [Kc Jh]
 
-PokerStars Hand #9GprUsoQ2Oo-0070: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 11100s
+PokerStars Hand #9GprUsoQ2Oo-0075: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 11044s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (1300000 in chips)
+Seat 2: WINTER (7450000 in chips)
+WINTER: posts the ante 150000
+GRISE: posts small blind 75000
+WINTER: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to GRISE [9c 7h]
+Dealt to WINTER [8d 6h]
+GRISE: raises 1300000 to 1300000 and is all-in
+WINTER: folds
+*** SUMMARY ***
+Seat 1: GRISE showed [9c 7h]
+Seat 2: WINTER showed [8d 6h]
+
+PokerStars Hand #9GprUsoQ2Oo-0076: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 11100s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (7150000 in chips)
 Seat 2: GRISE (1600000 in chips)
@@ -1781,4 +1886,25 @@ GRISE: folds
 Board [Qd Kc Kh]
 Seat 1: WINTER showed [Jd 2h]
 Seat 2: GRISE showed [Ts 2s]
+
+PokerStars Hand #9GprUsoQ2Oo-0077: Tournament #1, Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup - Level I (75000/150000) - video 11171s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: GRISE (1300000 in chips)
+Seat 2: WINTER (7450000 in chips)
+WINTER: posts the ante 150000
+GRISE: posts small blind 75000
+WINTER: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to GRISE [9d 7d]
+Dealt to WINTER [Ad 5s]
+GRISE: raises 1300000 to 1300000 and is all-in
+WINTER: calls 1150000
+*** FLOP *** [2d 4c Kd]
+WINTER: checks
+*** TURN *** [2d 4c Kd] [2c]
+WINTER: checks
+*** SUMMARY ***
+Board [2d 4c Kd 2c]
+Seat 1: GRISE showed [9d 7d]
+Seat 2: WINTER showed [Ad 5s]
 
