@@ -1,0 +1,4063 @@
+PokerStars Hand #dLPnij-1nPs-0001: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 449s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LIU (894000 in chips)
+Seat 2: SALIBA (385000 in chips)
+Seat 3: SOVEREL (474000 in chips)
+Seat 4: WINTER (257000 in chips)
+Seat 5: GHEBA (299000 in chips)
+Seat 6: LONIS (181000 in chips)
+LONIS: posts the ante 10000
+GHEBA: posts small blind 5000
+LONIS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LIU [Qs Ts]
+Dealt to SALIBA [Jh 7s]
+Dealt to SOVEREL [Qc 6s]
+Dealt to WINTER [Qh 4d]
+Dealt to GHEBA [Ah 8h]
+Dealt to LONIS [8d 4c]
+LIU: raises 20000 to 20000
+SALIBA: folds
+SOVEREL: folds
+WINTER: folds
+GHEBA: calls 15000
+LONIS: folds
+*** FLOP *** [9h 9s 5s]
+GHEBA: checks
+LIU: bets 20000
+GHEBA: calls 20000
+*** TURN *** [9h 9s 5s] [2c]
+GHEBA: checks
+LIU: bets 50000
+GHEBA: calls 50000
+*** RIVER *** [9h 9s 5s 2c] [4h]
+GHEBA: checks
+LIU: checks
+*** SUMMARY ***
+Board [9h 9s 5s 2c 4h]
+Seat 1: LIU showed [Qs Ts]
+Seat 2: SALIBA showed [Jh 7s]
+Seat 3: SOVEREL showed [Qc 6s]
+Seat 4: WINTER showed [Qh 4d]
+Seat 5: GHEBA showed [Ah 8h]
+Seat 6: LONIS showed [8d 4c]
+
+PokerStars Hand #dLPnij-1nPs-0002: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 643s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SALIBA (385000 in chips)
+Seat 2: SOVEREL (474000 in chips)
+Seat 3: WINTER (257000 in chips)
+Seat 4: GHEBA (409000 in chips)
+Seat 5: LONIS (161000 in chips)
+Seat 6: LIU (804000 in chips)
+LIU: posts the ante 10000
+LONIS: posts small blind 5000
+LIU: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SALIBA [As 6c]
+Dealt to SOVEREL [Qd 3d]
+Dealt to WINTER [3h 2h]
+Dealt to LONIS [Ks 7d]
+Dealt to LIU [Ah 4s]
+SALIBA: folds
+SOVEREL: raises 20000 to 20000
+WINTER: folds
+GHEBA: folds
+LONIS: folds
+LIU: calls 10000
+*** FLOP *** [7s Jh 4d]
+LIU: checks
+SOVEREL: bets 15000
+LIU: calls 15000
+*** TURN *** [7s Jh 4d] [Jd]
+LIU: checks
+SOVEREL: bets 40000
+LIU: calls 40000
+*** RIVER *** [7s Jh 4d Jd] [7h]
+LIU: checks
+SOVEREL: checks
+*** SUMMARY ***
+Board [7s Jh 4d Jd 7h]
+Seat 1: SALIBA showed [As 6c]
+Seat 2: SOVEREL showed [Qd 3d]
+Seat 3: WINTER showed [3h 2h]
+Seat 4: GHEBA
+Seat 5: LONIS showed [Ks 7d]
+Seat 6: LIU showed [Ah 4s]
+
+PokerStars Hand #dLPnij-1nPs-0003: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 804s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (399000 in chips)
+Seat 2: WINTER (257000 in chips)
+Seat 3: GHEBA (409000 in chips)
+Seat 4: LONIS (156000 in chips)
+Seat 5: LIU (884000 in chips)
+Seat 6: SALIBA (385000 in chips)
+SALIBA: posts the ante 10000
+LIU: posts small blind 5000
+SALIBA: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ac 5h]
+Dealt to WINTER [9s 7h]
+Dealt to LONIS [9d 2h]
+Dealt to LIU [8h 7s]
+Dealt to SALIBA [Kh Th]
+SOVEREL: folds
+WINTER: folds
+GHEBA: folds
+LONIS: folds
+LIU: calls 5000
+SALIBA: raises 33000 to 33000
+LIU: calls 23000
+*** FLOP *** [4h 6h Jd]
+LIU: checks
+SALIBA: bets 40000
+LIU: calls 40000
+*** TURN *** [4h 6h Jd] [2d]
+LIU: checks
+SALIBA: checks
+*** RIVER *** [4h 6h Jd 2d] [7d]
+LIU: checks
+SALIBA: checks
+*** SUMMARY ***
+Board [4h 6h Jd 2d 7d]
+Seat 1: SOVEREL showed [Ac 5h]
+Seat 2: WINTER showed [9s 7h]
+Seat 3: GHEBA
+Seat 4: LONIS showed [9d 2h]
+Seat 5: LIU showed [8h 7s]
+Seat 6: SALIBA showed [Kh Th]
+
+PokerStars Hand #dLPnij-1nPs-0004: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 1049s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WINTER (257000 in chips)
+Seat 2: GHEBA (409000 in chips)
+Seat 3: LONIS (156000 in chips)
+Seat 4: LIU (967000 in chips)
+Seat 5: SALIBA (302000 in chips)
+Seat 6: SOVEREL (399000 in chips)
+SOVEREL: posts the ante 10000
+SALIBA: posts small blind 5000
+SOVEREL: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WINTER [Ac 6s]
+Dealt to GHEBA [Ad Js]
+Dealt to LONIS [Qh 4c]
+Dealt to LIU [4s 4d]
+Dealt to SALIBA [Qd 7c]
+Dealt to SOVEREL [5s 3s]
+WINTER: folds
+GHEBA: raises 20000 to 20000
+LONIS: folds
+LIU: calls 20000
+SALIBA: folds
+SOVEREL: calls 10000
+*** FLOP *** [9d 6d 7h]
+SOVEREL: checks
+GHEBA: checks
+LIU: checks
+*** TURN *** [9d 6d 7h] [Jh]
+SOVEREL: checks
+GHEBA: bets 35000
+LIU: folds
+SOVEREL: raises 110000 to 110000
+GHEBA: calls 75000
+*** RIVER *** [9d 6d 7h Jh] [9c]
+SOVEREL: checks
+GHEBA: bets 259000
+SOVEREL: folds
+*** SUMMARY ***
+Board [9d 6d 7h Jh 9c]
+Seat 1: WINTER showed [Ac 6s]
+Seat 2: GHEBA showed [Ad Js]
+Seat 3: LONIS showed [Qh 4c]
+Seat 4: LIU showed [4s 4d]
+Seat 5: SALIBA showed [Qd 7c]
+Seat 6: SOVEREL showed [5s 3s]
+
+PokerStars Hand #dLPnij-1nPs-0005: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 1366s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: VAYSMAN (501000 in chips)
+Seat 2: WARREN (259000 in chips)
+Seat 3: GHEBA (644000 in chips)
+Seat 4: WILSON (187000 in chips)
+Seat 5: SALIBA (247000 in chips)
+Seat 6: LONIS (136000 in chips)
+Seat 7: ZOLOTOW (276000 in chips)
+ZOLOTOW: posts the ante 10000
+LONIS: posts small blind 5000
+ZOLOTOW: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WARREN [Qd Tc]
+Dealt to GHEBA [Kd 5c]
+Dealt to WILSON [4h 3h]
+Dealt to SALIBA [Qh 9c]
+Dealt to LONIS [Ks 4d]
+Dealt to ZOLOTOW [Jh Td]
+VAYSMAN: folds
+WARREN: folds
+GHEBA: folds
+WILSON: folds
+SALIBA: raises 20000 to 20000
+LONIS: folds
+ZOLOTOW: calls 10000
+*** FLOP *** [5d 6h 8c]
+ZOLOTOW: checks
+SALIBA: bets 32000
+ZOLOTOW: folds
+*** SUMMARY ***
+Board [5d 6h 8c]
+Seat 1: VAYSMAN
+Seat 2: WARREN showed [Qd Tc]
+Seat 3: GHEBA showed [Kd 5c]
+Seat 4: WILSON showed [4h 3h]
+Seat 5: SALIBA showed [Qh 9c]
+Seat 6: LONIS showed [Ks 4d]
+Seat 7: ZOLOTOW showed [Jh Td]
+
+PokerStars Hand #dLPnij-1nPs-0006: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 1516s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WARREN (259000 in chips)
+Seat 2: GHEBA (644000 in chips)
+Seat 3: WILSON (187000 in chips)
+Seat 4: SALIBA (282000 in chips)
+Seat 5: LONIS (131000 in chips)
+Seat 6: ZOLOTOW (246000 in chips)
+Seat 7: VAYSMAN (501000 in chips)
+VAYSMAN: posts the ante 10000
+ZOLOTOW: posts small blind 5000
+VAYSMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WARREN [Jd 3c]
+Dealt to GHEBA [9h 7d]
+Dealt to WILSON [7h 6c]
+Dealt to SALIBA [Qc 9s]
+Dealt to LONIS [Ks 9d]
+Dealt to VAYSMAN [As 4c]
+WARREN: folds
+GHEBA: folds
+WILSON: folds
+SALIBA: folds
+LONIS: raises 22000 to 22000
+ZOLOTOW: folds
+VAYSMAN: raises 131000 to 131000
+LONIS: folds
+*** SUMMARY ***
+Seat 1: WARREN showed [Jd 3c]
+Seat 2: GHEBA showed [9h 7d]
+Seat 3: WILSON showed [7h 6c]
+Seat 4: SALIBA showed [Qc 9s]
+Seat 5: LONIS showed [Ks 9d]
+Seat 6: ZOLOTOW
+Seat 7: VAYSMAN showed [As 4c]
+
+PokerStars Hand #dLPnij-1nPs-0007: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 1622s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: GHEBA (644000 in chips)
+Seat 2: WILSON (187000 in chips)
+Seat 3: SALIBA (282000 in chips)
+Seat 4: LONIS (109000 in chips)
+Seat 5: ZOLOTOW (241000 in chips)
+Seat 6: VAYSMAN (528000 in chips)
+Seat 7: WARREN (259000 in chips)
+WARREN: posts the ante 10000
+VAYSMAN: posts small blind 5000
+WARREN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to GHEBA [9s 4d]
+Dealt to WILSON [Qs 7s]
+Dealt to SALIBA [As Tc]
+Dealt to LONIS [Kd 9d]
+Dealt to ZOLOTOW [Ad 8d]
+Dealt to VAYSMAN [Ts 9h]
+Dealt to WARREN [4s 2s]
+GHEBA: folds
+WILSON: folds
+SALIBA: raises 20000 to 20000
+LONIS: calls 20000
+ZOLOTOW: calls 20000
+VAYSMAN: folds
+WARREN: calls 10000
+*** FLOP *** [6h Jd 6s]
+WARREN: checks
+SALIBA: checks
+LONIS: checks
+ZOLOTOW: checks
+*** TURN *** [6h Jd 6s] [4c]
+WARREN: checks
+SALIBA: bets 21000
+LONIS: folds
+ZOLOTOW: folds
+WARREN: folds
+*** SUMMARY ***
+Board [6h Jd 6s 4c]
+Seat 1: GHEBA showed [9s 4d]
+Seat 2: WILSON showed [Qs 7s]
+Seat 3: SALIBA showed [As Tc]
+Seat 4: LONIS showed [Kd 9d]
+Seat 5: ZOLOTOW showed [Ad 8d]
+Seat 6: VAYSMAN showed [Ts 9h]
+Seat 7: WARREN showed [4s 2s]
+
+PokerStars Hand #dLPnij-1nPs-0008: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 1839s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (187000 in chips)
+Seat 2: SALIBA (357000 in chips)
+Seat 3: LONIS (89000 in chips)
+Seat 4: ZOLOTOW (221000 in chips)
+Seat 5: VAYSMAN (523000 in chips)
+Seat 6: WARREN (229000 in chips)
+Seat 7: GHEBA (644000 in chips)
+GHEBA: posts the ante 10000
+WARREN: posts small blind 5000
+GHEBA: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WILSON [7h 4h]
+Dealt to LONIS [6d 4d]
+Dealt to ZOLOTOW [9d 5d]
+Dealt to VAYSMAN [As 3c]
+Dealt to WARREN [Ad Qs]
+Dealt to GHEBA [6h 3d]
+WILSON: folds
+SALIBA: folds
+LONIS: folds
+ZOLOTOW: folds
+VAYSMAN: raises 20000 to 20000
+WARREN: raises 229000 to 229000 and is all-in
+GHEBA: folds
+VAYSMAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [7h 4h]
+Seat 2: SALIBA
+Seat 3: LONIS showed [6d 4d]
+Seat 4: ZOLOTOW showed [9d 5d]
+Seat 5: VAYSMAN showed [As 3c]
+Seat 6: WARREN showed [Ad Qs]
+Seat 7: GHEBA showed [6h 3d]
+
+PokerStars Hand #dLPnij-1nPs-0009: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 1919s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SALIBA (357000 in chips)
+Seat 2: LONIS (89000 in chips)
+Seat 3: ZOLOTOW (221000 in chips)
+Seat 4: VAYSMAN (503000 in chips)
+Seat 5: WARREN (269000 in chips)
+Seat 6: GHEBA (624000 in chips)
+Seat 7: WILSON (187000 in chips)
+WILSON: posts the ante 10000
+GHEBA: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SALIBA [Ks 2s]
+Dealt to LONIS [9s 2h]
+Dealt to ZOLOTOW [6s 3d]
+Dealt to VAYSMAN [Qc 3c]
+Dealt to WARREN [6d 2c]
+Dealt to GHEBA [Td 4d]
+Dealt to WILSON [4s 3s]
+SALIBA: folds
+LONIS: folds
+ZOLOTOW: folds
+VAYSMAN: folds
+WARREN: folds
+GHEBA: calls 5000
+WILSON: checks
+*** FLOP *** [Tc 6c Qd]
+GHEBA: bets 15000
+WILSON: folds
+*** SUMMARY ***
+Board [Tc 6c Qd]
+Seat 1: SALIBA showed [Ks 2s]
+Seat 2: LONIS showed [9s 2h]
+Seat 3: ZOLOTOW showed [6s 3d]
+Seat 4: VAYSMAN showed [Qc 3c]
+Seat 5: WARREN showed [6d 2c]
+Seat 6: GHEBA showed [Td 4d]
+Seat 7: WILSON showed [4s 3s]
+
+PokerStars Hand #dLPnij-1nPs-0010: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 2028s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LONIS (89000 in chips)
+Seat 2: ZOLOTOW (221000 in chips)
+Seat 3: VAYSMAN (503000 in chips)
+Seat 4: WARREN (269000 in chips)
+Seat 5: GHEBA (644000 in chips)
+Seat 6: WILSON (167000 in chips)
+Seat 7: SALIBA (357000 in chips)
+SALIBA: posts the ante 12000
+WILSON: posts small blind 6000
+SALIBA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LONIS [9s 5h]
+Dealt to VAYSMAN [Kd 9h]
+Dealt to WARREN [As 8s]
+Dealt to GHEBA [8d 2h]
+Dealt to WILSON [8h 7h]
+Dealt to SALIBA [Jc Td]
+LONIS: folds
+ZOLOTOW: folds
+VAYSMAN: raises 25000 to 25000
+WARREN: calls 25000
+GHEBA: folds
+WILSON: calls 19000
+SALIBA: calls 13000
+*** FLOP *** [4h 7c Qh]
+WILSON: checks
+SALIBA: checks
+VAYSMAN: checks
+WARREN: checks
+*** TURN *** [4h 7c Qh] [Qc]
+WILSON: checks
+SALIBA: checks
+VAYSMAN: checks
+WARREN: checks
+*** RIVER *** [4h 7c Qh Qc] [9c]
+WILSON: checks
+SALIBA: checks
+VAYSMAN: bets 45000
+WARREN: folds
+WILSON: folds
+SALIBA: folds
+*** SUMMARY ***
+Board [4h 7c Qh Qc 9c]
+Seat 1: LONIS showed [9s 5h]
+Seat 2: ZOLOTOW
+Seat 3: VAYSMAN showed [Kd 9h]
+Seat 4: WARREN showed [As 8s]
+Seat 5: GHEBA showed [8d 2h]
+Seat 6: WILSON showed [8h 7h]
+Seat 7: SALIBA showed [Jc Td]
+
+PokerStars Hand #dLPnij-1nPs-0011: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 2342s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZOLOTOW (221000 in chips)
+Seat 2: VAYSMAN (590000 in chips)
+Seat 3: WARREN (244000 in chips)
+Seat 4: GHEBA (644000 in chips)
+Seat 5: WILSON (142000 in chips)
+Seat 6: SALIBA (320000 in chips)
+Seat 7: LONIS (89000 in chips)
+LONIS: posts the ante 12000
+SALIBA: posts small blind 6000
+LONIS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to ZOLOTOW [5c 3s]
+Dealt to VAYSMAN [Jh 8d]
+Dealt to WARREN [As 3d]
+Dealt to GHEBA [Kd 3c]
+Dealt to WILSON [Qh 7d]
+Dealt to SALIBA [Kc 2d]
+Dealt to LONIS [Qs 2c]
+ZOLOTOW: folds
+VAYSMAN: folds
+WARREN: folds
+GHEBA: folds
+WILSON: folds
+SALIBA: raises 77000 to 77000
+LONIS: folds
+*** SUMMARY ***
+Seat 1: ZOLOTOW showed [5c 3s]
+Seat 2: VAYSMAN showed [Jh 8d]
+Seat 3: WARREN showed [As 3d]
+Seat 4: GHEBA showed [Kd 3c]
+Seat 5: WILSON showed [Qh 7d]
+Seat 6: SALIBA showed [Kc 2d]
+Seat 7: LONIS showed [Qs 2c]
+
+PokerStars Hand #dLPnij-1nPs-0012: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 2420s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: VAYSMAN (590000 in chips)
+Seat 2: WARREN (244000 in chips)
+Seat 3: GHEBA (644000 in chips)
+Seat 4: WILSON (142000 in chips)
+Seat 5: SALIBA (344000 in chips)
+Seat 6: LONIS (65000 in chips)
+Seat 7: ZOLOTOW (221000 in chips)
+ZOLOTOW: posts the ante 12000
+LONIS: posts small blind 6000
+ZOLOTOW: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [Jh 5c]
+Dealt to WARREN [9d 2c]
+Dealt to GHEBA [Qs 9s]
+Dealt to WILSON [Jc 3h]
+Dealt to SALIBA [Qd 4h]
+Dealt to LONIS [Kd 2d]
+Dealt to ZOLOTOW [Js Th]
+VAYSMAN: folds
+WARREN: folds
+GHEBA: raises 24000 to 24000
+WILSON: folds
+SALIBA: folds
+LONIS: calls 18000
+ZOLOTOW: calls 12000
+*** FLOP *** [Ah 5h Ts]
+LONIS: checks
+ZOLOTOW: checks
+GHEBA: checks
+*** TURN *** [Ah 5h Ts] [Kh]
+LONIS: checks
+ZOLOTOW: checks
+GHEBA: bets 18000
+LONIS: folds
+ZOLOTOW: calls 18000
+*** RIVER *** [Ah 5h Ts Kh] [Ad]
+ZOLOTOW: checks
+GHEBA: checks
+*** SUMMARY ***
+Board [Ah 5h Ts Kh Ad]
+Seat 1: VAYSMAN showed [Jh 5c]
+Seat 2: WARREN showed [9d 2c]
+Seat 3: GHEBA showed [Qs 9s]
+Seat 4: WILSON showed [Jc 3h]
+Seat 5: SALIBA showed [Qd 4h]
+Seat 6: LONIS showed [Kd 2d]
+Seat 7: ZOLOTOW showed [Js Th]
+
+PokerStars Hand #dLPnij-1nPs-0013: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 2725s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (602000 in chips)
+Seat 2: WILSON (142000 in chips)
+Seat 3: SALIBA (344000 in chips)
+Seat 4: LONIS (41000 in chips)
+Seat 5: ZOLOTOW (287000 in chips)
+Seat 6: WARREN (244000 in chips)
+WARREN: posts the ante 12000
+ZOLOTOW: posts small blind 6000
+WARREN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WILSON [Jd 7h]
+Dealt to SALIBA [Jh 2s]
+Dealt to LONIS [Kh 9h]
+Dealt to ZOLOTOW [8d 7d]
+Dealt to WARREN [Td 4c]
+GHEBA: folds
+WILSON: folds
+SALIBA: folds
+LONIS: raises 41000 to 41000 and is all-in
+ZOLOTOW: folds
+WARREN: folds
+*** SUMMARY ***
+Seat 1: GHEBA
+Seat 2: WILSON showed [Jd 7h]
+Seat 3: SALIBA showed [Jh 2s]
+Seat 4: LONIS showed [Kh 9h]
+Seat 5: ZOLOTOW showed [8d 7d]
+Seat 6: WARREN showed [Td 4c]
+
+PokerStars Hand #dLPnij-1nPs-0014: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 2758s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (142000 in chips)
+Seat 2: SALIBA (344000 in chips)
+Seat 3: LONIS (71000 in chips)
+Seat 4: ZOLOTOW (281000 in chips)
+Seat 5: WARREN (220000 in chips)
+Seat 6: GHEBA (602000 in chips)
+GHEBA: posts the ante 12000
+WARREN: posts small blind 6000
+GHEBA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to SALIBA [4h 3d]
+Dealt to LONIS [As 7h]
+Dealt to ZOLOTOW [9s 7s]
+Dealt to WARREN [Td 9c]
+Dealt to GHEBA [6d 5c]
+WILSON: folds
+WARREN: folds
+GHEBA: checks
+SALIBA: folds
+LONIS: raises 71000 to 71000 and is all-in
+ZOLOTOW: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: WILSON
+Seat 2: SALIBA showed [4h 3d]
+Seat 3: LONIS showed [As 7h]
+Seat 4: ZOLOTOW showed [9s 7s]
+Seat 5: WARREN showed [Td 9c]
+Seat 6: GHEBA showed [6d 5c]
+
+PokerStars Hand #dLPnij-1nPs-0015: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 2887s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SALIBA (344000 in chips)
+Seat 2: LONIS (101000 in chips)
+Seat 3: ZOLOTOW (281000 in chips)
+Seat 4: WARREN (214000 in chips)
+Seat 5: GHEBA (578000 in chips)
+Seat 6: WILSON (142000 in chips)
+WILSON: posts the ante 12000
+GHEBA: posts small blind 6000
+WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to SALIBA [8d 5h]
+Dealt to LONIS [9d 8s]
+Dealt to ZOLOTOW [5s 2h]
+Dealt to WARREN [9s 4d]
+Dealt to GHEBA [As 7c]
+Dealt to WILSON [Ad 6h]
+SALIBA: folds
+LONIS: folds
+ZOLOTOW: folds
+WARREN: folds
+GHEBA: raises 28000 to 28000
+WILSON: raises 130000 to 130000 and is all-in
+GHEBA: calls 102000
+*** FLOP *** [Ah 6c Th]
+GHEBA: checks
+*** TURN *** [Ah 6c Th] [6d]
+GHEBA: checks
+*** SUMMARY ***
+Board [Ah 6c Th 6d]
+Seat 1: SALIBA showed [8d 5h]
+Seat 2: LONIS showed [9d 8s]
+Seat 3: ZOLOTOW showed [5s 2h]
+Seat 4: WARREN showed [9s 4d]
+Seat 5: GHEBA showed [As 7c]
+Seat 6: WILSON showed [Ad 6h]
+
+PokerStars Hand #dLPnij-1nPs-0016: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 3048s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LONIS (101000 in chips)
+Seat 2: ZOLOTOW (281000 in chips)
+Seat 3: WARREN (214000 in chips)
+Seat 4: GHEBA (448000 in chips)
+Seat 5: WILSON (272000 in chips)
+Seat 6: SALIBA (344000 in chips)
+SALIBA: posts the ante 12000
+WILSON: posts small blind 6000
+SALIBA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LONIS [9c 3h]
+Dealt to ZOLOTOW [Ks 9s]
+Dealt to WARREN [Qd 4c]
+Dealt to GHEBA [8d 5s]
+Dealt to WILSON [6c 5d]
+Dealt to SALIBA [Kc 5h]
+LONIS: folds
+ZOLOTOW: raises 25000 to 25000
+WARREN: folds
+GHEBA: folds
+WILSON: folds
+SALIBA: folds
+*** SUMMARY ***
+Seat 1: LONIS showed [9c 3h]
+Seat 2: ZOLOTOW showed [Ks 9s]
+Seat 3: WARREN showed [Qd 4c]
+Seat 4: GHEBA showed [8d 5s]
+Seat 5: WILSON showed [6c 5d]
+Seat 6: SALIBA showed [Kc 5h]
+
+PokerStars Hand #dLPnij-1nPs-0017: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 3126s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ZOLOTOW (311000 in chips)
+Seat 2: WARREN (214000 in chips)
+Seat 3: GHEBA (448000 in chips)
+Seat 4: WILSON (266000 in chips)
+Seat 5: SALIBA (320000 in chips)
+Seat 6: LONIS (101000 in chips)
+LONIS: posts the ante 12000
+SALIBA: posts small blind 6000
+LONIS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to ZOLOTOW [7d 3c]
+Dealt to WARREN [3d 2h]
+Dealt to GHEBA [Ah 6h]
+Dealt to WILSON [Js Jh]
+Dealt to SALIBA [9h 4d]
+Dealt to LONIS [8s 8c]
+ZOLOTOW: folds
+WARREN: folds
+GHEBA: raises 30000 to 30000
+WILSON: raises 266000 to 266000 and is all-in
+SALIBA: folds
+LONIS: calls 77000 and is all-in
+GHEBA: folds
+*** FLOP *** [8d Qd Ts]
+*** TURN *** [8d Qd Ts] [3h]
+*** SUMMARY ***
+Board [8d Qd Ts 3h]
+Seat 1: ZOLOTOW showed [7d 3c]
+Seat 2: WARREN showed [3d 2h]
+Seat 3: GHEBA showed [Ah 6h]
+Seat 4: WILSON showed [Js Jh]
+Seat 5: SALIBA showed [9h 4d]
+Seat 6: LONIS showed [8s 8c]
+
+PokerStars Hand #dLPnij-1nPs-0018: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 3272s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WARREN (214000 in chips)
+Seat 2: GHEBA (418000 in chips)
+Seat 3: WILSON (177000 in chips)
+Seat 4: SALIBA (314000 in chips)
+Seat 5: LONIS (226000 in chips)
+Seat 6: ZOLOTOW (311000 in chips)
+ZOLOTOW: posts the ante 12000
+LONIS: posts small blind 6000
+ZOLOTOW: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WARREN [8c 6c]
+Dealt to GHEBA [Ad 4c]
+Dealt to WILSON [9c 8s]
+Dealt to SALIBA [9d 5d]
+Dealt to LONIS [Qs 3c]
+Dealt to ZOLOTOW [9s 8h]
+WARREN: folds
+GHEBA: raises 24000 to 24000
+WILSON: folds
+SALIBA: folds
+LONIS: folds
+ZOLOTOW: calls 12000
+*** FLOP *** [6s 2s Th]
+ZOLOTOW: checks
+GHEBA: bets 18000
+ZOLOTOW: calls 18000
+*** TURN *** [6s 2s Th] [Qc]
+ZOLOTOW: checks
+GHEBA: checks
+*** RIVER *** [6s 2s Th Qc] [5s]
+ZOLOTOW: bets 35000
+GHEBA: folds
+*** SUMMARY ***
+Board [6s 2s Th Qc 5s]
+Seat 1: WARREN showed [8c 6c]
+Seat 2: GHEBA showed [Ad 4c]
+Seat 3: WILSON showed [9c 8s]
+Seat 4: SALIBA showed [9d 5d]
+Seat 5: LONIS showed [Qs 3c]
+Seat 6: ZOLOTOW showed [9s 8h]
+
+PokerStars Hand #dLPnij-1nPs-0019: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 3465s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (376000 in chips)
+Seat 2: WILSON (177000 in chips)
+Seat 3: SALIBA (314000 in chips)
+Seat 4: LONIS (220000 in chips)
+Seat 5: ZOLOTOW (359000 in chips)
+Seat 6: WARREN (214000 in chips)
+WARREN: posts the ante 12000
+ZOLOTOW: posts small blind 6000
+WARREN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to GHEBA [Ks Qc]
+Dealt to WILSON [7h 6c]
+Dealt to SALIBA [8c 4s]
+Dealt to LONIS [Td 5c]
+Dealt to WARREN [6s 4d]
+GHEBA: raises 24000 to 24000
+WILSON: folds
+SALIBA: folds
+LONIS: folds
+ZOLOTOW: folds
+WARREN: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [Ks Qc]
+Seat 2: WILSON showed [7h 6c]
+Seat 3: SALIBA showed [8c 4s]
+Seat 4: LONIS showed [Td 5c]
+Seat 5: ZOLOTOW
+Seat 6: WARREN showed [6s 4d]
+
+PokerStars Hand #dLPnij-1nPs-0020: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 3524s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (177000 in chips)
+Seat 2: SALIBA (314000 in chips)
+Seat 3: LONIS (220000 in chips)
+Seat 4: ZOLOTOW (353000 in chips)
+Seat 5: WARREN (190000 in chips)
+Seat 6: GHEBA (406000 in chips)
+GHEBA: posts the ante 12000
+WARREN: posts small blind 6000
+GHEBA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WILSON [4d 2c]
+Dealt to SALIBA [8s 7s]
+Dealt to LONIS [4c 3h]
+Dealt to ZOLOTOW [9h 4h]
+Dealt to WARREN [Ac Qs]
+WILSON: folds
+SALIBA: folds
+LONIS: folds
+ZOLOTOW: folds
+WARREN: raises 190000 to 190000 and is all-in
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [4d 2c]
+Seat 2: SALIBA showed [8s 7s]
+Seat 3: LONIS showed [4c 3h]
+Seat 4: ZOLOTOW showed [9h 4h]
+Seat 5: WARREN showed [Ac Qs]
+Seat 6: GHEBA
+
+PokerStars Hand #dLPnij-1nPs-0021: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (6000/12000) - video 3595s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SALIBA (314000 in chips)
+Seat 2: LONIS (220000 in chips)
+Seat 3: ZOLOTOW (353000 in chips)
+Seat 4: WARREN (214000 in chips)
+Seat 5: GHEBA (382000 in chips)
+Seat 6: WILSON (177000 in chips)
+WILSON: posts the ante 12000
+GHEBA: posts small blind 6000
+WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to SALIBA [Tc 3h]
+Dealt to LONIS [Jd 2c]
+Dealt to ZOLOTOW [9h 4c]
+Dealt to WARREN [Jh 8h]
+Dealt to GHEBA [Js 5s]
+Dealt to WILSON [Ks 8c]
+SALIBA: folds
+LONIS: folds
+ZOLOTOW: folds
+WARREN: raises 24000 to 24000
+GHEBA: folds
+WILSON: calls 12000
+*** FLOP *** [Ac Kd 7d]
+WILSON: checks
+WARREN: bets 16000
+WILSON: calls 16000
+*** TURN *** [Ac Kd 7d] [7h]
+WILSON: bets 18000
+WARREN: folds
+*** SUMMARY ***
+Board [Ac Kd 7d 7h]
+Seat 1: SALIBA showed [Tc 3h]
+Seat 2: LONIS showed [Jd 2c]
+Seat 3: ZOLOTOW showed [9h 4c]
+Seat 4: WARREN showed [Jh 8h]
+Seat 5: GHEBA showed [Js 5s]
+Seat 6: WILSON showed [Ks 8c]
+
+PokerStars Hand #dLPnij-1nPs-0022: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 4078s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LASKOWITZ (555000 in chips)
+Seat 2: DENG (260000 in chips)
+Seat 3: BERK (695000 in chips)
+Seat 4: ZAVOROTNIJS (655000 in chips)
+Seat 5: LIU (760000 in chips)
+Seat 6: WEISSMAN (1010000 in chips)
+Seat 7: SHORR (490000 in chips)
+SHORR: posts the ante 15000
+WEISSMAN: posts small blind 10000
+SHORR: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [9s 4d]
+Dealt to DENG [Ac Jd]
+Dealt to BERK [Qc 6c]
+Dealt to ZAVOROTNIJS [8c 4h]
+Dealt to LIU [9h 3c]
+Dealt to WEISSMAN [Jc 2d]
+Dealt to SHORR [8h 3h]
+LASKOWITZ: folds
+DENG: raises 30000 to 30000
+BERK: folds
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: folds
+SHORR: calls 15000
+*** FLOP *** [2c Ad 7d]
+SHORR: checks
+DENG: bets 45000
+SHORR: folds
+*** SUMMARY ***
+Board [2c Ad 7d]
+Seat 1: LASKOWITZ showed [9s 4d]
+Seat 2: DENG showed [Ac Jd]
+Seat 3: BERK showed [Qc 6c]
+Seat 4: ZAVOROTNIJS showed [8c 4h]
+Seat 5: LIU showed [9h 3c]
+Seat 6: WEISSMAN showed [Jc 2d]
+Seat 7: SHORR showed [8h 3h]
+
+PokerStars Hand #dLPnij-1nPs-0023: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 4177s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: DENG (315000 in chips)
+Seat 2: BERK (695000 in chips)
+Seat 3: ZAVOROTNIJS (655000 in chips)
+Seat 4: LIU (760000 in chips)
+Seat 5: WEISSMAN (1000000 in chips)
+Seat 6: SHORR (445000 in chips)
+Seat 7: LASKOWITZ (555000 in chips)
+LASKOWITZ: posts the ante 15000
+SHORR: posts small blind 10000
+LASKOWITZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to DENG [8d 3s]
+Dealt to ZAVOROTNIJS [Jd 2s]
+Dealt to LIU [Kh 9s]
+Dealt to WEISSMAN [Js 2c]
+Dealt to SHORR [Qh Th]
+Dealt to LASKOWITZ [4s 4c]
+DENG: folds
+BERK: folds
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: folds
+SHORR: calls 5000
+LASKOWITZ: checks
+*** FLOP *** [7s 6s 3h]
+SHORR: checks
+LASKOWITZ: checks
+*** TURN *** [7s 6s 3h] [9h]
+SHORR: bets 55000
+LASKOWITZ: calls 55000
+*** RIVER *** [7s 6s 3h 9h] [5c]
+SHORR: checks
+LASKOWITZ: bets 80000
+SHORR: folds
+*** SUMMARY ***
+Board [7s 6s 3h 9h 5c]
+Seat 1: DENG showed [8d 3s]
+Seat 2: BERK
+Seat 3: ZAVOROTNIJS showed [Jd 2s]
+Seat 4: LIU showed [Kh 9s]
+Seat 5: WEISSMAN showed [Js 2c]
+Seat 6: SHORR showed [Qh Th]
+Seat 7: LASKOWITZ showed [4s 4c]
+
+PokerStars Hand #dLPnij-1nPs-0024: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 4466s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BERK (695000 in chips)
+Seat 2: ZAVOROTNIJS (655000 in chips)
+Seat 3: LIU (760000 in chips)
+Seat 4: WEISSMAN (1000000 in chips)
+Seat 5: SHORR (375000 in chips)
+Seat 6: LASKOWITZ (625000 in chips)
+Seat 7: DENG (315000 in chips)
+DENG: posts the ante 15000
+LASKOWITZ: posts small blind 10000
+DENG: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to BERK [Kh Ts]
+Dealt to ZAVOROTNIJS [Jh 5c]
+Dealt to LIU [Th Td]
+Dealt to WEISSMAN [7d 2s]
+Dealt to SHORR [3s 2c]
+Dealt to LASKOWITZ [8s 7c]
+Dealt to DENG [5h 2h]
+BERK: raises 30000 to 30000
+ZAVOROTNIJS: folds
+LIU: calls 30000
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: folds
+DENG: calls 15000
+*** FLOP *** [4d Qc Qh]
+DENG: checks
+BERK: bets 25000
+LIU: calls 25000
+DENG: folds
+*** TURN *** [4d Qc Qh] [7h]
+BERK: checks
+LIU: bets 65000
+BERK: folds
+*** SUMMARY ***
+Board [4d Qc Qh 7h]
+Seat 1: BERK showed [Kh Ts]
+Seat 2: ZAVOROTNIJS showed [Jh 5c]
+Seat 3: LIU showed [Th Td]
+Seat 4: WEISSMAN showed [7d 2s]
+Seat 5: SHORR showed [3s 2c]
+Seat 6: LASKOWITZ showed [8s 7c]
+Seat 7: DENG showed [5h 2h]
+
+PokerStars Hand #dLPnij-1nPs-0025: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 4656s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZAVOROTNIJS (655000 in chips)
+Seat 2: LIU (870000 in chips)
+Seat 3: WEISSMAN (1000000 in chips)
+Seat 4: SHORR (375000 in chips)
+Seat 5: LASKOWITZ (615000 in chips)
+Seat 6: DENG (270000 in chips)
+Seat 7: BERK (640000 in chips)
+BERK: posts the ante 15000
+DENG: posts small blind 10000
+BERK: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [As 5c]
+Dealt to LIU [Ad Jc]
+Dealt to WEISSMAN [Jd 4c]
+Dealt to SHORR [9s 3s]
+Dealt to LASKOWITZ [Qs 8c]
+Dealt to DENG [Qh 5h]
+Dealt to BERK [9c 2h]
+ZAVOROTNIJS: folds
+LIU: raises 30000 to 30000
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: folds
+DENG: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: ZAVOROTNIJS showed [As 5c]
+Seat 2: LIU showed [Ad Jc]
+Seat 3: WEISSMAN showed [Jd 4c]
+Seat 4: SHORR showed [9s 3s]
+Seat 5: LASKOWITZ showed [Qs 8c]
+Seat 6: DENG showed [Qh 5h]
+Seat 7: BERK showed [9c 2h]
+
+PokerStars Hand #dLPnij-1nPs-0026: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 4721s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LIU (910000 in chips)
+Seat 2: WEISSMAN (1000000 in chips)
+Seat 3: SHORR (375000 in chips)
+Seat 4: LASKOWITZ (615000 in chips)
+Seat 5: DENG (260000 in chips)
+Seat 6: BERK (610000 in chips)
+Seat 7: ZAVOROTNIJS (655000 in chips)
+ZAVOROTNIJS: posts the ante 15000
+BERK: posts small blind 10000
+ZAVOROTNIJS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to LIU [Qd 8h]
+Dealt to WEISSMAN [6c 5d]
+Dealt to SHORR [Th 4s]
+Dealt to LASKOWITZ [Kd Tc]
+Dealt to DENG [Jc 5h]
+Dealt to BERK [Ts 4c]
+Dealt to ZAVOROTNIJS [As 2h]
+LIU: folds
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: raises 35000 to 35000
+DENG: folds
+BERK: folds
+ZAVOROTNIJS: calls 20000
+*** FLOP *** [7h 6h 3d]
+ZAVOROTNIJS: checks
+LASKOWITZ: checks
+*** TURN *** [7h 6h 3d] [6s]
+ZAVOROTNIJS: checks
+LASKOWITZ: checks
+*** RIVER *** [7h 6h 3d 6s] [Qh]
+ZAVOROTNIJS: checks
+LASKOWITZ: checks
+*** SUMMARY ***
+Board [7h 6h 3d 6s Qh]
+Seat 1: LIU showed [Qd 8h]
+Seat 2: WEISSMAN showed [6c 5d]
+Seat 3: SHORR showed [Th 4s]
+Seat 4: LASKOWITZ showed [Kd Tc]
+Seat 5: DENG showed [Jc 5h]
+Seat 6: BERK showed [Ts 4c]
+Seat 7: ZAVOROTNIJS showed [As 2h]
+
+PokerStars Hand #dLPnij-1nPs-0027: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 4904s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WEISSMAN (1000000 in chips)
+Seat 2: SHORR (375000 in chips)
+Seat 3: LASKOWITZ (580000 in chips)
+Seat 4: DENG (260000 in chips)
+Seat 5: BERK (600000 in chips)
+Seat 6: ZAVOROTNIJS (700000 in chips)
+Seat 7: LIU (910000 in chips)
+LIU: posts the ante 15000
+ZAVOROTNIJS: posts small blind 10000
+LIU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [Kd 4d]
+Dealt to SHORR [Td 3h]
+Dealt to LASKOWITZ [9h 2s]
+Dealt to DENG [Jc 6c]
+Dealt to BERK [9c 8h]
+Dealt to ZAVOROTNIJS [Ah 2d]
+Dealt to LIU [As 9s]
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: folds
+DENG: folds
+BERK: folds
+ZAVOROTNIJS: calls 5000
+LIU: raises 50000 to 50000
+ZAVOROTNIJS: raises 175000 to 175000
+LIU: folds
+*** SUMMARY ***
+Seat 1: WEISSMAN showed [Kd 4d]
+Seat 2: SHORR showed [Td 3h]
+Seat 3: LASKOWITZ showed [9h 2s]
+Seat 4: DENG showed [Jc 6c]
+Seat 5: BERK showed [9c 8h]
+Seat 6: ZAVOROTNIJS showed [Ah 2d]
+Seat 7: LIU showed [As 9s]
+
+PokerStars Hand #dLPnij-1nPs-0028: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5035s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SHORR (375000 in chips)
+Seat 2: LASKOWITZ (580000 in chips)
+Seat 3: DENG (260000 in chips)
+Seat 4: BERK (600000 in chips)
+Seat 5: ZAVOROTNIJS (765000 in chips)
+Seat 6: LIU (845000 in chips)
+Seat 7: WEISSMAN (1000000 in chips)
+WEISSMAN: posts the ante 15000
+LIU: posts small blind 10000
+WEISSMAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to SHORR [7c 6s]
+Dealt to LASKOWITZ [9c 5s]
+Dealt to DENG [8d 3s]
+Dealt to BERK [Js Jh]
+Dealt to ZAVOROTNIJS [4h 4d]
+Dealt to LIU [Ac Qh]
+Dealt to WEISSMAN [Qs Jc]
+SHORR: folds
+LASKOWITZ: folds
+DENG: folds
+BERK: raises 35000 to 35000
+ZAVOROTNIJS: calls 35000
+LIU: raises 160000 to 160000
+WEISSMAN: folds
+BERK: raises 600000 to 600000 and is all-in
+ZAVOROTNIJS: folds
+LIU: calls 440000
+*** FLOP *** [Jd 6h Ad]
+LIU: checks
+*** TURN *** [Jd 6h Ad] [6d]
+LIU: checks
+*** SUMMARY ***
+Board [Jd 6h Ad 6d]
+Seat 1: SHORR showed [7c 6s]
+Seat 2: LASKOWITZ showed [9c 5s]
+Seat 3: DENG showed [8d 3s]
+Seat 4: BERK showed [Js Jh]
+Seat 5: ZAVOROTNIJS showed [4h 4d]
+Seat 6: LIU showed [Ac Qh]
+Seat 7: WEISSMAN showed [Qs Jc]
+
+PokerStars Hand #dLPnij-1nPs-0029: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5258s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LASKOWITZ (580000 in chips)
+Seat 2: DENG (260000 in chips)
+Seat 3: BERK (1265000 in chips)
+Seat 4: ZAVOROTNIJS (730000 in chips)
+Seat 5: LIU (245000 in chips)
+Seat 6: WEISSMAN (970000 in chips)
+Seat 7: SHORR (375000 in chips)
+SHORR: posts the ante 15000
+WEISSMAN: posts small blind 10000
+SHORR: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Ac 2h]
+Dealt to DENG [Ks Ts]
+Dealt to BERK [6c 3c]
+Dealt to ZAVOROTNIJS [8d 3h]
+Dealt to LIU [Kd Kc]
+Dealt to WEISSMAN [Qc 3s]
+Dealt to SHORR [Qd 2s]
+LASKOWITZ: folds
+DENG: raises 30000 to 30000
+BERK: folds
+ZAVOROTNIJS: folds
+LIU: raises 245000 to 245000 and is all-in
+WEISSMAN: folds
+SHORR: folds
+DENG: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Ac 2h]
+Seat 2: DENG showed [Ks Ts]
+Seat 3: BERK showed [6c 3c]
+Seat 4: ZAVOROTNIJS showed [8d 3h]
+Seat 5: LIU showed [Kd Kc]
+Seat 6: WEISSMAN showed [Qc 3s]
+Seat 7: SHORR showed [Qd 2s]
+
+PokerStars Hand #dLPnij-1nPs-0030: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5353s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: DENG (230000 in chips)
+Seat 2: BERK (1265000 in chips)
+Seat 3: ZAVOROTNIJS (730000 in chips)
+Seat 4: LIU (315000 in chips)
+Seat 5: WEISSMAN (960000 in chips)
+Seat 6: SHORR (345000 in chips)
+Seat 7: LASKOWITZ (580000 in chips)
+LASKOWITZ: posts the ante 15000
+SHORR: posts small blind 10000
+LASKOWITZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to DENG [8h 7d]
+Dealt to BERK [5s 4d]
+Dealt to ZAVOROTNIJS [Ks Td]
+Dealt to LIU [9s 2d]
+Dealt to WEISSMAN [6d 3c]
+Dealt to SHORR [3h 3d]
+Dealt to LASKOWITZ [Qs 6s]
+DENG: folds
+BERK: folds
+ZAVOROTNIJS: raises 30000 to 30000
+LIU: folds
+WEISSMAN: folds
+SHORR: raises 345000 to 345000 and is all-in
+LASKOWITZ: folds
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Seat 1: DENG showed [8h 7d]
+Seat 2: BERK showed [5s 4d]
+Seat 3: ZAVOROTNIJS showed [Ks Td]
+Seat 4: LIU showed [9s 2d]
+Seat 5: WEISSMAN showed [6d 3c]
+Seat 6: SHORR showed [3h 3d]
+Seat 7: LASKOWITZ showed [Qs 6s]
+
+PokerStars Hand #dLPnij-1nPs-0031: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5427s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BERK (1265000 in chips)
+Seat 2: ZAVOROTNIJS (700000 in chips)
+Seat 3: LIU (315000 in chips)
+Seat 4: WEISSMAN (960000 in chips)
+Seat 5: SHORR (405000 in chips)
+Seat 6: LASKOWITZ (550000 in chips)
+Seat 7: DENG (230000 in chips)
+DENG: posts the ante 15000
+LASKOWITZ: posts small blind 10000
+DENG: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to BERK [Kc 8c]
+Dealt to ZAVOROTNIJS [Ks Kh]
+Dealt to LIU [Qc 5d]
+Dealt to WEISSMAN [As 6d]
+Dealt to SHORR [Qd 6s]
+Dealt to LASKOWITZ [Jh 5c]
+Dealt to DENG [9h 7c]
+BERK: raises 30000 to 30000
+ZAVOROTNIJS: raises 90000 to 90000
+LIU: folds
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: folds
+DENG: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Kc 8c]
+Seat 2: ZAVOROTNIJS showed [Ks Kh]
+Seat 3: LIU showed [Qc 5d]
+Seat 4: WEISSMAN showed [As 6d]
+Seat 5: SHORR showed [Qd 6s]
+Seat 6: LASKOWITZ showed [Jh 5c]
+Seat 7: DENG showed [9h 7c]
+
+PokerStars Hand #dLPnij-1nPs-0032: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5526s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZAVOROTNIJS (770000 in chips)
+Seat 2: LIU (315000 in chips)
+Seat 3: WEISSMAN (960000 in chips)
+Seat 4: SHORR (405000 in chips)
+Seat 5: LASKOWITZ (540000 in chips)
+Seat 6: DENG (200000 in chips)
+Seat 7: BERK (1235000 in chips)
+BERK: posts the ante 15000
+DENG: posts small blind 10000
+BERK: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to SHORR [Qs 4h]
+Dealt to LASKOWITZ [Js 8c]
+Dealt to DENG [Kd 2c]
+Dealt to BERK [3s 3d]
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: folds
+DENG: calls 5000
+BERK: raises 200000 to 200000
+DENG: folds
+*** SUMMARY ***
+Seat 1: ZAVOROTNIJS
+Seat 2: LIU
+Seat 3: WEISSMAN
+Seat 4: SHORR showed [Qs 4h]
+Seat 5: LASKOWITZ showed [Js 8c]
+Seat 6: DENG showed [Kd 2c]
+Seat 7: BERK showed [3s 3d]
+
+PokerStars Hand #dLPnij-1nPs-0033: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5607s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LIU (315000 in chips)
+Seat 2: WEISSMAN (960000 in chips)
+Seat 3: SHORR (405000 in chips)
+Seat 4: LASKOWITZ (540000 in chips)
+Seat 5: DENG (185000 in chips)
+Seat 6: BERK (1250000 in chips)
+Seat 7: ZAVOROTNIJS (770000 in chips)
+ZAVOROTNIJS: posts the ante 15000
+BERK: posts small blind 10000
+ZAVOROTNIJS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to LIU [5c 3h]
+Dealt to WEISSMAN [Td 3s]
+Dealt to SHORR [Ks 9s]
+Dealt to LASKOWITZ [Th 8h]
+Dealt to DENG [8d 6s]
+Dealt to BERK [9d 7c]
+LIU: folds
+WEISSMAN: folds
+SHORR: raises 35000 to 35000
+LASKOWITZ: folds
+DENG: folds
+BERK: folds
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Seat 1: LIU showed [5c 3h]
+Seat 2: WEISSMAN showed [Td 3s]
+Seat 3: SHORR showed [Ks 9s]
+Seat 4: LASKOWITZ showed [Th 8h]
+Seat 5: DENG showed [8d 6s]
+Seat 6: BERK showed [9d 7c]
+Seat 7: ZAVOROTNIJS
+
+PokerStars Hand #dLPnij-1nPs-0034: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5677s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WEISSMAN (960000 in chips)
+Seat 2: SHORR (445000 in chips)
+Seat 3: LASKOWITZ (540000 in chips)
+Seat 4: DENG (185000 in chips)
+Seat 5: BERK (1240000 in chips)
+Seat 6: ZAVOROTNIJS (740000 in chips)
+Seat 7: LIU (315000 in chips)
+LIU: posts the ante 15000
+ZAVOROTNIJS: posts small blind 10000
+LIU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [7s 2s]
+Dealt to SHORR [Qs 7d]
+Dealt to LASKOWITZ [Ac 3s]
+Dealt to DENG [Jd 9h]
+Dealt to BERK [Tc 4h]
+Dealt to ZAVOROTNIJS [3h 2h]
+Dealt to LIU [4c 2d]
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: folds
+DENG: raises 30000 to 30000
+BERK: folds
+ZAVOROTNIJS: folds
+LIU: folds
+*** SUMMARY ***
+Seat 1: WEISSMAN showed [7s 2s]
+Seat 2: SHORR showed [Qs 7d]
+Seat 3: LASKOWITZ showed [Ac 3s]
+Seat 4: DENG showed [Jd 9h]
+Seat 5: BERK showed [Tc 4h]
+Seat 6: ZAVOROTNIJS showed [3h 2h]
+Seat 7: LIU showed [4c 2d]
+
+PokerStars Hand #dLPnij-1nPs-0035: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 5748s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SHORR (445000 in chips)
+Seat 2: LASKOWITZ (540000 in chips)
+Seat 3: DENG (225000 in chips)
+Seat 4: BERK (1240000 in chips)
+Seat 5: ZAVOROTNIJS (730000 in chips)
+Seat 6: LIU (285000 in chips)
+Seat 7: WEISSMAN (960000 in chips)
+WEISSMAN: posts the ante 15000
+LIU: posts small blind 10000
+WEISSMAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to SHORR [Ts 4s]
+Dealt to LASKOWITZ [7s 5d]
+Dealt to DENG [3c 2s]
+Dealt to ZAVOROTNIJS [Kh Kc]
+Dealt to LIU [9c 6c]
+Dealt to WEISSMAN [9h 8s]
+SHORR: folds
+LASKOWITZ: folds
+DENG: folds
+BERK: folds
+ZAVOROTNIJS: raises 35000 to 35000
+LIU: folds
+WEISSMAN: calls 20000
+*** FLOP *** [9s Qs Js]
+WEISSMAN: checks
+ZAVOROTNIJS: bets 25000
+WEISSMAN: calls 25000
+*** TURN *** [9s Qs Js] [Jd]
+WEISSMAN: checks
+ZAVOROTNIJS: bets 80000
+WEISSMAN: calls 80000
+*** RIVER *** [9s Qs Js Jd] [Ah]
+WEISSMAN: checks
+ZAVOROTNIJS: checks
+*** SUMMARY ***
+Board [9s Qs Js Jd Ah]
+Seat 1: SHORR showed [Ts 4s]
+Seat 2: LASKOWITZ showed [7s 5d]
+Seat 3: DENG showed [3c 2s]
+Seat 4: BERK
+Seat 5: ZAVOROTNIJS showed [Kh Kc]
+Seat 6: LIU showed [9c 6c]
+Seat 7: WEISSMAN showed [9h 8s]
+
+PokerStars Hand #dLPnij-1nPs-0036: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 6026s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LASKOWITZ (540000 in chips)
+Seat 2: DENG (225000 in chips)
+Seat 3: BERK (1240000 in chips)
+Seat 4: ZAVOROTNIJS (895000 in chips)
+Seat 5: LIU (275000 in chips)
+Seat 6: WEISSMAN (805000 in chips)
+Seat 7: SHORR (445000 in chips)
+SHORR: posts the ante 15000
+WEISSMAN: posts small blind 10000
+SHORR: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [7c 5s]
+Dealt to DENG [9h 3h]
+Dealt to BERK [7s 5h]
+Dealt to ZAVOROTNIJS [Kh 6c]
+Dealt to LIU [Ts 6h]
+Dealt to WEISSMAN [Td 9c]
+Dealt to SHORR [Ac 2h]
+LASKOWITZ: folds
+DENG: folds
+BERK: folds
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: calls 5000
+SHORR: checks
+*** FLOP *** [Jd 3d 7d]
+WEISSMAN: checks
+SHORR: checks
+*** TURN *** [Jd 3d 7d] [2c]
+WEISSMAN: bets 30000
+SHORR: calls 30000
+*** RIVER *** [Jd 3d 7d 2c] [8s]
+WEISSMAN: bets 105000
+SHORR: folds
+*** SUMMARY ***
+Board [Jd 3d 7d 2c 8s]
+Seat 1: LASKOWITZ showed [7c 5s]
+Seat 2: DENG showed [9h 3h]
+Seat 3: BERK showed [7s 5h]
+Seat 4: ZAVOROTNIJS showed [Kh 6c]
+Seat 5: LIU showed [Ts 6h]
+Seat 6: WEISSMAN showed [Td 9c]
+Seat 7: SHORR showed [Ac 2h]
+
+PokerStars Hand #dLPnij-1nPs-0037: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/15000) - video 6268s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: DENG (225000 in chips)
+Seat 2: BERK (1240000 in chips)
+Seat 3: ZAVOROTNIJS (895000 in chips)
+Seat 4: LIU (275000 in chips)
+Seat 5: WEISSMAN (865000 in chips)
+Seat 6: SHORR (385000 in chips)
+Seat 7: LASKOWITZ (540000 in chips)
+LASKOWITZ: posts the ante 15000
+SHORR: posts small blind 10000
+LASKOWITZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to DENG [Jd Jc]
+Dealt to BERK [9c 8d]
+Dealt to ZAVOROTNIJS [5s 2d]
+Dealt to LIU [Qh 4h]
+Dealt to WEISSMAN [Th 9d]
+Dealt to SHORR [5h 2h]
+Dealt to LASKOWITZ [Ad Ac]
+DENG: raises 30000 to 30000
+BERK: folds
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: calls 15000
+*** FLOP *** [5c 9s 3d]
+LASKOWITZ: checks
+DENG: bets 35000
+LASKOWITZ: calls 35000
+*** TURN *** [5c 9s 3d] [2c]
+LASKOWITZ: checks
+DENG: bets 60000
+LASKOWITZ: calls 60000
+*** RIVER *** [5c 9s 3d 2c] [4s]
+LASKOWITZ: checks
+DENG: checks
+*** SUMMARY ***
+Board [5c 9s 3d 2c 4s]
+Seat 1: DENG showed [Jd Jc]
+Seat 2: BERK showed [9c 8d]
+Seat 3: ZAVOROTNIJS showed [5s 2d]
+Seat 4: LIU showed [Qh 4h]
+Seat 5: WEISSMAN showed [Th 9d]
+Seat 6: SHORR showed [5h 2h]
+Seat 7: LASKOWITZ showed [Ad Ac]
+
+PokerStars Hand #dLPnij-1nPs-0038: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 6583s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: BERK (1240000 in chips)
+Seat 2: ZAVOROTNIJS (895000 in chips)
+Seat 3: LIU (275000 in chips)
+Seat 4: WEISSMAN (865000 in chips)
+Seat 5: SHORR (375000 in chips)
+Seat 6: LASKOWITZ (675000 in chips)
+Seat 7: DENG (100000 in chips)
+DENG: posts the ante 20000
+LASKOWITZ: posts small blind 10000
+DENG: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BERK [Kc Jc]
+Dealt to ZAVOROTNIJS [Ac 3d]
+Dealt to LIU [Jh 8d]
+Dealt to WEISSMAN [Th 4d]
+Dealt to SHORR [Qs 6c]
+Dealt to LASKOWITZ [Td 6h]
+Dealt to DENG [Jd 5d]
+BERK: raises 45000 to 45000
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: folds
+DENG: calls 25000
+*** FLOP *** [As Qd Ts]
+DENG: checks
+BERK: bets 35000
+DENG: calls 35000 and is all-in
+*** TURN *** [As Qd Ts] [Js]
+BERK: checks
+*** SUMMARY ***
+Board [As Qd Ts Js]
+Seat 1: BERK showed [Kc Jc]
+Seat 2: ZAVOROTNIJS showed [Ac 3d]
+Seat 3: LIU showed [Jh 8d]
+Seat 4: WEISSMAN showed [Th 4d]
+Seat 5: SHORR showed [Qs 6c]
+Seat 6: LASKOWITZ showed [Td 6h]
+Seat 7: DENG showed [Jd 5d]
+
+PokerStars Hand #dLPnij-1nPs-0039: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 6742s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZAVOROTNIJS (895000 in chips)
+Seat 2: LIU (275000 in chips)
+Seat 3: WEISSMAN (865000 in chips)
+Seat 4: SHORR (375000 in chips)
+Seat 5: LASKOWITZ (665000 in chips)
+Seat 6: BERK (1350000 in chips)
+BERK: posts the ante 20000
+BERK: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [7h 3d]
+Dealt to LIU [Jd 7d]
+Dealt to WEISSMAN [9s 9h]
+Dealt to SHORR [Ks 9d]
+Dealt to LASKOWITZ [Qc 4d]
+Dealt to BERK [Tc 3c]
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: raises 45000 to 45000
+SHORR: folds
+LASKOWITZ: folds
+BERK: calls 25000
+*** FLOP *** [8c As Jc]
+BERK: checks
+WEISSMAN: checks
+*** TURN *** [8c As Jc] [6d]
+BERK: checks
+WEISSMAN: checks
+*** RIVER *** [8c As Jc 6d] [6h]
+BERK: bets 30000
+WEISSMAN: calls 30000
+*** SUMMARY ***
+Board [8c As Jc 6d 6h]
+Seat 1: ZAVOROTNIJS showed [7h 3d]
+Seat 2: LIU showed [Jd 7d]
+Seat 3: WEISSMAN showed [9s 9h]
+Seat 4: SHORR showed [Ks 9d]
+Seat 5: LASKOWITZ showed [Qc 4d]
+Seat 6: BERK showed [Tc 3c]
+
+PokerStars Hand #dLPnij-1nPs-0040: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 6995s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LIU (275000 in chips)
+Seat 2: WEISSMAN (960000 in chips)
+Seat 3: SHORR (375000 in chips)
+Seat 4: LASKOWITZ (665000 in chips)
+Seat 5: BERK (1255000 in chips)
+Seat 6: ZAVOROTNIJS (895000 in chips)
+ZAVOROTNIJS: posts the ante 20000
+BERK: posts small blind 10000
+ZAVOROTNIJS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LIU [Ah 2h]
+Dealt to WEISSMAN [8c 3d]
+Dealt to SHORR [Kd 3c]
+Dealt to LASKOWITZ [7d 6d]
+Dealt to BERK [6c 5c]
+Dealt to ZAVOROTNIJS [Th 5h]
+LIU: folds
+WEISSMAN: folds
+SHORR: folds
+LASKOWITZ: raises 45000 to 45000
+BERK: calls 35000
+ZAVOROTNIJS: calls 25000
+*** FLOP *** [Ac 2c 8h]
+BERK: checks
+ZAVOROTNIJS: checks
+LASKOWITZ: bets 35000
+BERK: raises 130000 to 130000
+ZAVOROTNIJS: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Board [Ac 2c 8h]
+Seat 1: LIU showed [Ah 2h]
+Seat 2: WEISSMAN showed [8c 3d]
+Seat 3: SHORR showed [Kd 3c]
+Seat 4: LASKOWITZ showed [7d 6d]
+Seat 5: BERK showed [6c 5c]
+Seat 6: ZAVOROTNIJS showed [Th 5h]
+
+PokerStars Hand #dLPnij-1nPs-0041: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 7195s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WEISSMAN (960000 in chips)
+Seat 2: LASKOWITZ (585000 in chips)
+Seat 3: BERK (1400000 in chips)
+Seat 4: ZAVOROTNIJS (830000 in chips)
+Seat 5: LIU (275000 in chips)
+LIU: posts the ante 20000
+ZAVOROTNIJS: posts small blind 10000
+LIU: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [Qh 3h]
+Dealt to LASKOWITZ [Kh 4s]
+Dealt to BERK [7h 5c]
+Dealt to ZAVOROTNIJS [Qc 6h]
+Dealt to LIU [Qs 9h]
+WEISSMAN: folds
+LASKOWITZ: folds
+BERK: folds
+ZAVOROTNIJS: raises 255000 to 255000
+LIU: folds
+*** SUMMARY ***
+Seat 1: WEISSMAN showed [Qh 3h]
+Seat 2: LASKOWITZ showed [Kh 4s]
+Seat 3: BERK showed [7h 5c]
+Seat 4: ZAVOROTNIJS showed [Qc 6h]
+Seat 5: LIU showed [Qs 9h]
+
+PokerStars Hand #dLPnij-1nPs-0042: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 7265s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (585000 in chips)
+Seat 2: BERK (1400000 in chips)
+Seat 3: ZAVOROTNIJS (870000 in chips)
+Seat 4: LIU (235000 in chips)
+Seat 5: WEISSMAN (960000 in chips)
+WEISSMAN: posts the ante 20000
+LIU: posts small blind 10000
+WEISSMAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [9s 6h]
+Dealt to BERK [Ks 4s]
+Dealt to ZAVOROTNIJS [Tc 9d]
+Dealt to LIU [As 3s]
+Dealt to WEISSMAN [8h 7d]
+LASKOWITZ: folds
+BERK: raises 45000 to 45000
+ZAVOROTNIJS: folds
+LIU: raises 235000 to 235000 and is all-in
+WEISSMAN: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [9s 6h]
+Seat 2: BERK showed [Ks 4s]
+Seat 3: ZAVOROTNIJS showed [Tc 9d]
+Seat 4: LIU showed [As 3s]
+Seat 5: WEISSMAN showed [8h 7d]
+
+PokerStars Hand #dLPnij-1nPs-0043: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 7357s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (1355000 in chips)
+Seat 2: ZAVOROTNIJS (870000 in chips)
+Seat 3: LIU (320000 in chips)
+Seat 4: WEISSMAN (920000 in chips)
+Seat 5: LASKOWITZ (585000 in chips)
+LASKOWITZ: posts the ante 20000
+WEISSMAN: posts small blind 10000
+LASKOWITZ: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BERK [8c 4s]
+Dealt to ZAVOROTNIJS [Ks Jc]
+Dealt to LIU [3s 2h]
+Dealt to WEISSMAN [Ts 2s]
+Dealt to LASKOWITZ [Kc 2d]
+BERK: folds
+ZAVOROTNIJS: raises 40000 to 40000
+LIU: folds
+WEISSMAN: folds
+LASKOWITZ: calls 20000
+*** FLOP *** [Qh Td 7d]
+LASKOWITZ: checks
+ZAVOROTNIJS: bets 65000
+LASKOWITZ: folds
+*** SUMMARY ***
+Board [Qh Td 7d]
+Seat 1: BERK showed [8c 4s]
+Seat 2: ZAVOROTNIJS showed [Ks Jc]
+Seat 3: LIU showed [3s 2h]
+Seat 4: WEISSMAN showed [Ts 2s]
+Seat 5: LASKOWITZ showed [Kc 2d]
+
+PokerStars Hand #dLPnij-1nPs-0044: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 7478s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAVOROTNIJS (940000 in chips)
+Seat 2: LIU (320000 in chips)
+Seat 3: WEISSMAN (910000 in chips)
+Seat 4: LASKOWITZ (525000 in chips)
+Seat 5: BERK (1355000 in chips)
+BERK: posts the ante 20000
+LASKOWITZ: posts small blind 10000
+BERK: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [3d 2h]
+Dealt to LIU [Th 2d]
+Dealt to WEISSMAN [Td 3h]
+Dealt to LASKOWITZ [8c 5c]
+Dealt to BERK [Jh 3c]
+ZAVOROTNIJS: folds
+LIU: folds
+WEISSMAN: folds
+LASKOWITZ: calls 10000
+BERK: raises 70000 to 70000
+LASKOWITZ: calls 50000
+*** FLOP *** [4c 4h 6s]
+LASKOWITZ: checks
+BERK: bets 60000
+LASKOWITZ: calls 60000
+*** TURN *** [4c 4h 6s] [7c]
+LASKOWITZ: checks
+BERK: bets 135000
+LASKOWITZ: raises 395000 to 395000 and is all-in
+BERK: folds
+*** SUMMARY ***
+Board [4c 4h 6s 7c]
+Seat 1: ZAVOROTNIJS showed [3d 2h]
+Seat 2: LIU showed [Th 2d]
+Seat 3: WEISSMAN showed [Td 3h]
+Seat 4: LASKOWITZ showed [8c 5c]
+Seat 5: BERK showed [Jh 3c]
+
+PokerStars Hand #dLPnij-1nPs-0045: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 7759s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LIU (320000 in chips)
+Seat 2: WEISSMAN (910000 in chips)
+Seat 3: LASKOWITZ (810000 in chips)
+Seat 4: BERK (1070000 in chips)
+Seat 5: ZAVOROTNIJS (940000 in chips)
+ZAVOROTNIJS: posts the ante 20000
+BERK: posts small blind 10000
+ZAVOROTNIJS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LIU [As 8s]
+Dealt to WEISSMAN [Ac 7s]
+Dealt to LASKOWITZ [Qs 2d]
+Dealt to BERK [9h 9c]
+Dealt to ZAVOROTNIJS [Jh 3s]
+LIU: raises 45000 to 45000
+WEISSMAN: folds
+LASKOWITZ: folds
+BERK: raises 200000 to 200000
+ZAVOROTNIJS: folds
+LIU: folds
+*** SUMMARY ***
+Seat 1: LIU showed [As 8s]
+Seat 2: WEISSMAN showed [Ac 7s]
+Seat 3: LASKOWITZ showed [Qs 2d]
+Seat 4: BERK showed [9h 9c]
+Seat 5: ZAVOROTNIJS showed [Jh 3s]
+
+PokerStars Hand #dLPnij-1nPs-0046: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 7872s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WEISSMAN (910000 in chips)
+Seat 2: LASKOWITZ (810000 in chips)
+Seat 3: BERK (1155000 in chips)
+Seat 4: ZAVOROTNIJS (900000 in chips)
+Seat 5: LIU (275000 in chips)
+LIU: posts the ante 20000
+ZAVOROTNIJS: posts small blind 10000
+LIU: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WEISSMAN [Kc 3d]
+Dealt to LASKOWITZ [As 5d]
+Dealt to BERK [6h 2c]
+Dealt to ZAVOROTNIJS [Jd 4h]
+Dealt to LIU [7h 5h]
+WEISSMAN: folds
+LASKOWITZ: raises 40000 to 40000
+BERK: folds
+ZAVOROTNIJS: folds
+LIU: calls 20000
+*** FLOP *** [3c 5c 8c]
+LIU: checks
+LASKOWITZ: bets 215000
+LIU: folds
+*** SUMMARY ***
+Board [3c 5c 8c]
+Seat 1: WEISSMAN showed [Kc 3d]
+Seat 2: LASKOWITZ showed [As 5d]
+Seat 3: BERK showed [6h 2c]
+Seat 4: ZAVOROTNIJS showed [Jd 4h]
+Seat 5: LIU showed [7h 5h]
+
+PokerStars Hand #dLPnij-1nPs-0047: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 8030s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (880000 in chips)
+Seat 2: BERK (1155000 in chips)
+Seat 3: ZAVOROTNIJS (890000 in chips)
+Seat 4: LIU (215000 in chips)
+Seat 5: WEISSMAN (910000 in chips)
+WEISSMAN: posts the ante 20000
+LIU: posts small blind 10000
+WEISSMAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Qs 9c]
+Dealt to BERK [Ks 8d]
+Dealt to ZAVOROTNIJS [Kc 5h]
+Dealt to LIU [As 6h]
+Dealt to WEISSMAN [Kd 7h]
+LASKOWITZ: folds
+BERK: folds
+ZAVOROTNIJS: raises 45000 to 45000
+LIU: raises 215000 to 215000 and is all-in
+WEISSMAN: folds
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Qs 9c]
+Seat 2: BERK showed [Ks 8d]
+Seat 3: ZAVOROTNIJS showed [Kc 5h]
+Seat 4: LIU showed [As 6h]
+Seat 5: WEISSMAN showed [Kd 7h]
+
+PokerStars Hand #dLPnij-1nPs-0048: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 8126s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (1155000 in chips)
+Seat 2: ZAVOROTNIJS (845000 in chips)
+Seat 3: LIU (300000 in chips)
+Seat 4: WEISSMAN (870000 in chips)
+Seat 5: LASKOWITZ (880000 in chips)
+LASKOWITZ: posts the ante 20000
+WEISSMAN: posts small blind 10000
+LASKOWITZ: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LIU [Td 7h]
+Dealt to WEISSMAN [Ah 3s]
+Dealt to LASKOWITZ [8s 7c]
+BERK: folds
+ZAVOROTNIJS: calls 20000
+LIU: folds
+WEISSMAN: calls 10000
+LASKOWITZ: checks
+*** FLOP *** [3d Ts Qc]
+WEISSMAN: bets 25000
+LASKOWITZ: folds
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Board [3d Ts Qc]
+Seat 1: BERK
+Seat 2: ZAVOROTNIJS
+Seat 3: LIU showed [Td 7h]
+Seat 4: WEISSMAN showed [Ah 3s]
+Seat 5: LASKOWITZ showed [8s 7c]
+
+PokerStars Hand #dLPnij-1nPs-0049: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 8245s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAVOROTNIJS (845000 in chips)
+Seat 2: LIU (300000 in chips)
+Seat 3: WEISSMAN (910000 in chips)
+Seat 4: LASKOWITZ (840000 in chips)
+Seat 5: BERK (1155000 in chips)
+BERK: posts the ante 20000
+LASKOWITZ: posts small blind 10000
+BERK: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LIU [5s 5d]
+Dealt to WEISSMAN [6s 2h]
+Dealt to LASKOWITZ [4s 4d]
+Dealt to BERK [Ts 9d]
+ZAVOROTNIJS: folds
+LIU: raises 300000 to 300000 and is all-in
+WEISSMAN: folds
+LASKOWITZ: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: ZAVOROTNIJS
+Seat 2: LIU showed [5s 5d]
+Seat 3: WEISSMAN showed [6s 2h]
+Seat 4: LASKOWITZ showed [4s 4d]
+Seat 5: BERK showed [Ts 9d]
+
+PokerStars Hand #dLPnij-1nPs-0050: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 8310s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LIU (350000 in chips)
+Seat 2: WEISSMAN (910000 in chips)
+Seat 3: LASKOWITZ (830000 in chips)
+Seat 4: BERK (1115000 in chips)
+Seat 5: ZAVOROTNIJS (845000 in chips)
+ZAVOROTNIJS: posts the ante 20000
+BERK: posts small blind 10000
+ZAVOROTNIJS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LIU [8s 2c]
+Dealt to WEISSMAN [Qh 5h]
+Dealt to LASKOWITZ [Ks 6d]
+Dealt to BERK [As 9s]
+Dealt to ZAVOROTNIJS [Qs Qd]
+LIU: folds
+WEISSMAN: raises 45000 to 45000
+LASKOWITZ: folds
+BERK: calls 35000
+ZAVOROTNIJS: raises 200000 to 200000
+WEISSMAN: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: LIU showed [8s 2c]
+Seat 2: WEISSMAN showed [Qh 5h]
+Seat 3: LASKOWITZ showed [Ks 6d]
+Seat 4: BERK showed [As 9s]
+Seat 5: ZAVOROTNIJS showed [Qs Qd]
+
+PokerStars Hand #dLPnij-1nPs-0051: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 8553s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: VAYSMAN (790000 in chips)
+Seat 2: MULLALY (765000 in chips)
+Seat 3: MASON (695000 in chips)
+Seat 4: MATEOS (255000 in chips)
+Seat 5: LASKOWITZ (780000 in chips)
+Seat 6: SIMAO (665000 in chips)
+Seat 7: ZAVOROTNIJS (895000 in chips)
+ZAVOROTNIJS: posts the ante 25000
+SIMAO: posts small blind 15000
+ZAVOROTNIJS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Ac 8h]
+Dealt to SIMAO [Kd 6s]
+Dealt to ZAVOROTNIJS [Tc 4d]
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+MATEOS: folds
+LASKOWITZ: raises 55000 to 55000
+SIMAO: folds
+ZAVOROTNIJS: folds
+*** SUMMARY ***
+Seat 1: VAYSMAN
+Seat 2: MULLALY
+Seat 3: MASON
+Seat 4: MATEOS
+Seat 5: LASKOWITZ showed [Ac 8h]
+Seat 6: SIMAO showed [Kd 6s]
+Seat 7: ZAVOROTNIJS showed [Tc 4d]
+
+PokerStars Hand #dLPnij-1nPs-0052: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 8601s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MULLALY (765000 in chips)
+Seat 2: MASON (695000 in chips)
+Seat 3: MATEOS (255000 in chips)
+Seat 4: LASKOWITZ (845000 in chips)
+Seat 5: SIMAO (650000 in chips)
+Seat 6: ZAVOROTNIJS (845000 in chips)
+Seat 7: VAYSMAN (790000 in chips)
+VAYSMAN: posts the ante 25000
+ZAVOROTNIJS: posts small blind 15000
+VAYSMAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MULLALY [Jc 4s]
+Dealt to MASON [8s 7h]
+Dealt to MATEOS [Tc 9h]
+Dealt to LASKOWITZ [Ac Qd]
+Dealt to SIMAO [Ah Qh]
+Dealt to ZAVOROTNIJS [Ts 2c]
+Dealt to VAYSMAN [6h 4c]
+MULLALY: folds
+MASON: folds
+MATEOS: folds
+LASKOWITZ: raises 55000 to 55000
+SIMAO: raises 135000 to 135000
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+LASKOWITZ: raises 650000 to 650000
+SIMAO: calls 515000 and is all-in
+*** FLOP *** [5h As 3d]
+LASKOWITZ: checks
+*** TURN *** [5h As 3d] [9c]
+LASKOWITZ: checks
+*** RIVER *** [5h As 3d 9c] [Kc]
+LASKOWITZ: checks
+*** SUMMARY ***
+Board [5h As 3d 9c Kc]
+Seat 1: MULLALY showed [Jc 4s]
+Seat 2: MASON showed [8s 7h]
+Seat 3: MATEOS showed [Tc 9h]
+Seat 4: LASKOWITZ showed [Ac Qd]
+Seat 5: SIMAO showed [Ah Qh]
+Seat 6: ZAVOROTNIJS showed [Ts 2c]
+Seat 7: VAYSMAN showed [6h 4c]
+
+PokerStars Hand #dLPnij-1nPs-0053: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 8745s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MASON (695000 in chips)
+Seat 2: MATEOS (255000 in chips)
+Seat 3: LASKOWITZ (880000 in chips)
+Seat 4: SIMAO (680000 in chips)
+Seat 5: ZAVOROTNIJS (830000 in chips)
+Seat 6: VAYSMAN (740000 in chips)
+Seat 7: MULLALY (765000 in chips)
+MULLALY: posts the ante 25000
+VAYSMAN: posts small blind 15000
+MULLALY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MASON [Jd 6s]
+Dealt to MATEOS [Ks Jh]
+Dealt to LASKOWITZ [Qs 8h]
+Dealt to SIMAO [Ts 6h]
+Dealt to ZAVOROTNIJS [6d 2d]
+Dealt to VAYSMAN [7h 4d]
+Dealt to MULLALY [Ad Kc]
+MASON: folds
+MATEOS: raises 50000 to 50000
+LASKOWITZ: folds
+SIMAO: folds
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+MULLALY: raises 255000 to 255000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MASON showed [Jd 6s]
+Seat 2: MATEOS showed [Ks Jh]
+Seat 3: LASKOWITZ showed [Qs 8h]
+Seat 4: SIMAO showed [Ts 6h]
+Seat 5: ZAVOROTNIJS showed [6d 2d]
+Seat 6: VAYSMAN showed [7h 4d]
+Seat 7: MULLALY showed [Ad Kc]
+
+PokerStars Hand #dLPnij-1nPs-0054: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 8823s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (205000 in chips)
+Seat 2: LASKOWITZ (880000 in chips)
+Seat 3: SIMAO (680000 in chips)
+Seat 4: ZAVOROTNIJS (830000 in chips)
+Seat 5: VAYSMAN (725000 in chips)
+Seat 6: MULLALY (830000 in chips)
+Seat 7: MASON (695000 in chips)
+MASON: posts the ante 25000
+MULLALY: posts small blind 15000
+MASON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ah 4h]
+Dealt to LASKOWITZ [4s 3h]
+Dealt to SIMAO [Kc Jd]
+Dealt to ZAVOROTNIJS [5s 4d]
+Dealt to VAYSMAN [6s 3s]
+Dealt to MULLALY [Qs Jh]
+Dealt to MASON [As Js]
+MATEOS: raises 205000 to 205000 and is all-in
+LASKOWITZ: folds
+SIMAO: folds
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: calls 180000
+*** FLOP *** [9h 2s 4c]
+MASON: checks
+*** TURN *** [9h 2s 4c] [Td]
+MASON: checks
+*** SUMMARY ***
+Board [9h 2s 4c Td]
+Seat 1: MATEOS showed [Ah 4h]
+Seat 2: LASKOWITZ showed [4s 3h]
+Seat 3: SIMAO showed [Kc Jd]
+Seat 4: ZAVOROTNIJS showed [5s 4d]
+Seat 5: VAYSMAN showed [6s 3s]
+Seat 6: MULLALY showed [Qs Jh]
+Seat 7: MASON showed [As Js]
+
+PokerStars Hand #dLPnij-1nPs-0055: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 8947s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LASKOWITZ (880000 in chips)
+Seat 2: SIMAO (680000 in chips)
+Seat 3: ZAVOROTNIJS (830000 in chips)
+Seat 4: VAYSMAN (725000 in chips)
+Seat 5: MULLALY (815000 in chips)
+Seat 6: MASON (465000 in chips)
+Seat 7: MATEOS (450000 in chips)
+MATEOS: posts the ante 25000
+MASON: posts small blind 15000
+MATEOS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [5d 4c]
+Dealt to SIMAO [8d 4h]
+Dealt to ZAVOROTNIJS [Qc Ts]
+Dealt to VAYSMAN [As Qs]
+Dealt to MULLALY [Kh Th]
+Dealt to MASON [5h 2c]
+Dealt to MATEOS [Qd 3s]
+LASKOWITZ: folds
+SIMAO: folds
+ZAVOROTNIJS: raises 50000 to 50000
+VAYSMAN: calls 50000
+MULLALY: raises 165000 to 165000
+MASON: folds
+MATEOS: folds
+ZAVOROTNIJS: folds
+VAYSMAN: calls 115000
+*** FLOP *** [Jd 7c 3h]
+VAYSMAN: checks
+MULLALY: bets 115000
+VAYSMAN: folds
+*** SUMMARY ***
+Board [Jd 7c 3h]
+Seat 1: LASKOWITZ showed [5d 4c]
+Seat 2: SIMAO showed [8d 4h]
+Seat 3: ZAVOROTNIJS showed [Qc Ts]
+Seat 4: VAYSMAN showed [As Qs]
+Seat 5: MULLALY showed [Kh Th]
+Seat 6: MASON showed [5h 2c]
+Seat 7: MATEOS showed [Qd 3s]
+
+PokerStars Hand #dLPnij-1nPs-0056: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9151s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SIMAO (680000 in chips)
+Seat 2: ZAVOROTNIJS (780000 in chips)
+Seat 3: VAYSMAN (560000 in chips)
+Seat 4: MULLALY (1095000 in chips)
+Seat 5: MASON (450000 in chips)
+Seat 6: MATEOS (400000 in chips)
+Seat 7: LASKOWITZ (880000 in chips)
+LASKOWITZ: posts the ante 25000
+MATEOS: posts small blind 15000
+LASKOWITZ: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SIMAO [Js 8d]
+Dealt to ZAVOROTNIJS [Kh 5s]
+Dealt to VAYSMAN [Kd 7c]
+Dealt to MULLALY [As 3d]
+Dealt to MASON [Ts 3h]
+Dealt to MATEOS [Qc 4h]
+Dealt to LASKOWITZ [Tc 2s]
+SIMAO: folds
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+MATEOS: calls 10000
+LASKOWITZ: checks
+*** FLOP *** [9c 4s Td]
+MATEOS: checks
+LASKOWITZ: bets 25000
+MATEOS: calls 25000
+*** TURN *** [9c 4s Td] [5c]
+MATEOS: checks
+LASKOWITZ: checks
+*** RIVER *** [9c 4s Td 5c] [5d]
+MATEOS: checks
+LASKOWITZ: bets 125000
+MATEOS: calls 125000
+*** SUMMARY ***
+Board [9c 4s Td 5c 5d]
+Seat 1: SIMAO showed [Js 8d]
+Seat 2: ZAVOROTNIJS showed [Kh 5s]
+Seat 3: VAYSMAN showed [Kd 7c]
+Seat 4: MULLALY showed [As 3d]
+Seat 5: MASON showed [Ts 3h]
+Seat 6: MATEOS showed [Qc 4h]
+Seat 7: LASKOWITZ showed [Tc 2s]
+
+PokerStars Hand #dLPnij-1nPs-0057: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9425s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZAVOROTNIJS (780000 in chips)
+Seat 2: VAYSMAN (560000 in chips)
+Seat 3: MULLALY (1095000 in chips)
+Seat 4: MASON (450000 in chips)
+Seat 5: MATEOS (225000 in chips)
+Seat 6: LASKOWITZ (1055000 in chips)
+Seat 7: SIMAO (680000 in chips)
+SIMAO: posts the ante 25000
+LASKOWITZ: posts small blind 15000
+SIMAO: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [8c 6s]
+Dealt to VAYSMAN [Qd 7d]
+Dealt to MULLALY [Ah 4h]
+Dealt to MASON [8s 8h]
+Dealt to MATEOS [9c 3d]
+Dealt to LASKOWITZ [Jc 3c]
+Dealt to SIMAO [Ks 7s]
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+MULLALY: raises 50000 to 50000
+MASON: raises 450000 to 450000 and is all-in
+MATEOS: folds
+LASKOWITZ: folds
+SIMAO: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAVOROTNIJS showed [8c 6s]
+Seat 2: VAYSMAN showed [Qd 7d]
+Seat 3: MULLALY showed [Ah 4h]
+Seat 4: MASON showed [8s 8h]
+Seat 5: MATEOS showed [9c 3d]
+Seat 6: LASKOWITZ showed [Jc 3c]
+Seat 7: SIMAO showed [Ks 7s]
+
+PokerStars Hand #dLPnij-1nPs-0058: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9699s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MULLALY (1045000 in chips)
+Seat 2: MASON (565000 in chips)
+Seat 3: MATEOS (225000 in chips)
+Seat 4: LASKOWITZ (985000 in chips)
+Seat 5: SIMAO (1340000 in chips)
+Seat 6: ZAVOROTNIJS (125000 in chips)
+Seat 7: VAYSMAN (560000 in chips)
+VAYSMAN: posts the ante 25000
+ZAVOROTNIJS: posts small blind 15000
+VAYSMAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MULLALY [Kd Ts]
+Dealt to MASON [8s 6c]
+Dealt to MATEOS [8d 3d]
+Dealt to LASKOWITZ [Qc 2c]
+Dealt to SIMAO [8c 7d]
+Dealt to ZAVOROTNIJS [Qs Jc]
+Dealt to VAYSMAN [Ah 5d]
+MULLALY: raises 50000 to 50000
+MASON: folds
+MATEOS: folds
+LASKOWITZ: folds
+SIMAO: folds
+ZAVOROTNIJS: folds
+VAYSMAN: calls 25000
+*** FLOP *** [3h 9c 3s]
+VAYSMAN: checks
+MULLALY: bets 35000
+VAYSMAN: calls 35000
+*** TURN *** [3h 9c 3s] [3c]
+VAYSMAN: checks
+MULLALY: bets 140000
+VAYSMAN: folds
+*** SUMMARY ***
+Board [3h 9c 3s 3c]
+Seat 1: MULLALY showed [Kd Ts]
+Seat 2: MASON showed [8s 6c]
+Seat 3: MATEOS showed [8d 3d]
+Seat 4: LASKOWITZ showed [Qc 2c]
+Seat 5: SIMAO showed [8c 7d]
+Seat 6: ZAVOROTNIJS showed [Qs Jc]
+Seat 7: VAYSMAN showed [Ah 5d]
+
+PokerStars Hand #dLPnij-1nPs-0059: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9930s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MASON (565000 in chips)
+Seat 2: MATEOS (225000 in chips)
+Seat 3: LASKOWITZ (985000 in chips)
+Seat 4: SIMAO (1340000 in chips)
+Seat 5: ZAVOROTNIJS (110000 in chips)
+Seat 6: VAYSMAN (450000 in chips)
+Seat 7: MULLALY (1170000 in chips)
+MULLALY: posts the ante 25000
+VAYSMAN: posts small blind 15000
+MULLALY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kd 9d]
+Dealt to ZAVOROTNIJS [9c 4h]
+Dealt to VAYSMAN [5h 3h]
+Dealt to MULLALY [Qc 9s]
+MASON: folds
+MATEOS: raises 50000 to 50000
+LASKOWITZ: folds
+SIMAO: folds
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+MULLALY: calls 25000
+*** FLOP *** [4d 9h Kh]
+MULLALY: checks
+MATEOS: bets 30000
+MULLALY: calls 30000
+*** TURN *** [4d 9h Kh] [Qd]
+MULLALY: checks
+MATEOS: bets 145000 and is all-in
+MULLALY: calls 145000
+*** SUMMARY ***
+Board [4d 9h Kh Qd]
+Seat 1: MASON
+Seat 2: MATEOS showed [Kd 9d]
+Seat 3: LASKOWITZ
+Seat 4: SIMAO
+Seat 5: ZAVOROTNIJS showed [9c 4h]
+Seat 6: VAYSMAN showed [5h 3h]
+Seat 7: MULLALY showed [Qc 9s]
+
+PokerStars Hand #dLPnij-1nPs-0060: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10109s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (490000 in chips)
+Seat 2: LASKOWITZ (985000 in chips)
+Seat 3: SIMAO (1340000 in chips)
+Seat 4: ZAVOROTNIJS (110000 in chips)
+Seat 5: VAYSMAN (435000 in chips)
+Seat 6: MULLALY (920000 in chips)
+Seat 7: MASON (565000 in chips)
+MASON: posts the ante 25000
+MULLALY: posts small blind 15000
+MASON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ad 3h]
+Dealt to LASKOWITZ [Kd Qd]
+Dealt to SIMAO [Qh 3s]
+Dealt to ZAVOROTNIJS [8d 7h]
+Dealt to VAYSMAN [Qs Td]
+Dealt to MULLALY [Jc 2h]
+Dealt to MASON [Ts 9d]
+MATEOS: folds
+LASKOWITZ: raises 50000 to 50000
+SIMAO: folds
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: calls 25000
+*** FLOP *** [Js Jd 7d]
+MASON: checks
+LASKOWITZ: bets 30000
+MASON: calls 30000
+*** TURN *** [Js Jd 7d] [Th]
+MASON: checks
+LASKOWITZ: bets 100000
+MASON: calls 100000
+*** RIVER *** [Js Jd 7d Th] [Tc]
+MASON: checks
+LASKOWITZ: checks
+*** SUMMARY ***
+Board [Js Jd 7d Th Tc]
+Seat 1: MATEOS showed [Ad 3h]
+Seat 2: LASKOWITZ showed [Kd Qd]
+Seat 3: SIMAO showed [Qh 3s]
+Seat 4: ZAVOROTNIJS showed [8d 7h]
+Seat 5: VAYSMAN showed [Qs Td]
+Seat 6: MULLALY showed [Jc 2h]
+Seat 7: MASON showed [Ts 9d]
+
+PokerStars Hand #dLPnij-1nPs-0061: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10317s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: LASKOWITZ (805000 in chips)
+Seat 2: SIMAO (1340000 in chips)
+Seat 3: ZAVOROTNIJS (110000 in chips)
+Seat 4: VAYSMAN (435000 in chips)
+Seat 5: MULLALY (905000 in chips)
+Seat 6: MASON (760000 in chips)
+Seat 7: MATEOS (490000 in chips)
+MATEOS: posts the ante 25000
+MASON: posts small blind 15000
+MATEOS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Ac Ts]
+Dealt to SIMAO [7d 2d]
+Dealt to ZAVOROTNIJS [Js 9d]
+Dealt to VAYSMAN [7s 5s]
+Dealt to MULLALY [Kh 8s]
+Dealt to MASON [Kd 3d]
+Dealt to MATEOS [Kc 6h]
+LASKOWITZ: raises 50000 to 50000
+SIMAO: folds
+ZAVOROTNIJS: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Ac Ts]
+Seat 2: SIMAO showed [7d 2d]
+Seat 3: ZAVOROTNIJS showed [Js 9d]
+Seat 4: VAYSMAN showed [7s 5s]
+Seat 5: MULLALY showed [Kh 8s]
+Seat 6: MASON showed [Kd 3d]
+Seat 7: MATEOS showed [Kc 6h]
+
+PokerStars Hand #dLPnij-1nPs-0062: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10382s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SIMAO (1340000 in chips)
+Seat 2: ZAVOROTNIJS (110000 in chips)
+Seat 3: VAYSMAN (435000 in chips)
+Seat 4: MULLALY (905000 in chips)
+Seat 5: MASON (745000 in chips)
+Seat 6: MATEOS (440000 in chips)
+Seat 7: LASKOWITZ (870000 in chips)
+LASKOWITZ: posts the ante 25000
+MATEOS: posts small blind 15000
+LASKOWITZ: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SIMAO [As 6c]
+Dealt to ZAVOROTNIJS [9d 7d]
+Dealt to VAYSMAN [Ac Jc]
+Dealt to MULLALY [Ks 4c]
+Dealt to MASON [9c 7s]
+Dealt to MATEOS [5c 2d]
+Dealt to LASKOWITZ [Th 4d]
+SIMAO: raises 50000 to 50000
+ZAVOROTNIJS: folds
+VAYSMAN: raises 110000 to 110000
+MULLALY: folds
+MASON: folds
+MATEOS: folds
+LASKOWITZ: folds
+SIMAO: raises 185000 to 185000
+VAYSMAN: calls 75000
+*** FLOP *** [4h 3s 3h]
+SIMAO: bets 65000
+VAYSMAN: calls 65000
+*** TURN *** [4h 3s 3h] [Qd]
+SIMAO: checks
+VAYSMAN: checks
+*** RIVER *** [4h 3s 3h Qd] [8d]
+SIMAO: checks
+VAYSMAN: checks
+*** SUMMARY ***
+Board [4h 3s 3h Qd 8d]
+Seat 1: SIMAO showed [As 6c]
+Seat 2: ZAVOROTNIJS showed [9d 7d]
+Seat 3: VAYSMAN showed [Ac Jc]
+Seat 4: MULLALY showed [Ks 4c]
+Seat 5: MASON showed [9c 7s]
+Seat 6: MATEOS showed [5c 2d]
+Seat 7: LASKOWITZ showed [Th 4d]
+
+PokerStars Hand #dLPnij-1nPs-0063: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10682s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: ZAVOROTNIJS (110000 in chips)
+Seat 2: VAYSMAN (750000 in chips)
+Seat 3: MULLALY (905000 in chips)
+Seat 4: MASON (745000 in chips)
+Seat 5: MATEOS (425000 in chips)
+Seat 6: LASKOWITZ (820000 in chips)
+Seat 7: SIMAO (1090000 in chips)
+SIMAO: posts the ante 25000
+LASKOWITZ: posts small blind 15000
+SIMAO: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to ZAVOROTNIJS [9d 5s]
+Dealt to VAYSMAN [As Tc]
+Dealt to MULLALY [7c 3c]
+Dealt to MASON [2s 2c]
+Dealt to MATEOS [6h 4c]
+Dealt to LASKOWITZ [Qs 6d]
+Dealt to SIMAO [Ad Jc]
+ZAVOROTNIJS: folds
+VAYSMAN: raises 50000 to 50000
+MULLALY: folds
+MASON: folds
+MATEOS: folds
+LASKOWITZ: folds
+SIMAO: calls 25000
+*** FLOP *** [6c 8c 6s]
+SIMAO: checks
+VAYSMAN: bets 40000
+SIMAO: calls 40000
+*** TURN *** [6c 8c 6s] [7s]
+SIMAO: checks
+VAYSMAN: bets 135000
+SIMAO: calls 135000
+*** RIVER *** [6c 8c 6s 7s] [Ac]
+SIMAO: checks
+VAYSMAN: checks
+*** SUMMARY ***
+Board [6c 8c 6s 7s Ac]
+Seat 1: ZAVOROTNIJS showed [9d 5s]
+Seat 2: VAYSMAN showed [As Tc]
+Seat 3: MULLALY showed [7c 3c]
+Seat 4: MASON showed [2s 2c]
+Seat 5: MATEOS showed [6h 4c]
+Seat 6: LASKOWITZ showed [Qs 6d]
+Seat 7: SIMAO showed [Ad Jc]
+
+PokerStars Hand #dLPnij-1nPs-0064: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10953s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: VAYSMAN (525000 in chips)
+Seat 2: MULLALY (905000 in chips)
+Seat 3: MASON (745000 in chips)
+Seat 4: MATEOS (425000 in chips)
+Seat 5: LASKOWITZ (805000 in chips)
+Seat 6: SIMAO (1330000 in chips)
+Seat 7: ZAVOROTNIJS (110000 in chips)
+ZAVOROTNIJS: posts the ante 25000
+SIMAO: posts small blind 15000
+ZAVOROTNIJS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [Th 6s]
+Dealt to MULLALY [8h 3c]
+Dealt to MASON [Ac 4h]
+Dealt to MATEOS [Kc 7s]
+Dealt to LASKOWITZ [Ah 2h]
+Dealt to SIMAO [5s 4d]
+Dealt to ZAVOROTNIJS [9d 7c]
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+MATEOS: folds
+LASKOWITZ: raises 55000 to 55000
+SIMAO: folds
+ZAVOROTNIJS: calls 30000
+*** FLOP *** [8d 8c 6d]
+ZAVOROTNIJS: checks
+LASKOWITZ: bets 30000
+ZAVOROTNIJS: calls 30000 and is all-in
+*** TURN *** [8d 8c 6d] [As]
+LASKOWITZ: checks
+*** RIVER *** [8d 8c 6d As] [Jd]
+*** SUMMARY ***
+Board [8d 8c 6d As Jd]
+Seat 1: VAYSMAN showed [Th 6s]
+Seat 2: MULLALY showed [8h 3c]
+Seat 3: MASON showed [Ac 4h]
+Seat 4: MATEOS showed [Kc 7s]
+Seat 5: LASKOWITZ showed [Ah 2h]
+Seat 6: SIMAO showed [5s 4d]
+Seat 7: ZAVOROTNIJS showed [9d 7c]
+
+PokerStars Hand #dLPnij-1nPs-0065: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11112s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MULLALY (905000 in chips)
+Seat 2: MASON (745000 in chips)
+Seat 3: MATEOS (425000 in chips)
+Seat 4: LASKOWITZ (930000 in chips)
+Seat 5: SIMAO (1315000 in chips)
+Seat 6: VAYSMAN (525000 in chips)
+VAYSMAN: posts the ante 25000
+VAYSMAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MULLALY [4s 2h]
+Dealt to MASON [9h 9c]
+Dealt to MATEOS [Ad Ac]
+Dealt to LASKOWITZ [7s 6h]
+Dealt to SIMAO [4d 2d]
+Dealt to VAYSMAN [Qh Js]
+MULLALY: folds
+MASON: raises 50000 to 50000
+MATEOS: raises 110000 to 110000
+LASKOWITZ: folds
+SIMAO: folds
+VAYSMAN: folds
+MASON: raises 425000 to 425000
+MATEOS: calls 315000 and is all-in
+*** FLOP *** [9s 3s 8h]
+MASON: checks
+*** TURN *** [9s 3s 8h] [6c]
+MASON: checks
+*** RIVER *** [9s 3s 8h 6c] [3c]
+*** SUMMARY ***
+Board [9s 3s 8h 6c 3c]
+Seat 1: MULLALY showed [4s 2h]
+Seat 2: MASON showed [9h 9c]
+Seat 3: MATEOS showed [Ad Ac]
+Seat 4: LASKOWITZ showed [7s 6h]
+Seat 5: SIMAO showed [4d 2d]
+Seat 6: VAYSMAN showed [Qh Js]
+
+PokerStars Hand #dLPnij-1nPs-0066: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11387s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MASON (1220000 in chips)
+Seat 2: LONIS (270000 in chips)
+Seat 3: LASKOWITZ (930000 in chips)
+Seat 4: SIMAO (1315000 in chips)
+Seat 5: VAYSMAN (475000 in chips)
+Seat 6: MULLALY (905000 in chips)
+MULLALY: posts the ante 25000
+VAYSMAN: posts small blind 15000
+MULLALY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MASON [Kc 9c]
+Dealt to LONIS [Js 8h]
+Dealt to LASKOWITZ [7c 4d]
+Dealt to SIMAO [Td 8d]
+Dealt to VAYSMAN [As Qd]
+Dealt to MULLALY [Kd 2s]
+MASON: raises 50000 to 50000
+LONIS: folds
+LASKOWITZ: folds
+SIMAO: folds
+VAYSMAN: raises 400000 to 400000
+MULLALY: folds
+MASON: folds
+*** SUMMARY ***
+Seat 1: MASON showed [Kc 9c]
+Seat 2: LONIS showed [Js 8h]
+Seat 3: LASKOWITZ showed [7c 4d]
+Seat 4: SIMAO showed [Td 8d]
+Seat 5: VAYSMAN showed [As Qd]
+Seat 6: MULLALY showed [Kd 2s]
+
+PokerStars Hand #dLPnij-1nPs-0067: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11482s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LONIS (270000 in chips)
+Seat 2: LASKOWITZ (930000 in chips)
+Seat 3: SIMAO (1315000 in chips)
+Seat 4: VAYSMAN (575000 in chips)
+Seat 5: MULLALY (855000 in chips)
+Seat 6: MASON (1170000 in chips)
+MASON: posts the ante 25000
+MULLALY: posts small blind 15000
+MASON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LONIS [Ad 8c]
+Dealt to LASKOWITZ [Ac 5s]
+Dealt to SIMAO [Js 4h]
+Dealt to VAYSMAN [Th 7d]
+Dealt to MULLALY [Ks 3d]
+Dealt to MASON [6d 5h]
+LONIS: raises 55000 to 55000
+LASKOWITZ: folds
+SIMAO: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: calls 30000
+*** FLOP *** [Jh 3s 9c]
+MASON: checks
+LONIS: bets 40000
+MASON: folds
+*** SUMMARY ***
+Board [Jh 3s 9c]
+Seat 1: LONIS showed [Ad 8c]
+Seat 2: LASKOWITZ showed [Ac 5s]
+Seat 3: SIMAO showed [Js 4h]
+Seat 4: VAYSMAN showed [Th 7d]
+Seat 5: MULLALY showed [Ks 3d]
+Seat 6: MASON showed [6d 5h]
+
+PokerStars Hand #dLPnij-1nPs-0068: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11586s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LASKOWITZ (930000 in chips)
+Seat 2: SIMAO (1315000 in chips)
+Seat 3: VAYSMAN (575000 in chips)
+Seat 4: MULLALY (840000 in chips)
+Seat 5: MASON (1090000 in chips)
+Seat 6: LONIS (365000 in chips)
+LONIS: posts the ante 25000
+MASON: posts small blind 15000
+LONIS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Ah Kd]
+Dealt to SIMAO [Ts 9d]
+Dealt to VAYSMAN [Qd 2s]
+Dealt to MULLALY [Jc 6d]
+Dealt to MASON [7s 7c]
+Dealt to LONIS [Ad 3d]
+LASKOWITZ: raises 50000 to 50000
+SIMAO: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: calls 35000
+LONIS: calls 25000
+*** FLOP *** [8s As Tc]
+MASON: checks
+LONIS: checks
+LASKOWITZ: bets 45000
+MASON: folds
+LONIS: calls 45000
+*** TURN *** [8s As Tc] [Ac]
+LONIS: checks
+LASKOWITZ: bets 90000
+LONIS: raises 245000 to 245000 and is all-in
+LASKOWITZ: calls 155000
+*** RIVER *** [8s As Tc Ac] [Qs]
+*** SUMMARY ***
+Board [8s As Tc Ac Qs]
+Seat 1: LASKOWITZ showed [Ah Kd]
+Seat 2: SIMAO showed [Ts 9d]
+Seat 3: VAYSMAN showed [Qd 2s]
+Seat 4: MULLALY showed [Jc 6d]
+Seat 5: MASON showed [7s 7c]
+Seat 6: LONIS showed [Ad 3d]
+
+PokerStars Hand #dLPnij-1nPs-0069: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11886s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SIMAO (1315000 in chips)
+Seat 2: VAYSMAN (575000 in chips)
+Seat 3: MULLALY (840000 in chips)
+Seat 4: MASON (1040000 in chips)
+Seat 5: LASKOWITZ (1345000 in chips)
+LASKOWITZ: posts the ante 25000
+LASKOWITZ: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SIMAO [Jh 4s]
+Dealt to VAYSMAN [As Qd]
+Dealt to MULLALY [Jd 8s]
+Dealt to MASON [9c 5s]
+Dealt to LASKOWITZ [8h 4c]
+SIMAO: folds
+VAYSMAN: raises 50000 to 50000
+MULLALY: folds
+MASON: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [Jh 4s]
+Seat 2: VAYSMAN showed [As Qd]
+Seat 3: MULLALY showed [Jd 8s]
+Seat 4: MASON showed [9c 5s]
+Seat 5: LASKOWITZ showed [8h 4c]
+
+PokerStars Hand #dLPnij-1nPs-0070: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11957s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: VAYSMAN (625000 in chips)
+Seat 2: MULLALY (840000 in chips)
+Seat 3: MASON (1040000 in chips)
+Seat 4: LASKOWITZ (1295000 in chips)
+Seat 5: SIMAO (1315000 in chips)
+SIMAO: posts the ante 25000
+LASKOWITZ: posts small blind 15000
+SIMAO: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [Ah 5s]
+Dealt to MULLALY [7c 4s]
+Dealt to MASON [Qs 4d]
+Dealt to LASKOWITZ [As 3h]
+Dealt to SIMAO [Jc 8d]
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+LASKOWITZ: calls 10000
+SIMAO: checks
+*** FLOP *** [Qc 2s 7d]
+LASKOWITZ: checks
+SIMAO: checks
+*** TURN *** [Qc 2s 7d] [Th]
+LASKOWITZ: checks
+SIMAO: bets 35000
+LASKOWITZ: calls 35000
+*** RIVER *** [Qc 2s 7d Th] [7h]
+LASKOWITZ: checks
+SIMAO: checks
+*** SUMMARY ***
+Board [Qc 2s 7d Th 7h]
+Seat 1: VAYSMAN showed [Ah 5s]
+Seat 2: MULLALY showed [7c 4s]
+Seat 3: MASON showed [Qs 4d]
+Seat 4: LASKOWITZ showed [As 3h]
+Seat 5: SIMAO showed [Jc 8d]
+
+PokerStars Hand #dLPnij-1nPs-0071: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12182s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (840000 in chips)
+Seat 2: MASON (1040000 in chips)
+Seat 3: LASKOWITZ (1380000 in chips)
+Seat 4: SIMAO (1230000 in chips)
+Seat 5: VAYSMAN (625000 in chips)
+VAYSMAN: posts the ante 30000
+SIMAO: posts small blind 15000
+VAYSMAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MULLALY [8h 5h]
+Dealt to MASON [9h 9d]
+Dealt to LASKOWITZ [Ac Jd]
+Dealt to SIMAO [Qc Jc]
+Dealt to VAYSMAN [As Th]
+MULLALY: folds
+MASON: raises 60000 to 60000
+LASKOWITZ: calls 60000
+SIMAO: raises 1230000 to 1230000 and is all-in
+VAYSMAN: folds
+MASON: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [8h 5h]
+Seat 2: MASON showed [9h 9d]
+Seat 3: LASKOWITZ showed [Ac Jd]
+Seat 4: SIMAO showed [Qc Jc]
+Seat 5: VAYSMAN showed [As Th]
+
+PokerStars Hand #dLPnij-1nPs-0072: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12453s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MASON (980000 in chips)
+Seat 2: LASKOWITZ (1320000 in chips)
+Seat 3: SIMAO (1410000 in chips)
+Seat 4: VAYSMAN (565000 in chips)
+Seat 5: MULLALY (840000 in chips)
+MULLALY: posts the ante 30000
+VAYSMAN: posts small blind 15000
+MULLALY: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MASON [Jd 3c]
+Dealt to LASKOWITZ [Kd Qs]
+Dealt to SIMAO [6s 2h]
+Dealt to VAYSMAN [Ah 5d]
+Dealt to MULLALY [7c 5c]
+MASON: folds
+LASKOWITZ: raises 60000 to 60000
+SIMAO: folds
+VAYSMAN: folds
+MULLALY: calls 30000
+*** FLOP *** [5s 9d 2d]
+MULLALY: checks
+LASKOWITZ: checks
+*** TURN *** [5s 9d 2d] [2s]
+MULLALY: checks
+LASKOWITZ: checks
+*** RIVER *** [5s 9d 2d 2s] [4h]
+MULLALY: bets 120000
+LASKOWITZ: folds
+*** SUMMARY ***
+Board [5s 9d 2d 2s 4h]
+Seat 1: MASON showed [Jd 3c]
+Seat 2: LASKOWITZ showed [Kd Qs]
+Seat 3: SIMAO showed [6s 2h]
+Seat 4: VAYSMAN showed [Ah 5d]
+Seat 5: MULLALY showed [7c 5c]
+
+PokerStars Hand #dLPnij-1nPs-0073: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12678s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (1260000 in chips)
+Seat 2: SIMAO (1410000 in chips)
+Seat 3: VAYSMAN (550000 in chips)
+Seat 4: MULLALY (915000 in chips)
+Seat 5: MASON (980000 in chips)
+MASON: posts the ante 30000
+MULLALY: posts small blind 15000
+MASON: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [7h 6d]
+Dealt to SIMAO [Kc 9h]
+Dealt to VAYSMAN [5h 3s]
+Dealt to MULLALY [Qc 2h]
+Dealt to MASON [8h 5c]
+LASKOWITZ: folds
+SIMAO: raises 60000 to 60000
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [7h 6d]
+Seat 2: SIMAO showed [Kc 9h]
+Seat 3: VAYSMAN showed [5h 3s]
+Seat 4: MULLALY showed [Qc 2h]
+Seat 5: MASON showed [8h 5c]
+
+PokerStars Hand #dLPnij-1nPs-0074: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12745s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SIMAO (1485000 in chips)
+Seat 2: VAYSMAN (550000 in chips)
+Seat 3: MULLALY (900000 in chips)
+Seat 4: MASON (920000 in chips)
+Seat 5: LASKOWITZ (1260000 in chips)
+LASKOWITZ: posts the ante 30000
+MASON: posts small blind 15000
+LASKOWITZ: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SIMAO [Ac 5s]
+Dealt to VAYSMAN [Qd 6h]
+Dealt to MULLALY [5h 2c]
+Dealt to MASON [As 2h]
+Dealt to LASKOWITZ [Qc 6s]
+SIMAO: raises 60000 to 60000
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+LASKOWITZ: calls 30000
+*** FLOP *** [Td 5c Js]
+LASKOWITZ: checks
+SIMAO: bets 50000
+LASKOWITZ: folds
+*** SUMMARY ***
+Board [Td 5c Js]
+Seat 1: SIMAO showed [Ac 5s]
+Seat 2: VAYSMAN showed [Qd 6h]
+Seat 3: MULLALY showed [5h 2c]
+Seat 4: MASON showed [As 2h]
+Seat 5: LASKOWITZ showed [Qc 6s]
+
+PokerStars Hand #dLPnij-1nPs-0075: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12870s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: VAYSMAN (550000 in chips)
+Seat 2: MULLALY (900000 in chips)
+Seat 3: MASON (905000 in chips)
+Seat 4: LASKOWITZ (1170000 in chips)
+Seat 5: SIMAO (1590000 in chips)
+SIMAO: posts the ante 30000
+LASKOWITZ: posts small blind 15000
+SIMAO: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [Kd Jh]
+Dealt to MULLALY [9s 2s]
+Dealt to MASON [Jd 8c]
+Dealt to LASKOWITZ [7h 5h]
+Dealt to SIMAO [8s 4c]
+VAYSMAN: raises 60000 to 60000
+MULLALY: folds
+MASON: folds
+LASKOWITZ: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: VAYSMAN showed [Kd Jh]
+Seat 2: MULLALY showed [9s 2s]
+Seat 3: MASON showed [Jd 8c]
+Seat 4: LASKOWITZ showed [7h 5h]
+Seat 5: SIMAO showed [8s 4c]
+
+PokerStars Hand #dLPnij-1nPs-0076: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12931s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (900000 in chips)
+Seat 2: MASON (905000 in chips)
+Seat 3: LASKOWITZ (1155000 in chips)
+Seat 4: SIMAO (1530000 in chips)
+Seat 5: VAYSMAN (625000 in chips)
+VAYSMAN: posts the ante 30000
+SIMAO: posts small blind 15000
+VAYSMAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MULLALY [Ks Jc]
+Dealt to MASON [Js 5s]
+Dealt to LASKOWITZ [9d 5d]
+Dealt to SIMAO [Ad 9c]
+Dealt to VAYSMAN [Ac Th]
+MULLALY: raises 60000 to 60000
+MASON: folds
+LASKOWITZ: folds
+SIMAO: raises 195000 to 195000
+VAYSMAN: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Ks Jc]
+Seat 2: MASON showed [Js 5s]
+Seat 3: LASKOWITZ showed [9d 5d]
+Seat 4: SIMAO showed [Ad 9c]
+Seat 5: VAYSMAN showed [Ac Th]
+
+PokerStars Hand #dLPnij-1nPs-0077: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13032s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MASON (905000 in chips)
+Seat 2: LASKOWITZ (1155000 in chips)
+Seat 3: SIMAO (1650000 in chips)
+Seat 4: VAYSMAN (565000 in chips)
+Seat 5: MULLALY (840000 in chips)
+MULLALY: posts the ante 30000
+VAYSMAN: posts small blind 15000
+MULLALY: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MASON [6c 5d]
+Dealt to LASKOWITZ [Qc 8d]
+Dealt to SIMAO [Kh 4d]
+Dealt to VAYSMAN [Jc 9c]
+Dealt to MULLALY [7s 3c]
+MASON: folds
+LASKOWITZ: folds
+SIMAO: raises 60000 to 60000
+VAYSMAN: raises 500000 to 500000
+MULLALY: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: MASON showed [6c 5d]
+Seat 2: LASKOWITZ showed [Qc 8d]
+Seat 3: SIMAO showed [Kh 4d]
+Seat 4: VAYSMAN showed [Jc 9c]
+Seat 5: MULLALY showed [7s 3c]
+
+PokerStars Hand #dLPnij-1nPs-0078: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13102s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (1155000 in chips)
+Seat 2: SIMAO (1590000 in chips)
+Seat 3: VAYSMAN (685000 in chips)
+Seat 4: MULLALY (780000 in chips)
+Seat 5: MASON (905000 in chips)
+MASON: posts the ante 30000
+MULLALY: posts small blind 15000
+MASON: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [5s 2c]
+Dealt to SIMAO [9s 9c]
+Dealt to VAYSMAN [Jh Tc]
+Dealt to MULLALY [As Qs]
+Dealt to MASON [7c 2s]
+LASKOWITZ: folds
+SIMAO: raises 60000 to 60000
+VAYSMAN: folds
+MULLALY: raises 210000 to 210000
+MASON: folds
+SIMAO: raises 780000 to 780000
+MULLALY: calls 570000 and is all-in
+*** FLOP *** [Ah Js 4s]
+SIMAO: checks
+*** TURN *** [Ah Js 4s] [2h]
+SIMAO: checks
+*** RIVER *** [Ah Js 4s 2h] [6d]
+*** SUMMARY ***
+Board [Ah Js 4s 2h 6d]
+Seat 1: LASKOWITZ showed [5s 2c]
+Seat 2: SIMAO showed [9s 9c]
+Seat 3: VAYSMAN showed [Jh Tc]
+Seat 4: MULLALY showed [As Qs]
+Seat 5: MASON showed [7c 2s]
+
+PokerStars Hand #dLPnij-1nPs-0079: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13343s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SIMAO (810000 in chips)
+Seat 2: VAYSMAN (685000 in chips)
+Seat 3: MULLALY (1620000 in chips)
+Seat 4: MASON (845000 in chips)
+Seat 5: LASKOWITZ (1155000 in chips)
+LASKOWITZ: posts the ante 30000
+MASON: posts small blind 15000
+LASKOWITZ: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SIMAO [Qh 3s]
+Dealt to VAYSMAN [Qs 2d]
+Dealt to MULLALY [8c 6d]
+Dealt to MASON [Kd 3h]
+Dealt to LASKOWITZ [6c 4c]
+SIMAO: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: calls 15000
+LASKOWITZ: checks
+*** FLOP *** [8s Qd 8h]
+MASON: checks
+LASKOWITZ: checks
+*** TURN *** [8s Qd 8h] [Jc]
+MASON: checks
+LASKOWITZ: checks
+*** RIVER *** [8s Qd 8h Jc] [Qc]
+MASON: checks
+LASKOWITZ: checks
+*** SUMMARY ***
+Board [8s Qd 8h Jc Qc]
+Seat 1: SIMAO showed [Qh 3s]
+Seat 2: VAYSMAN showed [Qs 2d]
+Seat 3: MULLALY showed [8c 6d]
+Seat 4: MASON showed [Kd 3h]
+Seat 5: LASKOWITZ showed [6c 4c]
+
+PokerStars Hand #dLPnij-1nPs-0080: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13544s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: VAYSMAN (685000 in chips)
+Seat 2: MULLALY (1620000 in chips)
+Seat 3: MASON (905000 in chips)
+Seat 4: LASKOWITZ (1095000 in chips)
+Seat 5: SIMAO (810000 in chips)
+SIMAO: posts the ante 30000
+LASKOWITZ: posts small blind 15000
+SIMAO: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [6c 4h]
+Dealt to MULLALY [9h 3s]
+Dealt to MASON [3h 2c]
+Dealt to LASKOWITZ [Qd 5c]
+Dealt to SIMAO [Ks 6s]
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+LASKOWITZ: calls 15000
+SIMAO: checks
+*** FLOP *** [8s 7d Qc]
+LASKOWITZ: checks
+SIMAO: checks
+*** TURN *** [8s 7d Qc] [7c]
+LASKOWITZ: bets 30000
+SIMAO: calls 30000
+*** RIVER *** [8s 7d Qc 7c] [2d]
+LASKOWITZ: bets 100000
+SIMAO: calls 100000
+*** SUMMARY ***
+Board [8s 7d Qc 7c 2d]
+Seat 1: VAYSMAN showed [6c 4h]
+Seat 2: MULLALY showed [9h 3s]
+Seat 3: MASON showed [3h 2c]
+Seat 4: LASKOWITZ showed [Qd 5c]
+Seat 5: SIMAO showed [Ks 6s]
+
+PokerStars Hand #dLPnij-1nPs-0081: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13787s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (1620000 in chips)
+Seat 2: MASON (905000 in chips)
+Seat 3: LASKOWITZ (1285000 in chips)
+Seat 4: SIMAO (620000 in chips)
+Seat 5: VAYSMAN (685000 in chips)
+VAYSMAN: posts the ante 30000
+SIMAO: posts small blind 15000
+VAYSMAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Qh 7c]
+Dealt to SIMAO [Jc 4h]
+Dealt to VAYSMAN [Ts 3d]
+MULLALY: folds
+MASON: folds
+LASKOWITZ: folds
+SIMAO: calls 15000
+VAYSMAN: checks
+SIMAO: raises 75000 to 75000
+VAYSMAN: folds
+*** SUMMARY ***
+Seat 1: MULLALY
+Seat 2: MASON
+Seat 3: LASKOWITZ showed [Qh 7c]
+Seat 4: SIMAO showed [Jc 4h]
+Seat 5: VAYSMAN showed [Ts 3d]
+
+PokerStars Hand #dLPnij-1nPs-0082: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13873s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MASON (905000 in chips)
+Seat 2: LASKOWITZ (1285000 in chips)
+Seat 3: SIMAO (680000 in chips)
+Seat 4: VAYSMAN (625000 in chips)
+Seat 5: MULLALY (1620000 in chips)
+MULLALY: posts the ante 30000
+VAYSMAN: posts small blind 15000
+MULLALY: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MASON [Th 8c]
+Dealt to LASKOWITZ [Kc 4s]
+Dealt to SIMAO [Kd Jd]
+Dealt to VAYSMAN [Qc 9c]
+Dealt to MULLALY [3c 2s]
+MASON: folds
+LASKOWITZ: folds
+SIMAO: raises 60000 to 60000
+VAYSMAN: raises 500000 to 500000
+MULLALY: folds
+SIMAO: folds
+*** SUMMARY ***
+Seat 1: MASON showed [Th 8c]
+Seat 2: LASKOWITZ showed [Kc 4s]
+Seat 3: SIMAO showed [Kd Jd]
+Seat 4: VAYSMAN showed [Qc 9c]
+Seat 5: MULLALY showed [3c 2s]
+
+PokerStars Hand #dLPnij-1nPs-0083: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13992s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (1285000 in chips)
+Seat 2: SIMAO (620000 in chips)
+Seat 3: VAYSMAN (745000 in chips)
+Seat 4: MULLALY (1560000 in chips)
+Seat 5: MASON (905000 in chips)
+MASON: posts the ante 30000
+MULLALY: posts small blind 15000
+MASON: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Ac Js]
+Dealt to SIMAO [Qd 6d]
+Dealt to VAYSMAN [Qs 3d]
+Dealt to MULLALY [Jh Th]
+Dealt to MASON [Ad 5h]
+LASKOWITZ: raises 65000 to 65000
+SIMAO: folds
+VAYSMAN: folds
+MULLALY: raises 240000 to 240000
+MASON: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Ac Js]
+Seat 2: SIMAO showed [Qd 6d]
+Seat 3: VAYSMAN showed [Qs 3d]
+Seat 4: MULLALY showed [Jh Th]
+Seat 5: MASON showed [Ad 5h]
+
+PokerStars Hand #dLPnij-1nPs-0084: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14099s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SIMAO (620000 in chips)
+Seat 2: VAYSMAN (745000 in chips)
+Seat 3: MULLALY (1685000 in chips)
+Seat 4: MASON (845000 in chips)
+Seat 5: LASKOWITZ (1220000 in chips)
+LASKOWITZ: posts the ante 30000
+MASON: posts small blind 15000
+LASKOWITZ: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SIMAO [7c 6h]
+Dealt to MULLALY [Qh 3d]
+Dealt to MASON [8d 6s]
+Dealt to LASKOWITZ [Td 4c]
+SIMAO: folds
+VAYSMAN: folds
+MULLALY: folds
+MASON: calls 15000
+LASKOWITZ: raises 105000 to 105000
+MASON: folds
+*** SUMMARY ***
+Seat 1: SIMAO showed [7c 6h]
+Seat 2: VAYSMAN
+Seat 3: MULLALY showed [Qh 3d]
+Seat 4: MASON showed [8d 6s]
+Seat 5: LASKOWITZ showed [Td 4c]
+
+PokerStars Hand #dLPnij-1nPs-0085: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14211s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: VAYSMAN (745000 in chips)
+Seat 2: MULLALY (1685000 in chips)
+Seat 3: MASON (815000 in chips)
+Seat 4: LASKOWITZ (1250000 in chips)
+Seat 5: SIMAO (620000 in chips)
+SIMAO: posts the ante 30000
+LASKOWITZ: posts small blind 15000
+SIMAO: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [9h 7d]
+Dealt to MULLALY [6h 5h]
+Dealt to MASON [Ts 3d]
+Dealt to LASKOWITZ [Kd 8h]
+Dealt to SIMAO [Kc 2h]
+VAYSMAN: folds
+MULLALY: raises 60000 to 60000
+MASON: folds
+LASKOWITZ: folds
+SIMAO: raises 165000 to 165000
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: VAYSMAN showed [9h 7d]
+Seat 2: MULLALY showed [6h 5h]
+Seat 3: MASON showed [Ts 3d]
+Seat 4: LASKOWITZ showed [Kd 8h]
+Seat 5: SIMAO showed [Kc 2h]
+
+PokerStars Hand #dLPnij-1nPs-0086: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14320s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (1625000 in chips)
+Seat 2: MASON (815000 in chips)
+Seat 3: LASKOWITZ (1235000 in chips)
+Seat 4: SIMAO (695000 in chips)
+Seat 5: VAYSMAN (745000 in chips)
+VAYSMAN: posts the ante 30000
+SIMAO: posts small blind 15000
+VAYSMAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MULLALY [8h 6s]
+Dealt to MASON [Td 7d]
+Dealt to LASKOWITZ [Ts 3c]
+Dealt to SIMAO [9d 2d]
+Dealt to VAYSMAN [Qd 5s]
+MULLALY: folds
+MASON: folds
+LASKOWITZ: folds
+SIMAO: calls 15000
+VAYSMAN: checks
+*** FLOP *** [3s Ah 4s]
+SIMAO: bets 45000
+VAYSMAN: calls 45000
+*** TURN *** [3s Ah 4s] [Ad]
+SIMAO: checks
+VAYSMAN: checks
+*** RIVER *** [3s Ah 4s Ad] [2h]
+SIMAO: checks
+VAYSMAN: bets 110000
+SIMAO: folds
+*** SUMMARY ***
+Board [3s Ah 4s Ad 2h]
+Seat 1: MULLALY showed [8h 6s]
+Seat 2: MASON showed [Td 7d]
+Seat 3: LASKOWITZ showed [Ts 3c]
+Seat 4: SIMAO showed [9d 2d]
+Seat 5: VAYSMAN showed [Qd 5s]
+
+PokerStars Hand #dLPnij-1nPs-0087: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14650s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MASON (815000 in chips)
+Seat 2: LASKOWITZ (1235000 in chips)
+Seat 3: SIMAO (620000 in chips)
+Seat 4: VAYSMAN (820000 in chips)
+Seat 5: MULLALY (1625000 in chips)
+MULLALY: posts the ante 30000
+VAYSMAN: posts small blind 15000
+MULLALY: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MASON [Ks 2d]
+Dealt to LASKOWITZ [Kd 7d]
+Dealt to SIMAO [8s 6d]
+Dealt to VAYSMAN [Js 4d]
+Dealt to MULLALY [5h 3d]
+MASON: folds
+LASKOWITZ: raises 70000 to 70000
+SIMAO: folds
+VAYSMAN: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: MASON showed [Ks 2d]
+Seat 2: LASKOWITZ showed [Kd 7d]
+Seat 3: SIMAO showed [8s 6d]
+Seat 4: VAYSMAN showed [Js 4d]
+Seat 5: MULLALY showed [5h 3d]
+
+PokerStars Hand #dLPnij-1nPs-0088: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14769s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BERK (775000 in chips)
+Seat 2: ZAKI (860000 in chips)
+Seat 3: ROSSITTO (2440000 in chips)
+Seat 4: GHEBA (560000 in chips)
+GHEBA: posts the ante 40000
+ROSSITTO: posts small blind 20000
+GHEBA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BERK [Ah 7d]
+Dealt to ZAKI [Td 4s]
+Dealt to ROSSITTO [5c 3c]
+Dealt to GHEBA [Kc Qh]
+BERK: folds
+ZAKI: folds
+ROSSITTO: calls 20000
+GHEBA: raises 520000 to 520000 and is all-in
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Ah 7d]
+Seat 2: ZAKI showed [Td 4s]
+Seat 3: ROSSITTO showed [5c 3c]
+Seat 4: GHEBA showed [Kc Qh]
+
+PokerStars Hand #dLPnij-1nPs-0089: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14839s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (860000 in chips)
+Seat 2: ROSSITTO (2400000 in chips)
+Seat 3: GHEBA (600000 in chips)
+Seat 4: BERK (775000 in chips)
+BERK: posts the ante 40000
+GHEBA: posts small blind 20000
+BERK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [As 7c]
+Dealt to ROSSITTO [6h 5c]
+Dealt to GHEBA [Tc 6c]
+Dealt to BERK [8s 6d]
+ZAKI: raises 80000 to 80000
+ROSSITTO: folds
+GHEBA: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [As 7c]
+Seat 2: ROSSITTO showed [6h 5c]
+Seat 3: GHEBA showed [Tc 6c]
+Seat 4: BERK showed [8s 6d]
+
+PokerStars Hand #dLPnij-1nPs-0090: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14902s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2400000 in chips)
+Seat 2: GHEBA (580000 in chips)
+Seat 3: BERK (695000 in chips)
+Seat 4: ZAKI (960000 in chips)
+ZAKI: posts the ante 40000
+BERK: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Ac 3d]
+Dealt to GHEBA [9s 6s]
+Dealt to BERK [Ah Qs]
+Dealt to ZAKI [6h 3s]
+ROSSITTO: raises 80000 to 80000
+GHEBA: folds
+BERK: raises 695000 to 695000 and is all-in
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [Ac 3d]
+Seat 2: GHEBA showed [9s 6s]
+Seat 3: BERK showed [Ah Qs]
+Seat 4: ZAKI showed [6h 3s]
+
+PokerStars Hand #dLPnij-1nPs-0091: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14963s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: GHEBA (580000 in chips)
+Seat 2: BERK (855000 in chips)
+Seat 3: ZAKI (880000 in chips)
+Seat 4: ROSSITTO (2320000 in chips)
+ROSSITTO: posts the ante 40000
+ZAKI: posts small blind 20000
+ROSSITTO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GHEBA [8d 3h]
+Dealt to BERK [9s 6d]
+Dealt to ZAKI [5s 3c]
+Dealt to ROSSITTO [Qc 9d]
+GHEBA: folds
+BERK: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [8d 3h]
+Seat 2: BERK showed [9s 6d]
+Seat 3: ZAKI showed [5s 3c]
+Seat 4: ROSSITTO showed [Qc 9d]
+
+PokerStars Hand #dLPnij-1nPs-0092: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15012s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BERK (855000 in chips)
+Seat 2: ZAKI (860000 in chips)
+Seat 3: ROSSITTO (2340000 in chips)
+Seat 4: GHEBA (580000 in chips)
+GHEBA: posts the ante 40000
+ROSSITTO: posts small blind 20000
+GHEBA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BERK [Ks 7h]
+Dealt to ZAKI [9d 7s]
+Dealt to ROSSITTO [Kd Jc]
+Dealt to GHEBA [4d 3h]
+BERK: folds
+ZAKI: folds
+ROSSITTO: raises 540000 to 540000
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Ks 7h]
+Seat 2: ZAKI showed [9d 7s]
+Seat 3: ROSSITTO showed [Kd Jc]
+Seat 4: GHEBA showed [4d 3h]
+
+PokerStars Hand #dLPnij-1nPs-0093: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15129s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (860000 in chips)
+Seat 2: ROSSITTO (2420000 in chips)
+Seat 3: GHEBA (500000 in chips)
+Seat 4: BERK (855000 in chips)
+BERK: posts the ante 40000
+GHEBA: posts small blind 20000
+BERK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [Qh 4c]
+Dealt to ROSSITTO [Jh 7h]
+Dealt to GHEBA [8s 8d]
+Dealt to BERK [9h 6d]
+ZAKI: folds
+ROSSITTO: raises 80000 to 80000
+GHEBA: raises 500000 to 500000 and is all-in
+BERK: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Qh 4c]
+Seat 2: ROSSITTO showed [Jh 7h]
+Seat 3: GHEBA showed [8s 8d]
+Seat 4: BERK showed [9h 6d]
+
+PokerStars Hand #dLPnij-1nPs-0094: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15214s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2340000 in chips)
+Seat 2: GHEBA (660000 in chips)
+Seat 3: BERK (775000 in chips)
+Seat 4: ZAKI (860000 in chips)
+ZAKI: posts the ante 40000
+BERK: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Js 2c]
+Dealt to GHEBA [Th 8d]
+Dealt to BERK [Qs 8s]
+Dealt to ZAKI [As 8h]
+ROSSITTO: folds
+GHEBA: folds
+BERK: raises 775000 to 775000 and is all-in
+ZAKI: calls 735000
+*** FLOP *** [4d Ts 7d]
+ZAKI: checks
+*** TURN *** [4d Ts 7d] [2h]
+ZAKI: checks
+*** RIVER *** [4d Ts 7d 2h] [Jd]
+*** SUMMARY ***
+Board [4d Ts 7d 2h Jd]
+Seat 1: ROSSITTO showed [Js 2c]
+Seat 2: GHEBA showed [Th 8d]
+Seat 3: BERK showed [Qs 8s]
+Seat 4: ZAKI showed [As 8h]
+
+PokerStars Hand #dLPnij-1nPs-0095: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15475s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: GHEBA (660000 in chips)
+Seat 2: MASON (595000 in chips)
+Seat 3: ZAKI (1635000 in chips)
+Seat 4: ROSSITTO (2340000 in chips)
+ROSSITTO: posts the ante 40000
+ZAKI: posts small blind 20000
+ROSSITTO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GHEBA [Jd 8d]
+Dealt to MASON [3s 2h]
+Dealt to ZAKI [Qh 3d]
+Dealt to ROSSITTO [Ah Qc]
+GHEBA: raises 80000 to 80000
+MASON: folds
+ZAKI: folds
+ROSSITTO: raises 660000 to 660000
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [Jd 8d]
+Seat 2: MASON showed [3s 2h]
+Seat 3: ZAKI showed [Qh 3d]
+Seat 4: ROSSITTO showed [Ah Qc]
+
+PokerStars Hand #dLPnij-1nPs-0096: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15557s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MASON (595000 in chips)
+Seat 2: ZAKI (1615000 in chips)
+Seat 3: ROSSITTO (2440000 in chips)
+Seat 4: GHEBA (580000 in chips)
+GHEBA: posts the ante 40000
+ROSSITTO: posts small blind 20000
+GHEBA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MASON [Qd Ts]
+Dealt to ZAKI [6s 3s]
+Dealt to ROSSITTO [Ks 7s]
+Dealt to GHEBA [Th 5d]
+MASON: folds
+ZAKI: raises 90000 to 90000
+ROSSITTO: raises 360000 to 360000
+GHEBA: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: MASON showed [Qd Ts]
+Seat 2: ZAKI showed [6s 3s]
+Seat 3: ROSSITTO showed [Ks 7s]
+Seat 4: GHEBA showed [Th 5d]
+
+PokerStars Hand #dLPnij-1nPs-0097: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15637s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1525000 in chips)
+Seat 2: ROSSITTO (2610000 in chips)
+Seat 3: GHEBA (500000 in chips)
+Seat 4: MASON (595000 in chips)
+MASON: posts the ante 40000
+GHEBA: posts small blind 20000
+MASON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [5h 4h]
+Dealt to ROSSITTO [As Kc]
+Dealt to MASON [Kd 5d]
+ZAKI: raises 80000 to 80000
+ROSSITTO: raises 240000 to 240000
+GHEBA: folds
+MASON: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [5h 4h]
+Seat 2: ROSSITTO showed [As Kc]
+Seat 3: GHEBA
+Seat 4: MASON showed [Kd 5d]
+
+PokerStars Hand #dLPnij-1nPs-0098: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15801s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2790000 in chips)
+Seat 2: GHEBA (480000 in chips)
+Seat 3: MASON (515000 in chips)
+Seat 4: ZAKI (1445000 in chips)
+ZAKI: posts the ante 40000
+MASON: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [5s 5d]
+Dealt to GHEBA [Ac 3h]
+Dealt to MASON [6c 4d]
+Dealt to ZAKI [Ts 2d]
+ROSSITTO: raises 80000 to 80000
+GHEBA: folds
+MASON: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [5s 5d]
+Seat 2: GHEBA showed [Ac 3h]
+Seat 3: MASON showed [6c 4d]
+Seat 4: ZAKI showed [Ts 2d]
+
+PokerStars Hand #dLPnij-1nPs-0099: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15854s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: GHEBA (480000 in chips)
+Seat 2: MASON (495000 in chips)
+Seat 3: ZAKI (1365000 in chips)
+Seat 4: ROSSITTO (2890000 in chips)
+ROSSITTO: posts the ante 40000
+ZAKI: posts small blind 20000
+ROSSITTO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GHEBA [Js 4h]
+Dealt to MASON [As Ts]
+Dealt to ZAKI [2s 2c]
+Dealt to ROSSITTO [Qh 7h]
+GHEBA: folds
+MASON: raises 495000 to 495000 and is all-in
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [Js 4h]
+Seat 2: MASON showed [As Ts]
+Seat 3: ZAKI showed [2s 2c]
+Seat 4: ROSSITTO showed [Qh 7h]
+
+PokerStars Hand #dLPnij-1nPs-0100: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15908s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MASON (595000 in chips)
+Seat 2: ZAKI (1345000 in chips)
+Seat 3: ROSSITTO (2810000 in chips)
+Seat 4: GHEBA (480000 in chips)
+GHEBA: posts the ante 40000
+ROSSITTO: posts small blind 20000
+GHEBA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MASON [As Qc]
+Dealt to ZAKI [8d 4h]
+Dealt to ROSSITTO [Qh 2d]
+Dealt to GHEBA [Ah Kh]
+MASON: raises 80000 to 80000
+ZAKI: folds
+ROSSITTO: folds
+GHEBA: raises 440000 to 440000 and is all-in
+MASON: calls 360000
+*** FLOP *** [3h 6c 9c]
+MASON: checks
+*** TURN *** [3h 6c 9c] [7d]
+MASON: checks
+*** RIVER *** [3h 6c 9c 7d] [9h]
+*** SUMMARY ***
+Board [3h 6c 9c 7d 9h]
+Seat 1: MASON showed [As Qc]
+Seat 2: ZAKI showed [8d 4h]
+Seat 3: ROSSITTO showed [Qh 2d]
+Seat 4: GHEBA showed [Ah Kh]
+
+PokerStars Hand #dLPnij-1nPs-0101: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16036s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1345000 in chips)
+Seat 2: ROSSITTO (2790000 in chips)
+Seat 3: GHEBA (940000 in chips)
+Seat 4: MASON (155000 in chips)
+MASON: posts the ante 40000
+GHEBA: posts small blind 20000
+MASON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [7s 7d]
+Dealt to ROSSITTO [9d 4s]
+Dealt to GHEBA [Ad Jc]
+Dealt to MASON [Ks 9s]
+ZAKI: raises 80000 to 80000
+ROSSITTO: folds
+GHEBA: raises 940000 to 940000 and is all-in
+MASON: calls 75000 and is all-in
+ZAKI: folds
+*** FLOP *** [9c 3d Qh]
+*** TURN *** [9c 3d Qh] [Th]
+*** SUMMARY ***
+Board [9c 3d Qh Th]
+Seat 1: ZAKI showed [7s 7d]
+Seat 2: ROSSITTO showed [9d 4s]
+Seat 3: GHEBA showed [Ad Jc]
+Seat 4: MASON showed [Ks 9s]
+
+PokerStars Hand #dLPnij-1nPs-0102: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16238s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2790000 in chips)
+Seat 2: GHEBA (825000 in chips)
+Seat 3: MASON (350000 in chips)
+Seat 4: ZAKI (1265000 in chips)
+ZAKI: posts the ante 40000
+MASON: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [7c 6d]
+Dealt to GHEBA [Qd 8d]
+Dealt to MASON [Ks Th]
+Dealt to ZAKI [Ac 4d]
+ROSSITTO: folds
+GHEBA: raises 80000 to 80000
+MASON: folds
+ZAKI: calls 40000
+*** FLOP *** [Tc Ad Qh]
+ZAKI: checks
+GHEBA: bets 40000
+ZAKI: calls 40000
+*** TURN *** [Tc Ad Qh] [4h]
+ZAKI: checks
+GHEBA: checks
+*** RIVER *** [Tc Ad Qh 4h] [3d]
+ZAKI: bets 115000
+GHEBA: folds
+*** SUMMARY ***
+Board [Tc Ad Qh 4h 3d]
+Seat 1: ROSSITTO showed [7c 6d]
+Seat 2: GHEBA showed [Qd 8d]
+Seat 3: MASON showed [Ks Th]
+Seat 4: ZAKI showed [Ac 4d]
+
+PokerStars Hand #dLPnij-1nPs-0103: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16472s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: GHEBA (705000 in chips)
+Seat 2: MASON (330000 in chips)
+Seat 3: ZAKI (1405000 in chips)
+Seat 4: ROSSITTO (2790000 in chips)
+ROSSITTO: posts the ante 40000
+ZAKI: posts small blind 20000
+ROSSITTO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GHEBA [Qd 9c]
+Dealt to MASON [Jd 4h]
+Dealt to ZAKI [5s 5h]
+Dealt to ROSSITTO [Tc 4d]
+GHEBA: folds
+MASON: folds
+ZAKI: calls 20000
+ROSSITTO: raises 150000 to 150000
+ZAKI: calls 110000
+*** FLOP *** [Th Kh 9s]
+ZAKI: checks
+ROSSITTO: checks
+*** TURN *** [Th Kh 9s] [Kc]
+ZAKI: checks
+ROSSITTO: checks
+*** RIVER *** [Th Kh 9s Kc] [Ts]
+ZAKI: bets 240000
+ROSSITTO: calls 240000
+*** SUMMARY ***
+Board [Th Kh 9s Kc Ts]
+Seat 1: GHEBA showed [Qd 9c]
+Seat 2: MASON showed [Jd 4h]
+Seat 3: ZAKI showed [5s 5h]
+Seat 4: ROSSITTO showed [Tc 4d]
+
+PokerStars Hand #dLPnij-1nPs-0104: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16644s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MASON (330000 in chips)
+Seat 2: ZAKI (1015000 in chips)
+Seat 3: ROSSITTO (3180000 in chips)
+Seat 4: GHEBA (705000 in chips)
+GHEBA: posts the ante 40000
+ROSSITTO: posts small blind 20000
+GHEBA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MASON [8h 4c]
+Dealt to ZAKI [5c 3s]
+Dealt to ROSSITTO [9c 2c]
+Dealt to GHEBA [9s 4d]
+MASON: folds
+ZAKI: folds
+ROSSITTO: raises 110000 to 110000
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: MASON showed [8h 4c]
+Seat 2: ZAKI showed [5c 3s]
+Seat 3: ROSSITTO showed [9c 2c]
+Seat 4: GHEBA showed [9s 4d]
+
+PokerStars Hand #dLPnij-1nPs-0105: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16825s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: VAYSMAN (785000 in chips)
+Seat 2: MASON (330000 in chips)
+Seat 3: GHEBA (725000 in chips)
+Seat 4: MULLALY (2165000 in chips)
+Seat 5: ZAKI (995000 in chips)
+Seat 6: ROSSITTO (3180000 in chips)
+Seat 7: LASKOWITZ (1570000 in chips)
+LASKOWITZ: posts the ante 40000
+ROSSITTO: posts small blind 20000
+LASKOWITZ: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [Ad 7s]
+Dealt to MASON [8s 4c]
+Dealt to GHEBA [Ah Jc]
+Dealt to MULLALY [Kc 9d]
+Dealt to ZAKI [Ks 6d]
+Dealt to ROSSITTO [As 9s]
+Dealt to LASKOWITZ [8d 4d]
+VAYSMAN: folds
+MASON: folds
+GHEBA: raises 80000 to 80000
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: calls 60000
+LASKOWITZ: folds
+*** FLOP *** [Qs Qd Td]
+ROSSITTO: checks
+GHEBA: checks
+*** TURN *** [Qs Qd Td] [Ac]
+ROSSITTO: checks
+GHEBA: bets 60000
+ROSSITTO: calls 60000
+*** RIVER *** [Qs Qd Td Ac] [Jd]
+ROSSITTO: checks
+GHEBA: checks
+*** SUMMARY ***
+Board [Qs Qd Td Ac Jd]
+Seat 1: VAYSMAN showed [Ad 7s]
+Seat 2: MASON showed [8s 4c]
+Seat 3: GHEBA showed [Ah Jc]
+Seat 4: MULLALY showed [Kc 9d]
+Seat 5: ZAKI showed [Ks 6d]
+Seat 6: ROSSITTO showed [As 9s]
+Seat 7: LASKOWITZ showed [8d 4d]
+
+PokerStars Hand #dLPnij-1nPs-0106: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17035s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MASON (330000 in chips)
+Seat 2: GHEBA (765000 in chips)
+Seat 3: MULLALY (2165000 in chips)
+Seat 4: ZAKI (995000 in chips)
+Seat 5: ROSSITTO (3220000 in chips)
+Seat 6: LASKOWITZ (1490000 in chips)
+Seat 7: VAYSMAN (785000 in chips)
+VAYSMAN: posts the ante 40000
+LASKOWITZ: posts small blind 20000
+VAYSMAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MASON [Qc 7h]
+Dealt to GHEBA [Qd Th]
+Dealt to MULLALY [Kh 7s]
+Dealt to ZAKI [2d 2c]
+Dealt to ROSSITTO [Ks 5s]
+Dealt to LASKOWITZ [Kc 4d]
+Dealt to VAYSMAN [8c 6d]
+MASON: folds
+GHEBA: folds
+MULLALY: folds
+ZAKI: raises 80000 to 80000
+ROSSITTO: calls 80000
+LASKOWITZ: folds
+VAYSMAN: folds
+*** FLOP *** [9d Ts 4s]
+ZAKI: checks
+ROSSITTO: bets 60000
+ZAKI: folds
+*** SUMMARY ***
+Board [9d Ts 4s]
+Seat 1: MASON showed [Qc 7h]
+Seat 2: GHEBA showed [Qd Th]
+Seat 3: MULLALY showed [Kh 7s]
+Seat 4: ZAKI showed [2d 2c]
+Seat 5: ROSSITTO showed [Ks 5s]
+Seat 6: LASKOWITZ showed [Kc 4d]
+Seat 7: VAYSMAN showed [8c 6d]
+
+PokerStars Hand #dLPnij-1nPs-0107: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17162s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: GHEBA (765000 in chips)
+Seat 2: MULLALY (2165000 in chips)
+Seat 3: ZAKI (915000 in chips)
+Seat 4: ROSSITTO (3400000 in chips)
+Seat 5: LASKOWITZ (1470000 in chips)
+Seat 6: VAYSMAN (705000 in chips)
+Seat 7: MASON (330000 in chips)
+MASON: posts the ante 40000
+VAYSMAN: posts small blind 20000
+MASON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GHEBA [As 9h]
+Dealt to MULLALY [Ad Kc]
+Dealt to ZAKI [8s 7c]
+Dealt to ROSSITTO [9s 4h]
+Dealt to LASKOWITZ [Ac 2c]
+Dealt to VAYSMAN [Ks Jh]
+Dealt to MASON [Td 4s]
+GHEBA: raises 80000 to 80000
+MULLALY: raises 240000 to 240000
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: folds
+VAYSMAN: folds
+MASON: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [As 9h]
+Seat 2: MULLALY showed [Ad Kc]
+Seat 3: ZAKI showed [8s 7c]
+Seat 4: ROSSITTO showed [9s 4h]
+Seat 5: LASKOWITZ showed [Ac 2c]
+Seat 6: VAYSMAN showed [Ks Jh]
+Seat 7: MASON showed [Td 4s]
+
+PokerStars Hand #dLPnij-1nPs-0108: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17237s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MULLALY (2345000 in chips)
+Seat 2: ZAKI (915000 in chips)
+Seat 3: ROSSITTO (3400000 in chips)
+Seat 4: LASKOWITZ (1470000 in chips)
+Seat 5: VAYSMAN (685000 in chips)
+Seat 6: MASON (250000 in chips)
+Seat 7: GHEBA (685000 in chips)
+GHEBA: posts the ante 40000
+MASON: posts small blind 20000
+GHEBA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MULLALY [Jc 8s]
+Dealt to ZAKI [Td 7h]
+Dealt to ROSSITTO [3s 2s]
+Dealt to LASKOWITZ [Kc 7c]
+Dealt to VAYSMAN [Qd 6c]
+Dealt to MASON [Kd Qc]
+Dealt to GHEBA [6h 3d]
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: raises 80000 to 80000
+VAYSMAN: folds
+MASON: raises 250000 to 250000 and is all-in
+GHEBA: folds
+LASKOWITZ: calls 170000
+*** FLOP *** [Ad 5c Tc]
+LASKOWITZ: checks
+*** TURN *** [Ad 5c Tc] [Ac]
+LASKOWITZ: checks
+*** SUMMARY ***
+Board [Ad 5c Tc Ac]
+Seat 1: MULLALY showed [Jc 8s]
+Seat 2: ZAKI showed [Td 7h]
+Seat 3: ROSSITTO showed [3s 2s]
+Seat 4: LASKOWITZ showed [Kc 7c]
+Seat 5: VAYSMAN showed [Qd 6c]
+Seat 6: MASON showed [Kd Qc]
+Seat 7: GHEBA showed [6h 3d]
+
+PokerStars Hand #dLPnij-1nPs-0109: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17359s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ZAKI (915000 in chips)
+Seat 2: ROSSITTO (3400000 in chips)
+Seat 3: LASKOWITZ (1800000 in chips)
+Seat 4: VAYSMAN (685000 in chips)
+Seat 5: GHEBA (605000 in chips)
+Seat 6: MULLALY (2345000 in chips)
+MULLALY: posts the ante 40000
+GHEBA: posts small blind 20000
+MULLALY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ZAKI [Qd 4c]
+Dealt to ROSSITTO [Tc 8h]
+Dealt to LASKOWITZ [5c 3d]
+Dealt to VAYSMAN [9d 5h]
+Dealt to GHEBA [Th 3c]
+Dealt to MULLALY [6d 2h]
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: folds
+VAYSMAN: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Qd 4c]
+Seat 2: ROSSITTO showed [Tc 8h]
+Seat 3: LASKOWITZ showed [5c 3d]
+Seat 4: VAYSMAN showed [9d 5h]
+Seat 5: GHEBA showed [Th 3c]
+Seat 6: MULLALY showed [6d 2h]
+
+PokerStars Hand #dLPnij-1nPs-0110: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17412s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: ROSSITTO (3400000 in chips)
+Seat 2: LASKOWITZ (1800000 in chips)
+Seat 3: VAYSMAN (685000 in chips)
+Seat 4: GHEBA (585000 in chips)
+Seat 5: MULLALY (2365000 in chips)
+Seat 6: ZAKI (915000 in chips)
+ZAKI: posts the ante 40000
+MULLALY: posts small blind 20000
+ZAKI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [8c 7d]
+Dealt to LASKOWITZ [Qc 8s]
+Dealt to VAYSMAN [Th 6s]
+Dealt to GHEBA [Jd 6h]
+Dealt to MULLALY [Ks Qd]
+Dealt to ZAKI [Jc 4c]
+ROSSITTO: folds
+LASKOWITZ: folds
+VAYSMAN: folds
+GHEBA: folds
+MULLALY: raises 875000 to 875000
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [8c 7d]
+Seat 2: LASKOWITZ showed [Qc 8s]
+Seat 3: VAYSMAN showed [Th 6s]
+Seat 4: GHEBA showed [Jd 6h]
+Seat 5: MULLALY showed [Ks Qd]
+Seat 6: ZAKI showed [Jc 4c]
+
+PokerStars Hand #dLPnij-1nPs-0111: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17488s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LASKOWITZ (1800000 in chips)
+Seat 2: VAYSMAN (685000 in chips)
+Seat 3: GHEBA (585000 in chips)
+Seat 4: MULLALY (2445000 in chips)
+Seat 5: ZAKI (835000 in chips)
+Seat 6: ROSSITTO (3400000 in chips)
+ROSSITTO: posts the ante 40000
+ZAKI: posts small blind 20000
+ROSSITTO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Ad Ac]
+Dealt to VAYSMAN [4s 3d]
+Dealt to GHEBA [7c 5d]
+Dealt to MULLALY [Qs 4c]
+Dealt to ZAKI [7d 6h]
+Dealt to ROSSITTO [Qc 4h]
+LASKOWITZ: raises 90000 to 90000
+VAYSMAN: folds
+GHEBA: folds
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Ad Ac]
+Seat 2: VAYSMAN showed [4s 3d]
+Seat 3: GHEBA showed [7c 5d]
+Seat 4: MULLALY showed [Qs 4c]
+Seat 5: ZAKI showed [7d 6h]
+Seat 6: ROSSITTO showed [Qc 4h]
+
+PokerStars Hand #dLPnij-1nPs-0112: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17543s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: VAYSMAN (685000 in chips)
+Seat 2: GHEBA (585000 in chips)
+Seat 3: MULLALY (2445000 in chips)
+Seat 4: ZAKI (815000 in chips)
+Seat 5: ROSSITTO (3320000 in chips)
+Seat 6: LASKOWITZ (1900000 in chips)
+LASKOWITZ: posts the ante 40000
+ROSSITTO: posts small blind 20000
+LASKOWITZ: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [Qs Qc]
+Dealt to GHEBA [Ks Tc]
+Dealt to MULLALY [5h 2s]
+Dealt to ZAKI [Ts 3c]
+Dealt to ROSSITTO [Jh 7d]
+Dealt to LASKOWITZ [6s 6c]
+VAYSMAN: raises 80000 to 80000
+GHEBA: folds
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: calls 40000
+*** FLOP *** [6d 9d 7c]
+LASKOWITZ: checks
+VAYSMAN: checks
+*** TURN *** [6d 9d 7c] [4s]
+LASKOWITZ: bets 55000
+VAYSMAN: raises 175000 to 175000
+LASKOWITZ: calls 120000
+*** RIVER *** [6d 9d 7c 4s] [3d]
+LASKOWITZ: checks
+VAYSMAN: checks
+*** SUMMARY ***
+Board [6d 9d 7c 4s 3d]
+Seat 1: VAYSMAN showed [Qs Qc]
+Seat 2: GHEBA showed [Ks Tc]
+Seat 3: MULLALY showed [5h 2s]
+Seat 4: ZAKI showed [Ts 3c]
+Seat 5: ROSSITTO showed [Jh 7d]
+Seat 6: LASKOWITZ showed [6s 6c]
+
+PokerStars Hand #dLPnij-1nPs-0113: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17779s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (585000 in chips)
+Seat 2: MULLALY (2445000 in chips)
+Seat 3: ZAKI (815000 in chips)
+Seat 4: ROSSITTO (3300000 in chips)
+Seat 5: LASKOWITZ (2175000 in chips)
+Seat 6: VAYSMAN (430000 in chips)
+VAYSMAN: posts the ante 40000
+LASKOWITZ: posts small blind 20000
+VAYSMAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GHEBA [8c 2s]
+Dealt to MULLALY [7d 5c]
+Dealt to ZAKI [As Qs]
+Dealt to ROSSITTO [6s 4s]
+Dealt to LASKOWITZ [Js 7c]
+Dealt to VAYSMAN [Jd 8d]
+GHEBA: folds
+MULLALY: folds
+ZAKI: raises 80000 to 80000
+ROSSITTO: folds
+LASKOWITZ: folds
+VAYSMAN: calls 40000
+*** FLOP *** [6h 7h 3s]
+VAYSMAN: checks
+ZAKI: checks
+*** TURN *** [6h 7h 3s] [Qc]
+VAYSMAN: checks
+ZAKI: bets 75000
+VAYSMAN: folds
+*** SUMMARY ***
+Board [6h 7h 3s Qc]
+Seat 1: GHEBA showed [8c 2s]
+Seat 2: MULLALY showed [7d 5c]
+Seat 3: ZAKI showed [As Qs]
+Seat 4: ROSSITTO showed [6s 4s]
+Seat 5: LASKOWITZ showed [Js 7c]
+Seat 6: VAYSMAN showed [Jd 8d]
+

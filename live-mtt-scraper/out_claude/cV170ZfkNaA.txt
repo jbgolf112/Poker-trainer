@@ -1,0 +1,3668 @@
+PokerStars Hand #cV170ZfkNaA-0001: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (20000/40000) - video 340s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (2000000 in chips)
+Seat 2: MATEOS (3230000 in chips)
+Seat 3: PALMA (2475000 in chips)
+Seat 4: COLEMAN (1610000 in chips)
+Seat 5: SEWARD (1185000 in chips)
+SEWARD: posts the ante 40000
+COLEMAN: posts small blind 20000
+SEWARD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MATEOS [Qs 5s]
+Dealt to PALMA [9s 3s]
+Dealt to COLEMAN [Ac 3c]
+Dealt to SEWARD [Jd 8c]
+BERK: folds
+MATEOS: raises 80000 to 80000
+PALMA: folds
+COLEMAN: raises 320000 to 320000
+SEWARD: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: BERK
+Seat 2: MATEOS showed [Qs 5s]
+Seat 3: PALMA showed [9s 3s]
+Seat 4: COLEMAN showed [Ac 3c]
+Seat 5: SEWARD showed [Jd 8c]
+
+PokerStars Hand #cV170ZfkNaA-0002: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (20000/40000) - video 406s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (3150000 in chips)
+Seat 2: PALMA (2475000 in chips)
+Seat 3: COLEMAN (1770000 in chips)
+Seat 4: SEWARD (1105000 in chips)
+Seat 5: BERK (2000000 in chips)
+BERK: posts the ante 40000
+SEWARD: posts small blind 20000
+BERK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MATEOS [9d 2d]
+Dealt to PALMA [Js 4h]
+Dealt to COLEMAN [6s 4c]
+Dealt to SEWARD [6d 5c]
+Dealt to BERK [Qs 6h]
+MATEOS: folds
+PALMA: folds
+COLEMAN: folds
+SEWARD: calls 20000
+BERK: checks
+*** FLOP *** [As 4s 5s]
+SEWARD: checks
+BERK: bets 40000
+SEWARD: calls 40000
+*** TURN *** [As 4s 5s] [9h]
+SEWARD: checks
+BERK: checks
+*** RIVER *** [As 4s 5s 9h] [3d]
+SEWARD: checks
+BERK: bets 200000
+SEWARD: calls 200000
+*** SUMMARY ***
+Board [As 4s 5s 9h 3d]
+Seat 1: MATEOS showed [9d 2d]
+Seat 2: PALMA showed [Js 4h]
+Seat 3: COLEMAN showed [6s 4c]
+Seat 4: SEWARD showed [6d 5c]
+Seat 5: BERK showed [Qs 6h]
+
+PokerStars Hand #cV170ZfkNaA-0003: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (20000/40000) - video 676s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (2475000 in chips)
+Seat 2: COLEMAN (1770000 in chips)
+Seat 3: SEWARD (1425000 in chips)
+Seat 4: BERK (1680000 in chips)
+Seat 5: MATEOS (3150000 in chips)
+MATEOS: posts the ante 40000
+BERK: posts small blind 20000
+MATEOS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PALMA [Ah 4h]
+Dealt to COLEMAN [9d 6c]
+Dealt to SEWARD [As 8h]
+Dealt to MATEOS [Jh Ts]
+PALMA: raises 80000 to 80000
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+MATEOS: calls 40000
+*** FLOP *** [Qs Qd 4s]
+MATEOS: checks
+PALMA: bets 55000
+MATEOS: raises 160000 to 160000
+PALMA: calls 105000
+*** TURN *** [Qs Qd 4s] [2h]
+MATEOS: checks
+PALMA: bets 155000
+MATEOS: folds
+*** SUMMARY ***
+Board [Qs Qd 4s 2h]
+Seat 1: PALMA showed [Ah 4h]
+Seat 2: COLEMAN showed [9d 6c]
+Seat 3: SEWARD showed [As 8h]
+Seat 4: BERK
+Seat 5: MATEOS showed [Jh Ts]
+
+PokerStars Hand #cV170ZfkNaA-0004: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (20000/40000) - video 867s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (1770000 in chips)
+Seat 2: SEWARD (1425000 in chips)
+Seat 3: BERK (1660000 in chips)
+Seat 4: MATEOS (2870000 in chips)
+Seat 5: PALMA (2775000 in chips)
+PALMA: posts the ante 40000
+MATEOS: posts small blind 20000
+PALMA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to COLEMAN [8d 5s]
+Dealt to SEWARD [Tc 4h]
+Dealt to BERK [Th 6d]
+Dealt to MATEOS [Ah Qs]
+Dealt to PALMA [Ad 7c]
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+MATEOS: raises 140000 to 140000
+PALMA: calls 100000
+*** FLOP *** [4d 9h Ts]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [4d 9h Ts] [4c]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [4d 9h Ts 4c] [Js]
+MATEOS: checks
+PALMA: checks
+*** SUMMARY ***
+Board [4d 9h Ts 4c Js]
+Seat 1: COLEMAN showed [8d 5s]
+Seat 2: SEWARD showed [Tc 4h]
+Seat 3: BERK showed [Th 6d]
+Seat 4: MATEOS showed [Ah Qs]
+Seat 5: PALMA showed [Ad 7c]
+
+PokerStars Hand #cV170ZfkNaA-0005: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (20000/40000) - video 1020s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (1425000 in chips)
+Seat 2: BERK (1660000 in chips)
+Seat 3: MATEOS (3050000 in chips)
+Seat 4: PALMA (2595000 in chips)
+Seat 5: COLEMAN (1770000 in chips)
+COLEMAN: posts the ante 40000
+PALMA: posts small blind 20000
+COLEMAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ad 5s]
+Dealt to BERK [9c 6c]
+Dealt to MATEOS [Js 6h]
+Dealt to PALMA [6d 2d]
+Dealt to COLEMAN [8s 4s]
+SEWARD: folds
+BERK: folds
+MATEOS: folds
+PALMA: calls 20000
+COLEMAN: checks
+*** FLOP *** [3s Ac Jd]
+PALMA: bets 40000
+COLEMAN: folds
+*** SUMMARY ***
+Board [3s Ac Jd]
+Seat 1: SEWARD showed [Ad 5s]
+Seat 2: BERK showed [9c 6c]
+Seat 3: MATEOS showed [Js 6h]
+Seat 4: PALMA showed [6d 2d]
+Seat 5: COLEMAN showed [8s 4s]
+
+PokerStars Hand #cV170ZfkNaA-0006: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (20000/40000) - video 1150s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (1660000 in chips)
+Seat 2: MATEOS (3050000 in chips)
+Seat 3: PALMA (2675000 in chips)
+Seat 4: COLEMAN (1690000 in chips)
+Seat 5: SEWARD (1425000 in chips)
+SEWARD: posts the ante 40000
+COLEMAN: posts small blind 20000
+SEWARD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kd Jc]
+Dealt to PALMA [9c 5h]
+Dealt to COLEMAN [5c 3s]
+Dealt to SEWARD [Qc 3c]
+BERK: folds
+MATEOS: raises 80000 to 80000
+PALMA: folds
+COLEMAN: folds
+SEWARD: calls 40000
+*** FLOP *** [7d 6s Qh]
+SEWARD: checks
+MATEOS: bets 55000
+SEWARD: calls 55000
+*** TURN *** [7d 6s Qh] [3d]
+SEWARD: checks
+MATEOS: bets 250000
+SEWARD: calls 250000
+*** RIVER *** [7d 6s Qh 3d] [3h]
+SEWARD: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [7d 6s Qh 3d 3h]
+Seat 1: BERK
+Seat 2: MATEOS showed [Kd Jc]
+Seat 3: PALMA showed [9c 5h]
+Seat 4: COLEMAN showed [5c 3s]
+Seat 5: SEWARD showed [Qc 3c]
+
+PokerStars Hand #cV170ZfkNaA-0007: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (20000/40000) - video 1360s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (2665000 in chips)
+Seat 2: PALMA (2675000 in chips)
+Seat 3: COLEMAN (1670000 in chips)
+Seat 4: SEWARD (1830000 in chips)
+Seat 5: BERK (1660000 in chips)
+BERK: posts the ante 40000
+SEWARD: posts small blind 20000
+BERK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kc 2h]
+Dealt to PALMA [6h 3s]
+Dealt to COLEMAN [Qd 5s]
+Dealt to SEWARD [Jh 9h]
+Dealt to BERK [Ks Js]
+MATEOS: folds
+PALMA: folds
+COLEMAN: folds
+SEWARD: calls 20000
+BERK: raises 120000 to 120000
+SEWARD: calls 80000
+*** FLOP *** [5c Ad 8d]
+SEWARD: checks
+BERK: checks
+*** TURN *** [5c Ad 8d] [3h]
+SEWARD: checks
+BERK: checks
+*** RIVER *** [5c Ad 8d 3h] [7c]
+SEWARD: bets 70000
+BERK: calls 70000
+*** SUMMARY ***
+Board [5c Ad 8d 3h 7c]
+Seat 1: MATEOS showed [Kc 2h]
+Seat 2: PALMA showed [6h 3s]
+Seat 3: COLEMAN showed [Qd 5s]
+Seat 4: SEWARD showed [Jh 9h]
+Seat 5: BERK showed [Ks Js]
+
+PokerStars Hand #cV170ZfkNaA-0008: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 1670s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (2675000 in chips)
+Seat 2: COLEMAN (1670000 in chips)
+Seat 3: SEWARD (1640000 in chips)
+Seat 4: BERK (1850000 in chips)
+Seat 5: MATEOS (2665000 in chips)
+MATEOS: posts the ante 50000
+BERK: posts small blind 25000
+MATEOS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to COLEMAN [As 3h]
+Dealt to SEWARD [Ts 2s]
+Dealt to BERK [9c 2d]
+Dealt to MATEOS [Jh Jd]
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: PALMA
+Seat 2: COLEMAN showed [As 3h]
+Seat 3: SEWARD showed [Ts 2s]
+Seat 4: BERK showed [9c 2d]
+Seat 5: MATEOS showed [Jh Jd]
+
+PokerStars Hand #cV170ZfkNaA-0009: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 1717s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (1670000 in chips)
+Seat 2: SEWARD (1640000 in chips)
+Seat 3: BERK (1825000 in chips)
+Seat 4: MATEOS (2690000 in chips)
+Seat 5: PALMA (2675000 in chips)
+PALMA: posts the ante 50000
+MATEOS: posts small blind 25000
+PALMA: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Ad 2s]
+Dealt to SEWARD [Ts 7c]
+Dealt to BERK [Qd 3c]
+Dealt to MATEOS [6h 4d]
+Dealt to PALMA [Ac 7h]
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+MATEOS: calls 25000
+PALMA: checks
+*** FLOP *** [4s Td 4c]
+MATEOS: bets 50000
+PALMA: calls 50000
+*** TURN *** [4s Td 4c] [5d]
+MATEOS: bets 175000
+PALMA: folds
+*** SUMMARY ***
+Board [4s Td 4c 5d]
+Seat 1: COLEMAN showed [Ad 2s]
+Seat 2: SEWARD showed [Ts 7c]
+Seat 3: BERK showed [Qd 3c]
+Seat 4: MATEOS showed [6h 4d]
+Seat 5: PALMA showed [Ac 7h]
+
+PokerStars Hand #cV170ZfkNaA-0010: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 1836s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (1640000 in chips)
+Seat 2: BERK (1825000 in chips)
+Seat 3: MATEOS (2840000 in chips)
+Seat 4: PALMA (2525000 in chips)
+Seat 5: COLEMAN (1670000 in chips)
+COLEMAN: posts the ante 50000
+PALMA: posts small blind 25000
+COLEMAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ks 9h]
+Dealt to BERK [Ah Kh]
+Dealt to MATEOS [Jc 7s]
+Dealt to PALMA [Qc 9s]
+Dealt to COLEMAN [7c 5c]
+SEWARD: folds
+BERK: raises 100000 to 100000
+MATEOS: folds
+PALMA: folds
+COLEMAN: calls 50000
+*** FLOP *** [2s 6d 6c]
+COLEMAN: checks
+BERK: bets 75000
+COLEMAN: raises 215000 to 215000
+BERK: raises 430000 to 430000
+COLEMAN: raises 650000 to 650000
+BERK: folds
+*** SUMMARY ***
+Board [2s 6d 6c]
+Seat 1: SEWARD showed [Ks 9h]
+Seat 2: BERK showed [Ah Kh]
+Seat 3: MATEOS showed [Jc 7s]
+Seat 4: PALMA showed [Qc 9s]
+Seat 5: COLEMAN showed [7c 5c]
+
+PokerStars Hand #cV170ZfkNaA-0011: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 2136s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (1295000 in chips)
+Seat 2: MATEOS (2840000 in chips)
+Seat 3: PALMA (2500000 in chips)
+Seat 4: COLEMAN (2225000 in chips)
+Seat 5: SEWARD (1640000 in chips)
+SEWARD: posts the ante 50000
+COLEMAN: posts small blind 25000
+SEWARD: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BERK [Td Tc]
+Dealt to SEWARD [Jd 6h]
+BERK: raises 100000 to 100000
+MATEOS: folds
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Td Tc]
+Seat 2: MATEOS
+Seat 3: PALMA
+Seat 4: COLEMAN
+Seat 5: SEWARD showed [Jd 6h]
+
+PokerStars Hand #cV170ZfkNaA-0012: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 2182s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (2840000 in chips)
+Seat 2: PALMA (2500000 in chips)
+Seat 3: COLEMAN (2200000 in chips)
+Seat 4: SEWARD (1540000 in chips)
+Seat 5: BERK (1420000 in chips)
+BERK: posts the ante 50000
+SEWARD: posts small blind 25000
+BERK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MATEOS [8h 7s]
+Dealt to PALMA [As Kc]
+Dealt to COLEMAN [Js Ts]
+Dealt to SEWARD [Ah Ad]
+Dealt to BERK [9s 5c]
+MATEOS: folds
+PALMA: raises 100000 to 100000
+COLEMAN: calls 100000
+SEWARD: raises 375000 to 375000
+BERK: folds
+PALMA: raises 650000 to 650000
+COLEMAN: folds
+SEWARD: raises 1540000 to 1540000 and is all-in
+PALMA: calls 890000
+*** FLOP *** [7c Tc 6h]
+PALMA: checks
+*** TURN *** [7c Tc 6h] [8d]
+PALMA: checks
+*** RIVER *** [7c Tc 6h 8d] [7d]
+*** SUMMARY ***
+Board [7c Tc 6h 8d 7d]
+Seat 1: MATEOS showed [8h 7s]
+Seat 2: PALMA showed [As Kc]
+Seat 3: COLEMAN showed [Js Ts]
+Seat 4: SEWARD showed [Ah Ad]
+Seat 5: BERK showed [9s 5c]
+
+PokerStars Hand #cV170ZfkNaA-0013: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 2521s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (960000 in chips)
+Seat 2: COLEMAN (2100000 in chips)
+Seat 3: SEWARD (3280000 in chips)
+Seat 4: BERK (1320000 in chips)
+Seat 5: MATEOS (2840000 in chips)
+MATEOS: posts the ante 50000
+BERK: posts small blind 25000
+MATEOS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Ks 2c]
+Dealt to SEWARD [Ad 8c]
+Dealt to BERK [7s 5h]
+Dealt to MATEOS [Kc Ts]
+PALMA: folds
+COLEMAN: folds
+SEWARD: raises 115000 to 115000
+BERK: folds
+MATEOS: calls 65000
+*** FLOP *** [Qh Qd Ah]
+MATEOS: checks
+SEWARD: bets 75000
+MATEOS: calls 75000
+*** TURN *** [Qh Qd Ah] [7c]
+MATEOS: checks
+SEWARD: checks
+*** RIVER *** [Qh Qd Ah 7c] [6h]
+MATEOS: checks
+SEWARD: bets 225000
+MATEOS: folds
+*** SUMMARY ***
+Board [Qh Qd Ah 7c 6h]
+Seat 1: PALMA
+Seat 2: COLEMAN showed [Ks 2c]
+Seat 3: SEWARD showed [Ad 8c]
+Seat 4: BERK showed [7s 5h]
+Seat 5: MATEOS showed [Kc Ts]
+
+PokerStars Hand #cV170ZfkNaA-0014: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 2740s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (2100000 in chips)
+Seat 2: SEWARD (3545000 in chips)
+Seat 3: BERK (1295000 in chips)
+Seat 4: MATEOS (2600000 in chips)
+Seat 5: PALMA (960000 in chips)
+PALMA: posts the ante 50000
+MATEOS: posts small blind 25000
+PALMA: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ad 8s]
+Dealt to PALMA [As Ac]
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+MATEOS: raises 910000 to 910000
+PALMA: calls 860000 and is all-in
+*** FLOP *** [Kd 7h 4h]
+MATEOS: checks
+*** TURN *** [Kd 7h 4h] [6c]
+MATEOS: checks
+*** SUMMARY ***
+Board [Kd 7h 4h 6c]
+Seat 1: COLEMAN
+Seat 2: SEWARD
+Seat 3: BERK
+Seat 4: MATEOS showed [Ad 8s]
+Seat 5: PALMA showed [As Ac]
+
+PokerStars Hand #cV170ZfkNaA-0015: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 2875s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (3545000 in chips)
+Seat 2: BERK (1295000 in chips)
+Seat 3: MATEOS (1690000 in chips)
+Seat 4: PALMA (1870000 in chips)
+Seat 5: COLEMAN (2100000 in chips)
+COLEMAN: posts the ante 50000
+PALMA: posts small blind 25000
+COLEMAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SEWARD [4d 3s]
+Dealt to BERK [Ad 7s]
+Dealt to MATEOS [Ac 3c]
+Dealt to PALMA [8c 6s]
+Dealt to COLEMAN [9c 6h]
+SEWARD: folds
+BERK: folds
+MATEOS: raises 110000 to 110000
+PALMA: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [4d 3s]
+Seat 2: BERK showed [Ad 7s]
+Seat 3: MATEOS showed [Ac 3c]
+Seat 4: PALMA showed [8c 6s]
+Seat 5: COLEMAN showed [9c 6h]
+
+PokerStars Hand #cV170ZfkNaA-0016: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 2963s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (1295000 in chips)
+Seat 2: MATEOS (1815000 in chips)
+Seat 3: PALMA (1845000 in chips)
+Seat 4: COLEMAN (2000000 in chips)
+Seat 5: SEWARD (3545000 in chips)
+SEWARD: posts the ante 50000
+COLEMAN: posts small blind 25000
+SEWARD: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BERK [Qc Td]
+Dealt to MATEOS [Kd 9h]
+Dealt to PALMA [As Ks]
+Dealt to COLEMAN [7h 4h]
+Dealt to SEWARD [Kc 3d]
+BERK: folds
+MATEOS: raises 110000 to 110000
+PALMA: raises 275000 to 275000
+COLEMAN: folds
+SEWARD: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Qc Td]
+Seat 2: MATEOS showed [Kd 9h]
+Seat 3: PALMA showed [As Ks]
+Seat 4: COLEMAN showed [7h 4h]
+Seat 5: SEWARD showed [Kc 3d]
+
+PokerStars Hand #cV170ZfkNaA-0017: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 3036s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (1705000 in chips)
+Seat 2: PALMA (2080000 in chips)
+Seat 3: COLEMAN (1975000 in chips)
+Seat 4: SEWARD (3445000 in chips)
+Seat 5: BERK (1295000 in chips)
+BERK: posts the ante 50000
+SEWARD: posts small blind 25000
+BERK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ac 4d]
+Dealt to PALMA [Kd Jc]
+Dealt to COLEMAN [5s 3c]
+Dealt to SEWARD [Ts 3d]
+Dealt to BERK [5h 2c]
+MATEOS: folds
+PALMA: raises 100000 to 100000
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Ac 4d]
+Seat 2: PALMA showed [Kd Jc]
+Seat 3: COLEMAN showed [5s 3c]
+Seat 4: SEWARD showed [Ts 3d]
+Seat 5: BERK showed [5h 2c]
+
+PokerStars Hand #cV170ZfkNaA-0018: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 3094s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (2205000 in chips)
+Seat 2: COLEMAN (1975000 in chips)
+Seat 3: SEWARD (3420000 in chips)
+Seat 4: BERK (1195000 in chips)
+Seat 5: MATEOS (1705000 in chips)
+MATEOS: posts the ante 50000
+BERK: posts small blind 25000
+MATEOS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PALMA [8h 3c]
+Dealt to COLEMAN [Ad Kc]
+Dealt to SEWARD [Ac 2c]
+Dealt to BERK [Ts Tc]
+Dealt to MATEOS [Kd 9s]
+PALMA: folds
+COLEMAN: raises 110000 to 110000
+SEWARD: calls 110000
+BERK: raises 1195000 to 1195000 and is all-in
+MATEOS: folds
+COLEMAN: raises 1975000 to 1975000 and is all-in
+SEWARD: folds
+*** FLOP *** [8s Jh 4h]
+*** TURN *** [8s Jh 4h] [4d]
+*** SUMMARY ***
+Board [8s Jh 4h 4d]
+Seat 1: PALMA showed [8h 3c]
+Seat 2: COLEMAN showed [Ad Kc]
+Seat 3: SEWARD showed [Ac 2c]
+Seat 4: BERK showed [Ts Tc]
+Seat 5: MATEOS showed [Kd 9s]
+
+PokerStars Hand #cV170ZfkNaA-0019: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 3330s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (780000 in chips)
+Seat 2: SEWARD (3310000 in chips)
+Seat 3: BERK (2600000 in chips)
+Seat 4: MATEOS (1605000 in chips)
+Seat 5: PALMA (2205000 in chips)
+PALMA: posts the ante 50000
+MATEOS: posts small blind 25000
+PALMA: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Tc 5s]
+Dealt to SEWARD [As Qc]
+Dealt to BERK [6c 5c]
+Dealt to MATEOS [Ah Ad]
+Dealt to PALMA [6s 3c]
+COLEMAN: folds
+SEWARD: raises 110000 to 110000
+BERK: calls 110000
+MATEOS: raises 375000 to 375000
+PALMA: folds
+SEWARD: raises 640000 to 640000
+BERK: folds
+MATEOS: raises 1605000 to 1605000 and is all-in
+SEWARD: calls 965000
+*** FLOP *** [3s 7c Qd]
+SEWARD: checks
+*** TURN *** [3s 7c Qd] [8h]
+SEWARD: checks
+*** SUMMARY ***
+Board [3s 7c Qd 8h]
+Seat 1: COLEMAN showed [Tc 5s]
+Seat 2: SEWARD showed [As Qc]
+Seat 3: BERK showed [6c 5c]
+Seat 4: MATEOS showed [Ah Ad]
+Seat 5: PALMA showed [6s 3c]
+
+PokerStars Hand #cV170ZfkNaA-0020: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 3596s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (1705000 in chips)
+Seat 2: BERK (2490000 in chips)
+Seat 3: MATEOS (3420000 in chips)
+Seat 4: PALMA (2105000 in chips)
+Seat 5: COLEMAN (780000 in chips)
+COLEMAN: posts the ante 50000
+PALMA: posts small blind 25000
+COLEMAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SEWARD [As 9h]
+Dealt to BERK [Kc 2d]
+Dealt to MATEOS [Qs 4c]
+Dealt to PALMA [Ah 9c]
+Dealt to COLEMAN [6d 3s]
+SEWARD: raises 110000 to 110000
+BERK: folds
+MATEOS: folds
+PALMA: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [As 9h]
+Seat 2: BERK showed [Kc 2d]
+Seat 3: MATEOS showed [Qs 4c]
+Seat 4: PALMA showed [Ah 9c]
+Seat 5: COLEMAN showed [6d 3s]
+
+PokerStars Hand #cV170ZfkNaA-0021: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 3665s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (2490000 in chips)
+Seat 2: MATEOS (3420000 in chips)
+Seat 3: PALMA (2080000 in chips)
+Seat 4: COLEMAN (680000 in chips)
+Seat 5: SEWARD (1830000 in chips)
+SEWARD: posts the ante 50000
+COLEMAN: posts small blind 25000
+SEWARD: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BERK [8d 3d]
+Dealt to MATEOS [Qh 5h]
+Dealt to PALMA [As Kh]
+Dealt to COLEMAN [Js 4d]
+Dealt to SEWARD [9h 7s]
+BERK: folds
+MATEOS: raises 100000 to 100000
+PALMA: raises 275000 to 275000
+COLEMAN: folds
+SEWARD: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: BERK showed [8d 3d]
+Seat 2: MATEOS showed [Qh 5h]
+Seat 3: PALMA showed [As Kh]
+Seat 4: COLEMAN showed [Js 4d]
+Seat 5: SEWARD showed [9h 7s]
+
+PokerStars Hand #cV170ZfkNaA-0022: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 3735s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (3320000 in chips)
+Seat 2: PALMA (2305000 in chips)
+Seat 3: COLEMAN (655000 in chips)
+Seat 4: SEWARD (1730000 in chips)
+Seat 5: BERK (2490000 in chips)
+BERK: posts the ante 50000
+SEWARD: posts small blind 25000
+BERK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jh 8s]
+Dealt to PALMA [7s 4d]
+Dealt to COLEMAN [Ks 2h]
+Dealt to SEWARD [Qd 3h]
+Dealt to BERK [Kd Td]
+MATEOS: folds
+PALMA: folds
+COLEMAN: folds
+SEWARD: calls 25000
+BERK: checks
+*** FLOP *** [Jd 3d 7h]
+SEWARD: checks
+BERK: checks
+*** TURN *** [Jd 3d 7h] [9s]
+SEWARD: checks
+BERK: bets 100000
+SEWARD: calls 100000
+*** RIVER *** [Jd 3d 7h 9s] [9d]
+SEWARD: checks
+BERK: bets 275000
+SEWARD: raises 975000 to 975000
+BERK: calls 700000
+*** SUMMARY ***
+Board [Jd 3d 7h 9s 9d]
+Seat 1: MATEOS showed [Jh 8s]
+Seat 2: PALMA showed [7s 4d]
+Seat 3: COLEMAN showed [Ks 2h]
+Seat 4: SEWARD showed [Qd 3h]
+Seat 5: BERK showed [Kd Td]
+
+PokerStars Hand #cV170ZfkNaA-0023: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 4077s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (2305000 in chips)
+Seat 2: COLEMAN (655000 in chips)
+Seat 3: SEWARD (605000 in chips)
+Seat 4: BERK (3615000 in chips)
+Seat 5: MATEOS (3320000 in chips)
+MATEOS: posts the ante 50000
+BERK: posts small blind 25000
+MATEOS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PALMA [9h 4d]
+Dealt to COLEMAN [8d 3d]
+Dealt to SEWARD [7h 2c]
+Dealt to BERK [Th 7d]
+Dealt to MATEOS [9c 7s]
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+BERK: calls 25000
+MATEOS: checks
+*** FLOP *** [3h 5s 7c]
+BERK: checks
+MATEOS: bets 100000
+BERK: calls 100000
+*** TURN *** [3h 5s 7c] [Ks]
+BERK: checks
+MATEOS: checks
+*** RIVER *** [3h 5s 7c Ks] [4s]
+BERK: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [3h 5s 7c Ks 4s]
+Seat 1: PALMA showed [9h 4d]
+Seat 2: COLEMAN showed [8d 3d]
+Seat 3: SEWARD showed [7h 2c]
+Seat 4: BERK showed [Th 7d]
+Seat 5: MATEOS showed [9c 7s]
+
+PokerStars Hand #cV170ZfkNaA-0024: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 4281s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (655000 in chips)
+Seat 2: SEWARD (605000 in chips)
+Seat 3: BERK (3815000 in chips)
+Seat 4: MATEOS (3120000 in chips)
+Seat 5: PALMA (2305000 in chips)
+PALMA: posts the ante 50000
+MATEOS: posts small blind 25000
+PALMA: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to COLEMAN [As 2c]
+Dealt to SEWARD [Ad Qd]
+Dealt to BERK [6s 2s]
+Dealt to MATEOS [9s 6h]
+Dealt to PALMA [Qc 3s]
+COLEMAN: folds
+SEWARD: raises 100000 to 100000
+BERK: folds
+MATEOS: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: COLEMAN showed [As 2c]
+Seat 2: SEWARD showed [Ad Qd]
+Seat 3: BERK showed [6s 2s]
+Seat 4: MATEOS showed [9s 6h]
+Seat 5: PALMA showed [Qc 3s]
+
+PokerStars Hand #cV170ZfkNaA-0025: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (25000/50000) - video 4352s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (730000 in chips)
+Seat 2: BERK (3815000 in chips)
+Seat 3: MATEOS (3095000 in chips)
+Seat 4: PALMA (2205000 in chips)
+Seat 5: COLEMAN (655000 in chips)
+COLEMAN: posts the ante 50000
+PALMA: posts small blind 25000
+COLEMAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SEWARD [Jc 3d]
+Dealt to BERK [3h 2h]
+Dealt to MATEOS [7h 6c]
+Dealt to PALMA [Ks Jd]
+Dealt to COLEMAN [7s 4c]
+SEWARD: folds
+BERK: folds
+MATEOS: folds
+PALMA: raises 605000 to 605000
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Jc 3d]
+Seat 2: BERK showed [3h 2h]
+Seat 3: MATEOS showed [7h 6c]
+Seat 4: PALMA showed [Ks Jd]
+Seat 5: COLEMAN showed [7s 4c]
+
+PokerStars Hand #cV170ZfkNaA-0026: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 4440s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (3815000 in chips)
+Seat 2: MATEOS (3095000 in chips)
+Seat 3: PALMA (2305000 in chips)
+Seat 4: COLEMAN (555000 in chips)
+Seat 5: SEWARD (730000 in chips)
+SEWARD: posts the ante 60000
+COLEMAN: posts small blind 30000
+SEWARD: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BERK [7c 4c]
+Dealt to MATEOS [Kh 9d]
+Dealt to PALMA [Jh Ts]
+Dealt to COLEMAN [Td 4s]
+Dealt to SEWARD [Jc 6h]
+BERK: folds
+MATEOS: raises 120000 to 120000
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BERK showed [7c 4c]
+Seat 2: MATEOS showed [Kh 9d]
+Seat 3: PALMA showed [Jh Ts]
+Seat 4: COLEMAN showed [Td 4s]
+Seat 5: SEWARD showed [Jc 6h]
+
+PokerStars Hand #cV170ZfkNaA-0027: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 4518s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (3245000 in chips)
+Seat 2: PALMA (2305000 in chips)
+Seat 3: COLEMAN (525000 in chips)
+Seat 4: SEWARD (610000 in chips)
+Seat 5: BERK (3815000 in chips)
+BERK: posts the ante 60000
+SEWARD: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PALMA [9d 3s]
+Dealt to COLEMAN [Ac 4h]
+Dealt to SEWARD [Js 7h]
+Dealt to BERK [Qd 3h]
+MATEOS: folds
+PALMA: folds
+COLEMAN: raises 520000 to 520000
+SEWARD: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: MATEOS
+Seat 2: PALMA showed [9d 3s]
+Seat 3: COLEMAN showed [Ac 4h]
+Seat 4: SEWARD showed [Js 7h]
+Seat 5: BERK showed [Qd 3h]
+
+PokerStars Hand #cV170ZfkNaA-0028: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 4573s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (2305000 in chips)
+Seat 2: COLEMAN (675000 in chips)
+Seat 3: SEWARD (580000 in chips)
+Seat 4: BERK (3695000 in chips)
+Seat 5: MATEOS (3245000 in chips)
+MATEOS: posts the ante 60000
+BERK: posts small blind 30000
+MATEOS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PALMA [Jd 7d]
+Dealt to COLEMAN [Ts 6h]
+Dealt to SEWARD [Jh 2d]
+Dealt to BERK [Qh 5s]
+Dealt to MATEOS [8h 6d]
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+BERK: calls 30000
+MATEOS: checks
+*** FLOP *** [As 4s 9c]
+BERK: bets 60000
+MATEOS: calls 60000
+*** TURN *** [As 4s 9c] [3c]
+BERK: bets 200000
+MATEOS: folds
+*** SUMMARY ***
+Board [As 4s 9c 3c]
+Seat 1: PALMA showed [Jd 7d]
+Seat 2: COLEMAN showed [Ts 6h]
+Seat 3: SEWARD showed [Jh 2d]
+Seat 4: BERK showed [Qh 5s]
+Seat 5: MATEOS showed [8h 6d]
+
+PokerStars Hand #cV170ZfkNaA-0029: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 4727s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (675000 in chips)
+Seat 2: SEWARD (580000 in chips)
+Seat 3: BERK (3875000 in chips)
+Seat 4: MATEOS (3065000 in chips)
+Seat 5: PALMA (2305000 in chips)
+PALMA: posts the ante 60000
+MATEOS: posts small blind 30000
+PALMA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Qd 4c]
+Dealt to SEWARD [9d 2c]
+Dealt to BERK [Kd Qc]
+Dealt to MATEOS [4s 4d]
+Dealt to PALMA [7s 7h]
+COLEMAN: folds
+SEWARD: folds
+BERK: raises 120000 to 120000
+MATEOS: calls 90000
+PALMA: calls 60000
+*** FLOP *** [5c 9c Jc]
+MATEOS: checks
+PALMA: checks
+BERK: bets 110000
+MATEOS: folds
+PALMA: folds
+*** SUMMARY ***
+Board [5c 9c Jc]
+Seat 1: COLEMAN showed [Qd 4c]
+Seat 2: SEWARD showed [9d 2c]
+Seat 3: BERK showed [Kd Qc]
+Seat 4: MATEOS showed [4s 4d]
+Seat 5: PALMA showed [7s 7h]
+
+PokerStars Hand #cV170ZfkNaA-0030: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 4872s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (580000 in chips)
+Seat 2: BERK (4175000 in chips)
+Seat 3: MATEOS (2945000 in chips)
+Seat 4: PALMA (2125000 in chips)
+Seat 5: COLEMAN (675000 in chips)
+COLEMAN: posts the ante 60000
+PALMA: posts small blind 30000
+COLEMAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MATEOS [5s 5d]
+Dealt to PALMA [Jd 9d]
+Dealt to COLEMAN [Kh 7h]
+SEWARD: folds
+BERK: folds
+MATEOS: raises 150000 to 150000
+PALMA: folds
+COLEMAN: calls 90000
+*** FLOP *** [Ac Td Ad]
+COLEMAN: checks
+MATEOS: bets 60000
+COLEMAN: folds
+*** SUMMARY ***
+Board [Ac Td Ad]
+Seat 1: SEWARD
+Seat 2: BERK
+Seat 3: MATEOS showed [5s 5d]
+Seat 4: PALMA showed [Jd 9d]
+Seat 5: COLEMAN showed [Kh 7h]
+
+PokerStars Hand #cV170ZfkNaA-0031: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 4971s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (4175000 in chips)
+Seat 2: MATEOS (3185000 in chips)
+Seat 3: PALMA (2095000 in chips)
+Seat 4: COLEMAN (465000 in chips)
+Seat 5: SEWARD (580000 in chips)
+SEWARD: posts the ante 60000
+COLEMAN: posts small blind 30000
+SEWARD: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kd Th]
+Dealt to PALMA [Qc 3s]
+Dealt to COLEMAN [6d 5s]
+Dealt to SEWARD [6h 4c]
+BERK: folds
+MATEOS: raises 120000 to 120000
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BERK
+Seat 2: MATEOS showed [Kd Th]
+Seat 3: PALMA showed [Qc 3s]
+Seat 4: COLEMAN showed [6d 5s]
+Seat 5: SEWARD showed [6h 4c]
+
+PokerStars Hand #cV170ZfkNaA-0032: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5028s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (3335000 in chips)
+Seat 2: PALMA (2095000 in chips)
+Seat 3: COLEMAN (435000 in chips)
+Seat 4: SEWARD (460000 in chips)
+Seat 5: BERK (4175000 in chips)
+BERK: posts the ante 60000
+SEWARD: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MATEOS [As 7s]
+Dealt to PALMA [Jh 6d]
+Dealt to COLEMAN [7c 3h]
+Dealt to SEWARD [Jd 6c]
+Dealt to BERK [Kc 2c]
+MATEOS: raises 135000 to 135000
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+BERK: calls 75000
+*** FLOP *** [4d Tc Ts]
+BERK: checks
+MATEOS: bets 90000
+BERK: folds
+*** SUMMARY ***
+Board [4d Tc Ts]
+Seat 1: MATEOS showed [As 7s]
+Seat 2: PALMA showed [Jh 6d]
+Seat 3: COLEMAN showed [7c 3h]
+Seat 4: SEWARD showed [Jd 6c]
+Seat 5: BERK showed [Kc 2c]
+
+PokerStars Hand #cV170ZfkNaA-0033: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5138s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (2095000 in chips)
+Seat 2: COLEMAN (435000 in chips)
+Seat 3: SEWARD (430000 in chips)
+Seat 4: BERK (3980000 in chips)
+Seat 5: MATEOS (3560000 in chips)
+MATEOS: posts the ante 60000
+BERK: posts small blind 30000
+MATEOS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SEWARD [9s 5h]
+Dealt to BERK [8d 4h]
+Dealt to MATEOS [9d 2h]
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+BERK: calls 30000
+MATEOS: raises 210000 to 210000
+BERK: folds
+*** SUMMARY ***
+Seat 1: PALMA
+Seat 2: COLEMAN
+Seat 3: SEWARD showed [9s 5h]
+Seat 4: BERK showed [8d 4h]
+Seat 5: MATEOS showed [9d 2h]
+
+PokerStars Hand #cV170ZfkNaA-0034: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5194s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (435000 in chips)
+Seat 2: SEWARD (430000 in chips)
+Seat 3: BERK (3920000 in chips)
+Seat 4: MATEOS (3620000 in chips)
+Seat 5: PALMA (2095000 in chips)
+PALMA: posts the ante 60000
+MATEOS: posts small blind 30000
+PALMA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Jd 6h]
+Dealt to SEWARD [4h 3d]
+Dealt to BERK [7d 4c]
+Dealt to MATEOS [Ks Js]
+Dealt to PALMA [8h 8c]
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+MATEOS: raises 210000 to 210000
+PALMA: raises 2035000 to 2035000 and is all-in
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: COLEMAN showed [Jd 6h]
+Seat 2: SEWARD showed [4h 3d]
+Seat 3: BERK showed [7d 4c]
+Seat 4: MATEOS showed [Ks Js]
+Seat 5: PALMA showed [8h 8c]
+
+PokerStars Hand #cV170ZfkNaA-0035: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5272s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SEWARD (430000 in chips)
+Seat 2: BERK (3920000 in chips)
+Seat 3: MATEOS (3410000 in chips)
+Seat 4: PALMA (2305000 in chips)
+Seat 5: COLEMAN (435000 in chips)
+COLEMAN: posts the ante 60000
+PALMA: posts small blind 30000
+COLEMAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SEWARD [7c 6h]
+Dealt to BERK [Ac Qh]
+Dealt to MATEOS [As Kd]
+Dealt to PALMA [Ah 2h]
+Dealt to COLEMAN [6s 6c]
+SEWARD: folds
+BERK: raises 130000 to 130000
+MATEOS: calls 130000
+PALMA: raises 600000 to 600000
+COLEMAN: folds
+BERK: folds
+MATEOS: raises 2305000 to 2305000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [7c 6h]
+Seat 2: BERK showed [Ac Qh]
+Seat 3: MATEOS showed [As Kd]
+Seat 4: PALMA showed [Ah 2h]
+Seat 5: COLEMAN showed [6s 6c]
+
+PokerStars Hand #cV170ZfkNaA-0036: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5486s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: BERK (3790000 in chips)
+Seat 2: MATEOS (4260000 in chips)
+Seat 3: PALMA (1705000 in chips)
+Seat 4: COLEMAN (315000 in chips)
+Seat 5: SEWARD (430000 in chips)
+SEWARD: posts the ante 60000
+COLEMAN: posts small blind 30000
+SEWARD: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BERK [As 5s]
+Dealt to MATEOS [Jc Ts]
+Dealt to PALMA [Ad Ks]
+Dealt to COLEMAN [8c 7d]
+Dealt to SEWARD [7h 3d]
+BERK: raises 130000 to 130000
+MATEOS: folds
+PALMA: folds
+COLEMAN: folds
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BERK showed [As 5s]
+Seat 2: MATEOS showed [Jc Ts]
+Seat 3: PALMA showed [Ad Ks]
+Seat 4: COLEMAN showed [8c 7d]
+Seat 5: SEWARD showed [7h 3d]
+
+PokerStars Hand #cV170ZfkNaA-0037: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5581s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (4260000 in chips)
+Seat 2: PALMA (1705000 in chips)
+Seat 3: COLEMAN (285000 in chips)
+Seat 4: SEWARD (310000 in chips)
+Seat 5: BERK (3940000 in chips)
+BERK: posts the ante 60000
+SEWARD: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jc Ts]
+Dealt to PALMA [Ad Ks]
+Dealt to COLEMAN [8h 2s]
+Dealt to SEWARD [Th 6c]
+Dealt to BERK [8c 5d]
+MATEOS: raises 120000 to 120000
+PALMA: raises 300000 to 300000
+COLEMAN: folds
+SEWARD: folds
+BERK: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Jc Ts]
+Seat 2: PALMA showed [Ad Ks]
+Seat 3: COLEMAN showed [8h 2s]
+Seat 4: SEWARD showed [Th 6c]
+Seat 5: BERK showed [8c 5d]
+
+PokerStars Hand #cV170ZfkNaA-0038: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5616s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PALMA (1975000 in chips)
+Seat 2: COLEMAN (285000 in chips)
+Seat 3: SEWARD (280000 in chips)
+Seat 4: BERK (3820000 in chips)
+Seat 5: MATEOS (4140000 in chips)
+MATEOS: posts the ante 60000
+BERK: posts small blind 30000
+MATEOS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PALMA [Jc 9h]
+Dealt to COLEMAN [Ah Kh]
+Dealt to SEWARD [Th 5s]
+Dealt to BERK [Jd Ts]
+Dealt to MATEOS [8d 3s]
+PALMA: folds
+COLEMAN: raises 280000 to 280000
+SEWARD: folds
+BERK: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Jc 9h]
+Seat 2: COLEMAN showed [Ah Kh]
+Seat 3: SEWARD showed [Th 5s]
+Seat 4: BERK showed [Jd Ts]
+Seat 5: MATEOS showed [8d 3s]
+
+PokerStars Hand #cV170ZfkNaA-0039: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 5686s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: COLEMAN (435000 in chips)
+Seat 2: SEWARD (280000 in chips)
+Seat 3: BERK (3790000 in chips)
+Seat 4: MATEOS (4020000 in chips)
+Seat 5: PALMA (1975000 in chips)
+PALMA: posts the ante 60000
+MATEOS: posts small blind 30000
+PALMA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to COLEMAN [5h 2s]
+Dealt to SEWARD [Ks Tc]
+Dealt to BERK [8s 4d]
+Dealt to MATEOS [Kc Qc]
+Dealt to PALMA [Ah 5d]
+COLEMAN: folds
+SEWARD: raises 275000 to 275000
+BERK: folds
+MATEOS: calls 245000
+PALMA: folds
+*** FLOP *** [3s 7h Kh]
+MATEOS: checks
+SEWARD: checks
+*** TURN *** [3s 7h Kh] [4s]
+MATEOS: checks
+SEWARD: checks
+*** RIVER *** [3s 7h Kh 4s] [6c]
+MATEOS: checks
+SEWARD: checks
+*** SUMMARY ***
+Board [3s 7h Kh 4s 6c]
+Seat 1: COLEMAN showed [5h 2s]
+Seat 2: SEWARD showed [Ks Tc]
+Seat 3: BERK showed [8s 4d]
+Seat 4: MATEOS showed [Kc Qc]
+Seat 5: PALMA showed [Ah 5d]
+
+PokerStars Hand #cV170ZfkNaA-0040: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 6004s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MATEOS (4415000 in chips)
+Seat 2: PALMA (1825000 in chips)
+Seat 3: COLEMAN (845000 in chips)
+Seat 4: BERK (3415000 in chips)
+BERK: posts the ante 60000
+COLEMAN: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MATEOS [4h 4c]
+Dealt to PALMA [9c 8s]
+Dealt to COLEMAN [Qh 4s]
+Dealt to BERK [8c 5s]
+MATEOS: raises 120000 to 120000
+PALMA: folds
+COLEMAN: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [4h 4c]
+Seat 2: PALMA showed [9c 8s]
+Seat 3: COLEMAN showed [Qh 4s]
+Seat 4: BERK showed [8c 5s]
+
+PokerStars Hand #cV170ZfkNaA-0041: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 6065s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: PALMA (1825000 in chips)
+Seat 2: COLEMAN (815000 in chips)
+Seat 3: BERK (3295000 in chips)
+Seat 4: MATEOS (4565000 in chips)
+MATEOS: posts the ante 60000
+BERK: posts small blind 30000
+MATEOS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PALMA [Kd 7d]
+Dealt to COLEMAN [2s 2d]
+Dealt to BERK [6h 2h]
+Dealt to MATEOS [Js 4c]
+PALMA: folds
+COLEMAN: raises 810000 to 810000
+BERK: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Kd 7d]
+Seat 2: COLEMAN showed [2s 2d]
+Seat 3: BERK showed [6h 2h]
+Seat 4: MATEOS showed [Js 4c]
+
+PokerStars Hand #cV170ZfkNaA-0042: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 6136s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: COLEMAN (965000 in chips)
+Seat 2: BERK (3265000 in chips)
+Seat 3: MATEOS (4445000 in chips)
+Seat 4: PALMA (1825000 in chips)
+PALMA: posts the ante 60000
+MATEOS: posts small blind 30000
+PALMA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Td 5c]
+Dealt to BERK [Jh 9h]
+Dealt to MATEOS [Kh Qh]
+Dealt to PALMA [9s 5h]
+COLEMAN: folds
+BERK: raises 120000 to 120000
+MATEOS: calls 90000
+PALMA: folds
+*** FLOP *** [Kd 5s Ad]
+MATEOS: checks
+BERK: bets 90000
+MATEOS: calls 90000
+*** TURN *** [Kd 5s Ad] [6c]
+MATEOS: checks
+BERK: checks
+*** RIVER *** [Kd 5s Ad 6c] [Th]
+MATEOS: checks
+BERK: bets 500000
+MATEOS: folds
+*** SUMMARY ***
+Board [Kd 5s Ad 6c Th]
+Seat 1: COLEMAN showed [Td 5c]
+Seat 2: BERK showed [Jh 9h]
+Seat 3: MATEOS showed [Kh Qh]
+Seat 4: PALMA showed [9s 5h]
+
+PokerStars Hand #cV170ZfkNaA-0043: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 6332s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BERK (3595000 in chips)
+Seat 2: MATEOS (4235000 in chips)
+Seat 3: PALMA (1705000 in chips)
+Seat 4: COLEMAN (965000 in chips)
+COLEMAN: posts the ante 60000
+PALMA: posts small blind 30000
+COLEMAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BERK [Qd 4s]
+Dealt to MATEOS [5d 5c]
+Dealt to PALMA [Ac Kc]
+Dealt to COLEMAN [8h 2h]
+BERK: folds
+MATEOS: raises 120000 to 120000
+PALMA: raises 420000 to 420000
+COLEMAN: folds
+MATEOS: raises 1705000 to 1705000
+PALMA: calls 1285000 and is all-in
+*** FLOP *** [6d 6h Ad]
+MATEOS: checks
+*** TURN *** [6d 6h Ad] [Jh]
+MATEOS: checks
+*** SUMMARY ***
+Board [6d 6h Ad Jh]
+Seat 1: BERK showed [Qd 4s]
+Seat 2: MATEOS showed [5d 5c]
+Seat 3: PALMA showed [Ac Kc]
+Seat 4: COLEMAN showed [8h 2h]
+
+PokerStars Hand #cV170ZfkNaA-0044: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 6528s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MATEOS (2530000 in chips)
+Seat 2: PALMA (3530000 in chips)
+Seat 3: COLEMAN (845000 in chips)
+Seat 4: BERK (3595000 in chips)
+BERK: posts the ante 60000
+COLEMAN: posts small blind 30000
+BERK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ad 7s]
+Dealt to BERK [8h 5s]
+MATEOS: raises 120000 to 120000
+PALMA: folds
+COLEMAN: folds
+BERK: calls 60000
+*** FLOP *** [Th Ac 4d]
+BERK: checks
+MATEOS: bets 80000
+BERK: folds
+*** SUMMARY ***
+Board [Th Ac 4d]
+Seat 1: MATEOS showed [Ad 7s]
+Seat 2: PALMA
+Seat 3: COLEMAN
+Seat 4: BERK showed [8h 5s]
+
+PokerStars Hand #cV170ZfkNaA-0045: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 6602s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: PALMA (3530000 in chips)
+Seat 2: COLEMAN (815000 in chips)
+Seat 3: BERK (3415000 in chips)
+Seat 4: MATEOS (2740000 in chips)
+MATEOS: posts the ante 60000
+BERK: posts small blind 30000
+MATEOS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PALMA [Js Jd]
+Dealt to COLEMAN [Ah 5c]
+Dealt to BERK [9c 2h]
+Dealt to MATEOS [Kh Ts]
+PALMA: raises 120000 to 120000
+COLEMAN: folds
+BERK: folds
+MATEOS: calls 60000
+*** FLOP *** [9h 6d Ac]
+MATEOS: checks
+PALMA: bets 100000
+MATEOS: folds
+*** SUMMARY ***
+Board [9h 6d Ac]
+Seat 1: PALMA showed [Js Jd]
+Seat 2: COLEMAN showed [Ah 5c]
+Seat 3: BERK showed [9c 2h]
+Seat 4: MATEOS showed [Kh Ts]
+
+PokerStars Hand #cV170ZfkNaA-0046: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 6771s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: COLEMAN (815000 in chips)
+Seat 2: BERK (3385000 in chips)
+Seat 3: MATEOS (2560000 in chips)
+Seat 4: PALMA (3740000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to COLEMAN [5h 5d]
+Dealt to BERK [Kd 7c]
+Dealt to MATEOS [6h 3s]
+Dealt to PALMA [Kh 5s]
+COLEMAN: raises 810000 to 810000
+BERK: folds
+MATEOS: folds
+PALMA: folds
+*** SUMMARY ***
+Seat 1: COLEMAN showed [5h 5d]
+Seat 2: BERK showed [Kd 7c]
+Seat 3: MATEOS showed [6h 3s]
+Seat 4: PALMA showed [Kh 5s]
+
+PokerStars Hand #cV170ZfkNaA-0047: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 6832s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: BERK (3385000 in chips)
+Seat 2: MATEOS (2520000 in chips)
+Seat 3: PALMA (3580000 in chips)
+Seat 4: COLEMAN (1015000 in chips)
+COLEMAN: posts the ante 80000
+PALMA: posts small blind 40000
+COLEMAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [8s 2h]
+Dealt to MATEOS [Js 2d]
+Dealt to PALMA [Qs 3c]
+Dealt to COLEMAN [Jc 5d]
+BERK: folds
+MATEOS: folds
+PALMA: raises 220000 to 220000
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: BERK showed [8s 2h]
+Seat 2: MATEOS showed [Js 2d]
+Seat 3: PALMA showed [Qs 3c]
+Seat 4: COLEMAN showed [Jc 5d]
+
+PokerStars Hand #cV170ZfkNaA-0048: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 6906s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MATEOS (2520000 in chips)
+Seat 2: PALMA (3740000 in chips)
+Seat 3: COLEMAN (855000 in chips)
+Seat 4: BERK (3385000 in chips)
+BERK: posts the ante 80000
+COLEMAN: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [9h 6d]
+Dealt to PALMA [Jc 2h]
+Dealt to COLEMAN [Qs Td]
+Dealt to BERK [Ac Tc]
+MATEOS: folds
+PALMA: folds
+COLEMAN: raises 850000 to 850000
+BERK: calls 770000
+COLEMAN: calls 5000 and is all-in
+*** FLOP *** [4s Ad Kc]
+BERK: checks
+*** TURN *** [4s Ad Kc] [6s]
+BERK: checks
+*** SUMMARY ***
+Board [4s Ad Kc 6s]
+Seat 1: MATEOS showed [9h 6d]
+Seat 2: PALMA showed [Jc 2h]
+Seat 3: COLEMAN showed [Qs Td]
+Seat 4: BERK showed [Ac Tc]
+
+PokerStars Hand #cV170ZfkNaA-0049: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7038s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (3740000 in chips)
+Seat 2: BERK (4240000 in chips)
+Seat 3: MATEOS (2520000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PALMA [Ac 8c]
+Dealt to BERK [Ks 3d]
+Dealt to MATEOS [Qs 6d]
+PALMA: raises 180000 to 180000
+BERK: folds
+MATEOS: calls 100000
+*** FLOP *** [Ah 2c 8d]
+MATEOS: checks
+PALMA: bets 100000
+MATEOS: folds
+*** SUMMARY ***
+Board [Ah 2c 8d]
+Seat 1: PALMA showed [Ac 8c]
+Seat 2: BERK showed [Ks 3d]
+Seat 3: MATEOS showed [Qs 6d]
+
+PokerStars Hand #cV170ZfkNaA-0050: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7107s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (4200000 in chips)
+Seat 2: MATEOS (2260000 in chips)
+Seat 3: PALMA (4040000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [Jc 3c]
+Dealt to MATEOS [Js 9h]
+Dealt to PALMA [5s 5c]
+BERK: folds
+MATEOS: calls 40000
+PALMA: raises 2260000 to 2260000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Jc 3c]
+Seat 2: MATEOS showed [Js 9h]
+Seat 3: PALMA showed [5s 5c]
+
+PokerStars Hand #cV170ZfkNaA-0051: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7172s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2180000 in chips)
+Seat 2: PALMA (4120000 in chips)
+Seat 3: BERK (4200000 in chips)
+BERK: posts the ante 80000
+PALMA: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jh 8h]
+Dealt to PALMA [7d 3s]
+Dealt to BERK [8d 5c]
+MATEOS: raises 160000 to 160000
+PALMA: folds
+BERK: calls 80000
+*** FLOP *** [3c Ts Ah]
+BERK: checks
+MATEOS: bets 130000
+BERK: folds
+*** SUMMARY ***
+Board [3c Ts Ah]
+Seat 1: MATEOS showed [Jh 8h]
+Seat 2: PALMA showed [7d 3s]
+Seat 3: BERK showed [8d 5c]
+
+PokerStars Hand #cV170ZfkNaA-0052: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7252s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4080000 in chips)
+Seat 2: BERK (3960000 in chips)
+Seat 3: MATEOS (2460000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PALMA [Ac Jc]
+Dealt to BERK [Ad 2s]
+Dealt to MATEOS [4s 2c]
+PALMA: raises 180000 to 180000
+BERK: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Ac Jc]
+Seat 2: BERK showed [Ad 2s]
+Seat 3: MATEOS showed [4s 2c]
+
+PokerStars Hand #cV170ZfkNaA-0053: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7302s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (3920000 in chips)
+Seat 2: MATEOS (2300000 in chips)
+Seat 3: PALMA (4280000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [7d 3s]
+Dealt to MATEOS [As 7c]
+Dealt to PALMA [Ac 2h]
+BERK: folds
+MATEOS: calls 40000
+PALMA: raises 320000 to 320000
+MATEOS: calls 240000
+*** FLOP *** [Th 5d 8s]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [Th 5d 8s] [5h]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [Th 5d 8s 5h] [Ad]
+MATEOS: checks
+PALMA: bets 400000
+MATEOS: calls 400000
+*** SUMMARY ***
+Board [Th 5d 8s 5h Ad]
+Seat 1: BERK showed [7d 3s]
+Seat 2: MATEOS showed [As 7c]
+Seat 3: PALMA showed [Ac 2h]
+
+PokerStars Hand #cV170ZfkNaA-0054: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7452s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2340000 in chips)
+Seat 2: PALMA (4240000 in chips)
+Seat 3: BERK (3920000 in chips)
+BERK: posts the ante 80000
+PALMA: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [9s 4s]
+Dealt to PALMA [Kd 5h]
+Dealt to BERK [Jd 6d]
+MATEOS: folds
+PALMA: calls 40000
+BERK: checks
+*** FLOP *** [5c Js 2d]
+PALMA: bets 80000
+BERK: calls 80000
+*** TURN *** [5c Js 2d] [3d]
+PALMA: bets 155000
+BERK: calls 155000
+*** RIVER *** [5c Js 2d 3d] [Qc]
+PALMA: checks
+BERK: checks
+*** SUMMARY ***
+Board [5c Js 2d 3d Qc]
+Seat 1: MATEOS showed [9s 4s]
+Seat 2: PALMA showed [Kd 5h]
+Seat 3: BERK showed [Jd 6d]
+
+PokerStars Hand #cV170ZfkNaA-0055: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7657s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (3925000 in chips)
+Seat 2: BERK (4235000 in chips)
+Seat 3: MATEOS (2340000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PALMA [8s 4c]
+Dealt to BERK [Js 9c]
+Dealt to MATEOS [Qs 4d]
+PALMA: folds
+BERK: raises 240000 to 240000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [8s 4c]
+Seat 2: BERK showed [Js 9c]
+Seat 3: MATEOS showed [Qs 4d]
+
+PokerStars Hand #cV170ZfkNaA-0056: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7766s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2140000 in chips)
+Seat 2: PALMA (3965000 in chips)
+Seat 3: BERK (4395000 in chips)
+BERK: posts the ante 80000
+PALMA: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [5s 5d]
+Dealt to PALMA [Kc Ts]
+Dealt to BERK [Kd 4s]
+MATEOS: raises 160000 to 160000
+PALMA: raises 580000 to 580000
+BERK: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [5s 5d]
+Seat 2: PALMA showed [Kc Ts]
+Seat 3: BERK showed [Kd 4s]
+
+PokerStars Hand #cV170ZfkNaA-0057: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7876s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4285000 in chips)
+Seat 2: BERK (4235000 in chips)
+Seat 3: MATEOS (1980000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PALMA [7d 5s]
+Dealt to BERK [4d 3d]
+Dealt to MATEOS [Tc 7s]
+PALMA: folds
+BERK: raises 240000 to 240000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [7d 5s]
+Seat 2: BERK showed [4d 3d]
+Seat 3: MATEOS showed [Tc 7s]
+
+PokerStars Hand #cV170ZfkNaA-0058: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 7946s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (4395000 in chips)
+Seat 2: MATEOS (1820000 in chips)
+Seat 3: PALMA (4285000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [Kh 7s]
+Dealt to MATEOS [9d 7c]
+Dealt to PALMA [Ad Ks]
+BERK: raises 160000 to 160000
+MATEOS: folds
+PALMA: raises 780000 to 780000
+BERK: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Kh 7s]
+Seat 2: MATEOS showed [9d 7c]
+Seat 3: PALMA showed [Ad Ks]
+
+PokerStars Hand #cV170ZfkNaA-0059: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8044s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (1780000 in chips)
+Seat 2: PALMA (4485000 in chips)
+Seat 3: BERK (4235000 in chips)
+BERK: posts the ante 80000
+PALMA: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ks Tc]
+Dealt to PALMA [Ah Js]
+Dealt to BERK [Qc 2c]
+MATEOS: raises 160000 to 160000
+PALMA: raises 540000 to 540000
+BERK: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Ks Tc]
+Seat 2: PALMA showed [Ah Js]
+Seat 3: BERK showed [Qc 2c]
+
+PokerStars Hand #cV170ZfkNaA-0060: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8100s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4805000 in chips)
+Seat 2: BERK (4075000 in chips)
+Seat 3: MATEOS (1620000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PALMA [Ad Qh]
+Dealt to BERK [4s 4h]
+Dealt to MATEOS [Ts 3c]
+PALMA: raises 175000 to 175000
+BERK: calls 135000
+MATEOS: folds
+*** FLOP *** [2s Qs Td]
+BERK: checks
+PALMA: bets 200000
+BERK: calls 200000
+*** TURN *** [2s Qs Td] [Ah]
+BERK: checks
+PALMA: bets 355000
+BERK: folds
+*** SUMMARY ***
+Board [2s Qs Td Ah]
+Seat 1: PALMA showed [Ad Qh]
+Seat 2: BERK showed [4s 4h]
+Seat 3: MATEOS showed [Ts 3c]
+
+PokerStars Hand #cV170ZfkNaA-0061: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8265s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (3700000 in chips)
+Seat 2: MATEOS (1460000 in chips)
+Seat 3: PALMA (5340000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [9d 4d]
+Dealt to MATEOS [Qs Jh]
+Dealt to PALMA [7s 5h]
+BERK: folds
+MATEOS: calls 40000
+PALMA: raises 280000 to 280000
+MATEOS: calls 200000
+*** FLOP *** [3d Th 6c]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [3d Th 6c] [Qc]
+MATEOS: bets 375000
+PALMA: folds
+*** SUMMARY ***
+Board [3d Th 6c Qc]
+Seat 1: BERK showed [9d 4d]
+Seat 2: MATEOS showed [Qs Jh]
+Seat 3: PALMA showed [7s 5h]
+
+PokerStars Hand #cV170ZfkNaA-0062: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8387s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (1820000 in chips)
+Seat 2: PALMA (4980000 in chips)
+Seat 3: BERK (3700000 in chips)
+BERK: posts the ante 80000
+PALMA: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ks Qs]
+Dealt to PALMA [Ts 2h]
+Dealt to BERK [8h 4s]
+MATEOS: raises 160000 to 160000
+PALMA: folds
+BERK: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Ks Qs]
+Seat 2: PALMA showed [Ts 2h]
+Seat 3: BERK showed [8h 4s]
+
+PokerStars Hand #cV170ZfkNaA-0063: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8459s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4940000 in chips)
+Seat 2: BERK (3540000 in chips)
+Seat 3: MATEOS (2020000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [7c 6c]
+Dealt to MATEOS [Ad 4s]
+PALMA: folds
+BERK: raises 1940000 to 1940000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA
+Seat 2: BERK showed [7c 6c]
+Seat 3: MATEOS showed [Ad 4s]
+
+PokerStars Hand #cV170ZfkNaA-0064: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8514s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (3700000 in chips)
+Seat 2: MATEOS (1860000 in chips)
+Seat 3: PALMA (4940000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [Qd 7c]
+Dealt to MATEOS [9d 4d]
+Dealt to PALMA [8c 2d]
+BERK: folds
+MATEOS: raises 240000 to 240000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: BERK showed [Qd 7c]
+Seat 2: MATEOS showed [9d 4d]
+Seat 3: PALMA showed [8c 2d]
+
+PokerStars Hand #cV170ZfkNaA-0065: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8565s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2020000 in chips)
+Seat 2: PALMA (4780000 in chips)
+Seat 3: BERK (3700000 in chips)
+BERK: posts the ante 80000
+PALMA: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jd 3s]
+Dealt to PALMA [Ac 7d]
+Dealt to BERK [As 8d]
+MATEOS: folds
+PALMA: calls 40000
+BERK: checks
+*** FLOP *** [4h 2d 2h]
+PALMA: checks
+BERK: checks
+*** TURN *** [4h 2d 2h] [6s]
+PALMA: checks
+BERK: checks
+*** RIVER *** [4h 2d 2h 6s] [6h]
+PALMA: bets 125000
+BERK: calls 125000
+*** SUMMARY ***
+Board [4h 2d 2h 6s 6h]
+Seat 1: MATEOS showed [Jd 3s]
+Seat 2: PALMA showed [Ac 7d]
+Seat 3: BERK showed [As 8d]
+
+PokerStars Hand #cV170ZfkNaA-0066: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8714s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4820000 in chips)
+Seat 2: BERK (3660000 in chips)
+Seat 3: MATEOS (2020000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PALMA [Qd 5s]
+Dealt to BERK [Kc 3d]
+Dealt to MATEOS [Ac Qc]
+PALMA: folds
+BERK: raises 240000 to 240000
+MATEOS: raises 625000 to 625000
+BERK: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Qd 5s]
+Seat 2: BERK showed [Kc 3d]
+Seat 3: MATEOS showed [Ac Qc]
+
+PokerStars Hand #cV170ZfkNaA-0067: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8805s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (3420000 in chips)
+Seat 2: MATEOS (2260000 in chips)
+Seat 3: PALMA (4820000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [9s 4s]
+Dealt to MATEOS [Kc 7d]
+Dealt to PALMA [5h 5d]
+BERK: folds
+MATEOS: calls 40000
+PALMA: raises 2260000 to 2260000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: BERK showed [9s 4s]
+Seat 2: MATEOS showed [Kc 7d]
+Seat 3: PALMA showed [5h 5d]
+
+PokerStars Hand #cV170ZfkNaA-0068: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 8873s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2180000 in chips)
+Seat 2: PALMA (4900000 in chips)
+Seat 3: BERK (3420000 in chips)
+BERK: posts the ante 80000
+PALMA: posts small blind 40000
+BERK: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MATEOS [5s 2c]
+Dealt to PALMA [Kh Qd]
+Dealt to BERK [Js Td]
+MATEOS: folds
+PALMA: raises 310000 to 310000
+BERK: calls 230000
+*** FLOP *** [8d Ts Qc]
+PALMA: bets 350000
+BERK: calls 350000
+*** TURN *** [8d Ts Qc] [Jd]
+PALMA: checks
+BERK: checks
+*** RIVER *** [8d Ts Qc Jd] [As]
+PALMA: bets 500000
+BERK: raises 1350000 to 1350000
+PALMA: raises 2200000 to 2200000
+BERK: folds
+*** SUMMARY ***
+Board [8d Ts Qc Jd As]
+Seat 1: MATEOS showed [5s 2c]
+Seat 2: PALMA showed [Kh Qd]
+Seat 3: BERK showed [Js Td]
+
+PokerStars Hand #cV170ZfkNaA-0069: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 9192s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6990000 in chips)
+Seat 2: BERK (1330000 in chips)
+Seat 3: MATEOS (2180000 in chips)
+MATEOS: posts the ante 80000
+BERK: posts small blind 40000
+MATEOS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PALMA [Js 4h]
+Dealt to BERK [Qh 7h]
+Dealt to MATEOS [Th 6d]
+PALMA: folds
+BERK: raises 1330000 to 1330000 and is all-in
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Js 4h]
+Seat 2: BERK showed [Qh 7h]
+Seat 3: MATEOS showed [Th 6d]
+
+PokerStars Hand #cV170ZfkNaA-0070: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 9246s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: BERK (1490000 in chips)
+Seat 2: MATEOS (2020000 in chips)
+Seat 3: PALMA (6990000 in chips)
+PALMA: posts the ante 80000
+MATEOS: posts small blind 40000
+PALMA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BERK [5s 4h]
+Dealt to MATEOS [Ah 2h]
+Dealt to PALMA [9d 6h]
+BERK: folds
+MATEOS: calls 40000
+PALMA: checks
+*** FLOP *** [Qc Jc Kd]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [Qc Jc Kd] [Th]
+MATEOS: bets 120000
+PALMA: calls 120000
+*** RIVER *** [Qc Jc Kd Th] [7c]
+MATEOS: bets 300000
+PALMA: folds
+*** SUMMARY ***
+Board [Qc Jc Kd Th 7c]
+Seat 1: BERK showed [5s 4h]
+Seat 2: MATEOS showed [Ah 2h]
+Seat 3: PALMA showed [9d 6h]
+
+PokerStars Hand #cV170ZfkNaA-0071: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 9571s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6425000 in chips)
+Seat 2: BERK (1775000 in chips)
+Seat 3: MATEOS (2300000 in chips)
+MATEOS: posts the ante 100000
+BERK: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [8d 3s]
+Dealt to BERK [Qd Js]
+Dealt to MATEOS [Ah Ks]
+PALMA: folds
+BERK: raises 1775000 to 1775000 and is all-in
+MATEOS: calls 1675000
+*** FLOP *** [Qc 9c Ts]
+MATEOS: checks
+*** TURN *** [Qc 9c Ts] [Ac]
+MATEOS: checks
+*** SUMMARY ***
+Board [Qc 9c Ts Ac]
+Seat 1: PALMA showed [8d 3s]
+Seat 2: BERK showed [Qd Js]
+Seat 3: MATEOS showed [Ah Ks]
+
+PokerStars Hand #cV170ZfkNaA-0072: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10098s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4075000 in chips)
+Seat 2: PALMA (6425000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [9c 5c]
+Dealt to PALMA [9s 6s]
+MATEOS: calls 50000
+PALMA: checks
+*** FLOP *** [7h 7c 8d]
+PALMA: checks
+MATEOS: bets 100000
+PALMA: calls 100000
+*** TURN *** [7h 7c 8d] [9d]
+PALMA: checks
+MATEOS: bets 350000
+PALMA: calls 350000
+*** RIVER *** [7h 7c 8d 9d] [4c]
+PALMA: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [7h 7c 8d 9d 4c]
+Seat 1: MATEOS showed [9c 5c]
+Seat 2: PALMA showed [9s 6s]
+
+PokerStars Hand #cV170ZfkNaA-0073: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10264s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6375000 in chips)
+Seat 2: MATEOS (4125000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [8d 4c]
+Dealt to MATEOS [Qd Ts]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [8d 4c]
+Seat 2: MATEOS showed [Qd Ts]
+
+PokerStars Hand #cV170ZfkNaA-0074: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10299s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4175000 in chips)
+Seat 2: PALMA (6325000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [Js 8h]
+Dealt to PALMA [7h 3d]
+MATEOS: raises 250000 to 250000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Js 8h]
+Seat 2: PALMA showed [7h 3d]
+
+PokerStars Hand #cV170ZfkNaA-0075: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10335s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6125000 in chips)
+Seat 2: MATEOS (4375000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [8s 7c]
+Dealt to MATEOS [5s 4d]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [7s Jc Td]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [7s Jc Td] [4c]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [7s Jc Td 4c] [5c]
+MATEOS: bets 200000
+PALMA: calls 200000
+*** SUMMARY ***
+Board [7s Jc Td 4c 5c]
+Seat 1: PALMA showed [8s 7c]
+Seat 2: MATEOS showed [5s 4d]
+
+PokerStars Hand #cV170ZfkNaA-0076: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10496s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4675000 in chips)
+Seat 2: PALMA (5825000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [3s 3h]
+Dealt to PALMA [5d 3d]
+MATEOS: calls 50000
+PALMA: checks
+*** FLOP *** [Jd 7d 8s]
+PALMA: checks
+MATEOS: checks
+*** TURN *** [Jd 7d 8s] [Tc]
+PALMA: bets 200000
+MATEOS: folds
+*** SUMMARY ***
+Board [Jd 7d 8s Tc]
+Seat 1: MATEOS showed [3s 3h]
+Seat 2: PALMA showed [5d 3d]
+
+PokerStars Hand #cV170ZfkNaA-0077: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10565s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (5925000 in chips)
+Seat 2: MATEOS (4575000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [Tc 9d]
+Dealt to MATEOS [Ts 3h]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [8h Qd 5c]
+MATEOS: checks
+PALMA: bets 150000
+MATEOS: folds
+*** SUMMARY ***
+Board [8h Qd 5c]
+Seat 1: PALMA showed [Tc 9d]
+Seat 2: MATEOS showed [Ts 3h]
+
+PokerStars Hand #cV170ZfkNaA-0078: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10637s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4375000 in chips)
+Seat 2: PALMA (6125000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [9s 2s]
+Dealt to PALMA [Ks 4c]
+MATEOS: calls 50000
+PALMA: checks
+*** FLOP *** [6s 5h 7d]
+PALMA: checks
+MATEOS: bets 200000
+PALMA: folds
+*** SUMMARY ***
+Board [6s 5h 7d]
+Seat 1: MATEOS showed [9s 2s]
+Seat 2: PALMA showed [Ks 4c]
+
+PokerStars Hand #cV170ZfkNaA-0079: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10692s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (5925000 in chips)
+Seat 2: MATEOS (4575000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [7s 2s]
+Dealt to MATEOS [8s 5d]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [5s 2h Qd]
+MATEOS: checks
+PALMA: bets 100000
+MATEOS: calls 100000
+*** TURN *** [5s 2h Qd] [Ks]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [5s 2h Qd Ks] [6h]
+MATEOS: checks
+PALMA: checks
+*** SUMMARY ***
+Board [5s 2h Qd Ks 6h]
+Seat 1: PALMA showed [7s 2s]
+Seat 2: MATEOS showed [8s 5d]
+
+PokerStars Hand #cV170ZfkNaA-0080: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10797s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4775000 in chips)
+Seat 2: PALMA (5725000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [8s 5c]
+Dealt to PALMA [Kc 2d]
+MATEOS: raises 250000 to 250000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [8s 5c]
+Seat 2: PALMA showed [Kc 2d]
+
+PokerStars Hand #cV170ZfkNaA-0081: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10834s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (5525000 in chips)
+Seat 2: MATEOS (4975000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [Qh 7c]
+Dealt to MATEOS [6s 2s]
+PALMA: calls 50000
+MATEOS: raises 400000 to 400000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Qh 7c]
+Seat 2: MATEOS showed [6s 2s]
+
+PokerStars Hand #cV170ZfkNaA-0082: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10877s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (5075000 in chips)
+Seat 2: PALMA (5425000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [9h 7h]
+Dealt to PALMA [Js 3d]
+MATEOS: raises 250000 to 250000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [9h 7h]
+Seat 2: PALMA showed [Js 3d]
+
+PokerStars Hand #cV170ZfkNaA-0083: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10914s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (5225000 in chips)
+Seat 2: MATEOS (5275000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [Jh 3d]
+Dealt to MATEOS [Tc 9c]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Jh 3d]
+Seat 2: MATEOS showed [Tc 9c]
+
+PokerStars Hand #cV170ZfkNaA-0084: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 10956s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (5325000 in chips)
+Seat 2: PALMA (5175000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [Th 8c]
+Dealt to PALMA [Qc Ts]
+MATEOS: raises 250000 to 250000
+PALMA: calls 150000
+*** FLOP *** [5c 4s 7c]
+PALMA: checks
+MATEOS: bets 450000
+PALMA: folds
+*** SUMMARY ***
+Board [5c 4s 7c]
+Seat 1: MATEOS showed [Th 8c]
+Seat 2: PALMA showed [Qc Ts]
+
+PokerStars Hand #cV170ZfkNaA-0085: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 11018s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4825000 in chips)
+Seat 2: MATEOS (5675000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [Qs 9h]
+Dealt to MATEOS [Jh 5s]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [9s 6s 2d]
+MATEOS: checks
+PALMA: bets 150000
+MATEOS: folds
+*** SUMMARY ***
+Board [9s 6s 2d]
+Seat 1: PALMA showed [Qs 9h]
+Seat 2: MATEOS showed [Jh 5s]
+
+PokerStars Hand #cV170ZfkNaA-0086: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 11083s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (5475000 in chips)
+Seat 2: PALMA (5025000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [8h 3h]
+Dealt to PALMA [7s 5s]
+MATEOS: raises 250000 to 250000
+PALMA: calls 150000
+*** FLOP *** [6c 8s Ac]
+PALMA: checks
+MATEOS: bets 150000
+PALMA: raises 550000 to 550000
+MATEOS: calls 400000
+*** TURN *** [6c 8s Ac] [Qc]
+PALMA: checks
+MATEOS: checks
+*** RIVER *** [6c 8s Ac Qc] [9h]
+PALMA: bets 1400000
+MATEOS: folds
+*** SUMMARY ***
+Board [6c 8s Ac Qc 9h]
+Seat 1: MATEOS showed [8h 3h]
+Seat 2: PALMA showed [7s 5s]
+
+PokerStars Hand #cV170ZfkNaA-0087: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 11252s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (5825000 in chips)
+Seat 2: MATEOS (4675000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [8s 5c]
+Dealt to MATEOS [Qd 5h]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [9d 8h 6c]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [9d 8h 6c] [Ks]
+MATEOS: bets 100000
+PALMA: calls 100000
+*** RIVER *** [9d 8h 6c Ks] [2h]
+MATEOS: bets 625000
+PALMA: calls 625000
+*** SUMMARY ***
+Board [9d 8h 6c Ks 2h]
+Seat 1: PALMA showed [8s 5c]
+Seat 2: MATEOS showed [Qd 5h]
+
+PokerStars Hand #cV170ZfkNaA-0088: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 11415s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3750000 in chips)
+Seat 2: PALMA (6750000 in chips)
+PALMA: posts the ante 100000
+MATEOS: posts small blind 50000
+PALMA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kd 9c]
+Dealt to PALMA [Ah Jc]
+MATEOS: raises 250000 to 250000
+PALMA: raises 900000 to 900000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Kd 9c]
+Seat 2: PALMA showed [Ah Jc]
+
+PokerStars Hand #cV170ZfkNaA-0089: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 11486s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7000000 in chips)
+Seat 2: MATEOS (3500000 in chips)
+MATEOS: posts the ante 100000
+PALMA: posts small blind 50000
+MATEOS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PALMA [4h 2s]
+Dealt to MATEOS [Qc 3s]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [4h 2s]
+Seat 2: MATEOS showed [Qc 3s]
+
+PokerStars Hand #cV170ZfkNaA-0090: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 11526s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3550000 in chips)
+Seat 2: PALMA (6950000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [7s 4c]
+Dealt to PALMA [Qd 5s]
+MATEOS: calls 50000
+PALMA: checks
+*** FLOP *** [2d 9s 9d]
+PALMA: checks
+MATEOS: checks
+*** TURN *** [2d 9s 9d] [Tc]
+PALMA: checks
+MATEOS: checks
+*** RIVER *** [2d 9s 9d Tc] [Ac]
+PALMA: checks
+MATEOS: bets 175000
+PALMA: folds
+*** SUMMARY ***
+Board [2d 9s 9d Tc Ac]
+Seat 1: MATEOS showed [7s 4c]
+Seat 2: PALMA showed [Qd 5s]
+
+PokerStars Hand #cV170ZfkNaA-0091: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 11623s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6700000 in chips)
+Seat 2: MATEOS (3800000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [Qc 6d]
+Dealt to MATEOS [As 2h]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [9s Kh Td]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [9s Kh Td] [9c]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [9s Kh Td 9c] [7h]
+MATEOS: checks
+PALMA: checks
+*** SUMMARY ***
+Board [9s Kh Td 9c 7h]
+Seat 1: PALMA showed [Qc 6d]
+Seat 2: MATEOS showed [As 2h]
+
+PokerStars Hand #cV170ZfkNaA-0092: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 11734s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3925000 in chips)
+Seat 2: PALMA (6575000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [Js 2d]
+Dealt to PALMA [Qd Td]
+MATEOS: calls 50000
+PALMA: raises 525000 to 525000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Js 2d]
+Seat 2: PALMA showed [Qd Td]
+
+PokerStars Hand #cV170ZfkNaA-0093: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 11771s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6700000 in chips)
+Seat 2: MATEOS (3800000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [Jc 5h]
+Dealt to MATEOS [Kc 6h]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [2s 7s Qc]
+MATEOS: checks
+PALMA: bets 125000
+MATEOS: calls 125000
+*** TURN *** [2s 7s Qc] [Qd]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [2s 7s Qc Qd] [4h]
+MATEOS: checks
+PALMA: checks
+*** SUMMARY ***
+Board [2s 7s Qc Qd 4h]
+Seat 1: PALMA showed [Jc 5h]
+Seat 2: MATEOS showed [Kc 6h]
+
+PokerStars Hand #cV170ZfkNaA-0094: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 11994s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7025000 in chips)
+Seat 2: MATEOS (3475000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [Th 7s]
+Dealt to MATEOS [Ac 3c]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [As 5h 5c]
+MATEOS: checks
+PALMA: bets 125000
+MATEOS: raises 375000 to 375000
+PALMA: folds
+*** SUMMARY ***
+Board [As 5h 5c]
+Seat 1: PALMA showed [Th 7s]
+Seat 2: MATEOS showed [Ac 3c]
+
+PokerStars Hand #cV170ZfkNaA-0095: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12072s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3725000 in chips)
+Seat 2: PALMA (6775000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jd 2c]
+Dealt to PALMA [Kc 3d]
+MATEOS: calls 50000
+PALMA: checks
+*** FLOP *** [8c 7c 6s]
+PALMA: checks
+MATEOS: checks
+*** TURN *** [8c 7c 6s] [4h]
+PALMA: checks
+MATEOS: checks
+*** RIVER *** [8c 7c 6s 4h] [2s]
+PALMA: bets 300000
+MATEOS: folds
+*** SUMMARY ***
+Board [8c 7c 6s 4h 2s]
+Seat 1: MATEOS showed [Jd 2c]
+Seat 2: PALMA showed [Kc 3d]
+
+PokerStars Hand #cV170ZfkNaA-0096: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12175s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6900000 in chips)
+Seat 2: MATEOS (3600000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [As 2s]
+Dealt to MATEOS [6h 6d]
+PALMA: raises 275000 to 275000
+MATEOS: raises 3475000 to 3475000 and is all-in
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [As 2s]
+Seat 2: MATEOS showed [6h 6d]
+
+PokerStars Hand #cV170ZfkNaA-0097: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12241s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3875000 in chips)
+Seat 2: PALMA (6625000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ac Kh]
+Dealt to PALMA [6c 3h]
+MATEOS: raises 275000 to 275000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Ac Kh]
+Seat 2: PALMA showed [6c 3h]
+
+PokerStars Hand #cV170ZfkNaA-0098: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12280s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6375000 in chips)
+Seat 2: MATEOS (4125000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [9c 6h]
+Dealt to MATEOS [Ks Th]
+PALMA: calls 50000
+MATEOS: raises 450000 to 450000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [9c 6h]
+Seat 2: MATEOS showed [Ks Th]
+
+PokerStars Hand #cV170ZfkNaA-0099: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12327s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4250000 in chips)
+Seat 2: PALMA (6250000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [9s 3d]
+Dealt to PALMA [Qs 2h]
+MATEOS: calls 50000
+PALMA: checks
+*** FLOP *** [7h Ad 9h]
+PALMA: checks
+MATEOS: bets 125000
+PALMA: folds
+*** SUMMARY ***
+Board [7h Ad 9h]
+Seat 1: MATEOS showed [9s 3d]
+Seat 2: PALMA showed [Qs 2h]
+
+PokerStars Hand #cV170ZfkNaA-0100: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12604s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4775000 in chips)
+Seat 2: PALMA (5725000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [Td 8h]
+Dealt to PALMA [6h 4d]
+MATEOS: raises 275000 to 275000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Td 8h]
+Seat 2: PALMA showed [6h 4d]
+
+PokerStars Hand #cV170ZfkNaA-0101: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12643s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (5475000 in chips)
+Seat 2: MATEOS (5025000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [Ac Qd]
+Dealt to MATEOS [Qc Jh]
+PALMA: raises 275000 to 275000
+MATEOS: calls 150000
+*** FLOP *** [2h Ks 5d]
+MATEOS: checks
+PALMA: bets 200000
+MATEOS: calls 200000
+*** TURN *** [2h Ks 5d] [Ad]
+MATEOS: checks
+PALMA: bets 700000
+MATEOS: folds
+*** SUMMARY ***
+Board [2h Ks 5d Ad]
+Seat 1: PALMA showed [Ac Qd]
+Seat 2: MATEOS showed [Qc Jh]
+
+PokerStars Hand #cV170ZfkNaA-0102: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12756s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4425000 in chips)
+Seat 2: PALMA (6075000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [Qc 7c]
+Dealt to PALMA [As Ah]
+MATEOS: calls 50000
+PALMA: raises 425000 to 425000
+MATEOS: calls 300000
+*** FLOP *** [3h 9c 8s]
+PALMA: bets 600000
+MATEOS: folds
+*** SUMMARY ***
+Board [3h 9c 8s]
+Seat 1: MATEOS showed [Qc 7c]
+Seat 2: PALMA showed [As Ah]
+
+PokerStars Hand #cV170ZfkNaA-0103: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12862s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6500000 in chips)
+Seat 2: MATEOS (4000000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [Jd 8s]
+Dealt to MATEOS [9c 4d]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [Jh 9h Qs]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [Jh 9h Qs] [5h]
+MATEOS: checks
+PALMA: bets 250000
+MATEOS: folds
+*** SUMMARY ***
+Board [Jh 9h Qs 5h]
+Seat 1: PALMA showed [Jd 8s]
+Seat 2: MATEOS showed [9c 4d]
+
+PokerStars Hand #cV170ZfkNaA-0104: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 12961s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3750000 in chips)
+Seat 2: PALMA (6750000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jh 5c]
+Dealt to PALMA [Th 4d]
+MATEOS: calls 50000
+PALMA: checks
+*** FLOP *** [Jd Ah Ad]
+PALMA: checks
+MATEOS: checks
+PALMA: bets 125000
+*** SUMMARY ***
+Board [Jd Ah Ad]
+Seat 1: MATEOS showed [Jh 5c]
+Seat 2: PALMA showed [Th 4d]
+
+PokerStars Hand #cV170ZfkNaA-0105: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 13012s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6500000 in chips)
+Seat 2: MATEOS (4000000 in chips)
+MATEOS: posts the ante 125000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PALMA [8s 5c]
+Dealt to MATEOS [Qh 7h]
+PALMA: calls 50000
+MATEOS: checks
+*** FLOP *** [8d 2s Td]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [8d 2s Td] [2c]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [8d 2s Td 2c] [Kh]
+MATEOS: checks
+PALMA: bets 250000
+MATEOS: calls 250000
+*** SUMMARY ***
+Board [8d 2s Td 2c Kh]
+Seat 1: PALMA showed [8s 5c]
+Seat 2: MATEOS showed [Qh 7h]
+
+PokerStars Hand #cV170ZfkNaA-0106: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 13150s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3500000 in chips)
+Seat 2: PALMA (7000000 in chips)
+PALMA: posts the ante 125000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jc 5d]
+Dealt to PALMA [2d 2c]
+MATEOS: calls 50000
+PALMA: raises 3500000 to 3500000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Jc 5d]
+Seat 2: PALMA showed [2d 2c]
+
+PokerStars Hand #cV170ZfkNaA-0107: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13342s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7575000 in chips)
+Seat 2: MATEOS (2925000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [Jc 2h]
+Dealt to MATEOS [7h 4c]
+PALMA: calls 75000
+MATEOS: raises 450000 to 450000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Jc 2h]
+Seat 2: MATEOS showed [7h 4c]
+
+PokerStars Hand #cV170ZfkNaA-0108: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13389s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3075000 in chips)
+Seat 2: PALMA (7425000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ac 2d]
+Dealt to PALMA [9s 8h]
+MATEOS: calls 75000
+PALMA: checks
+*** FLOP *** [As 6d Qc]
+PALMA: checks
+MATEOS: bets 150000
+PALMA: folds
+*** SUMMARY ***
+Board [As 6d Qc]
+Seat 1: MATEOS showed [Ac 2d]
+Seat 2: PALMA showed [9s 8h]
+
+PokerStars Hand #cV170ZfkNaA-0109: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13445s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7125000 in chips)
+Seat 2: MATEOS (3375000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [7s 6d]
+Dealt to MATEOS [Ad 8s]
+PALMA: calls 75000
+MATEOS: raises 3225000 to 3225000 and is all-in
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [7s 6d]
+Seat 2: MATEOS showed [Ad 8s]
+
+PokerStars Hand #cV170ZfkNaA-0110: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13492s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3525000 in chips)
+Seat 2: PALMA (6975000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [9d 7h]
+Dealt to PALMA [Jd Td]
+MATEOS: raises 325000 to 325000
+PALMA: raises 3525000 to 3525000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [9d 7h]
+Seat 2: PALMA showed [Jd Td]
+
+PokerStars Hand #cV170ZfkNaA-0111: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13592s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3350000 in chips)
+Seat 2: PALMA (7150000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jh 5d]
+Dealt to PALMA [Ac Js]
+MATEOS: calls 75000
+PALMA: raises 600000 to 600000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Jh 5d]
+Seat 2: PALMA showed [Ac Js]
+
+PokerStars Hand #cV170ZfkNaA-0112: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13642s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7300000 in chips)
+Seat 2: MATEOS (3200000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [6d 2h]
+Dealt to MATEOS [6h 6c]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [6d 2h]
+Seat 2: MATEOS showed [6h 6c]
+
+PokerStars Hand #cV170ZfkNaA-0113: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13683s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3275000 in chips)
+Seat 2: PALMA (7225000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [8h 5h]
+Dealt to PALMA [Qd 9s]
+MATEOS: calls 75000
+PALMA: checks
+*** FLOP *** [Jh 4c 4s]
+PALMA: checks
+MATEOS: bets 150000
+PALMA: raises 400000 to 400000
+MATEOS: calls 250000
+*** TURN *** [Jh 4c 4s] [2h]
+PALMA: checks
+MATEOS: bets 650000
+PALMA: folds
+*** SUMMARY ***
+Board [Jh 4c 4s 2h]
+Seat 1: MATEOS showed [8h 5h]
+Seat 2: PALMA showed [Qd 9s]
+
+PokerStars Hand #cV170ZfkNaA-0114: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13819s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6525000 in chips)
+Seat 2: MATEOS (3975000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [Qc Js]
+Dealt to MATEOS [Ts 6d]
+PALMA: raises 350000 to 350000
+MATEOS: calls 200000
+*** FLOP *** [Kd 2c Jd]
+MATEOS: checks
+PALMA: checks
+*** TURN *** [Kd 2c Jd] [Tc]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [Kd 2c Jd Tc] [Ac]
+MATEOS: checks
+PALMA: bets 800000
+MATEOS: folds
+*** SUMMARY ***
+Board [Kd 2c Jd Tc Ac]
+Seat 1: PALMA showed [Qc Js]
+Seat 2: MATEOS showed [Ts 6d]
+
+PokerStars Hand #cV170ZfkNaA-0115: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 13962s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3475000 in chips)
+Seat 2: PALMA (7025000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [9d 2d]
+Dealt to PALMA [Jh 3d]
+MATEOS: calls 75000
+PALMA: checks
+*** FLOP *** [9s 5c Td]
+PALMA: checks
+MATEOS: checks
+*** TURN *** [9s 5c Td] [6c]
+PALMA: checks
+MATEOS: bets 350000
+PALMA: folds
+*** SUMMARY ***
+Board [9s 5c Td 6c]
+Seat 1: MATEOS showed [9d 2d]
+Seat 2: PALMA showed [Jh 3d]
+
+PokerStars Hand #cV170ZfkNaA-0116: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14044s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6725000 in chips)
+Seat 2: MATEOS (3775000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [5s 3d]
+Dealt to MATEOS [Qd 7s]
+PALMA: calls 75000
+MATEOS: raises 450000 to 450000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [5s 3d]
+Seat 2: MATEOS showed [Qd 7s]
+
+PokerStars Hand #cV170ZfkNaA-0117: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14090s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3925000 in chips)
+Seat 2: PALMA (6575000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [4s 3d]
+Dealt to PALMA [7d 2d]
+MATEOS: calls 75000
+PALMA: checks
+*** FLOP *** [Tc Jh 3c]
+PALMA: checks
+MATEOS: bets 150000
+PALMA: folds
+*** SUMMARY ***
+Board [Tc Jh 3c]
+Seat 1: MATEOS showed [4s 3d]
+Seat 2: PALMA showed [7d 2d]
+
+PokerStars Hand #cV170ZfkNaA-0118: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14147s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6275000 in chips)
+Seat 2: MATEOS (4225000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [Jd 5d]
+Dealt to MATEOS [Ac Th]
+PALMA: calls 75000
+MATEOS: raises 4075000 to 4075000 and is all-in
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Jd 5d]
+Seat 2: MATEOS showed [Ac Th]
+
+PokerStars Hand #cV170ZfkNaA-0119: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14194s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4375000 in chips)
+Seat 2: PALMA (6125000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ac Ks]
+Dealt to PALMA [Jh 8s]
+MATEOS: raises 325000 to 325000
+PALMA: calls 175000
+*** FLOP *** [8c 6d 5s]
+PALMA: bets 350000
+MATEOS: folds
+*** SUMMARY ***
+Board [8c 6d 5s]
+Seat 1: MATEOS showed [Ac Ks]
+Seat 2: PALMA showed [Jh 8s]
+
+PokerStars Hand #cV170ZfkNaA-0120: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14291s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6450000 in chips)
+Seat 2: MATEOS (4050000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [7h 2h]
+Dealt to MATEOS [7d 5d]
+PALMA: calls 75000
+MATEOS: checks
+*** FLOP *** [3s 7c Js]
+MATEOS: checks
+PALMA: bets 225000
+MATEOS: calls 225000
+*** TURN *** [3s 7c Js] [8d]
+MATEOS: checks
+PALMA: checks
+*** RIVER *** [3s 7c Js 8d] [5s]
+MATEOS: bets 500000
+PALMA: folds
+*** SUMMARY ***
+Board [3s 7c Js 8d 5s]
+Seat 1: PALMA showed [7h 2h]
+Seat 2: MATEOS showed [7d 5d]
+
+PokerStars Hand #cV170ZfkNaA-0121: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14410s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4425000 in chips)
+Seat 2: PALMA (6075000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kh 8d]
+Dealt to PALMA [Ac Ts]
+MATEOS: raises 325000 to 325000
+PALMA: raises 1150000 to 1150000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Kh 8d]
+Seat 2: PALMA showed [Ac Ts]
+
+PokerStars Hand #cV170ZfkNaA-0122: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14485s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (6400000 in chips)
+Seat 2: MATEOS (4100000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [Ac 8h]
+Dealt to MATEOS [Td 2s]
+PALMA: raises 350000 to 350000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Ac 8h]
+Seat 2: MATEOS showed [Td 2s]
+
+PokerStars Hand #cV170ZfkNaA-0123: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14518s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3800000 in chips)
+Seat 2: PALMA (6700000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [5s 2s]
+Dealt to PALMA [8d 4s]
+MATEOS: calls 75000
+PALMA: checks
+*** FLOP *** [Jd Jh 4c]
+PALMA: checks
+MATEOS: bets 150000
+PALMA: raises 425000 to 425000
+MATEOS: folds
+*** SUMMARY ***
+Board [Jd Jh 4c]
+Seat 1: MATEOS showed [5s 2s]
+Seat 2: PALMA showed [8d 4s]
+
+PokerStars Hand #cV170ZfkNaA-0124: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14596s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7000000 in chips)
+Seat 2: MATEOS (3500000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [Js Jc]
+Dealt to MATEOS [3c 2c]
+PALMA: raises 350000 to 350000
+MATEOS: calls 200000
+*** FLOP *** [9h Jd 5c]
+MATEOS: checks
+PALMA: bets 250000
+MATEOS: folds
+*** SUMMARY ***
+Board [9h Jd 5c]
+Seat 1: PALMA showed [Js Jc]
+Seat 2: MATEOS showed [3c 2c]
+
+PokerStars Hand #cV170ZfkNaA-0125: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14669s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3000000 in chips)
+Seat 2: PALMA (7500000 in chips)
+PALMA: posts the ante 150000
+MATEOS: posts small blind 75000
+PALMA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MATEOS [7c 6s]
+Dealt to PALMA [Qh 4d]
+MATEOS: calls 75000
+PALMA: checks
+*** FLOP *** [Kd 3h 4s]
+PALMA: checks
+MATEOS: bets 150000
+PALMA: calls 150000
+*** TURN *** [Kd 3h 4s] [Td]
+PALMA: checks
+MATEOS: checks
+*** RIVER *** [Kd 3h 4s Td] [8c]
+PALMA: checks
+MATEOS: bets 575000
+PALMA: folds
+*** SUMMARY ***
+Board [Kd 3h 4s Td 8c]
+Seat 1: MATEOS showed [7c 6s]
+Seat 2: PALMA showed [Qh 4d]
+
+PokerStars Hand #cV170ZfkNaA-0126: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 14845s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7050000 in chips)
+Seat 2: MATEOS (3450000 in chips)
+MATEOS: posts the ante 150000
+PALMA: posts small blind 75000
+MATEOS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PALMA [7d 5c]
+Dealt to MATEOS [Jd 5h]
+PALMA: calls 75000
+MATEOS: checks
+*** FLOP *** [Qd Ts 4c]
+MATEOS: checks
+PALMA: bets 150000
+MATEOS: folds
+*** SUMMARY ***
+Board [Qd Ts 4c]
+Seat 1: PALMA showed [7d 5c]
+Seat 2: MATEOS showed [Jd 5h]
+
+PokerStars Hand #cV170ZfkNaA-0127: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 14914s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3150000 in chips)
+Seat 2: PALMA (7350000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [Th 8s]
+Dealt to PALMA [Ks Qs]
+MATEOS: calls 100000
+PALMA: raises 600000 to 600000
+MATEOS: calls 400000
+*** FLOP *** [2c 4c 2h]
+PALMA: bets 400000
+MATEOS: folds
+*** SUMMARY ***
+Board [2c 4c 2h]
+Seat 1: MATEOS showed [Th 8s]
+Seat 2: PALMA showed [Ks Qs]
+
+PokerStars Hand #cV170ZfkNaA-0128: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15003s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7950000 in chips)
+Seat 2: MATEOS (2550000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [6s 6c]
+Dealt to MATEOS [As Ah]
+PALMA: raises 2350000 to 2350000
+MATEOS: calls 2150000 and is all-in
+*** FLOP *** [8c 2c Ks]
+PALMA: checks
+*** TURN *** [8c 2c Ks] [Kh]
+PALMA: checks
+*** SUMMARY ***
+Board [8c 2c Ks Kh]
+Seat 1: PALMA showed [6s 6c]
+Seat 2: MATEOS showed [As Ah]
+
+PokerStars Hand #cV170ZfkNaA-0129: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15143s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (4900000 in chips)
+Seat 2: PALMA (5600000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kc 9h]
+Dealt to PALMA [Kd 2s]
+MATEOS: calls 100000
+PALMA: checks
+*** FLOP *** [Jh 9c Tc]
+PALMA: checks
+MATEOS: bets 200000
+PALMA: calls 200000
+*** TURN *** [Jh 9c Tc] [7d]
+PALMA: checks
+MATEOS: checks
+*** RIVER *** [Jh 9c Tc 7d] [Ks]
+PALMA: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [Jh 9c Tc 7d Ks]
+Seat 1: MATEOS showed [Kc 9h]
+Seat 2: PALMA showed [Kd 2s]
+
+PokerStars Hand #cV170ZfkNaA-0130: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15250s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (5000000 in chips)
+Seat 2: MATEOS (5500000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [5h 3c]
+Dealt to MATEOS [7s 3d]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [5h 3c]
+Seat 2: MATEOS showed [7s 3d]
+
+PokerStars Hand #cV170ZfkNaA-0131: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15284s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (5600000 in chips)
+Seat 2: PALMA (4900000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [4s 4h]
+Dealt to PALMA [6d 2c]
+MATEOS: raises 4700000 to 4700000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [4s 4h]
+Seat 2: PALMA showed [6d 2c]
+
+PokerStars Hand #cV170ZfkNaA-0132: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15329s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4500000 in chips)
+Seat 2: MATEOS (6000000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [9c 7h]
+Dealt to MATEOS [8h 2h]
+PALMA: calls 100000
+MATEOS: raises 600000 to 600000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [9c 7h]
+Seat 2: MATEOS showed [8h 2h]
+
+PokerStars Hand #cV170ZfkNaA-0133: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15379s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (6200000 in chips)
+Seat 2: PALMA (4300000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [9c 7d]
+Dealt to PALMA [Th Tc]
+MATEOS: calls 100000
+PALMA: raises 650000 to 650000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [9c 7d]
+Seat 2: PALMA showed [Th Tc]
+
+PokerStars Hand #cV170ZfkNaA-0134: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15439s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (4500000 in chips)
+Seat 2: MATEOS (6000000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [Ah Js]
+Dealt to MATEOS [Ac 7h]
+PALMA: calls 100000
+MATEOS: raises 4500000 to 4500000
+PALMA: calls 4300000 and is all-in
+*** FLOP *** [3c 4d Kh]
+MATEOS: checks
+*** TURN *** [3c 4d Kh] [Jh]
+MATEOS: checks
+*** RIVER *** [3c 4d Kh Jh] [5s]
+*** SUMMARY ***
+Board [3c 4d Kh Jh 5s]
+Seat 1: PALMA showed [Ah Js]
+Seat 2: MATEOS showed [Ac 7h]
+
+PokerStars Hand #cV170ZfkNaA-0135: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15573s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (1300000 in chips)
+Seat 2: PALMA (9200000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [9s 2d]
+Dealt to PALMA [Jd 8s]
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [9s 2d]
+Seat 2: PALMA showed [Jd 8s]
+
+PokerStars Hand #cV170ZfkNaA-0136: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15610s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (9300000 in chips)
+Seat 2: MATEOS (1200000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [9c 5d]
+Dealt to MATEOS [9d 8s]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [9c 5d]
+Seat 2: MATEOS showed [9d 8s]
+
+PokerStars Hand #cV170ZfkNaA-0137: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15647s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (1300000 in chips)
+Seat 2: PALMA (9200000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [5h 4s]
+Dealt to PALMA [Qc 3h]
+MATEOS: calls 100000
+PALMA: checks
+*** FLOP *** [Tc Qh Kh]
+PALMA: checks
+MATEOS: bets 200000
+PALMA: calls 200000
+*** TURN *** [Tc Qh Kh] [3c]
+PALMA: checks
+MATEOS: checks
+*** RIVER *** [Tc Qh Kh 3c] [7c]
+PALMA: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [Tc Qh Kh 3c 7c]
+Seat 1: MATEOS showed [5h 4s]
+Seat 2: PALMA showed [Qc 3h]
+
+PokerStars Hand #cV170ZfkNaA-0138: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15787s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (9600000 in chips)
+Seat 2: MATEOS (900000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [Jc 5h]
+Dealt to MATEOS [As 8s]
+PALMA: raises 700000 to 700000
+MATEOS: calls 500000 and is all-in
+*** FLOP *** [8d 9h 8c]
+PALMA: checks
+*** TURN *** [8d 9h 8c] [Qd]
+PALMA: checks
+*** RIVER *** [8d 9h 8c Qd] [Ad]
+*** SUMMARY ***
+Board [8d 9h 8c Qd Ad]
+Seat 1: PALMA showed [Jc 5h]
+Seat 2: MATEOS showed [As 8s]
+
+PokerStars Hand #cV170ZfkNaA-0139: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15903s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (1600000 in chips)
+Seat 2: PALMA (8900000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [6d 2c]
+Dealt to PALMA [Kh Qc]
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [6d 2c]
+Seat 2: PALMA showed [Kh Qc]
+
+PokerStars Hand #cV170ZfkNaA-0140: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15937s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (9000000 in chips)
+Seat 2: MATEOS (1500000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [Js 3c]
+Dealt to MATEOS [Kd 9d]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Js 3c]
+Seat 2: MATEOS showed [Kd 9d]
+
+PokerStars Hand #cV170ZfkNaA-0141: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 15974s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (1600000 in chips)
+Seat 2: PALMA (8900000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [Qh 7s]
+Dealt to PALMA [Ah 2h]
+MATEOS: raises 1600000 to 1600000 and is all-in
+PALMA: calls 1400000
+*** FLOP *** [Ts 7h Js]
+PALMA: checks
+*** TURN *** [Ts 7h Js] [2d]
+PALMA: checks
+*** SUMMARY ***
+Board [Ts 7h Js 2d]
+Seat 1: MATEOS showed [Qh 7s]
+Seat 2: PALMA showed [Ah 2h]
+
+PokerStars Hand #cV170ZfkNaA-0142: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16081s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7100000 in chips)
+Seat 2: MATEOS (3400000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [Qs 3c]
+Dealt to MATEOS [Ts 7h]
+PALMA: calls 100000
+MATEOS: raises 500000 to 500000
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Qs 3c]
+Seat 2: MATEOS showed [Ts 7h]
+
+PokerStars Hand #cV170ZfkNaA-0143: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16124s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3600000 in chips)
+Seat 2: PALMA (6900000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [3h 2d]
+Dealt to PALMA [Ts 9s]
+MATEOS: calls 100000
+PALMA: raises 3600000 to 3600000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [3h 2d]
+Seat 2: PALMA showed [Ts 9s]
+
+PokerStars Hand #cV170ZfkNaA-0144: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16186s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7100000 in chips)
+Seat 2: MATEOS (3400000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [Kh 2d]
+Dealt to MATEOS [Qd 5h]
+PALMA: calls 100000
+MATEOS: checks
+*** FLOP *** [2s 8s 2c]
+MATEOS: checks
+PALMA: bets 200000
+MATEOS: folds
+*** SUMMARY ***
+Board [2s 8s 2c]
+Seat 1: PALMA showed [Kh 2d]
+Seat 2: MATEOS showed [Qd 5h]
+
+PokerStars Hand #cV170ZfkNaA-0145: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16237s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (3000000 in chips)
+Seat 2: PALMA (7500000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [7s 4c]
+Dealt to PALMA [Ac Jh]
+MATEOS: calls 100000
+PALMA: raises 650000 to 650000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [7s 4c]
+Seat 2: PALMA showed [Ac Jh]
+
+PokerStars Hand #cV170ZfkNaA-0146: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16278s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (7700000 in chips)
+Seat 2: MATEOS (2800000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [Qs 8h]
+Dealt to MATEOS [Th 2s]
+PALMA: raises 2600000 to 2600000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [Qs 8h]
+Seat 2: MATEOS showed [Th 2s]
+
+PokerStars Hand #cV170ZfkNaA-0147: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16320s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2400000 in chips)
+Seat 2: PALMA (8100000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [5s 2s]
+Dealt to PALMA [Td Tc]
+MATEOS: calls 100000
+PALMA: raises 600000 to 600000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [5s 2s]
+Seat 2: PALMA showed [Td Tc]
+
+PokerStars Hand #cV170ZfkNaA-0148: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16362s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (8300000 in chips)
+Seat 2: MATEOS (2200000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [Jc 2s]
+Dealt to MATEOS [Ts 8c]
+PALMA: calls 100000
+MATEOS: checks
+*** FLOP *** [3c 5s 3h]
+MATEOS: checks
+PALMA: bets 200000
+MATEOS: raises 500000 to 500000
+PALMA: folds
+*** SUMMARY ***
+Board [3c 5s 3h]
+Seat 1: PALMA showed [Jc 2s]
+Seat 2: MATEOS showed [Ts 8c]
+
+PokerStars Hand #cV170ZfkNaA-0149: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16447s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2600000 in chips)
+Seat 2: PALMA (7900000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [Qs 7s]
+Dealt to PALMA [Ac 4h]
+MATEOS: calls 100000
+PALMA: raises 2600000 to 2600000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Qs 7s]
+Seat 2: PALMA showed [Ac 4h]
+
+PokerStars Hand #cV170ZfkNaA-0150: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16491s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PALMA (8100000 in chips)
+Seat 2: MATEOS (2400000 in chips)
+MATEOS: posts the ante 200000
+PALMA: posts small blind 100000
+MATEOS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PALMA [6c 4d]
+Dealt to MATEOS [8s 2c]
+PALMA: folds
+*** SUMMARY ***
+Seat 1: PALMA showed [6c 4d]
+Seat 2: MATEOS showed [8s 2c]
+
+PokerStars Hand #cV170ZfkNaA-0151: Tournament #1, Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 16535s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MATEOS (2500000 in chips)
+Seat 2: PALMA (8000000 in chips)
+PALMA: posts the ante 200000
+MATEOS: posts small blind 100000
+PALMA: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ad 9c]
+Dealt to PALMA [Ah 6h]
+MATEOS: raises 2500000 to 2500000 and is all-in
+PALMA: calls 2300000
+*** FLOP *** [7h 5d Ac]
+PALMA: checks
+*** TURN *** [7h 5d Ac] [4c]
+PALMA: checks
+*** RIVER *** [7h 5d Ac 4c] [3h]
+*** SUMMARY ***
+Board [7h 5d Ac 4c 3h]
+Seat 1: MATEOS showed [Ad 9c]
+Seat 2: PALMA showed [Ah 6h]
+

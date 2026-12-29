@@ -1,205 +1,205 @@
 {
- "updated": "2026-12-29T02:37:56-07:00",
+ "updated": "2026-12-29T08:26:58-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 18,
+  "done": 26,
   "skipped": 2,
   "downloaded": 2,
-  "pending": 21
+  "pending": 13
  },
  "overall": {
-  "streams_done": 18,
-  "hours_scraped": 72.49,
-  "hands_exported": 1715,
-  "hands_parsed_ok": 1715,
-  "headers_ok": 1715,
+  "streams_done": 26,
+  "hours_scraped": 109.35,
+  "hands_exported": 2562,
+  "hands_parsed_ok": 2562,
+  "headers_ok": 2562,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 23.66,
+  "hands_per_video_hour": 23.43,
   "streets": {
-   "flop": 789,
-   "turn": 594,
-   "river": 386,
-   "preflop_only": 926
+   "flop": 1242,
+   "turn": 928,
+   "river": 625,
+   "preflop_only": 1320
   },
   "vpip": {
-   "player_hands": 7082,
-   "vpip": 2449,
-   "pct": 34.6
+   "player_hands": 11187,
+   "vpip": 3831,
+   "pct": 34.2
   },
   "rfi": {
-   "opps": 4687,
-   "raises": 2086,
-   "pct": 44.5
+   "opps": 7274,
+   "raises": 3256,
+   "pct": 44.8
   },
   "threebet_vs_rfi": {
-   "opps": 2539,
-   "threebets": 270,
-   "pct": 10.6
+   "opps": 4190,
+   "threebets": 454,
+   "pct": 10.8
   },
   "flop_cbet": {
-   "opps": 794,
-   "cbets": 472,
-   "pct": 59.4
+   "opps": 1192,
+   "cbets": 742,
+   "pct": 62.2
   }
  },
  "by_tier": {
   "live_high_limit_crushers": {
-   "streams_done": 1,
-   "hours_scraped": 5.25,
-   "hands_exported": 121,
-   "hands_parsed_ok": 121,
-   "headers_ok": 121,
+   "streams_done": 4,
+   "hours_scraped": 20.62,
+   "hands_exported": 437,
+   "hands_parsed_ok": 437,
+   "headers_ok": 437,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.04,
+   "hands_per_video_hour": 21.19,
    "streets": {
-    "flop": 42,
-    "preflop_only": 79,
-    "turn": 32,
-    "river": 20
+    "flop": 234,
+    "preflop_only": 203,
+    "turn": 170,
+    "river": 124
    },
    "vpip": {
-    "player_hands": 623,
-    "vpip": 164,
-    "pct": 26.3
+    "player_hands": 2344,
+    "vpip": 721,
+    "pct": 30.8
    },
    "rfi": {
-    "opps": 406,
-    "raises": 146,
-    "pct": 36.0
+    "opps": 1481,
+    "raises": 632,
+    "pct": 42.7
    },
    "threebet_vs_rfi": {
-    "opps": 246,
-    "threebets": 10,
-    "pct": 4.1
+    "opps": 968,
+    "threebets": 86,
+    "pct": 8.9
    },
    "flop_cbet": {
-    "opps": 49,
-    "cbets": 31,
-    "pct": 63.3
+    "opps": 207,
+    "cbets": 146,
+    "pct": 70.5
    }
   },
   "live_mtt_main": {
-   "streams_done": 3,
-   "hours_scraped": 14.59,
-   "hands_exported": 346,
-   "hands_parsed_ok": 346,
-   "headers_ok": 346,
+   "streams_done": 7,
+   "hours_scraped": 33.46,
+   "hands_exported": 823,
+   "hands_parsed_ok": 823,
+   "headers_ok": 823,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.71,
+   "hands_per_video_hour": 24.6,
    "streets": {
-    "flop": 170,
-    "turn": 127,
-    "river": 81,
-    "preflop_only": 176
+    "flop": 404,
+    "turn": 304,
+    "river": 205,
+    "preflop_only": 419
    },
    "vpip": {
-    "player_hands": 1441,
-    "vpip": 507,
-    "pct": 35.2
+    "player_hands": 3567,
+    "vpip": 1249,
+    "pct": 35.0
    },
    "rfi": {
-    "opps": 973,
-    "raises": 456,
-    "pct": 46.9
+    "opps": 2310,
+    "raises": 1068,
+    "pct": 46.2
    },
    "threebet_vs_rfi": {
-    "opps": 509,
-    "threebets": 69,
-    "pct": 13.6
+    "opps": 1340,
+    "threebets": 166,
+    "pct": 12.4
    },
    "flop_cbet": {
-    "opps": 178,
-    "cbets": 101,
-    "pct": 56.7
+    "opps": 389,
+    "cbets": 233,
+    "pct": 59.9
    }
   },
   "unknown_buyin": {
-   "streams_done": 14,
-   "hours_scraped": 52.64,
-   "hands_exported": 1248,
-   "hands_parsed_ok": 1248,
-   "headers_ok": 1248,
+   "streams_done": 15,
+   "hours_scraped": 55.27,
+   "hands_exported": 1302,
+   "hands_parsed_ok": 1302,
+   "headers_ok": 1302,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.71,
+   "hands_per_video_hour": 23.56,
    "streets": {
-    "flop": 577,
-    "turn": 435,
-    "preflop_only": 671,
-    "river": 285
+    "flop": 604,
+    "turn": 454,
+    "preflop_only": 698,
+    "river": 296
    },
    "vpip": {
-    "player_hands": 5018,
-    "vpip": 1778,
-    "pct": 35.4
+    "player_hands": 5276,
+    "vpip": 1861,
+    "pct": 35.3
    },
    "rfi": {
-    "opps": 3308,
-    "raises": 1484,
-    "pct": 44.9
+    "opps": 3483,
+    "raises": 1556,
+    "pct": 44.7
    },
    "threebet_vs_rfi": {
-    "opps": 1784,
-    "threebets": 191,
+    "opps": 1882,
+    "threebets": 202,
     "pct": 10.7
    },
    "flop_cbet": {
-    "opps": 567,
-    "cbets": 340,
-    "pct": 60.0
+    "opps": 596,
+    "cbets": 363,
+    "pct": 60.9
    }
   }
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 18,
-   "hours_scraped": 72.49,
-   "hands_exported": 1715,
-   "hands_parsed_ok": 1715,
-   "headers_ok": 1715,
+   "streams_done": 26,
+   "hours_scraped": 109.35,
+   "hands_exported": 2562,
+   "hands_parsed_ok": 2562,
+   "headers_ok": 2562,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.66,
+   "hands_per_video_hour": 23.43,
    "streets": {
-    "flop": 789,
-    "turn": 594,
-    "river": 386,
-    "preflop_only": 926
+    "flop": 1242,
+    "turn": 928,
+    "river": 625,
+    "preflop_only": 1320
    },
    "vpip": {
-    "player_hands": 7082,
-    "vpip": 2449,
-    "pct": 34.6
+    "player_hands": 11187,
+    "vpip": 3831,
+    "pct": 34.2
    },
    "rfi": {
-    "opps": 4687,
-    "raises": 2086,
-    "pct": 44.5
+    "opps": 7274,
+    "raises": 3256,
+    "pct": 44.8
    },
    "threebet_vs_rfi": {
-    "opps": 2539,
-    "threebets": 270,
-    "pct": 10.6
+    "opps": 4190,
+    "threebets": 454,
+    "pct": 10.8
    },
    "flop_cbet": {
-    "opps": 794,
-    "cbets": 472,
-    "pct": 59.4
+    "opps": 1192,
+    "cbets": 742,
+    "pct": 62.2
    }
   }
  },
@@ -765,12 +765,268 @@
     "T": 5226
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 21,
+   "video_id": "Fmtnp6STFkI",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "2026 BetMGM Poker Championship $3,500 Main Event | Final Table",
+   "hours": 5.53,
+   "hands_exported": 118,
+   "hands_parsed_ok": 118,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 27.9,
+   "rfi_pct": 43.0,
+   "threebet_pct": 9.4,
+   "flop_cbet_pct": 58.0,
+   "card_rank_counts": {
+    "2": 2669,
+    "3": 2477,
+    "4": 4518,
+    "5": 4193,
+    "6": 4516,
+    "7": 3995,
+    "8": 4317,
+    "9": 4933,
+    "A": 7722,
+    "J": 6541,
+    "K": 6446,
+    "Q": 5493,
+    "T": 4586
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 22,
+   "video_id": "5XWaOpn9cKw",
+   "channel": "PokerGO",
+   "tier": "live_high_limit_crushers",
+   "title": "Super High Roller Bowl Day 1 with Jason Koon, Kristen Foxen & Nick Schulman",
+   "hours": 4.46,
+   "hands_exported": 93,
+   "hands_parsed_ok": 93,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 31.2,
+   "rfi_pct": 49.8,
+   "threebet_pct": 11.1,
+   "flop_cbet_pct": 80.0,
+   "card_rank_counts": {
+    "2": 3226,
+    "3": 3632,
+    "4": 5274,
+    "5": 3765,
+    "6": 4552,
+    "7": 3804,
+    "8": 3875,
+    "9": 3845,
+    "A": 9146,
+    "J": 4989,
+    "K": 7029,
+    "Q": 6527,
+    "T": 6242
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 23,
+   "video_id": "ppU8QxUfdZU",
+   "channel": "PokerGO",
+   "tier": "live_high_limit_crushers",
+   "title": "Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies",
+   "hours": 6.48,
+   "hands_exported": 125,
+   "hands_parsed_ok": 125,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 28.6,
+   "rfi_pct": 42.1,
+   "threebet_pct": 7.1,
+   "flop_cbet_pct": 72.6,
+   "card_rank_counts": {
+    "2": 4281,
+    "3": 4242,
+    "4": 4123,
+    "5": 4646,
+    "6": 6256,
+    "7": 6448,
+    "8": 6695,
+    "9": 8462,
+    "A": 10403,
+    "J": 8306,
+    "K": 9448,
+    "Q": 7992,
+    "T": 7306
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 24,
+   "video_id": "HCwzsEeRL14",
+   "channel": "PokerGO",
+   "tier": "live_high_limit_crushers",
+   "title": "Super High Roller Bowl Final Table with $1,150,000 Top Prize!",
+   "hours": 4.43,
+   "hands_exported": 98,
+   "hands_parsed_ok": 98,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 41.7,
+   "rfi_pct": 45.0,
+   "threebet_pct": 18.9,
+   "flop_cbet_pct": 63.4,
+   "card_rank_counts": {
+    "2": 2368,
+    "3": 3308,
+    "4": 3010,
+    "5": 3699,
+    "6": 4015,
+    "7": 5561,
+    "8": 4671,
+    "9": 4251,
+    "A": 6628,
+    "J": 4724,
+    "K": 5224,
+    "Q": 5905,
+    "T": 4679
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 25,
+   "video_id": "dLPnij-1nPs",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1",
+   "hours": 5.0,
+   "hands_exported": 113,
+   "hands_parsed_ok": 113,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 31.0,
+   "rfi_pct": 43.3,
+   "threebet_pct": 12.8,
+   "flop_cbet_pct": 71.7,
+   "card_rank_counts": {
+    "2": 2891,
+    "3": 3525,
+    "4": 4363,
+    "5": 3836,
+    "6": 3891,
+    "7": 4110,
+    "8": 4285,
+    "9": 5984,
+    "A": 8712,
+    "J": 5871,
+    "K": 5305,
+    "Q": 6492,
+    "T": 5165
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 26,
+   "video_id": "Hhtz56aONI4",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table",
+   "hours": 3.68,
+   "hands_exported": 95,
+   "hands_parsed_ok": 95,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 39.9,
+   "rfi_pct": 53.0,
+   "threebet_pct": 13.2,
+   "flop_cbet_pct": 58.5,
+   "card_rank_counts": {
+    "2": 2183,
+    "3": 3126,
+    "4": 2542,
+    "5": 3686,
+    "6": 4234,
+    "7": 4183,
+    "8": 3933,
+    "9": 3857,
+    "A": 4379,
+    "J": 4301,
+    "K": 3987,
+    "Q": 4519,
+    "T": 4259
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 27,
+   "video_id": "cV170ZfkNaA",
+   "channel": "PokerGO",
+   "tier": "live_mtt_main",
+   "title": "Poker Masters 2026 | Event #2 $10K No-Limit Hold'em - Final Table",
+   "hours": 4.66,
+   "hands_exported": 151,
+   "hands_parsed_ok": 151,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 47.2,
+   "rfi_pct": 47.1,
+   "threebet_pct": 13.4,
+   "flop_cbet_pct": 60.4,
+   "card_rank_counts": {
+    "2": 2942,
+    "3": 2943,
+    "4": 3156,
+    "5": 4790,
+    "6": 3318,
+    "7": 4048,
+    "8": 3313,
+    "9": 3472,
+    "A": 6930,
+    "J": 4387,
+    "K": 4882,
+    "Q": 5042,
+    "T": 3721
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 28,
+   "video_id": "lfAr0NaEP2k",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Poker Masters 2026 | Event #3 - FINAL TABLE with Jeremy Ausmus, Brock Wilson & Shannon Shorr!",
+   "hours": 2.62,
+   "hands_exported": 54,
+   "hands_parsed_ok": 54,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 32.2,
+   "rfi_pct": 41.1,
+   "threebet_pct": 11.2,
+   "flop_cbet_pct": 79.3,
+   "card_rank_counts": {
+    "2": 1391,
+    "3": 1259,
+    "4": 1493,
+    "5": 1609,
+    "6": 2679,
+    "7": 3388,
+    "8": 2106,
+    "9": 2941,
+    "A": 3295,
+    "J": 3091,
+    "K": 3555,
+    "Q": 3520,
+    "T": 2124
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 18,
- "hours_scraped": 72.49,
- "hands_exported": 1715,
- "hands_parsed": 1715,
+ "total_streams_done": 26,
+ "hours_scraped": 109.35,
+ "hands_exported": 2562,
+ "hands_parsed": 2562,
  "duplicate_card_count": 0
 }

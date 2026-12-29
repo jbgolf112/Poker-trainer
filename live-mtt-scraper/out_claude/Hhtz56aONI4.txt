@@ -1,0 +1,2505 @@
+PokerStars Hand #Hhtz56aONI4-0001: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 408s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (3380000 in chips)
+Seat 2: GHEBA (1045000 in chips)
+Seat 3: MULLALY (1160000 in chips)
+Seat 4: ZAKI (1065000 in chips)
+Seat 5: ROSSITTO (3100000 in chips)
+ROSSITTO: posts the ante 60000
+ZAKI: posts small blind 30000
+ROSSITTO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Kd 6h]
+Dealt to GHEBA [Js Ts]
+Dealt to MULLALY [9d 7s]
+Dealt to ZAKI [Jd 4s]
+Dealt to ROSSITTO [Tc 8s]
+LASKOWITZ: folds
+GHEBA: raises 120000 to 120000
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: calls 60000
+*** FLOP *** [9s Ks 6c]
+ROSSITTO: checks
+GHEBA: bets 100000
+ROSSITTO: raises 280000 to 280000
+GHEBA: raises 580000 to 580000
+ROSSITTO: folds
+*** SUMMARY ***
+Board [9s Ks 6c]
+Seat 1: LASKOWITZ showed [Kd 6h]
+Seat 2: GHEBA showed [Js Ts]
+Seat 3: MULLALY showed [9d 7s]
+Seat 4: ZAKI showed [Jd 4s]
+Seat 5: ROSSITTO showed [Tc 8s]
+
+PokerStars Hand #Hhtz56aONI4-0002: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 573s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (1535000 in chips)
+Seat 2: MULLALY (1160000 in chips)
+Seat 3: ZAKI (1035000 in chips)
+Seat 4: ROSSITTO (2640000 in chips)
+Seat 5: LASKOWITZ (3380000 in chips)
+LASKOWITZ: posts the ante 60000
+ROSSITTO: posts small blind 30000
+LASKOWITZ: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to GHEBA [7h 3d]
+Dealt to MULLALY [Js 6h]
+Dealt to ZAKI [9d 4c]
+Dealt to ROSSITTO [Ah 5s]
+Dealt to LASKOWITZ [6c 2c]
+GHEBA: folds
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: calls 30000
+LASKOWITZ: checks
+*** FLOP *** [Kh Qs 8d]
+ROSSITTO: checks
+LASKOWITZ: checks
+*** TURN *** [Kh Qs 8d] [5c]
+ROSSITTO: checks
+LASKOWITZ: checks
+*** RIVER *** [Kh Qs 8d 5c] [Jd]
+ROSSITTO: checks
+LASKOWITZ: bets 90000
+ROSSITTO: raises 400000 to 400000
+LASKOWITZ: folds
+*** SUMMARY ***
+Board [Kh Qs 8d 5c Jd]
+Seat 1: GHEBA showed [7h 3d]
+Seat 2: MULLALY showed [Js 6h]
+Seat 3: ZAKI showed [9d 4c]
+Seat 4: ROSSITTO showed [Ah 5s]
+Seat 5: LASKOWITZ showed [6c 2c]
+
+PokerStars Hand #Hhtz56aONI4-0003: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 808s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (1160000 in chips)
+Seat 2: ZAKI (1035000 in chips)
+Seat 3: ROSSITTO (2850000 in chips)
+Seat 4: LASKOWITZ (3170000 in chips)
+Seat 5: GHEBA (1535000 in chips)
+GHEBA: posts the ante 60000
+LASKOWITZ: posts small blind 30000
+GHEBA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MULLALY [Jc 7c]
+Dealt to ZAKI [Jd 8s]
+Dealt to ROSSITTO [Qh Th]
+Dealt to LASKOWITZ [Ac Kh]
+Dealt to GHEBA [9c 8d]
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: raises 130000 to 130000
+LASKOWITZ: raises 540000 to 540000
+GHEBA: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Jc 7c]
+Seat 2: ZAKI showed [Jd 8s]
+Seat 3: ROSSITTO showed [Qh Th]
+Seat 4: LASKOWITZ showed [Ac Kh]
+Seat 5: GHEBA showed [9c 8d]
+
+PokerStars Hand #Hhtz56aONI4-0004: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 904s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (1035000 in chips)
+Seat 2: ROSSITTO (2720000 in chips)
+Seat 3: LASKOWITZ (3420000 in chips)
+Seat 4: GHEBA (1415000 in chips)
+Seat 5: MULLALY (1160000 in chips)
+MULLALY: posts the ante 60000
+GHEBA: posts small blind 30000
+MULLALY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [6h 6d]
+Dealt to LASKOWITZ [Th 4s]
+Dealt to GHEBA [Jh 4h]
+Dealt to MULLALY [9s 6s]
+ZAKI: raises 120000 to 120000
+ROSSITTO: folds
+LASKOWITZ: folds
+GHEBA: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [6h 6d]
+Seat 2: ROSSITTO
+Seat 3: LASKOWITZ showed [Th 4s]
+Seat 4: GHEBA showed [Jh 4h]
+Seat 5: MULLALY showed [9s 6s]
+
+PokerStars Hand #Hhtz56aONI4-0005: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 996s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ROSSITTO (2720000 in chips)
+Seat 2: LASKOWITZ (3420000 in chips)
+Seat 3: GHEBA (1385000 in chips)
+Seat 4: MULLALY (1040000 in chips)
+Seat 5: ZAKI (1185000 in chips)
+ZAKI: posts the ante 60000
+MULLALY: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to GHEBA [As 4s]
+Dealt to MULLALY [6c 4h]
+Dealt to ZAKI [Ad 3h]
+ROSSITTO: folds
+LASKOWITZ: folds
+GHEBA: raises 120000 to 120000
+MULLALY: folds
+ZAKI: calls 60000
+*** FLOP *** [7s 3c 5c]
+ZAKI: checks
+GHEBA: checks
+*** TURN *** [7s 3c 5c] [6d]
+ZAKI: checks
+GHEBA: bets 255000
+ZAKI: folds
+*** SUMMARY ***
+Board [7s 3c 5c 6d]
+Seat 1: ROSSITTO
+Seat 2: LASKOWITZ
+Seat 3: GHEBA showed [As 4s]
+Seat 4: MULLALY showed [6c 4h]
+Seat 5: ZAKI showed [Ad 3h]
+
+PokerStars Hand #Hhtz56aONI4-0006: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 1157s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (3420000 in chips)
+Seat 2: GHEBA (1595000 in chips)
+Seat 3: MULLALY (1010000 in chips)
+Seat 4: ZAKI (1005000 in chips)
+Seat 5: ROSSITTO (2720000 in chips)
+ROSSITTO: posts the ante 60000
+ZAKI: posts small blind 30000
+ROSSITTO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Kh 5h]
+Dealt to GHEBA [Jh 7d]
+Dealt to MULLALY [5s 3d]
+Dealt to ZAKI [Kd 7h]
+Dealt to ROSSITTO [Qh 8c]
+LASKOWITZ: raises 130000 to 130000
+GHEBA: folds
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Kh 5h]
+Seat 2: GHEBA showed [Jh 7d]
+Seat 3: MULLALY showed [5s 3d]
+Seat 4: ZAKI showed [Kd 7h]
+Seat 5: ROSSITTO showed [Qh 8c]
+
+PokerStars Hand #Hhtz56aONI4-0007: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 1220s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (1595000 in chips)
+Seat 2: MULLALY (1010000 in chips)
+Seat 3: ZAKI (975000 in chips)
+Seat 4: ROSSITTO (2600000 in chips)
+Seat 5: LASKOWITZ (3570000 in chips)
+LASKOWITZ: posts the ante 60000
+ROSSITTO: posts small blind 30000
+LASKOWITZ: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to GHEBA [Js 3d]
+Dealt to MULLALY [Ah Tc]
+Dealt to ZAKI [8c 3s]
+Dealt to ROSSITTO [As Jh]
+Dealt to LASKOWITZ [Ac 4d]
+GHEBA: folds
+MULLALY: raises 125000 to 125000
+ZAKI: folds
+ROSSITTO: calls 95000
+LASKOWITZ: folds
+*** FLOP *** [2s Td 8h]
+ROSSITTO: checks
+MULLALY: bets 90000
+ROSSITTO: calls 90000
+*** TURN *** [2s Td 8h] [5h]
+ROSSITTO: checks
+MULLALY: bets 275000
+ROSSITTO: folds
+*** SUMMARY ***
+Board [2s Td 8h 5h]
+Seat 1: GHEBA showed [Js 3d]
+Seat 2: MULLALY showed [Ah Tc]
+Seat 3: ZAKI showed [8c 3s]
+Seat 4: ROSSITTO showed [As Jh]
+Seat 5: LASKOWITZ showed [Ac 4d]
+
+PokerStars Hand #Hhtz56aONI4-0008: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 1432s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (1345000 in chips)
+Seat 2: ZAKI (975000 in chips)
+Seat 3: ROSSITTO (2385000 in chips)
+Seat 4: LASKOWITZ (3450000 in chips)
+Seat 5: GHEBA (1595000 in chips)
+GHEBA: posts the ante 60000
+LASKOWITZ: posts small blind 30000
+GHEBA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qs 6h]
+Dealt to ZAKI [5h 5d]
+Dealt to ROSSITTO [Ks 2s]
+Dealt to GHEBA [9d 3s]
+MULLALY: folds
+ZAKI: raises 120000 to 120000
+ROSSITTO: folds
+LASKOWITZ: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Qs 6h]
+Seat 2: ZAKI showed [5h 5d]
+Seat 3: ROSSITTO showed [Ks 2s]
+Seat 4: LASKOWITZ
+Seat 5: GHEBA showed [9d 3s]
+
+PokerStars Hand #Hhtz56aONI4-0009: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 1497s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (1125000 in chips)
+Seat 2: ROSSITTO (2385000 in chips)
+Seat 3: LASKOWITZ (3420000 in chips)
+Seat 4: GHEBA (1475000 in chips)
+Seat 5: MULLALY (1345000 in chips)
+MULLALY: posts the ante 60000
+GHEBA: posts small blind 30000
+MULLALY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ZAKI [6s 4h]
+Dealt to ROSSITTO [Ah Jh]
+Dealt to LASKOWITZ [5c 4c]
+Dealt to GHEBA [5d 3c]
+Dealt to MULLALY [Ad Td]
+ZAKI: folds
+ROSSITTO: raises 125000 to 125000
+LASKOWITZ: calls 125000
+GHEBA: folds
+MULLALY: raises 1285000 to 1285000 and is all-in
+ROSSITTO: raises 2385000 to 2385000 and is all-in
+LASKOWITZ: folds
+*** FLOP *** [3h 2c Th]
+*** TURN *** [3h 2c Th] [9c]
+*** RIVER *** [3h 2c Th 9c] [Kd]
+*** SUMMARY ***
+Board [3h 2c Th 9c Kd]
+Seat 1: ZAKI showed [6s 4h]
+Seat 2: ROSSITTO showed [Ah Jh]
+Seat 3: LASKOWITZ showed [5c 4c]
+Seat 4: GHEBA showed [5d 3c]
+Seat 5: MULLALY showed [Ad Td]
+
+PokerStars Hand #Hhtz56aONI4-0010: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 1731s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ROSSITTO (1100000 in chips)
+Seat 2: LASKOWITZ (3295000 in chips)
+Seat 3: GHEBA (1445000 in chips)
+Seat 4: MULLALY (2785000 in chips)
+Seat 5: ZAKI (1125000 in chips)
+ZAKI: posts the ante 60000
+MULLALY: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Ah Kd]
+Dealt to LASKOWITZ [9h 4h]
+Dealt to GHEBA [Ac 2d]
+Dealt to MULLALY [Qc 6s]
+Dealt to ZAKI [6c 2c]
+ROSSITTO: raises 125000 to 125000
+LASKOWITZ: folds
+GHEBA: folds
+MULLALY: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [Ah Kd]
+Seat 2: LASKOWITZ showed [9h 4h]
+Seat 3: GHEBA showed [Ac 2d]
+Seat 4: MULLALY showed [Qc 6s]
+Seat 5: ZAKI showed [6c 2c]
+
+PokerStars Hand #Hhtz56aONI4-0011: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 1804s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (3295000 in chips)
+Seat 2: GHEBA (1445000 in chips)
+Seat 3: MULLALY (2755000 in chips)
+Seat 4: ZAKI (1005000 in chips)
+Seat 5: ROSSITTO (1250000 in chips)
+ROSSITTO: posts the ante 60000
+ZAKI: posts small blind 30000
+ROSSITTO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Qh Jc]
+Dealt to GHEBA [Ac Qc]
+Dealt to MULLALY [Ad 7d]
+Dealt to ZAKI [9d 6d]
+Dealt to ROSSITTO [8d 5c]
+LASKOWITZ: raises 120000 to 120000
+GHEBA: raises 300000 to 300000
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Qh Jc]
+Seat 2: GHEBA showed [Ac Qc]
+Seat 3: MULLALY showed [Ad 7d]
+Seat 4: ZAKI showed [9d 6d]
+Seat 5: ROSSITTO showed [8d 5c]
+
+PokerStars Hand #Hhtz56aONI4-0012: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 1901s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (1715000 in chips)
+Seat 2: MULLALY (2755000 in chips)
+Seat 3: ZAKI (975000 in chips)
+Seat 4: ROSSITTO (1130000 in chips)
+Seat 5: LASKOWITZ (3175000 in chips)
+LASKOWITZ: posts the ante 60000
+ROSSITTO: posts small blind 30000
+LASKOWITZ: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to GHEBA [8h 7h]
+Dealt to MULLALY [Qd 4s]
+Dealt to ZAKI [Kd 2d]
+Dealt to ROSSITTO [Th 3h]
+Dealt to LASKOWITZ [9h 8s]
+GHEBA: folds
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: calls 30000
+LASKOWITZ: checks
+*** FLOP *** [9s 5c Js]
+ROSSITTO: checks
+LASKOWITZ: bets 60000
+ROSSITTO: folds
+*** SUMMARY ***
+Board [9s 5c Js]
+Seat 1: GHEBA showed [8h 7h]
+Seat 2: MULLALY showed [Qd 4s]
+Seat 3: ZAKI showed [Kd 2d]
+Seat 4: ROSSITTO showed [Th 3h]
+Seat 5: LASKOWITZ showed [9h 8s]
+
+PokerStars Hand #Hhtz56aONI4-0013: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 2013s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (2755000 in chips)
+Seat 2: ZAKI (975000 in chips)
+Seat 3: ROSSITTO (1070000 in chips)
+Seat 4: LASKOWITZ (3235000 in chips)
+Seat 5: GHEBA (1715000 in chips)
+GHEBA: posts the ante 60000
+LASKOWITZ: posts small blind 30000
+GHEBA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MULLALY [Kd 7c]
+Dealt to ZAKI [6s 3c]
+Dealt to ROSSITTO [As Jd]
+Dealt to LASKOWITZ [Qc 3h]
+Dealt to GHEBA [7d 5h]
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: raises 125000 to 125000
+LASKOWITZ: folds
+GHEBA: calls 65000
+*** FLOP *** [Th 2h 9s]
+GHEBA: checks
+ROSSITTO: checks
+*** TURN *** [Th 2h 9s] [Ks]
+GHEBA: checks
+ROSSITTO: bets 180000
+GHEBA: folds
+*** SUMMARY ***
+Board [Th 2h 9s Ks]
+Seat 1: MULLALY showed [Kd 7c]
+Seat 2: ZAKI showed [6s 3c]
+Seat 3: ROSSITTO showed [As Jd]
+Seat 4: LASKOWITZ showed [Qc 3h]
+Seat 5: GHEBA showed [7d 5h]
+
+PokerStars Hand #Hhtz56aONI4-0014: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 2154s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (975000 in chips)
+Seat 2: ROSSITTO (1285000 in chips)
+Seat 3: LASKOWITZ (3205000 in chips)
+Seat 4: GHEBA (1530000 in chips)
+Seat 5: MULLALY (2755000 in chips)
+MULLALY: posts the ante 60000
+GHEBA: posts small blind 30000
+MULLALY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [9h 4c]
+Dealt to LASKOWITZ [Ac Jd]
+Dealt to GHEBA [7c 3h]
+Dealt to MULLALY [Js 8c]
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: raises 130000 to 130000
+GHEBA: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAKI
+Seat 2: ROSSITTO showed [9h 4c]
+Seat 3: LASKOWITZ showed [Ac Jd]
+Seat 4: GHEBA showed [7c 3h]
+Seat 5: MULLALY showed [Js 8c]
+
+PokerStars Hand #Hhtz56aONI4-0015: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 2212s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ROSSITTO (1285000 in chips)
+Seat 2: LASKOWITZ (3355000 in chips)
+Seat 3: GHEBA (1500000 in chips)
+Seat 4: MULLALY (2635000 in chips)
+Seat 5: ZAKI (975000 in chips)
+ZAKI: posts the ante 60000
+MULLALY: posts small blind 30000
+ZAKI: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Qs 7s]
+Dealt to LASKOWITZ [6d 5h]
+Dealt to GHEBA [Qc Jc]
+Dealt to MULLALY [6s 6h]
+Dealt to ZAKI [Ah 6c]
+ROSSITTO: folds
+LASKOWITZ: folds
+GHEBA: raises 125000 to 125000
+MULLALY: raises 1500000 to 1500000
+ZAKI: folds
+GHEBA: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [Qs 7s]
+Seat 2: LASKOWITZ showed [6d 5h]
+Seat 3: GHEBA showed [Qc Jc]
+Seat 4: MULLALY showed [6s 6h]
+Seat 5: ZAKI showed [Ah 6c]
+
+PokerStars Hand #Hhtz56aONI4-0016: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 2292s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (3355000 in chips)
+Seat 2: GHEBA (1375000 in chips)
+Seat 3: MULLALY (2880000 in chips)
+Seat 4: ZAKI (855000 in chips)
+Seat 5: ROSSITTO (1285000 in chips)
+ROSSITTO: posts the ante 60000
+ZAKI: posts small blind 30000
+ROSSITTO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Qs 4h]
+Dealt to GHEBA [Ad 9s]
+Dealt to MULLALY [8d 7h]
+Dealt to ZAKI [8h 7s]
+Dealt to ROSSITTO [Th 6h]
+LASKOWITZ: folds
+GHEBA: raises 120000 to 120000
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: calls 60000
+*** FLOP *** [5h 6d Jd]
+ROSSITTO: checks
+GHEBA: bets 90000
+ROSSITTO: calls 90000
+*** TURN *** [5h 6d Jd] [2h]
+ROSSITTO: checks
+GHEBA: checks
+*** RIVER *** [5h 6d Jd 2h] [Jc]
+ROSSITTO: bets 225000
+GHEBA: calls 225000
+*** SUMMARY ***
+Board [5h 6d Jd 2h Jc]
+Seat 1: LASKOWITZ showed [Qs 4h]
+Seat 2: GHEBA showed [Ad 9s]
+Seat 3: MULLALY showed [8d 7h]
+Seat 4: ZAKI showed [8h 7s]
+Seat 5: ROSSITTO showed [Th 6h]
+
+PokerStars Hand #Hhtz56aONI4-0017: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (30000/60000) - video 2551s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (940000 in chips)
+Seat 2: MULLALY (2880000 in chips)
+Seat 3: ZAKI (825000 in chips)
+Seat 4: ROSSITTO (1750000 in chips)
+Seat 5: LASKOWITZ (3355000 in chips)
+LASKOWITZ: posts the ante 60000
+ROSSITTO: posts small blind 30000
+LASKOWITZ: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to GHEBA [Kh 2s]
+Dealt to MULLALY [Kd 9c]
+Dealt to ZAKI [9h 4d]
+Dealt to ROSSITTO [Ad 4s]
+Dealt to LASKOWITZ [As Ts]
+GHEBA: folds
+MULLALY: raises 135000 to 135000
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: calls 75000
+*** FLOP *** [Jd 8h Ks]
+LASKOWITZ: checks
+MULLALY: bets 90000
+LASKOWITZ: calls 90000
+*** TURN *** [Jd 8h Ks] [7s]
+LASKOWITZ: checks
+MULLALY: bets 325000
+LASKOWITZ: calls 325000
+*** RIVER *** [Jd 8h Ks 7s] [7c]
+LASKOWITZ: checks
+MULLALY: checks
+*** SUMMARY ***
+Board [Jd 8h Ks 7s 7c]
+Seat 1: GHEBA showed [Kh 2s]
+Seat 2: MULLALY showed [Kd 9c]
+Seat 3: ZAKI showed [9h 4d]
+Seat 4: ROSSITTO showed [Ad 4s]
+Seat 5: LASKOWITZ showed [As Ts]
+
+PokerStars Hand #Hhtz56aONI4-0018: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 2828s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (3520000 in chips)
+Seat 2: ZAKI (825000 in chips)
+Seat 3: ROSSITTO (1720000 in chips)
+Seat 4: LASKOWITZ (2745000 in chips)
+Seat 5: GHEBA (940000 in chips)
+GHEBA: posts the ante 80000
+LASKOWITZ: posts small blind 40000
+GHEBA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MULLALY [9c 7h]
+Dealt to ZAKI [Ks 3c]
+Dealt to ROSSITTO [Jc 7s]
+Dealt to LASKOWITZ [6h 3h]
+Dealt to GHEBA [Js Td]
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: raises 220000 to 220000
+GHEBA: calls 140000
+*** FLOP *** [As Kh 9h]
+LASKOWITZ: bets 130000
+GHEBA: calls 130000
+*** TURN *** [As Kh 9h] [6s]
+LASKOWITZ: bets 510000
+GHEBA: folds
+*** SUMMARY ***
+Board [As Kh 9h 6s]
+Seat 1: MULLALY showed [9c 7h]
+Seat 2: ZAKI showed [Ks 3c]
+Seat 3: ROSSITTO showed [Jc 7s]
+Seat 4: LASKOWITZ showed [6h 3h]
+Seat 5: GHEBA showed [Js Td]
+
+PokerStars Hand #Hhtz56aONI4-0019: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3045s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ZAKI (825000 in chips)
+Seat 2: ROSSITTO (1720000 in chips)
+Seat 3: LASKOWITZ (3175000 in chips)
+Seat 4: GHEBA (510000 in chips)
+Seat 5: MULLALY (3520000 in chips)
+MULLALY: posts the ante 80000
+GHEBA: posts small blind 40000
+MULLALY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ac 6c]
+Dealt to ROSSITTO [Jh Td]
+Dealt to LASKOWITZ [Jd 4d]
+Dealt to GHEBA [Kh 5c]
+Dealt to MULLALY [7d 6h]
+ZAKI: raises 725000 to 725000
+ROSSITTO: folds
+LASKOWITZ: folds
+GHEBA: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Ac 6c]
+Seat 2: ROSSITTO showed [Jh Td]
+Seat 3: LASKOWITZ showed [Jd 4d]
+Seat 4: GHEBA showed [Kh 5c]
+Seat 5: MULLALY showed [7d 6h]
+
+PokerStars Hand #Hhtz56aONI4-0020: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3134s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: ROSSITTO (1720000 in chips)
+Seat 2: LASKOWITZ (3175000 in chips)
+Seat 3: GHEBA (470000 in chips)
+Seat 4: MULLALY (3360000 in chips)
+Seat 5: ZAKI (1025000 in chips)
+ZAKI: posts the ante 80000
+MULLALY: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [5s 5h]
+Dealt to LASKOWITZ [9h 5c]
+Dealt to GHEBA [4s 3s]
+Dealt to MULLALY [Kh Qc]
+Dealt to ZAKI [Ah 5d]
+ROSSITTO: folds
+LASKOWITZ: folds
+GHEBA: folds
+MULLALY: raises 945000 to 945000
+ZAKI: calls 865000 and is all-in
+*** FLOP *** [6c Jd Js]
+MULLALY: checks
+*** TURN *** [6c Jd Js] [3c]
+MULLALY: checks
+*** RIVER *** [6c Jd Js 3c] [9c]
+*** SUMMARY ***
+Board [6c Jd Js 3c 9c]
+Seat 1: ROSSITTO showed [5s 5h]
+Seat 2: LASKOWITZ showed [9h 5c]
+Seat 3: GHEBA showed [4s 3s]
+Seat 4: MULLALY showed [Kh Qc]
+Seat 5: ZAKI showed [Ah 5d]
+
+PokerStars Hand #Hhtz56aONI4-0021: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3322s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LASKOWITZ (3175000 in chips)
+Seat 2: GHEBA (470000 in chips)
+Seat 3: MULLALY (2415000 in chips)
+Seat 4: ZAKI (1970000 in chips)
+Seat 5: ROSSITTO (1720000 in chips)
+ROSSITTO: posts the ante 80000
+ZAKI: posts small blind 40000
+ROSSITTO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [8h 3c]
+Dealt to GHEBA [Qh 8d]
+Dealt to MULLALY [As 3d]
+Dealt to ZAKI [Tc 6d]
+Dealt to ROSSITTO [6c 2h]
+LASKOWITZ: folds
+GHEBA: folds
+MULLALY: raises 160000 to 160000
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [8h 3c]
+Seat 2: GHEBA showed [Qh 8d]
+Seat 3: MULLALY showed [As 3d]
+Seat 4: ZAKI showed [Tc 6d]
+Seat 5: ROSSITTO showed [6c 2h]
+
+PokerStars Hand #Hhtz56aONI4-0022: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3381s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: GHEBA (470000 in chips)
+Seat 2: MULLALY (2615000 in chips)
+Seat 3: ZAKI (1930000 in chips)
+Seat 4: ROSSITTO (1560000 in chips)
+Seat 5: LASKOWITZ (3175000 in chips)
+LASKOWITZ: posts the ante 80000
+ROSSITTO: posts small blind 40000
+LASKOWITZ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to GHEBA [4s 2h]
+Dealt to MULLALY [Kc Qd]
+Dealt to ZAKI [8s 3h]
+Dealt to ROSSITTO [Ah Kd]
+Dealt to LASKOWITZ [Jh Td]
+GHEBA: folds
+MULLALY: raises 180000 to 180000
+ZAKI: folds
+ROSSITTO: raises 1560000 to 1560000 and is all-in
+LASKOWITZ: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: GHEBA showed [4s 2h]
+Seat 2: MULLALY showed [Kc Qd]
+Seat 3: ZAKI showed [8s 3h]
+Seat 4: ROSSITTO showed [Ah Kd]
+Seat 5: LASKOWITZ showed [Jh Td]
+
+PokerStars Hand #Hhtz56aONI4-0023: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3470s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MULLALY (2435000 in chips)
+Seat 2: ZAKI (1930000 in chips)
+Seat 3: ROSSITTO (1900000 in chips)
+Seat 4: LASKOWITZ (3015000 in chips)
+Seat 5: GHEBA (470000 in chips)
+GHEBA: posts the ante 80000
+LASKOWITZ: posts small blind 40000
+GHEBA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qd 5c]
+Dealt to ZAKI [Kc 6d]
+Dealt to ROSSITTO [Js 4d]
+Dealt to LASKOWITZ [Ah 9d]
+Dealt to GHEBA [Td 4c]
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: raises 390000 to 390000
+GHEBA: calls 310000 and is all-in
+*** FLOP *** [3d 5d 8d]
+LASKOWITZ: checks
+*** TURN *** [3d 5d 8d] [Qc]
+LASKOWITZ: checks
+*** RIVER *** [3d 5d 8d Qc] [Ac]
+*** SUMMARY ***
+Board [3d 5d 8d Qc Ac]
+Seat 1: MULLALY showed [Qd 5c]
+Seat 2: ZAKI showed [Kc 6d]
+Seat 3: ROSSITTO showed [Js 4d]
+Seat 4: LASKOWITZ showed [Ah 9d]
+Seat 5: GHEBA showed [Td 4c]
+
+PokerStars Hand #Hhtz56aONI4-0024: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3737s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2060000 in chips)
+Seat 2: LASKOWITZ (3485000 in chips)
+Seat 3: MULLALY (2275000 in chips)
+Seat 4: ZAKI (1930000 in chips)
+ZAKI: posts the ante 80000
+MULLALY: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Ts 4s]
+Dealt to LASKOWITZ [7c 6h]
+Dealt to MULLALY [6c 5h]
+Dealt to ZAKI [8s 5d]
+ROSSITTO: folds
+LASKOWITZ: folds
+MULLALY: calls 40000
+ZAKI: raises 280000 to 280000
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [Ts 4s]
+Seat 2: LASKOWITZ showed [7c 6h]
+Seat 3: MULLALY showed [6c 5h]
+Seat 4: ZAKI showed [8s 5d]
+
+PokerStars Hand #Hhtz56aONI4-0025: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3825s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LASKOWITZ (3485000 in chips)
+Seat 2: MULLALY (2195000 in chips)
+Seat 3: ZAKI (2010000 in chips)
+Seat 4: ROSSITTO (2060000 in chips)
+ROSSITTO: posts the ante 80000
+ZAKI: posts small blind 40000
+ROSSITTO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MULLALY [Jc 6c]
+Dealt to ZAKI [Th 3h]
+Dealt to ROSSITTO [4c 3s]
+LASKOWITZ: folds
+MULLALY: raises 160000 to 160000
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ
+Seat 2: MULLALY showed [Jc 6c]
+Seat 3: ZAKI showed [Th 3h]
+Seat 4: ROSSITTO showed [4c 3s]
+
+PokerStars Hand #Hhtz56aONI4-0026: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3878s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MULLALY (2395000 in chips)
+Seat 2: ZAKI (1970000 in chips)
+Seat 3: ROSSITTO (1900000 in chips)
+Seat 4: LASKOWITZ (3485000 in chips)
+LASKOWITZ: posts the ante 80000
+ROSSITTO: posts small blind 40000
+LASKOWITZ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qh 9s]
+Dealt to ZAKI [8s 6s]
+Dealt to ROSSITTO [Th 2s]
+Dealt to LASKOWITZ [Kd 3d]
+MULLALY: folds
+ZAKI: raises 180000 to 180000
+ROSSITTO: folds
+LASKOWITZ: calls 100000
+*** FLOP *** [6c 7c 6h]
+LASKOWITZ: checks
+ZAKI: bets 140000
+LASKOWITZ: folds
+*** SUMMARY ***
+Board [6c 7c 6h]
+Seat 1: MULLALY showed [Qh 9s]
+Seat 2: ZAKI showed [8s 6s]
+Seat 3: ROSSITTO showed [Th 2s]
+Seat 4: LASKOWITZ showed [Kd 3d]
+
+PokerStars Hand #Hhtz56aONI4-0027: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 3970s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (2270000 in chips)
+Seat 2: ROSSITTO (1860000 in chips)
+Seat 3: LASKOWITZ (3225000 in chips)
+Seat 4: MULLALY (2395000 in chips)
+MULLALY: posts the ante 80000
+LASKOWITZ: posts small blind 40000
+MULLALY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [Js Tc]
+Dealt to ROSSITTO [Ad Kh]
+Dealt to LASKOWITZ [Qc Th]
+Dealt to MULLALY [8c 2d]
+ZAKI: folds
+ROSSITTO: raises 175000 to 175000
+LASKOWITZ: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Js Tc]
+Seat 2: ROSSITTO showed [Ad Kh]
+Seat 3: LASKOWITZ showed [Qc Th]
+Seat 4: MULLALY showed [8c 2d]
+
+PokerStars Hand #Hhtz56aONI4-0028: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 4040s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2060000 in chips)
+Seat 2: LASKOWITZ (3185000 in chips)
+Seat 3: MULLALY (2235000 in chips)
+Seat 4: ZAKI (2270000 in chips)
+ZAKI: posts the ante 80000
+MULLALY: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Kh 8c]
+Dealt to LASKOWITZ [Ks Th]
+Dealt to MULLALY [8s 2c]
+Dealt to ZAKI [8h 5h]
+ROSSITTO: folds
+LASKOWITZ: raises 160000 to 160000
+MULLALY: folds
+ZAKI: calls 80000
+*** FLOP *** [2s 4d Ac]
+ZAKI: checks
+LASKOWITZ: bets 110000
+ZAKI: folds
+*** SUMMARY ***
+Board [2s 4d Ac]
+Seat 1: ROSSITTO showed [Kh 8c]
+Seat 2: LASKOWITZ showed [Ks Th]
+Seat 3: MULLALY showed [8s 2c]
+Seat 4: ZAKI showed [8h 5h]
+
+PokerStars Hand #Hhtz56aONI4-0029: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 4164s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LASKOWITZ (3465000 in chips)
+Seat 2: MULLALY (2195000 in chips)
+Seat 3: ZAKI (2030000 in chips)
+Seat 4: ROSSITTO (2060000 in chips)
+ROSSITTO: posts the ante 80000
+ZAKI: posts small blind 40000
+ROSSITTO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [7c 5d]
+Dealt to MULLALY [Kh 8h]
+Dealt to ZAKI [9c 5h]
+Dealt to ROSSITTO [Jc 9h]
+LASKOWITZ: folds
+MULLALY: raises 160000 to 160000
+ZAKI: folds
+ROSSITTO: calls 80000
+*** FLOP *** [6s Qs 7d]
+ROSSITTO: checks
+MULLALY: bets 200000
+ROSSITTO: folds
+*** SUMMARY ***
+Board [6s Qs 7d]
+Seat 1: LASKOWITZ showed [7c 5d]
+Seat 2: MULLALY showed [Kh 8h]
+Seat 3: ZAKI showed [9c 5h]
+Seat 4: ROSSITTO showed [Jc 9h]
+
+PokerStars Hand #Hhtz56aONI4-0030: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 4275s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MULLALY (2475000 in chips)
+Seat 2: ZAKI (1990000 in chips)
+Seat 3: ROSSITTO (1820000 in chips)
+Seat 4: LASKOWITZ (3465000 in chips)
+LASKOWITZ: posts the ante 80000
+ROSSITTO: posts small blind 40000
+LASKOWITZ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MULLALY [8h 5s]
+Dealt to ZAKI [6c 2s]
+Dealt to ROSSITTO [Jc Th]
+Dealt to LASKOWITZ [9s 2d]
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: calls 40000
+LASKOWITZ: raises 250000 to 250000
+ROSSITTO: calls 170000
+*** FLOP *** [6h 9d Kc]
+ROSSITTO: checks
+LASKOWITZ: checks
+*** TURN *** [6h 9d Kc] [8s]
+ROSSITTO: bets 325000
+LASKOWITZ: calls 325000
+*** RIVER *** [6h 9d Kc 8s] [Td]
+ROSSITTO: checks
+LASKOWITZ: checks
+*** SUMMARY ***
+Board [6h 9d Kc 8s Td]
+Seat 1: MULLALY showed [8h 5s]
+Seat 2: ZAKI showed [6c 2s]
+Seat 3: ROSSITTO showed [Jc Th]
+Seat 4: LASKOWITZ showed [9s 2d]
+
+PokerStars Hand #Hhtz56aONI4-0031: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 4514s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1990000 in chips)
+Seat 2: ROSSITTO (2475000 in chips)
+Seat 3: LASKOWITZ (2810000 in chips)
+Seat 4: MULLALY (2475000 in chips)
+MULLALY: posts the ante 80000
+LASKOWITZ: posts small blind 40000
+MULLALY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [Jd 7c]
+Dealt to ROSSITTO [Th 6h]
+Dealt to LASKOWITZ [Qs 7h]
+Dealt to MULLALY [6d 6c]
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: calls 40000
+MULLALY: checks
+*** FLOP *** [5h Js 5s]
+LASKOWITZ: checks
+MULLALY: checks
+*** TURN *** [5h Js 5s] [6s]
+LASKOWITZ: bets 160000
+MULLALY: calls 160000
+*** RIVER *** [5h Js 5s 6s] [9c]
+LASKOWITZ: bets 520000
+MULLALY: raises 2000000 to 2000000
+LASKOWITZ: folds
+*** SUMMARY ***
+Board [5h Js 5s 6s 9c]
+Seat 1: ZAKI showed [Jd 7c]
+Seat 2: ROSSITTO showed [Th 6h]
+Seat 3: LASKOWITZ showed [Qs 7h]
+Seat 4: MULLALY showed [6d 6c]
+
+PokerStars Hand #Hhtz56aONI4-0032: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 4832s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2475000 in chips)
+Seat 2: LASKOWITZ (2050000 in chips)
+Seat 3: MULLALY (3235000 in chips)
+Seat 4: ZAKI (1990000 in chips)
+ZAKI: posts the ante 80000
+MULLALY: posts small blind 40000
+ZAKI: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [9d 5d]
+Dealt to LASKOWITZ [Ah 3c]
+Dealt to MULLALY [6h 6d]
+Dealt to ZAKI [Td 9c]
+ROSSITTO: folds
+LASKOWITZ: raises 170000 to 170000
+MULLALY: raises 2050000 to 2050000
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [9d 5d]
+Seat 2: LASKOWITZ showed [Ah 3c]
+Seat 3: MULLALY showed [6h 6d]
+Seat 4: ZAKI showed [Td 9c]
+
+PokerStars Hand #Hhtz56aONI4-0033: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 4933s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LASKOWITZ (1880000 in chips)
+Seat 2: MULLALY (3565000 in chips)
+Seat 3: ZAKI (1830000 in chips)
+Seat 4: ROSSITTO (2475000 in chips)
+ROSSITTO: posts the ante 80000
+ZAKI: posts small blind 40000
+ROSSITTO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [Qc 2h]
+Dealt to ROSSITTO [Qs 6s]
+LASKOWITZ: folds
+MULLALY: folds
+ZAKI: calls 40000
+ROSSITTO: checks
+*** FLOP *** [Ts 9h Jc]
+ZAKI: bets 100000
+ROSSITTO: calls 100000
+*** TURN *** [Ts 9h Jc] [2c]
+ZAKI: checks
+ROSSITTO: checks
+*** RIVER *** [Ts 9h Jc 2c] [4d]
+ZAKI: checks
+ROSSITTO: bets 330000
+ZAKI: folds
+*** SUMMARY ***
+Board [Ts 9h Jc 2c 4d]
+Seat 1: LASKOWITZ
+Seat 2: MULLALY
+Seat 3: ZAKI showed [Qc 2h]
+Seat 4: ROSSITTO showed [Qs 6s]
+
+PokerStars Hand #Hhtz56aONI4-0034: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 5129s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MULLALY (3565000 in chips)
+Seat 2: ZAKI (1650000 in chips)
+Seat 3: ROSSITTO (2655000 in chips)
+Seat 4: LASKOWITZ (1880000 in chips)
+LASKOWITZ: posts the ante 80000
+ROSSITTO: posts small blind 40000
+LASKOWITZ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qs Qd]
+Dealt to ZAKI [8d 5c]
+Dealt to ROSSITTO [As 3c]
+Dealt to LASKOWITZ [9d 7h]
+MULLALY: raises 160000 to 160000
+ZAKI: folds
+ROSSITTO: raises 600000 to 600000
+LASKOWITZ: folds
+MULLALY: raises 2655000 to 2655000
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Qs Qd]
+Seat 2: ZAKI showed [8d 5c]
+Seat 3: ROSSITTO showed [As 3c]
+Seat 4: LASKOWITZ showed [9d 7h]
+
+PokerStars Hand #Hhtz56aONI4-0035: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (40000/80000) - video 5228s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1650000 in chips)
+Seat 2: ROSSITTO (2055000 in chips)
+Seat 3: LASKOWITZ (1720000 in chips)
+Seat 4: MULLALY (4325000 in chips)
+MULLALY: posts the ante 80000
+LASKOWITZ: posts small blind 40000
+MULLALY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ZAKI [Jc Th]
+Dealt to ROSSITTO [8s 3c]
+Dealt to LASKOWITZ [8c 4d]
+Dealt to MULLALY [Kh Qc]
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Jc Th]
+Seat 2: ROSSITTO showed [8s 3c]
+Seat 3: LASKOWITZ showed [8c 4d]
+Seat 4: MULLALY showed [Kh Qc]
+
+PokerStars Hand #Hhtz56aONI4-0036: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5339s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2050000 in chips)
+Seat 2: LASKOWITZ (1675000 in chips)
+Seat 3: MULLALY (4375000 in chips)
+Seat 4: ZAKI (1650000 in chips)
+ZAKI: posts the ante 100000
+MULLALY: posts small blind 50000
+ZAKI: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Td 2d]
+Dealt to MULLALY [Tc 8c]
+Dealt to ZAKI [Js 4s]
+ROSSITTO: folds
+LASKOWITZ: folds
+MULLALY: raises 1550000 to 1550000
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO
+Seat 2: LASKOWITZ showed [Td 2d]
+Seat 3: MULLALY showed [Tc 8c]
+Seat 4: ZAKI showed [Js 4s]
+
+PokerStars Hand #Hhtz56aONI4-0037: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5390s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LASKOWITZ (1675000 in chips)
+Seat 2: MULLALY (4575000 in chips)
+Seat 3: ZAKI (1450000 in chips)
+Seat 4: ROSSITTO (2050000 in chips)
+ROSSITTO: posts the ante 100000
+ZAKI: posts small blind 50000
+ROSSITTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [7s 5h]
+Dealt to MULLALY [5d 4d]
+Dealt to ZAKI [Qc 3s]
+Dealt to ROSSITTO [Qs 3h]
+LASKOWITZ: folds
+MULLALY: raises 200000 to 200000
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [7s 5h]
+Seat 2: MULLALY showed [5d 4d]
+Seat 3: ZAKI showed [Qc 3s]
+Seat 4: ROSSITTO showed [Qs 3h]
+
+PokerStars Hand #Hhtz56aONI4-0038: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5470s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MULLALY (4825000 in chips)
+Seat 2: ZAKI (1400000 in chips)
+Seat 3: ROSSITTO (1850000 in chips)
+Seat 4: LASKOWITZ (1675000 in chips)
+LASKOWITZ: posts the ante 100000
+ROSSITTO: posts small blind 50000
+LASKOWITZ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MULLALY [Ac 2h]
+Dealt to ZAKI [Js Jd]
+Dealt to ROSSITTO [Qh Tc]
+Dealt to LASKOWITZ [Ts 2s]
+MULLALY: raises 200000 to 200000
+ZAKI: raises 1300000 to 1300000
+ROSSITTO: folds
+LASKOWITZ: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Ac 2h]
+Seat 2: ZAKI showed [Js Jd]
+Seat 3: ROSSITTO showed [Qh Tc]
+Seat 4: LASKOWITZ showed [Ts 2s]
+
+PokerStars Hand #Hhtz56aONI4-0039: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5531s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1850000 in chips)
+Seat 2: ROSSITTO (1800000 in chips)
+Seat 3: LASKOWITZ (1475000 in chips)
+Seat 4: MULLALY (4625000 in chips)
+MULLALY: posts the ante 100000
+LASKOWITZ: posts small blind 50000
+MULLALY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZAKI [5s 4h]
+Dealt to ROSSITTO [Ad 8d]
+Dealt to LASKOWITZ [Ks 8s]
+Dealt to MULLALY [Qc 6s]
+ZAKI: folds
+ROSSITTO: raises 1000000 to 1000000
+LASKOWITZ: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [5s 4h]
+Seat 2: ROSSITTO showed [Ad 8d]
+Seat 3: LASKOWITZ showed [Ks 8s]
+Seat 4: MULLALY showed [Qc 6s]
+
+PokerStars Hand #Hhtz56aONI4-0040: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5596s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2050000 in chips)
+Seat 2: LASKOWITZ (1425000 in chips)
+Seat 3: MULLALY (4425000 in chips)
+Seat 4: ZAKI (1850000 in chips)
+ZAKI: posts the ante 100000
+MULLALY: posts small blind 50000
+ZAKI: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Ts 4c]
+Dealt to LASKOWITZ [Ac Jh]
+Dealt to MULLALY [As 6d]
+Dealt to ZAKI [Th 2d]
+ROSSITTO: folds
+LASKOWITZ: raises 1425000 to 1425000 and is all-in
+MULLALY: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [Ts 4c]
+Seat 2: LASKOWITZ showed [Ac Jh]
+Seat 3: MULLALY showed [As 6d]
+Seat 4: ZAKI showed [Th 2d]
+
+PokerStars Hand #Hhtz56aONI4-0041: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5658s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LASKOWITZ (1675000 in chips)
+Seat 2: MULLALY (4375000 in chips)
+Seat 3: ZAKI (1650000 in chips)
+Seat 4: ROSSITTO (2050000 in chips)
+ROSSITTO: posts the ante 100000
+ZAKI: posts small blind 50000
+ROSSITTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Kd Js]
+Dealt to MULLALY [Ad Qh]
+Dealt to ZAKI [4s 2h]
+Dealt to ROSSITTO [7h 6c]
+LASKOWITZ: raises 200000 to 200000
+MULLALY: raises 1950000 to 1950000
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Kd Js]
+Seat 2: MULLALY showed [Ad Qh]
+Seat 3: ZAKI showed [4s 2h]
+Seat 4: ROSSITTO showed [7h 6c]
+
+PokerStars Hand #Hhtz56aONI4-0042: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5734s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MULLALY (4825000 in chips)
+Seat 2: ZAKI (1600000 in chips)
+Seat 3: ROSSITTO (1850000 in chips)
+Seat 4: LASKOWITZ (1475000 in chips)
+LASKOWITZ: posts the ante 100000
+ROSSITTO: posts small blind 50000
+LASKOWITZ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MULLALY [Jh 4c]
+Dealt to ZAKI [Qd Ts]
+Dealt to ROSSITTO [Ks 7s]
+Dealt to LASKOWITZ [Qc 2d]
+MULLALY: folds
+ZAKI: raises 225000 to 225000
+ROSSITTO: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Jh 4c]
+Seat 2: ZAKI showed [Qd Ts]
+Seat 3: ROSSITTO showed [Ks 7s]
+Seat 4: LASKOWITZ showed [Qc 2d]
+
+PokerStars Hand #Hhtz56aONI4-0043: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 5815s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (1850000 in chips)
+Seat 2: ROSSITTO (1800000 in chips)
+Seat 3: LASKOWITZ (1275000 in chips)
+Seat 4: MULLALY (4825000 in chips)
+MULLALY: posts the ante 100000
+LASKOWITZ: posts small blind 50000
+MULLALY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZAKI [Qd Qc]
+Dealt to ROSSITTO [6s 5h]
+Dealt to LASKOWITZ [Kc 4s]
+Dealt to MULLALY [Qs 8s]
+ZAKI: raises 200000 to 200000
+ROSSITTO: folds
+LASKOWITZ: folds
+MULLALY: calls 100000
+*** FLOP *** [6d 6h Ks]
+MULLALY: checks
+ZAKI: bets 100000
+MULLALY: raises 275000 to 275000
+ZAKI: calls 175000
+*** TURN *** [6d 6h Ks] [Td]
+MULLALY: checks
+ZAKI: checks
+*** RIVER *** [6d 6h Ks Td] [2s]
+MULLALY: checks
+ZAKI: checks
+*** SUMMARY ***
+Board [6d 6h Ks Td 2s]
+Seat 1: ZAKI showed [Qd Qc]
+Seat 2: ROSSITTO showed [6s 5h]
+Seat 3: LASKOWITZ showed [Kc 4s]
+Seat 4: MULLALY showed [Qs 8s]
+
+PokerStars Hand #Hhtz56aONI4-0044: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6043s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (1800000 in chips)
+Seat 2: LASKOWITZ (1225000 in chips)
+Seat 3: MULLALY (4250000 in chips)
+Seat 4: ZAKI (2475000 in chips)
+ZAKI: posts the ante 100000
+MULLALY: posts small blind 50000
+ZAKI: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [6c 3s]
+Dealt to LASKOWITZ [8d 8c]
+Dealt to MULLALY [6h 5h]
+Dealt to ZAKI [4d 2h]
+ROSSITTO: folds
+LASKOWITZ: raises 1225000 to 1225000 and is all-in
+MULLALY: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [6c 3s]
+Seat 2: LASKOWITZ showed [8d 8c]
+Seat 3: MULLALY showed [6h 5h]
+Seat 4: ZAKI showed [4d 2h]
+
+PokerStars Hand #Hhtz56aONI4-0045: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6100s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LASKOWITZ (1475000 in chips)
+Seat 2: MULLALY (4200000 in chips)
+Seat 3: ZAKI (2275000 in chips)
+Seat 4: ROSSITTO (1800000 in chips)
+ROSSITTO: posts the ante 100000
+ZAKI: posts small blind 50000
+ROSSITTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Kc 7h]
+Dealt to MULLALY [As Qc]
+Dealt to ROSSITTO [Td 5h]
+LASKOWITZ: folds
+MULLALY: raises 200000 to 200000
+ZAKI: folds
+ROSSITTO: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Kc 7h]
+Seat 2: MULLALY showed [As Qc]
+Seat 3: ZAKI
+Seat 4: ROSSITTO showed [Td 5h]
+
+PokerStars Hand #Hhtz56aONI4-0046: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6157s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MULLALY (4450000 in chips)
+Seat 2: ZAKI (2225000 in chips)
+Seat 3: ROSSITTO (1600000 in chips)
+Seat 4: LASKOWITZ (1475000 in chips)
+LASKOWITZ: posts the ante 100000
+ROSSITTO: posts small blind 50000
+LASKOWITZ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MULLALY [8h 2c]
+Dealt to ZAKI [Ad 5s]
+Dealt to ROSSITTO [Js Ts]
+Dealt to LASKOWITZ [Tc 5d]
+MULLALY: folds
+ZAKI: raises 225000 to 225000
+ROSSITTO: raises 1600000 to 1600000 and is all-in
+LASKOWITZ: folds
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [8h 2c]
+Seat 2: ZAKI showed [Ad 5s]
+Seat 3: ROSSITTO showed [Js Ts]
+Seat 4: LASKOWITZ showed [Tc 5d]
+
+PokerStars Hand #Hhtz56aONI4-0047: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6228s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ZAKI (2000000 in chips)
+Seat 2: ROSSITTO (2025000 in chips)
+Seat 3: LASKOWITZ (1275000 in chips)
+Seat 4: MULLALY (4450000 in chips)
+MULLALY: posts the ante 100000
+LASKOWITZ: posts small blind 50000
+MULLALY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZAKI [5h 3h]
+Dealt to ROSSITTO [Qh 3d]
+Dealt to MULLALY [Qs Th]
+ZAKI: folds
+ROSSITTO: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [5h 3h]
+Seat 2: ROSSITTO showed [Qh 3d]
+Seat 3: LASKOWITZ
+Seat 4: MULLALY showed [Qs Th]
+
+PokerStars Hand #Hhtz56aONI4-0048: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6272s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: ROSSITTO (2025000 in chips)
+Seat 2: LASKOWITZ (1225000 in chips)
+Seat 3: MULLALY (4500000 in chips)
+Seat 4: ZAKI (2000000 in chips)
+ZAKI: posts the ante 100000
+MULLALY: posts small blind 50000
+ZAKI: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ROSSITTO [Jd 8h]
+Dealt to LASKOWITZ [Jh 2s]
+Dealt to MULLALY [Ks 8s]
+Dealt to ZAKI [Th 3c]
+ROSSITTO: folds
+LASKOWITZ: folds
+MULLALY: raises 1900000 to 1900000
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ROSSITTO showed [Jd 8h]
+Seat 2: LASKOWITZ showed [Jh 2s]
+Seat 3: MULLALY showed [Ks 8s]
+Seat 4: ZAKI showed [Th 3c]
+
+PokerStars Hand #Hhtz56aONI4-0049: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6341s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LASKOWITZ (1225000 in chips)
+Seat 2: MULLALY (4700000 in chips)
+Seat 3: ZAKI (1800000 in chips)
+Seat 4: ROSSITTO (2025000 in chips)
+ROSSITTO: posts the ante 100000
+ZAKI: posts small blind 50000
+ROSSITTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Js 8h]
+Dealt to MULLALY [4h 3h]
+Dealt to ZAKI [Qc 6s]
+Dealt to ROSSITTO [6d 4s]
+LASKOWITZ: folds
+MULLALY: folds
+ZAKI: calls 50000
+ROSSITTO: checks
+*** FLOP *** [8c 5d Kd]
+ZAKI: checks
+ROSSITTO: bets 100000
+ZAKI: folds
+*** SUMMARY ***
+Board [8c 5d Kd]
+Seat 1: LASKOWITZ showed [Js 8h]
+Seat 2: MULLALY showed [4h 3h]
+Seat 3: ZAKI showed [Qc 6s]
+Seat 4: ROSSITTO showed [6d 4s]
+
+PokerStars Hand #Hhtz56aONI4-0050: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6443s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MULLALY (4700000 in chips)
+Seat 2: ZAKI (1700000 in chips)
+Seat 3: ROSSITTO (2125000 in chips)
+Seat 4: LASKOWITZ (1225000 in chips)
+LASKOWITZ: posts the ante 100000
+ROSSITTO: posts small blind 50000
+LASKOWITZ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MULLALY [Ts 2d]
+Dealt to ZAKI [9c 5h]
+Dealt to ROSSITTO [Th 3s]
+Dealt to LASKOWITZ [Qc 7c]
+MULLALY: folds
+ZAKI: folds
+ROSSITTO: raises 275000 to 275000
+LASKOWITZ: calls 175000
+*** FLOP *** [3c 8s 2c]
+ROSSITTO: bets 150000
+LASKOWITZ: calls 150000
+*** TURN *** [3c 8s 2c] [Tc]
+ROSSITTO: bets 700000
+LASKOWITZ: calls 700000 and is all-in
+*** RIVER *** [3c 8s 2c Tc] [Jc]
+*** SUMMARY ***
+Board [3c 8s 2c Tc Jc]
+Seat 1: MULLALY showed [Ts 2d]
+Seat 2: ZAKI showed [9c 5h]
+Seat 3: ROSSITTO showed [Th 3s]
+Seat 4: LASKOWITZ showed [Qc 7c]
+
+PokerStars Hand #Hhtz56aONI4-0051: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6833s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LASKOWITZ (3550000 in chips)
+Seat 2: MULLALY (4500000 in chips)
+Seat 3: ZAKI (1700000 in chips)
+ZAKI: posts the ante 100000
+MULLALY: posts small blind 50000
+ZAKI: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Qc Jd]
+Dealt to MULLALY [Kh Jc]
+Dealt to ZAKI [Kc Qh]
+LASKOWITZ: raises 200000 to 200000
+MULLALY: raises 700000 to 700000
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Qc Jd]
+Seat 2: MULLALY showed [Kh Jc]
+Seat 3: ZAKI showed [Kc Qh]
+
+PokerStars Hand #Hhtz56aONI4-0052: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6909s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (4900000 in chips)
+Seat 2: ZAKI (1500000 in chips)
+Seat 3: LASKOWITZ (3350000 in chips)
+LASKOWITZ: posts the ante 100000
+ZAKI: posts small blind 50000
+LASKOWITZ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MULLALY [Ah 9c]
+Dealt to ZAKI [6s 3h]
+Dealt to LASKOWITZ [Ts 3d]
+MULLALY: raises 200000 to 200000
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Ah 9c]
+Seat 2: ZAKI showed [6s 3h]
+Seat 3: LASKOWITZ showed [Ts 3d]
+
+PokerStars Hand #Hhtz56aONI4-0053: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 6959s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1450000 in chips)
+Seat 2: LASKOWITZ (3150000 in chips)
+Seat 3: MULLALY (5150000 in chips)
+MULLALY: posts the ante 100000
+LASKOWITZ: posts small blind 50000
+MULLALY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZAKI [9s 5d]
+Dealt to LASKOWITZ [Ac Td]
+Dealt to MULLALY [Ts 6d]
+ZAKI: folds
+LASKOWITZ: calls 50000
+MULLALY: checks
+*** FLOP *** [Tc 7s Kh]
+LASKOWITZ: checks
+MULLALY: checks
+*** TURN *** [Tc 7s Kh] [Jd]
+LASKOWITZ: checks
+MULLALY: checks
+*** RIVER *** [Tc 7s Kh Jd] [Ah]
+LASKOWITZ: bets 200000
+MULLALY: folds
+*** SUMMARY ***
+Board [Tc 7s Kh Jd Ah]
+Seat 1: ZAKI showed [9s 5d]
+Seat 2: LASKOWITZ showed [Ac Td]
+Seat 3: MULLALY showed [Ts 6d]
+
+PokerStars Hand #Hhtz56aONI4-0054: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 7179s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LASKOWITZ (3350000 in chips)
+Seat 2: MULLALY (4950000 in chips)
+Seat 3: ZAKI (1450000 in chips)
+ZAKI: posts the ante 100000
+MULLALY: posts small blind 50000
+ZAKI: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Ad Qs]
+Dealt to ZAKI [8c 4c]
+LASKOWITZ: raises 200000 to 200000
+MULLALY: folds
+ZAKI: calls 100000
+*** FLOP *** [2d Qd Qh]
+ZAKI: checks
+LASKOWITZ: bets 100000
+ZAKI: raises 350000 to 350000
+LASKOWITZ: calls 250000
+*** TURN *** [2d Qd Qh] [5s]
+ZAKI: checks
+LASKOWITZ: checks
+*** RIVER *** [2d Qd Qh 5s] [6c]
+ZAKI: checks
+LASKOWITZ: bets 800000
+ZAKI: folds
+*** SUMMARY ***
+Board [2d Qd Qh 5s 6c]
+Seat 1: LASKOWITZ showed [Ad Qs]
+Seat 2: MULLALY
+Seat 3: ZAKI showed [8c 4c]
+
+PokerStars Hand #Hhtz56aONI4-0055: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 7393s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (4900000 in chips)
+Seat 2: ZAKI (800000 in chips)
+Seat 3: LASKOWITZ (4050000 in chips)
+LASKOWITZ: posts the ante 100000
+ZAKI: posts small blind 50000
+LASKOWITZ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MULLALY [As 7c]
+Dealt to ZAKI [Qs 4c]
+Dealt to LASKOWITZ [9d 6h]
+MULLALY: raises 200000 to 200000
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [As 7c]
+Seat 2: ZAKI showed [Qs 4c]
+Seat 3: LASKOWITZ showed [9d 6h]
+
+PokerStars Hand #Hhtz56aONI4-0056: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 7452s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (750000 in chips)
+Seat 2: LASKOWITZ (3850000 in chips)
+Seat 3: MULLALY (5150000 in chips)
+MULLALY: posts the ante 100000
+LASKOWITZ: posts small blind 50000
+MULLALY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZAKI [7h 5s]
+Dealt to LASKOWITZ [Kh 7d]
+Dealt to MULLALY [9s 7s]
+ZAKI: folds
+LASKOWITZ: calls 50000
+MULLALY: checks
+*** FLOP *** [5h 5d 7c]
+LASKOWITZ: checks
+MULLALY: bets 100000
+LASKOWITZ: calls 100000
+*** TURN *** [5h 5d 7c] [3c]
+LASKOWITZ: checks
+MULLALY: bets 300000
+LASKOWITZ: calls 300000
+*** RIVER *** [5h 5d 7c 3c] [9h]
+LASKOWITZ: checks
+MULLALY: bets 700000
+LASKOWITZ: calls 700000
+*** SUMMARY ***
+Board [5h 5d 7c 3c 9h]
+Seat 1: ZAKI showed [7h 5s]
+Seat 2: LASKOWITZ showed [Kh 7d]
+Seat 3: MULLALY showed [9s 7s]
+
+PokerStars Hand #Hhtz56aONI4-0057: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 7753s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LASKOWITZ (2650000 in chips)
+Seat 2: MULLALY (6350000 in chips)
+Seat 3: ZAKI (750000 in chips)
+ZAKI: posts the ante 100000
+MULLALY: posts small blind 50000
+ZAKI: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Kh Jc]
+Dealt to MULLALY [As Ac]
+Dealt to ZAKI [Kd 7c]
+LASKOWITZ: raises 250000 to 250000
+MULLALY: raises 600000 to 600000
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Kh Jc]
+Seat 2: MULLALY showed [As Ac]
+Seat 3: ZAKI showed [Kd 7c]
+
+PokerStars Hand #Hhtz56aONI4-0058: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 7850s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (6800000 in chips)
+Seat 2: ZAKI (550000 in chips)
+Seat 3: LASKOWITZ (2400000 in chips)
+LASKOWITZ: posts the ante 100000
+ZAKI: posts small blind 50000
+LASKOWITZ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qd Tc]
+Dealt to ZAKI [6s 2c]
+Dealt to LASKOWITZ [As Jd]
+MULLALY: raises 200000 to 200000
+ZAKI: folds
+LASKOWITZ: raises 2300000 to 2300000 and is all-in
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Qd Tc]
+Seat 2: ZAKI showed [6s 2c]
+Seat 3: LASKOWITZ showed [As Jd]
+
+PokerStars Hand #Hhtz56aONI4-0059: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (50000/100000) - video 7946s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (500000 in chips)
+Seat 2: LASKOWITZ (2650000 in chips)
+Seat 3: MULLALY (6600000 in chips)
+MULLALY: posts the ante 100000
+LASKOWITZ: posts small blind 50000
+MULLALY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZAKI [3s 3c]
+Dealt to LASKOWITZ [Ah 4h]
+Dealt to MULLALY [7s 2s]
+ZAKI: raises 400000 to 400000
+LASKOWITZ: calls 350000
+MULLALY: folds
+*** FLOP *** [9c 9d 3h]
+LASKOWITZ: bets 100000
+ZAKI: calls 100000 and is all-in
+*** SUMMARY ***
+Board [9c 9d 3h]
+Seat 1: ZAKI showed [3s 3c]
+Seat 2: LASKOWITZ showed [Ah 4h]
+Seat 3: MULLALY showed [7s 2s]
+
+PokerStars Hand #Hhtz56aONI4-0060: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8095s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LASKOWITZ (2150000 in chips)
+Seat 2: MULLALY (6400000 in chips)
+Seat 3: ZAKI (1200000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Kh 9c]
+Dealt to MULLALY [Ks 3d]
+Dealt to ZAKI [8h 5s]
+LASKOWITZ: folds
+MULLALY: raises 1075000 to 1075000
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Kh 9c]
+Seat 2: MULLALY showed [Ks 3d]
+Seat 3: ZAKI showed [8h 5s]
+
+PokerStars Hand #Hhtz56aONI4-0061: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8154s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (6650000 in chips)
+Seat 2: ZAKI (950000 in chips)
+Seat 3: LASKOWITZ (2150000 in chips)
+LASKOWITZ: posts the ante 125000
+ZAKI: posts small blind 75000
+LASKOWITZ: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MULLALY [Ah 7d]
+Dealt to ZAKI [7h 2d]
+Dealt to LASKOWITZ [9d 5h]
+MULLALY: raises 2025000 to 2025000
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [Ah 7d]
+Seat 2: ZAKI showed [7h 2d]
+Seat 3: LASKOWITZ showed [9d 5h]
+
+PokerStars Hand #Hhtz56aONI4-0062: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8210s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (875000 in chips)
+Seat 2: LASKOWITZ (1900000 in chips)
+Seat 3: MULLALY (6975000 in chips)
+MULLALY: posts the ante 125000
+LASKOWITZ: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [9c 4h]
+Dealt to LASKOWITZ [9s 3c]
+Dealt to MULLALY [5c 2h]
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [9c 4h]
+Seat 2: LASKOWITZ showed [9s 3c]
+Seat 3: MULLALY showed [5c 2h]
+
+PokerStars Hand #Hhtz56aONI4-0063: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8254s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LASKOWITZ (1825000 in chips)
+Seat 2: MULLALY (7050000 in chips)
+Seat 3: ZAKI (875000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Kh 7s]
+Dealt to MULLALY [Th 8d]
+Dealt to ZAKI [Jh 2s]
+LASKOWITZ: folds
+MULLALY: raises 750000 to 750000
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [Kh 7s]
+Seat 2: MULLALY showed [Th 8d]
+Seat 3: ZAKI showed [Jh 2s]
+
+PokerStars Hand #Hhtz56aONI4-0064: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8346s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (7300000 in chips)
+Seat 2: ZAKI (625000 in chips)
+Seat 3: LASKOWITZ (1825000 in chips)
+LASKOWITZ: posts the ante 125000
+ZAKI: posts small blind 75000
+LASKOWITZ: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MULLALY [Th 3h]
+Dealt to ZAKI [Ad 6c]
+Dealt to LASKOWITZ [Kd 3s]
+MULLALY: raises 250000 to 250000
+ZAKI: raises 525000 to 525000
+LASKOWITZ: folds
+MULLALY: raises 625000 to 625000
+ZAKI: calls 100000 and is all-in
+*** FLOP *** [Qc Js Qd]
+MULLALY: checks
+*** TURN *** [Qc Js Qd] [Qs]
+MULLALY: checks
+*** SUMMARY ***
+Board [Qc Js Qd Qs]
+Seat 1: MULLALY showed [Th 3h]
+Seat 2: ZAKI showed [Ad 6c]
+Seat 3: LASKOWITZ showed [Kd 3s]
+
+PokerStars Hand #Hhtz56aONI4-0065: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8487s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1500000 in chips)
+Seat 2: LASKOWITZ (1575000 in chips)
+Seat 3: MULLALY (6675000 in chips)
+MULLALY: posts the ante 125000
+LASKOWITZ: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ac Qc]
+Dealt to LASKOWITZ [Js 8s]
+Dealt to MULLALY [8d 6h]
+ZAKI: raises 1400000 to 1400000
+LASKOWITZ: folds
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [Ac Qc]
+Seat 2: LASKOWITZ showed [Js 8s]
+Seat 3: MULLALY showed [8d 6h]
+
+PokerStars Hand #Hhtz56aONI4-0066: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8535s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LASKOWITZ (1500000 in chips)
+Seat 2: MULLALY (6425000 in chips)
+Seat 3: ZAKI (1825000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [8c 6d]
+Dealt to MULLALY [Jh 6s]
+Dealt to ZAKI [Tc 5d]
+LASKOWITZ: folds
+MULLALY: raises 300000 to 300000
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: LASKOWITZ showed [8c 6d]
+Seat 2: MULLALY showed [Jh 6s]
+Seat 3: ZAKI showed [Tc 5d]
+
+PokerStars Hand #Hhtz56aONI4-0067: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8608s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (6675000 in chips)
+Seat 2: ZAKI (1575000 in chips)
+Seat 3: LASKOWITZ (1500000 in chips)
+LASKOWITZ: posts the ante 125000
+ZAKI: posts small blind 75000
+LASKOWITZ: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ac Tc]
+Dealt to LASKOWITZ [Th 2c]
+MULLALY: folds
+ZAKI: raises 1375000 to 1375000
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: MULLALY
+Seat 2: ZAKI showed [Ac Tc]
+Seat 3: LASKOWITZ showed [Th 2c]
+
+PokerStars Hand #Hhtz56aONI4-0068: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8645s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (1825000 in chips)
+Seat 2: LASKOWITZ (1250000 in chips)
+Seat 3: MULLALY (6675000 in chips)
+MULLALY: posts the ante 125000
+LASKOWITZ: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [7c 3c]
+Dealt to LASKOWITZ [Qc 5h]
+Dealt to MULLALY [9d 6s]
+ZAKI: folds
+LASKOWITZ: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [7c 3c]
+Seat 2: LASKOWITZ showed [Qc 5h]
+Seat 3: MULLALY showed [9d 6s]
+
+PokerStars Hand #Hhtz56aONI4-0069: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8718s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LASKOWITZ (1175000 in chips)
+Seat 2: MULLALY (6750000 in chips)
+Seat 3: ZAKI (1825000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [7d 4c]
+Dealt to MULLALY [Th 6h]
+Dealt to ZAKI [Ac 5h]
+LASKOWITZ: folds
+MULLALY: raises 1700000 to 1700000
+ZAKI: calls 1575000 and is all-in
+*** FLOP *** [Ks 9d Qh]
+MULLALY: checks
+*** TURN *** [Ks 9d Qh] [Qc]
+MULLALY: checks
+*** RIVER *** [Ks 9d Qh Qc] [Qd]
+*** SUMMARY ***
+Board [Ks 9d Qh Qc Qd]
+Seat 1: LASKOWITZ showed [7d 4c]
+Seat 2: MULLALY showed [Th 6h]
+Seat 3: ZAKI showed [Ac 5h]
+
+PokerStars Hand #Hhtz56aONI4-0070: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 8901s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (5050000 in chips)
+Seat 2: ZAKI (3525000 in chips)
+Seat 3: LASKOWITZ (1175000 in chips)
+LASKOWITZ: posts the ante 125000
+ZAKI: posts small blind 75000
+LASKOWITZ: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MULLALY [Td 4s]
+Dealt to ZAKI [Qs 7h]
+Dealt to LASKOWITZ [Ac Kh]
+MULLALY: folds
+ZAKI: raises 1050000 to 1050000
+LASKOWITZ: calls 925000 and is all-in
+*** FLOP *** [2d 8d 7s]
+ZAKI: checks
+*** TURN *** [2d 8d 7s] [6c]
+ZAKI: checks
+*** RIVER *** [2d 8d 7s 6c] [Js]
+*** SUMMARY ***
+Board [2d 8d 7s 6c Js]
+Seat 1: MULLALY showed [Td 4s]
+Seat 2: ZAKI showed [Qs 7h]
+Seat 3: LASKOWITZ showed [Ac Kh]
+
+PokerStars Hand #Hhtz56aONI4-0071: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 9197s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (4700000 in chips)
+Seat 2: MULLALY (5050000 in chips)
+MULLALY: posts the ante 125000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [6d 5c]
+Dealt to MULLALY [8h 4c]
+ZAKI: calls 50000
+MULLALY: checks
+*** FLOP *** [Th Ts 9s]
+MULLALY: checks
+ZAKI: bets 150000
+MULLALY: folds
+*** SUMMARY ***
+Board [Th Ts 9s]
+Seat 1: ZAKI showed [6d 5c]
+Seat 2: MULLALY showed [8h 4c]
+
+PokerStars Hand #Hhtz56aONI4-0072: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 9271s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (4800000 in chips)
+Seat 2: ZAKI (4950000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MULLALY [Kh Jd]
+Dealt to ZAKI [Kd 7d]
+MULLALY: raises 300000 to 300000
+ZAKI: calls 175000
+*** FLOP *** [Qh 2s Th]
+ZAKI: checks
+MULLALY: bets 500000
+ZAKI: folds
+*** SUMMARY ***
+Board [Qh 2s Th]
+Seat 1: MULLALY showed [Kh Jd]
+Seat 2: ZAKI showed [Kd 7d]
+
+PokerStars Hand #Hhtz56aONI4-0073: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 9367s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (4525000 in chips)
+Seat 2: MULLALY (5225000 in chips)
+MULLALY: posts the ante 125000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ah 4h]
+Dealt to MULLALY [Qh 8h]
+ZAKI: raises 300000 to 300000
+MULLALY: calls 175000
+*** FLOP *** [Jd 4d 9c]
+MULLALY: checks
+ZAKI: bets 350000
+MULLALY: calls 350000
+*** TURN *** [Jd 4d 9c] [8s]
+MULLALY: checks
+ZAKI: checks
+*** RIVER *** [Jd 4d 9c 8s] [3c]
+MULLALY: bets 150000
+ZAKI: calls 150000
+*** SUMMARY ***
+Board [Jd 4d 9c 8s 3c]
+Seat 1: ZAKI showed [Ah 4h]
+Seat 2: MULLALY showed [Qh 8h]
+
+PokerStars Hand #Hhtz56aONI4-0074: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 9585s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (6025000 in chips)
+Seat 2: ZAKI (3725000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MULLALY [8d 7c]
+Dealt to ZAKI [Kh 5d]
+MULLALY: calls 50000
+ZAKI: checks
+*** FLOP *** [As Qd 3d]
+ZAKI: checks
+MULLALY: bets 125000
+ZAKI: calls 125000
+*** TURN *** [As Qd 3d] [8c]
+ZAKI: checks
+MULLALY: checks
+*** RIVER *** [As Qd 3d 8c] [3s]
+ZAKI: checks
+MULLALY: checks
+*** SUMMARY ***
+Board [As Qd 3d 8c 3s]
+Seat 1: MULLALY showed [8d 7c]
+Seat 2: ZAKI showed [Kh 5d]
+
+PokerStars Hand #Hhtz56aONI4-0075: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 9734s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (3350000 in chips)
+Seat 2: MULLALY (6400000 in chips)
+MULLALY: posts the ante 125000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [8d 8c]
+Dealt to MULLALY [6d 4h]
+ZAKI: raises 300000 to 300000
+MULLALY: calls 175000
+*** FLOP *** [Jd 7s Qh]
+MULLALY: checks
+ZAKI: checks
+*** TURN *** [Jd 7s Qh] [Th]
+MULLALY: checks
+ZAKI: checks
+*** RIVER *** [Jd 7s Qh Th] [4s]
+MULLALY: checks
+ZAKI: checks
+*** SUMMARY ***
+Board [Jd 7s Qh Th 4s]
+Seat 1: ZAKI showed [8d 8c]
+Seat 2: MULLALY showed [6d 4h]
+
+PokerStars Hand #Hhtz56aONI4-0076: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 9850s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (5975000 in chips)
+Seat 2: ZAKI (3775000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MULLALY [6s 4h]
+Dealt to ZAKI [Jc 9s]
+MULLALY: calls 50000
+ZAKI: checks
+*** FLOP *** [Ah Jh 9d]
+ZAKI: checks
+MULLALY: checks
+*** TURN *** [Ah Jh 9d] [Qc]
+ZAKI: bets 275000
+MULLALY: folds
+*** SUMMARY ***
+Board [Ah Jh 9d Qc]
+Seat 1: MULLALY showed [6s 4h]
+Seat 2: ZAKI showed [Jc 9s]
+
+PokerStars Hand #Hhtz56aONI4-0077: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 9949s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (3900000 in chips)
+Seat 2: MULLALY (5850000 in chips)
+MULLALY: posts the ante 125000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [8h 3h]
+Dealt to MULLALY [Qd 7h]
+ZAKI: calls 50000
+MULLALY: raises 425000 to 425000
+ZAKI: calls 300000
+*** FLOP *** [4d Tc 2h]
+MULLALY: bets 450000
+ZAKI: folds
+*** SUMMARY ***
+Board [4d Tc 2h]
+Seat 1: ZAKI showed [8h 3h]
+Seat 2: MULLALY showed [Qd 7h]
+
+PokerStars Hand #Hhtz56aONI4-0078: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 10094s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (6275000 in chips)
+Seat 2: ZAKI (3475000 in chips)
+ZAKI: posts the ante 125000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qc 9c]
+Dealt to ZAKI [6d 6c]
+MULLALY: raises 300000 to 300000
+ZAKI: raises 950000 to 950000
+MULLALY: calls 650000
+*** FLOP *** [2h 4s Ad]
+ZAKI: bets 500000
+MULLALY: folds
+*** SUMMARY ***
+Board [2h 4s Ad]
+Seat 1: MULLALY showed [Qc 9c]
+Seat 2: ZAKI showed [6d 6c]
+
+PokerStars Hand #Hhtz56aONI4-0079: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/125000) - video 10266s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (4425000 in chips)
+Seat 2: MULLALY (5325000 in chips)
+MULLALY: posts the ante 125000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to ZAKI [5c 3d]
+Dealt to MULLALY [Ks 8c]
+ZAKI: calls 50000
+MULLALY: checks
+*** FLOP *** [2s Kc 7c]
+MULLALY: checks
+ZAKI: bets 175000
+MULLALY: raises 425000 to 425000
+ZAKI: folds
+*** SUMMARY ***
+Board [2s Kc 7c]
+Seat 1: ZAKI showed [5c 3d]
+Seat 2: MULLALY showed [Ks 8c]
+
+PokerStars Hand #Hhtz56aONI4-0080: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 10381s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (5625000 in chips)
+Seat 2: ZAKI (4125000 in chips)
+ZAKI: posts the ante 150000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MULLALY [Ac Qh]
+Dealt to ZAKI [5h 4h]
+MULLALY: calls 75000
+ZAKI: checks
+*** FLOP *** [Tc Ks 2s]
+ZAKI: checks
+MULLALY: bets 150000
+ZAKI: folds
+*** SUMMARY ***
+Board [Tc Ks 2s]
+Seat 1: MULLALY showed [Ac Qh]
+Seat 2: ZAKI showed [5h 4h]
+
+PokerStars Hand #Hhtz56aONI4-0081: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 10465s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (3825000 in chips)
+Seat 2: MULLALY (5925000 in chips)
+MULLALY: posts the ante 150000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ZAKI [Kd Qc]
+Dealt to MULLALY [Js 4c]
+ZAKI: raises 400000 to 400000
+MULLALY: calls 250000
+*** FLOP *** [Ac 9d 8h]
+MULLALY: checks
+ZAKI: checks
+*** TURN *** [Ac 9d 8h] [4s]
+MULLALY: checks
+ZAKI: checks
+*** RIVER *** [Ac 9d 8h 4s] [Jh]
+MULLALY: bets 625000
+ZAKI: calls 625000
+*** SUMMARY ***
+Board [Ac 9d 8h 4s Jh]
+Seat 1: ZAKI showed [Kd Qc]
+Seat 2: MULLALY showed [Js 4c]
+
+PokerStars Hand #Hhtz56aONI4-0082: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 10724s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (6950000 in chips)
+Seat 2: ZAKI (2800000 in chips)
+ZAKI: posts the ante 150000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MULLALY [7h 5h]
+Dealt to ZAKI [Qh 3d]
+MULLALY: calls 75000
+ZAKI: checks
+*** FLOP *** [3h 5d 7c]
+ZAKI: checks
+MULLALY: bets 300000
+ZAKI: calls 300000
+*** TURN *** [3h 5d 7c] [7d]
+ZAKI: checks
+MULLALY: checks
+*** RIVER *** [3h 5d 7c 7d] [8c]
+ZAKI: checks
+MULLALY: bets 700000
+ZAKI: folds
+*** SUMMARY ***
+Board [3h 5d 7c 7d 8c]
+Seat 1: MULLALY showed [7h 5h]
+Seat 2: ZAKI showed [Qh 3d]
+
+PokerStars Hand #Hhtz56aONI4-0083: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 10954s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (2200000 in chips)
+Seat 2: MULLALY (7550000 in chips)
+MULLALY: posts the ante 150000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ZAKI [8d 5s]
+Dealt to MULLALY [As Ad]
+ZAKI: calls 75000
+MULLALY: raises 425000 to 425000
+ZAKI: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [8d 5s]
+Seat 2: MULLALY showed [As Ad]
+
+PokerStars Hand #Hhtz56aONI4-0084: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11014s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (7700000 in chips)
+Seat 2: ZAKI (2050000 in chips)
+ZAKI: posts the ante 150000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MULLALY [Jd 9h]
+Dealt to ZAKI [Th 8c]
+MULLALY: calls 75000
+ZAKI: checks
+*** FLOP *** [5h Kc 8h]
+ZAKI: checks
+MULLALY: checks
+*** TURN *** [5h Kc 8h] [2h]
+ZAKI: bets 200000
+MULLALY: calls 200000
+*** RIVER *** [5h Kc 8h 2h] [7c]
+ZAKI: bets 500000
+MULLALY: folds
+*** SUMMARY ***
+Board [5h Kc 8h 2h 7c]
+Seat 1: MULLALY showed [Jd 9h]
+Seat 2: ZAKI showed [Th 8c]
+
+PokerStars Hand #Hhtz56aONI4-0085: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11183s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (2400000 in chips)
+Seat 2: MULLALY (7350000 in chips)
+MULLALY: posts the ante 150000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ZAKI [Kh 6d]
+Dealt to MULLALY [4s 3c]
+ZAKI: calls 75000
+MULLALY: checks
+*** FLOP *** [7s 4h 8h]
+MULLALY: checks
+ZAKI: checks
+*** TURN *** [7s 4h 8h] [2h]
+MULLALY: checks
+ZAKI: checks
+*** RIVER *** [7s 4h 8h 2h] [Ah]
+MULLALY: checks
+ZAKI: bets 275000
+MULLALY: folds
+*** SUMMARY ***
+Board [7s 4h 8h 2h Ah]
+Seat 1: ZAKI showed [Kh 6d]
+Seat 2: MULLALY showed [4s 3c]
+
+PokerStars Hand #Hhtz56aONI4-0086: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11380s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (7050000 in chips)
+Seat 2: ZAKI (2700000 in chips)
+ZAKI: posts the ante 150000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MULLALY [Kc Js]
+Dealt to ZAKI [Qc 6c]
+MULLALY: calls 75000
+ZAKI: checks
+*** FLOP *** [7s Ac Qd]
+ZAKI: checks
+MULLALY: checks
+*** TURN *** [7s Ac Qd] [8h]
+ZAKI: checks
+MULLALY: checks
+*** RIVER *** [7s Ac Qd 8h] [4h]
+ZAKI: bets 250000
+MULLALY: calls 250000
+*** SUMMARY ***
+Board [7s Ac Qd 8h 4h]
+Seat 1: MULLALY showed [Kc Js]
+Seat 2: ZAKI showed [Qc 6c]
+
+PokerStars Hand #Hhtz56aONI4-0087: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11552s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (3100000 in chips)
+Seat 2: MULLALY (6650000 in chips)
+MULLALY: posts the ante 150000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ZAKI [Ks 3d]
+Dealt to MULLALY [6s 4h]
+ZAKI: calls 75000
+MULLALY: checks
+*** FLOP *** [2s 7c Tc]
+MULLALY: checks
+ZAKI: checks
+*** TURN *** [2s 7c Tc] [9s]
+MULLALY: checks
+ZAKI: checks
+*** RIVER *** [2s 7c Tc 9s] [7h]
+MULLALY: bets 300000
+ZAKI: calls 300000
+*** SUMMARY ***
+Board [2s 7c Tc 9s 7h]
+Seat 1: ZAKI showed [Ks 3d]
+Seat 2: MULLALY showed [6s 4h]
+
+PokerStars Hand #Hhtz56aONI4-0088: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11726s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (6050000 in chips)
+Seat 2: ZAKI (3700000 in chips)
+ZAKI: posts the ante 150000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MULLALY [Kh 8s]
+Dealt to ZAKI [7c 5c]
+MULLALY: calls 75000
+ZAKI: checks
+*** FLOP *** [5d 3d 9s]
+ZAKI: checks
+MULLALY: checks
+*** TURN *** [5d 3d 9s] [5h]
+ZAKI: bets 175000
+MULLALY: calls 175000
+*** RIVER *** [5d 3d 9s 5h] [2s]
+ZAKI: bets 700000
+MULLALY: folds
+*** SUMMARY ***
+Board [5d 3d 9s 5h 2s]
+Seat 1: MULLALY showed [Kh 8s]
+Seat 2: ZAKI showed [7c 5c]
+
+PokerStars Hand #Hhtz56aONI4-0089: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11896s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (4025000 in chips)
+Seat 2: MULLALY (5725000 in chips)
+MULLALY: posts the ante 150000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ZAKI [8s 4s]
+Dealt to MULLALY [8h 3c]
+ZAKI: raises 400000 to 400000
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: ZAKI showed [8s 4s]
+Seat 2: MULLALY showed [8h 3c]
+
+PokerStars Hand #Hhtz56aONI4-0090: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11943s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (5425000 in chips)
+Seat 2: ZAKI (4325000 in chips)
+ZAKI: posts the ante 150000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MULLALY [8h 3s]
+Dealt to ZAKI [8d 3d]
+MULLALY: folds
+*** SUMMARY ***
+Seat 1: MULLALY showed [8h 3s]
+Seat 2: ZAKI showed [8d 3d]
+
+PokerStars Hand #Hhtz56aONI4-0091: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 11983s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (4400000 in chips)
+Seat 2: MULLALY (5350000 in chips)
+MULLALY: posts the ante 150000
+ZAKI: posts small blind 75000
+MULLALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ZAKI [9d 7s]
+Dealt to MULLALY [8h 4c]
+ZAKI: calls 75000
+MULLALY: checks
+*** FLOP *** [2s Th 2h]
+MULLALY: checks
+ZAKI: checks
+*** TURN *** [2s Th 2h] [Qh]
+MULLALY: bets 300000
+ZAKI: folds
+*** SUMMARY ***
+Board [2s Th 2h Qh]
+Seat 1: ZAKI showed [9d 7s]
+Seat 2: MULLALY showed [8h 4c]
+
+PokerStars Hand #Hhtz56aONI4-0092: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 12106s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (5500000 in chips)
+Seat 2: ZAKI (4250000 in chips)
+ZAKI: posts the ante 150000
+MULLALY: posts small blind 75000
+ZAKI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MULLALY [Jh 7d]
+Dealt to ZAKI [6h 3s]
+MULLALY: calls 75000
+ZAKI: checks
+*** FLOP *** [Ks Ad 5h]
+ZAKI: checks
+MULLALY: checks
+*** TURN *** [Ks Ad 5h] [8s]
+ZAKI: checks
+MULLALY: checks
+*** RIVER *** [Ks Ad 5h 8s] [Ac]
+ZAKI: bets 275000
+MULLALY: folds
+*** SUMMARY ***
+Board [Ks Ad 5h 8s Ac]
+Seat 1: MULLALY showed [Jh 7d]
+Seat 2: ZAKI showed [6h 3s]
+
+PokerStars Hand #Hhtz56aONI4-0093: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 12581s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (4325000 in chips)
+Seat 2: ZAKI (5425000 in chips)
+ZAKI: posts the ante 200000
+MULLALY: posts small blind 100000
+ZAKI: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MULLALY [Qh Ts]
+Dealt to ZAKI [Js Tc]
+MULLALY: calls 100000
+ZAKI: checks
+*** FLOP *** [Qc 9d 9h]
+ZAKI: checks
+MULLALY: bets 200000
+ZAKI: calls 200000
+*** TURN *** [Qc 9d 9h] [7d]
+ZAKI: checks
+MULLALY: bets 900000
+ZAKI: folds
+*** SUMMARY ***
+Board [Qc 9d 9h 7d]
+Seat 1: MULLALY showed [Qh Ts]
+Seat 2: ZAKI showed [Js Tc]
+
+PokerStars Hand #Hhtz56aONI4-0094: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 12769s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: ZAKI (4825000 in chips)
+Seat 2: MULLALY (4925000 in chips)
+MULLALY: posts the ante 200000
+ZAKI: posts small blind 100000
+MULLALY: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ZAKI [As Kh]
+Dealt to MULLALY [7h 6c]
+ZAKI: raises 600000 to 600000
+MULLALY: calls 400000
+*** FLOP *** [4h 9c Jh]
+MULLALY: checks
+ZAKI: checks
+*** TURN *** [4h 9c Jh] [3s]
+MULLALY: bets 1200000
+ZAKI: folds
+*** SUMMARY ***
+Board [4h 9c Jh 3s]
+Seat 1: ZAKI showed [As Kh]
+Seat 2: MULLALY showed [7h 6c]
+
+PokerStars Hand #Hhtz56aONI4-0095: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 12939s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: MULLALY (5525000 in chips)
+Seat 2: ZAKI (4225000 in chips)
+ZAKI: posts the ante 200000
+MULLALY: posts small blind 100000
+ZAKI: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MULLALY [Th 9h]
+Dealt to ZAKI [Jh 3h]
+MULLALY: calls 100000
+ZAKI: checks
+*** FLOP *** [8h 3s 5s]
+ZAKI: checks
+MULLALY: bets 400000
+ZAKI: calls 400000
+*** TURN *** [8h 3s 5s] [7h]
+ZAKI: checks
+MULLALY: bets 1200000
+ZAKI: raises 3425000 to 3425000 and is all-in
+MULLALY: calls 2225000
+*** RIVER *** [8h 3s 5s 7h] [Tc]
+*** SUMMARY ***
+Board [8h 3s 5s 7h Tc]
+Seat 1: MULLALY showed [Th 9h]
+Seat 2: ZAKI showed [Jh 3h]
+

@@ -1,0 +1,4646 @@
+PokerStars Hand #ppU8QxUfdZU-0001: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (4000/8000) - video 472s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SHAKERCHI (829000 in chips)
+Seat 2: MATEOS (388000 in chips)
+Seat 3: GIERSE (369000 in chips)
+Seat 4: DAVIES (887000 in chips)
+Seat 5: AUSMUS (485000 in chips)
+Seat 6: K. FOXEN (1014000 in chips)
+Seat 7: SCHULMAN (221000 in chips)
+SCHULMAN: posts the ante 8000
+K. FOXEN: posts small blind 4000
+SCHULMAN: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to SHAKERCHI [9c 4d]
+Dealt to MATEOS [Ac 9h]
+Dealt to GIERSE [Js 9d]
+Dealt to DAVIES [6h 2d]
+Dealt to AUSMUS [6d 4s]
+Dealt to K. FOXEN [7h 2h]
+Dealt to SCHULMAN [Qh 4h]
+SHAKERCHI: folds
+MATEOS: raises 18000 to 18000
+GIERSE: folds
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: calls 10000
+*** FLOP *** [8d 8c Qs]
+SCHULMAN: checks
+MATEOS: checks
+*** TURN *** [8d 8c Qs] [Tc]
+SCHULMAN: checks
+MATEOS: bets 36000
+SCHULMAN: calls 36000
+*** RIVER *** [8d 8c Qs Tc] [Ts]
+SCHULMAN: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [8d 8c Qs Tc Ts]
+Seat 1: SHAKERCHI showed [9c 4d]
+Seat 2: MATEOS showed [Ac 9h]
+Seat 3: GIERSE showed [Js 9d]
+Seat 4: DAVIES showed [6h 2d]
+Seat 5: AUSMUS showed [6d 4s]
+Seat 6: K. FOXEN showed [7h 2h]
+Seat 7: SCHULMAN showed [Qh 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0002: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (4000/8000) - video 647s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (334000 in chips)
+Seat 2: GIERSE (369000 in chips)
+Seat 3: DAVIES (887000 in chips)
+Seat 4: AUSMUS (485000 in chips)
+Seat 5: K. FOXEN (1010000 in chips)
+Seat 6: SCHULMAN (279000 in chips)
+Seat 7: SHAKERCHI (829000 in chips)
+SHAKERCHI: posts the ante 8000
+SCHULMAN: posts small blind 4000
+SHAKERCHI: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kh 3h]
+Dealt to GIERSE [5c 2s]
+Dealt to DAVIES [Qh 6d]
+Dealt to AUSMUS [9s 9d]
+Dealt to K. FOXEN [Js 9c]
+Dealt to SCHULMAN [Td 8d]
+Dealt to SHAKERCHI [7c 6s]
+MATEOS: folds
+GIERSE: folds
+DAVIES: folds
+AUSMUS: raises 20000 to 20000
+K. FOXEN: folds
+SCHULMAN: calls 16000
+SHAKERCHI: calls 12000
+*** FLOP *** [7d Qs Jh]
+SCHULMAN: bets 22000
+SHAKERCHI: folds
+AUSMUS: calls 22000
+*** TURN *** [7d Qs Jh] [3c]
+SCHULMAN: checks
+AUSMUS: checks
+*** RIVER *** [7d Qs Jh 3c] [Ac]
+SCHULMAN: checks
+AUSMUS: checks
+*** SUMMARY ***
+Board [7d Qs Jh 3c Ac]
+Seat 1: MATEOS showed [Kh 3h]
+Seat 2: GIERSE showed [5c 2s]
+Seat 3: DAVIES showed [Qh 6d]
+Seat 4: AUSMUS showed [9s 9d]
+Seat 5: K. FOXEN showed [Js 9c]
+Seat 6: SCHULMAN showed [Td 8d]
+Seat 7: SHAKERCHI showed [7c 6s]
+
+PokerStars Hand #ppU8QxUfdZU-0003: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (4000/8000) - video 890s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: GIERSE (369000 in chips)
+Seat 2: DAVIES (887000 in chips)
+Seat 3: AUSMUS (555000 in chips)
+Seat 4: K. FOXEN (1010000 in chips)
+Seat 5: SCHULMAN (237000 in chips)
+Seat 6: SHAKERCHI (801000 in chips)
+Seat 7: MATEOS (334000 in chips)
+MATEOS: posts the ante 8000
+SHAKERCHI: posts small blind 4000
+MATEOS: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to GIERSE [Ks 5d]
+Dealt to DAVIES [Jd 7h]
+Dealt to AUSMUS [4s 2d]
+Dealt to K. FOXEN [Jc 9c]
+Dealt to SCHULMAN [As 2c]
+Dealt to SHAKERCHI [Qs 9s]
+Dealt to MATEOS [Kc Th]
+GIERSE: folds
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: raises 17000 to 17000
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: calls 9000
+*** FLOP *** [6s 3s 8d]
+MATEOS: checks
+K. FOXEN: bets 23000
+MATEOS: folds
+*** SUMMARY ***
+Board [6s 3s 8d]
+Seat 1: GIERSE showed [Ks 5d]
+Seat 2: DAVIES showed [Jd 7h]
+Seat 3: AUSMUS showed [4s 2d]
+Seat 4: K. FOXEN showed [Jc 9c]
+Seat 5: SCHULMAN showed [As 2c]
+Seat 6: SHAKERCHI showed [Qs 9s]
+Seat 7: MATEOS showed [Kc Th]
+
+PokerStars Hand #ppU8QxUfdZU-0004: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (4000/8000) - video 1084s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (555000 in chips)
+Seat 2: K. FOXEN (1039000 in chips)
+Seat 3: SCHULMAN (219000 in chips)
+Seat 4: SHAKERCHI (797000 in chips)
+Seat 5: MATEOS (343000 in chips)
+Seat 6: GIERSE (353000 in chips)
+Seat 7: DAVIES (887000 in chips)
+DAVIES: posts the ante 8000
+GIERSE: posts small blind 4000
+DAVIES: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Jd 9h]
+Dealt to SCHULMAN [Qh Ts]
+Dealt to SHAKERCHI [Th 2s]
+Dealt to MATEOS [3c 2d]
+Dealt to GIERSE [8d 6h]
+Dealt to DAVIES [7s 4c]
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: raises 18000 to 18000
+SHAKERCHI: folds
+MATEOS: folds
+GIERSE: folds
+DAVIES: folds
+*** SUMMARY ***
+Seat 1: AUSMUS
+Seat 2: K. FOXEN showed [Jd 9h]
+Seat 3: SCHULMAN showed [Qh Ts]
+Seat 4: SHAKERCHI showed [Th 2s]
+Seat 5: MATEOS showed [3c 2d]
+Seat 6: GIERSE showed [8d 6h]
+Seat 7: DAVIES showed [7s 4c]
+
+PokerStars Hand #ppU8QxUfdZU-0005: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (4000/8000) - video 1140s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (1039000 in chips)
+Seat 2: SCHULMAN (239000 in chips)
+Seat 3: SHAKERCHI (797000 in chips)
+Seat 4: MATEOS (343000 in chips)
+Seat 5: GIERSE (349000 in chips)
+Seat 6: DAVIES (871000 in chips)
+Seat 7: AUSMUS (555000 in chips)
+AUSMUS: posts the ante 8000
+DAVIES: posts small blind 4000
+AUSMUS: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Jc 2s]
+Dealt to SCHULMAN [Qd 2h]
+Dealt to SHAKERCHI [Js Jd]
+Dealt to MATEOS [9d 4c]
+Dealt to GIERSE [Qc Jh]
+Dealt to DAVIES [9s 8h]
+Dealt to AUSMUS [8s 7c]
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: raises 18000 to 18000
+MATEOS: folds
+GIERSE: folds
+DAVIES: folds
+AUSMUS: calls 10000
+*** FLOP *** [2c 3c 5h]
+AUSMUS: checks
+SHAKERCHI: bets 23000
+AUSMUS: calls 23000
+*** TURN *** [2c 3c 5h] [Ks]
+AUSMUS: checks
+SHAKERCHI: bets 62000
+AUSMUS: folds
+*** SUMMARY ***
+Board [2c 3c 5h Ks]
+Seat 1: K. FOXEN showed [Jc 2s]
+Seat 2: SCHULMAN showed [Qd 2h]
+Seat 3: SHAKERCHI showed [Js Jd]
+Seat 4: MATEOS showed [9d 4c]
+Seat 5: GIERSE showed [Qc Jh]
+Seat 6: DAVIES showed [9s 8h]
+Seat 7: AUSMUS showed [8s 7c]
+
+PokerStars Hand #ppU8QxUfdZU-0006: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (4000/8000) - video 1367s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (289000 in chips)
+Seat 2: KATZ (181000 in chips)
+Seat 3: A. FOXEN (1637000 in chips)
+Seat 4: COLEMAN (510000 in chips)
+Seat 5: PETRANGELO (647000 in chips)
+Seat 6: YAROSHEVSKYY (886000 in chips)
+Seat 7: SOVEREL (58000 in chips)
+SOVEREL: posts the ante 8000
+YAROSHEVSKYY: posts small blind 4000
+SOVEREL: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to WILSON [Qc 4d]
+Dealt to A. FOXEN [Kh Qs]
+Dealt to COLEMAN [9h 2s]
+Dealt to PETRANGELO [Jh 6c]
+Dealt to YAROSHEVSKYY [Td 2h]
+Dealt to SOVEREL [7s 2d]
+WILSON: folds
+KATZ: folds
+A. FOXEN: raises 20000 to 20000
+COLEMAN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Qc 4d]
+Seat 2: KATZ
+Seat 3: A. FOXEN showed [Kh Qs]
+Seat 4: COLEMAN showed [9h 2s]
+Seat 5: PETRANGELO showed [Jh 6c]
+Seat 6: YAROSHEVSKYY showed [Td 2h]
+Seat 7: SOVEREL showed [7s 2d]
+
+PokerStars Hand #ppU8QxUfdZU-0007: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 1428s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: KATZ (181000 in chips)
+Seat 2: A. FOXEN (1657000 in chips)
+Seat 3: COLEMAN (510000 in chips)
+Seat 4: PETRANGELO (647000 in chips)
+Seat 5: YAROSHEVSKYY (882000 in chips)
+Seat 6: SOVEREL (42000 in chips)
+Seat 7: WILSON (289000 in chips)
+WILSON: posts the ante 10000
+SOVEREL: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KATZ [7s 4h]
+Dealt to A. FOXEN [Jh 3s]
+Dealt to COLEMAN [9d 3c]
+Dealt to PETRANGELO [9h 6d]
+Dealt to YAROSHEVSKYY [5c 4s]
+Dealt to SOVEREL [Js 9s]
+Dealt to WILSON [Ad Ts]
+KATZ: folds
+A. FOXEN: folds
+COLEMAN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+SOVEREL: raises 42000 to 42000 and is all-in
+WILSON: calls 32000
+*** FLOP *** [5s 6c 6s]
+WILSON: checks
+*** TURN *** [5s 6c 6s] [Ac]
+WILSON: checks
+*** SUMMARY ***
+Board [5s 6c 6s Ac]
+Seat 1: KATZ showed [7s 4h]
+Seat 2: A. FOXEN showed [Jh 3s]
+Seat 3: COLEMAN showed [9d 3c]
+Seat 4: PETRANGELO showed [9h 6d]
+Seat 5: YAROSHEVSKYY showed [5c 4s]
+Seat 6: SOVEREL showed [Js 9s]
+Seat 7: WILSON showed [Ad Ts]
+
+PokerStars Hand #ppU8QxUfdZU-0008: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 1583s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: A. FOXEN (1657000 in chips)
+Seat 2: COLEMAN (510000 in chips)
+Seat 3: PETRANGELO (647000 in chips)
+Seat 4: YAROSHEVSKYY (882000 in chips)
+Seat 5: WILSON (331000 in chips)
+Seat 6: KATZ (181000 in chips)
+KATZ: posts the ante 10000
+WILSON: posts small blind 5000
+KATZ: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to COLEMAN [Jh Tc]
+Dealt to PETRANGELO [Ah Ad]
+Dealt to YAROSHEVSKYY [Kd 4h]
+Dealt to WILSON [9d 4s]
+Dealt to KATZ [Qc 8c]
+A. FOXEN: folds
+COLEMAN: raises 20000 to 20000
+PETRANGELO: raises 68000 to 68000
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN
+Seat 2: COLEMAN showed [Jh Tc]
+Seat 3: PETRANGELO showed [Ah Ad]
+Seat 4: YAROSHEVSKYY showed [Kd 4h]
+Seat 5: WILSON showed [9d 4s]
+Seat 6: KATZ showed [Qc 8c]
+
+PokerStars Hand #ppU8QxUfdZU-0009: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 1829s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PETRANGELO (790000 in chips)
+Seat 2: YAROSHEVSKYY (882000 in chips)
+Seat 3: WILSON (326000 in chips)
+Seat 4: KATZ (156000 in chips)
+Seat 5: A. FOXEN (1564000 in chips)
+Seat 6: COLEMAN (490000 in chips)
+COLEMAN: posts the ante 10000
+A. FOXEN: posts small blind 5000
+COLEMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WILSON [8h 8d]
+Dealt to KATZ [Qh 8s]
+Dealt to A. FOXEN [Js 3d]
+Dealt to COLEMAN [Tc 3s]
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: raises 22000 to 22000
+KATZ: folds
+A. FOXEN: folds
+COLEMAN: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO
+Seat 2: YAROSHEVSKYY
+Seat 3: WILSON showed [8h 8d]
+Seat 4: KATZ showed [Qh 8s]
+Seat 5: A. FOXEN showed [Js 3d]
+Seat 6: COLEMAN showed [Tc 3s]
+
+PokerStars Hand #ppU8QxUfdZU-0010: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 1867s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: YAROSHEVSKYY (882000 in chips)
+Seat 2: WILSON (351000 in chips)
+Seat 3: KATZ (156000 in chips)
+Seat 4: A. FOXEN (1559000 in chips)
+Seat 5: COLEMAN (470000 in chips)
+Seat 6: PETRANGELO (790000 in chips)
+PETRANGELO: posts the ante 10000
+COLEMAN: posts small blind 5000
+PETRANGELO: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to YAROSHEVSKYY [Td 8d]
+Dealt to WILSON [Ts 3d]
+Dealt to KATZ [9c 5h]
+Dealt to A. FOXEN [Th 5d]
+Dealt to COLEMAN [Qs Js]
+Dealt to PETRANGELO [Jc 9s]
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: folds
+A. FOXEN: folds
+COLEMAN: raises 35000 to 35000
+PETRANGELO: calls 25000
+*** FLOP *** [9h Qh 8h]
+COLEMAN: bets 10000
+PETRANGELO: calls 10000
+*** TURN *** [9h Qh 8h] [4d]
+COLEMAN: bets 40000
+PETRANGELO: calls 40000
+*** RIVER *** [9h Qh 8h 4d] [9d]
+COLEMAN: checks
+PETRANGELO: bets 120000
+COLEMAN: calls 120000
+*** SUMMARY ***
+Board [9h Qh 8h 4d 9d]
+Seat 1: YAROSHEVSKYY showed [Td 8d]
+Seat 2: WILSON showed [Ts 3d]
+Seat 3: KATZ showed [9c 5h]
+Seat 4: A. FOXEN showed [Th 5d]
+Seat 5: COLEMAN showed [Qs Js]
+Seat 6: PETRANGELO showed [Jc 9s]
+
+PokerStars Hand #ppU8QxUfdZU-0011: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 2145s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (351000 in chips)
+Seat 2: KATZ (156000 in chips)
+Seat 3: A. FOXEN (1559000 in chips)
+Seat 4: COLEMAN (265000 in chips)
+Seat 5: PETRANGELO (995000 in chips)
+Seat 6: YAROSHEVSKYY (882000 in chips)
+YAROSHEVSKYY: posts the ante 10000
+PETRANGELO: posts small blind 5000
+YAROSHEVSKYY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WILSON [Qc Jd]
+Dealt to KATZ [6s 3d]
+Dealt to A. FOXEN [Qd 2h]
+Dealt to COLEMAN [4s 2c]
+Dealt to PETRANGELO [Ac 9s]
+Dealt to YAROSHEVSKYY [Ah 9d]
+WILSON: raises 20000 to 20000
+KATZ: folds
+A. FOXEN: folds
+COLEMAN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: calls 10000
+*** FLOP *** [8c Tc 5h]
+YAROSHEVSKYY: checks
+WILSON: bets 36000
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Board [8c Tc 5h]
+Seat 1: WILSON showed [Qc Jd]
+Seat 2: KATZ showed [6s 3d]
+Seat 3: A. FOXEN showed [Qd 2h]
+Seat 4: COLEMAN showed [4s 2c]
+Seat 5: PETRANGELO showed [Ac 9s]
+Seat 6: YAROSHEVSKYY showed [Ah 9d]
+
+PokerStars Hand #ppU8QxUfdZU-0012: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 2242s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KATZ (156000 in chips)
+Seat 2: A. FOXEN (1559000 in chips)
+Seat 3: COLEMAN (265000 in chips)
+Seat 4: PETRANGELO (990000 in chips)
+Seat 5: YAROSHEVSKYY (852000 in chips)
+Seat 6: WILSON (386000 in chips)
+WILSON: posts the ante 10000
+YAROSHEVSKYY: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Js 9s]
+Dealt to COLEMAN [8c 4d]
+Dealt to PETRANGELO [Kh Qh]
+Dealt to YAROSHEVSKYY [7d 6s]
+Dealt to WILSON [8d 7c]
+KATZ: folds
+A. FOXEN: raises 22000 to 22000
+COLEMAN: folds
+PETRANGELO: calls 22000
+YAROSHEVSKYY: folds
+WILSON: calls 12000
+*** FLOP *** [3c Ad 5d]
+WILSON: checks
+A. FOXEN: checks
+PETRANGELO: checks
+*** TURN *** [3c Ad 5d] [2c]
+WILSON: checks
+A. FOXEN: checks
+PETRANGELO: checks
+*** RIVER *** [3c Ad 5d 2c] [7h]
+WILSON: checks
+A. FOXEN: bets 61000
+PETRANGELO: folds
+WILSON: folds
+*** SUMMARY ***
+Board [3c Ad 5d 2c 7h]
+Seat 1: KATZ
+Seat 2: A. FOXEN showed [Js 9s]
+Seat 3: COLEMAN showed [8c 4d]
+Seat 4: PETRANGELO showed [Kh Qh]
+Seat 5: YAROSHEVSKYY showed [7d 6s]
+Seat 6: WILSON showed [8d 7c]
+
+PokerStars Hand #ppU8QxUfdZU-0013: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 2530s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: A. FOXEN (1618000 in chips)
+Seat 2: COLEMAN (265000 in chips)
+Seat 3: PETRANGELO (968000 in chips)
+Seat 4: YAROSHEVSKYY (847000 in chips)
+Seat 5: WILSON (354000 in chips)
+Seat 6: KATZ (156000 in chips)
+KATZ: posts the ante 10000
+WILSON: posts small blind 5000
+KATZ: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to COLEMAN [4s 4c]
+Dealt to PETRANGELO [9s 4d]
+Dealt to YAROSHEVSKYY [Ad 2s]
+Dealt to WILSON [3s 3c]
+Dealt to KATZ [9d 4h]
+A. FOXEN: folds
+COLEMAN: raises 20000 to 20000
+PETRANGELO: folds
+YAROSHEVSKYY: raises 55000 to 55000
+WILSON: folds
+KATZ: folds
+COLEMAN: raises 265000 to 265000 and is all-in
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN
+Seat 2: COLEMAN showed [4s 4c]
+Seat 3: PETRANGELO showed [9s 4d]
+Seat 4: YAROSHEVSKYY showed [Ad 2s]
+Seat 5: WILSON showed [3s 3c]
+Seat 6: KATZ showed [9d 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0014: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 2613s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SHAKERCHI (918000 in chips)
+Seat 2: MATEOS (366000 in chips)
+Seat 3: GIERSE (503000 in chips)
+Seat 4: DAVIES (842000 in chips)
+Seat 5: AUSMUS (350000 in chips)
+Seat 6: K. FOXEN (965000 in chips)
+Seat 7: SCHULMAN (249000 in chips)
+SCHULMAN: posts the ante 10000
+K. FOXEN: posts small blind 5000
+SCHULMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SHAKERCHI [Ks Js]
+Dealt to DAVIES [Ac 6s]
+Dealt to AUSMUS [Kc Qc]
+Dealt to K. FOXEN [Qd 7s]
+Dealt to SCHULMAN [Jh Th]
+SHAKERCHI: raises 22000 to 22000
+MATEOS: folds
+GIERSE: folds
+DAVIES: folds
+AUSMUS: calls 22000
+K. FOXEN: folds
+SCHULMAN: calls 12000
+*** FLOP *** [8d 9s 2d]
+SCHULMAN: checks
+SHAKERCHI: bets 25000
+AUSMUS: folds
+SCHULMAN: calls 25000
+*** TURN *** [8d 9s 2d] [5c]
+SCHULMAN: bets 32000
+SHAKERCHI: calls 32000
+*** RIVER *** [8d 9s 2d 5c] [8s]
+SCHULMAN: bets 145000
+SHAKERCHI: folds
+*** SUMMARY ***
+Board [8d 9s 2d 5c 8s]
+Seat 1: SHAKERCHI showed [Ks Js]
+Seat 2: MATEOS
+Seat 3: GIERSE
+Seat 4: DAVIES showed [Ac 6s]
+Seat 5: AUSMUS showed [Kc Qc]
+Seat 6: K. FOXEN showed [Qd 7s]
+Seat 7: SCHULMAN showed [Jh Th]
+
+PokerStars Hand #ppU8QxUfdZU-0015: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 2855s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (366000 in chips)
+Seat 2: GIERSE (503000 in chips)
+Seat 3: DAVIES (842000 in chips)
+Seat 4: AUSMUS (328000 in chips)
+Seat 5: K. FOXEN (960000 in chips)
+Seat 6: SCHULMAN (355000 in chips)
+Seat 7: SHAKERCHI (839000 in chips)
+SHAKERCHI: posts the ante 10000
+SCHULMAN: posts small blind 5000
+SHAKERCHI: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ks 9s]
+Dealt to GIERSE [Ac 7c]
+Dealt to DAVIES [9h 4d]
+Dealt to AUSMUS [Ad 6h]
+Dealt to K. FOXEN [Kc 8s]
+Dealt to SCHULMAN [7s 4h]
+Dealt to SHAKERCHI [Js 8c]
+MATEOS: raises 21000 to 21000
+GIERSE: folds
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: calls 11000
+*** FLOP *** [5d Jc 3d]
+SHAKERCHI: checks
+MATEOS: bets 28000
+SHAKERCHI: calls 28000
+*** TURN *** [5d Jc 3d] [6d]
+SHAKERCHI: checks
+MATEOS: checks
+*** RIVER *** [5d Jc 3d 6d] [Qh]
+SHAKERCHI: bets 40000
+MATEOS: folds
+*** SUMMARY ***
+Board [5d Jc 3d 6d Qh]
+Seat 1: MATEOS showed [Ks 9s]
+Seat 2: GIERSE showed [Ac 7c]
+Seat 3: DAVIES showed [9h 4d]
+Seat 4: AUSMUS showed [Ad 6h]
+Seat 5: K. FOXEN showed [Kc 8s]
+Seat 6: SCHULMAN showed [7s 4h]
+Seat 7: SHAKERCHI showed [Js 8c]
+
+PokerStars Hand #ppU8QxUfdZU-0016: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 3010s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: GIERSE (503000 in chips)
+Seat 2: DAVIES (842000 in chips)
+Seat 3: AUSMUS (328000 in chips)
+Seat 4: K. FOXEN (960000 in chips)
+Seat 5: SCHULMAN (350000 in chips)
+Seat 6: SHAKERCHI (893000 in chips)
+Seat 7: MATEOS (317000 in chips)
+MATEOS: posts the ante 10000
+SHAKERCHI: posts small blind 5000
+MATEOS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to GIERSE [Kd Qc]
+Dealt to DAVIES [9s 9h]
+Dealt to AUSMUS [Ah 7s]
+Dealt to K. FOXEN [7d 7c]
+Dealt to SCHULMAN [As 8s]
+Dealt to MATEOS [Qs Qd]
+GIERSE: raises 20000 to 20000
+DAVIES: calls 20000
+AUSMUS: folds
+K. FOXEN: calls 20000
+SCHULMAN: calls 20000
+SHAKERCHI: folds
+MATEOS: raises 307000 to 307000 and is all-in
+GIERSE: folds
+DAVIES: calls 287000
+K. FOXEN: folds
+SCHULMAN: folds
+*** FLOP *** [Jh Th 5h]
+DAVIES: checks
+*** TURN *** [Jh Th 5h] [Js]
+DAVIES: checks
+*** RIVER *** [Jh Th 5h Js] [Ts]
+*** SUMMARY ***
+Board [Jh Th 5h Js Ts]
+Seat 1: GIERSE showed [Kd Qc]
+Seat 2: DAVIES showed [9s 9h]
+Seat 3: AUSMUS showed [Ah 7s]
+Seat 4: K. FOXEN showed [7d 7c]
+Seat 5: SCHULMAN showed [As 8s]
+Seat 6: SHAKERCHI
+Seat 7: MATEOS showed [Qs Qd]
+
+PokerStars Hand #ppU8QxUfdZU-0017: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 3240s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: DAVIES (535000 in chips)
+Seat 2: AUSMUS (328000 in chips)
+Seat 3: K. FOXEN (940000 in chips)
+Seat 4: SCHULMAN (330000 in chips)
+Seat 5: SHAKERCHI (888000 in chips)
+Seat 6: MATEOS (689000 in chips)
+Seat 7: GIERSE (483000 in chips)
+GIERSE: posts the ante 10000
+MATEOS: posts small blind 5000
+GIERSE: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DAVIES [Jh 4s]
+Dealt to AUSMUS [Ac 8s]
+Dealt to K. FOXEN [7s 3h]
+Dealt to SCHULMAN [As Ks]
+Dealt to SHAKERCHI [Tc 9h]
+Dealt to MATEOS [Qd 3d]
+Dealt to GIERSE [7c 2h]
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: raises 22000 to 22000
+SHAKERCHI: folds
+MATEOS: folds
+GIERSE: folds
+*** SUMMARY ***
+Seat 1: DAVIES showed [Jh 4s]
+Seat 2: AUSMUS showed [Ac 8s]
+Seat 3: K. FOXEN showed [7s 3h]
+Seat 4: SCHULMAN showed [As Ks]
+Seat 5: SHAKERCHI showed [Tc 9h]
+Seat 6: MATEOS showed [Qd 3d]
+Seat 7: GIERSE showed [7c 2h]
+
+PokerStars Hand #ppU8QxUfdZU-0018: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 3316s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (328000 in chips)
+Seat 2: K. FOXEN (940000 in chips)
+Seat 3: SCHULMAN (355000 in chips)
+Seat 4: SHAKERCHI (888000 in chips)
+Seat 5: MATEOS (684000 in chips)
+Seat 6: GIERSE (463000 in chips)
+Seat 7: DAVIES (535000 in chips)
+DAVIES: posts the ante 10000
+GIERSE: posts small blind 5000
+DAVIES: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Jh 4d]
+Dealt to K. FOXEN [Qh Js]
+Dealt to SCHULMAN [9d 2s]
+Dealt to SHAKERCHI [4s 3s]
+Dealt to MATEOS [8h 3h]
+Dealt to GIERSE [Qd 8c]
+Dealt to DAVIES [As 6d]
+AUSMUS: folds
+K. FOXEN: raises 21000 to 21000
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: folds
+GIERSE: folds
+DAVIES: calls 11000
+*** FLOP *** [Ad Kd 2h]
+DAVIES: checks
+K. FOXEN: bets 14000
+DAVIES: calls 14000
+*** TURN *** [Ad Kd 2h] [Qs]
+DAVIES: checks
+K. FOXEN: checks
+*** RIVER *** [Ad Kd 2h Qs] [2d]
+DAVIES: bets 45000
+K. FOXEN: folds
+*** SUMMARY ***
+Board [Ad Kd 2h Qs 2d]
+Seat 1: AUSMUS showed [Jh 4d]
+Seat 2: K. FOXEN showed [Qh Js]
+Seat 3: SCHULMAN showed [9d 2s]
+Seat 4: SHAKERCHI showed [4s 3s]
+Seat 5: MATEOS showed [8h 3h]
+Seat 6: GIERSE showed [Qd 8c]
+Seat 7: DAVIES showed [As 6d]
+
+PokerStars Hand #ppU8QxUfdZU-0019: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 3544s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (905000 in chips)
+Seat 2: SCHULMAN (355000 in chips)
+Seat 3: SHAKERCHI (888000 in chips)
+Seat 4: MATEOS (684000 in chips)
+Seat 5: GIERSE (458000 in chips)
+Seat 6: DAVIES (575000 in chips)
+Seat 7: AUSMUS (328000 in chips)
+AUSMUS: posts the ante 10000
+DAVIES: posts small blind 5000
+AUSMUS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SHAKERCHI [5h 5d]
+Dealt to MATEOS [Kd 9d]
+Dealt to GIERSE [Th 8d]
+Dealt to DAVIES [5c 4h]
+Dealt to AUSMUS [9s 8c]
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: raises 22000 to 22000
+MATEOS: raises 65000 to 65000
+GIERSE: folds
+DAVIES: folds
+AUSMUS: folds
+SHAKERCHI: folds
+*** SUMMARY ***
+Seat 1: K. FOXEN
+Seat 2: SCHULMAN
+Seat 3: SHAKERCHI showed [5h 5d]
+Seat 4: MATEOS showed [Kd 9d]
+Seat 5: GIERSE showed [Th 8d]
+Seat 6: DAVIES showed [5c 4h]
+Seat 7: AUSMUS showed [9s 8c]
+
+PokerStars Hand #ppU8QxUfdZU-0020: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 3607s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SCHULMAN (355000 in chips)
+Seat 2: SHAKERCHI (866000 in chips)
+Seat 3: MATEOS (731000 in chips)
+Seat 4: GIERSE (458000 in chips)
+Seat 5: DAVIES (570000 in chips)
+Seat 6: AUSMUS (308000 in chips)
+Seat 7: K. FOXEN (905000 in chips)
+K. FOXEN: posts the ante 10000
+AUSMUS: posts small blind 5000
+K. FOXEN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to MATEOS [Jc 6c]
+Dealt to GIERSE [Kc 4h]
+Dealt to DAVIES [7s 6h]
+Dealt to AUSMUS [As 6d]
+Dealt to K. FOXEN [Jd 5s]
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: folds
+GIERSE: folds
+DAVIES: folds
+AUSMUS: calls 5000
+K. FOXEN: checks
+*** FLOP *** [7d 3s Qs]
+AUSMUS: checks
+K. FOXEN: bets 10000
+AUSMUS: calls 10000
+*** TURN *** [7d 3s Qs] [8d]
+AUSMUS: checks
+K. FOXEN: checks
+*** RIVER *** [7d 3s Qs 8d] [5h]
+AUSMUS: checks
+K. FOXEN: checks
+*** SUMMARY ***
+Board [7d 3s Qs 8d 5h]
+Seat 1: SCHULMAN
+Seat 2: SHAKERCHI
+Seat 3: MATEOS showed [Jc 6c]
+Seat 4: GIERSE showed [Kc 4h]
+Seat 5: DAVIES showed [7s 6h]
+Seat 6: AUSMUS showed [As 6d]
+Seat 7: K. FOXEN showed [Jd 5s]
+
+PokerStars Hand #ppU8QxUfdZU-0021: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 3796s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SHAKERCHI (866000 in chips)
+Seat 2: MATEOS (731000 in chips)
+Seat 3: GIERSE (458000 in chips)
+Seat 4: DAVIES (570000 in chips)
+Seat 5: AUSMUS (288000 in chips)
+Seat 6: K. FOXEN (925000 in chips)
+Seat 7: SCHULMAN (355000 in chips)
+SCHULMAN: posts the ante 10000
+K. FOXEN: posts small blind 5000
+SCHULMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SHAKERCHI [Jh 3h]
+Dealt to MATEOS [Js 4h]
+Dealt to GIERSE [Ah 5s]
+Dealt to DAVIES [Kd Td]
+Dealt to AUSMUS [9c 5h]
+Dealt to K. FOXEN [Ts 3d]
+Dealt to SCHULMAN [7c 2d]
+SHAKERCHI: folds
+MATEOS: folds
+GIERSE: folds
+DAVIES: raises 23000 to 23000
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: SHAKERCHI showed [Jh 3h]
+Seat 2: MATEOS showed [Js 4h]
+Seat 3: GIERSE showed [Ah 5s]
+Seat 4: DAVIES showed [Kd Td]
+Seat 5: AUSMUS showed [9c 5h]
+Seat 6: K. FOXEN showed [Ts 3d]
+Seat 7: SCHULMAN showed [7c 2d]
+
+PokerStars Hand #ppU8QxUfdZU-0022: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 3867s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (731000 in chips)
+Seat 2: GIERSE (458000 in chips)
+Seat 3: DAVIES (595000 in chips)
+Seat 4: AUSMUS (288000 in chips)
+Seat 5: K. FOXEN (920000 in chips)
+Seat 6: SCHULMAN (335000 in chips)
+Seat 7: SHAKERCHI (866000 in chips)
+SHAKERCHI: posts the ante 10000
+SCHULMAN: posts small blind 5000
+SHAKERCHI: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DAVIES [Qd 9d]
+Dealt to AUSMUS [Kh 7h]
+Dealt to K. FOXEN [Qc 5d]
+Dealt to SCHULMAN [Ah 9s]
+Dealt to SHAKERCHI [8s 8h]
+MATEOS: folds
+GIERSE: folds
+DAVIES: raises 23000 to 23000
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: calls 13000
+*** FLOP *** [6s Kd Th]
+SHAKERCHI: checks
+DAVIES: bets 15000
+SHAKERCHI: calls 15000
+*** TURN *** [6s Kd Th] [6c]
+SHAKERCHI: checks
+DAVIES: checks
+*** RIVER *** [6s Kd Th 6c] [Jc]
+SHAKERCHI: checks
+DAVIES: bets 180000
+SHAKERCHI: folds
+*** SUMMARY ***
+Board [6s Kd Th 6c Jc]
+Seat 1: MATEOS
+Seat 2: GIERSE
+Seat 3: DAVIES showed [Qd 9d]
+Seat 4: AUSMUS showed [Kh 7h]
+Seat 5: K. FOXEN showed [Qc 5d]
+Seat 6: SCHULMAN showed [Ah 9s]
+Seat 7: SHAKERCHI showed [8s 8h]
+
+PokerStars Hand #ppU8QxUfdZU-0023: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4126s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KATZ (106000 in chips)
+Seat 2: A. FOXEN (1924000 in chips)
+Seat 3: COLEMAN (131000 in chips)
+Seat 4: PETRANGELO (786000 in chips)
+Seat 5: YAROSHEVSKYY (842000 in chips)
+Seat 6: WILSON (419000 in chips)
+WILSON: posts the ante 10000
+YAROSHEVSKYY: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to COLEMAN [7d 7c]
+Dealt to PETRANGELO [Ah Ac]
+KATZ: folds
+A. FOXEN: folds
+COLEMAN: raises 131000 to 131000 and is all-in
+PETRANGELO: calls 131000
+YAROSHEVSKYY: folds
+WILSON: folds
+*** FLOP *** [6d Qd Kh]
+PETRANGELO: checks
+*** TURN *** [6d Qd Kh] [Kd]
+PETRANGELO: checks
+*** SUMMARY ***
+Board [6d Qd Kh Kd]
+Seat 1: KATZ
+Seat 2: A. FOXEN
+Seat 3: COLEMAN showed [7d 7c]
+Seat 4: PETRANGELO showed [Ah Ac]
+Seat 5: YAROSHEVSKYY
+Seat 6: WILSON
+
+PokerStars Hand #ppU8QxUfdZU-0024: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4382s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (228000 in chips)
+Seat 2: K. FOXEN (920000 in chips)
+Seat 3: SCHULMAN (330000 in chips)
+Seat 4: SHAKERCHI (813000 in chips)
+Seat 5: MATEOS (796000 in chips)
+Seat 6: DAVIES (648000 in chips)
+DAVIES: posts the ante 10000
+MATEOS: posts small blind 5000
+DAVIES: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [8d 5c]
+Dealt to SCHULMAN [9c 7h]
+Dealt to SHAKERCHI [7c 6d]
+Dealt to MATEOS [Ah 4s]
+Dealt to DAVIES [Ad 2s]
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: raises 22000 to 22000
+MATEOS: folds
+DAVIES: calls 12000
+*** FLOP *** [8h 8s 3s]
+DAVIES: checks
+SHAKERCHI: bets 15000
+DAVIES: raises 50000 to 50000
+SHAKERCHI: folds
+*** SUMMARY ***
+Board [8h 8s 3s]
+Seat 1: AUSMUS
+Seat 2: K. FOXEN showed [8d 5c]
+Seat 3: SCHULMAN showed [9c 7h]
+Seat 4: SHAKERCHI showed [7c 6d]
+Seat 5: MATEOS showed [Ah 4s]
+Seat 6: DAVIES showed [Ad 2s]
+
+PokerStars Hand #ppU8QxUfdZU-0025: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4497s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: K. FOXEN (920000 in chips)
+Seat 2: SCHULMAN (330000 in chips)
+Seat 3: SHAKERCHI (776000 in chips)
+Seat 4: MATEOS (791000 in chips)
+Seat 5: DAVIES (690000 in chips)
+Seat 6: AUSMUS (228000 in chips)
+AUSMUS: posts the ante 10000
+DAVIES: posts small blind 5000
+AUSMUS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Kd 3c]
+Dealt to SCHULMAN [4h 3s]
+Dealt to SHAKERCHI [Qs 7h]
+Dealt to MATEOS [Js Jc]
+Dealt to DAVIES [Kc Qh]
+Dealt to AUSMUS [9s 5s]
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: raises 21000 to 21000
+DAVIES: raises 95000 to 95000
+AUSMUS: folds
+MATEOS: raises 690000 to 690000
+DAVIES: folds
+*** SUMMARY ***
+Seat 1: K. FOXEN showed [Kd 3c]
+Seat 2: SCHULMAN showed [4h 3s]
+Seat 3: SHAKERCHI showed [Qs 7h]
+Seat 4: MATEOS showed [Js Jc]
+Seat 5: DAVIES showed [Kc Qh]
+Seat 6: AUSMUS showed [9s 5s]
+
+PokerStars Hand #ppU8QxUfdZU-0026: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4617s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SCHULMAN (330000 in chips)
+Seat 2: SHAKERCHI (776000 in chips)
+Seat 3: MATEOS (906000 in chips)
+Seat 4: DAVIES (595000 in chips)
+Seat 5: AUSMUS (208000 in chips)
+Seat 6: K. FOXEN (920000 in chips)
+K. FOXEN: posts the ante 10000
+AUSMUS: posts small blind 5000
+K. FOXEN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [8h 5s]
+Dealt to SHAKERCHI [Js 8s]
+Dealt to MATEOS [Ac Jh]
+Dealt to DAVIES [5d 3c]
+Dealt to AUSMUS [9d 4s]
+Dealt to K. FOXEN [Kc 4d]
+SCHULMAN: folds
+SHAKERCHI: raises 22000 to 22000
+MATEOS: calls 22000
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+*** FLOP *** [5c Td 5h]
+SHAKERCHI: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [5c Td 5h]
+Seat 1: SCHULMAN showed [8h 5s]
+Seat 2: SHAKERCHI showed [Js 8s]
+Seat 3: MATEOS showed [Ac Jh]
+Seat 4: DAVIES showed [5d 3c]
+Seat 5: AUSMUS showed [9d 4s]
+Seat 6: K. FOXEN showed [Kc 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0027: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4679s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PETRANGELO (1002000 in chips)
+Seat 2: YAROSHEVSKYY (837000 in chips)
+Seat 3: WILSON (394000 in chips)
+Seat 4: KATZ (81000 in chips)
+Seat 5: A. FOXEN (1894000 in chips)
+Seat 6: GIERSE (458000 in chips)
+GIERSE: posts the ante 10000
+A. FOXEN: posts small blind 5000
+GIERSE: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to YAROSHEVSKYY [As Ah]
+Dealt to GIERSE [Ad Kh]
+PETRANGELO: folds
+YAROSHEVSKYY: calls 273000
+WILSON: folds
+KATZ: folds
+A. FOXEN: folds
+GIERSE: raises 448000 to 448000 and is all-in
+YAROSHEVSKYY: calls 175000
+*** FLOP *** [9h Ks Qc]
+YAROSHEVSKYY: checks
+*** TURN *** [9h Ks Qc] [5s]
+YAROSHEVSKYY: checks
+*** RIVER *** [9h Ks Qc 5s] [Th]
+*** SUMMARY ***
+Board [9h Ks Qc 5s Th]
+Seat 1: PETRANGELO
+Seat 2: YAROSHEVSKYY showed [As Ah]
+Seat 3: WILSON
+Seat 4: KATZ
+Seat 5: A. FOXEN
+Seat 6: GIERSE showed [Ad Kh]
+
+PokerStars Hand #ppU8QxUfdZU-0028: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4780s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: YAROSHEVSKYY (1300000 in chips)
+Seat 2: WILSON (394000 in chips)
+Seat 3: KATZ (81000 in chips)
+Seat 4: A. FOXEN (1889000 in chips)
+Seat 5: PETRANGELO (1002000 in chips)
+PETRANGELO: posts the ante 10000
+PETRANGELO: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to YAROSHEVSKYY [9s 3h]
+Dealt to WILSON [Ac 8h]
+Dealt to A. FOXEN [6h 2c]
+Dealt to PETRANGELO [Kd 9d]
+YAROSHEVSKYY: folds
+WILSON: raises 20000 to 20000
+KATZ: folds
+A. FOXEN: folds
+PETRANGELO: calls 10000
+*** FLOP *** [Jd Js 6c]
+PETRANGELO: checks
+WILSON: bets 12000
+PETRANGELO: raises 40000 to 40000
+WILSON: folds
+*** SUMMARY ***
+Board [Jd Js 6c]
+Seat 1: YAROSHEVSKYY showed [9s 3h]
+Seat 2: WILSON showed [Ac 8h]
+Seat 3: KATZ
+Seat 4: A. FOXEN showed [6h 2c]
+Seat 5: PETRANGELO showed [Kd 9d]
+
+PokerStars Hand #ppU8QxUfdZU-0029: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4896s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WILSON (362000 in chips)
+Seat 2: KATZ (81000 in chips)
+Seat 3: A. FOXEN (1889000 in chips)
+Seat 4: PETRANGELO (1034000 in chips)
+Seat 5: YAROSHEVSKYY (1300000 in chips)
+YAROSHEVSKYY: posts the ante 10000
+PETRANGELO: posts small blind 5000
+YAROSHEVSKYY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WILSON [7h 7d]
+Dealt to KATZ [Js 3h]
+Dealt to A. FOXEN [Qd 6s]
+Dealt to PETRANGELO [8h 2d]
+Dealt to YAROSHEVSKYY [6d 2s]
+WILSON: raises 20000 to 20000
+KATZ: folds
+A. FOXEN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [7h 7d]
+Seat 2: KATZ showed [Js 3h]
+Seat 3: A. FOXEN showed [Qd 6s]
+Seat 4: PETRANGELO showed [8h 2d]
+Seat 5: YAROSHEVSKYY showed [6d 2s]
+
+PokerStars Hand #ppU8QxUfdZU-0030: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 4936s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (81000 in chips)
+Seat 2: A. FOXEN (1889000 in chips)
+Seat 3: PETRANGELO (1029000 in chips)
+Seat 4: YAROSHEVSKYY (1280000 in chips)
+Seat 5: WILSON (387000 in chips)
+WILSON: posts the ante 10000
+YAROSHEVSKYY: posts small blind 5000
+WILSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KATZ [As 6h]
+Dealt to A. FOXEN [Ad 7s]
+Dealt to PETRANGELO [7h 3h]
+Dealt to YAROSHEVSKYY [Ac 2s]
+Dealt to WILSON [Ks 4c]
+KATZ: folds
+A. FOXEN: raises 20000 to 20000
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: calls 10000
+*** FLOP *** [Td Ah 8h]
+WILSON: checks
+A. FOXEN: bets 30000
+WILSON: folds
+*** SUMMARY ***
+Board [Td Ah 8h]
+Seat 1: KATZ showed [As 6h]
+Seat 2: A. FOXEN showed [Ad 7s]
+Seat 3: PETRANGELO showed [7h 3h]
+Seat 4: YAROSHEVSKYY showed [Ac 2s]
+Seat 5: WILSON showed [Ks 4c]
+
+PokerStars Hand #ppU8QxUfdZU-0031: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 5055s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: DAVIES (620000 in chips)
+Seat 2: AUSMUS (203000 in chips)
+Seat 3: K. FOXEN (895000 in chips)
+Seat 4: SCHULMAN (351000 in chips)
+Seat 5: SHAKERCHI (699000 in chips)
+Seat 6: MATEOS (967000 in chips)
+MATEOS: posts the ante 10000
+SHAKERCHI: posts small blind 5000
+MATEOS: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Ac Kc]
+Dealt to MATEOS [Ah Kh]
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: raises 895000 to 895000 and is all-in
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: calls 885000
+*** FLOP *** [5s 7s Jc]
+MATEOS: checks
+*** TURN *** [5s 7s Jc] [2h]
+MATEOS: checks
+*** RIVER *** [5s 7s Jc 2h] [6h]
+MATEOS: checks
+*** SUMMARY ***
+Board [5s 7s Jc 2h 6h]
+Seat 1: DAVIES
+Seat 2: AUSMUS
+Seat 3: K. FOXEN showed [Ac Kc]
+Seat 4: SCHULMAN
+Seat 5: SHAKERCHI
+Seat 6: MATEOS showed [Ah Kh]
+
+PokerStars Hand #ppU8QxUfdZU-0032: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 5289s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PETRANGELO (1029000 in chips)
+Seat 2: YAROSHEVSKYY (1077000 in chips)
+Seat 3: WILSON (575000 in chips)
+Seat 4: KATZ (61000 in chips)
+Seat 5: A. FOXEN (1924000 in chips)
+A. FOXEN: posts the ante 10000
+KATZ: posts small blind 5000
+A. FOXEN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Jd 7d]
+Dealt to YAROSHEVSKYY [6s 6h]
+Dealt to WILSON [As 8d]
+Dealt to KATZ [Kc 7c]
+Dealt to A. FOXEN [Ac 5d]
+PETRANGELO: calls 10000
+PETRANGELO: raises 22000 to 22000
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: calls 17000
+A. FOXEN: calls 12000
+*** FLOP *** [8c Ad 4h]
+KATZ: checks
+A. FOXEN: checks
+PETRANGELO: bets 12000
+KATZ: folds
+A. FOXEN: calls 12000
+*** TURN *** [8c Ad 4h] [5c]
+A. FOXEN: checks
+PETRANGELO: bets 75000
+A. FOXEN: raises 200000 to 200000
+PETRANGELO: folds
+*** SUMMARY ***
+Board [8c Ad 4h 5c]
+Seat 1: PETRANGELO showed [Jd 7d]
+Seat 2: YAROSHEVSKYY showed [6s 6h]
+Seat 3: WILSON showed [As 8d]
+Seat 4: KATZ showed [Kc 7c]
+Seat 5: A. FOXEN showed [Ac 5d]
+
+PokerStars Hand #ppU8QxUfdZU-0033: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 5502s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: YAROSHEVSKYY (1077000 in chips)
+Seat 2: WILSON (575000 in chips)
+Seat 3: KATZ (39000 in chips)
+Seat 4: A. FOXEN (2055000 in chips)
+Seat 5: PETRANGELO (920000 in chips)
+PETRANGELO: posts the ante 10000
+A. FOXEN: posts small blind 5000
+PETRANGELO: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to YAROSHEVSKYY [4s 4c]
+Dealt to WILSON [Kh Qh]
+Dealt to A. FOXEN [As Jc]
+Dealt to PETRANGELO [Jh 6d]
+YAROSHEVSKYY: raises 20000 to 20000
+WILSON: calls 20000
+KATZ: folds
+A. FOXEN: calls 15000
+PETRANGELO: folds
+*** FLOP *** [Tc Ks 8s]
+A. FOXEN: checks
+YAROSHEVSKYY: checks
+WILSON: checks
+*** TURN *** [Tc Ks 8s] [Qc]
+A. FOXEN: checks
+YAROSHEVSKYY: checks
+WILSON: bets 33000
+A. FOXEN: raises 135000 to 135000
+YAROSHEVSKYY: folds
+WILSON: calls 102000
+*** RIVER *** [Tc Ks 8s Qc] [Th]
+A. FOXEN: bets 420000
+WILSON: folds
+*** SUMMARY ***
+Board [Tc Ks 8s Qc Th]
+Seat 1: YAROSHEVSKYY showed [4s 4c]
+Seat 2: WILSON showed [Kh Qh]
+Seat 3: KATZ
+Seat 4: A. FOXEN showed [As Jc]
+Seat 5: PETRANGELO showed [Jh 6d]
+
+PokerStars Hand #ppU8QxUfdZU-0034: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 6194s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (39000 in chips)
+Seat 2: A. FOXEN (2250000 in chips)
+Seat 3: PETRANGELO (1010000 in chips)
+Seat 4: YAROSHEVSKYY (947000 in chips)
+Seat 5: WILSON (420000 in chips)
+WILSON: posts the ante 12000
+YAROSHEVSKYY: posts small blind 6000
+WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KATZ [Ts 8c]
+Dealt to WILSON [7s 3c]
+KATZ: raises 39000 to 39000 and is all-in
+A. FOXEN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [Ts 8c]
+Seat 2: A. FOXEN
+Seat 3: PETRANGELO
+Seat 4: YAROSHEVSKYY
+Seat 5: WILSON showed [7s 3c]
+
+PokerStars Hand #ppU8QxUfdZU-0035: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 6921s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (943000 in chips)
+Seat 2: DAVIES (501000 in chips)
+Seat 3: AUSMUS (364000 in chips)
+Seat 4: K. FOXEN (1025000 in chips)
+Seat 5: SCHULMAN (320000 in chips)
+Seat 6: SHAKERCHI (582000 in chips)
+SHAKERCHI: posts the ante 12000
+SCHULMAN: posts small blind 6000
+SHAKERCHI: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MATEOS [9d 6h]
+Dealt to DAVIES [Ah Kd]
+Dealt to AUSMUS [Kh 3d]
+Dealt to K. FOXEN [7c 3h]
+Dealt to SCHULMAN [9h 2c]
+Dealt to SHAKERCHI [Kc Tc]
+MATEOS: folds
+DAVIES: raises 26000 to 26000
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: calls 14000
+*** FLOP *** [4d 7d 8s]
+SHAKERCHI: checks
+DAVIES: bets 70000
+SHAKERCHI: folds
+*** SUMMARY ***
+Board [4d 7d 8s]
+Seat 1: MATEOS showed [9d 6h]
+Seat 2: DAVIES showed [Ah Kd]
+Seat 3: AUSMUS showed [Kh 3d]
+Seat 4: K. FOXEN showed [7c 3h]
+Seat 5: SCHULMAN showed [9h 2c]
+Seat 6: SHAKERCHI showed [Kc Tc]
+
+PokerStars Hand #ppU8QxUfdZU-0036: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 7058s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: DAVIES (545000 in chips)
+Seat 2: AUSMUS (364000 in chips)
+Seat 3: K. FOXEN (1025000 in chips)
+Seat 4: SCHULMAN (314000 in chips)
+Seat 5: SHAKERCHI (544000 in chips)
+Seat 6: MATEOS (943000 in chips)
+MATEOS: posts the ante 12000
+SHAKERCHI: posts small blind 6000
+MATEOS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to DAVIES [Qd Tc]
+Dealt to AUSMUS [Jc 7c]
+Dealt to K. FOXEN [Ks 3c]
+Dealt to SCHULMAN [Jh 8c]
+Dealt to SHAKERCHI [7s 3h]
+Dealt to MATEOS [Qs Jd]
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: folds
+*** SUMMARY ***
+Seat 1: DAVIES showed [Qd Tc]
+Seat 2: AUSMUS showed [Jc 7c]
+Seat 3: K. FOXEN showed [Ks 3c]
+Seat 4: SCHULMAN showed [Jh 8c]
+Seat 5: SHAKERCHI showed [7s 3h]
+Seat 6: MATEOS showed [Qs Jd]
+
+PokerStars Hand #ppU8QxUfdZU-0037: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 7112s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (364000 in chips)
+Seat 2: K. FOXEN (1025000 in chips)
+Seat 3: SCHULMAN (314000 in chips)
+Seat 4: SHAKERCHI (538000 in chips)
+Seat 5: MATEOS (949000 in chips)
+Seat 6: DAVIES (545000 in chips)
+DAVIES: posts the ante 12000
+MATEOS: posts small blind 6000
+DAVIES: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Jc 6c]
+Dealt to K. FOXEN [Ks Jh]
+Dealt to SCHULMAN [9d 4c]
+Dealt to SHAKERCHI [8s 4s]
+Dealt to MATEOS [6h 2d]
+Dealt to DAVIES [Qd Js]
+AUSMUS: folds
+K. FOXEN: raises 25000 to 25000
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: folds
+DAVIES: calls 13000
+*** FLOP *** [Kh 7s Jd]
+DAVIES: checks
+K. FOXEN: bets 40000
+DAVIES: calls 40000
+*** TURN *** [Kh 7s Jd] [3c]
+DAVIES: checks
+K. FOXEN: bets 125000
+DAVIES: calls 125000
+*** RIVER *** [Kh 7s Jd 3c] [8h]
+DAVIES: checks
+K. FOXEN: bets 343000
+DAVIES: folds
+*** SUMMARY ***
+Board [Kh 7s Jd 3c 8h]
+Seat 1: AUSMUS showed [Jc 6c]
+Seat 2: K. FOXEN showed [Ks Jh]
+Seat 3: SCHULMAN showed [9d 4c]
+Seat 4: SHAKERCHI showed [8s 4s]
+Seat 5: MATEOS showed [6h 2d]
+Seat 6: DAVIES showed [Qd Js]
+
+PokerStars Hand #ppU8QxUfdZU-0038: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 7412s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: A. FOXEN (1839000 in chips)
+Seat 2: PETRANGELO (530000 in chips)
+Seat 3: YAROSHEVSKYY (885000 in chips)
+Seat 4: WILSON (1235000 in chips)
+Seat 5: KATZ (177000 in chips)
+KATZ: posts the ante 12000
+WILSON: posts small blind 6000
+KATZ: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WILSON [Td 6d]
+Dealt to KATZ [Ah 9s]
+A. FOXEN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: raises 165000 to 165000
+KATZ: calls 153000 and is all-in
+*** FLOP *** [2s Ks 2h]
+WILSON: checks
+*** TURN *** [2s Ks 2h] [Qh]
+WILSON: checks
+*** SUMMARY ***
+Board [2s Ks 2h Qh]
+Seat 1: A. FOXEN
+Seat 2: PETRANGELO
+Seat 3: YAROSHEVSKYY
+Seat 4: WILSON showed [Td 6d]
+Seat 5: KATZ showed [Ah 9s]
+
+PokerStars Hand #ppU8QxUfdZU-0039: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 7540s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SCHULMAN (314000 in chips)
+Seat 2: SHAKERCHI (538000 in chips)
+Seat 3: MATEOS (943000 in chips)
+Seat 4: DAVIES (388000 in chips)
+Seat 5: AUSMUS (319000 in chips)
+Seat 6: K. FOXEN (1233000 in chips)
+K. FOXEN: posts the ante 12000
+AUSMUS: posts small blind 6000
+K. FOXEN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Js Jc]
+Dealt to SHAKERCHI [Ks 7h]
+Dealt to MATEOS [6c 2d]
+Dealt to DAVIES [Jh 6h]
+Dealt to AUSMUS [Qc 5d]
+Dealt to K. FOXEN [3c 2s]
+SCHULMAN: raises 26000 to 26000
+SHAKERCHI: folds
+MATEOS: folds
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN showed [Js Jc]
+Seat 2: SHAKERCHI showed [Ks 7h]
+Seat 3: MATEOS showed [6c 2d]
+Seat 4: DAVIES showed [Jh 6h]
+Seat 5: AUSMUS showed [Qc 5d]
+Seat 6: K. FOXEN showed [3c 2s]
+
+PokerStars Hand #ppU8QxUfdZU-0040: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 7596s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SHAKERCHI (538000 in chips)
+Seat 2: MATEOS (943000 in chips)
+Seat 3: DAVIES (388000 in chips)
+Seat 4: AUSMUS (313000 in chips)
+Seat 5: K. FOXEN (1209000 in chips)
+Seat 6: SCHULMAN (344000 in chips)
+SCHULMAN: posts the ante 12000
+K. FOXEN: posts small blind 6000
+SCHULMAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MATEOS [6h 2h]
+Dealt to DAVIES [Ad 2d]
+Dealt to AUSMUS [Qd 7d]
+Dealt to K. FOXEN [9s 9c]
+Dealt to SCHULMAN [9d 8d]
+SHAKERCHI: folds
+MATEOS: folds
+DAVIES: raises 26000 to 26000
+AUSMUS: folds
+K. FOXEN: raises 96000 to 96000
+SCHULMAN: folds
+DAVIES: calls 70000
+*** FLOP *** [8s Jh 4h]
+K. FOXEN: bets 80000
+DAVIES: folds
+*** SUMMARY ***
+Board [8s Jh 4h]
+Seat 1: SHAKERCHI
+Seat 2: MATEOS showed [6h 2h]
+Seat 3: DAVIES showed [Ad 2d]
+Seat 4: AUSMUS showed [Qd 7d]
+Seat 5: K. FOXEN showed [9s 9c]
+Seat 6: SCHULMAN showed [9d 8d]
+
+PokerStars Hand #ppU8QxUfdZU-0041: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 7862s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: YAROSHEVSKYY (885000 in chips)
+Seat 2: WILSON (766000 in chips)
+Seat 3: KATZ (336000 in chips)
+Seat 4: A. FOXEN (2149000 in chips)
+Seat 5: PETRANGELO (530000 in chips)
+PETRANGELO: posts the ante 12000
+A. FOXEN: posts small blind 6000
+PETRANGELO: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to YAROSHEVSKYY [9c 7d]
+Dealt to WILSON [5s 2c]
+Dealt to KATZ [6h 2h]
+Dealt to PETRANGELO [5c 4d]
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: folds
+A. FOXEN: raises 42000 to 42000
+PETRANGELO: folds
+*** SUMMARY ***
+Seat 1: YAROSHEVSKYY showed [9c 7d]
+Seat 2: WILSON showed [5s 2c]
+Seat 3: KATZ showed [6h 2h]
+Seat 4: A. FOXEN
+Seat 5: PETRANGELO showed [5c 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0042: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 7931s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WILSON (766000 in chips)
+Seat 2: KATZ (336000 in chips)
+Seat 3: A. FOXEN (2173000 in chips)
+Seat 4: PETRANGELO (506000 in chips)
+Seat 5: YAROSHEVSKYY (885000 in chips)
+YAROSHEVSKYY: posts the ante 12000
+PETRANGELO: posts small blind 6000
+YAROSHEVSKYY: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WILSON [Kd 7h]
+Dealt to KATZ [9h 8d]
+Dealt to A. FOXEN [Ad 3h]
+Dealt to PETRANGELO [6s 6h]
+Dealt to YAROSHEVSKYY [Ks Td]
+WILSON: folds
+KATZ: folds
+A. FOXEN: raises 27000 to 27000
+PETRANGELO: calls 21000
+YAROSHEVSKYY: calls 15000
+*** FLOP *** [7d 4c 2d]
+PETRANGELO: checks
+YAROSHEVSKYY: checks
+A. FOXEN: bets 56000
+PETRANGELO: calls 56000
+YAROSHEVSKYY: folds
+*** TURN *** [7d 4c 2d] [Ac]
+PETRANGELO: checks
+A. FOXEN: bets 123000
+PETRANGELO: folds
+*** SUMMARY ***
+Board [7d 4c 2d Ac]
+Seat 1: WILSON showed [Kd 7h]
+Seat 2: KATZ showed [9h 8d]
+Seat 3: A. FOXEN showed [Ad 3h]
+Seat 4: PETRANGELO showed [6s 6h]
+Seat 5: YAROSHEVSKYY showed [Ks Td]
+
+PokerStars Hand #ppU8QxUfdZU-0043: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 8116s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (336000 in chips)
+Seat 2: A. FOXEN (2295000 in chips)
+Seat 3: PETRANGELO (423000 in chips)
+Seat 4: YAROSHEVSKYY (846000 in chips)
+Seat 5: WILSON (766000 in chips)
+WILSON: posts the ante 12000
+YAROSHEVSKYY: posts small blind 6000
+WILSON: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KATZ [Ac 9s]
+Dealt to A. FOXEN [7s 5c]
+Dealt to PETRANGELO [Qs 2s]
+Dealt to YAROSHEVSKYY [Qd 8d]
+Dealt to WILSON [Tc 3d]
+KATZ: folds
+A. FOXEN: folds
+PETRANGELO: raises 27000 to 27000
+YAROSHEVSKYY: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [Ac 9s]
+Seat 2: A. FOXEN showed [7s 5c]
+Seat 3: PETRANGELO showed [Qs 2s]
+Seat 4: YAROSHEVSKYY showed [Qd 8d]
+Seat 5: WILSON showed [Tc 3d]
+
+PokerStars Hand #ppU8QxUfdZU-0044: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 8167s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: A. FOXEN (2295000 in chips)
+Seat 2: PETRANGELO (453000 in chips)
+Seat 3: YAROSHEVSKYY (840000 in chips)
+Seat 4: WILSON (742000 in chips)
+Seat 5: KATZ (336000 in chips)
+KATZ: posts the ante 12000
+WILSON: posts small blind 6000
+KATZ: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [9c 7s]
+Dealt to PETRANGELO [Ah 7c]
+Dealt to YAROSHEVSKYY [Ad Kc]
+Dealt to WILSON [4s 3d]
+Dealt to KATZ [Kd Th]
+A. FOXEN: folds
+PETRANGELO: raises 27000 to 27000
+YAROSHEVSKYY: raises 90000 to 90000
+WILSON: folds
+KATZ: folds
+PETRANGELO: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN showed [9c 7s]
+Seat 2: PETRANGELO showed [Ah 7c]
+Seat 3: YAROSHEVSKYY showed [Ad Kc]
+Seat 4: WILSON showed [4s 3d]
+Seat 5: KATZ showed [Kd Th]
+
+PokerStars Hand #ppU8QxUfdZU-0045: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 8304s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: DAVIES (224000 in chips)
+Seat 2: AUSMUS (312000 in chips)
+Seat 3: K. FOXEN (1299000 in chips)
+Seat 4: SCHULMAN (314000 in chips)
+Seat 5: SHAKERCHI (545000 in chips)
+Seat 6: MATEOS (1041000 in chips)
+MATEOS: posts the ante 12000
+SHAKERCHI: posts small blind 6000
+MATEOS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to DAVIES [Ts 7s]
+Dealt to AUSMUS [Qd 3d]
+Dealt to K. FOXEN [Ah Js]
+Dealt to SHAKERCHI [Ks 4s]
+Dealt to MATEOS [Ad Qh]
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: raises 25000 to 25000
+SCHULMAN: folds
+SHAKERCHI: raises 85000 to 85000
+MATEOS: folds
+K. FOXEN: calls 60000
+*** FLOP *** [3c 6d Td]
+SHAKERCHI: bets 65000
+K. FOXEN: calls 65000
+*** TURN *** [3c 6d Td] [2c]
+SHAKERCHI: checks
+K. FOXEN: checks
+*** RIVER *** [3c 6d Td 2c] [Kd]
+SHAKERCHI: bets 145000
+K. FOXEN: folds
+*** SUMMARY ***
+Board [3c 6d Td 2c Kd]
+Seat 1: DAVIES showed [Ts 7s]
+Seat 2: AUSMUS showed [Qd 3d]
+Seat 3: K. FOXEN showed [Ah Js]
+Seat 4: SCHULMAN
+Seat 5: SHAKERCHI showed [Ks 4s]
+Seat 6: MATEOS showed [Ad Qh]
+
+PokerStars Hand #ppU8QxUfdZU-0046: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 8682s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (312000 in chips)
+Seat 2: K. FOXEN (1149000 in chips)
+Seat 3: SCHULMAN (314000 in chips)
+Seat 4: SHAKERCHI (719000 in chips)
+Seat 5: MATEOS (1017000 in chips)
+Seat 6: DAVIES (224000 in chips)
+DAVIES: posts the ante 12000
+MATEOS: posts small blind 6000
+DAVIES: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Qc 6s]
+Dealt to K. FOXEN [9s 2h]
+Dealt to SCHULMAN [Jc 8s]
+Dealt to SHAKERCHI [Kh 3d]
+Dealt to MATEOS [Ts 5d]
+Dealt to DAVIES [Ks Qh]
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: calls 6000
+DAVIES: raises 36000 to 36000
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: AUSMUS showed [Qc 6s]
+Seat 2: K. FOXEN showed [9s 2h]
+Seat 3: SCHULMAN showed [Jc 8s]
+Seat 4: SHAKERCHI showed [Kh 3d]
+Seat 5: MATEOS showed [Ts 5d]
+Seat 6: DAVIES showed [Ks Qh]
+
+PokerStars Hand #ppU8QxUfdZU-0047: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 8762s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: K. FOXEN (1149000 in chips)
+Seat 2: SCHULMAN (314000 in chips)
+Seat 3: SHAKERCHI (719000 in chips)
+Seat 4: MATEOS (1005000 in chips)
+Seat 5: DAVIES (236000 in chips)
+Seat 6: AUSMUS (312000 in chips)
+AUSMUS: posts the ante 12000
+DAVIES: posts small blind 6000
+AUSMUS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Kh Qh]
+Dealt to SCHULMAN [9h 2c]
+Dealt to SHAKERCHI [6d 2d]
+Dealt to DAVIES [Js 2h]
+Dealt to AUSMUS [Qs 4d]
+K. FOXEN: raises 24000 to 24000
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: folds
+DAVIES: folds
+AUSMUS: folds
+*** SUMMARY ***
+Seat 1: K. FOXEN showed [Kh Qh]
+Seat 2: SCHULMAN showed [9h 2c]
+Seat 3: SHAKERCHI showed [6d 2d]
+Seat 4: MATEOS
+Seat 5: DAVIES showed [Js 2h]
+Seat 6: AUSMUS showed [Qs 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0048: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 9179s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: DAVIES (260000 in chips)
+Seat 2: AUSMUS (282000 in chips)
+Seat 3: K. FOXEN (1149000 in chips)
+Seat 4: SCHULMAN (284000 in chips)
+Seat 5: SHAKERCHI (712000 in chips)
+Seat 6: MATEOS (1048000 in chips)
+MATEOS: posts the ante 12000
+SHAKERCHI: posts small blind 6000
+MATEOS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Kc 5d]
+Dealt to K. FOXEN [5c 2h]
+Dealt to SCHULMAN [8h 6s]
+Dealt to SHAKERCHI [Ah Ks]
+Dealt to MATEOS [Qd 2c]
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: calls 6000
+MATEOS: checks
+*** FLOP *** [Kd 9c As]
+SHAKERCHI: bets 12000
+MATEOS: calls 12000
+*** TURN *** [Kd 9c As] [4h]
+SHAKERCHI: bets 37000
+MATEOS: folds
+*** SUMMARY ***
+Board [Kd 9c As 4h]
+Seat 1: DAVIES
+Seat 2: AUSMUS showed [Kc 5d]
+Seat 3: K. FOXEN showed [5c 2h]
+Seat 4: SCHULMAN showed [8h 6s]
+Seat 5: SHAKERCHI showed [Ah Ks]
+Seat 6: MATEOS showed [Qd 2c]
+
+PokerStars Hand #ppU8QxUfdZU-0049: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 9280s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (282000 in chips)
+Seat 2: K. FOXEN (1149000 in chips)
+Seat 3: SCHULMAN (284000 in chips)
+Seat 4: SHAKERCHI (748000 in chips)
+Seat 5: MATEOS (1012000 in chips)
+Seat 6: DAVIES (260000 in chips)
+DAVIES: posts the ante 12000
+MATEOS: posts small blind 6000
+DAVIES: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Ks 9d]
+Dealt to SHAKERCHI [As 3c]
+Dealt to MATEOS [8s 4s]
+Dealt to DAVIES [Ad Kh]
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: raises 26000 to 26000
+MATEOS: folds
+DAVIES: raises 248000 to 248000 and is all-in
+SHAKERCHI: folds
+*** SUMMARY ***
+Seat 1: AUSMUS
+Seat 2: K. FOXEN
+Seat 3: SCHULMAN showed [Ks 9d]
+Seat 4: SHAKERCHI showed [As 3c]
+Seat 5: MATEOS showed [8s 4s]
+Seat 6: DAVIES showed [Ad Kh]
+
+PokerStars Hand #ppU8QxUfdZU-0050: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 9383s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: K. FOXEN (1149000 in chips)
+Seat 2: SCHULMAN (284000 in chips)
+Seat 3: SHAKERCHI (722000 in chips)
+Seat 4: MATEOS (1006000 in chips)
+Seat 5: DAVIES (292000 in chips)
+Seat 6: AUSMUS (282000 in chips)
+AUSMUS: posts the ante 12000
+DAVIES: posts small blind 6000
+AUSMUS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [7c 6h]
+Dealt to SCHULMAN [Jc 3d]
+Dealt to SHAKERCHI [Qd Tc]
+Dealt to MATEOS [Ac 5s]
+Dealt to DAVIES [Kh 2s]
+Dealt to AUSMUS [Kc 6d]
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: raises 26000 to 26000
+MATEOS: folds
+DAVIES: folds
+AUSMUS: calls 14000
+*** FLOP *** [6c 2h 7d]
+AUSMUS: checks
+SHAKERCHI: bets 40000
+AUSMUS: calls 40000
+*** TURN *** [6c 2h 7d] [Ts]
+AUSMUS: checks
+SHAKERCHI: bets 77000
+AUSMUS: folds
+*** SUMMARY ***
+Board [6c 2h 7d Ts]
+Seat 1: K. FOXEN showed [7c 6h]
+Seat 2: SCHULMAN showed [Jc 3d]
+Seat 3: SHAKERCHI showed [Qd Tc]
+Seat 4: MATEOS showed [Ac 5s]
+Seat 5: DAVIES showed [Kh 2s]
+Seat 6: AUSMUS showed [Kc 6d]
+
+PokerStars Hand #ppU8QxUfdZU-0051: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 9573s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SCHULMAN (284000 in chips)
+Seat 2: SHAKERCHI (806000 in chips)
+Seat 3: MATEOS (1006000 in chips)
+Seat 4: DAVIES (286000 in chips)
+Seat 5: AUSMUS (204000 in chips)
+Seat 6: K. FOXEN (1149000 in chips)
+K. FOXEN: posts the ante 12000
+AUSMUS: posts small blind 6000
+K. FOXEN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [Qd 7h]
+Dealt to SHAKERCHI [7d 2h]
+Dealt to MATEOS [Tc 8c]
+Dealt to DAVIES [3s 3d]
+Dealt to AUSMUS [4s 4d]
+Dealt to K. FOXEN [8s 6h]
+SCHULMAN: folds
+SHAKERCHI: folds
+MATEOS: raises 25000 to 25000
+DAVIES: folds
+AUSMUS: raises 204000 to 204000 and is all-in
+K. FOXEN: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN showed [Qd 7h]
+Seat 2: SHAKERCHI showed [7d 2h]
+Seat 3: MATEOS showed [Tc 8c]
+Seat 4: DAVIES showed [3s 3d]
+Seat 5: AUSMUS showed [4s 4d]
+Seat 6: K. FOXEN showed [8s 6h]
+
+PokerStars Hand #ppU8QxUfdZU-0052: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 9664s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SHAKERCHI (806000 in chips)
+Seat 2: MATEOS (981000 in chips)
+Seat 3: DAVIES (286000 in chips)
+Seat 4: AUSMUS (253000 in chips)
+Seat 5: K. FOXEN (1125000 in chips)
+Seat 6: SCHULMAN (284000 in chips)
+SCHULMAN: posts the ante 12000
+K. FOXEN: posts small blind 6000
+SCHULMAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUSMUS [7s 2d]
+Dealt to K. FOXEN [As 5s]
+Dealt to SCHULMAN [Ts 4c]
+SHAKERCHI: folds
+MATEOS: folds
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: calls 6000
+SCHULMAN: raises 32000 to 32000
+K. FOXEN: calls 20000
+*** FLOP *** [4s Js 5h]
+K. FOXEN: checks
+SCHULMAN: checks
+*** TURN *** [4s Js 5h] [9d]
+K. FOXEN: bets 50000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [4s Js 5h 9d]
+Seat 1: SHAKERCHI
+Seat 2: MATEOS
+Seat 3: DAVIES
+Seat 4: AUSMUS showed [7s 2d]
+Seat 5: K. FOXEN showed [As 5s]
+Seat 6: SCHULMAN showed [Ts 4c]
+
+PokerStars Hand #ppU8QxUfdZU-0053: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 9838s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (981000 in chips)
+Seat 2: DAVIES (286000 in chips)
+Seat 3: AUSMUS (253000 in chips)
+Seat 4: K. FOXEN (1169000 in chips)
+Seat 5: SCHULMAN (240000 in chips)
+Seat 6: SHAKERCHI (806000 in chips)
+SHAKERCHI: posts the ante 12000
+SCHULMAN: posts small blind 6000
+SHAKERCHI: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MATEOS [9d 5h]
+Dealt to DAVIES [7c 4s]
+Dealt to AUSMUS [Kh 9s]
+Dealt to K. FOXEN [Jd Ts]
+Dealt to SCHULMAN [As Js]
+Dealt to SHAKERCHI [Kd 4d]
+MATEOS: folds
+DAVIES: folds
+AUSMUS: raises 24000 to 24000
+K. FOXEN: folds
+SCHULMAN: raises 240000 to 240000 and is all-in
+SHAKERCHI: folds
+AUSMUS: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [9d 5h]
+Seat 2: DAVIES showed [7c 4s]
+Seat 3: AUSMUS showed [Kh 9s]
+Seat 4: K. FOXEN showed [Jd Ts]
+Seat 5: SCHULMAN showed [As Js]
+Seat 6: SHAKERCHI showed [Kd 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0054: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 9932s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: DAVIES (286000 in chips)
+Seat 2: AUSMUS (229000 in chips)
+Seat 3: K. FOXEN (1169000 in chips)
+Seat 4: SCHULMAN (288000 in chips)
+Seat 5: SHAKERCHI (782000 in chips)
+Seat 6: MATEOS (981000 in chips)
+MATEOS: posts the ante 12000
+SHAKERCHI: posts small blind 6000
+MATEOS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Ks Ts]
+Dealt to K. FOXEN [5s 5h]
+Dealt to SCHULMAN [Kd 8c]
+Dealt to SHAKERCHI [Ad Jd]
+Dealt to MATEOS [9h 7s]
+DAVIES: folds
+AUSMUS: raises 24000 to 24000
+K. FOXEN: folds
+SCHULMAN: folds
+SHAKERCHI: calls 18000
+MATEOS: calls 12000
+*** FLOP *** [4s 6h 6c]
+SHAKERCHI: checks
+MATEOS: checks
+AUSMUS: checks
+*** TURN *** [4s 6h 6c] [Th]
+SHAKERCHI: checks
+MATEOS: checks
+AUSMUS: bets 30000
+SHAKERCHI: folds
+MATEOS: folds
+*** SUMMARY ***
+Board [4s 6h 6c Th]
+Seat 1: DAVIES
+Seat 2: AUSMUS showed [Ks Ts]
+Seat 3: K. FOXEN showed [5s 5h]
+Seat 4: SCHULMAN showed [Kd 8c]
+Seat 5: SHAKERCHI showed [Ad Jd]
+Seat 6: MATEOS showed [9h 7s]
+
+PokerStars Hand #ppU8QxUfdZU-0055: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 10104s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: YAROSHEVSKYY (726000 in chips)
+Seat 2: WILSON (838000 in chips)
+Seat 3: KATZ (114000 in chips)
+Seat 4: A. FOXEN (2363000 in chips)
+Seat 5: PETRANGELO (625000 in chips)
+PETRANGELO: posts the ante 12000
+A. FOXEN: posts small blind 6000
+PETRANGELO: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KATZ [Td 8d]
+Dealt to PETRANGELO [Ad 4c]
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: raises 114000 to 114000 and is all-in
+A. FOXEN: folds
+PETRANGELO: calls 102000
+*** FLOP *** [6d 6s Qs]
+PETRANGELO: checks
+*** TURN *** [6d 6s Qs] [8s]
+PETRANGELO: checks
+*** RIVER *** [6d 6s Qs 8s] [Qh]
+*** SUMMARY ***
+Board [6d 6s Qs 8s Qh]
+Seat 1: YAROSHEVSKYY
+Seat 2: WILSON
+Seat 3: KATZ showed [Td 8d]
+Seat 4: A. FOXEN
+Seat 5: PETRANGELO showed [Ad 4c]
+
+PokerStars Hand #ppU8QxUfdZU-0056: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 10332s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: A. FOXEN (2357000 in chips)
+Seat 2: PETRANGELO (469000 in chips)
+Seat 3: YAROSHEVSKYY (796000 in chips)
+Seat 4: WILSON (774000 in chips)
+Seat 5: KATZ (270000 in chips)
+KATZ: posts the ante 12000
+WILSON: posts small blind 6000
+KATZ: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Ac 3h]
+Dealt to PETRANGELO [As Js]
+Dealt to YAROSHEVSKYY [Th 5d]
+Dealt to WILSON [8s 7c]
+Dealt to KATZ [6d 3d]
+A. FOXEN: raises 24000 to 24000
+PETRANGELO: calls 24000
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: calls 12000
+*** FLOP *** [9s 6c 2c]
+KATZ: checks
+A. FOXEN: checks
+PETRANGELO: checks
+*** TURN *** [9s 6c 2c] [Tc]
+KATZ: checks
+A. FOXEN: bets 68000
+PETRANGELO: folds
+KATZ: folds
+*** SUMMARY ***
+Board [9s 6c 2c Tc]
+Seat 1: A. FOXEN showed [Ac 3h]
+Seat 2: PETRANGELO showed [As Js]
+Seat 3: YAROSHEVSKYY showed [Th 5d]
+Seat 4: WILSON showed [8s 7c]
+Seat 5: KATZ showed [6d 3d]
+
+PokerStars Hand #ppU8QxUfdZU-0057: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 10480s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PETRANGELO (445000 in chips)
+Seat 2: YAROSHEVSKYY (796000 in chips)
+Seat 3: WILSON (768000 in chips)
+Seat 4: KATZ (234000 in chips)
+Seat 5: A. FOXEN (2423000 in chips)
+A. FOXEN: posts the ante 12000
+KATZ: posts small blind 6000
+A. FOXEN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Qd Jc]
+Dealt to WILSON [6s 4d]
+Dealt to KATZ [Th 2s]
+Dealt to A. FOXEN [9d 7s]
+PETRANGELO: raises 27000 to 27000
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: folds
+A. FOXEN: calls 15000
+*** FLOP *** [6c Kh Jd]
+A. FOXEN: checks
+PETRANGELO: bets 18000
+A. FOXEN: folds
+*** SUMMARY ***
+Board [6c Kh Jd]
+Seat 1: PETRANGELO showed [Qd Jc]
+Seat 2: YAROSHEVSKYY
+Seat 3: WILSON showed [6s 4d]
+Seat 4: KATZ showed [Th 2s]
+Seat 5: A. FOXEN showed [9d 7s]
+
+PokerStars Hand #ppU8QxUfdZU-0058: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 10550s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SHAKERCHI (732000 in chips)
+Seat 2: MATEOS (997000 in chips)
+Seat 3: DAVIES (364000 in chips)
+Seat 4: AUSMUS (248000 in chips)
+Seat 5: K. FOXEN (1132000 in chips)
+Seat 6: SCHULMAN (262000 in chips)
+SCHULMAN: posts the ante 12000
+K. FOXEN: posts small blind 6000
+SCHULMAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to SHAKERCHI [Ac 3s]
+Dealt to MATEOS [5h 3d]
+Dealt to DAVIES [Ad Qh]
+Dealt to AUSMUS [As 2c]
+Dealt to K. FOXEN [Qs 9d]
+Dealt to SCHULMAN [Ts 2s]
+SHAKERCHI: folds
+MATEOS: folds
+DAVIES: raises 26000 to 26000
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: calls 14000
+*** FLOP *** [4h Kc Ah]
+SCHULMAN: checks
+DAVIES: bets 35000
+SCHULMAN: folds
+*** SUMMARY ***
+Board [4h Kc Ah]
+Seat 1: SHAKERCHI showed [Ac 3s]
+Seat 2: MATEOS showed [5h 3d]
+Seat 3: DAVIES showed [Ad Qh]
+Seat 4: AUSMUS showed [As 2c]
+Seat 5: K. FOXEN showed [Qs 9d]
+Seat 6: SCHULMAN showed [Ts 2s]
+
+PokerStars Hand #ppU8QxUfdZU-0059: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (6000/12000) - video 10633s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WILSON (812000 in chips)
+Seat 2: KATZ (228000 in chips)
+Seat 3: A. FOXEN (2378000 in chips)
+Seat 4: PETRANGELO (452000 in chips)
+Seat 5: YAROSHEVSKYY (796000 in chips)
+YAROSHEVSKYY: posts the ante 12000
+PETRANGELO: posts small blind 6000
+YAROSHEVSKYY: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WILSON [Ad 6d]
+Dealt to KATZ [Qd 3s]
+Dealt to A. FOXEN [Ac 7h]
+Dealt to PETRANGELO [9h 6s]
+Dealt to YAROSHEVSKYY [Qh 2d]
+WILSON: raises 24000 to 24000
+KATZ: folds
+A. FOXEN: raises 84000 to 84000
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Ad 6d]
+Seat 2: KATZ showed [Qd 3s]
+Seat 3: A. FOXEN showed [Ac 7h]
+Seat 4: PETRANGELO showed [9h 6s]
+Seat 5: YAROSHEVSKYY showed [Qh 2d]
+
+PokerStars Hand #ppU8QxUfdZU-0060: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11223s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: A. FOXEN (2425000 in chips)
+Seat 2: PETRANGELO (455000 in chips)
+Seat 3: YAROSHEVSKYY (780000 in chips)
+Seat 4: WILSON (695000 in chips)
+Seat 5: KATZ (310000 in chips)
+KATZ: posts the ante 15000
+WILSON: posts small blind 10000
+KATZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [9d 2d]
+Dealt to YAROSHEVSKYY [9h 8d]
+Dealt to WILSON [Qs 5s]
+Dealt to KATZ [Th 4s]
+A. FOXEN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: raises 30000 to 30000
+WILSON: folds
+KATZ: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN
+Seat 2: PETRANGELO showed [9d 2d]
+Seat 3: YAROSHEVSKYY showed [9h 8d]
+Seat 4: WILSON showed [Qs 5s]
+Seat 5: KATZ showed [Th 4s]
+
+PokerStars Hand #ppU8QxUfdZU-0061: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11283s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PETRANGELO (455000 in chips)
+Seat 2: YAROSHEVSKYY (820000 in chips)
+Seat 3: WILSON (685000 in chips)
+Seat 4: KATZ (280000 in chips)
+Seat 5: A. FOXEN (2425000 in chips)
+A. FOXEN: posts the ante 15000
+KATZ: posts small blind 10000
+A. FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Qc 2c]
+Dealt to YAROSHEVSKYY [Jh 4s]
+Dealt to WILSON [9c 2d]
+Dealt to KATZ [Qh 2s]
+Dealt to A. FOXEN [8d 7c]
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO showed [Qc 2c]
+Seat 2: YAROSHEVSKYY showed [Jh 4s]
+Seat 3: WILSON showed [9c 2d]
+Seat 4: KATZ showed [Qh 2s]
+Seat 5: A. FOXEN showed [8d 7c]
+
+PokerStars Hand #ppU8QxUfdZU-0062: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11410s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WILSON (650000 in chips)
+Seat 2: KATZ (345000 in chips)
+Seat 3: A. FOXEN (2425000 in chips)
+Seat 4: PETRANGELO (425000 in chips)
+Seat 5: YAROSHEVSKYY (820000 in chips)
+YAROSHEVSKYY: posts the ante 15000
+PETRANGELO: posts small blind 10000
+YAROSHEVSKYY: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [2d 2c]
+Dealt to A. FOXEN [Th 5h]
+Dealt to PETRANGELO [6d 4c]
+Dealt to YAROSHEVSKYY [9s 3c]
+WILSON: folds
+KATZ: folds
+A. FOXEN: raises 35000 to 35000
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Seat 1: WILSON
+Seat 2: KATZ showed [2d 2c]
+Seat 3: A. FOXEN showed [Th 5h]
+Seat 4: PETRANGELO showed [6d 4c]
+Seat 5: YAROSHEVSKYY showed [9s 3c]
+
+PokerStars Hand #ppU8QxUfdZU-0063: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11455s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (345000 in chips)
+Seat 2: A. FOXEN (2465000 in chips)
+Seat 3: PETRANGELO (415000 in chips)
+Seat 4: YAROSHEVSKYY (790000 in chips)
+Seat 5: WILSON (650000 in chips)
+WILSON: posts the ante 15000
+YAROSHEVSKYY: posts small blind 10000
+WILSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [Ad 4s]
+Dealt to A. FOXEN [Jd Jc]
+Dealt to PETRANGELO [Qh 4d]
+Dealt to YAROSHEVSKYY [Ts 9c]
+Dealt to WILSON [Qd 7s]
+KATZ: folds
+A. FOXEN: raises 35000 to 35000
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: calls 20000
+*** FLOP *** [2d Jh 5h]
+WILSON: checks
+A. FOXEN: bets 25000
+WILSON: folds
+*** SUMMARY ***
+Board [2d Jh 5h]
+Seat 1: KATZ showed [Ad 4s]
+Seat 2: A. FOXEN showed [Jd Jc]
+Seat 3: PETRANGELO showed [Qh 4d]
+Seat 4: YAROSHEVSKYY showed [Ts 9c]
+Seat 5: WILSON showed [Qd 7s]
+
+PokerStars Hand #ppU8QxUfdZU-0064: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11546s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: A. FOXEN (2525000 in chips)
+Seat 2: PETRANGELO (415000 in chips)
+Seat 3: YAROSHEVSKYY (780000 in chips)
+Seat 4: WILSON (600000 in chips)
+Seat 5: KATZ (345000 in chips)
+KATZ: posts the ante 15000
+WILSON: posts small blind 10000
+KATZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Jh Td]
+Dealt to YAROSHEVSKYY [8d 2s]
+Dealt to WILSON [Th 7s]
+Dealt to KATZ [5s 3d]
+A. FOXEN: folds
+PETRANGELO: raises 30000 to 30000
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN
+Seat 2: PETRANGELO showed [Jh Td]
+Seat 3: YAROSHEVSKYY showed [8d 2s]
+Seat 4: WILSON showed [Th 7s]
+Seat 5: KATZ showed [5s 3d]
+
+PokerStars Hand #ppU8QxUfdZU-0065: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11675s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: A. FOXEN (1125000 in chips)
+Seat 2: SCHULMAN (210000 in chips)
+Seat 3: MATEOS (1790000 in chips)
+Seat 4: DAVIES (360000 in chips)
+Seat 5: AUSMUS (250000 in chips)
+AUSMUS: posts the ante 15000
+DAVIES: posts small blind 10000
+AUSMUS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Ad 9h]
+Dealt to SCHULMAN [Ah 9s]
+Dealt to MATEOS [Ts 8h]
+Dealt to DAVIES [Qs 2h]
+Dealt to AUSMUS [8d 6s]
+A. FOXEN: raises 30000 to 30000
+SCHULMAN: folds
+MATEOS: folds
+DAVIES: folds
+AUSMUS: calls 15000
+*** FLOP *** [6h Ks Kd]
+AUSMUS: checks
+A. FOXEN: bets 20000
+AUSMUS: calls 20000
+*** TURN *** [6h Ks Kd] [Jh]
+AUSMUS: checks
+A. FOXEN: checks
+*** RIVER *** [6h Ks Kd Jh] [2c]
+AUSMUS: checks
+A. FOXEN: checks
+*** SUMMARY ***
+Board [6h Ks Kd Jh 2c]
+Seat 1: A. FOXEN showed [Ad 9h]
+Seat 2: SCHULMAN showed [Ah 9s]
+Seat 3: MATEOS showed [Ts 8h]
+Seat 4: DAVIES showed [Qs 2h]
+Seat 5: AUSMUS showed [8d 6s]
+
+PokerStars Hand #ppU8QxUfdZU-0066: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11866s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SCHULMAN (210000 in chips)
+Seat 2: MATEOS (1790000 in chips)
+Seat 3: DAVIES (350000 in chips)
+Seat 4: AUSMUS (310000 in chips)
+Seat 5: A. FOXEN (1075000 in chips)
+A. FOXEN: posts the ante 15000
+AUSMUS: posts small blind 10000
+A. FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MATEOS [Qc 7c]
+Dealt to AUSMUS [Jh 3s]
+Dealt to A. FOXEN [Js 4h]
+SCHULMAN: folds
+MATEOS: raises 30000 to 30000
+DAVIES: folds
+AUSMUS: folds
+A. FOXEN: folds
+*** SUMMARY ***
+Seat 1: SCHULMAN
+Seat 2: MATEOS showed [Qc 7c]
+Seat 3: DAVIES
+Seat 4: AUSMUS showed [Jh 3s]
+Seat 5: A. FOXEN showed [Js 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0067: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11900s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MATEOS (1830000 in chips)
+Seat 2: DAVIES (350000 in chips)
+Seat 3: AUSMUS (300000 in chips)
+Seat 4: A. FOXEN (1045000 in chips)
+Seat 5: SCHULMAN (210000 in chips)
+SCHULMAN: posts the ante 15000
+A. FOXEN: posts small blind 10000
+SCHULMAN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MATEOS [Td 2c]
+Dealt to DAVIES [6h 3s]
+Dealt to AUSMUS [Kd 6c]
+Dealt to A. FOXEN [Js 9h]
+Dealt to SCHULMAN [8c 4c]
+MATEOS: folds
+DAVIES: folds
+AUSMUS: folds
+A. FOXEN: raises 45000 to 45000
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [Td 2c]
+Seat 2: DAVIES showed [6h 3s]
+Seat 3: AUSMUS showed [Kd 6c]
+Seat 4: A. FOXEN showed [Js 9h]
+Seat 5: SCHULMAN showed [8c 4c]
+
+PokerStars Hand #ppU8QxUfdZU-0068: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 11998s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (375000 in chips)
+Seat 2: A. FOXEN (2560000 in chips)
+Seat 3: PETRANGELO (330000 in chips)
+Seat 4: YAROSHEVSKYY (845000 in chips)
+Seat 5: WILSON (555000 in chips)
+WILSON: posts the ante 15000
+YAROSHEVSKYY: posts small blind 10000
+WILSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [8h 5c]
+Dealt to A. FOXEN [Qc 2s]
+Dealt to PETRANGELO [Js 3s]
+Dealt to YAROSHEVSKYY [9d 4s]
+Dealt to WILSON [8s 4d]
+KATZ: folds
+A. FOXEN: folds
+PETRANGELO: raises 30000 to 30000
+YAROSHEVSKYY: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: KATZ showed [8h 5c]
+Seat 2: A. FOXEN showed [Qc 2s]
+Seat 3: PETRANGELO showed [Js 3s]
+Seat 4: YAROSHEVSKYY showed [9d 4s]
+Seat 5: WILSON showed [8s 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0069: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 12046s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: A. FOXEN (2560000 in chips)
+Seat 2: PETRANGELO (370000 in chips)
+Seat 3: YAROSHEVSKYY (835000 in chips)
+Seat 4: WILSON (525000 in chips)
+Seat 5: KATZ (375000 in chips)
+KATZ: posts the ante 15000
+WILSON: posts small blind 10000
+KATZ: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [9c 6s]
+Dealt to PETRANGELO [Jc 3s]
+Dealt to YAROSHEVSKYY [Tc 2h]
+Dealt to WILSON [Ac 8s]
+Dealt to KATZ [Ad 5s]
+A. FOXEN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: raises 360000 to 360000
+KATZ: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN showed [9c 6s]
+Seat 2: PETRANGELO showed [Jc 3s]
+Seat 3: YAROSHEVSKYY showed [Tc 2h]
+Seat 4: WILSON showed [Ac 8s]
+Seat 5: KATZ showed [Ad 5s]
+
+PokerStars Hand #ppU8QxUfdZU-0070: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 12200s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: YAROSHEVSKYY (835000 in chips)
+Seat 2: WILSON (555000 in chips)
+Seat 3: KATZ (335000 in chips)
+Seat 4: A. FOXEN (2515000 in chips)
+Seat 5: PETRANGELO (425000 in chips)
+PETRANGELO: posts the ante 15000
+A. FOXEN: posts small blind 10000
+PETRANGELO: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [Td 9h]
+Dealt to A. FOXEN [7d 3h]
+Dealt to PETRANGELO [Qs 3s]
+YAROSHEVSKYY: folds
+WILSON: folds
+KATZ: folds
+A. FOXEN: calls 5000
+PETRANGELO: checks
+*** FLOP *** [5d 7c 8d]
+A. FOXEN: checks
+PETRANGELO: checks
+*** TURN *** [5d 7c 8d] [Ah]
+A. FOXEN: checks
+PETRANGELO: checks
+*** RIVER *** [5d 7c 8d Ah] [5c]
+A. FOXEN: bets 45000
+PETRANGELO: calls 45000
+*** SUMMARY ***
+Board [5d 7c 8d Ah 5c]
+Seat 1: YAROSHEVSKYY
+Seat 2: WILSON
+Seat 3: KATZ showed [Td 9h]
+Seat 4: A. FOXEN showed [7d 3h]
+Seat 5: PETRANGELO showed [Qs 3s]
+
+PokerStars Hand #ppU8QxUfdZU-0071: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 12352s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: WILSON (555000 in chips)
+Seat 2: KATZ (335000 in chips)
+Seat 3: A. FOXEN (2590000 in chips)
+Seat 4: PETRANGELO (350000 in chips)
+Seat 5: YAROSHEVSKYY (835000 in chips)
+YAROSHEVSKYY: posts the ante 15000
+PETRANGELO: posts small blind 10000
+YAROSHEVSKYY: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WILSON [6c 4s]
+Dealt to KATZ [9c 4h]
+Dealt to A. FOXEN [Kd 2c]
+Dealt to PETRANGELO [Kc 9s]
+Dealt to YAROSHEVSKYY [Ks Qc]
+WILSON: folds
+KATZ: folds
+A. FOXEN: folds
+PETRANGELO: raises 45000 to 45000
+YAROSHEVSKYY: calls 30000
+*** FLOP *** [3h Jh 9d]
+PETRANGELO: checks
+YAROSHEVSKYY: checks
+*** TURN *** [3h Jh 9d] [7s]
+PETRANGELO: bets 55000
+YAROSHEVSKYY: calls 55000
+*** RIVER *** [3h Jh 9d 7s] [Qh]
+PETRANGELO: checks
+YAROSHEVSKYY: bets 250000
+PETRANGELO: folds
+*** SUMMARY ***
+Board [3h Jh 9d 7s Qh]
+Seat 1: WILSON showed [6c 4s]
+Seat 2: KATZ showed [9c 4h]
+Seat 3: A. FOXEN showed [Kd 2c]
+Seat 4: PETRANGELO showed [Kc 9s]
+Seat 5: YAROSHEVSKYY showed [Ks Qc]
+
+PokerStars Hand #ppU8QxUfdZU-0072: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 12620s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (335000 in chips)
+Seat 2: A. FOXEN (2590000 in chips)
+Seat 3: PETRANGELO (250000 in chips)
+Seat 4: YAROSHEVSKYY (935000 in chips)
+Seat 5: WILSON (555000 in chips)
+WILSON: posts the ante 15000
+YAROSHEVSKYY: posts small blind 10000
+WILSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [Qc 2s]
+Dealt to A. FOXEN [Kd 2d]
+Dealt to PETRANGELO [Ad 3s]
+Dealt to YAROSHEVSKYY [8h 8d]
+Dealt to WILSON [Kc 4h]
+KATZ: folds
+A. FOXEN: raises 35000 to 35000
+PETRANGELO: folds
+YAROSHEVSKYY: calls 25000
+WILSON: folds
+*** FLOP *** [9c 2h 2c]
+YAROSHEVSKYY: checks
+A. FOXEN: bets 30000
+YAROSHEVSKYY: calls 30000
+*** TURN *** [9c 2h 2c] [7c]
+YAROSHEVSKYY: checks
+A. FOXEN: bets 105000
+YAROSHEVSKYY: calls 105000
+*** RIVER *** [9c 2h 2c 7c] [5s]
+YAROSHEVSKYY: checks
+A. FOXEN: checks
+*** SUMMARY ***
+Board [9c 2h 2c 7c 5s]
+Seat 1: KATZ showed [Qc 2s]
+Seat 2: A. FOXEN showed [Kd 2d]
+Seat 3: PETRANGELO showed [Ad 3s]
+Seat 4: YAROSHEVSKYY showed [8h 8d]
+Seat 5: WILSON showed [Kc 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0073: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 12940s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PETRANGELO (250000 in chips)
+Seat 2: YAROSHEVSKYY (805000 in chips)
+Seat 3: WILSON (515000 in chips)
+Seat 4: KATZ (305000 in chips)
+Seat 5: A. FOXEN (2790000 in chips)
+A. FOXEN: posts the ante 15000
+KATZ: posts small blind 10000
+A. FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Ks 2s]
+Dealt to YAROSHEVSKYY [Ts 3d]
+Dealt to WILSON [Kd Kc]
+Dealt to KATZ [7s 5s]
+Dealt to A. FOXEN [Kh 6h]
+PETRANGELO: folds
+YAROSHEVSKYY: folds
+WILSON: raises 35000 to 35000
+KATZ: folds
+A. FOXEN: calls 20000
+*** FLOP *** [5d 4h 8s]
+A. FOXEN: checks
+WILSON: checks
+*** TURN *** [5d 4h 8s] [8d]
+A. FOXEN: bets 70000
+WILSON: calls 70000
+*** RIVER *** [5d 4h 8s 8d] [Td]
+A. FOXEN: bets 180000
+WILSON: calls 180000
+*** SUMMARY ***
+Board [5d 4h 8s 8d Td]
+Seat 1: PETRANGELO showed [Ks 2s]
+Seat 2: YAROSHEVSKYY showed [Ts 3d]
+Seat 3: WILSON showed [Kd Kc]
+Seat 4: KATZ showed [7s 5s]
+Seat 5: A. FOXEN showed [Kh 6h]
+
+PokerStars Hand #ppU8QxUfdZU-0074: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 13219s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SCHULMAN (25000 in chips)
+Seat 2: MATEOS (2115000 in chips)
+Seat 3: DAVIES (285000 in chips)
+Seat 4: AUSMUS (315000 in chips)
+Seat 5: A. FOXEN (955000 in chips)
+A. FOXEN: posts the ante 15000
+AUSMUS: posts small blind 10000
+A. FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to SCHULMAN [6d 5d]
+Dealt to MATEOS [Ac Js]
+Dealt to DAVIES [Kd 6c]
+Dealt to AUSMUS [Jd Td]
+Dealt to A. FOXEN [Ah 5s]
+SCHULMAN: calls 15000
+MATEOS: raises 40000 to 40000
+DAVIES: folds
+AUSMUS: raises 315000 to 315000 and is all-in
+A. FOXEN: folds
+SCHULMAN: calls 10000 and is all-in
+MATEOS: folds
+*** FLOP *** [7s 9h As]
+*** TURN *** [7s 9h As] [3h]
+*** RIVER *** [7s 9h As 3h] [Th]
+*** SUMMARY ***
+Board [7s 9h As 3h Th]
+Seat 1: SCHULMAN showed [6d 5d]
+Seat 2: MATEOS showed [Ac Js]
+Seat 3: DAVIES showed [Kd 6c]
+Seat 4: AUSMUS showed [Jd Td]
+Seat 5: A. FOXEN showed [Ah 5s]
+
+PokerStars Hand #ppU8QxUfdZU-0075: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 13432s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: DAVIES (285000 in chips)
+Seat 2: AUSMUS (410000 in chips)
+Seat 3: A. FOXEN (925000 in chips)
+Seat 4: MATEOS (2075000 in chips)
+MATEOS: posts the ante 15000
+A. FOXEN: posts small blind 10000
+MATEOS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to AUSMUS [4h 3c]
+Dealt to A. FOXEN [7d 4d]
+Dealt to MATEOS [5c 2s]
+DAVIES: folds
+AUSMUS: folds
+A. FOXEN: calls 5000
+MATEOS: checks
+*** FLOP *** [Js Qd 9c]
+A. FOXEN: checks
+MATEOS: bets 30000
+A. FOXEN: folds
+*** SUMMARY ***
+Board [Js Qd 9c]
+Seat 1: DAVIES
+Seat 2: AUSMUS showed [4h 3c]
+Seat 3: A. FOXEN showed [7d 4d]
+Seat 4: MATEOS showed [5c 2s]
+
+PokerStars Hand #ppU8QxUfdZU-0076: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 13487s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KATZ (295000 in chips)
+Seat 2: A. FOXEN (2480000 in chips)
+Seat 3: PETRANGELO (215000 in chips)
+Seat 4: YAROSHEVSKYY (850000 in chips)
+Seat 5: WILSON (825000 in chips)
+WILSON: posts the ante 15000
+YAROSHEVSKYY: posts small blind 10000
+WILSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KATZ [As Kd]
+Dealt to YAROSHEVSKYY [Ac Jd]
+KATZ: raises 295000 to 295000 and is all-in
+A. FOXEN: folds
+PETRANGELO: folds
+YAROSHEVSKYY: calls 285000
+WILSON: folds
+*** FLOP *** [Kh Th Qs]
+YAROSHEVSKYY: checks
+*** TURN *** [Kh Th Qs] [6d]
+YAROSHEVSKYY: checks
+*** SUMMARY ***
+Board [Kh Th Qs 6d]
+Seat 1: KATZ showed [As Kd]
+Seat 2: A. FOXEN
+Seat 3: PETRANGELO
+Seat 4: YAROSHEVSKYY showed [Ac Jd]
+Seat 5: WILSON
+
+PokerStars Hand #ppU8QxUfdZU-0077: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (5000/10000) - video 13869s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: SHAKERCHI (918000 in chips)
+Seat 2: MATEOS (366000 in chips)
+Seat 3: GIERSE (503000 in chips)
+Seat 4: DAVIES (842000 in chips)
+Seat 5: AUSMUS (350000 in chips)
+Seat 6: K. FOXEN (965000 in chips)
+Seat 7: SCHULMAN (249000 in chips)
+SCHULMAN: posts the ante 10000
+K. FOXEN: posts small blind 5000
+SCHULMAN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SHAKERCHI [Ks Js]
+Dealt to GIERSE [Tc 7d]
+SHAKERCHI: raises 22000 to 22000
+MATEOS: folds
+GIERSE: folds
+DAVIES: folds
+AUSMUS: folds
+K. FOXEN: folds
+SCHULMAN: folds
+*** SUMMARY ***
+Seat 1: SHAKERCHI showed [Ks Js]
+Seat 2: MATEOS
+Seat 3: GIERSE showed [Tc 7d]
+Seat 4: DAVIES
+Seat 5: AUSMUS
+Seat 6: K. FOXEN
+Seat 7: SCHULMAN
+
+PokerStars Hand #ppU8QxUfdZU-0078: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 14555s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (460000 in chips)
+Seat 2: K. FOXEN (1205000 in chips)
+Seat 3: PETRANGELO (215000 in chips)
+Seat 4: A. FOXEN (2375000 in chips)
+Seat 5: YAROSHEVSKYY (1175000 in chips)
+Seat 6: MATEOS (2070000 in chips)
+Seat 7: WILSON (900000 in chips)
+WILSON: posts the ante 15000
+MATEOS: posts small blind 10000
+WILSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Jc Ts]
+Dealt to K. FOXEN [Qd 3d]
+Dealt to PETRANGELO [5h 5d]
+Dealt to A. FOXEN [7h 4h]
+Dealt to YAROSHEVSKYY [8h 6s]
+Dealt to MATEOS [As Qh]
+Dealt to WILSON [Ks 7d]
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: raises 215000 to 215000 and is all-in
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: calls 205000
+WILSON: folds
+*** FLOP *** [2h 9c 9h]
+MATEOS: checks
+*** TURN *** [2h 9c 9h] [8s]
+MATEOS: checks
+*** SUMMARY ***
+Board [2h 9c 9h 8s]
+Seat 1: AUSMUS showed [Jc Ts]
+Seat 2: K. FOXEN showed [Qd 3d]
+Seat 3: PETRANGELO showed [5h 5d]
+Seat 4: A. FOXEN showed [7h 4h]
+Seat 5: YAROSHEVSKYY showed [8h 6s]
+Seat 6: MATEOS showed [As Qh]
+Seat 7: WILSON showed [Ks 7d]
+
+PokerStars Hand #ppU8QxUfdZU-0079: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 14698s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (1205000 in chips)
+Seat 2: PETRANGELO (460000 in chips)
+Seat 3: A. FOXEN (2375000 in chips)
+Seat 4: YAROSHEVSKYY (1175000 in chips)
+Seat 5: MATEOS (1855000 in chips)
+Seat 6: WILSON (870000 in chips)
+Seat 7: AUSMUS (460000 in chips)
+AUSMUS: posts the ante 15000
+WILSON: posts small blind 10000
+AUSMUS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [9s 6h]
+Dealt to PETRANGELO [Qs 4h]
+Dealt to A. FOXEN [Th 7s]
+Dealt to YAROSHEVSKYY [Qd 5h]
+Dealt to MATEOS [Tc 6s]
+Dealt to WILSON [As Jd]
+Dealt to AUSMUS [Jc 8c]
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: raises 50000 to 50000
+AUSMUS: calls 35000
+*** FLOP *** [Js 7h 2d]
+WILSON: checks
+AUSMUS: checks
+*** TURN *** [Js 7h 2d] [Ts]
+WILSON: bets 100000
+AUSMUS: calls 100000
+*** RIVER *** [Js 7h 2d Ts] [9c]
+WILSON: checks
+AUSMUS: bets 290000
+WILSON: calls 290000
+*** SUMMARY ***
+Board [Js 7h 2d Ts 9c]
+Seat 1: K. FOXEN showed [9s 6h]
+Seat 2: PETRANGELO showed [Qs 4h]
+Seat 3: A. FOXEN showed [Th 7s]
+Seat 4: YAROSHEVSKYY showed [Qd 5h]
+Seat 5: MATEOS showed [Tc 6s]
+Seat 6: WILSON showed [As Jd]
+Seat 7: AUSMUS showed [Jc 8c]
+
+PokerStars Hand #ppU8QxUfdZU-0080: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 15116s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRANGELO (460000 in chips)
+Seat 2: A. FOXEN (2375000 in chips)
+Seat 3: YAROSHEVSKYY (1175000 in chips)
+Seat 4: MATEOS (1855000 in chips)
+Seat 5: WILSON (430000 in chips)
+Seat 6: AUSMUS (900000 in chips)
+Seat 7: K. FOXEN (1205000 in chips)
+K. FOXEN: posts the ante 15000
+AUSMUS: posts small blind 10000
+K. FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Ad Qs]
+Dealt to A. FOXEN [Jh 8h]
+Dealt to YAROSHEVSKYY [Jc Td]
+Dealt to MATEOS [9s 9c]
+Dealt to WILSON [Jd 3h]
+Dealt to AUSMUS [3c 2d]
+Dealt to K. FOXEN [Ks 3s]
+PETRANGELO: raises 35000 to 35000
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: calls 35000
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: calls 20000
+*** FLOP *** [Qc 5c Ah]
+K. FOXEN: checks
+PETRANGELO: checks
+MATEOS: checks
+*** TURN *** [Qc 5c Ah] [3d]
+K. FOXEN: checks
+PETRANGELO: bets 50000
+MATEOS: folds
+K. FOXEN: folds
+*** SUMMARY ***
+Board [Qc 5c Ah 3d]
+Seat 1: PETRANGELO showed [Ad Qs]
+Seat 2: A. FOXEN showed [Jh 8h]
+Seat 3: YAROSHEVSKYY showed [Jc Td]
+Seat 4: MATEOS showed [9s 9c]
+Seat 5: WILSON showed [Jd 3h]
+Seat 6: AUSMUS showed [3c 2d]
+Seat 7: K. FOXEN showed [Ks 3s]
+
+PokerStars Hand #ppU8QxUfdZU-0081: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 15481s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YAROSHEVSKYY (1175000 in chips)
+Seat 2: MATEOS (1820000 in chips)
+Seat 3: WILSON (890000 in chips)
+Seat 4: AUSMUS (890000 in chips)
+Seat 5: K. FOXEN (725000 in chips)
+Seat 6: PETRANGELO (525000 in chips)
+Seat 7: A. FOXEN (2375000 in chips)
+A. FOXEN: posts the ante 15000
+PETRANGELO: posts small blind 10000
+A. FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Kh 5h]
+Dealt to A. FOXEN [Tc 8s]
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: calls 5000
+A. FOXEN: checks
+*** FLOP *** [6c 4s Ah]
+PETRANGELO: bets 15000
+A. FOXEN: folds
+*** SUMMARY ***
+Board [6c 4s Ah]
+Seat 1: YAROSHEVSKYY
+Seat 2: MATEOS
+Seat 3: WILSON
+Seat 4: AUSMUS
+Seat 5: K. FOXEN
+Seat 6: PETRANGELO showed [Kh 5h]
+Seat 7: A. FOXEN showed [Tc 8s]
+
+PokerStars Hand #ppU8QxUfdZU-0082: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 15572s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (1820000 in chips)
+Seat 2: WILSON (890000 in chips)
+Seat 3: AUSMUS (890000 in chips)
+Seat 4: K. FOXEN (725000 in chips)
+Seat 5: PETRANGELO (555000 in chips)
+Seat 6: A. FOXEN (2345000 in chips)
+Seat 7: YAROSHEVSKYY (1175000 in chips)
+YAROSHEVSKYY: posts the ante 15000
+A. FOXEN: posts small blind 10000
+YAROSHEVSKYY: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [8d 5c]
+Dealt to PETRANGELO [5h 2s]
+Dealt to A. FOXEN [Jd 9h]
+Dealt to YAROSHEVSKYY [Qh 8s]
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 60000 to 60000
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Seat 1: MATEOS
+Seat 2: WILSON
+Seat 3: AUSMUS
+Seat 4: K. FOXEN showed [8d 5c]
+Seat 5: PETRANGELO showed [5h 2s]
+Seat 6: A. FOXEN showed [Jd 9h]
+Seat 7: YAROSHEVSKYY showed [Qh 8s]
+
+PokerStars Hand #ppU8QxUfdZU-0083: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 15660s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (890000 in chips)
+Seat 2: AUSMUS (890000 in chips)
+Seat 3: K. FOXEN (725000 in chips)
+Seat 4: PETRANGELO (555000 in chips)
+Seat 5: A. FOXEN (2375000 in chips)
+Seat 6: YAROSHEVSKYY (1145000 in chips)
+Seat 7: MATEOS (1820000 in chips)
+MATEOS: posts the ante 15000
+YAROSHEVSKYY: posts small blind 10000
+MATEOS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WILSON [Ac Jc]
+Dealt to AUSMUS [Ah Th]
+Dealt to K. FOXEN [8c 6d]
+Dealt to PETRANGELO [6s 3d]
+Dealt to A. FOXEN [Kd 5c]
+Dealt to YAROSHEVSKYY [Qh 7s]
+Dealt to MATEOS [Ts 8s]
+WILSON: raises 35000 to 35000
+AUSMUS: calls 35000
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: calls 20000
+*** FLOP *** [4h Kc 5s]
+MATEOS: checks
+WILSON: checks
+AUSMUS: checks
+*** TURN *** [4h Kc 5s] [2s]
+MATEOS: bets 30000
+WILSON: folds
+AUSMUS: calls 30000
+*** RIVER *** [4h Kc 5s 2s] [Ks]
+MATEOS: bets 145000
+AUSMUS: folds
+*** SUMMARY ***
+Board [4h Kc 5s 2s Ks]
+Seat 1: WILSON showed [Ac Jc]
+Seat 2: AUSMUS showed [Ah Th]
+Seat 3: K. FOXEN showed [8c 6d]
+Seat 4: PETRANGELO showed [6s 3d]
+Seat 5: A. FOXEN showed [Kd 5c]
+Seat 6: YAROSHEVSKYY showed [Qh 7s]
+Seat 7: MATEOS showed [Ts 8s]
+
+PokerStars Hand #ppU8QxUfdZU-0084: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 15897s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (825000 in chips)
+Seat 2: K. FOXEN (725000 in chips)
+Seat 3: PETRANGELO (555000 in chips)
+Seat 4: A. FOXEN (2375000 in chips)
+Seat 5: YAROSHEVSKYY (1135000 in chips)
+Seat 6: MATEOS (1930000 in chips)
+Seat 7: WILSON (855000 in chips)
+WILSON: posts the ante 15000
+MATEOS: posts small blind 10000
+WILSON: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [9c 8c]
+Dealt to PETRANGELO [8h 7h]
+Dealt to A. FOXEN [Kh 8d]
+Dealt to YAROSHEVSKYY [9d 4c]
+Dealt to MATEOS [Qd 8s]
+Dealt to WILSON [Qs 3c]
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 35000 to 35000
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: AUSMUS
+Seat 2: K. FOXEN showed [9c 8c]
+Seat 3: PETRANGELO showed [8h 7h]
+Seat 4: A. FOXEN showed [Kh 8d]
+Seat 5: YAROSHEVSKYY showed [9d 4c]
+Seat 6: MATEOS showed [Qd 8s]
+Seat 7: WILSON showed [Qs 3c]
+
+PokerStars Hand #ppU8QxUfdZU-0085: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 15945s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (725000 in chips)
+Seat 2: PETRANGELO (555000 in chips)
+Seat 3: A. FOXEN (2415000 in chips)
+Seat 4: YAROSHEVSKYY (1135000 in chips)
+Seat 5: MATEOS (1920000 in chips)
+Seat 6: WILSON (825000 in chips)
+Seat 7: AUSMUS (825000 in chips)
+AUSMUS: posts the ante 15000
+WILSON: posts small blind 10000
+AUSMUS: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Kc Ts]
+Dealt to PETRANGELO [Js 2c]
+Dealt to A. FOXEN [Kh 8c]
+Dealt to YAROSHEVSKYY [Jc 7d]
+Dealt to MATEOS [Tc 3c]
+Dealt to WILSON [8d 7s]
+Dealt to AUSMUS [Ac Qd]
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: raises 35000 to 35000
+WILSON: folds
+AUSMUS: calls 20000
+*** FLOP *** [5s 5h Jd]
+AUSMUS: checks
+MATEOS: bets 30000
+AUSMUS: calls 30000
+*** TURN *** [5s 5h Jd] [Ks]
+AUSMUS: checks
+MATEOS: checks
+*** RIVER *** [5s 5h Jd Ks] [2h]
+AUSMUS: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [5s 5h Jd Ks 2h]
+Seat 1: K. FOXEN showed [Kc Ts]
+Seat 2: PETRANGELO showed [Js 2c]
+Seat 3: A. FOXEN showed [Kh 8c]
+Seat 4: YAROSHEVSKYY showed [Jc 7d]
+Seat 5: MATEOS showed [Tc 3c]
+Seat 6: WILSON showed [8d 7s]
+Seat 7: AUSMUS showed [Ac Qd]
+
+PokerStars Hand #ppU8QxUfdZU-0086: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 16163s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRANGELO (555000 in chips)
+Seat 2: A. FOXEN (2415000 in chips)
+Seat 3: YAROSHEVSKYY (1135000 in chips)
+Seat 4: MATEOS (1855000 in chips)
+Seat 5: WILSON (815000 in chips)
+Seat 6: AUSMUS (900000 in chips)
+Seat 7: K. FOXEN (725000 in chips)
+K. FOXEN: posts the ante 15000
+AUSMUS: posts small blind 10000
+K. FOXEN: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to MATEOS [Ts 5d]
+Dealt to WILSON [Jc 7c]
+Dealt to AUSMUS [Kh 8s]
+Dealt to K. FOXEN [Ks 3h]
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: raises 35000 to 35000
+AUSMUS: folds
+K. FOXEN: raises 125000 to 125000
+WILSON: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO
+Seat 2: A. FOXEN
+Seat 3: YAROSHEVSKYY
+Seat 4: MATEOS showed [Ts 5d]
+Seat 5: WILSON showed [Jc 7c]
+Seat 6: AUSMUS showed [Kh 8s]
+Seat 7: K. FOXEN showed [Ks 3h]
+
+PokerStars Hand #ppU8QxUfdZU-0087: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/15000) - video 16270s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: A. FOXEN (2415000 in chips)
+Seat 2: YAROSHEVSKYY (1135000 in chips)
+Seat 3: MATEOS (1855000 in chips)
+Seat 4: WILSON (780000 in chips)
+Seat 5: AUSMUS (890000 in chips)
+Seat 6: K. FOXEN (770000 in chips)
+Seat 7: PETRANGELO (555000 in chips)
+PETRANGELO: posts the ante 15000
+K. FOXEN: posts small blind 10000
+PETRANGELO: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Qs Ts]
+Dealt to YAROSHEVSKYY [Js Tc]
+Dealt to MATEOS [6c 4d]
+Dealt to WILSON [As Qc]
+Dealt to AUSMUS [9s 8h]
+Dealt to K. FOXEN [9d 7d]
+Dealt to PETRANGELO [7c 3d]
+A. FOXEN: raises 30000 to 30000
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: calls 30000
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+*** FLOP *** [Qd Ac 8s]
+A. FOXEN: checks
+WILSON: checks
+*** TURN *** [Qd Ac 8s] [3s]
+A. FOXEN: checks
+WILSON: bets 100000
+A. FOXEN: calls 100000
+*** RIVER *** [Qd Ac 8s 3s] [2h]
+A. FOXEN: checks
+WILSON: bets 300000
+A. FOXEN: folds
+*** SUMMARY ***
+Board [Qd Ac 8s 3s 2h]
+Seat 1: A. FOXEN showed [Qs Ts]
+Seat 2: YAROSHEVSKYY showed [Js Tc]
+Seat 3: MATEOS showed [6c 4d]
+Seat 4: WILSON showed [As Qc]
+Seat 5: AUSMUS showed [9s 8h]
+Seat 6: K. FOXEN showed [9d 7d]
+Seat 7: PETRANGELO showed [7c 3d]
+
+PokerStars Hand #ppU8QxUfdZU-0088: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 16528s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YAROSHEVSKYY (1135000 in chips)
+Seat 2: MATEOS (1855000 in chips)
+Seat 3: WILSON (950000 in chips)
+Seat 4: AUSMUS (890000 in chips)
+Seat 5: K. FOXEN (760000 in chips)
+Seat 6: PETRANGELO (525000 in chips)
+Seat 7: A. FOXEN (2285000 in chips)
+A. FOXEN: posts the ante 20000
+PETRANGELO: posts small blind 10000
+A. FOXEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to YAROSHEVSKYY [Jd 4c]
+Dealt to MATEOS [Ac 5d]
+Dealt to WILSON [9c 4s]
+Dealt to AUSMUS [Tc 9h]
+Dealt to K. FOXEN [3s 3h]
+Dealt to PETRANGELO [9s 5h]
+Dealt to A. FOXEN [Kh 7d]
+YAROSHEVSKYY: folds
+MATEOS: raises 40000 to 40000
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: calls 20000
+*** FLOP *** [2s Kc Qc]
+A. FOXEN: checks
+MATEOS: bets 30000
+A. FOXEN: calls 30000
+*** TURN *** [2s Kc Qc] [Qd]
+A. FOXEN: checks
+MATEOS: bets 125000
+A. FOXEN: calls 125000
+*** RIVER *** [2s Kc Qc Qd] [7s]
+A. FOXEN: checks
+MATEOS: checks
+*** SUMMARY ***
+Board [2s Kc Qc Qd 7s]
+Seat 1: YAROSHEVSKYY showed [Jd 4c]
+Seat 2: MATEOS showed [Ac 5d]
+Seat 3: WILSON showed [9c 4s]
+Seat 4: AUSMUS showed [Tc 9h]
+Seat 5: K. FOXEN showed [3s 3h]
+Seat 6: PETRANGELO showed [9s 5h]
+Seat 7: A. FOXEN showed [Kh 7d]
+
+PokerStars Hand #ppU8QxUfdZU-0089: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 16770s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (1660000 in chips)
+Seat 2: WILSON (950000 in chips)
+Seat 3: AUSMUS (890000 in chips)
+Seat 4: K. FOXEN (760000 in chips)
+Seat 5: PETRANGELO (515000 in chips)
+Seat 6: A. FOXEN (2490000 in chips)
+Seat 7: YAROSHEVSKYY (1135000 in chips)
+YAROSHEVSKYY: posts the ante 20000
+A. FOXEN: posts small blind 10000
+YAROSHEVSKYY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kc Jd]
+Dealt to WILSON [Ks 3s]
+Dealt to AUSMUS [9h 9c]
+Dealt to K. FOXEN [9d 3c]
+Dealt to PETRANGELO [Ts 5c]
+Dealt to A. FOXEN [Tc 4c]
+Dealt to YAROSHEVSKYY [8c 4d]
+MATEOS: raises 40000 to 40000
+WILSON: folds
+AUSMUS: calls 40000
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+*** FLOP *** [6s 4s 6d]
+MATEOS: checks
+AUSMUS: bets 40000
+MATEOS: folds
+*** SUMMARY ***
+Board [6s 4s 6d]
+Seat 1: MATEOS showed [Kc Jd]
+Seat 2: WILSON showed [Ks 3s]
+Seat 3: AUSMUS showed [9h 9c]
+Seat 4: K. FOXEN showed [9d 3c]
+Seat 5: PETRANGELO showed [Ts 5c]
+Seat 6: A. FOXEN showed [Tc 4c]
+Seat 7: YAROSHEVSKYY showed [8c 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0090: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 17049s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (980000 in chips)
+Seat 2: K. FOXEN (760000 in chips)
+Seat 3: PETRANGELO (515000 in chips)
+Seat 4: A. FOXEN (2480000 in chips)
+Seat 5: YAROSHEVSKYY (1025000 in chips)
+Seat 6: MATEOS (1690000 in chips)
+Seat 7: WILSON (950000 in chips)
+WILSON: posts the ante 20000
+MATEOS: posts small blind 10000
+WILSON: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to AUSMUS [6d 3h]
+Dealt to K. FOXEN [6s 4d]
+Dealt to PETRANGELO [9d 9c]
+Dealt to A. FOXEN [As 4h]
+Dealt to YAROSHEVSKYY [Ah Qs]
+Dealt to MATEOS [Th 5s]
+Dealt to WILSON [Kc Td]
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: raises 45000 to 45000
+A. FOXEN: folds
+YAROSHEVSKYY: calls 45000
+MATEOS: folds
+WILSON: calls 25000
+*** FLOP *** [2c 5c 6h]
+WILSON: checks
+PETRANGELO: checks
+YAROSHEVSKYY: checks
+*** TURN *** [2c 5c 6h] [7c]
+WILSON: bets 85000
+PETRANGELO: calls 85000
+YAROSHEVSKYY: folds
+*** RIVER *** [2c 5c 6h 7c] [2d]
+WILSON: bets 385000
+PETRANGELO: calls 385000 and is all-in
+*** SUMMARY ***
+Board [2c 5c 6h 7c 2d]
+Seat 1: AUSMUS showed [6d 3h]
+Seat 2: K. FOXEN showed [6s 4d]
+Seat 3: PETRANGELO showed [9d 9c]
+Seat 4: A. FOXEN showed [As 4h]
+Seat 5: YAROSHEVSKYY showed [Ah Qs]
+Seat 6: MATEOS showed [Th 5s]
+Seat 7: WILSON showed [Kc Td]
+
+PokerStars Hand #ppU8QxUfdZU-0091: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 17462s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (760000 in chips)
+Seat 2: PETRANGELO (1105000 in chips)
+Seat 3: A. FOXEN (2480000 in chips)
+Seat 4: YAROSHEVSKYY (980000 in chips)
+Seat 5: MATEOS (1680000 in chips)
+Seat 6: WILSON (415000 in chips)
+Seat 7: AUSMUS (980000 in chips)
+AUSMUS: posts the ante 20000
+WILSON: posts small blind 10000
+AUSMUS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [7s 4c]
+Dealt to PETRANGELO [Qd 7d]
+Dealt to A. FOXEN [Ks Kc]
+Dealt to YAROSHEVSKYY [Ac 6h]
+Dealt to MATEOS [Td 3h]
+Dealt to WILSON [9s 2d]
+Dealt to AUSMUS [7h 4h]
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 45000 to 45000
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: calls 25000
+*** FLOP *** [4s 3d Ah]
+AUSMUS: checks
+A. FOXEN: bets 30000
+AUSMUS: calls 30000
+*** TURN *** [4s 3d Ah] [5c]
+AUSMUS: checks
+A. FOXEN: checks
+*** RIVER *** [4s 3d Ah 5c] [8c]
+AUSMUS: checks
+A. FOXEN: checks
+*** SUMMARY ***
+Board [4s 3d Ah 5c 8c]
+Seat 1: K. FOXEN showed [7s 4c]
+Seat 2: PETRANGELO showed [Qd 7d]
+Seat 3: A. FOXEN showed [Ks Kc]
+Seat 4: YAROSHEVSKYY showed [Ac 6h]
+Seat 5: MATEOS showed [Td 3h]
+Seat 6: WILSON showed [9s 2d]
+Seat 7: AUSMUS showed [7h 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0092: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 17645s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRANGELO (1105000 in chips)
+Seat 2: A. FOXEN (2585000 in chips)
+Seat 3: YAROSHEVSKYY (980000 in chips)
+Seat 4: MATEOS (1680000 in chips)
+Seat 5: WILSON (405000 in chips)
+Seat 6: AUSMUS (885000 in chips)
+Seat 7: K. FOXEN (760000 in chips)
+K. FOXEN: posts the ante 20000
+AUSMUS: posts small blind 10000
+K. FOXEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Ah 7d]
+Dealt to YAROSHEVSKYY [Qs 9c]
+Dealt to MATEOS [4d 2h]
+Dealt to WILSON [Kh 6d]
+Dealt to AUSMUS [Th 3s]
+Dealt to K. FOXEN [7c 5c]
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO
+Seat 2: A. FOXEN showed [Ah 7d]
+Seat 3: YAROSHEVSKYY showed [Qs 9c]
+Seat 4: MATEOS showed [4d 2h]
+Seat 5: WILSON showed [Kh 6d]
+Seat 6: AUSMUS showed [Th 3s]
+Seat 7: K. FOXEN showed [7c 5c]
+
+PokerStars Hand #ppU8QxUfdZU-0093: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 17692s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: A. FOXEN (2585000 in chips)
+Seat 2: YAROSHEVSKYY (980000 in chips)
+Seat 3: MATEOS (1680000 in chips)
+Seat 4: WILSON (405000 in chips)
+Seat 5: AUSMUS (875000 in chips)
+Seat 6: K. FOXEN (770000 in chips)
+Seat 7: PETRANGELO (1105000 in chips)
+PETRANGELO: posts the ante 20000
+K. FOXEN: posts small blind 10000
+PETRANGELO: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Tc 9s]
+Dealt to YAROSHEVSKYY [9h 7c]
+Dealt to MATEOS [Jc Th]
+Dealt to WILSON [Qs 7d]
+Dealt to AUSMUS [Kh Kd]
+Dealt to K. FOXEN [Ts 3h]
+Dealt to PETRANGELO [Ac 6h]
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: raises 40000 to 40000
+WILSON: folds
+AUSMUS: raises 120000 to 120000
+K. FOXEN: folds
+PETRANGELO: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN showed [Tc 9s]
+Seat 2: YAROSHEVSKYY showed [9h 7c]
+Seat 3: MATEOS showed [Jc Th]
+Seat 4: WILSON showed [Qs 7d]
+Seat 5: AUSMUS showed [Kh Kd]
+Seat 6: K. FOXEN showed [Ts 3h]
+Seat 7: PETRANGELO showed [Ac 6h]
+
+PokerStars Hand #ppU8QxUfdZU-0094: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 17774s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YAROSHEVSKYY (980000 in chips)
+Seat 2: MATEOS (1640000 in chips)
+Seat 3: WILSON (405000 in chips)
+Seat 4: AUSMUS (965000 in chips)
+Seat 5: K. FOXEN (760000 in chips)
+Seat 6: PETRANGELO (1065000 in chips)
+Seat 7: A. FOXEN (2585000 in chips)
+A. FOXEN: posts the ante 20000
+PETRANGELO: posts small blind 10000
+A. FOXEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to AUSMUS [8s 4h]
+Dealt to K. FOXEN [Kh Jc]
+Dealt to PETRANGELO [Kd 9c]
+Dealt to A. FOXEN [Ks 7d]
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: raises 50000 to 50000
+PETRANGELO: folds
+A. FOXEN: calls 30000
+*** FLOP *** [2c Ah 7h]
+A. FOXEN: checks
+K. FOXEN: bets 35000
+A. FOXEN: calls 35000
+*** TURN *** [2c Ah 7h] [8c]
+A. FOXEN: checks
+K. FOXEN: checks
+*** RIVER *** [2c Ah 7h 8c] [As]
+A. FOXEN: bets 50000
+K. FOXEN: folds
+*** SUMMARY ***
+Board [2c Ah 7h 8c As]
+Seat 1: YAROSHEVSKYY
+Seat 2: MATEOS
+Seat 3: WILSON
+Seat 4: AUSMUS showed [8s 4h]
+Seat 5: K. FOXEN showed [Kh Jc]
+Seat 6: PETRANGELO showed [Kd 9c]
+Seat 7: A. FOXEN showed [Ks 7d]
+
+PokerStars Hand #ppU8QxUfdZU-0095: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18023s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (1640000 in chips)
+Seat 2: WILSON (405000 in chips)
+Seat 3: AUSMUS (965000 in chips)
+Seat 4: K. FOXEN (675000 in chips)
+Seat 5: PETRANGELO (1055000 in chips)
+Seat 6: A. FOXEN (2680000 in chips)
+Seat 7: YAROSHEVSKYY (980000 in chips)
+YAROSHEVSKYY: posts the ante 20000
+A. FOXEN: posts small blind 10000
+YAROSHEVSKYY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [As 2h]
+Dealt to WILSON [Th 6s]
+Dealt to AUSMUS [4c 2c]
+Dealt to K. FOXEN [8d 3c]
+Dealt to PETRANGELO [Ks 5d]
+Dealt to A. FOXEN [Js 8h]
+Dealt to YAROSHEVSKYY [Qc 7h]
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 70000 to 70000
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [As 2h]
+Seat 2: WILSON showed [Th 6s]
+Seat 3: AUSMUS showed [4c 2c]
+Seat 4: K. FOXEN showed [8d 3c]
+Seat 5: PETRANGELO showed [Ks 5d]
+Seat 6: A. FOXEN showed [Js 8h]
+Seat 7: YAROSHEVSKYY showed [Qc 7h]
+
+PokerStars Hand #ppU8QxUfdZU-0096: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18107s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (405000 in chips)
+Seat 2: AUSMUS (965000 in chips)
+Seat 3: K. FOXEN (675000 in chips)
+Seat 4: PETRANGELO (1055000 in chips)
+Seat 5: A. FOXEN (2720000 in chips)
+Seat 6: YAROSHEVSKYY (940000 in chips)
+Seat 7: MATEOS (1640000 in chips)
+MATEOS: posts the ante 20000
+YAROSHEVSKYY: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WILSON [Jc 4s]
+Dealt to AUSMUS [Tc 3s]
+Dealt to K. FOXEN [Ks Th]
+Dealt to PETRANGELO [7d 2c]
+Dealt to A. FOXEN [Qd 6c]
+Dealt to YAROSHEVSKYY [9c 7s]
+Dealt to MATEOS [Kc 4h]
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: calls 10000
+MATEOS: checks
+*** FLOP *** [Qc 8d 8h]
+YAROSHEVSKYY: checks
+MATEOS: checks
+*** TURN *** [Qc 8d 8h] [5d]
+YAROSHEVSKYY: bets 25000
+MATEOS: calls 25000
+*** RIVER *** [Qc 8d 8h 5d] [Ts]
+YAROSHEVSKYY: bets 60000
+MATEOS: calls 60000
+*** SUMMARY ***
+Board [Qc 8d 8h 5d Ts]
+Seat 1: WILSON showed [Jc 4s]
+Seat 2: AUSMUS showed [Tc 3s]
+Seat 3: K. FOXEN showed [Ks Th]
+Seat 4: PETRANGELO showed [7d 2c]
+Seat 5: A. FOXEN showed [Qd 6c]
+Seat 6: YAROSHEVSKYY showed [9c 7s]
+Seat 7: MATEOS showed [Kc 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0097: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18278s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (965000 in chips)
+Seat 2: K. FOXEN (675000 in chips)
+Seat 3: PETRANGELO (1055000 in chips)
+Seat 4: A. FOXEN (2720000 in chips)
+Seat 5: YAROSHEVSKYY (835000 in chips)
+Seat 6: MATEOS (1745000 in chips)
+Seat 7: WILSON (405000 in chips)
+WILSON: posts the ante 20000
+MATEOS: posts small blind 10000
+WILSON: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Ad Kh]
+Dealt to A. FOXEN [Js 3c]
+Dealt to YAROSHEVSKYY [8d 7s]
+Dealt to MATEOS [Tc 7h]
+Dealt to WILSON [9h 3d]
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: raises 45000 to 45000
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: AUSMUS
+Seat 2: K. FOXEN
+Seat 3: PETRANGELO showed [Ad Kh]
+Seat 4: A. FOXEN showed [Js 3c]
+Seat 5: YAROSHEVSKYY showed [8d 7s]
+Seat 6: MATEOS showed [Tc 7h]
+Seat 7: WILSON showed [9h 3d]
+
+PokerStars Hand #ppU8QxUfdZU-0098: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18321s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (675000 in chips)
+Seat 2: PETRANGELO (1105000 in chips)
+Seat 3: A. FOXEN (2720000 in chips)
+Seat 4: YAROSHEVSKYY (835000 in chips)
+Seat 5: MATEOS (1735000 in chips)
+Seat 6: WILSON (365000 in chips)
+Seat 7: AUSMUS (965000 in chips)
+AUSMUS: posts the ante 20000
+WILSON: posts small blind 10000
+AUSMUS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Tc 8c]
+Dealt to PETRANGELO [Jh 2h]
+Dealt to A. FOXEN [9s 6d]
+Dealt to YAROSHEVSKYY [Ac 2d]
+Dealt to MATEOS [Th 6s]
+Dealt to WILSON [Qs 6h]
+Dealt to AUSMUS [Ts 9c]
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: calls 10000
+AUSMUS: checks
+*** FLOP *** [5h 8d 7h]
+WILSON: checks
+AUSMUS: checks
+*** TURN *** [5h 8d 7h] [Kc]
+WILSON: checks
+AUSMUS: checks
+*** RIVER *** [5h 8d 7h Kc] [5s]
+WILSON: checks
+AUSMUS: bets 125000
+WILSON: folds
+*** SUMMARY ***
+Board [5h 8d 7h Kc 5s]
+Seat 1: K. FOXEN showed [Tc 8c]
+Seat 2: PETRANGELO showed [Jh 2h]
+Seat 3: A. FOXEN showed [9s 6d]
+Seat 4: YAROSHEVSKYY showed [Ac 2d]
+Seat 5: MATEOS showed [Th 6s]
+Seat 6: WILSON showed [Qs 6h]
+Seat 7: AUSMUS showed [Ts 9c]
+
+PokerStars Hand #ppU8QxUfdZU-0099: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18569s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRANGELO (1105000 in chips)
+Seat 2: A. FOXEN (2720000 in chips)
+Seat 3: YAROSHEVSKYY (835000 in chips)
+Seat 4: MATEOS (1735000 in chips)
+Seat 5: WILSON (345000 in chips)
+Seat 6: AUSMUS (985000 in chips)
+Seat 7: K. FOXEN (675000 in chips)
+K. FOXEN: posts the ante 20000
+AUSMUS: posts small blind 10000
+K. FOXEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Kc 2s]
+Dealt to A. FOXEN [7c 4d]
+Dealt to YAROSHEVSKYY [8c 4s]
+Dealt to MATEOS [Jd 9s]
+Dealt to WILSON [Qs 8d]
+Dealt to AUSMUS [Ac 6s]
+Dealt to K. FOXEN [9c 2d]
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: raises 40000 to 40000
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO showed [Kc 2s]
+Seat 2: A. FOXEN showed [7c 4d]
+Seat 3: YAROSHEVSKYY showed [8c 4s]
+Seat 4: MATEOS showed [Jd 9s]
+Seat 5: WILSON showed [Qs 8d]
+Seat 6: AUSMUS showed [Ac 6s]
+Seat 7: K. FOXEN showed [9c 2d]
+
+PokerStars Hand #ppU8QxUfdZU-0100: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18617s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: A. FOXEN (2720000 in chips)
+Seat 2: YAROSHEVSKYY (835000 in chips)
+Seat 3: MATEOS (1785000 in chips)
+Seat 4: WILSON (345000 in chips)
+Seat 5: AUSMUS (975000 in chips)
+Seat 6: K. FOXEN (635000 in chips)
+Seat 7: PETRANGELO (1105000 in chips)
+PETRANGELO: posts the ante 20000
+K. FOXEN: posts small blind 10000
+PETRANGELO: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Ac 7d]
+Dealt to YAROSHEVSKYY [7h 4s]
+Dealt to MATEOS [8c 4h]
+Dealt to WILSON [As 9d]
+Dealt to AUSMUS [Ks 5c]
+Dealt to K. FOXEN [Jh 7c]
+Dealt to PETRANGELO [Jc 6h]
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: calls 10000
+PETRANGELO: checks
+*** FLOP *** [Th Js 3d]
+K. FOXEN: checks
+PETRANGELO: checks
+*** TURN *** [Th Js 3d] [5s]
+K. FOXEN: bets 60000
+PETRANGELO: calls 60000
+*** RIVER *** [Th Js 3d 5s] [Qs]
+K. FOXEN: checks
+PETRANGELO: checks
+*** SUMMARY ***
+Board [Th Js 3d 5s Qs]
+Seat 1: A. FOXEN showed [Ac 7d]
+Seat 2: YAROSHEVSKYY showed [7h 4s]
+Seat 3: MATEOS showed [8c 4h]
+Seat 4: WILSON showed [As 9d]
+Seat 5: AUSMUS showed [Ks 5c]
+Seat 6: K. FOXEN showed [Jh 7c]
+Seat 7: PETRANGELO showed [Jc 6h]
+
+PokerStars Hand #ppU8QxUfdZU-0101: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18820s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YAROSHEVSKYY (835000 in chips)
+Seat 2: MATEOS (1785000 in chips)
+Seat 3: WILSON (345000 in chips)
+Seat 4: AUSMUS (975000 in chips)
+Seat 5: K. FOXEN (735000 in chips)
+Seat 6: PETRANGELO (1005000 in chips)
+Seat 7: A. FOXEN (2720000 in chips)
+A. FOXEN: posts the ante 20000
+PETRANGELO: posts small blind 10000
+A. FOXEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WILSON [As 9d]
+Dealt to AUSMUS [8c 7c]
+Dealt to K. FOXEN [Th 7h]
+Dealt to PETRANGELO [Qh 5d]
+Dealt to A. FOXEN [Ad 9h]
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: raises 40000 to 40000
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: calls 20000
+*** FLOP *** [3d 3c Qc]
+A. FOXEN: checks
+WILSON: bets 25000
+A. FOXEN: raises 70000 to 70000
+WILSON: folds
+*** SUMMARY ***
+Board [3d 3c Qc]
+Seat 1: YAROSHEVSKYY
+Seat 2: MATEOS
+Seat 3: WILSON showed [As 9d]
+Seat 4: AUSMUS showed [8c 7c]
+Seat 5: K. FOXEN showed [Th 7h]
+Seat 6: PETRANGELO showed [Qh 5d]
+Seat 7: A. FOXEN showed [Ad 9h]
+
+PokerStars Hand #ppU8QxUfdZU-0102: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 18956s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (1785000 in chips)
+Seat 2: WILSON (280000 in chips)
+Seat 3: AUSMUS (975000 in chips)
+Seat 4: K. FOXEN (735000 in chips)
+Seat 5: PETRANGELO (995000 in chips)
+Seat 6: A. FOXEN (2795000 in chips)
+Seat 7: YAROSHEVSKYY (835000 in chips)
+YAROSHEVSKYY: posts the ante 20000
+A. FOXEN: posts small blind 10000
+YAROSHEVSKYY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [Kd 5s]
+Dealt to AUSMUS [Kh 9h]
+Dealt to K. FOXEN [Jh Td]
+Dealt to PETRANGELO [As Th]
+Dealt to A. FOXEN [Jd 8c]
+Dealt to YAROSHEVSKYY [Js 6d]
+MATEOS: folds
+WILSON: folds
+AUSMUS: raises 45000 to 45000
+K. FOXEN: folds
+PETRANGELO: calls 45000
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+*** FLOP *** [3s 6h 7s]
+AUSMUS: checks
+PETRANGELO: bets 45000
+AUSMUS: folds
+*** SUMMARY ***
+Board [3s 6h 7s]
+Seat 1: MATEOS showed [Kd 5s]
+Seat 2: WILSON
+Seat 3: AUSMUS showed [Kh 9h]
+Seat 4: K. FOXEN showed [Jh Td]
+Seat 5: PETRANGELO showed [As Th]
+Seat 6: A. FOXEN showed [Jd 8c]
+Seat 7: YAROSHEVSKYY showed [Js 6d]
+
+PokerStars Hand #ppU8QxUfdZU-0103: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 19098s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (280000 in chips)
+Seat 2: AUSMUS (930000 in chips)
+Seat 3: K. FOXEN (735000 in chips)
+Seat 4: PETRANGELO (1090000 in chips)
+Seat 5: A. FOXEN (2785000 in chips)
+Seat 6: YAROSHEVSKYY (795000 in chips)
+Seat 7: MATEOS (1785000 in chips)
+MATEOS: posts the ante 20000
+YAROSHEVSKYY: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WILSON [Ts 6c]
+Dealt to AUSMUS [8c 6s]
+Dealt to K. FOXEN [Th 5c]
+Dealt to PETRANGELO [Ad 2s]
+Dealt to A. FOXEN [Qs 9h]
+Dealt to YAROSHEVSKYY [Ah 9c]
+Dealt to MATEOS [4s 3c]
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 45000 to 45000
+YAROSHEVSKYY: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Ts 6c]
+Seat 2: AUSMUS showed [8c 6s]
+Seat 3: K. FOXEN showed [Th 5c]
+Seat 4: PETRANGELO showed [Ad 2s]
+Seat 5: A. FOXEN showed [Qs 9h]
+Seat 6: YAROSHEVSKYY showed [Ah 9c]
+Seat 7: MATEOS showed [4s 3c]
+
+PokerStars Hand #ppU8QxUfdZU-0104: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 19166s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (930000 in chips)
+Seat 2: K. FOXEN (735000 in chips)
+Seat 3: PETRANGELO (1090000 in chips)
+Seat 4: A. FOXEN (2835000 in chips)
+Seat 5: YAROSHEVSKYY (785000 in chips)
+Seat 6: MATEOS (1745000 in chips)
+Seat 7: WILSON (280000 in chips)
+WILSON: posts the ante 20000
+MATEOS: posts small blind 10000
+WILSON: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Kd 4s]
+Dealt to K. FOXEN [9s 9c]
+Dealt to PETRANGELO [7h 2s]
+Dealt to A. FOXEN [7s 2h]
+Dealt to YAROSHEVSKYY [8d 7c]
+Dealt to MATEOS [As 3d]
+Dealt to WILSON [Ac 6c]
+AUSMUS: folds
+K. FOXEN: raises 45000 to 45000
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: calls 25000
+*** FLOP *** [5s 3c 4h]
+WILSON: bets 30000
+K. FOXEN: raises 90000 to 90000
+WILSON: calls 60000
+*** TURN *** [5s 3c 4h] [4c]
+WILSON: bets 125000 and is all-in
+K. FOXEN: calls 125000
+*** RIVER *** [5s 3c 4h 4c] [Ah]
+*** SUMMARY ***
+Board [5s 3c 4h 4c Ah]
+Seat 1: AUSMUS showed [Kd 4s]
+Seat 2: K. FOXEN showed [9s 9c]
+Seat 3: PETRANGELO showed [7h 2s]
+Seat 4: A. FOXEN showed [7s 2h]
+Seat 5: YAROSHEVSKYY showed [8d 7c]
+Seat 6: MATEOS showed [As 3d]
+Seat 7: WILSON showed [Ac 6c]
+
+PokerStars Hand #ppU8QxUfdZU-0105: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 19445s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (475000 in chips)
+Seat 2: PETRANGELO (1090000 in chips)
+Seat 3: A. FOXEN (2835000 in chips)
+Seat 4: YAROSHEVSKYY (785000 in chips)
+Seat 5: MATEOS (1735000 in chips)
+Seat 6: WILSON (550000 in chips)
+Seat 7: AUSMUS (930000 in chips)
+AUSMUS: posts the ante 20000
+WILSON: posts small blind 10000
+AUSMUS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [As 4d]
+Dealt to PETRANGELO [Kh 5c]
+Dealt to A. FOXEN [Ts Th]
+Dealt to YAROSHEVSKYY [Kd 7h]
+Dealt to MATEOS [4s 3s]
+Dealt to WILSON [Ac Td]
+Dealt to AUSMUS [Jc 6d]
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 45000 to 45000
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+*** SUMMARY ***
+Seat 1: K. FOXEN showed [As 4d]
+Seat 2: PETRANGELO showed [Kh 5c]
+Seat 3: A. FOXEN showed [Ts Th]
+Seat 4: YAROSHEVSKYY showed [Kd 7h]
+Seat 5: MATEOS showed [4s 3s]
+Seat 6: WILSON showed [Ac Td]
+Seat 7: AUSMUS showed [Jc 6d]
+
+PokerStars Hand #ppU8QxUfdZU-0106: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 19535s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRANGELO (1090000 in chips)
+Seat 2: A. FOXEN (2885000 in chips)
+Seat 3: YAROSHEVSKYY (785000 in chips)
+Seat 4: MATEOS (1735000 in chips)
+Seat 5: WILSON (540000 in chips)
+Seat 6: AUSMUS (890000 in chips)
+Seat 7: K. FOXEN (475000 in chips)
+K. FOXEN: posts the ante 20000
+AUSMUS: posts small blind 10000
+K. FOXEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Js Jc]
+Dealt to YAROSHEVSKYY [Qd 2h]
+Dealt to MATEOS [7d 6s]
+Dealt to WILSON [Qh 2d]
+Dealt to AUSMUS [Th 5h]
+Dealt to K. FOXEN [Ad 5d]
+PETRANGELO: folds
+A. FOXEN: raises 45000 to 45000
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: raises 145000 to 145000
+A. FOXEN: raises 455000 to 455000
+K. FOXEN: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO
+Seat 2: A. FOXEN showed [Js Jc]
+Seat 3: YAROSHEVSKYY showed [Qd 2h]
+Seat 4: MATEOS showed [7d 6s]
+Seat 5: WILSON showed [Qh 2d]
+Seat 6: AUSMUS showed [Th 5h]
+Seat 7: K. FOXEN showed [Ad 5d]
+
+PokerStars Hand #ppU8QxUfdZU-0107: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 19640s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: A. FOXEN (3060000 in chips)
+Seat 2: YAROSHEVSKYY (785000 in chips)
+Seat 3: MATEOS (1735000 in chips)
+Seat 4: WILSON (540000 in chips)
+Seat 5: AUSMUS (880000 in chips)
+Seat 6: K. FOXEN (310000 in chips)
+Seat 7: PETRANGELO (1090000 in chips)
+PETRANGELO: posts the ante 20000
+K. FOXEN: posts small blind 10000
+PETRANGELO: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Jc 4h]
+Dealt to YAROSHEVSKYY [Ad 2d]
+Dealt to MATEOS [8h 3c]
+Dealt to WILSON [Kc Jh]
+Dealt to AUSMUS [Kd 5c]
+Dealt to K. FOXEN [Qd 4s]
+Dealt to PETRANGELO [Ks 4c]
+A. FOXEN: folds
+YAROSHEVSKYY: raises 40000 to 40000
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: raises 175000 to 175000
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN showed [Jc 4h]
+Seat 2: YAROSHEVSKYY showed [Ad 2d]
+Seat 3: MATEOS showed [8h 3c]
+Seat 4: WILSON showed [Kc Jh]
+Seat 5: AUSMUS showed [Kd 5c]
+Seat 6: K. FOXEN showed [Qd 4s]
+Seat 7: PETRANGELO showed [Ks 4c]
+
+PokerStars Hand #ppU8QxUfdZU-0108: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 19852s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (1735000 in chips)
+Seat 2: WILSON (540000 in chips)
+Seat 3: AUSMUS (880000 in chips)
+Seat 4: K. FOXEN (300000 in chips)
+Seat 5: PETRANGELO (1130000 in chips)
+Seat 6: A. FOXEN (3020000 in chips)
+Seat 7: YAROSHEVSKYY (795000 in chips)
+YAROSHEVSKYY: posts the ante 20000
+A. FOXEN: posts small blind 10000
+YAROSHEVSKYY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MATEOS [8s 6s]
+Dealt to AUSMUS [Qs 9d]
+Dealt to K. FOXEN [Jd 7d]
+Dealt to PETRANGELO [6h 2h]
+Dealt to A. FOXEN [Kc 4s]
+Dealt to YAROSHEVSKYY [Tc 3c]
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 70000 to 70000
+YAROSHEVSKYY: folds
+*** SUMMARY ***
+Seat 1: MATEOS showed [8s 6s]
+Seat 2: WILSON
+Seat 3: AUSMUS showed [Qs 9d]
+Seat 4: K. FOXEN showed [Jd 7d]
+Seat 5: PETRANGELO showed [6h 2h]
+Seat 6: A. FOXEN showed [Kc 4s]
+Seat 7: YAROSHEVSKYY showed [Tc 3c]
+
+PokerStars Hand #ppU8QxUfdZU-0109: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 19932s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (540000 in chips)
+Seat 2: AUSMUS (880000 in chips)
+Seat 3: K. FOXEN (300000 in chips)
+Seat 4: PETRANGELO (1130000 in chips)
+Seat 5: A. FOXEN (3060000 in chips)
+Seat 6: YAROSHEVSKYY (755000 in chips)
+Seat 7: MATEOS (1735000 in chips)
+MATEOS: posts the ante 20000
+YAROSHEVSKYY: posts small blind 10000
+MATEOS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to WILSON [Kc 4h]
+Dealt to AUSMUS [9c 5c]
+Dealt to K. FOXEN [Qc 8h]
+Dealt to PETRANGELO [Ah 7d]
+Dealt to A. FOXEN [Ks Tc]
+Dealt to YAROSHEVSKYY [Qd 2s]
+Dealt to MATEOS [Kh 8c]
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: raises 45000 to 45000
+A. FOXEN: calls 45000
+YAROSHEVSKYY: folds
+MATEOS: folds
+*** FLOP *** [Qh Js 9d]
+PETRANGELO: checks
+A. FOXEN: bets 55000
+PETRANGELO: folds
+*** SUMMARY ***
+Board [Qh Js 9d]
+Seat 1: WILSON showed [Kc 4h]
+Seat 2: AUSMUS showed [9c 5c]
+Seat 3: K. FOXEN showed [Qc 8h]
+Seat 4: PETRANGELO showed [Ah 7d]
+Seat 5: A. FOXEN showed [Ks Tc]
+Seat 6: YAROSHEVSKYY showed [Qd 2s]
+Seat 7: MATEOS showed [Kh 8c]
+
+PokerStars Hand #ppU8QxUfdZU-0110: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 20045s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: AUSMUS (880000 in chips)
+Seat 2: K. FOXEN (300000 in chips)
+Seat 3: PETRANGELO (1085000 in chips)
+Seat 4: A. FOXEN (3155000 in chips)
+Seat 5: YAROSHEVSKYY (745000 in chips)
+Seat 6: MATEOS (1695000 in chips)
+Seat 7: WILSON (540000 in chips)
+WILSON: posts the ante 20000
+MATEOS: posts small blind 10000
+WILSON: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to AUSMUS [Ks 6h]
+Dealt to K. FOXEN [8h 8c]
+Dealt to PETRANGELO [9h 2h]
+Dealt to A. FOXEN [Kh 3d]
+Dealt to YAROSHEVSKYY [Qs 6d]
+Dealt to MATEOS [Js 5s]
+Dealt to WILSON [7c 6s]
+AUSMUS: folds
+K. FOXEN: raises 45000 to 45000
+PETRANGELO: folds
+A. FOXEN: folds
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: calls 25000
+*** FLOP *** [2s 3c 3h]
+WILSON: checks
+K. FOXEN: bets 30000
+WILSON: folds
+*** SUMMARY ***
+Board [2s 3c 3h]
+Seat 1: AUSMUS showed [Ks 6h]
+Seat 2: K. FOXEN showed [8h 8c]
+Seat 3: PETRANGELO showed [9h 2h]
+Seat 4: A. FOXEN showed [Kh 3d]
+Seat 5: YAROSHEVSKYY showed [Qs 6d]
+Seat 6: MATEOS showed [Js 5s]
+Seat 7: WILSON showed [7c 6s]
+
+PokerStars Hand #ppU8QxUfdZU-0111: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 20188s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: K. FOXEN (375000 in chips)
+Seat 2: PETRANGELO (1085000 in chips)
+Seat 3: A. FOXEN (3155000 in chips)
+Seat 4: YAROSHEVSKYY (745000 in chips)
+Seat 5: MATEOS (1685000 in chips)
+Seat 6: WILSON (475000 in chips)
+Seat 7: AUSMUS (880000 in chips)
+AUSMUS: posts the ante 20000
+WILSON: posts small blind 10000
+AUSMUS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [8d 5s]
+Dealt to PETRANGELO [Jd 8c]
+Dealt to A. FOXEN [Qh 7s]
+Dealt to YAROSHEVSKYY [Js 4h]
+Dealt to MATEOS [7d 3c]
+Dealt to WILSON [5h 2c]
+Dealt to AUSMUS [Ah 9d]
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 45000 to 45000
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: calls 25000
+*** FLOP *** [Kc 8s As]
+AUSMUS: checks
+A. FOXEN: bets 30000
+AUSMUS: calls 30000
+*** TURN *** [Kc 8s As] [2d]
+AUSMUS: checks
+A. FOXEN: bets 180000
+AUSMUS: calls 180000
+*** RIVER *** [Kc 8s As 2d] [Td]
+AUSMUS: checks
+A. FOXEN: bets 605000
+AUSMUS: folds
+*** SUMMARY ***
+Board [Kc 8s As 2d Td]
+Seat 1: K. FOXEN showed [8d 5s]
+Seat 2: PETRANGELO showed [Jd 8c]
+Seat 3: A. FOXEN showed [Qh 7s]
+Seat 4: YAROSHEVSKYY showed [Js 4h]
+Seat 5: MATEOS showed [7d 3c]
+Seat 6: WILSON showed [5h 2c]
+Seat 7: AUSMUS showed [Ah 9d]
+
+PokerStars Hand #ppU8QxUfdZU-0112: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 20662s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: PETRANGELO (1085000 in chips)
+Seat 2: A. FOXEN (3440000 in chips)
+Seat 3: YAROSHEVSKYY (745000 in chips)
+Seat 4: MATEOS (1685000 in chips)
+Seat 5: WILSON (465000 in chips)
+Seat 6: AUSMUS (605000 in chips)
+Seat 7: K. FOXEN (375000 in chips)
+K. FOXEN: posts the ante 20000
+AUSMUS: posts small blind 10000
+K. FOXEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Qh Tc]
+Dealt to YAROSHEVSKYY [9c 7h]
+Dealt to MATEOS [5s 3s]
+Dealt to WILSON [Ah 8h]
+Dealt to AUSMUS [Ad Js]
+Dealt to K. FOXEN [6d 4c]
+PETRANGELO: folds
+A. FOXEN: raises 40000 to 40000
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: raises 145000 to 145000
+K. FOXEN: folds
+A. FOXEN: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO
+Seat 2: A. FOXEN showed [Qh Tc]
+Seat 3: YAROSHEVSKYY showed [9c 7h]
+Seat 4: MATEOS showed [5s 3s]
+Seat 5: WILSON showed [Ah 8h]
+Seat 6: AUSMUS showed [Ad Js]
+Seat 7: K. FOXEN showed [6d 4c]
+
+PokerStars Hand #ppU8QxUfdZU-0113: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (10000/20000) - video 20742s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: A. FOXEN (3400000 in chips)
+Seat 2: YAROSHEVSKYY (745000 in chips)
+Seat 3: MATEOS (1685000 in chips)
+Seat 4: WILSON (465000 in chips)
+Seat 5: AUSMUS (685000 in chips)
+Seat 6: K. FOXEN (335000 in chips)
+Seat 7: PETRANGELO (1085000 in chips)
+PETRANGELO: posts the ante 20000
+K. FOXEN: posts small blind 10000
+PETRANGELO: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [6d 3h]
+Dealt to YAROSHEVSKYY [As 9s]
+Dealt to MATEOS [Kc 9h]
+Dealt to WILSON [8s 8c]
+Dealt to AUSMUS [Kh 8d]
+Dealt to K. FOXEN [3d 2c]
+Dealt to PETRANGELO [6h 4d]
+A. FOXEN: folds
+YAROSHEVSKYY: raises 40000 to 40000
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: calls 20000
+*** FLOP *** [3c 6c Js]
+PETRANGELO: bets 30000
+YAROSHEVSKYY: calls 30000
+*** TURN *** [3c 6c Js] [8h]
+PETRANGELO: checks
+YAROSHEVSKYY: checks
+*** RIVER *** [3c 6c Js 8h] [Jh]
+PETRANGELO: bets 50000
+YAROSHEVSKYY: calls 50000
+*** SUMMARY ***
+Board [3c 6c Js 8h Jh]
+Seat 1: A. FOXEN showed [6d 3h]
+Seat 2: YAROSHEVSKYY showed [As 9s]
+Seat 3: MATEOS showed [Kc 9h]
+Seat 4: WILSON showed [8s 8c]
+Seat 5: AUSMUS showed [Kh 8d]
+Seat 6: K. FOXEN showed [3d 2c]
+Seat 7: PETRANGELO showed [6h 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0114: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 21463s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: YAROSHEVSKYY (625000 in chips)
+Seat 2: MATEOS (1685000 in chips)
+Seat 3: WILSON (465000 in chips)
+Seat 4: AUSMUS (685000 in chips)
+Seat 5: K. FOXEN (325000 in chips)
+Seat 6: PETRANGELO (1215000 in chips)
+Seat 7: A. FOXEN (3400000 in chips)
+A. FOXEN: posts the ante 25000
+PETRANGELO: posts small blind 15000
+A. FOXEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to YAROSHEVSKYY [Qh 9s]
+Dealt to MATEOS [7d 5c]
+Dealt to WILSON [9c 2s]
+Dealt to AUSMUS [Qc 2d]
+Dealt to K. FOXEN [8h 4c]
+Dealt to PETRANGELO [Kc Th]
+Dealt to A. FOXEN [8c 2c]
+YAROSHEVSKYY: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: calls 10000
+A. FOXEN: checks
+*** FLOP *** [5d 8s 5s]
+PETRANGELO: checks
+A. FOXEN: bets 25000
+PETRANGELO: folds
+*** SUMMARY ***
+Board [5d 8s 5s]
+Seat 1: YAROSHEVSKYY showed [Qh 9s]
+Seat 2: MATEOS showed [7d 5c]
+Seat 3: WILSON showed [9c 2s]
+Seat 4: AUSMUS showed [Qc 2d]
+Seat 5: K. FOXEN showed [8h 4c]
+Seat 6: PETRANGELO showed [Kc Th]
+Seat 7: A. FOXEN showed [8c 2c]
+
+PokerStars Hand #ppU8QxUfdZU-0115: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 21514s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: MATEOS (1685000 in chips)
+Seat 2: WILSON (465000 in chips)
+Seat 3: AUSMUS (685000 in chips)
+Seat 4: K. FOXEN (325000 in chips)
+Seat 5: PETRANGELO (1190000 in chips)
+Seat 6: A. FOXEN (3425000 in chips)
+Seat 7: YAROSHEVSKYY (625000 in chips)
+YAROSHEVSKYY: posts the ante 25000
+A. FOXEN: posts small blind 15000
+YAROSHEVSKYY: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MATEOS [Qs 4d]
+Dealt to WILSON [Ad 2s]
+Dealt to AUSMUS [9h 7s]
+Dealt to K. FOXEN [Th 9s]
+Dealt to PETRANGELO [5d 2d]
+Dealt to A. FOXEN [Jh Jc]
+Dealt to YAROSHEVSKYY [As 4h]
+PETRANGELO: folds
+A. FOXEN: calls 10000
+YAROSHEVSKYY: checks
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: folds
+A. FOXEN: raises 75000 to 75000
+YAROSHEVSKYY: raises 600000 to 600000 and is all-in
+A. FOXEN: calls 525000
+*** FLOP *** [6d Qd 8h]
+A. FOXEN: checks
+*** TURN *** [6d Qd 8h] [Jd]
+A. FOXEN: checks
+*** RIVER *** [6d Qd 8h Jd] [Ac]
+*** SUMMARY ***
+Board [6d Qd 8h Jd Ac]
+Seat 1: MATEOS showed [Qs 4d]
+Seat 2: WILSON showed [Ad 2s]
+Seat 3: AUSMUS showed [9h 7s]
+Seat 4: K. FOXEN showed [Th 9s]
+Seat 5: PETRANGELO showed [5d 2d]
+Seat 6: A. FOXEN showed [Jh Jc]
+Seat 7: YAROSHEVSKYY showed [As 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0116: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 21732s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: WILSON (465000 in chips)
+Seat 2: AUSMUS (685000 in chips)
+Seat 3: K. FOXEN (325000 in chips)
+Seat 4: PETRANGELO (1190000 in chips)
+Seat 5: A. FOXEN (4050000 in chips)
+Seat 6: MATEOS (1685000 in chips)
+MATEOS: posts the ante 25000
+MATEOS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Ad 5c]
+Dealt to PETRANGELO [As 2c]
+Dealt to A. FOXEN [Kd 5s]
+Dealt to MATEOS [8c 4d]
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: raises 55000 to 55000
+PETRANGELO: folds
+A. FOXEN: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: WILSON
+Seat 2: AUSMUS
+Seat 3: K. FOXEN showed [Ad 5c]
+Seat 4: PETRANGELO showed [As 2c]
+Seat 5: A. FOXEN showed [Kd 5s]
+Seat 6: MATEOS showed [8c 4d]
+
+PokerStars Hand #ppU8QxUfdZU-0117: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 21812s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (685000 in chips)
+Seat 2: K. FOXEN (375000 in chips)
+Seat 3: PETRANGELO (1190000 in chips)
+Seat 4: A. FOXEN (4050000 in chips)
+Seat 5: MATEOS (1635000 in chips)
+Seat 6: WILSON (465000 in chips)
+WILSON: posts the ante 25000
+MATEOS: posts small blind 15000
+WILSON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Ah 3d]
+Dealt to A. FOXEN [Ac 9c]
+Dealt to MATEOS [Jh 5d]
+Dealt to WILSON [6h 3c]
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 50000 to 50000
+MATEOS: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: AUSMUS
+Seat 2: K. FOXEN
+Seat 3: PETRANGELO showed [Ah 3d]
+Seat 4: A. FOXEN showed [Ac 9c]
+Seat 5: MATEOS showed [Jh 5d]
+Seat 6: WILSON showed [6h 3c]
+
+PokerStars Hand #ppU8QxUfdZU-0118: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 21860s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: K. FOXEN (375000 in chips)
+Seat 2: PETRANGELO (1190000 in chips)
+Seat 3: A. FOXEN (4115000 in chips)
+Seat 4: MATEOS (1620000 in chips)
+Seat 5: WILSON (415000 in chips)
+Seat 6: AUSMUS (685000 in chips)
+AUSMUS: posts the ante 25000
+WILSON: posts small blind 15000
+AUSMUS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Kd 9h]
+Dealt to PETRANGELO [6d 6c]
+Dealt to A. FOXEN [8c 2s]
+Dealt to MATEOS [5c 2c]
+Dealt to WILSON [Qh 3h]
+Dealt to AUSMUS [Qd Th]
+K. FOXEN: folds
+PETRANGELO: raises 55000 to 55000
+A. FOXEN: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: calls 30000
+*** FLOP *** [Ts Kc Qs]
+AUSMUS: checks
+PETRANGELO: bets 100000
+AUSMUS: calls 100000
+*** TURN *** [Ts Kc Qs] [4s]
+AUSMUS: checks
+PETRANGELO: checks
+*** RIVER *** [Ts Kc Qs 4s] [Ad]
+AUSMUS: checks
+PETRANGELO: bets 175000
+AUSMUS: calls 175000
+*** SUMMARY ***
+Board [Ts Kc Qs 4s Ad]
+Seat 1: K. FOXEN showed [Kd 9h]
+Seat 2: PETRANGELO showed [6d 6c]
+Seat 3: A. FOXEN showed [8c 2s]
+Seat 4: MATEOS showed [5c 2c]
+Seat 5: WILSON showed [Qh 3h]
+Seat 6: AUSMUS showed [Qd Th]
+
+PokerStars Hand #ppU8QxUfdZU-0119: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 22222s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: A. FOXEN (4115000 in chips)
+Seat 2: MATEOS (1620000 in chips)
+Seat 3: WILSON (400000 in chips)
+Seat 4: AUSMUS (1015000 in chips)
+Seat 5: K. FOXEN (325000 in chips)
+Seat 6: PETRANGELO (925000 in chips)
+PETRANGELO: posts the ante 25000
+K. FOXEN: posts small blind 15000
+PETRANGELO: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Ts 5d]
+Dealt to MATEOS [5c 4c]
+Dealt to WILSON [Kc 9c]
+Dealt to AUSMUS [9s 8h]
+Dealt to K. FOXEN [As 4s]
+Dealt to PETRANGELO [Tc 4h]
+A. FOXEN: folds
+MATEOS: raises 50000 to 50000
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: raises 275000 to 275000
+PETRANGELO: folds
+MATEOS: folds
+*** SUMMARY ***
+Seat 1: A. FOXEN showed [Ts 5d]
+Seat 2: MATEOS showed [5c 4c]
+Seat 3: WILSON showed [Kc 9c]
+Seat 4: AUSMUS showed [9s 8h]
+Seat 5: K. FOXEN showed [As 4s]
+Seat 6: PETRANGELO showed [Tc 4h]
+
+PokerStars Hand #ppU8QxUfdZU-0120: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 22302s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MATEOS (1570000 in chips)
+Seat 2: WILSON (400000 in chips)
+Seat 3: AUSMUS (1015000 in chips)
+Seat 4: K. FOXEN (425000 in chips)
+Seat 5: PETRANGELO (875000 in chips)
+Seat 6: A. FOXEN (4115000 in chips)
+A. FOXEN: posts the ante 25000
+PETRANGELO: posts small blind 15000
+A. FOXEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WILSON [5c 4d]
+Dealt to AUSMUS [Kd 2s]
+Dealt to K. FOXEN [Ah 6s]
+Dealt to A. FOXEN [7h 7d]
+MATEOS: folds
+WILSON: folds
+AUSMUS: folds
+K. FOXEN: raises 55000 to 55000
+PETRANGELO: folds
+A. FOXEN: raises 425000 to 425000
+K. FOXEN: folds
+*** SUMMARY ***
+Seat 1: MATEOS
+Seat 2: WILSON showed [5c 4d]
+Seat 3: AUSMUS showed [Kd 2s]
+Seat 4: K. FOXEN showed [Ah 6s]
+Seat 5: PETRANGELO
+Seat 6: A. FOXEN showed [7h 7d]
+
+PokerStars Hand #ppU8QxUfdZU-0121: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 22397s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (400000 in chips)
+Seat 2: AUSMUS (1015000 in chips)
+Seat 3: K. FOXEN (370000 in chips)
+Seat 4: PETRANGELO (860000 in chips)
+Seat 5: A. FOXEN (4185000 in chips)
+Seat 6: MATEOS (1570000 in chips)
+MATEOS: posts the ante 25000
+A. FOXEN: posts small blind 15000
+MATEOS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to WILSON [Ks Kc]
+Dealt to AUSMUS [Qd 5d]
+Dealt to K. FOXEN [6d 4c]
+Dealt to PETRANGELO [7d 5s]
+Dealt to A. FOXEN [7s 7h]
+Dealt to MATEOS [Qh Jd]
+WILSON: raises 50000 to 50000
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: folds
+A. FOXEN: raises 225000 to 225000
+MATEOS: folds
+WILSON: raises 400000 to 400000 and is all-in
+A. FOXEN: calls 175000
+*** FLOP *** [Tc 5h Jh]
+A. FOXEN: checks
+*** TURN *** [Tc 5h Jh] [Js]
+A. FOXEN: checks
+*** RIVER *** [Tc 5h Jh Js] [As]
+*** SUMMARY ***
+Board [Tc 5h Jh Js As]
+Seat 1: WILSON showed [Ks Kc]
+Seat 2: AUSMUS showed [Qd 5d]
+Seat 3: K. FOXEN showed [6d 4c]
+Seat 4: PETRANGELO showed [7d 5s]
+Seat 5: A. FOXEN showed [7s 7h]
+Seat 6: MATEOS showed [Qh Jd]
+
+PokerStars Hand #ppU8QxUfdZU-0122: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 22607s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: AUSMUS (1015000 in chips)
+Seat 2: K. FOXEN (370000 in chips)
+Seat 3: PETRANGELO (860000 in chips)
+Seat 4: A. FOXEN (3785000 in chips)
+Seat 5: MATEOS (1520000 in chips)
+Seat 6: WILSON (850000 in chips)
+WILSON: posts the ante 25000
+MATEOS: posts small blind 15000
+WILSON: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [6s 6h]
+Dealt to A. FOXEN [Ts Tc]
+Dealt to MATEOS [6c 2d]
+Dealt to WILSON [Qc 8c]
+AUSMUS: folds
+K. FOXEN: folds
+PETRANGELO: raises 55000 to 55000
+A. FOXEN: raises 165000 to 165000
+MATEOS: folds
+WILSON: folds
+PETRANGELO: raises 860000 to 860000 and is all-in
+A. FOXEN: calls 695000
+*** FLOP *** [9s Ac 9d]
+A. FOXEN: checks
+*** TURN *** [9s Ac 9d] [6d]
+A. FOXEN: checks
+*** SUMMARY ***
+Board [9s Ac 9d 6d]
+Seat 1: AUSMUS
+Seat 2: K. FOXEN
+Seat 3: PETRANGELO showed [6s 6h]
+Seat 4: A. FOXEN showed [Ts Tc]
+Seat 5: MATEOS showed [6c 2d]
+Seat 6: WILSON showed [Qc 8c]
+
+PokerStars Hand #ppU8QxUfdZU-0123: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 22822s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: K. FOXEN (370000 in chips)
+Seat 2: PETRANGELO (1785000 in chips)
+Seat 3: A. FOXEN (2925000 in chips)
+Seat 4: MATEOS (1505000 in chips)
+Seat 5: WILSON (800000 in chips)
+Seat 6: AUSMUS (1015000 in chips)
+AUSMUS: posts the ante 25000
+WILSON: posts small blind 15000
+AUSMUS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to K. FOXEN [Td 6s]
+Dealt to PETRANGELO [Ks Jc]
+Dealt to A. FOXEN [Qd 8s]
+Dealt to MATEOS [Kd 9s]
+Dealt to WILSON [Ad 7h]
+Dealt to AUSMUS [As Kc]
+K. FOXEN: folds
+PETRANGELO: raises 55000 to 55000
+A. FOXEN: folds
+MATEOS: folds
+WILSON: folds
+AUSMUS: raises 210000 to 210000
+PETRANGELO: folds
+*** SUMMARY ***
+Seat 1: K. FOXEN showed [Td 6s]
+Seat 2: PETRANGELO showed [Ks Jc]
+Seat 3: A. FOXEN showed [Qd 8s]
+Seat 4: MATEOS showed [Kd 9s]
+Seat 5: WILSON showed [Ad 7h]
+Seat 6: AUSMUS showed [As Kc]
+
+PokerStars Hand #ppU8QxUfdZU-0124: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 22936s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PETRANGELO (1730000 in chips)
+Seat 2: A. FOXEN (2925000 in chips)
+Seat 3: MATEOS (1505000 in chips)
+Seat 4: WILSON (785000 in chips)
+Seat 5: AUSMUS (1085000 in chips)
+Seat 6: K. FOXEN (370000 in chips)
+K. FOXEN: posts the ante 25000
+AUSMUS: posts small blind 15000
+K. FOXEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PETRANGELO [Js 6h]
+Dealt to A. FOXEN [9c 5c]
+Dealt to MATEOS [4d 3c]
+Dealt to WILSON [Ks Kc]
+Dealt to AUSMUS [6s 4c]
+Dealt to K. FOXEN [Kd 9s]
+PETRANGELO: folds
+A. FOXEN: raises 50000 to 50000
+MATEOS: folds
+WILSON: raises 150000 to 150000
+AUSMUS: folds
+K. FOXEN: folds
+A. FOXEN: folds
+*** SUMMARY ***
+Seat 1: PETRANGELO showed [Js 6h]
+Seat 2: A. FOXEN showed [9c 5c]
+Seat 3: MATEOS showed [4d 3c]
+Seat 4: WILSON showed [Ks Kc]
+Seat 5: AUSMUS showed [6s 4c]
+Seat 6: K. FOXEN showed [Kd 9s]
+
+PokerStars Hand #ppU8QxUfdZU-0125: Tournament #1, Super High Roller Bowl Day 2 with Jason Koon, Kristen Foxen & Seth Davies - Level I (15000/25000) - video 23060s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: A. FOXEN (2875000 in chips)
+Seat 2: MATEOS (1505000 in chips)
+Seat 3: WILSON (900000 in chips)
+Seat 4: AUSMUS (1070000 in chips)
+Seat 5: K. FOXEN (320000 in chips)
+Seat 6: PETRANGELO (1730000 in chips)
+PETRANGELO: posts the ante 25000
+K. FOXEN: posts small blind 15000
+PETRANGELO: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to A. FOXEN [Kc 5h]
+Dealt to MATEOS [Jd 8h]
+Dealt to WILSON [9s 9d]
+Dealt to AUSMUS [Js 4h]
+Dealt to K. FOXEN [Ac 8c]
+Dealt to PETRANGELO [Jc 2c]
+A. FOXEN: folds
+MATEOS: folds
+WILSON: raises 55000 to 55000
+AUSMUS: folds
+K. FOXEN: raises 250000 to 250000
+PETRANGELO: folds
+WILSON: raises 320000 to 320000
+K. FOXEN: calls 70000 and is all-in
+*** FLOP *** [5s 9h Tc]
+WILSON: checks
+*** TURN *** [5s 9h Tc] [7d]
+WILSON: checks
+*** RIVER *** [5s 9h Tc 7d] [As]
+*** SUMMARY ***
+Board [5s 9h Tc 7d As]
+Seat 1: A. FOXEN showed [Kc 5h]
+Seat 2: MATEOS showed [Jd 8h]
+Seat 3: WILSON showed [9s 9d]
+Seat 4: AUSMUS showed [Js 4h]
+Seat 5: K. FOXEN showed [Ac 8c]
+Seat 6: PETRANGELO showed [Jc 2c]
+
