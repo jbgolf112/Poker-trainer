@@ -1,0 +1,3502 @@
+PokerStars Hand #ukdK39Du_4o-0001: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 421s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (1080000 in chips)
+Seat 2: SOVEREL (1350000 in chips)
+Seat 3: MCKEEHEN (1110000 in chips)
+Seat 4: PEACOCK (2240000 in chips)
+Seat 5: LICHTENBERGER (1470000 in chips)
+Seat 6: KRPAN (550000 in chips)
+KRPAN: posts the ante 30000
+LICHTENBERGER: posts small blind 15000
+KRPAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to WILSON [6h 2d]
+Dealt to SOVEREL [4s 4h]
+Dealt to MCKEEHEN [4c 3h]
+Dealt to PEACOCK [Ah 3d]
+Dealt to LICHTENBERGER [7d 3s]
+Dealt to KRPAN [As 6c]
+WILSON: folds
+SOVEREL: raises 60000 to 60000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [6h 2d]
+Seat 2: SOVEREL showed [4s 4h]
+Seat 3: MCKEEHEN showed [4c 3h]
+Seat 4: PEACOCK showed [Ah 3d]
+Seat 5: LICHTENBERGER showed [7d 3s]
+Seat 6: KRPAN showed [As 6c]
+
+PokerStars Hand #ukdK39Du_4o-0002: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 486s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1425000 in chips)
+Seat 2: MCKEEHEN (1110000 in chips)
+Seat 3: PEACOCK (2240000 in chips)
+Seat 4: LICHTENBERGER (1455000 in chips)
+Seat 5: KRPAN (490000 in chips)
+Seat 6: WILSON (1080000 in chips)
+WILSON: posts the ante 30000
+KRPAN: posts small blind 15000
+WILSON: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Qs Jh]
+Dealt to MCKEEHEN [6h 4h]
+Dealt to PEACOCK [Ad Tc]
+Dealt to LICHTENBERGER [Js 3c]
+Dealt to KRPAN [As Th]
+Dealt to WILSON [Jd 9s]
+SOVEREL: raises 60000 to 60000
+MCKEEHEN: folds
+PEACOCK: raises 160000 to 160000
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Qs Jh]
+Seat 2: MCKEEHEN showed [6h 4h]
+Seat 3: PEACOCK showed [Ad Tc]
+Seat 4: LICHTENBERGER showed [Js 3c]
+Seat 5: KRPAN showed [As Th]
+Seat 6: WILSON showed [Jd 9s]
+
+PokerStars Hand #ukdK39Du_4o-0003: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 767s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (2375000 in chips)
+Seat 2: LICHTENBERGER (1455000 in chips)
+Seat 3: KRPAN (475000 in chips)
+Seat 4: WILSON (1005000 in chips)
+Seat 5: SOVEREL (1270000 in chips)
+Seat 6: MCKEEHEN (1220000 in chips)
+MCKEEHEN: posts the ante 30000
+SOVEREL: posts small blind 15000
+MCKEEHEN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PEACOCK [6c 2d]
+Dealt to LICHTENBERGER [Ac Tc]
+Dealt to KRPAN [As 3c]
+Dealt to WILSON [Ks 4c]
+Dealt to SOVEREL [Kc 7s]
+Dealt to MCKEEHEN [Jd Ts]
+PEACOCK: folds
+LICHTENBERGER: raises 65000 to 65000
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: calls 35000
+*** FLOP *** [4s Td Qd]
+MCKEEHEN: checks
+LICHTENBERGER: bets 45000
+MCKEEHEN: calls 45000
+*** TURN *** [4s Td Qd] [5h]
+MCKEEHEN: checks
+LICHTENBERGER: checks
+*** RIVER *** [4s Td Qd 5h] [7d]
+MCKEEHEN: bets 70000
+LICHTENBERGER: calls 70000
+*** SUMMARY ***
+Board [4s Td Qd 5h 7d]
+Seat 1: PEACOCK showed [6c 2d]
+Seat 2: LICHTENBERGER showed [Ac Tc]
+Seat 3: KRPAN showed [As 3c]
+Seat 4: WILSON showed [Ks 4c]
+Seat 5: SOVEREL showed [Kc 7s]
+Seat 6: MCKEEHEN showed [Jd Ts]
+
+PokerStars Hand #ukdK39Du_4o-0004: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 971s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (1680000 in chips)
+Seat 2: KRPAN (475000 in chips)
+Seat 3: WILSON (1005000 in chips)
+Seat 4: SOVEREL (1255000 in chips)
+Seat 5: MCKEEHEN (1010000 in chips)
+Seat 6: PEACOCK (2375000 in chips)
+PEACOCK: posts the ante 30000
+MCKEEHEN: posts small blind 15000
+PEACOCK: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ks 6h]
+Dealt to KRPAN [Js 2h]
+Dealt to WILSON [8c 5c]
+Dealt to SOVEREL [Th 5h]
+Dealt to MCKEEHEN [8d 5d]
+Dealt to PEACOCK [Jd 4s]
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 75000 to 75000
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Ks 6h]
+Seat 2: KRPAN showed [Js 2h]
+Seat 3: WILSON showed [8c 5c]
+Seat 4: SOVEREL showed [Th 5h]
+Seat 5: MCKEEHEN showed [8d 5d]
+Seat 6: PEACOCK showed [Jd 4s]
+
+PokerStars Hand #ukdK39Du_4o-0005: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1044s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (475000 in chips)
+Seat 2: WILSON (1005000 in chips)
+Seat 3: SOVEREL (1330000 in chips)
+Seat 4: MCKEEHEN (995000 in chips)
+Seat 5: PEACOCK (2315000 in chips)
+Seat 6: LICHTENBERGER (1680000 in chips)
+LICHTENBERGER: posts the ante 30000
+PEACOCK: posts small blind 15000
+LICHTENBERGER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to KRPAN [5h 4d]
+Dealt to WILSON [Th 5c]
+Dealt to SOVEREL [Kh 7c]
+Dealt to MCKEEHEN [7d 3d]
+Dealt to PEACOCK [Qd 2s]
+Dealt to LICHTENBERGER [8c 4s]
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: calls 15000
+LICHTENBERGER: checks
+*** FLOP *** [Td Ks 8h]
+PEACOCK: checks
+LICHTENBERGER: bets 35000
+PEACOCK: folds
+*** SUMMARY ***
+Board [Td Ks 8h]
+Seat 1: KRPAN showed [5h 4d]
+Seat 2: WILSON showed [Th 5c]
+Seat 3: SOVEREL showed [Kh 7c]
+Seat 4: MCKEEHEN showed [7d 3d]
+Seat 5: PEACOCK showed [Qd 2s]
+Seat 6: LICHTENBERGER showed [8c 4s]
+
+PokerStars Hand #ukdK39Du_4o-0006: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1160s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (1005000 in chips)
+Seat 2: SOVEREL (1330000 in chips)
+Seat 3: MCKEEHEN (995000 in chips)
+Seat 4: PEACOCK (2285000 in chips)
+Seat 5: LICHTENBERGER (1710000 in chips)
+Seat 6: KRPAN (475000 in chips)
+KRPAN: posts the ante 30000
+LICHTENBERGER: posts small blind 15000
+KRPAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to WILSON [Jc 8d]
+Dealt to SOVEREL [Ac Kc]
+Dealt to MCKEEHEN [As Td]
+Dealt to PEACOCK [7h 3c]
+Dealt to LICHTENBERGER [Jd 2h]
+Dealt to KRPAN [8h 5d]
+WILSON: folds
+SOVEREL: raises 60000 to 60000
+MCKEEHEN: raises 180000 to 180000
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Jc 8d]
+Seat 2: SOVEREL showed [Ac Kc]
+Seat 3: MCKEEHEN showed [As Td]
+Seat 4: PEACOCK showed [7h 3c]
+Seat 5: LICHTENBERGER showed [Jd 2h]
+Seat 6: KRPAN showed [8h 5d]
+
+PokerStars Hand #ukdK39Du_4o-0007: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1275s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1585000 in chips)
+Seat 2: MCKEEHEN (815000 in chips)
+Seat 3: PEACOCK (2285000 in chips)
+Seat 4: LICHTENBERGER (1695000 in chips)
+Seat 5: KRPAN (415000 in chips)
+Seat 6: WILSON (1005000 in chips)
+WILSON: posts the ante 30000
+KRPAN: posts small blind 15000
+WILSON: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kd 3c]
+Dealt to MCKEEHEN [6c 3h]
+Dealt to PEACOCK [Kc 6h]
+Dealt to LICHTENBERGER [5c 2h]
+Dealt to KRPAN [Td 7c]
+Dealt to WILSON [5d 3d]
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 75000 to 75000
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: calls 45000
+*** FLOP *** [8d 4h Jc]
+WILSON: checks
+PEACOCK: bets 50000
+WILSON: folds
+*** SUMMARY ***
+Board [8d 4h Jc]
+Seat 1: SOVEREL showed [Kd 3c]
+Seat 2: MCKEEHEN showed [6c 3h]
+Seat 3: PEACOCK showed [Kc 6h]
+Seat 4: LICHTENBERGER showed [5c 2h]
+Seat 5: KRPAN showed [Td 7c]
+Seat 6: WILSON showed [5d 3d]
+
+PokerStars Hand #ukdK39Du_4o-0008: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1396s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (815000 in chips)
+Seat 2: PEACOCK (2405000 in chips)
+Seat 3: LICHTENBERGER (1695000 in chips)
+Seat 4: KRPAN (400000 in chips)
+Seat 5: WILSON (900000 in chips)
+Seat 6: SOVEREL (1585000 in chips)
+SOVEREL: posts the ante 30000
+WILSON: posts small blind 15000
+SOVEREL: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Ah 4s]
+Dealt to LICHTENBERGER [As 4c]
+Dealt to KRPAN [9h 8h]
+Dealt to WILSON [Jd 6d]
+Dealt to SOVEREL [Ad 9d]
+MCKEEHEN: folds
+PEACOCK: raises 75000 to 75000
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: calls 45000
+*** FLOP *** [Qc Kh Ac]
+SOVEREL: checks
+PEACOCK: checks
+*** TURN *** [Qc Kh Ac] [2d]
+SOVEREL: checks
+PEACOCK: bets 85000
+SOVEREL: calls 85000
+*** RIVER *** [Qc Kh Ac 2d] [4h]
+SOVEREL: checks
+PEACOCK: bets 135000
+SOVEREL: calls 135000
+*** SUMMARY ***
+Board [Qc Kh Ac 2d 4h]
+Seat 1: MCKEEHEN
+Seat 2: PEACOCK showed [Ah 4s]
+Seat 3: LICHTENBERGER showed [As 4c]
+Seat 4: KRPAN showed [9h 8h]
+Seat 5: WILSON showed [Jd 6d]
+Seat 6: SOVEREL showed [Ad 9d]
+
+PokerStars Hand #ukdK39Du_4o-0009: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1573s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (2745000 in chips)
+Seat 2: LICHTENBERGER (1695000 in chips)
+Seat 3: KRPAN (400000 in chips)
+Seat 4: WILSON (885000 in chips)
+Seat 5: SOVEREL (1260000 in chips)
+Seat 6: MCKEEHEN (815000 in chips)
+MCKEEHEN: posts the ante 30000
+SOVEREL: posts small blind 15000
+MCKEEHEN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PEACOCK [9d 2d]
+Dealt to LICHTENBERGER [Td 4c]
+Dealt to KRPAN [7s 7d]
+Dealt to WILSON [8d 5c]
+Dealt to SOVEREL [9s 5h]
+Dealt to MCKEEHEN [As 8c]
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: raises 400000 to 400000 and is all-in
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [9d 2d]
+Seat 2: LICHTENBERGER showed [Td 4c]
+Seat 3: KRPAN showed [7s 7d]
+Seat 4: WILSON showed [8d 5c]
+Seat 5: SOVEREL showed [9s 5h]
+Seat 6: MCKEEHEN showed [As 8c]
+
+PokerStars Hand #ukdK39Du_4o-0010: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1658s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (1695000 in chips)
+Seat 2: KRPAN (475000 in chips)
+Seat 3: WILSON (885000 in chips)
+Seat 4: SOVEREL (1245000 in chips)
+Seat 5: MCKEEHEN (755000 in chips)
+Seat 6: PEACOCK (2745000 in chips)
+PEACOCK: posts the ante 30000
+MCKEEHEN: posts small blind 15000
+PEACOCK: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Jd 8d]
+Dealt to KRPAN [Qh Tc]
+Dealt to WILSON [Ts 5d]
+Dealt to SOVEREL [Qd 9s]
+Dealt to MCKEEHEN [Kc 5s]
+Dealt to PEACOCK [7c 2d]
+LICHTENBERGER: raises 65000 to 65000
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Jd 8d]
+Seat 2: KRPAN showed [Qh Tc]
+Seat 3: WILSON showed [Ts 5d]
+Seat 4: SOVEREL showed [Qd 9s]
+Seat 5: MCKEEHEN showed [Kc 5s]
+Seat 6: PEACOCK showed [7c 2d]
+
+PokerStars Hand #ukdK39Du_4o-0011: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1747s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (475000 in chips)
+Seat 2: WILSON (885000 in chips)
+Seat 3: SOVEREL (1245000 in chips)
+Seat 4: MCKEEHEN (740000 in chips)
+Seat 5: PEACOCK (2685000 in chips)
+Seat 6: LICHTENBERGER (1770000 in chips)
+LICHTENBERGER: posts the ante 30000
+PEACOCK: posts small blind 15000
+LICHTENBERGER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to KRPAN [7s 2h]
+Dealt to WILSON [8h 3c]
+Dealt to SOVEREL [9h 5d]
+Dealt to MCKEEHEN [9s 3d]
+Dealt to PEACOCK [4d 3s]
+Dealt to LICHTENBERGER [Ad Js]
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [7s 2h]
+Seat 2: WILSON showed [8h 3c]
+Seat 3: SOVEREL showed [9h 5d]
+Seat 4: MCKEEHEN showed [9s 3d]
+Seat 5: PEACOCK showed [4d 3s]
+Seat 6: LICHTENBERGER showed [Ad Js]
+
+PokerStars Hand #ukdK39Du_4o-0012: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1822s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (885000 in chips)
+Seat 2: SOVEREL (1245000 in chips)
+Seat 3: MCKEEHEN (740000 in chips)
+Seat 4: PEACOCK (2670000 in chips)
+Seat 5: LICHTENBERGER (1785000 in chips)
+Seat 6: KRPAN (475000 in chips)
+KRPAN: posts the ante 30000
+LICHTENBERGER: posts small blind 15000
+KRPAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to WILSON [7c 2d]
+Dealt to SOVEREL [8h 2c]
+Dealt to MCKEEHEN [Qh 3c]
+Dealt to PEACOCK [Qs Tc]
+Dealt to LICHTENBERGER [8s 4h]
+Dealt to KRPAN [9c 4d]
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 75000 to 75000
+LICHTENBERGER: folds
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [7c 2d]
+Seat 2: SOVEREL showed [8h 2c]
+Seat 3: MCKEEHEN showed [Qh 3c]
+Seat 4: PEACOCK showed [Qs Tc]
+Seat 5: LICHTENBERGER showed [8s 4h]
+Seat 6: KRPAN showed [9c 4d]
+
+PokerStars Hand #ukdK39Du_4o-0013: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1896s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1245000 in chips)
+Seat 2: MCKEEHEN (740000 in chips)
+Seat 3: PEACOCK (2745000 in chips)
+Seat 4: LICHTENBERGER (1770000 in chips)
+Seat 5: KRPAN (415000 in chips)
+Seat 6: WILSON (885000 in chips)
+WILSON: posts the ante 30000
+KRPAN: posts small blind 15000
+WILSON: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ac Td]
+Dealt to MCKEEHEN [Ts 3d]
+Dealt to PEACOCK [Qh 3h]
+Dealt to LICHTENBERGER [Qd 8d]
+Dealt to KRPAN [Ks 4d]
+Dealt to WILSON [4h 2s]
+SOVEREL: raises 60000 to 60000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Ac Td]
+Seat 2: MCKEEHEN showed [Ts 3d]
+Seat 3: PEACOCK showed [Qh 3h]
+Seat 4: LICHTENBERGER showed [Qd 8d]
+Seat 5: KRPAN showed [Ks 4d]
+Seat 6: WILSON showed [4h 2s]
+
+PokerStars Hand #ukdK39Du_4o-0014: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 1978s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (740000 in chips)
+Seat 2: PEACOCK (2745000 in chips)
+Seat 3: LICHTENBERGER (1770000 in chips)
+Seat 4: KRPAN (400000 in chips)
+Seat 5: WILSON (825000 in chips)
+Seat 6: SOVEREL (1320000 in chips)
+SOVEREL: posts the ante 30000
+WILSON: posts small blind 15000
+SOVEREL: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Tc 5s]
+Dealt to PEACOCK [As 4s]
+Dealt to LICHTENBERGER [Kc Qh]
+Dealt to KRPAN [Ad 4c]
+Dealt to WILSON [Jd 8d]
+Dealt to SOVEREL [5h 5d]
+MCKEEHEN: folds
+PEACOCK: raises 75000 to 75000
+LICHTENBERGER: calls 75000
+KRPAN: folds
+WILSON: folds
+SOVEREL: calls 45000
+*** FLOP *** [6h Ks 2c]
+SOVEREL: checks
+PEACOCK: bets 90000
+LICHTENBERGER: calls 90000
+SOVEREL: folds
+*** TURN *** [6h Ks 2c] [6c]
+PEACOCK: bets 225000
+LICHTENBERGER: calls 225000
+*** RIVER *** [6h Ks 2c 6c] [Th]
+PEACOCK: checks
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [6h Ks 2c 6c Th]
+Seat 1: MCKEEHEN showed [Tc 5s]
+Seat 2: PEACOCK showed [As 4s]
+Seat 3: LICHTENBERGER showed [Kc Qh]
+Seat 4: KRPAN showed [Ad 4c]
+Seat 5: WILSON showed [Jd 8d]
+Seat 6: SOVEREL showed [5h 5d]
+
+PokerStars Hand #ukdK39Du_4o-0015: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 2239s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (2355000 in chips)
+Seat 2: LICHTENBERGER (2280000 in chips)
+Seat 3: KRPAN (400000 in chips)
+Seat 4: WILSON (810000 in chips)
+Seat 5: SOVEREL (1215000 in chips)
+Seat 6: MCKEEHEN (740000 in chips)
+MCKEEHEN: posts the ante 30000
+SOVEREL: posts small blind 15000
+MCKEEHEN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Qh 8h]
+Dealt to LICHTENBERGER [Ah 4s]
+Dealt to KRPAN [Js 4d]
+Dealt to WILSON [As Td]
+Dealt to SOVEREL [9h 6s]
+Dealt to MCKEEHEN [Ad 3h]
+PEACOCK: raises 75000 to 75000
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [Qh 8h]
+Seat 2: LICHTENBERGER showed [Ah 4s]
+Seat 3: KRPAN showed [Js 4d]
+Seat 4: WILSON showed [As Td]
+Seat 5: SOVEREL showed [9h 6s]
+Seat 6: MCKEEHEN showed [Ad 3h]
+
+PokerStars Hand #ukdK39Du_4o-0016: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 2306s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2280000 in chips)
+Seat 2: KRPAN (400000 in chips)
+Seat 3: WILSON (810000 in chips)
+Seat 4: SOVEREL (1200000 in chips)
+Seat 5: MCKEEHEN (680000 in chips)
+Seat 6: PEACOCK (2430000 in chips)
+PEACOCK: posts the ante 30000
+MCKEEHEN: posts small blind 15000
+PEACOCK: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Js Td]
+Dealt to KRPAN [As 4h]
+Dealt to WILSON [Kh Qs]
+Dealt to SOVEREL [Qd 2h]
+Dealt to MCKEEHEN [Kc 5d]
+Dealt to PEACOCK [Jd 6h]
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: raises 65000 to 65000
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Js Td]
+Seat 2: KRPAN showed [As 4h]
+Seat 3: WILSON showed [Kh Qs]
+Seat 4: SOVEREL showed [Qd 2h]
+Seat 5: MCKEEHEN showed [Kc 5d]
+Seat 6: PEACOCK showed [Jd 6h]
+
+PokerStars Hand #ukdK39Du_4o-0017: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 2389s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (400000 in chips)
+Seat 2: WILSON (885000 in chips)
+Seat 3: SOVEREL (1200000 in chips)
+Seat 4: MCKEEHEN (665000 in chips)
+Seat 5: PEACOCK (2370000 in chips)
+Seat 6: LICHTENBERGER (2280000 in chips)
+LICHTENBERGER: posts the ante 30000
+PEACOCK: posts small blind 15000
+LICHTENBERGER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to KRPAN [Ts 8h]
+Dealt to WILSON [Jh 5h]
+Dealt to SOVEREL [6d 2c]
+Dealt to MCKEEHEN [Td 6s]
+Dealt to PEACOCK [7s 2s]
+Dealt to LICHTENBERGER [As 3s]
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: calls 15000
+LICHTENBERGER: raises 110000 to 110000
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [Ts 8h]
+Seat 2: WILSON showed [Jh 5h]
+Seat 3: SOVEREL showed [6d 2c]
+Seat 4: MCKEEHEN showed [Td 6s]
+Seat 5: PEACOCK showed [7s 2s]
+Seat 6: LICHTENBERGER showed [As 3s]
+
+PokerStars Hand #ukdK39Du_4o-0018: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (15000/30000) - video 2474s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (885000 in chips)
+Seat 2: SOVEREL (1200000 in chips)
+Seat 3: MCKEEHEN (665000 in chips)
+Seat 4: PEACOCK (2340000 in chips)
+Seat 5: LICHTENBERGER (2310000 in chips)
+Seat 6: KRPAN (400000 in chips)
+KRPAN: posts the ante 30000
+LICHTENBERGER: posts small blind 15000
+KRPAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to WILSON [5s 3h]
+Dealt to SOVEREL [Ts 9h]
+Dealt to MCKEEHEN [8d 6h]
+Dealt to PEACOCK [Js Th]
+Dealt to LICHTENBERGER [Jh 2c]
+Dealt to KRPAN [Ad 8h]
+WILSON: folds
+SOVEREL: raises 60000 to 60000
+MCKEEHEN: folds
+PEACOCK: calls 60000
+LICHTENBERGER: folds
+KRPAN: calls 30000
+*** FLOP *** [Ac Kd Qd]
+KRPAN: checks
+SOVEREL: checks
+PEACOCK: bets 185000
+KRPAN: folds
+SOVEREL: folds
+*** SUMMARY ***
+Board [Ac Kd Qd]
+Seat 1: WILSON showed [5s 3h]
+Seat 2: SOVEREL showed [Ts 9h]
+Seat 3: MCKEEHEN showed [8d 6h]
+Seat 4: PEACOCK showed [Js Th]
+Seat 5: LICHTENBERGER showed [Jh 2c]
+Seat 6: KRPAN showed [Ad 8h]
+
+PokerStars Hand #ukdK39Du_4o-0019: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 2652s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1140000 in chips)
+Seat 2: MCKEEHEN (665000 in chips)
+Seat 3: PEACOCK (2505000 in chips)
+Seat 4: LICHTENBERGER (2295000 in chips)
+Seat 5: KRPAN (310000 in chips)
+Seat 6: WILSON (885000 in chips)
+WILSON: posts the ante 40000
+KRPAN: posts small blind 20000
+WILSON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ks Qh]
+Dealt to MCKEEHEN [6d 5d]
+Dealt to PEACOCK [Kc 4s]
+Dealt to LICHTENBERGER [Js 4c]
+Dealt to KRPAN [Ts 5h]
+Dealt to WILSON [Kd 5c]
+SOVEREL: raises 80000 to 80000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Ks Qh]
+Seat 2: MCKEEHEN showed [6d 5d]
+Seat 3: PEACOCK showed [Kc 4s]
+Seat 4: LICHTENBERGER showed [Js 4c]
+Seat 5: KRPAN showed [Ts 5h]
+Seat 6: WILSON showed [Kd 5c]
+
+PokerStars Hand #ukdK39Du_4o-0020: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 2685s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (665000 in chips)
+Seat 2: PEACOCK (2505000 in chips)
+Seat 3: LICHTENBERGER (2295000 in chips)
+Seat 4: KRPAN (290000 in chips)
+Seat 5: WILSON (805000 in chips)
+Seat 6: SOVEREL (1240000 in chips)
+SOVEREL: posts the ante 40000
+WILSON: posts small blind 20000
+SOVEREL: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [As 9h]
+Dealt to PEACOCK [8s 7s]
+Dealt to LICHTENBERGER [5s 4d]
+Dealt to KRPAN [Qh 7c]
+Dealt to WILSON [Ks Jh]
+Dealt to SOVEREL [Th 4c]
+WILSON: folds
+SOVEREL: checks
+MCKEEHEN: folds
+PEACOCK: raises 90000 to 90000
+LICHTENBERGER: folds
+KRPAN: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [As 9h]
+Seat 2: PEACOCK showed [8s 7s]
+Seat 3: LICHTENBERGER showed [5s 4d]
+Seat 4: KRPAN showed [Qh 7c]
+Seat 5: WILSON showed [Ks Jh]
+Seat 6: SOVEREL showed [Th 4c]
+
+PokerStars Hand #ukdK39Du_4o-0021: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 2910s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2295000 in chips)
+Seat 2: KRPAN (290000 in chips)
+Seat 3: WILSON (700000 in chips)
+Seat 4: SOVEREL (1325000 in chips)
+Seat 5: MCKEEHEN (585000 in chips)
+Seat 6: PEACOCK (2605000 in chips)
+PEACOCK: posts the ante 40000
+MCKEEHEN: posts small blind 20000
+PEACOCK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to KRPAN [9s 8h]
+Dealt to WILSON [9h 4d]
+Dealt to SOVEREL [Kc 5s]
+Dealt to MCKEEHEN [Jh 6s]
+Dealt to PEACOCK [5d 4s]
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER
+Seat 2: KRPAN showed [9s 8h]
+Seat 3: WILSON showed [9h 4d]
+Seat 4: SOVEREL showed [Kc 5s]
+Seat 5: MCKEEHEN showed [Jh 6s]
+Seat 6: PEACOCK showed [5d 4s]
+
+PokerStars Hand #ukdK39Du_4o-0022: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 2971s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (290000 in chips)
+Seat 2: WILSON (700000 in chips)
+Seat 3: SOVEREL (1325000 in chips)
+Seat 4: MCKEEHEN (565000 in chips)
+Seat 5: PEACOCK (2625000 in chips)
+Seat 6: LICHTENBERGER (2295000 in chips)
+LICHTENBERGER: posts the ante 40000
+PEACOCK: posts small blind 20000
+LICHTENBERGER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to KRPAN [Tc 3h]
+Dealt to WILSON [Ah Qc]
+Dealt to SOVEREL [Kc 3c]
+Dealt to MCKEEHEN [9s 5d]
+Dealt to PEACOCK [Qd 6s]
+Dealt to LICHTENBERGER [6h 4d]
+KRPAN: folds
+WILSON: raises 85000 to 85000
+SOVEREL: raises 210000 to 210000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+WILSON: raises 700000 to 700000 and is all-in
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [Tc 3h]
+Seat 2: WILSON showed [Ah Qc]
+Seat 3: SOVEREL showed [Kc 3c]
+Seat 4: MCKEEHEN showed [9s 5d]
+Seat 5: PEACOCK showed [Qd 6s]
+Seat 6: LICHTENBERGER showed [6h 4d]
+
+PokerStars Hand #ukdK39Du_4o-0023: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3076s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (1010000 in chips)
+Seat 2: SOVEREL (1115000 in chips)
+Seat 3: MCKEEHEN (565000 in chips)
+Seat 4: PEACOCK (2605000 in chips)
+Seat 5: LICHTENBERGER (2215000 in chips)
+Seat 6: KRPAN (290000 in chips)
+KRPAN: posts the ante 40000
+LICHTENBERGER: posts small blind 20000
+KRPAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to WILSON [Ah 5d]
+Dealt to SOVEREL [Tc 4d]
+Dealt to MCKEEHEN [Ad 4s]
+Dealt to PEACOCK [Th 6h]
+Dealt to LICHTENBERGER [9h 9c]
+Dealt to KRPAN [3s 2c]
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: raises 250000 to 250000
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Ah 5d]
+Seat 2: SOVEREL showed [Tc 4d]
+Seat 3: MCKEEHEN showed [Ad 4s]
+Seat 4: PEACOCK showed [Th 6h]
+Seat 5: LICHTENBERGER showed [9h 9c]
+Seat 6: KRPAN showed [3s 2c]
+
+PokerStars Hand #ukdK39Du_4o-0024: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3166s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1115000 in chips)
+Seat 2: MCKEEHEN (565000 in chips)
+Seat 3: PEACOCK (2605000 in chips)
+Seat 4: LICHTENBERGER (2295000 in chips)
+Seat 5: KRPAN (210000 in chips)
+Seat 6: WILSON (1010000 in chips)
+WILSON: posts the ante 40000
+KRPAN: posts small blind 20000
+WILSON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ah 9c]
+Dealt to MCKEEHEN [6s 4d]
+Dealt to PEACOCK [6d 2c]
+Dealt to LICHTENBERGER [7d 6c]
+Dealt to KRPAN [Tc 8c]
+Dealt to WILSON [Th 5d]
+SOVEREL: raises 80000 to 80000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Ah 9c]
+Seat 2: MCKEEHEN showed [6s 4d]
+Seat 3: PEACOCK showed [6d 2c]
+Seat 4: LICHTENBERGER showed [7d 6c]
+Seat 5: KRPAN showed [Tc 8c]
+Seat 6: WILSON showed [Th 5d]
+
+PokerStars Hand #ukdK39Du_4o-0025: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3246s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (565000 in chips)
+Seat 2: PEACOCK (2605000 in chips)
+Seat 3: LICHTENBERGER (2295000 in chips)
+Seat 4: KRPAN (190000 in chips)
+Seat 5: WILSON (930000 in chips)
+Seat 6: SOVEREL (1215000 in chips)
+SOVEREL: posts the ante 40000
+WILSON: posts small blind 20000
+SOVEREL: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Ah Ac]
+Dealt to PEACOCK [4d 2d]
+Dealt to LICHTENBERGER [6c 2s]
+Dealt to KRPAN [7c 5h]
+Dealt to WILSON [Ks Qc]
+Dealt to SOVEREL [Qh 9c]
+MCKEEHEN: raises 80000 to 80000
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: raises 200000 to 200000
+SOVEREL: folds
+MCKEEHEN: raises 565000 to 565000 and is all-in
+WILSON: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [Ah Ac]
+Seat 2: PEACOCK showed [4d 2d]
+Seat 3: LICHTENBERGER showed [6c 2s]
+Seat 4: KRPAN showed [7c 5h]
+Seat 5: WILSON showed [Ks Qc]
+Seat 6: SOVEREL showed [Qh 9c]
+
+PokerStars Hand #ukdK39Du_4o-0026: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3391s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (2605000 in chips)
+Seat 2: LICHTENBERGER (2295000 in chips)
+Seat 3: KRPAN (190000 in chips)
+Seat 4: WILSON (730000 in chips)
+Seat 5: SOVEREL (1135000 in chips)
+Seat 6: MCKEEHEN (845000 in chips)
+MCKEEHEN: posts the ante 40000
+SOVEREL: posts small blind 20000
+MCKEEHEN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PEACOCK [7d 6h]
+Dealt to LICHTENBERGER [5h 2s]
+Dealt to KRPAN [As 6c]
+Dealt to WILSON [8c 2d]
+Dealt to SOVEREL [6s 4h]
+Dealt to MCKEEHEN [Kd Qs]
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: raises 190000 to 190000 and is all-in
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: calls 150000
+*** FLOP *** [4d Ks Ac]
+MCKEEHEN: checks
+*** TURN *** [4d Ks Ac] [8d]
+MCKEEHEN: checks
+*** RIVER *** [4d Ks Ac 8d] [9s]
+*** SUMMARY ***
+Board [4d Ks Ac 8d 9s]
+Seat 1: PEACOCK showed [7d 6h]
+Seat 2: LICHTENBERGER showed [5h 2s]
+Seat 3: KRPAN showed [As 6c]
+Seat 4: WILSON showed [8c 2d]
+Seat 5: SOVEREL showed [6s 4h]
+Seat 6: MCKEEHEN showed [Kd Qs]
+
+PokerStars Hand #ukdK39Du_4o-0027: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3525s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2295000 in chips)
+Seat 2: KRPAN (440000 in chips)
+Seat 3: WILSON (730000 in chips)
+Seat 4: SOVEREL (1115000 in chips)
+Seat 5: MCKEEHEN (615000 in chips)
+Seat 6: PEACOCK (2605000 in chips)
+PEACOCK: posts the ante 40000
+MCKEEHEN: posts small blind 20000
+PEACOCK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8c 4c]
+Dealt to WILSON [9c 2c]
+Dealt to SOVEREL [9s 6s]
+Dealt to MCKEEHEN [Td 4h]
+Dealt to PEACOCK [5c 4d]
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 100000 to 100000
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [8c 4c]
+Seat 2: KRPAN
+Seat 3: WILSON showed [9c 2c]
+Seat 4: SOVEREL showed [9s 6s]
+Seat 5: MCKEEHEN showed [Td 4h]
+Seat 6: PEACOCK showed [5c 4d]
+
+PokerStars Hand #ukdK39Du_4o-0028: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3592s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (440000 in chips)
+Seat 2: WILSON (730000 in chips)
+Seat 3: SOVEREL (1215000 in chips)
+Seat 4: MCKEEHEN (595000 in chips)
+Seat 5: PEACOCK (2525000 in chips)
+Seat 6: LICHTENBERGER (2295000 in chips)
+LICHTENBERGER: posts the ante 40000
+PEACOCK: posts small blind 20000
+LICHTENBERGER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to KRPAN [8s 8c]
+Dealt to WILSON [9c 5c]
+Dealt to SOVEREL [Kh 9s]
+Dealt to MCKEEHEN [6s 2c]
+Dealt to PEACOCK [7d 4c]
+Dealt to LICHTENBERGER [Qs Tc]
+KRPAN: raises 440000 to 440000 and is all-in
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [8s 8c]
+Seat 2: WILSON showed [9c 5c]
+Seat 3: SOVEREL showed [Kh 9s]
+Seat 4: MCKEEHEN showed [6s 2c]
+Seat 5: PEACOCK showed [7d 4c]
+Seat 6: LICHTENBERGER showed [Qs Tc]
+
+PokerStars Hand #ukdK39Du_4o-0029: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3659s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (730000 in chips)
+Seat 2: SOVEREL (1215000 in chips)
+Seat 3: MCKEEHEN (595000 in chips)
+Seat 4: PEACOCK (2505000 in chips)
+Seat 5: LICHTENBERGER (2215000 in chips)
+Seat 6: KRPAN (540000 in chips)
+KRPAN: posts the ante 40000
+LICHTENBERGER: posts small blind 20000
+KRPAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to WILSON [Jc Ts]
+Dealt to SOVEREL [8c 2c]
+Dealt to MCKEEHEN [6h 2h]
+Dealt to PEACOCK [9s 4c]
+Dealt to LICHTENBERGER [Tc 5h]
+Dealt to KRPAN [8s 2s]
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: raises 500000 to 500000
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [Jc Ts]
+Seat 2: SOVEREL showed [8c 2c]
+Seat 3: MCKEEHEN showed [6h 2h]
+Seat 4: PEACOCK showed [9s 4c]
+Seat 5: LICHTENBERGER showed [Tc 5h]
+Seat 6: KRPAN showed [8s 2s]
+
+PokerStars Hand #ukdK39Du_4o-0030: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3746s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1215000 in chips)
+Seat 2: MCKEEHEN (595000 in chips)
+Seat 3: PEACOCK (2505000 in chips)
+Seat 4: LICHTENBERGER (2295000 in chips)
+Seat 5: KRPAN (460000 in chips)
+Seat 6: WILSON (730000 in chips)
+WILSON: posts the ante 40000
+KRPAN: posts small blind 20000
+WILSON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ah 6c]
+Dealt to MCKEEHEN [Ac 2c]
+Dealt to PEACOCK [8s 3d]
+Dealt to LICHTENBERGER [2s 2h]
+Dealt to KRPAN [Td 9d]
+Dealt to WILSON [Ts 4c]
+SOVEREL: folds
+MCKEEHEN: raises 80000 to 80000
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: calls 60000
+WILSON: folds
+*** FLOP *** [Kh As 7c]
+KRPAN: checks
+MCKEEHEN: checks
+*** TURN *** [Kh As 7c] [Qd]
+KRPAN: checks
+MCKEEHEN: checks
+*** RIVER *** [Kh As 7c Qd] [9h]
+KRPAN: checks
+MCKEEHEN: bets 120000
+KRPAN: folds
+*** SUMMARY ***
+Board [Kh As 7c Qd 9h]
+Seat 1: SOVEREL showed [Ah 6c]
+Seat 2: MCKEEHEN showed [Ac 2c]
+Seat 3: PEACOCK showed [8s 3d]
+Seat 4: LICHTENBERGER showed [2s 2h]
+Seat 5: KRPAN showed [Td 9d]
+Seat 6: WILSON showed [Ts 4c]
+
+PokerStars Hand #ukdK39Du_4o-0031: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 3935s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (755000 in chips)
+Seat 2: PEACOCK (2505000 in chips)
+Seat 3: LICHTENBERGER (2295000 in chips)
+Seat 4: KRPAN (380000 in chips)
+Seat 5: WILSON (650000 in chips)
+Seat 6: SOVEREL (1215000 in chips)
+SOVEREL: posts the ante 40000
+WILSON: posts small blind 20000
+SOVEREL: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [8h 4d]
+Dealt to PEACOCK [Qc Js]
+Dealt to LICHTENBERGER [5d 2s]
+Dealt to KRPAN [6h 4s]
+Dealt to WILSON [9c 5c]
+Dealt to SOVEREL [Ad 7s]
+MCKEEHEN: folds
+PEACOCK: raises 85000 to 85000
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 275000 to 275000
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [8h 4d]
+Seat 2: PEACOCK showed [Qc Js]
+Seat 3: LICHTENBERGER showed [5d 2s]
+Seat 4: KRPAN showed [6h 4s]
+Seat 5: WILSON showed [9c 5c]
+Seat 6: SOVEREL showed [Ad 7s]
+
+PokerStars Hand #ukdK39Du_4o-0032: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 4043s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (2420000 in chips)
+Seat 2: LICHTENBERGER (2295000 in chips)
+Seat 3: KRPAN (380000 in chips)
+Seat 4: WILSON (630000 in chips)
+Seat 5: SOVEREL (1320000 in chips)
+Seat 6: MCKEEHEN (755000 in chips)
+MCKEEHEN: posts the ante 40000
+SOVEREL: posts small blind 20000
+MCKEEHEN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Ts 5s]
+Dealt to LICHTENBERGER [Jh 2h]
+Dealt to KRPAN [Kd 9s]
+Dealt to WILSON [Ah 4h]
+Dealt to SOVEREL [Kc 8h]
+Dealt to MCKEEHEN [7h 3s]
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: raises 400000 to 400000
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [Ts 5s]
+Seat 2: LICHTENBERGER showed [Jh 2h]
+Seat 3: KRPAN showed [Kd 9s]
+Seat 4: WILSON showed [Ah 4h]
+Seat 5: SOVEREL showed [Kc 8h]
+Seat 6: MCKEEHEN showed [7h 3s]
+
+PokerStars Hand #ukdK39Du_4o-0033: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 4137s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (2295000 in chips)
+Seat 2: KRPAN (380000 in chips)
+Seat 3: WILSON (730000 in chips)
+Seat 4: SOVEREL (1300000 in chips)
+Seat 5: MCKEEHEN (675000 in chips)
+Seat 6: PEACOCK (2420000 in chips)
+PEACOCK: posts the ante 40000
+MCKEEHEN: posts small blind 20000
+PEACOCK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Kd Kc]
+Dealt to KRPAN [8d 7h]
+Dealt to WILSON [Qs 8s]
+Dealt to SOVEREL [Jh 6h]
+Dealt to MCKEEHEN [3c 2d]
+Dealt to PEACOCK [9d 8h]
+LICHTENBERGER: raises 90000 to 90000
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: calls 50000
+*** FLOP *** [9s 3d 6s]
+PEACOCK: checks
+LICHTENBERGER: checks
+*** TURN *** [9s 3d 6s] [Qd]
+PEACOCK: checks
+LICHTENBERGER: bets 180000
+PEACOCK: calls 180000
+*** RIVER *** [9s 3d 6s Qd] [Tc]
+PEACOCK: checks
+LICHTENBERGER: bets 200000
+PEACOCK: calls 200000
+*** SUMMARY ***
+Board [9s 3d 6s Qd Tc]
+Seat 1: LICHTENBERGER showed [Kd Kc]
+Seat 2: KRPAN showed [8d 7h]
+Seat 3: WILSON showed [Qs 8s]
+Seat 4: SOVEREL showed [Jh 6h]
+Seat 5: MCKEEHEN showed [3c 2d]
+Seat 6: PEACOCK showed [9d 8h]
+
+PokerStars Hand #ukdK39Du_4o-0034: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 4356s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (380000 in chips)
+Seat 2: WILSON (730000 in chips)
+Seat 3: SOVEREL (1300000 in chips)
+Seat 4: MCKEEHEN (655000 in chips)
+Seat 5: PEACOCK (1910000 in chips)
+Seat 6: LICHTENBERGER (2825000 in chips)
+LICHTENBERGER: posts the ante 40000
+PEACOCK: posts small blind 20000
+LICHTENBERGER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to KRPAN [Kh 9h]
+Dealt to WILSON [As 3d]
+Dealt to SOVEREL [Ad Kd]
+Dealt to MCKEEHEN [Ah Kc]
+Dealt to PEACOCK [9s 6c]
+Dealt to LICHTENBERGER [Jc 6s]
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 100000 to 100000
+MCKEEHEN: raises 500000 to 500000
+PEACOCK: folds
+LICHTENBERGER: folds
+SOVEREL: raises 655000 to 655000
+MCKEEHEN: calls 155000 and is all-in
+*** FLOP *** [6h Qs Jd]
+SOVEREL: checks
+*** TURN *** [6h Qs Jd] [8s]
+SOVEREL: checks
+*** RIVER *** [6h Qs Jd 8s] [7h]
+SOVEREL: checks
+*** SUMMARY ***
+Board [6h Qs Jd 8s 7h]
+Seat 1: KRPAN showed [Kh 9h]
+Seat 2: WILSON showed [As 3d]
+Seat 3: SOVEREL showed [Ad Kd]
+Seat 4: MCKEEHEN showed [Ah Kc]
+Seat 5: PEACOCK showed [9s 6c]
+Seat 6: LICHTENBERGER showed [Jc 6s]
+
+PokerStars Hand #ukdK39Du_4o-0035: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 4486s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (730000 in chips)
+Seat 2: SOVEREL (1350000 in chips)
+Seat 3: MCKEEHEN (705000 in chips)
+Seat 4: PEACOCK (1890000 in chips)
+Seat 5: LICHTENBERGER (2745000 in chips)
+Seat 6: KRPAN (380000 in chips)
+KRPAN: posts the ante 40000
+LICHTENBERGER: posts small blind 20000
+KRPAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to WILSON [7c 2d]
+Dealt to SOVEREL [Qd 8d]
+Dealt to MCKEEHEN [Ac Qc]
+Dealt to PEACOCK [9d 7h]
+Dealt to LICHTENBERGER [8h 3h]
+Dealt to KRPAN [5h 3c]
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: raises 80000 to 80000
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: WILSON showed [7c 2d]
+Seat 2: SOVEREL showed [Qd 8d]
+Seat 3: MCKEEHEN showed [Ac Qc]
+Seat 4: PEACOCK showed [9d 7h]
+Seat 5: LICHTENBERGER showed [8h 3h]
+Seat 6: KRPAN showed [5h 3c]
+
+PokerStars Hand #ukdK39Du_4o-0036: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 4736s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (805000 in chips)
+Seat 2: PEACOCK (1890000 in chips)
+Seat 3: LICHTENBERGER (2725000 in chips)
+Seat 4: KRPAN (640000 in chips)
+Seat 5: WILSON (390000 in chips)
+Seat 6: SOVEREL (1350000 in chips)
+SOVEREL: posts the ante 40000
+WILSON: posts small blind 20000
+SOVEREL: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [As Jc]
+Dealt to PEACOCK [Kc 3d]
+Dealt to LICHTENBERGER [Js 6h]
+Dealt to KRPAN [8s 3c]
+Dealt to WILSON [Ks 7c]
+MCKEEHEN: raises 80000 to 80000
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [As Jc]
+Seat 2: PEACOCK showed [Kc 3d]
+Seat 3: LICHTENBERGER showed [Js 6h]
+Seat 4: KRPAN showed [8s 3c]
+Seat 5: WILSON showed [Ks 7c]
+Seat 6: SOVEREL
+
+PokerStars Hand #ukdK39Du_4o-0037: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 4808s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (1890000 in chips)
+Seat 2: LICHTENBERGER (2725000 in chips)
+Seat 3: KRPAN (640000 in chips)
+Seat 4: WILSON (370000 in chips)
+Seat 5: SOVEREL (1270000 in chips)
+Seat 6: MCKEEHEN (905000 in chips)
+MCKEEHEN: posts the ante 40000
+SOVEREL: posts small blind 20000
+MCKEEHEN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Kh Qh]
+Dealt to LICHTENBERGER [As 8s]
+Dealt to WILSON [Jc 8h]
+Dealt to SOVEREL [Ks Qs]
+Dealt to MCKEEHEN [Ts 3d]
+PEACOCK: raises 90000 to 90000
+LICHTENBERGER: raises 270000 to 270000
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: calls 180000
+*** FLOP *** [4s 8c 6d]
+PEACOCK: checks
+LICHTENBERGER: checks
+*** TURN *** [4s 8c 6d] [3s]
+PEACOCK: checks
+LICHTENBERGER: bets 160000
+PEACOCK: calls 160000
+*** RIVER *** [4s 8c 6d 3s] [2s]
+PEACOCK: checks
+LICHTENBERGER: bets 600000
+PEACOCK: folds
+*** SUMMARY ***
+Board [4s 8c 6d 3s 2s]
+Seat 1: PEACOCK showed [Kh Qh]
+Seat 2: LICHTENBERGER showed [As 8s]
+Seat 3: KRPAN
+Seat 4: WILSON showed [Jc 8h]
+Seat 5: SOVEREL showed [Ks Qs]
+Seat 6: MCKEEHEN showed [Ts 3d]
+
+PokerStars Hand #ukdK39Du_4o-0038: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 5107s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (3255000 in chips)
+Seat 2: KRPAN (640000 in chips)
+Seat 3: WILSON (370000 in chips)
+Seat 4: SOVEREL (1250000 in chips)
+Seat 5: MCKEEHEN (825000 in chips)
+Seat 6: PEACOCK (1460000 in chips)
+PEACOCK: posts the ante 40000
+MCKEEHEN: posts small blind 20000
+PEACOCK: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8h 2c]
+Dealt to KRPAN [Qc 3s]
+Dealt to WILSON [Js 7h]
+Dealt to MCKEEHEN [4d 4c]
+Dealt to PEACOCK [9c 2h]
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 90000 to 90000
+MCKEEHEN: raises 700000 to 700000
+PEACOCK: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [8h 2c]
+Seat 2: KRPAN showed [Qc 3s]
+Seat 3: WILSON showed [Js 7h]
+Seat 4: SOVEREL
+Seat 5: MCKEEHEN showed [4d 4c]
+Seat 6: PEACOCK showed [9c 2h]
+
+PokerStars Hand #ukdK39Du_4o-0039: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 5206s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (640000 in chips)
+Seat 2: WILSON (370000 in chips)
+Seat 3: SOVEREL (1160000 in chips)
+Seat 4: MCKEEHEN (995000 in chips)
+Seat 5: PEACOCK (1380000 in chips)
+Seat 6: LICHTENBERGER (3255000 in chips)
+LICHTENBERGER: posts the ante 40000
+PEACOCK: posts small blind 20000
+LICHTENBERGER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to KRPAN [Js 8h]
+Dealt to WILSON [Kd 5s]
+Dealt to SOVEREL [Ts 2c]
+Dealt to MCKEEHEN [6h 3h]
+Dealt to PEACOCK [Ks 9s]
+Dealt to LICHTENBERGER [5d 2h]
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 100000 to 100000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [Js 8h]
+Seat 2: WILSON showed [Kd 5s]
+Seat 3: SOVEREL showed [Ts 2c]
+Seat 4: MCKEEHEN showed [6h 3h]
+Seat 5: PEACOCK showed [Ks 9s]
+Seat 6: LICHTENBERGER showed [5d 2h]
+
+PokerStars Hand #ukdK39Du_4o-0040: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 5303s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (370000 in chips)
+Seat 2: SOVEREL (1160000 in chips)
+Seat 3: MCKEEHEN (995000 in chips)
+Seat 4: PEACOCK (1460000 in chips)
+Seat 5: LICHTENBERGER (3175000 in chips)
+Seat 6: KRPAN (640000 in chips)
+KRPAN: posts the ante 40000
+LICHTENBERGER: posts small blind 20000
+KRPAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ac Kd]
+Dealt to PEACOCK [Js 3h]
+Dealt to LICHTENBERGER [Qs 5s]
+Dealt to KRPAN [7s 3d]
+WILSON: raises 80000 to 80000
+SOVEREL: raises 195000 to 195000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: WILSON
+Seat 2: SOVEREL showed [Ac Kd]
+Seat 3: MCKEEHEN
+Seat 4: PEACOCK showed [Js 3h]
+Seat 5: LICHTENBERGER showed [Qs 5s]
+Seat 6: KRPAN showed [7s 3d]
+
+PokerStars Hand #ukdK39Du_4o-0041: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (20000/40000) - video 5386s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1340000 in chips)
+Seat 2: MCKEEHEN (995000 in chips)
+Seat 3: PEACOCK (1460000 in chips)
+Seat 4: LICHTENBERGER (3155000 in chips)
+Seat 5: KRPAN (560000 in chips)
+Seat 6: WILSON (290000 in chips)
+WILSON: posts the ante 40000
+KRPAN: posts small blind 20000
+WILSON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ad Js]
+Dealt to MCKEEHEN [As 9d]
+Dealt to LICHTENBERGER [Qs 5s]
+Dealt to KRPAN [4s 3d]
+Dealt to WILSON [7s 2d]
+SOVEREL: raises 80000 to 80000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Ad Js]
+Seat 2: MCKEEHEN showed [As 9d]
+Seat 3: PEACOCK
+Seat 4: LICHTENBERGER showed [Qs 5s]
+Seat 5: KRPAN showed [4s 3d]
+Seat 6: WILSON showed [7s 2d]
+
+PokerStars Hand #ukdK39Du_4o-0042: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 5830s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (995000 in chips)
+Seat 2: PEACOCK (1460000 in chips)
+Seat 3: LICHTENBERGER (3155000 in chips)
+Seat 4: KRPAN (540000 in chips)
+Seat 5: WILSON (210000 in chips)
+Seat 6: SOVEREL (1440000 in chips)
+SOVEREL: posts the ante 50000
+WILSON: posts small blind 25000
+SOVEREL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Ah 7h]
+Dealt to PEACOCK [Jc 9s]
+Dealt to LICHTENBERGER [As 4s]
+Dealt to KRPAN [6s 2h]
+Dealt to WILSON [8d 7s]
+Dealt to SOVEREL [6d 2s]
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: raises 1390000 to 1390000
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [Ah 7h]
+Seat 2: PEACOCK showed [Jc 9s]
+Seat 3: LICHTENBERGER showed [As 4s]
+Seat 4: KRPAN showed [6s 2h]
+Seat 5: WILSON showed [8d 7s]
+Seat 6: SOVEREL showed [6d 2s]
+
+PokerStars Hand #ukdK39Du_4o-0043: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 5910s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (1460000 in chips)
+Seat 2: LICHTENBERGER (3280000 in chips)
+Seat 3: KRPAN (540000 in chips)
+Seat 4: WILSON (185000 in chips)
+Seat 5: SOVEREL (1340000 in chips)
+Seat 6: MCKEEHEN (995000 in chips)
+MCKEEHEN: posts the ante 50000
+SOVEREL: posts small blind 25000
+MCKEEHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Kc 9c]
+Dealt to LICHTENBERGER [Jh 6c]
+Dealt to KRPAN [Qd 8s]
+Dealt to WILSON [Jc 3h]
+Dealt to SOVEREL [Js 4h]
+Dealt to MCKEEHEN [5s 3d]
+PEACOCK: raises 110000 to 110000
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [Kc 9c]
+Seat 2: LICHTENBERGER showed [Jh 6c]
+Seat 3: KRPAN showed [Qd 8s]
+Seat 4: WILSON showed [Jc 3h]
+Seat 5: SOVEREL showed [Js 4h]
+Seat 6: MCKEEHEN showed [5s 3d]
+
+PokerStars Hand #ukdK39Du_4o-0044: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 5986s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (3280000 in chips)
+Seat 2: KRPAN (540000 in chips)
+Seat 3: WILSON (185000 in chips)
+Seat 4: SOVEREL (1315000 in chips)
+Seat 5: MCKEEHEN (895000 in chips)
+Seat 6: PEACOCK (1585000 in chips)
+PEACOCK: posts the ante 50000
+MCKEEHEN: posts small blind 25000
+PEACOCK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8s 5h]
+Dealt to KRPAN [7h 6c]
+Dealt to WILSON [Qs 6h]
+Dealt to SOVEREL [Td 2c]
+Dealt to MCKEEHEN [7d 3d]
+Dealt to PEACOCK [Qd 8d]
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [8s 5h]
+Seat 2: KRPAN showed [7h 6c]
+Seat 3: WILSON showed [Qs 6h]
+Seat 4: SOVEREL showed [Td 2c]
+Seat 5: MCKEEHEN showed [7d 3d]
+Seat 6: PEACOCK showed [Qd 8d]
+
+PokerStars Hand #ukdK39Du_4o-0045: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6058s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (540000 in chips)
+Seat 2: WILSON (185000 in chips)
+Seat 3: SOVEREL (1315000 in chips)
+Seat 4: MCKEEHEN (870000 in chips)
+Seat 5: PEACOCK (1610000 in chips)
+Seat 6: LICHTENBERGER (3280000 in chips)
+LICHTENBERGER: posts the ante 50000
+PEACOCK: posts small blind 25000
+LICHTENBERGER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KRPAN [Th 7s]
+Dealt to WILSON [Ac 9h]
+Dealt to SOVEREL [Ad 6h]
+Dealt to MCKEEHEN [Jh 5s]
+Dealt to PEACOCK [Ts 2s]
+Dealt to LICHTENBERGER [Qh 5c]
+KRPAN: folds
+WILSON: raises 150000 to 150000
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [Th 7s]
+Seat 2: WILSON showed [Ac 9h]
+Seat 3: SOVEREL showed [Ad 6h]
+Seat 4: MCKEEHEN showed [Jh 5s]
+Seat 5: PEACOCK showed [Ts 2s]
+Seat 6: LICHTENBERGER showed [Qh 5c]
+
+PokerStars Hand #ukdK39Du_4o-0046: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6164s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (310000 in chips)
+Seat 2: SOVEREL (1315000 in chips)
+Seat 3: MCKEEHEN (870000 in chips)
+Seat 4: PEACOCK (1585000 in chips)
+Seat 5: LICHTENBERGER (3180000 in chips)
+Seat 6: KRPAN (540000 in chips)
+KRPAN: posts the ante 50000
+LICHTENBERGER: posts small blind 25000
+KRPAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SOVEREL [5s 3c]
+Dealt to MCKEEHEN [Qd 6c]
+Dealt to PEACOCK [Kc Jh]
+Dealt to LICHTENBERGER [5d 5c]
+WILSON: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 125000 to 125000
+LICHTENBERGER: raises 1585000 to 1585000
+KRPAN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: WILSON
+Seat 2: SOVEREL showed [5s 3c]
+Seat 3: MCKEEHEN showed [Qd 6c]
+Seat 4: PEACOCK showed [Kc Jh]
+Seat 5: LICHTENBERGER showed [5d 5c]
+Seat 6: KRPAN
+
+PokerStars Hand #ukdK39Du_4o-0047: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6295s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SOVEREL (1315000 in chips)
+Seat 2: MCKEEHEN (870000 in chips)
+Seat 3: PEACOCK (1460000 in chips)
+Seat 4: LICHTENBERGER (3405000 in chips)
+Seat 5: KRPAN (440000 in chips)
+Seat 6: WILSON (310000 in chips)
+WILSON: posts the ante 50000
+KRPAN: posts small blind 25000
+WILSON: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Qd Qc]
+Dealt to MCKEEHEN [Jh Tc]
+Dealt to PEACOCK [Ad 3c]
+Dealt to LICHTENBERGER [8s 2d]
+Dealt to KRPAN [5c 3d]
+Dealt to WILSON [As 6s]
+SOVEREL: raises 100000 to 100000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: calls 50000
+*** FLOP *** [3s 3h Qh]
+WILSON: checks
+SOVEREL: checks
+*** TURN *** [3s 3h Qh] [9d]
+WILSON: checks
+SOVEREL: checks
+*** RIVER *** [3s 3h Qh 9d] [7h]
+WILSON: checks
+SOVEREL: bets 160000
+WILSON: folds
+*** SUMMARY ***
+Board [3s 3h Qh 9d 7h]
+Seat 1: SOVEREL showed [Qd Qc]
+Seat 2: MCKEEHEN showed [Jh Tc]
+Seat 3: PEACOCK showed [Ad 3c]
+Seat 4: LICHTENBERGER showed [8s 2d]
+Seat 5: KRPAN showed [5c 3d]
+Seat 6: WILSON showed [As 6s]
+
+PokerStars Hand #ukdK39Du_4o-0048: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6522s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: MCKEEHEN (870000 in chips)
+Seat 2: PEACOCK (1460000 in chips)
+Seat 3: LICHTENBERGER (3405000 in chips)
+Seat 4: KRPAN (415000 in chips)
+Seat 5: WILSON (160000 in chips)
+Seat 6: SOVEREL (1490000 in chips)
+SOVEREL: posts the ante 50000
+WILSON: posts small blind 25000
+SOVEREL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Ts 8s]
+Dealt to PEACOCK [Kd Th]
+Dealt to LICHTENBERGER [9c 3d]
+Dealt to KRPAN [Js 2s]
+Dealt to WILSON [6d 2c]
+Dealt to SOVEREL [5d 3h]
+MCKEEHEN: folds
+PEACOCK: raises 120000 to 120000
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [Ts 8s]
+Seat 2: PEACOCK showed [Kd Th]
+Seat 3: LICHTENBERGER showed [9c 3d]
+Seat 4: KRPAN showed [Js 2s]
+Seat 5: WILSON showed [6d 2c]
+Seat 6: SOVEREL showed [5d 3h]
+
+PokerStars Hand #ukdK39Du_4o-0049: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6600s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: PEACOCK (1585000 in chips)
+Seat 2: LICHTENBERGER (3405000 in chips)
+Seat 3: KRPAN (415000 in chips)
+Seat 4: WILSON (135000 in chips)
+Seat 5: SOVEREL (1390000 in chips)
+Seat 6: MCKEEHEN (870000 in chips)
+MCKEEHEN: posts the ante 50000
+SOVEREL: posts small blind 25000
+MCKEEHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PEACOCK [8d 3s]
+Dealt to LICHTENBERGER [Qd 7c]
+Dealt to KRPAN [As 6s]
+Dealt to WILSON [Td 2c]
+Dealt to SOVEREL [7s 4h]
+Dealt to MCKEEHEN [Js 8h]
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 150000 to 150000
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [8d 3s]
+Seat 2: LICHTENBERGER showed [Qd 7c]
+Seat 3: KRPAN showed [As 6s]
+Seat 4: WILSON showed [Td 2c]
+Seat 5: SOVEREL showed [7s 4h]
+Seat 6: MCKEEHEN showed [Js 8h]
+
+PokerStars Hand #ukdK39Du_4o-0050: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6695s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LICHTENBERGER (3405000 in chips)
+Seat 2: KRPAN (415000 in chips)
+Seat 3: WILSON (135000 in chips)
+Seat 4: SOVEREL (1490000 in chips)
+Seat 5: MCKEEHEN (770000 in chips)
+Seat 6: PEACOCK (1585000 in chips)
+PEACOCK: posts the ante 50000
+MCKEEHEN: posts small blind 25000
+PEACOCK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KRPAN [Ks Js]
+Dealt to WILSON [4d 2h]
+Dealt to SOVEREL [Kd 5h]
+Dealt to MCKEEHEN [9s 8h]
+Dealt to PEACOCK [Td 3h]
+LICHTENBERGER: folds
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 115000 to 115000
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER
+Seat 2: KRPAN showed [Ks Js]
+Seat 3: WILSON showed [4d 2h]
+Seat 4: SOVEREL showed [Kd 5h]
+Seat 5: MCKEEHEN showed [9s 8h]
+Seat 6: PEACOCK showed [Td 3h]
+
+PokerStars Hand #ukdK39Du_4o-0051: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6762s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: KRPAN (415000 in chips)
+Seat 2: WILSON (135000 in chips)
+Seat 3: SOVEREL (1615000 in chips)
+Seat 4: MCKEEHEN (745000 in chips)
+Seat 5: PEACOCK (1485000 in chips)
+Seat 6: LICHTENBERGER (3405000 in chips)
+LICHTENBERGER: posts the ante 50000
+PEACOCK: posts small blind 25000
+LICHTENBERGER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KRPAN [6s 2h]
+Dealt to WILSON [9c 5c]
+Dealt to SOVEREL [Ks Qc]
+Dealt to MCKEEHEN [9s 2s]
+Dealt to PEACOCK [9h 8s]
+Dealt to LICHTENBERGER [4d 3h]
+KRPAN: folds
+WILSON: folds
+SOVEREL: raises 150000 to 150000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [6s 2h]
+Seat 2: WILSON showed [9c 5c]
+Seat 3: SOVEREL showed [Ks Qc]
+Seat 4: MCKEEHEN showed [9s 2s]
+Seat 5: PEACOCK showed [9h 8s]
+Seat 6: LICHTENBERGER showed [4d 3h]
+
+PokerStars Hand #ukdK39Du_4o-0052: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6840s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WILSON (135000 in chips)
+Seat 2: SOVEREL (1740000 in chips)
+Seat 3: MCKEEHEN (745000 in chips)
+Seat 4: PEACOCK (1460000 in chips)
+Seat 5: LICHTENBERGER (3305000 in chips)
+Seat 6: KRPAN (415000 in chips)
+KRPAN: posts the ante 50000
+LICHTENBERGER: posts small blind 25000
+KRPAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WILSON [Kd 6s]
+Dealt to SOVEREL [Kh 9c]
+Dealt to MCKEEHEN [Qd 4d]
+Dealt to PEACOCK [Tc 6d]
+Dealt to LICHTENBERGER [As 7s]
+Dealt to KRPAN [Qc 9h]
+WILSON: raises 125000 to 125000
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: raises 365000 to 365000
+KRPAN: folds
+WILSON: calls 10000
+*** FLOP *** [7d 4s Qs]
+LICHTENBERGER: checks
+WILSON: checks
+*** TURN *** [7d 4s Qs] [Ts]
+LICHTENBERGER: checks
+WILSON: checks
+*** SUMMARY ***
+Board [7d 4s Qs Ts]
+Seat 1: WILSON showed [Kd 6s]
+Seat 2: SOVEREL showed [Kh 9c]
+Seat 3: MCKEEHEN showed [Qd 4d]
+Seat 4: PEACOCK showed [Tc 6d]
+Seat 5: LICHTENBERGER showed [As 7s]
+Seat 6: KRPAN showed [Qc 9h]
+
+PokerStars Hand #ukdK39Du_4o-0053: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 6986s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MCKEEHEN (745000 in chips)
+Seat 2: PEACOCK (1460000 in chips)
+Seat 3: LICHTENBERGER (3540000 in chips)
+Seat 4: KRPAN (315000 in chips)
+Seat 5: SOVEREL (1740000 in chips)
+SOVEREL: posts the ante 50000
+KRPAN: posts small blind 25000
+SOVEREL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Ad Jc]
+Dealt to PEACOCK [3s 2s]
+Dealt to LICHTENBERGER [Js 2c]
+Dealt to KRPAN [6h 2d]
+Dealt to SOVEREL [8d 3h]
+MCKEEHEN: raises 500000 to 500000
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [Ad Jc]
+Seat 2: PEACOCK showed [3s 2s]
+Seat 3: LICHTENBERGER showed [Js 2c]
+Seat 4: KRPAN showed [6h 2d]
+Seat 5: SOVEREL showed [8d 3h]
+
+PokerStars Hand #ukdK39Du_4o-0054: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7059s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PEACOCK (1460000 in chips)
+Seat 2: LICHTENBERGER (3540000 in chips)
+Seat 3: KRPAN (290000 in chips)
+Seat 4: SOVEREL (1640000 in chips)
+Seat 5: MCKEEHEN (870000 in chips)
+MCKEEHEN: posts the ante 50000
+SOVEREL: posts small blind 25000
+MCKEEHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Kd 4s]
+Dealt to LICHTENBERGER [As 8c]
+Dealt to KRPAN [Kc 2d]
+Dealt to SOVEREL [Qd Ts]
+Dealt to MCKEEHEN [8h 7c]
+PEACOCK: folds
+LICHTENBERGER: raises 100000 to 100000
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [Kd 4s]
+Seat 2: LICHTENBERGER showed [As 8c]
+Seat 3: KRPAN showed [Kc 2d]
+Seat 4: SOVEREL showed [Qd Ts]
+Seat 5: MCKEEHEN showed [8h 7c]
+
+PokerStars Hand #ukdK39Du_4o-0055: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7134s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LICHTENBERGER (3665000 in chips)
+Seat 2: KRPAN (290000 in chips)
+Seat 3: SOVEREL (1615000 in chips)
+Seat 4: MCKEEHEN (770000 in chips)
+Seat 5: PEACOCK (1460000 in chips)
+PEACOCK: posts the ante 50000
+MCKEEHEN: posts small blind 25000
+PEACOCK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qc 3c]
+Dealt to KRPAN [2h 2d]
+Dealt to SOVEREL [7h 7d]
+Dealt to MCKEEHEN [Js 5s]
+Dealt to PEACOCK [Jd Td]
+LICHTENBERGER: raises 100000 to 100000
+KRPAN: raises 290000 to 290000 and is all-in
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: calls 190000
+*** FLOP *** [6d Qh 2c]
+LICHTENBERGER: checks
+*** TURN *** [6d Qh 2c] [7c]
+LICHTENBERGER: checks
+*** RIVER *** [6d Qh 2c 7c] [8d]
+*** SUMMARY ***
+Board [6d Qh 2c 7c 8d]
+Seat 1: LICHTENBERGER showed [Qc 3c]
+Seat 2: KRPAN showed [2h 2d]
+Seat 3: SOVEREL showed [7h 7d]
+Seat 4: MCKEEHEN showed [Js 5s]
+Seat 5: PEACOCK showed [Jd Td]
+
+PokerStars Hand #ukdK39Du_4o-0056: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7332s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KRPAN (705000 in chips)
+Seat 2: SOVEREL (1615000 in chips)
+Seat 3: MCKEEHEN (745000 in chips)
+Seat 4: PEACOCK (1360000 in chips)
+Seat 5: LICHTENBERGER (3375000 in chips)
+LICHTENBERGER: posts the ante 50000
+PEACOCK: posts small blind 25000
+LICHTENBERGER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KRPAN [Js Ts]
+Dealt to SOVEREL [7d 4h]
+Dealt to MCKEEHEN [Jd 2s]
+Dealt to PEACOCK [6s 2d]
+Dealt to LICHTENBERGER [7s 4s]
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [Js Ts]
+Seat 2: SOVEREL showed [7d 4h]
+Seat 3: MCKEEHEN showed [Jd 2s]
+Seat 4: PEACOCK showed [6s 2d]
+Seat 5: LICHTENBERGER showed [7s 4s]
+
+PokerStars Hand #ukdK39Du_4o-0057: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7388s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SOVEREL (1615000 in chips)
+Seat 2: MCKEEHEN (745000 in chips)
+Seat 3: PEACOCK (1335000 in chips)
+Seat 4: LICHTENBERGER (3400000 in chips)
+Seat 5: KRPAN (705000 in chips)
+KRPAN: posts the ante 50000
+LICHTENBERGER: posts small blind 25000
+KRPAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SOVEREL [9h 7d]
+Dealt to MCKEEHEN [8d 2s]
+Dealt to PEACOCK [As Jd]
+Dealt to LICHTENBERGER [Td 2d]
+Dealt to KRPAN [Ts 7s]
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 125000 to 125000
+LICHTENBERGER: folds
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [9h 7d]
+Seat 2: MCKEEHEN showed [8d 2s]
+Seat 3: PEACOCK showed [As Jd]
+Seat 4: LICHTENBERGER showed [Td 2d]
+Seat 5: KRPAN showed [Ts 7s]
+
+PokerStars Hand #ukdK39Du_4o-0058: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7463s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MCKEEHEN (745000 in chips)
+Seat 2: PEACOCK (1460000 in chips)
+Seat 3: LICHTENBERGER (3375000 in chips)
+Seat 4: KRPAN (605000 in chips)
+Seat 5: SOVEREL (1615000 in chips)
+SOVEREL: posts the ante 50000
+KRPAN: posts small blind 25000
+SOVEREL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [As 4s]
+Dealt to PEACOCK [Jh 5h]
+Dealt to LICHTENBERGER [8d 2h]
+Dealt to KRPAN [Kd 7s]
+Dealt to SOVEREL [7c 4d]
+MCKEEHEN: raises 100000 to 100000
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN showed [As 4s]
+Seat 2: PEACOCK showed [Jh 5h]
+Seat 3: LICHTENBERGER showed [8d 2h]
+Seat 4: KRPAN showed [Kd 7s]
+Seat 5: SOVEREL showed [7c 4d]
+
+PokerStars Hand #ukdK39Du_4o-0059: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7541s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PEACOCK (1460000 in chips)
+Seat 2: LICHTENBERGER (3375000 in chips)
+Seat 3: KRPAN (580000 in chips)
+Seat 4: SOVEREL (1515000 in chips)
+Seat 5: MCKEEHEN (870000 in chips)
+MCKEEHEN: posts the ante 50000
+SOVEREL: posts small blind 25000
+MCKEEHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PEACOCK [9c 8h]
+Dealt to LICHTENBERGER [6c 4s]
+Dealt to KRPAN [8c 2s]
+Dealt to SOVEREL [Ac 7d]
+Dealt to MCKEEHEN [5c 3h]
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: folds
+SOVEREL: raises 820000 to 820000
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [9c 8h]
+Seat 2: LICHTENBERGER showed [6c 4s]
+Seat 3: KRPAN showed [8c 2s]
+Seat 4: SOVEREL showed [Ac 7d]
+Seat 5: MCKEEHEN showed [5c 3h]
+
+PokerStars Hand #ukdK39Du_4o-0060: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7618s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LICHTENBERGER (3375000 in chips)
+Seat 2: KRPAN (580000 in chips)
+Seat 3: SOVEREL (1615000 in chips)
+Seat 4: MCKEEHEN (770000 in chips)
+Seat 5: PEACOCK (1460000 in chips)
+PEACOCK: posts the ante 50000
+MCKEEHEN: posts small blind 25000
+PEACOCK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Js 2s]
+Dealt to KRPAN [9c 8s]
+Dealt to SOVEREL [Ah 7h]
+Dealt to MCKEEHEN [6s 3h]
+Dealt to PEACOCK [8c 5d]
+LICHTENBERGER: folds
+KRPAN: folds
+SOVEREL: raises 100000 to 100000
+MCKEEHEN: folds
+PEACOCK: calls 50000
+*** FLOP *** [Qh Th 4s]
+PEACOCK: checks
+SOVEREL: bets 75000
+PEACOCK: folds
+*** SUMMARY ***
+Board [Qh Th 4s]
+Seat 1: LICHTENBERGER showed [Js 2s]
+Seat 2: KRPAN showed [9c 8s]
+Seat 3: SOVEREL showed [Ah 7h]
+Seat 4: MCKEEHEN showed [6s 3h]
+Seat 5: PEACOCK showed [8c 5d]
+
+PokerStars Hand #ukdK39Du_4o-0061: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7736s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KRPAN (580000 in chips)
+Seat 2: SOVEREL (1790000 in chips)
+Seat 3: MCKEEHEN (745000 in chips)
+Seat 4: PEACOCK (1310000 in chips)
+Seat 5: LICHTENBERGER (3375000 in chips)
+LICHTENBERGER: posts the ante 50000
+PEACOCK: posts small blind 25000
+LICHTENBERGER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KRPAN [Tc 6d]
+Dealt to SOVEREL [Jd 2c]
+Dealt to MCKEEHEN [Jc 3h]
+Dealt to PEACOCK [Ks 6s]
+Dealt to LICHTENBERGER [8d 7d]
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 125000 to 125000
+LICHTENBERGER: calls 75000
+*** FLOP *** [4c 9h 3c]
+PEACOCK: bets 100000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [4c 9h 3c]
+Seat 1: KRPAN showed [Tc 6d]
+Seat 2: SOVEREL showed [Jd 2c]
+Seat 3: MCKEEHEN showed [Jc 3h]
+Seat 4: PEACOCK showed [Ks 6s]
+Seat 5: LICHTENBERGER showed [8d 7d]
+
+PokerStars Hand #ukdK39Du_4o-0062: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7848s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SOVEREL (1790000 in chips)
+Seat 2: MCKEEHEN (745000 in chips)
+Seat 3: PEACOCK (1485000 in chips)
+Seat 4: LICHTENBERGER (3200000 in chips)
+Seat 5: KRPAN (580000 in chips)
+KRPAN: posts the ante 50000
+LICHTENBERGER: posts small blind 25000
+KRPAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Ks Th]
+Dealt to LICHTENBERGER [4d 3c]
+Dealt to KRPAN [9h 4s]
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 100000 to 100000
+LICHTENBERGER: folds
+KRPAN: folds
+*** SUMMARY ***
+Seat 1: SOVEREL
+Seat 2: MCKEEHEN
+Seat 3: PEACOCK showed [Ks Th]
+Seat 4: LICHTENBERGER showed [4d 3c]
+Seat 5: KRPAN showed [9h 4s]
+
+PokerStars Hand #ukdK39Du_4o-0063: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 7908s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MCKEEHEN (745000 in chips)
+Seat 2: PEACOCK (1610000 in chips)
+Seat 3: LICHTENBERGER (3175000 in chips)
+Seat 4: KRPAN (480000 in chips)
+Seat 5: SOVEREL (1790000 in chips)
+SOVEREL: posts the ante 50000
+KRPAN: posts small blind 25000
+SOVEREL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Jh 5s]
+Dealt to PEACOCK [8s 3s]
+Dealt to LICHTENBERGER [5h 2s]
+Dealt to KRPAN [Ts 8c]
+Dealt to SOVEREL [8h 4h]
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+KRPAN: calls 25000
+SOVEREL: checks
+*** FLOP *** [Kc 7s Qh]
+KRPAN: checks
+SOVEREL: checks
+*** TURN *** [Kc 7s Qh] [Qs]
+KRPAN: checks
+SOVEREL: bets 100000
+KRPAN: folds
+*** SUMMARY ***
+Board [Kc 7s Qh Qs]
+Seat 1: MCKEEHEN showed [Jh 5s]
+Seat 2: PEACOCK showed [8s 3s]
+Seat 3: LICHTENBERGER showed [5h 2s]
+Seat 4: KRPAN showed [Ts 8c]
+Seat 5: SOVEREL showed [8h 4h]
+
+PokerStars Hand #ukdK39Du_4o-0064: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 8051s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PEACOCK (1610000 in chips)
+Seat 2: LICHTENBERGER (3175000 in chips)
+Seat 3: KRPAN (430000 in chips)
+Seat 4: SOVEREL (1840000 in chips)
+Seat 5: MCKEEHEN (745000 in chips)
+MCKEEHEN: posts the ante 50000
+SOVEREL: posts small blind 25000
+MCKEEHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PEACOCK [5c 2c]
+Dealt to LICHTENBERGER [Kc Jc]
+Dealt to KRPAN [7d 6s]
+Dealt to SOVEREL [Td 3d]
+Dealt to MCKEEHEN [6h 2d]
+PEACOCK: folds
+LICHTENBERGER: raises 100000 to 100000
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [5c 2c]
+Seat 2: LICHTENBERGER showed [Kc Jc]
+Seat 3: KRPAN showed [7d 6s]
+Seat 4: SOVEREL showed [Td 3d]
+Seat 5: MCKEEHEN showed [6h 2d]
+
+PokerStars Hand #ukdK39Du_4o-0065: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 8118s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LICHTENBERGER (3300000 in chips)
+Seat 2: KRPAN (430000 in chips)
+Seat 3: SOVEREL (1815000 in chips)
+Seat 4: MCKEEHEN (645000 in chips)
+Seat 5: PEACOCK (1610000 in chips)
+PEACOCK: posts the ante 50000
+MCKEEHEN: posts small blind 25000
+PEACOCK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [6c 5c]
+Dealt to KRPAN [6d 2s]
+Dealt to SOVEREL [3s 3h]
+Dealt to MCKEEHEN [Qd Jd]
+Dealt to PEACOCK [Js 3c]
+LICHTENBERGER: raises 100000 to 100000
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: raises 500000 to 500000
+PEACOCK: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [6c 5c]
+Seat 2: KRPAN showed [6d 2s]
+Seat 3: SOVEREL showed [3s 3h]
+Seat 4: MCKEEHEN showed [Qd Jd]
+Seat 5: PEACOCK showed [Js 3c]
+
+PokerStars Hand #ukdK39Du_4o-0066: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 8201s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KRPAN (430000 in chips)
+Seat 2: SOVEREL (1815000 in chips)
+Seat 3: MCKEEHEN (845000 in chips)
+Seat 4: PEACOCK (1510000 in chips)
+Seat 5: LICHTENBERGER (3200000 in chips)
+LICHTENBERGER: posts the ante 50000
+PEACOCK: posts small blind 25000
+LICHTENBERGER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KRPAN [Ac 2d]
+Dealt to SOVEREL [6s 5h]
+Dealt to MCKEEHEN [9d 2s]
+Dealt to PEACOCK [9c 6d]
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [Ac 2d]
+Seat 2: SOVEREL showed [6s 5h]
+Seat 3: MCKEEHEN showed [9d 2s]
+Seat 4: PEACOCK showed [9c 6d]
+Seat 5: LICHTENBERGER
+
+PokerStars Hand #ukdK39Du_4o-0067: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 8267s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SOVEREL (1815000 in chips)
+Seat 2: MCKEEHEN (845000 in chips)
+Seat 3: PEACOCK (1485000 in chips)
+Seat 4: LICHTENBERGER (3225000 in chips)
+Seat 5: KRPAN (430000 in chips)
+KRPAN: posts the ante 50000
+LICHTENBERGER: posts small blind 25000
+KRPAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Jc 8h]
+Dealt to MCKEEHEN [Ac 3s]
+Dealt to PEACOCK [9c 6h]
+Dealt to LICHTENBERGER [Ad Jd]
+Dealt to KRPAN [Qd 6d]
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: raises 100000 to 100000
+KRPAN: calls 50000
+*** FLOP *** [8s Ts 5d]
+LICHTENBERGER: checks
+KRPAN: bets 280000 and is all-in
+*** SUMMARY ***
+Board [8s Ts 5d]
+Seat 1: SOVEREL showed [Jc 8h]
+Seat 2: MCKEEHEN showed [Ac 3s]
+Seat 3: PEACOCK showed [9c 6h]
+Seat 4: LICHTENBERGER showed [Ad Jd]
+Seat 5: KRPAN showed [Qd 6d]
+
+PokerStars Hand #ukdK39Du_4o-0068: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 8391s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MCKEEHEN (845000 in chips)
+Seat 2: PEACOCK (1485000 in chips)
+Seat 3: LICHTENBERGER (3375000 in chips)
+Seat 4: KRPAN (280000 in chips)
+Seat 5: SOVEREL (1815000 in chips)
+SOVEREL: posts the ante 50000
+KRPAN: posts small blind 25000
+SOVEREL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [9d 6d]
+Dealt to PEACOCK [Ac Th]
+Dealt to LICHTENBERGER [As 9h]
+Dealt to KRPAN [7s 4c]
+Dealt to SOVEREL [Qh Td]
+MCKEEHEN: folds
+PEACOCK: raises 125000 to 125000
+LICHTENBERGER: folds
+KRPAN: folds
+SOVEREL: calls 75000
+*** FLOP *** [8s 6s 6h]
+SOVEREL: checks
+PEACOCK: bets 50000
+SOVEREL: raises 200000 to 200000
+PEACOCK: folds
+*** SUMMARY ***
+Board [8s 6s 6h]
+Seat 1: MCKEEHEN showed [9d 6d]
+Seat 2: PEACOCK showed [Ac Th]
+Seat 3: LICHTENBERGER showed [As 9h]
+Seat 4: KRPAN showed [7s 4c]
+Seat 5: SOVEREL showed [Qh Td]
+
+PokerStars Hand #ukdK39Du_4o-0069: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 8546s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: PEACOCK (1310000 in chips)
+Seat 2: LICHTENBERGER (3375000 in chips)
+Seat 3: KRPAN (255000 in chips)
+Seat 4: SOVEREL (2015000 in chips)
+Seat 5: MCKEEHEN (845000 in chips)
+MCKEEHEN: posts the ante 50000
+SOVEREL: posts small blind 25000
+MCKEEHEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [As 9h]
+Dealt to SOVEREL [Ts 7c]
+Dealt to MCKEEHEN [Kc 8h]
+PEACOCK: folds
+LICHTENBERGER: raises 100000 to 100000
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK
+Seat 2: LICHTENBERGER showed [As 9h]
+Seat 3: KRPAN
+Seat 4: SOVEREL showed [Ts 7c]
+Seat 5: MCKEEHEN showed [Kc 8h]
+
+PokerStars Hand #ukdK39Du_4o-0070: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (25000/50000) - video 8591s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LICHTENBERGER (3500000 in chips)
+Seat 2: KRPAN (255000 in chips)
+Seat 3: SOVEREL (1990000 in chips)
+Seat 4: MCKEEHEN (745000 in chips)
+Seat 5: PEACOCK (1310000 in chips)
+PEACOCK: posts the ante 50000
+MCKEEHEN: posts small blind 25000
+PEACOCK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Td 3h]
+Dealt to KRPAN [9c 7d]
+Dealt to SOVEREL [Qs 6c]
+Dealt to MCKEEHEN [Qd 5c]
+Dealt to PEACOCK [As 5s]
+LICHTENBERGER: folds
+KRPAN: folds
+SOVEREL: raises 100000 to 100000
+MCKEEHEN: folds
+PEACOCK: raises 500000 to 500000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Td 3h]
+Seat 2: KRPAN showed [9c 7d]
+Seat 3: SOVEREL showed [Qs 6c]
+Seat 4: MCKEEHEN showed [Qd 5c]
+Seat 5: PEACOCK showed [As 5s]
+
+PokerStars Hand #ukdK39Du_4o-0071: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 8683s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: KRPAN (255000 in chips)
+Seat 2: SOVEREL (1890000 in chips)
+Seat 3: MCKEEHEN (720000 in chips)
+Seat 4: PEACOCK (1435000 in chips)
+Seat 5: LICHTENBERGER (3500000 in chips)
+LICHTENBERGER: posts the ante 60000
+PEACOCK: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to KRPAN [Qs 5c]
+Dealt to SOVEREL [Tc 7d]
+Dealt to MCKEEHEN [Qd 8d]
+Dealt to LICHTENBERGER [Kh 3h]
+KRPAN: folds
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: KRPAN showed [Qs 5c]
+Seat 2: SOVEREL showed [Tc 7d]
+Seat 3: MCKEEHEN showed [Qd 8d]
+Seat 4: PEACOCK
+Seat 5: LICHTENBERGER showed [Kh 3h]
+
+PokerStars Hand #ukdK39Du_4o-0072: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 8749s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: SOVEREL (1890000 in chips)
+Seat 2: MCKEEHEN (720000 in chips)
+Seat 3: PEACOCK (1405000 in chips)
+Seat 4: LICHTENBERGER (3530000 in chips)
+Seat 5: KRPAN (255000 in chips)
+KRPAN: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+KRPAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Td 5c]
+Dealt to MCKEEHEN [7s 2d]
+Dealt to PEACOCK [4s 3s]
+Dealt to LICHTENBERGER [Ks Jd]
+Dealt to KRPAN [8d 4h]
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: raises 125000 to 125000
+LICHTENBERGER: calls 95000
+KRPAN: raises 195000 to 195000 and is all-in
+PEACOCK: calls 70000
+LICHTENBERGER: calls 70000
+*** FLOP *** [6h 9d 2h]
+LICHTENBERGER: checks
+PEACOCK: checks
+*** TURN *** [6h 9d 2h] [Jh]
+LICHTENBERGER: checks
+PEACOCK: checks
+*** RIVER *** [6h 9d 2h Jh] [9s]
+LICHTENBERGER: bets 60000
+PEACOCK: folds
+*** SUMMARY ***
+Board [6h 9d 2h Jh 9s]
+Seat 1: SOVEREL showed [Td 5c]
+Seat 2: MCKEEHEN showed [7s 2d]
+Seat 3: PEACOCK showed [4s 3s]
+Seat 4: LICHTENBERGER showed [Ks Jd]
+Seat 5: KRPAN showed [8d 4h]
+
+PokerStars Hand #ukdK39Du_4o-0073: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 8958s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: MCKEEHEN (720000 in chips)
+Seat 2: PEACOCK (1210000 in chips)
+Seat 3: LICHTENBERGER (3980000 in chips)
+Seat 4: SOVEREL (1890000 in chips)
+SOVEREL: posts the ante 60000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Kd 5c]
+Dealt to PEACOCK [Ks 5h]
+Dealt to LICHTENBERGER [Ad 9d]
+Dealt to SOVEREL [Jh 4s]
+MCKEEHEN: folds
+PEACOCK: raises 125000 to 125000
+LICHTENBERGER: calls 125000
+SOVEREL: folds
+*** FLOP *** [Kh Ts 9s]
+PEACOCK: checks
+LICHTENBERGER: checks
+*** TURN *** [Kh Ts 9s] [7d]
+PEACOCK: bets 225000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [Kh Ts 9s 7d]
+Seat 1: MCKEEHEN showed [Kd 5c]
+Seat 2: PEACOCK showed [Ks 5h]
+Seat 3: LICHTENBERGER showed [Ad 9d]
+Seat 4: SOVEREL showed [Jh 4s]
+
+PokerStars Hand #ukdK39Du_4o-0074: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9094s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: PEACOCK (1455000 in chips)
+Seat 2: LICHTENBERGER (3855000 in chips)
+Seat 3: SOVEREL (1770000 in chips)
+Seat 4: MCKEEHEN (720000 in chips)
+MCKEEHEN: posts the ante 60000
+SOVEREL: posts small blind 30000
+MCKEEHEN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Td 9h]
+Dealt to LICHTENBERGER [Qd 7s]
+Dealt to SOVEREL [5s 3s]
+Dealt to MCKEEHEN [Jd 5c]
+PEACOCK: folds
+LICHTENBERGER: raises 120000 to 120000
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [Td 9h]
+Seat 2: LICHTENBERGER showed [Qd 7s]
+Seat 3: SOVEREL showed [5s 3s]
+Seat 4: MCKEEHEN showed [Jd 5c]
+
+PokerStars Hand #ukdK39Du_4o-0075: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9147s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (4005000 in chips)
+Seat 2: SOVEREL (1740000 in chips)
+Seat 3: MCKEEHEN (600000 in chips)
+Seat 4: PEACOCK (1455000 in chips)
+PEACOCK: posts the ante 60000
+MCKEEHEN: posts small blind 30000
+PEACOCK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Js Th]
+Dealt to SOVEREL [Ac 8h]
+Dealt to PEACOCK [4d 3c]
+LICHTENBERGER: raises 120000 to 120000
+SOVEREL: raises 380000 to 380000
+MCKEEHEN: folds
+PEACOCK: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Js Th]
+Seat 2: SOVEREL showed [Ac 8h]
+Seat 3: MCKEEHEN
+Seat 4: PEACOCK showed [4d 3c]
+
+PokerStars Hand #ukdK39Du_4o-0076: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9235s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SOVEREL (2010000 in chips)
+Seat 2: MCKEEHEN (570000 in chips)
+Seat 3: PEACOCK (1335000 in chips)
+Seat 4: LICHTENBERGER (3885000 in chips)
+LICHTENBERGER: posts the ante 60000
+PEACOCK: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kh 8c]
+Dealt to MCKEEHEN [Ah Kd]
+Dealt to PEACOCK [8d 5d]
+Dealt to LICHTENBERGER [7s 3h]
+SOVEREL: folds
+MCKEEHEN: raises 400000 to 400000
+PEACOCK: folds
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Kh 8c]
+Seat 2: MCKEEHEN showed [Ah Kd]
+Seat 3: PEACOCK showed [8d 5d]
+Seat 4: LICHTENBERGER showed [7s 3h]
+
+PokerStars Hand #ukdK39Du_4o-0077: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9313s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MCKEEHEN (720000 in chips)
+Seat 2: PEACOCK (1305000 in chips)
+Seat 3: LICHTENBERGER (3765000 in chips)
+Seat 4: SOVEREL (2010000 in chips)
+SOVEREL: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PEACOCK [Ah Js]
+Dealt to LICHTENBERGER [Qd Jc]
+Dealt to SOVEREL [Ts 4s]
+MCKEEHEN: raises 120000 to 120000
+PEACOCK: raises 1305000 to 1305000 and is all-in
+LICHTENBERGER: folds
+SOVEREL: folds
+MCKEEHEN: folds
+*** SUMMARY ***
+Seat 1: MCKEEHEN
+Seat 2: PEACOCK showed [Ah Js]
+Seat 3: LICHTENBERGER showed [Qd Jc]
+Seat 4: SOVEREL showed [Ts 4s]
+
+PokerStars Hand #ukdK39Du_4o-0078: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9596s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: LICHTENBERGER (4015000 in chips)
+Seat 2: SOVEREL (1860000 in chips)
+Seat 3: MCKEEHEN (350000 in chips)
+Seat 4: PEACOCK (1575000 in chips)
+PEACOCK: posts the ante 60000
+MCKEEHEN: posts small blind 30000
+PEACOCK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ad 3c]
+Dealt to SOVEREL [Ah 8s]
+Dealt to MCKEEHEN [6s 2c]
+Dealt to PEACOCK [7d 2d]
+LICHTENBERGER: raises 120000 to 120000
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Ad 3c]
+Seat 2: SOVEREL showed [Ah 8s]
+Seat 3: MCKEEHEN showed [6s 2c]
+Seat 4: PEACOCK showed [7d 2d]
+
+PokerStars Hand #ukdK39Du_4o-0079: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9657s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: SOVEREL (1860000 in chips)
+Seat 2: MCKEEHEN (320000 in chips)
+Seat 3: PEACOCK (1455000 in chips)
+Seat 4: LICHTENBERGER (4165000 in chips)
+LICHTENBERGER: posts the ante 60000
+PEACOCK: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Qh 3d]
+Dealt to MCKEEHEN [6c 2c]
+Dealt to PEACOCK [Qd 5d]
+Dealt to LICHTENBERGER [Tc 2d]
+SOVEREL: folds
+MCKEEHEN: folds
+PEACOCK: calls 30000
+LICHTENBERGER: raises 180000 to 180000
+PEACOCK: calls 120000
+*** FLOP *** [4c 4d 5s]
+PEACOCK: checks
+LICHTENBERGER: bets 90000
+PEACOCK: raises 375000 to 375000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [4c 4d 5s]
+Seat 1: SOVEREL showed [Qh 3d]
+Seat 2: MCKEEHEN showed [6c 2c]
+Seat 3: PEACOCK showed [Qd 5d]
+Seat 4: LICHTENBERGER showed [Tc 2d]
+
+PokerStars Hand #ukdK39Du_4o-0080: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9799s
+Table 'pokergo' 9-max Seat #2 is the button
+Seat 1: MCKEEHEN (320000 in chips)
+Seat 2: PEACOCK (1785000 in chips)
+Seat 3: LICHTENBERGER (3835000 in chips)
+Seat 4: SOVEREL (1860000 in chips)
+SOVEREL: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MCKEEHEN [Ks Qc]
+Dealt to PEACOCK [Qh 2d]
+Dealt to LICHTENBERGER [Ad Th]
+Dealt to SOVEREL [6c 2c]
+MCKEEHEN: raises 280000 to 280000
+PEACOCK: folds
+LICHTENBERGER: calls 250000
+SOVEREL: folds
+*** FLOP *** [3d 4c 5d]
+LICHTENBERGER: bets 40000
+MCKEEHEN: calls 40000 and is all-in
+*** TURN *** [3d 4c 5d] [2h]
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [3d 4c 5d 2h]
+Seat 1: MCKEEHEN showed [Ks Qc]
+Seat 2: PEACOCK showed [Qh 2d]
+Seat 3: LICHTENBERGER showed [Ad Th]
+Seat 4: SOVEREL showed [6c 2c]
+
+PokerStars Hand #ukdK39Du_4o-0081: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 9960s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4275000 in chips)
+Seat 2: SOVEREL (1740000 in chips)
+Seat 3: PEACOCK (1785000 in chips)
+PEACOCK: posts the ante 60000
+SOVEREL: posts small blind 30000
+PEACOCK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Ah 2h]
+Dealt to SOVEREL [5c 4c]
+Dealt to PEACOCK [Ks 4d]
+LICHTENBERGER: raises 120000 to 120000
+SOVEREL: raises 430000 to 430000
+PEACOCK: folds
+LICHTENBERGER: raises 1740000 to 1740000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Ah 2h]
+Seat 2: SOVEREL showed [5c 4c]
+Seat 3: PEACOCK showed [Ks 4d]
+
+PokerStars Hand #ukdK39Du_4o-0082: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 10110s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: PEACOCK (1635000 in chips)
+Seat 2: LICHTENBERGER (4855000 in chips)
+Seat 3: SOVEREL (1310000 in chips)
+SOVEREL: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PEACOCK [8d 3h]
+Dealt to LICHTENBERGER [Qc Tc]
+Dealt to SOVEREL [Ts 4h]
+PEACOCK: folds
+LICHTENBERGER: raises 1250000 to 1250000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: PEACOCK showed [8d 3h]
+Seat 2: LICHTENBERGER showed [Qc Tc]
+Seat 3: SOVEREL showed [Ts 4h]
+
+PokerStars Hand #ukdK39Du_4o-0083: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 10166s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4975000 in chips)
+Seat 2: SOVEREL (1190000 in chips)
+Seat 3: PEACOCK (1635000 in chips)
+PEACOCK: posts the ante 60000
+SOVEREL: posts small blind 30000
+PEACOCK: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8d 2c]
+Dealt to SOVEREL [Jc Tc]
+Dealt to PEACOCK [Js 3h]
+LICHTENBERGER: folds
+SOVEREL: calls 30000
+PEACOCK: checks
+*** FLOP *** [Jh 6h 4d]
+SOVEREL: bets 90000
+PEACOCK: calls 90000
+*** TURN *** [Jh 6h 4d] [As]
+SOVEREL: bets 200000
+PEACOCK: calls 200000
+*** RIVER *** [Jh 6h 4d As] [8s]
+SOVEREL: checks
+PEACOCK: bets 840000
+SOVEREL: calls 840000 and is all-in
+*** SUMMARY ***
+Board [Jh 6h 4d As 8s]
+Seat 1: LICHTENBERGER showed [8d 2c]
+Seat 2: SOVEREL showed [Jc Tc]
+Seat 3: PEACOCK showed [Js 3h]
+
+PokerStars Hand #ukdK39Du_4o-0084: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 10390s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (2440000 in chips)
+Seat 2: PEACOCK (385000 in chips)
+Seat 3: LICHTENBERGER (4975000 in chips)
+LICHTENBERGER: posts the ante 60000
+PEACOCK: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Tc 3h]
+Dealt to PEACOCK [Kh Jd]
+Dealt to LICHTENBERGER [Jc 9h]
+SOVEREL: folds
+PEACOCK: raises 385000 to 385000 and is all-in
+LICHTENBERGER: calls 325000
+*** FLOP *** [6s 2c 7s]
+LICHTENBERGER: checks
+*** TURN *** [6s 2c 7s] [4h]
+LICHTENBERGER: checks
+*** RIVER *** [6s 2c 7s 4h] [9c]
+*** SUMMARY ***
+Board [6s 2c 7s 4h 9c]
+Seat 1: SOVEREL showed [Tc 3h]
+Seat 2: PEACOCK showed [Kh Jd]
+Seat 3: LICHTENBERGER showed [Jc 9h]
+
+PokerStars Hand #ukdK39Du_4o-0085: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 10850s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (5360000 in chips)
+Seat 2: SOVEREL (2440000 in chips)
+SOVEREL: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Kh Jc]
+Dealt to SOVEREL [Kc 3s]
+LICHTENBERGER: calls 30000
+SOVEREL: raises 255000 to 255000
+LICHTENBERGER: calls 195000
+*** FLOP *** [3h 9h 2s]
+SOVEREL: bets 285000
+LICHTENBERGER: calls 285000
+*** TURN *** [3h 9h 2s] [9c]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** RIVER *** [3h 9h 2s 9c] [2h]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** SUMMARY ***
+Board [3h 9h 2s 9c 2h]
+Seat 1: LICHTENBERGER showed [Kh Jc]
+Seat 2: SOVEREL showed [Kc 3s]
+
+PokerStars Hand #ukdK39Du_4o-0086: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 11044s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (2980000 in chips)
+Seat 2: LICHTENBERGER (4820000 in chips)
+LICHTENBERGER: posts the ante 60000
+SOVEREL: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kh Js]
+Dealt to LICHTENBERGER [Qd 4d]
+SOVEREL: calls 30000
+LICHTENBERGER: checks
+*** FLOP *** [Jd Jh 5h]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** TURN *** [Jd Jh 5h] [7d]
+LICHTENBERGER: checks
+SOVEREL: bets 120000
+LICHTENBERGER: raises 540000 to 540000
+SOVEREL: calls 420000
+*** RIVER *** [Jd Jh 5h 7d] [Kc]
+LICHTENBERGER: checks
+SOVEREL: bets 375000
+LICHTENBERGER: calls 375000
+*** SUMMARY ***
+Board [Jd Jh 5h 7d Kc]
+Seat 1: SOVEREL showed [Kh Js]
+Seat 2: LICHTENBERGER showed [Qd 4d]
+
+PokerStars Hand #ukdK39Du_4o-0087: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 11297s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (3785000 in chips)
+Seat 2: SOVEREL (4015000 in chips)
+SOVEREL: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8s 2s]
+Dealt to SOVEREL [9h 2c]
+LICHTENBERGER: raises 150000 to 150000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [8s 2s]
+Seat 2: SOVEREL showed [9h 2c]
+
+PokerStars Hand #ukdK39Du_4o-0088: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 11343s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3895000 in chips)
+Seat 2: LICHTENBERGER (3905000 in chips)
+LICHTENBERGER: posts the ante 60000
+SOVEREL: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOVEREL [8d 5c]
+Dealt to LICHTENBERGER [8c 6s]
+SOVEREL: raises 160000 to 160000
+LICHTENBERGER: raises 525000 to 525000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [8d 5c]
+Seat 2: LICHTENBERGER showed [8c 6s]
+
+PokerStars Hand #ukdK39Du_4o-0089: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 11406s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4065000 in chips)
+Seat 2: SOVEREL (3735000 in chips)
+SOVEREL: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9d 6c]
+Dealt to SOVEREL [Ah Ks]
+LICHTENBERGER: calls 30000
+SOVEREL: raises 265000 to 265000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [9d 6c]
+Seat 2: SOVEREL showed [Ah Ks]
+
+PokerStars Hand #ukdK39Du_4o-0090: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 11465s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3795000 in chips)
+Seat 2: LICHTENBERGER (4005000 in chips)
+LICHTENBERGER: posts the ante 60000
+SOVEREL: posts small blind 30000
+LICHTENBERGER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kh Qc]
+Dealt to LICHTENBERGER [Ad 4c]
+SOVEREL: raises 160000 to 160000
+LICHTENBERGER: calls 100000
+*** FLOP *** [6h 8h 7d]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** TURN *** [6h 8h 7d] [4h]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** RIVER *** [6h 8h 7d 4h] [9d]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** SUMMARY ***
+Board [6h 8h 7d 4h 9d]
+Seat 1: SOVEREL showed [Kh Qc]
+Seat 2: LICHTENBERGER showed [Ad 4c]
+
+PokerStars Hand #ukdK39Du_4o-0091: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (30000/60000) - video 11580s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4165000 in chips)
+Seat 2: SOVEREL (3635000 in chips)
+SOVEREL: posts the ante 60000
+LICHTENBERGER: posts small blind 30000
+SOVEREL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9s 6s]
+Dealt to SOVEREL [Js 7s]
+LICHTENBERGER: raises 150000 to 150000
+SOVEREL: calls 90000
+*** FLOP *** [8s Jc 5h]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** TURN *** [8s Jc 5h] [4c]
+SOVEREL: bets 360000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [8s Jc 5h 4c]
+Seat 1: LICHTENBERGER showed [9s 6s]
+Seat 2: SOVEREL showed [Js 7s]
+
+PokerStars Hand #ukdK39Du_4o-0092: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 11690s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3785000 in chips)
+Seat 2: LICHTENBERGER (4015000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ad 2s]
+Dealt to LICHTENBERGER [Qh 5h]
+SOVEREL: calls 40000
+LICHTENBERGER: checks
+*** FLOP *** [5c 6d 8d]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** TURN *** [5c 6d 8d] [5d]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** RIVER *** [5c 6d 8d 5d] [8c]
+LICHTENBERGER: checks
+SOVEREL: bets 120000
+LICHTENBERGER: raises 840000 to 840000
+SOVEREL: folds
+*** SUMMARY ***
+Board [5c 6d 8d 5d 8c]
+Seat 1: SOVEREL showed [Ad 2s]
+Seat 2: LICHTENBERGER showed [Qh 5h]
+
+PokerStars Hand #ukdK39Du_4o-0093: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 11850s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4215000 in chips)
+Seat 2: SOVEREL (3585000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Td 5c]
+Dealt to SOVEREL [Qc 6c]
+LICHTENBERGER: calls 40000
+SOVEREL: checks
+*** FLOP *** [4c 6d Ah]
+SOVEREL: checks
+LICHTENBERGER: bets 80000
+SOVEREL: calls 80000
+*** TURN *** [4c 6d Ah] [Jh]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** RIVER *** [4c 6d Ah Jh] [9h]
+SOVEREL: bets 200000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [4c 6d Ah Jh 9h]
+Seat 1: LICHTENBERGER showed [Td 5c]
+Seat 2: SOVEREL showed [Qc 6c]
+
+PokerStars Hand #ukdK39Du_4o-0094: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 11961s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3745000 in chips)
+Seat 2: LICHTENBERGER (4055000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Th 6s]
+Dealt to LICHTENBERGER [Kd 7c]
+SOVEREL: calls 40000
+LICHTENBERGER: checks
+*** FLOP *** [Js 9c 7h]
+LICHTENBERGER: checks
+SOVEREL: bets 80000
+LICHTENBERGER: calls 80000
+*** TURN *** [Js 9c 7h] [Tc]
+LICHTENBERGER: checks
+SOVEREL: bets 100000
+LICHTENBERGER: calls 100000
+*** RIVER *** [Js 9c 7h Tc] [3c]
+LICHTENBERGER: checks
+SOVEREL: checks
+*** SUMMARY ***
+Board [Js 9c 7h Tc 3c]
+Seat 1: SOVEREL showed [Th 6s]
+Seat 2: LICHTENBERGER showed [Kd 7c]
+
+PokerStars Hand #ukdK39Du_4o-0095: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12100s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (3715000 in chips)
+Seat 2: SOVEREL (4085000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [5h 3s]
+Dealt to SOVEREL [Qs 2s]
+LICHTENBERGER: calls 40000
+SOVEREL: raises 330000 to 330000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [5h 3s]
+Seat 2: SOVEREL showed [Qs 2s]
+
+PokerStars Hand #ukdK39Du_4o-0096: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12167s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (4165000 in chips)
+Seat 2: LICHTENBERGER (3635000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ah 6d]
+Dealt to LICHTENBERGER [5c 4c]
+SOVEREL: calls 40000
+LICHTENBERGER: raises 325000 to 325000
+SOVEREL: calls 245000
+*** FLOP *** [Ad 5s Th]
+LICHTENBERGER: bets 175000
+SOVEREL: calls 175000
+*** TURN *** [Ad 5s Th] [Ac]
+LICHTENBERGER: checks
+SOVEREL: bets 300000
+LICHTENBERGER: calls 300000
+*** RIVER *** [Ad 5s Th Ac] [4d]
+LICHTENBERGER: checks
+SOVEREL: bets 2755000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [Ad 5s Th Ac 4d]
+Seat 1: SOVEREL showed [Ah 6d]
+Seat 2: LICHTENBERGER showed [5c 4c]
+
+PokerStars Hand #ukdK39Du_4o-0097: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12371s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (2755000 in chips)
+Seat 2: SOVEREL (5045000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [As Qs]
+Dealt to SOVEREL [Qd Js]
+LICHTENBERGER: raises 200000 to 200000
+SOVEREL: calls 120000
+*** FLOP *** [7c 6s 9d]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** TURN *** [7c 6s 9d] [Kd]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** RIVER *** [7c 6s 9d Kd] [Td]
+SOVEREL: bets 800000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [7c 6s 9d Kd Td]
+Seat 1: LICHTENBERGER showed [As Qs]
+Seat 2: SOVEREL showed [Qd Js]
+
+PokerStars Hand #ukdK39Du_4o-0098: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12481s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (5245000 in chips)
+Seat 2: LICHTENBERGER (2555000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ts 8d]
+Dealt to LICHTENBERGER [8s 6c]
+SOVEREL: calls 40000
+LICHTENBERGER: checks
+*** FLOP *** [6d 7d Ad]
+LICHTENBERGER: checks
+SOVEREL: bets 80000
+LICHTENBERGER: calls 80000
+*** TURN *** [6d 7d Ad] [Kh]
+LICHTENBERGER: checks
+SOVEREL: bets 400000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [6d 7d Ad Kh]
+Seat 1: SOVEREL showed [Ts 8d]
+Seat 2: LICHTENBERGER showed [8s 6c]
+
+PokerStars Hand #ukdK39Du_4o-0099: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12583s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (2315000 in chips)
+Seat 2: SOVEREL (5485000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qh 4d]
+Dealt to SOVEREL [8s 5h]
+LICHTENBERGER: calls 40000
+SOVEREL: checks
+*** FLOP *** [3d 8d 9c]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** TURN *** [3d 8d 9c] [5s]
+SOVEREL: bets 450000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [3d 8d 9c 5s]
+Seat 1: LICHTENBERGER showed [Qh 4d]
+Seat 2: SOVEREL showed [8s 5h]
+
+PokerStars Hand #ukdK39Du_4o-0100: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12671s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (5565000 in chips)
+Seat 2: LICHTENBERGER (2235000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Th Td]
+Dealt to LICHTENBERGER [Qd 6c]
+SOVEREL: raises 200000 to 200000
+LICHTENBERGER: raises 600000 to 600000
+SOVEREL: raises 2155000 to 2155000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Th Td]
+Seat 2: LICHTENBERGER showed [Qd 6c]
+
+PokerStars Hand #ukdK39Du_4o-0101: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12742s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (1555000 in chips)
+Seat 2: SOVEREL (6245000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [5d 5c]
+Dealt to SOVEREL [7h 5s]
+LICHTENBERGER: calls 40000
+SOVEREL: raises 275000 to 275000
+LICHTENBERGER: calls 195000
+*** FLOP *** [2h Kd 7d]
+SOVEREL: bets 140000
+LICHTENBERGER: calls 140000
+*** TURN *** [2h Kd 7d] [3c]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** RIVER *** [2h Kd 7d 3c] [6h]
+SOVEREL: bets 500000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [2h Kd 7d 3c 6h]
+Seat 1: LICHTENBERGER showed [5d 5c]
+Seat 2: SOVEREL showed [7h 5s]
+
+PokerStars Hand #ukdK39Du_4o-0102: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 12945s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (6660000 in chips)
+Seat 2: LICHTENBERGER (1140000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kc 3d]
+Dealt to LICHTENBERGER [Ac 8s]
+SOVEREL: calls 40000
+LICHTENBERGER: raises 1060000 to 1060000 and is all-in
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [Kc 3d]
+Seat 2: LICHTENBERGER showed [Ac 8s]
+
+PokerStars Hand #ukdK39Du_4o-0103: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13260s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (6180000 in chips)
+Seat 2: LICHTENBERGER (1620000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Ac 5c]
+Dealt to LICHTENBERGER [Ad Qs]
+SOVEREL: calls 40000
+LICHTENBERGER: raises 1540000 to 1540000 and is all-in
+SOVEREL: calls 1460000
+*** FLOP *** [9d Qd Qc]
+SOVEREL: checks
+*** SUMMARY ***
+Board [9d Qd Qc]
+Seat 1: SOVEREL showed [Ac 5c]
+Seat 2: LICHTENBERGER showed [Ad Qs]
+
+PokerStars Hand #ukdK39Du_4o-0104: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13445s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (3160000 in chips)
+Seat 2: SOVEREL (4640000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [9s 8d]
+Dealt to SOVEREL [As 8c]
+LICHTENBERGER: calls 40000
+SOVEREL: checks
+*** FLOP *** [Ts 7h Jc]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** TURN *** [Ts 7h Jc] [6d]
+SOVEREL: checks
+LICHTENBERGER: bets 120000
+SOVEREL: calls 120000
+*** RIVER *** [Ts 7h Jc 6d] [2d]
+SOVEREL: checks
+LICHTENBERGER: bets 480000
+SOVEREL: folds
+*** SUMMARY ***
+Board [Ts 7h Jc 6d 2d]
+Seat 1: LICHTENBERGER showed [9s 8d]
+Seat 2: SOVEREL showed [As 8c]
+
+PokerStars Hand #ukdK39Du_4o-0105: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13564s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (4360000 in chips)
+Seat 2: LICHTENBERGER (3440000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kh Jc]
+Dealt to LICHTENBERGER [9c 2c]
+SOVEREL: raises 225000 to 225000
+LICHTENBERGER: calls 145000
+*** FLOP *** [4h 4d 7s]
+LICHTENBERGER: checks
+SOVEREL: bets 140000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [4h 4d 7s]
+Seat 1: SOVEREL showed [Kh Jc]
+Seat 2: LICHTENBERGER showed [9c 2c]
+
+PokerStars Hand #ukdK39Du_4o-0106: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13650s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (3135000 in chips)
+Seat 2: SOVEREL (4665000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Jh 9d]
+Dealt to SOVEREL [Th 5h]
+LICHTENBERGER: raises 200000 to 200000
+SOVEREL: calls 120000
+*** FLOP *** [Kd 2s 4c]
+SOVEREL: checks
+LICHTENBERGER: bets 120000
+SOVEREL: folds
+*** SUMMARY ***
+Board [Kd 2s 4c]
+Seat 1: LICHTENBERGER showed [Jh 9d]
+Seat 2: SOVEREL showed [Th 5h]
+
+PokerStars Hand #ukdK39Du_4o-0107: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13714s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (4385000 in chips)
+Seat 2: LICHTENBERGER (3415000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [5c 2s]
+Dealt to LICHTENBERGER [Ad 3s]
+SOVEREL: raises 225000 to 225000
+LICHTENBERGER: calls 145000
+*** FLOP *** [4s Qc Kc]
+LICHTENBERGER: checks
+SOVEREL: bets 400000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [4s Qc Kc]
+Seat 1: SOVEREL showed [5c 2s]
+Seat 2: LICHTENBERGER showed [Ad 3s]
+
+PokerStars Hand #ukdK39Du_4o-0108: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 13786s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (3110000 in chips)
+Seat 2: SOVEREL (4690000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Qc 4s]
+Dealt to SOVEREL [8s 6d]
+LICHTENBERGER: raises 200000 to 200000
+SOVEREL: calls 120000
+*** FLOP *** [4c Qs 7h]
+SOVEREL: checks
+LICHTENBERGER: bets 120000
+SOVEREL: raises 500000 to 500000
+LICHTENBERGER: calls 380000
+*** TURN *** [4c Qs 7h] [9c]
+SOVEREL: checks
+LICHTENBERGER: bets 625000
+SOVEREL: calls 625000
+*** RIVER *** [4c Qs 7h 9c] [Kc]
+SOVEREL: checks
+LICHTENBERGER: bets 1785000 and is all-in
+SOVEREL: folds
+*** SUMMARY ***
+Board [4c Qs 7h 9c Kc]
+Seat 1: LICHTENBERGER showed [Qc 4s]
+Seat 2: SOVEREL showed [8s 6d]
+
+PokerStars Hand #ukdK39Du_4o-0109: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14130s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4220000 in chips)
+Seat 2: SOVEREL (3580000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Kh Tc]
+Dealt to SOVEREL [Ks 7h]
+LICHTENBERGER: raises 200000 to 200000
+SOVEREL: calls 120000
+*** FLOP *** [Jh Ac 2s]
+SOVEREL: checks
+LICHTENBERGER: bets 120000
+SOVEREL: folds
+*** SUMMARY ***
+Board [Jh Ac 2s]
+Seat 1: LICHTENBERGER showed [Kh Tc]
+Seat 2: SOVEREL showed [Ks 7h]
+
+PokerStars Hand #ukdK39Du_4o-0110: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14195s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3300000 in chips)
+Seat 2: LICHTENBERGER (4500000 in chips)
+LICHTENBERGER: posts the ante 80000
+SOVEREL: posts small blind 40000
+LICHTENBERGER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOVEREL [8d 4d]
+Dealt to LICHTENBERGER [Jd 2d]
+SOVEREL: calls 40000
+LICHTENBERGER: checks
+*** FLOP *** [9c 6c 4s]
+LICHTENBERGER: checks
+SOVEREL: bets 80000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [9c 6c 4s]
+Seat 1: SOVEREL showed [8d 4d]
+Seat 2: LICHTENBERGER showed [Jd 2d]
+
+PokerStars Hand #ukdK39Du_4o-0111: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (40000/80000) - video 14275s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4340000 in chips)
+Seat 2: SOVEREL (3460000 in chips)
+SOVEREL: posts the ante 80000
+LICHTENBERGER: posts small blind 40000
+SOVEREL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [6c 3s]
+Dealt to SOVEREL [Kd Jd]
+LICHTENBERGER: calls 40000
+SOVEREL: raises 315000 to 315000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [6c 3s]
+Seat 2: SOVEREL showed [Kd Jd]
+
+PokerStars Hand #ukdK39Du_4o-0112: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14416s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3525000 in chips)
+Seat 2: LICHTENBERGER (4275000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [6c 3s]
+Dealt to LICHTENBERGER [Kh 4d]
+SOVEREL: calls 50000
+LICHTENBERGER: raises 400000 to 400000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: SOVEREL showed [6c 3s]
+Seat 2: LICHTENBERGER showed [Kh 4d]
+
+PokerStars Hand #ukdK39Du_4o-0113: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14464s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4375000 in chips)
+Seat 2: SOVEREL (3425000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [8s 2s]
+Dealt to SOVEREL [Qd 5s]
+LICHTENBERGER: raises 250000 to 250000
+SOVEREL: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [8s 2s]
+Seat 2: SOVEREL showed [Qd 5s]
+
+PokerStars Hand #ukdK39Du_4o-0114: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14511s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (3225000 in chips)
+Seat 2: LICHTENBERGER (4575000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [As 2s]
+Dealt to LICHTENBERGER [7h 4c]
+SOVEREL: calls 50000
+LICHTENBERGER: raises 400000 to 400000
+SOVEREL: folds
+LICHTENBERGER: checks
+*** FLOP *** [Jh Kc Ks]
+*** SUMMARY ***
+Board [Jh Kc Ks]
+Seat 1: SOVEREL showed [As 2s]
+Seat 2: LICHTENBERGER showed [7h 4c]
+
+PokerStars Hand #ukdK39Du_4o-0115: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14560s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4675000 in chips)
+Seat 2: SOVEREL (3125000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [6d 3h]
+Dealt to SOVEREL [Ad 9h]
+LICHTENBERGER: calls 50000
+SOVEREL: checks
+LICHTENBERGER: raises 400000 to 400000
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [6d 3h]
+Seat 2: SOVEREL showed [Ad 9h]
+
+PokerStars Hand #ukdK39Du_4o-0116: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14660s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4375000 in chips)
+Seat 2: SOVEREL (3425000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [4s 4h]
+Dealt to SOVEREL [Qs Jh]
+LICHTENBERGER: calls 50000
+SOVEREL: checks
+SOVEREL: checks
+*** FLOP *** [Qh Td 6c]
+SOVEREL: checks
+LICHTENBERGER: bets 100000
+SOVEREL: raises 400000 to 400000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Board [Qh Td 6c]
+Seat 1: LICHTENBERGER showed [4s 4h]
+Seat 2: SOVEREL showed [Qs Jh]
+
+PokerStars Hand #ukdK39Du_4o-0117: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 14828s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4550000 in chips)
+Seat 2: SOVEREL (3250000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [7c 4s]
+Dealt to SOVEREL [As Qs]
+LICHTENBERGER: calls 50000
+SOVEREL: raises 400000 to 400000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [7c 4s]
+Seat 2: SOVEREL showed [As Qs]
+
+PokerStars Hand #ukdK39Du_4o-0118: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15155s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (4800000 in chips)
+Seat 2: SOVEREL (3000000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Tc 6s]
+Dealt to SOVEREL [Kc 7h]
+LICHTENBERGER: raises 250000 to 250000
+SOVEREL: calls 150000
+*** FLOP *** [5h Js Ah]
+SOVEREL: checks
+LICHTENBERGER: checks
+*** TURN *** [5h Js Ah] [Jc]
+SOVEREL: checks
+LICHTENBERGER: bets 150000
+SOVEREL: folds
+*** SUMMARY ***
+Board [5h Js Ah Jc]
+Seat 1: LICHTENBERGER showed [Tc 6s]
+Seat 2: SOVEREL showed [Kc 7h]
+
+PokerStars Hand #ukdK39Du_4o-0119: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15295s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (5250000 in chips)
+Seat 2: SOVEREL (2550000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Th 4c]
+Dealt to SOVEREL [Tc 9s]
+LICHTENBERGER: calls 50000
+SOVEREL: raises 350000 to 350000
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Th 4c]
+Seat 2: SOVEREL showed [Tc 9s]
+
+PokerStars Hand #ukdK39Du_4o-0120: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15519s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: LICHTENBERGER (5975000 in chips)
+Seat 2: SOVEREL (1825000 in chips)
+SOVEREL: posts the ante 100000
+LICHTENBERGER: posts small blind 50000
+SOVEREL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to LICHTENBERGER [Jh 7c]
+Dealt to SOVEREL [Qs Js]
+LICHTENBERGER: raises 225000 to 225000
+SOVEREL: raises 1725000 to 1725000 and is all-in
+LICHTENBERGER: folds
+*** SUMMARY ***
+Seat 1: LICHTENBERGER showed [Jh 7c]
+Seat 2: SOVEREL showed [Qs Js]
+
+PokerStars Hand #ukdK39Du_4o-0121: Tournament #1, THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup! - Level I (50000/100000) - video 15576s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: SOVEREL (2050000 in chips)
+Seat 2: LICHTENBERGER (5750000 in chips)
+LICHTENBERGER: posts the ante 100000
+SOVEREL: posts small blind 50000
+LICHTENBERGER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kc Jc]
+Dealt to LICHTENBERGER [As Tc]
+SOVEREL: raises 225000 to 225000
+LICHTENBERGER: raises 2050000 to 2050000
+SOVEREL: calls 1825000 and is all-in
+*** FLOP *** [Th 7c 6h]
+LICHTENBERGER: checks
+*** TURN *** [Th 7c 6h] [6s]
+LICHTENBERGER: checks
+*** RIVER *** [Th 7c 6h 6s] [Ac]
+*** SUMMARY ***
+Board [Th 7c 6h 6s Ac]
+Seat 1: SOVEREL showed [Kc Jc]
+Seat 2: LICHTENBERGER showed [As Tc]
+

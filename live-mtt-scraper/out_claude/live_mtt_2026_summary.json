@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-28T18:27:39-07:00",
+ "updated": "2026-12-28T21:55:37-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 5,
+  "done": 10,
   "downloaded": 2,
-  "pending": 34,
+  "pending": 29,
   "skipped": 2
  },
  "overall": {
-  "streams_done": 5,
-  "hours_scraped": 26.4,
-  "hands_exported": 564,
-  "hands_parsed_ok": 564,
-  "headers_ok": 564,
+  "streams_done": 10,
+  "hours_scraped": 45.87,
+  "hands_exported": 1062,
+  "hands_parsed_ok": 1062,
+  "headers_ok": 1062,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 21.36,
+  "hands_per_video_hour": 23.15,
   "streets": {
-   "flop": 310,
-   "turn": 232,
-   "river": 144,
-   "preflop_only": 254
+   "flop": 521,
+   "turn": 391,
+   "river": 250,
+   "preflop_only": 541
   },
   "vpip": {
-   "player_hands": 2778,
-   "vpip": 909,
-   "pct": 32.7
+   "player_hands": 4708,
+   "vpip": 1594,
+   "pct": 33.9
   },
   "rfi": {
-   "opps": 1787,
-   "raises": 750,
-   "pct": 42.0
+   "opps": 3071,
+   "raises": 1320,
+   "pct": 43.0
   },
   "threebet_vs_rfi": {
-   "opps": 1007,
-   "threebets": 119,
-   "pct": 11.8
+   "opps": 1679,
+   "threebets": 194,
+   "pct": 11.6
   },
   "flop_cbet": {
-   "opps": 318,
-   "cbets": 201,
-   "pct": 63.2
+   "opps": 515,
+   "cbets": 308,
+   "pct": 59.8
   }
  },
  "by_tier": {
@@ -87,81 +87,81 @@
    }
   },
   "unknown_buyin": {
-   "streams_done": 3,
-   "hours_scraped": 14.74,
-   "hands_exported": 311,
-   "hands_parsed_ok": 311,
-   "headers_ok": 311,
+   "streams_done": 8,
+   "hours_scraped": 34.21,
+   "hands_exported": 809,
+   "hands_parsed_ok": 809,
+   "headers_ok": 809,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 21.1,
+   "hands_per_video_hour": 23.65,
    "streets": {
-    "flop": 169,
-    "turn": 129,
-    "preflop_only": 142,
-    "river": 81
+    "flop": 380,
+    "turn": 288,
+    "preflop_only": 429,
+    "river": 187
    },
    "vpip": {
-    "player_hands": 1687,
-    "vpip": 521,
-    "pct": 30.9
+    "player_hands": 3617,
+    "vpip": 1206,
+    "pct": 33.3
    },
    "rfi": {
-    "opps": 1058,
-    "raises": 426,
-    "pct": 40.3
+    "opps": 2342,
+    "raises": 996,
+    "pct": 42.5
    },
    "threebet_vs_rfi": {
-    "opps": 621,
-    "threebets": 70,
-    "pct": 11.3
+    "opps": 1293,
+    "threebets": 145,
+    "pct": 11.2
    },
    "flop_cbet": {
-    "opps": 168,
-    "cbets": 111,
-    "pct": 66.1
+    "opps": 365,
+    "cbets": 218,
+    "pct": 59.7
    }
   }
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 5,
-   "hours_scraped": 26.4,
-   "hands_exported": 564,
-   "hands_parsed_ok": 564,
-   "headers_ok": 564,
+   "streams_done": 10,
+   "hours_scraped": 45.87,
+   "hands_exported": 1062,
+   "hands_parsed_ok": 1062,
+   "headers_ok": 1062,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 21.36,
+   "hands_per_video_hour": 23.15,
    "streets": {
-    "flop": 310,
-    "turn": 232,
-    "river": 144,
-    "preflop_only": 254
+    "flop": 521,
+    "turn": 391,
+    "river": 250,
+    "preflop_only": 541
    },
    "vpip": {
-    "player_hands": 2778,
-    "vpip": 909,
-    "pct": 32.7
+    "player_hands": 4708,
+    "vpip": 1594,
+    "pct": 33.9
    },
    "rfi": {
-    "opps": 1787,
-    "raises": 750,
-    "pct": 42.0
+    "opps": 3071,
+    "raises": 1320,
+    "pct": 43.0
    },
    "threebet_vs_rfi": {
-    "opps": 1007,
-    "threebets": 119,
-    "pct": 11.8
+    "opps": 1679,
+    "threebets": 194,
+    "pct": 11.6
    },
    "flop_cbet": {
-    "opps": 318,
-    "cbets": 201,
-    "pct": 63.2
+    "opps": 515,
+    "cbets": 308,
+    "pct": 59.8
    }
   }
  },
@@ -325,12 +325,172 @@
     "T": 1852
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 6,
+   "video_id": "ZH1o_LRMd3k",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Darren Elias, Big Huni, Jeremy Ausmus at PokerGO Cup Event #7 Final Table!",
+   "hours": 1.98,
+   "hands_exported": 54,
+   "hands_parsed_ok": 54,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 28.3,
+   "rfi_pct": 38.8,
+   "threebet_pct": 10.6,
+   "flop_cbet_pct": 55.6,
+   "card_rank_counts": {
+    "2": 809,
+    "3": 560,
+    "4": 860,
+    "5": 946,
+    "6": 1356,
+    "7": 1042,
+    "8": 599,
+    "9": 1498,
+    "A": 2229,
+    "J": 1346,
+    "K": 2350,
+    "Q": 1564,
+    "T": 1461
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 7,
+   "video_id": "q4oFM3e3TsY",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "$210,000 to the Champion! Big Huni, Shannon Shorr, Darren Elias at PokerGO Cup #6!",
+   "hours": 5.26,
+   "hands_exported": 122,
+   "hands_parsed_ok": 122,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 50.1,
+   "rfi_pct": 47.5,
+   "threebet_pct": 16.2,
+   "flop_cbet_pct": 64.0,
+   "card_rank_counts": {
+    "2": 3521,
+    "3": 4215,
+    "4": 4116,
+    "5": 5070,
+    "6": 4407,
+    "7": 5896,
+    "8": 4716,
+    "9": 6681,
+    "A": 6096,
+    "J": 6625,
+    "K": 5073,
+    "Q": 7155,
+    "T": 5500
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 8,
+   "video_id": "9GprUsoQ2Oo",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "Sean Winter & Jeremy Ausmus Headline High-Stakes Final Table | PokerGO Cup",
+   "hours": 3.17,
+   "hands_exported": 70,
+   "hands_parsed_ok": 70,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 34.3,
+   "rfi_pct": 38.8,
+   "threebet_pct": 12.1,
+   "flop_cbet_pct": 45.5,
+   "card_rank_counts": {
+    "2": 1212,
+    "3": 2325,
+    "4": 1375,
+    "5": 1759,
+    "6": 3202,
+    "7": 3192,
+    "8": 2864,
+    "9": 2435,
+    "A": 4351,
+    "J": 3332,
+    "K": 3093,
+    "Q": 3477,
+    "T": 3199
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 9,
+   "video_id": "BvMl73EoK_Y",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "$210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table!",
+   "hours": 4.68,
+   "hands_exported": 131,
+   "hands_parsed_ok": 131,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 31.2,
+   "rfi_pct": 41.9,
+   "threebet_pct": 9.4,
+   "flop_cbet_pct": 47.9,
+   "card_rank_counts": {
+    "2": 2221,
+    "3": 2201,
+    "4": 2999,
+    "5": 2199,
+    "6": 3939,
+    "7": 2656,
+    "8": 2566,
+    "9": 3310,
+    "A": 4099,
+    "J": 3998,
+    "K": 4914,
+    "Q": 4236,
+    "T": 3999
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 10,
+   "video_id": "ukdK39Du_4o",
+   "channel": "PokerGO",
+   "tier": "unknown_buyin",
+   "title": "THE GRAND FINALE! $257,400 First-Place Prize at the PokerGO Cup!",
+   "hours": 4.39,
+   "hands_exported": 121,
+   "hands_parsed_ok": 121,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 33.8,
+   "rfi_pct": 50.3,
+   "threebet_pct": 10.2,
+   "flop_cbet_pct": 56.2,
+   "card_rank_counts": {
+    "2": 2372,
+    "3": 2316,
+    "4": 3390,
+    "5": 3203,
+    "6": 3483,
+    "7": 2830,
+    "8": 3014,
+    "9": 2873,
+    "A": 5081,
+    "J": 3568,
+    "K": 4633,
+    "Q": 4381,
+    "T": 3123
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 5,
- "hours_scraped": 26.4,
- "hands_exported": 564,
- "hands_parsed": 564,
+ "total_streams_done": 10,
+ "hours_scraped": 45.87,
+ "hands_exported": 1062,
+ "hands_parsed": 1062,
  "duplicate_card_count": 0
 }
