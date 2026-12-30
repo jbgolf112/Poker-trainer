@@ -3,7 +3,7 @@
 
 Usage: python3 extract.py VIDEO STYLE OUT.jsonl [--fps 0.5] [--start 0] [--dur 0] [--workers N] [--chunk 120]
 
-STYLE: wsop | ept | triton
+STYLE: wsop | ept | triton | wpt | tch | pokergo | champions
 Default sampling is 0.5 fps (one frame every 2 seconds). Frames with no visible cards
 skip OCR entirely. --workers splits the requested span into chunks processed in parallel.
 """
@@ -151,10 +151,14 @@ def blinds_cached(im, box):
     _BLIND_PREV["txt"]=txt
     return txt
 
-def run_span_pokergo(video, out, fps, start, dur, cards):
-    from pokergo import LineReader, read_frame
+def run_span_pokergo(video, style, out, fps, start, dur):
+    if style == "champions":
+        from champions import Cards, Reader, read_frame
+        cards, rd = Cards(), Reader()
+    else:
+        from pokergo import LineReader, read_frame
+        cards, rd = CardReader(style), LineReader()
     cv2.setNumThreads(1)
-    rd = LineReader()
     t0 = time.time(); n = 0; skipped = 0
     with open(out, "w", encoding="utf-8") as fo:
         for t, im in frames(video, fps, start, dur):
@@ -166,10 +170,10 @@ def run_span_pokergo(video, out, fps, start, dur, cards):
             "ocr_calls": rd.calls, "ocr_cache_hits": rd.hits}
 
 def run_span(video, style, out, fps, start, dur):
+    if style in ("pokergo", "champions"):
+        return run_span_pokergo(video, style, out, fps, start, dur)
     rd = CardReader(style)
     L = LAYOUTS[style]
-    if style == "pokergo":
-        return run_span_pokergo(video, out, fps, start, dur, rd)
     ocr = RegionCache(OCR())
     posr = None
     if style == "wsop":

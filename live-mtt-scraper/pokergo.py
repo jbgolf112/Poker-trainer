@@ -462,15 +462,14 @@ def _collect(rows, seats):
     return votes, vis, board_votes, keep
 
 
-def _replay(seats, vis, acts, bb, sb, max_bn):
+def _replay(seats, vis, acts, bb, sb, max_bn, antes):
     """Walk each street in seat order, filling folds / checks / calls the overlay skipped."""
     n = len(seats)
     pos = {s["pos"]: i for i, s in enumerate(seats)}
     live, allin = set(range(n)), set()
     end_t = max((t for v in vis for t, _ in v), default=0)
     out = []
-    behind = [float(s["stack"]) for s in seats]
-    behind[pos["BB"]] -= bb
+    behind = [float(s["stack"] - antes[s["pos"]]) for s in seats]
     if len(live) < 2:
         return out
     for bn in [0] + [b for b in (3, 4, 5) if b <= max_bn]:
@@ -594,7 +593,7 @@ def _replay(seats, vis, acts, bb, sb, max_bn):
     return out
 
 
-def _pot_agrees(rows, seats, order, sb, bb):
+def _pot_agrees(rows, seats, order, sb, bb, antes):
     """Compare recorded chips with the largest pot shown, to catch actions that were off screen."""
     start = min((o["t"] for o in order if not o.get("inferred")), default=0) - 1
     # Before the first action the previous hand's pot can still be on screen.
@@ -609,9 +608,14 @@ def _pot_agrees(rows, seats, order, sb, bb):
         if o["amount"]:
             new = put.get(k, 0) + o["amount"] if o["action"] == "calls" else o["amount"]
             last, put[k] = new - put.get(k, 0), new
-    total = sum(put.values()) + bb  # big blind ante
-    # The final bet may have been on screen too briefly for its pot to settle.
-    return min(abs(total - shown), abs(total - last - shown)) <= max(0.01 * shown, 0.25 * bb)
+    total = sum(put.values()) + sum(antes.values())
+    sums = [total, total - last]  # the final bet may have been on screen too briefly for its pot to settle
+    if any(o.get("allin") and o["action"] == "calls" for o in order):
+        # Chips an all-in caller could not match go back to the bettor and leave the shown pot.
+        street = max(b for _, b in put)
+        top = sorted((v for (_, b), v in put.items() if b == street), reverse=True)
+        sums.append(total - (top[0] - top[1] if len(top) > 1 else 0))
+    return min(abs(x - shown) for x in sums) <= max(0.01 * shown, 0.25 * bb)
 
 
 def build_hands(rows, meta):
@@ -627,6 +631,9 @@ def build_hands(rows, meta):
             continue
         sb, bb = levels.most_common(1)[0][0]
         votes, vis, bv, acts = _collect(g, seats)
+        modes = Counter(r["ante_each"] for r in g if r.get("ante_each") is not None)
+        each = bool(modes) and modes.most_common(1)[0][0]
+        antes = {s["pos"]: bb if each or s["pos"] == "BB" else 0 for s in seats}
         if not any(b == 0 for v in vis for _, b in v):
             continue  # joined after the flop: the preflop action was never on screen
         board = []
@@ -638,11 +645,11 @@ def build_hands(rows, meta):
         if len(board) < 3:
             board = []
         max_bn = len(board)
-        order = _replay(seats, vis, acts, bb, sb, max_bn)
+        order = _replay(seats, vis, acts, bb, sb, max_bn, antes)
         if not order or any(a.get("incomplete") for a in acts):
             unread += bool(order)
             continue
-        if not _pot_agrees(g, seats, order, sb, bb):
+        if not _pot_agrees(g, seats, order, sb, bb, antes):
             unread += 1
             continue
         used = Counter(board)
@@ -658,7 +665,7 @@ def build_hands(rows, meta):
         seen_t = [t for v in vis for t, _ in v]
         hands.append({"hand_id": "", "video_id": meta["video_id"], "title": meta["title"], "style": meta["style"],
                       "tier": meta["tier"], "game": "NLH", "format": "MTT", "start_s": min(seen_t), "end_s": max(seen_t),
-                      "blinds": {"sb": sb, "bb": bb, "ante": bb, "raw": f"{sb}/{bb} BBA"}, "players": players,
+                      "blinds": {"sb": sb, "bb": bb, "ante": bb, "raw": f"{sb}/{bb} BBA", **({"ante_each": True} if each else {})}, "players": players,
                       "board": board, "duplicate_cards": dup, "n_frames": len(g), "flop_t": flop_t})
     kept = [h for h in hands if not h["duplicate_cards"]]
     _unify_names(kept)

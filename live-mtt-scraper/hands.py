@@ -852,7 +852,7 @@ def arrange_seats(h):
     overlay dropped folded players, a placeholder seat keeps the blind structure valid
     for the MDA parser; placeholders are listed in the returned notes.
     """
-    if h.get("style") == "pokergo":
+    if h.get("style") in ("pokergo", "champions"):
         from pokergo import seat_order
         return seat_order(h)
     players = [dict(p) for p in (h["players"] or [])]
@@ -982,7 +982,9 @@ def to_ps(h, n):
     for i, p in enumerate(order, 1):
         st = p.get("stack")
         lines.append(f"Seat {i}: {p['_name']} ({fmt_amt(st) if st else 0} in chips)")
-    if ante and bbp is not None:
+    if ante and blinds.get("ante_each"):
+        lines += [f"{p['_name']}: posts the ante {fmt_amt(ante)}" for p in order]
+    elif ante and bbp is not None:
         lines.append(f"{bbp['_name']}: posts the ante {fmt_amt(ante)}")
     if sbp is not None and sb:
         lines.append(f"{sbp['_name']}: posts small blind {fmt_amt(sb)}")
@@ -1055,7 +1057,7 @@ def main():
     a = ap.parse_args()
     rows = load(a.obs)
     meta = {"style": a.style, "tier": a.tier, "video_id": a.video_id, "title": a.title}
-    if a.style == "pokergo":
+    if a.style in ("pokergo", "champions"):
         from pokergo import build_hands
         hands, dropped = build_hands(rows, meta)
         if dropped:
