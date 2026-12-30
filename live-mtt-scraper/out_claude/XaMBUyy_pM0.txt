@@ -481,7 +481,40 @@ Seat 3: VAYSMAN showed [Ah 4d]
 Seat 4: SOVEREL showed [Td 5d]
 Seat 5: SEWARD showed [Tc 9d]
 
-PokerStars Hand #XaMBUyy_pM0-0017: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2249s
+PokerStars Hand #XaMBUyy_pM0-0017: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2095s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: LEHR (1215000 in chips)
+Seat 2: VAYSMAN (1940000 in chips)
+Seat 3: SOVEREL (395000 in chips)
+Seat 4: SEWARD (780000 in chips)
+Seat 5: ZAVOROTNIJS (4070000 in chips)
+ZAVOROTNIJS: posts the ante 50000
+SEWARD: posts small blind 25000
+ZAVOROTNIJS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LEHR [8d 6d]
+Dealt to VAYSMAN [6h 4c]
+Dealt to SOVEREL [Ac Kh]
+Dealt to SEWARD [As Qc]
+Dealt to ZAVOROTNIJS [8s 2s]
+LEHR: folds
+VAYSMAN: folds
+SOVEREL: raises 380000 to 380000
+SEWARD: raises 780000 to 780000 and is all-in
+ZAVOROTNIJS: folds
+SOVEREL: calls 15000 and is all-in
+*** FLOP *** [Jd Kc 9c]
+*** TURN *** [Jd Kc 9c] [4s]
+*** RIVER *** [Jd Kc 9c 4s] [9h]
+*** SUMMARY ***
+Board [Jd Kc 9c 4s 9h]
+Seat 1: LEHR showed [8d 6d]
+Seat 2: VAYSMAN showed [6h 4c]
+Seat 3: SOVEREL showed [Ac Kh]
+Seat 4: SEWARD showed [As Qc]
+Seat 5: ZAVOROTNIJS showed [8s 2s]
+
+PokerStars Hand #XaMBUyy_pM0-0018: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2249s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (1940000 in chips)
 Seat 2: SOVEREL (890000 in chips)
@@ -514,7 +547,7 @@ Seat 3: SEWARD showed [As 3c]
 Seat 4: ZAVOROTNIJS showed [8s 6d]
 Seat 5: LEHR showed [Ah Ks]
 
-PokerStars Hand #XaMBUyy_pM0-0018: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2431s
+PokerStars Hand #XaMBUyy_pM0-0019: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2431s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SEWARD (385000 in chips)
 Seat 2: ZAVOROTNIJS (3945000 in chips)
@@ -537,7 +570,7 @@ Seat 2: ZAVOROTNIJS showed [4s 3s]
 Seat 3: LEHR showed [Jc 2h]
 Seat 4: VAYSMAN showed [Jd Ts]
 
-PokerStars Hand #XaMBUyy_pM0-0019: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2481s
+PokerStars Hand #XaMBUyy_pM0-0020: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2481s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ZAVOROTNIJS (3945000 in chips)
 Seat 2: LEHR (2105000 in chips)
@@ -561,7 +594,7 @@ Seat 2: LEHR showed [Jd Tc]
 Seat 3: VAYSMAN showed [4c 3d]
 Seat 4: SEWARD showed [6c 2s]
 
-PokerStars Hand #XaMBUyy_pM0-0020: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2555s
+PokerStars Hand #XaMBUyy_pM0-0021: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2555s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LEHR (2230000 in chips)
 Seat 2: VAYSMAN (1940000 in chips)
@@ -595,7 +628,7 @@ Seat 2: VAYSMAN showed [9s 9c]
 Seat 3: SEWARD showed [8s 7c]
 Seat 4: ZAVOROTNIJS showed [Kd 9d]
 
-PokerStars Hand #XaMBUyy_pM0-0021: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2753s
+PokerStars Hand #XaMBUyy_pM0-0022: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2753s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: VAYSMAN (1665000 in chips)
 Seat 2: SEWARD (260000 in chips)
@@ -622,7 +655,7 @@ Seat 2: SEWARD showed [Ts 2c]
 Seat 3: ZAVOROTNIJS showed [Js 9d]
 Seat 4: LEHR showed [Jd 5s]
 
-PokerStars Hand #XaMBUyy_pM0-0022: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2837s
+PokerStars Hand #XaMBUyy_pM0-0023: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 2837s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SEWARD (260000 in chips)
 Seat 2: ZAVOROTNIJS (4345000 in chips)
@@ -656,7 +689,7 @@ Seat 2: ZAVOROTNIJS showed [9d 2c]
 Seat 3: LEHR showed [Ks 6h]
 Seat 4: VAYSMAN showed [Tc 3c]
 
-PokerStars Hand #XaMBUyy_pM0-0023: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 3010s
+PokerStars Hand #XaMBUyy_pM0-0024: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 3010s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ZAVOROTNIJS (4345000 in chips)
 Seat 2: LEHR (2480000 in chips)
@@ -691,7 +724,7 @@ Seat 2: LEHR showed [7s 5d]
 Seat 3: VAYSMAN showed [As 9d]
 Seat 4: SEWARD showed [Ah 5s]
 
-PokerStars Hand #XaMBUyy_pM0-0024: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 3130s
+PokerStars Hand #XaMBUyy_pM0-0025: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (25000/50000) - video 3130s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LEHR (2480000 in chips)
 Seat 2: VAYSMAN (1290000 in chips)
@@ -715,7 +748,7 @@ Seat 2: VAYSMAN showed [Kh 5h]
 Seat 3: SEWARD showed [Jd 7c]
 Seat 4: ZAVOROTNIJS showed [4h 2d]
 
-PokerStars Hand #XaMBUyy_pM0-0025: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3193s
+PokerStars Hand #XaMBUyy_pM0-0026: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3193s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: VAYSMAN (1290000 in chips)
 Seat 2: SEWARD (460000 in chips)
@@ -747,7 +780,7 @@ Seat 2: SEWARD showed [9h 2h]
 Seat 3: ZAVOROTNIJS showed [9s 9d]
 Seat 4: LEHR showed [Qd Js]
 
-PokerStars Hand #XaMBUyy_pM0-0026: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3377s
+PokerStars Hand #XaMBUyy_pM0-0027: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3377s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SEWARD (460000 in chips)
 Seat 2: ZAVOROTNIJS (3835000 in chips)
@@ -770,7 +803,7 @@ Seat 2: ZAVOROTNIJS showed [5s 5h]
 Seat 3: LEHR showed [7d 5c]
 Seat 4: VAYSMAN showed [8d 4h]
 
-PokerStars Hand #XaMBUyy_pM0-0027: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3428s
+PokerStars Hand #XaMBUyy_pM0-0028: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3428s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ZAVOROTNIJS (3985000 in chips)
 Seat 2: LEHR (2785000 in chips)
@@ -799,7 +832,7 @@ Seat 2: LEHR showed [7c 2c]
 Seat 3: VAYSMAN showed [As Ad]
 Seat 4: SEWARD showed [Kc Th]
 
-PokerStars Hand #XaMBUyy_pM0-0028: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3631s
+PokerStars Hand #XaMBUyy_pM0-0029: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3631s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: VAYSMAN (1630000 in chips)
 Seat 2: ZAVOROTNIJS (3865000 in chips)
@@ -818,7 +851,7 @@ Seat 1: VAYSMAN
 Seat 2: ZAVOROTNIJS showed [As Jd]
 Seat 3: LEHR showed [6s 4s]
 
-PokerStars Hand #XaMBUyy_pM0-0029: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3669s
+PokerStars Hand #XaMBUyy_pM0-0030: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3669s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (3985000 in chips)
 Seat 2: LEHR (2785000 in chips)
@@ -847,7 +880,7 @@ Seat 1: ZAVOROTNIJS showed [Jc 9h]
 Seat 2: LEHR showed [Th 9s]
 Seat 3: VAYSMAN showed [Tc 8c]
 
-PokerStars Hand #XaMBUyy_pM0-0030: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3847s
+PokerStars Hand #XaMBUyy_pM0-0031: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3847s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (2755000 in chips)
 Seat 2: VAYSMAN (1310000 in chips)
@@ -867,7 +900,7 @@ Seat 1: LEHR showed [6h 6c]
 Seat 2: VAYSMAN showed [5s 5d]
 Seat 3: ZAVOROTNIJS showed [9d 4c]
 
-PokerStars Hand #XaMBUyy_pM0-0031: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3908s
+PokerStars Hand #XaMBUyy_pM0-0032: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 3908s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: VAYSMAN (1280000 in chips)
 Seat 2: ZAVOROTNIJS (4215000 in chips)
@@ -891,7 +924,7 @@ Seat 1: VAYSMAN showed [Ts 2d]
 Seat 2: ZAVOROTNIJS showed [Td 2s]
 Seat 3: LEHR showed [Kc Qd]
 
-PokerStars Hand #XaMBUyy_pM0-0032: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4009s
+PokerStars Hand #XaMBUyy_pM0-0033: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4009s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (4485000 in chips)
 Seat 2: LEHR (2635000 in chips)
@@ -912,7 +945,7 @@ Seat 1: ZAVOROTNIJS showed [Js Tc]
 Seat 2: LEHR showed [Qs 6d]
 Seat 3: VAYSMAN showed [Ah 8d]
 
-PokerStars Hand #XaMBUyy_pM0-0033: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4076s
+PokerStars Hand #XaMBUyy_pM0-0034: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4076s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (2605000 in chips)
 Seat 2: VAYSMAN (1430000 in chips)
@@ -933,7 +966,7 @@ Seat 1: LEHR showed [8c 5h]
 Seat 2: VAYSMAN showed [8h 7s]
 Seat 3: ZAVOROTNIJS showed [Ks Js]
 
-PokerStars Hand #XaMBUyy_pM0-0034: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4198s
+PokerStars Hand #XaMBUyy_pM0-0035: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4198s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (4365000 in chips)
 Seat 2: LEHR (2665000 in chips)
@@ -956,7 +989,7 @@ Seat 1: ZAVOROTNIJS showed [Kh 7c]
 Seat 2: LEHR showed [As Ac]
 Seat 3: VAYSMAN showed [9d 5c]
 
-PokerStars Hand #XaMBUyy_pM0-0035: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4385s
+PokerStars Hand #XaMBUyy_pM0-0036: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4385s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (3555000 in chips)
 Seat 2: VAYSMAN (1250000 in chips)
@@ -983,7 +1016,7 @@ Seat 1: LEHR showed [3s 3c]
 Seat 2: VAYSMAN showed [Ks 6s]
 Seat 3: ZAVOROTNIJS showed [Js 7h]
 
-PokerStars Hand #XaMBUyy_pM0-0036: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4492s
+PokerStars Hand #XaMBUyy_pM0-0037: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4492s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: VAYSMAN (1220000 in chips)
 Seat 2: ZAVOROTNIJS (3750000 in chips)
@@ -1007,7 +1040,7 @@ Seat 1: VAYSMAN showed [2s 2c]
 Seat 2: ZAVOROTNIJS showed [Tc 8h]
 Seat 3: LEHR showed [Ks 6d]
 
-PokerStars Hand #XaMBUyy_pM0-0037: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4612s
+PokerStars Hand #XaMBUyy_pM0-0038: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4612s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (3280000 in chips)
 Seat 2: VAYSMAN (1100000 in chips)
@@ -1031,7 +1064,7 @@ Seat 1: LEHR showed [8s 3s]
 Seat 2: VAYSMAN showed [Kc 9h]
 Seat 3: ZAVOROTNIJS showed [Jd 3c]
 
-PokerStars Hand #XaMBUyy_pM0-0038: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4698s
+PokerStars Hand #XaMBUyy_pM0-0039: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4698s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: VAYSMAN (1220000 in chips)
 Seat 2: ZAVOROTNIJS (3900000 in chips)
@@ -1052,7 +1085,7 @@ Seat 1: VAYSMAN showed [Qh 9d]
 Seat 2: ZAVOROTNIJS showed [Qs 4s]
 Seat 3: LEHR showed [Ad 7s]
 
-PokerStars Hand #XaMBUyy_pM0-0039: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4768s
+PokerStars Hand #XaMBUyy_pM0-0040: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4768s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (4145000 in chips)
 Seat 2: LEHR (3160000 in chips)
@@ -1072,7 +1105,7 @@ Seat 1: ZAVOROTNIJS showed [7h 6d]
 Seat 2: LEHR showed [Kd 8c]
 Seat 3: VAYSMAN showed [Tc 4h]
 
-PokerStars Hand #XaMBUyy_pM0-0040: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4824s
+PokerStars Hand #XaMBUyy_pM0-0041: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 4824s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (3280000 in chips)
 Seat 2: VAYSMAN (975000 in chips)
@@ -1098,7 +1131,7 @@ Seat 1: LEHR showed [8s 7d]
 Seat 2: VAYSMAN showed [Js 9s]
 Seat 3: ZAVOROTNIJS showed [6s 6d]
 
-PokerStars Hand #XaMBUyy_pM0-0041: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5003s
+PokerStars Hand #XaMBUyy_pM0-0042: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5003s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: VAYSMAN (2010000 in chips)
 Seat 2: ZAVOROTNIJS (3110000 in chips)
@@ -1126,7 +1159,7 @@ Seat 1: VAYSMAN showed [Ts 2c]
 Seat 2: ZAVOROTNIJS showed [6d 2d]
 Seat 3: LEHR showed [Ks 5d]
 
-PokerStars Hand #XaMBUyy_pM0-0042: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5215s
+PokerStars Hand #XaMBUyy_pM0-0043: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5215s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (3405000 in chips)
 Seat 2: LEHR (2985000 in chips)
@@ -1148,7 +1181,7 @@ Seat 1: ZAVOROTNIJS showed [Ah Kc]
 Seat 2: LEHR showed [Ks Td]
 Seat 3: VAYSMAN showed [Qd 6c]
 
-PokerStars Hand #XaMBUyy_pM0-0043: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5297s
+PokerStars Hand #XaMBUyy_pM0-0044: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5297s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (2955000 in chips)
 Seat 2: VAYSMAN (1475000 in chips)
@@ -1176,7 +1209,7 @@ Seat 1: LEHR showed [8s 2c]
 Seat 2: VAYSMAN showed [As 6d]
 Seat 3: ZAVOROTNIJS showed [Th Tc]
 
-PokerStars Hand #XaMBUyy_pM0-0044: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5497s
+PokerStars Hand #XaMBUyy_pM0-0045: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (30000/60000) - video 5497s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (5445000 in chips)
 Seat 2: LEHR (2955000 in chips)
@@ -1193,7 +1226,7 @@ ZAVOROTNIJS: folds
 Seat 1: ZAVOROTNIJS showed [7h 5d]
 Seat 2: LEHR showed [Ad Td]
 
-PokerStars Hand #XaMBUyy_pM0-0045: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5681s
+PokerStars Hand #XaMBUyy_pM0-0046: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5681s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (3090000 in chips)
 Seat 2: ZAVOROTNIJS (5310000 in chips)
@@ -1216,7 +1249,7 @@ Board [7h 8c Qh 3h]
 Seat 1: LEHR showed [Kc 7s]
 Seat 2: ZAVOROTNIJS showed [Js 9d]
 
-PokerStars Hand #XaMBUyy_pM0-0046: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5823s
+PokerStars Hand #XaMBUyy_pM0-0047: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5823s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (5470000 in chips)
 Seat 2: LEHR (2930000 in chips)
@@ -1237,7 +1270,7 @@ Board [Js 5d Ac]
 Seat 1: ZAVOROTNIJS showed [9d 8c]
 Seat 2: LEHR showed [7s 2d]
 
-PokerStars Hand #XaMBUyy_pM0-0047: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5880s
+PokerStars Hand #XaMBUyy_pM0-0048: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5880s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (2770000 in chips)
 Seat 2: ZAVOROTNIJS (5630000 in chips)
@@ -1252,7 +1285,7 @@ LEHR: folds
 Seat 1: LEHR showed [3d 2s]
 Seat 2: ZAVOROTNIJS showed [Ad 6s]
 
-PokerStars Hand #XaMBUyy_pM0-0048: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5935s
+PokerStars Hand #XaMBUyy_pM0-0049: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5935s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (5670000 in chips)
 Seat 2: LEHR (2730000 in chips)
@@ -1268,7 +1301,7 @@ LEHR: folds
 Seat 1: ZAVOROTNIJS showed [9s 6h]
 Seat 2: LEHR showed [8d 3d]
 
-PokerStars Hand #XaMBUyy_pM0-0049: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5981s
+PokerStars Hand #XaMBUyy_pM0-0050: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 5981s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (2570000 in chips)
 Seat 2: ZAVOROTNIJS (5830000 in chips)
@@ -1294,7 +1327,7 @@ Board [9s 7h Jc 8h 5c]
 Seat 1: LEHR showed [8d 5s]
 Seat 2: ZAVOROTNIJS showed [Qs 8s]
 
-PokerStars Hand #XaMBUyy_pM0-0050: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 6142s
+PokerStars Hand #XaMBUyy_pM0-0051: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 6142s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (5590000 in chips)
 Seat 2: LEHR (2810000 in chips)
@@ -1310,7 +1343,7 @@ LEHR: folds
 Seat 1: ZAVOROTNIJS showed [Jd 5h]
 Seat 2: LEHR showed [9s 3d]
 
-PokerStars Hand #XaMBUyy_pM0-0051: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 6179s
+PokerStars Hand #XaMBUyy_pM0-0052: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 6179s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LEHR (2650000 in chips)
 Seat 2: ZAVOROTNIJS (5750000 in chips)
@@ -1333,7 +1366,7 @@ Board [8d Ks 2c Td 7c]
 Seat 1: LEHR showed [Kh Kc]
 Seat 2: ZAVOROTNIJS showed [4s 4d]
 
-PokerStars Hand #XaMBUyy_pM0-0052: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 6350s
+PokerStars Hand #XaMBUyy_pM0-0053: Tournament #1, TWO Poker Masters Champions Chase a Second Win at the Final Table of Event #8 | $15,000 NLHE - Level I (40000/80000) - video 6350s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: ZAVOROTNIJS (3020000 in chips)
 Seat 2: LEHR (5380000 in chips)

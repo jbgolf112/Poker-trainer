@@ -2197,7 +2197,48 @@ Seat 5: MATEOS showed [9c 3d]
 Seat 6: LASKOWITZ showed [Jc 3c]
 Seat 7: SIMAO showed [Ks 7s]
 
-PokerStars Hand #dLPnij-1nPs-0058: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9699s
+PokerStars Hand #dLPnij-1nPs-0058: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9502s
+Table 'pokergo' 9-max Seat #5 is the button
+Seat 1: VAYSMAN (560000 in chips)
+Seat 2: MULLALY (1045000 in chips)
+Seat 3: MASON (565000 in chips)
+Seat 4: MATEOS (225000 in chips)
+Seat 5: LASKOWITZ (1040000 in chips)
+Seat 6: SIMAO (630000 in chips)
+Seat 7: ZAVOROTNIJS (780000 in chips)
+ZAVOROTNIJS: posts the ante 25000
+SIMAO: posts small blind 15000
+ZAVOROTNIJS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to VAYSMAN [Tc 2c]
+Dealt to MULLALY [As 2d]
+Dealt to MASON [9s 3c]
+Dealt to MATEOS [Kh 6s]
+Dealt to LASKOWITZ [Ks Jh]
+Dealt to SIMAO [Qh Qc]
+Dealt to ZAVOROTNIJS [9h 9d]
+VAYSMAN: folds
+MULLALY: folds
+MASON: folds
+MATEOS: folds
+LASKOWITZ: raises 55000 to 55000
+SIMAO: raises 160000 to 160000
+ZAVOROTNIJS: raises 755000 to 755000 and is all-in
+LASKOWITZ: folds
+SIMAO: calls 470000 and is all-in
+*** FLOP *** [Qs Js 5d]
+*** TURN *** [Qs Js 5d] [7s]
+*** SUMMARY ***
+Board [Qs Js 5d 7s]
+Seat 1: VAYSMAN showed [Tc 2c]
+Seat 2: MULLALY showed [As 2d]
+Seat 3: MASON showed [9s 3c]
+Seat 4: MATEOS showed [Kh 6s]
+Seat 5: LASKOWITZ showed [Ks Jh]
+Seat 6: SIMAO showed [Qh Qc]
+Seat 7: ZAVOROTNIJS showed [9h 9d]
+
+PokerStars Hand #dLPnij-1nPs-0059: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9699s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: MULLALY (1045000 in chips)
 Seat 2: MASON (565000 in chips)
@@ -2242,7 +2283,7 @@ Seat 5: SIMAO showed [8c 7d]
 Seat 6: ZAVOROTNIJS showed [Qs Jc]
 Seat 7: VAYSMAN showed [Ah 5d]
 
-PokerStars Hand #dLPnij-1nPs-0059: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9930s
+PokerStars Hand #dLPnij-1nPs-0060: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 9930s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: MASON (565000 in chips)
 Seat 2: MATEOS (225000 in chips)
@@ -2284,7 +2325,7 @@ Seat 5: ZAVOROTNIJS showed [9c 4h]
 Seat 6: VAYSMAN showed [5h 3h]
 Seat 7: MULLALY showed [Qc 9s]
 
-PokerStars Hand #dLPnij-1nPs-0060: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10109s
+PokerStars Hand #dLPnij-1nPs-0061: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10109s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: MATEOS (490000 in chips)
 Seat 2: LASKOWITZ (985000 in chips)
@@ -2332,7 +2373,7 @@ Seat 5: VAYSMAN showed [Qs Td]
 Seat 6: MULLALY showed [Jc 2h]
 Seat 7: MASON showed [Ts 9d]
 
-PokerStars Hand #dLPnij-1nPs-0061: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10317s
+PokerStars Hand #dLPnij-1nPs-0062: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10317s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LASKOWITZ (805000 in chips)
 Seat 2: SIMAO (1340000 in chips)
@@ -2368,7 +2409,7 @@ Seat 5: MULLALY showed [Kh 8s]
 Seat 6: MASON showed [Kd 3d]
 Seat 7: MATEOS showed [Kc 6h]
 
-PokerStars Hand #dLPnij-1nPs-0062: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10382s
+PokerStars Hand #dLPnij-1nPs-0063: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10382s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: SIMAO (1340000 in chips)
 Seat 2: ZAVOROTNIJS (110000 in chips)
@@ -2416,7 +2457,7 @@ Seat 5: MASON showed [9c 7s]
 Seat 6: MATEOS showed [5c 2d]
 Seat 7: LASKOWITZ showed [Th 4d]
 
-PokerStars Hand #dLPnij-1nPs-0063: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10682s
+PokerStars Hand #dLPnij-1nPs-0064: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10682s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: ZAVOROTNIJS (110000 in chips)
 Seat 2: VAYSMAN (750000 in chips)
@@ -2464,7 +2505,7 @@ Seat 5: MATEOS showed [6h 4c]
 Seat 6: LASKOWITZ showed [Qs 6d]
 Seat 7: SIMAO showed [Ad Jc]
 
-PokerStars Hand #dLPnij-1nPs-0064: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10953s
+PokerStars Hand #dLPnij-1nPs-0065: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 10953s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: VAYSMAN (525000 in chips)
 Seat 2: MULLALY (905000 in chips)
@@ -2508,7 +2549,7 @@ Seat 5: LASKOWITZ showed [Ah 2h]
 Seat 6: SIMAO showed [5s 4d]
 Seat 7: ZAVOROTNIJS showed [9d 7c]
 
-PokerStars Hand #dLPnij-1nPs-0065: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11112s
+PokerStars Hand #dLPnij-1nPs-0066: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11112s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: MULLALY (905000 in chips)
 Seat 2: MASON (745000 in chips)
@@ -2547,7 +2588,7 @@ Seat 4: LASKOWITZ showed [7s 6h]
 Seat 5: SIMAO showed [4d 2d]
 Seat 6: VAYSMAN showed [Qh Js]
 
-PokerStars Hand #dLPnij-1nPs-0066: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11387s
+PokerStars Hand #dLPnij-1nPs-0067: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11387s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MASON (1220000 in chips)
 Seat 2: LONIS (270000 in chips)
@@ -2580,7 +2621,7 @@ Seat 4: SIMAO showed [Td 8d]
 Seat 5: VAYSMAN showed [As Qd]
 Seat 6: MULLALY showed [Kd 2s]
 
-PokerStars Hand #dLPnij-1nPs-0067: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11482s
+PokerStars Hand #dLPnij-1nPs-0068: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11482s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LONIS (270000 in chips)
 Seat 2: LASKOWITZ (930000 in chips)
@@ -2617,7 +2658,7 @@ Seat 4: VAYSMAN showed [Th 7d]
 Seat 5: MULLALY showed [Ks 3d]
 Seat 6: MASON showed [6d 5h]
 
-PokerStars Hand #dLPnij-1nPs-0068: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11586s
+PokerStars Hand #dLPnij-1nPs-0069: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11586s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LASKOWITZ (930000 in chips)
 Seat 2: SIMAO (1315000 in chips)
@@ -2662,7 +2703,7 @@ Seat 4: MULLALY showed [Jc 6d]
 Seat 5: MASON showed [7s 7c]
 Seat 6: LONIS showed [Ad 3d]
 
-PokerStars Hand #dLPnij-1nPs-0069: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11886s
+PokerStars Hand #dLPnij-1nPs-0070: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11886s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SIMAO (1315000 in chips)
 Seat 2: VAYSMAN (575000 in chips)
@@ -2689,7 +2730,7 @@ Seat 3: MULLALY showed [Jd 8s]
 Seat 4: MASON showed [9c 5s]
 Seat 5: LASKOWITZ showed [8h 4c]
 
-PokerStars Hand #dLPnij-1nPs-0070: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11957s
+PokerStars Hand #dLPnij-1nPs-0071: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/25000) - video 11957s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (625000 in chips)
 Seat 2: MULLALY (840000 in chips)
@@ -2728,7 +2769,7 @@ Seat 3: MASON showed [Qs 4d]
 Seat 4: LASKOWITZ showed [As 3h]
 Seat 5: SIMAO showed [Jc 8d]
 
-PokerStars Hand #dLPnij-1nPs-0071: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12182s
+PokerStars Hand #dLPnij-1nPs-0072: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12182s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MULLALY (840000 in chips)
 Seat 2: MASON (1040000 in chips)
@@ -2758,7 +2799,7 @@ Seat 3: LASKOWITZ showed [Ac Jd]
 Seat 4: SIMAO showed [Qc Jc]
 Seat 5: VAYSMAN showed [As Th]
 
-PokerStars Hand #dLPnij-1nPs-0072: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12453s
+PokerStars Hand #dLPnij-1nPs-0073: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12453s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MASON (980000 in chips)
 Seat 2: LASKOWITZ (1320000 in chips)
@@ -2796,7 +2837,7 @@ Seat 3: SIMAO showed [6s 2h]
 Seat 4: VAYSMAN showed [Ah 5d]
 Seat 5: MULLALY showed [7c 5c]
 
-PokerStars Hand #dLPnij-1nPs-0073: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12678s
+PokerStars Hand #dLPnij-1nPs-0074: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12678s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (1260000 in chips)
 Seat 2: SIMAO (1410000 in chips)
@@ -2824,7 +2865,7 @@ Seat 3: VAYSMAN showed [5h 3s]
 Seat 4: MULLALY showed [Qc 2h]
 Seat 5: MASON showed [8h 5c]
 
-PokerStars Hand #dLPnij-1nPs-0074: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12745s
+PokerStars Hand #dLPnij-1nPs-0075: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12745s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SIMAO (1485000 in chips)
 Seat 2: VAYSMAN (550000 in chips)
@@ -2857,7 +2898,7 @@ Seat 3: MULLALY showed [5h 2c]
 Seat 4: MASON showed [As 2h]
 Seat 5: LASKOWITZ showed [Qc 6s]
 
-PokerStars Hand #dLPnij-1nPs-0075: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12870s
+PokerStars Hand #dLPnij-1nPs-0076: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12870s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (550000 in chips)
 Seat 2: MULLALY (900000 in chips)
@@ -2885,7 +2926,7 @@ Seat 3: MASON showed [Jd 8c]
 Seat 4: LASKOWITZ showed [7h 5h]
 Seat 5: SIMAO showed [8s 4c]
 
-PokerStars Hand #dLPnij-1nPs-0076: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12931s
+PokerStars Hand #dLPnij-1nPs-0077: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 12931s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MULLALY (900000 in chips)
 Seat 2: MASON (905000 in chips)
@@ -2914,7 +2955,7 @@ Seat 3: LASKOWITZ showed [9d 5d]
 Seat 4: SIMAO showed [Ad 9c]
 Seat 5: VAYSMAN showed [Ac Th]
 
-PokerStars Hand #dLPnij-1nPs-0077: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13032s
+PokerStars Hand #dLPnij-1nPs-0078: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13032s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MASON (905000 in chips)
 Seat 2: LASKOWITZ (1155000 in chips)
@@ -2943,7 +2984,7 @@ Seat 3: SIMAO showed [Kh 4d]
 Seat 4: VAYSMAN showed [Jc 9c]
 Seat 5: MULLALY showed [7s 3c]
 
-PokerStars Hand #dLPnij-1nPs-0078: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13102s
+PokerStars Hand #dLPnij-1nPs-0079: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13102s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (1155000 in chips)
 Seat 2: SIMAO (1590000 in chips)
@@ -2979,7 +3020,7 @@ Seat 3: VAYSMAN showed [Jh Tc]
 Seat 4: MULLALY showed [As Qs]
 Seat 5: MASON showed [7c 2s]
 
-PokerStars Hand #dLPnij-1nPs-0079: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13343s
+PokerStars Hand #dLPnij-1nPs-0080: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13343s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SIMAO (810000 in chips)
 Seat 2: VAYSMAN (685000 in chips)
@@ -3017,7 +3058,7 @@ Seat 3: MULLALY showed [8c 6d]
 Seat 4: MASON showed [Kd 3h]
 Seat 5: LASKOWITZ showed [6c 4c]
 
-PokerStars Hand #dLPnij-1nPs-0080: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13544s
+PokerStars Hand #dLPnij-1nPs-0081: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13544s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (685000 in chips)
 Seat 2: MULLALY (1620000 in chips)
@@ -3055,7 +3096,7 @@ Seat 3: MASON showed [3h 2c]
 Seat 4: LASKOWITZ showed [Qd 5c]
 Seat 5: SIMAO showed [Ks 6s]
 
-PokerStars Hand #dLPnij-1nPs-0081: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13787s
+PokerStars Hand #dLPnij-1nPs-0082: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13787s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MULLALY (1620000 in chips)
 Seat 2: MASON (905000 in chips)
@@ -3083,7 +3124,7 @@ Seat 3: LASKOWITZ showed [Qh 7c]
 Seat 4: SIMAO showed [Jc 4h]
 Seat 5: VAYSMAN showed [Ts 3d]
 
-PokerStars Hand #dLPnij-1nPs-0082: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13873s
+PokerStars Hand #dLPnij-1nPs-0083: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13873s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MASON (905000 in chips)
 Seat 2: LASKOWITZ (1285000 in chips)
@@ -3112,7 +3153,7 @@ Seat 3: SIMAO showed [Kd Jd]
 Seat 4: VAYSMAN showed [Qc 9c]
 Seat 5: MULLALY showed [3c 2s]
 
-PokerStars Hand #dLPnij-1nPs-0083: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13992s
+PokerStars Hand #dLPnij-1nPs-0084: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 13992s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (1285000 in chips)
 Seat 2: SIMAO (620000 in chips)
@@ -3141,7 +3182,7 @@ Seat 3: VAYSMAN showed [Qs 3d]
 Seat 4: MULLALY showed [Jh Th]
 Seat 5: MASON showed [Ad 5h]
 
-PokerStars Hand #dLPnij-1nPs-0084: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14099s
+PokerStars Hand #dLPnij-1nPs-0085: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14099s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SIMAO (620000 in chips)
 Seat 2: VAYSMAN (745000 in chips)
@@ -3169,7 +3210,7 @@ Seat 3: MULLALY showed [Qh 3d]
 Seat 4: MASON showed [8d 6s]
 Seat 5: LASKOWITZ showed [Td 4c]
 
-PokerStars Hand #dLPnij-1nPs-0085: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14211s
+PokerStars Hand #dLPnij-1nPs-0086: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14211s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (745000 in chips)
 Seat 2: MULLALY (1685000 in chips)
@@ -3198,7 +3239,7 @@ Seat 3: MASON showed [Ts 3d]
 Seat 4: LASKOWITZ showed [Kd 8h]
 Seat 5: SIMAO showed [Kc 2h]
 
-PokerStars Hand #dLPnij-1nPs-0086: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14320s
+PokerStars Hand #dLPnij-1nPs-0087: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14320s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MULLALY (1625000 in chips)
 Seat 2: MASON (815000 in chips)
@@ -3237,7 +3278,7 @@ Seat 3: LASKOWITZ showed [Ts 3c]
 Seat 4: SIMAO showed [9d 2d]
 Seat 5: VAYSMAN showed [Qd 5s]
 
-PokerStars Hand #dLPnij-1nPs-0087: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14650s
+PokerStars Hand #dLPnij-1nPs-0088: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (15000/30000) - video 14650s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MASON (815000 in chips)
 Seat 2: LASKOWITZ (1235000 in chips)
@@ -3265,7 +3306,7 @@ Seat 3: SIMAO showed [8s 6d]
 Seat 4: VAYSMAN showed [Js 4d]
 Seat 5: MULLALY showed [5h 3d]
 
-PokerStars Hand #dLPnij-1nPs-0088: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14769s
+PokerStars Hand #dLPnij-1nPs-0089: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14769s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: BERK (775000 in chips)
 Seat 2: ZAKI (860000 in chips)
@@ -3290,7 +3331,7 @@ Seat 2: ZAKI showed [Td 4s]
 Seat 3: ROSSITTO showed [5c 3c]
 Seat 4: GHEBA showed [Kc Qh]
 
-PokerStars Hand #dLPnij-1nPs-0089: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14839s
+PokerStars Hand #dLPnij-1nPs-0090: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14839s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ZAKI (860000 in chips)
 Seat 2: ROSSITTO (2400000 in chips)
@@ -3314,7 +3355,7 @@ Seat 2: ROSSITTO showed [6h 5c]
 Seat 3: GHEBA showed [Tc 6c]
 Seat 4: BERK showed [8s 6d]
 
-PokerStars Hand #dLPnij-1nPs-0090: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14902s
+PokerStars Hand #dLPnij-1nPs-0091: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14902s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ROSSITTO (2400000 in chips)
 Seat 2: GHEBA (580000 in chips)
@@ -3339,7 +3380,7 @@ Seat 2: GHEBA showed [9s 6s]
 Seat 3: BERK showed [Ah Qs]
 Seat 4: ZAKI showed [6h 3s]
 
-PokerStars Hand #dLPnij-1nPs-0091: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14963s
+PokerStars Hand #dLPnij-1nPs-0092: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 14963s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: GHEBA (580000 in chips)
 Seat 2: BERK (855000 in chips)
@@ -3362,7 +3403,7 @@ Seat 2: BERK showed [9s 6d]
 Seat 3: ZAKI showed [5s 3c]
 Seat 4: ROSSITTO showed [Qc 9d]
 
-PokerStars Hand #dLPnij-1nPs-0092: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15012s
+PokerStars Hand #dLPnij-1nPs-0093: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15012s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: BERK (855000 in chips)
 Seat 2: ZAKI (860000 in chips)
@@ -3386,7 +3427,7 @@ Seat 2: ZAKI showed [9d 7s]
 Seat 3: ROSSITTO showed [Kd Jc]
 Seat 4: GHEBA showed [4d 3h]
 
-PokerStars Hand #dLPnij-1nPs-0093: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15129s
+PokerStars Hand #dLPnij-1nPs-0094: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15129s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ZAKI (860000 in chips)
 Seat 2: ROSSITTO (2420000 in chips)
@@ -3411,7 +3452,7 @@ Seat 2: ROSSITTO showed [Jh 7h]
 Seat 3: GHEBA showed [8s 8d]
 Seat 4: BERK showed [9h 6d]
 
-PokerStars Hand #dLPnij-1nPs-0094: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15214s
+PokerStars Hand #dLPnij-1nPs-0095: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15214s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ROSSITTO (2340000 in chips)
 Seat 2: GHEBA (660000 in chips)
@@ -3441,7 +3482,7 @@ Seat 2: GHEBA showed [Th 8d]
 Seat 3: BERK showed [Qs 8s]
 Seat 4: ZAKI showed [As 8h]
 
-PokerStars Hand #dLPnij-1nPs-0095: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15475s
+PokerStars Hand #dLPnij-1nPs-0096: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15475s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: GHEBA (660000 in chips)
 Seat 2: MASON (595000 in chips)
@@ -3466,7 +3507,7 @@ Seat 2: MASON showed [3s 2h]
 Seat 3: ZAKI showed [Qh 3d]
 Seat 4: ROSSITTO showed [Ah Qc]
 
-PokerStars Hand #dLPnij-1nPs-0096: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15557s
+PokerStars Hand #dLPnij-1nPs-0097: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15557s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: MASON (595000 in chips)
 Seat 2: ZAKI (1615000 in chips)
@@ -3491,7 +3532,7 @@ Seat 2: ZAKI showed [6s 3s]
 Seat 3: ROSSITTO showed [Ks 7s]
 Seat 4: GHEBA showed [Th 5d]
 
-PokerStars Hand #dLPnij-1nPs-0097: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15637s
+PokerStars Hand #dLPnij-1nPs-0098: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15637s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ZAKI (1525000 in chips)
 Seat 2: ROSSITTO (2610000 in chips)
@@ -3515,7 +3556,7 @@ Seat 2: ROSSITTO showed [As Kc]
 Seat 3: GHEBA
 Seat 4: MASON showed [Kd 5d]
 
-PokerStars Hand #dLPnij-1nPs-0098: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15801s
+PokerStars Hand #dLPnij-1nPs-0099: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15801s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ROSSITTO (2790000 in chips)
 Seat 2: GHEBA (480000 in chips)
@@ -3539,7 +3580,7 @@ Seat 2: GHEBA showed [Ac 3h]
 Seat 3: MASON showed [6c 4d]
 Seat 4: ZAKI showed [Ts 2d]
 
-PokerStars Hand #dLPnij-1nPs-0099: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15854s
+PokerStars Hand #dLPnij-1nPs-0100: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15854s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: GHEBA (480000 in chips)
 Seat 2: MASON (495000 in chips)
@@ -3563,7 +3604,7 @@ Seat 2: MASON showed [As Ts]
 Seat 3: ZAKI showed [2s 2c]
 Seat 4: ROSSITTO showed [Qh 7h]
 
-PokerStars Hand #dLPnij-1nPs-0100: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15908s
+PokerStars Hand #dLPnij-1nPs-0101: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 15908s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: MASON (595000 in chips)
 Seat 2: ZAKI (1345000 in chips)
@@ -3594,7 +3635,7 @@ Seat 2: ZAKI showed [8d 4h]
 Seat 3: ROSSITTO showed [Qh 2d]
 Seat 4: GHEBA showed [Ah Kh]
 
-PokerStars Hand #dLPnij-1nPs-0101: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16036s
+PokerStars Hand #dLPnij-1nPs-0102: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16036s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ZAKI (1345000 in chips)
 Seat 2: ROSSITTO (2790000 in chips)
@@ -3622,7 +3663,7 @@ Seat 2: ROSSITTO showed [9d 4s]
 Seat 3: GHEBA showed [Ad Jc]
 Seat 4: MASON showed [Ks 9s]
 
-PokerStars Hand #dLPnij-1nPs-0102: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16238s
+PokerStars Hand #dLPnij-1nPs-0103: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16238s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: ROSSITTO (2790000 in chips)
 Seat 2: GHEBA (825000 in chips)
@@ -3657,7 +3698,7 @@ Seat 2: GHEBA showed [Qd 8d]
 Seat 3: MASON showed [Ks Th]
 Seat 4: ZAKI showed [Ac 4d]
 
-PokerStars Hand #dLPnij-1nPs-0103: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16472s
+PokerStars Hand #dLPnij-1nPs-0104: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16472s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: GHEBA (705000 in chips)
 Seat 2: MASON (330000 in chips)
@@ -3692,7 +3733,7 @@ Seat 2: MASON showed [Jd 4h]
 Seat 3: ZAKI showed [5s 5h]
 Seat 4: ROSSITTO showed [Tc 4d]
 
-PokerStars Hand #dLPnij-1nPs-0104: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16644s
+PokerStars Hand #dLPnij-1nPs-0105: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16644s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: MASON (330000 in chips)
 Seat 2: ZAKI (1015000 in chips)
@@ -3716,7 +3757,7 @@ Seat 2: ZAKI showed [5c 3s]
 Seat 3: ROSSITTO showed [9c 2c]
 Seat 4: GHEBA showed [9s 4d]
 
-PokerStars Hand #dLPnij-1nPs-0105: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16825s
+PokerStars Hand #dLPnij-1nPs-0106: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16825s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: VAYSMAN (785000 in chips)
 Seat 2: MASON (330000 in chips)
@@ -3763,7 +3804,7 @@ Seat 5: ZAKI showed [Ks 6d]
 Seat 6: ROSSITTO showed [As 9s]
 Seat 7: LASKOWITZ showed [8d 4d]
 
-PokerStars Hand #dLPnij-1nPs-0106: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17035s
+PokerStars Hand #dLPnij-1nPs-0107: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17035s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: MASON (330000 in chips)
 Seat 2: GHEBA (765000 in chips)
@@ -3804,7 +3845,7 @@ Seat 5: ROSSITTO showed [Ks 5s]
 Seat 6: LASKOWITZ showed [Kc 4d]
 Seat 7: VAYSMAN showed [8c 6d]
 
-PokerStars Hand #dLPnij-1nPs-0107: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17162s
+PokerStars Hand #dLPnij-1nPs-0108: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17162s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: GHEBA (765000 in chips)
 Seat 2: MULLALY (2165000 in chips)
@@ -3841,7 +3882,7 @@ Seat 5: LASKOWITZ showed [Ac 2c]
 Seat 6: VAYSMAN showed [Ks Jh]
 Seat 7: MASON showed [Td 4s]
 
-PokerStars Hand #dLPnij-1nPs-0108: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17237s
+PokerStars Hand #dLPnij-1nPs-0109: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17237s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: MULLALY (2345000 in chips)
 Seat 2: ZAKI (915000 in chips)
@@ -3883,7 +3924,7 @@ Seat 5: VAYSMAN showed [Qd 6c]
 Seat 6: MASON showed [Kd Qc]
 Seat 7: GHEBA showed [6h 3d]
 
-PokerStars Hand #dLPnij-1nPs-0109: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17359s
+PokerStars Hand #dLPnij-1nPs-0110: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17359s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ZAKI (915000 in chips)
 Seat 2: ROSSITTO (3400000 in chips)
@@ -3914,7 +3955,7 @@ Seat 4: VAYSMAN showed [9d 5h]
 Seat 5: GHEBA showed [Th 3c]
 Seat 6: MULLALY showed [6d 2h]
 
-PokerStars Hand #dLPnij-1nPs-0110: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17412s
+PokerStars Hand #dLPnij-1nPs-0111: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17412s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ROSSITTO (3400000 in chips)
 Seat 2: LASKOWITZ (1800000 in chips)
@@ -3946,7 +3987,7 @@ Seat 4: GHEBA showed [Jd 6h]
 Seat 5: MULLALY showed [Ks Qd]
 Seat 6: ZAKI showed [Jc 4c]
 
-PokerStars Hand #dLPnij-1nPs-0111: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17488s
+PokerStars Hand #dLPnij-1nPs-0112: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17488s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LASKOWITZ (1800000 in chips)
 Seat 2: VAYSMAN (685000 in chips)
@@ -3978,7 +4019,7 @@ Seat 4: MULLALY showed [Qs 4c]
 Seat 5: ZAKI showed [7d 6h]
 Seat 6: ROSSITTO showed [Qc 4h]
 
-PokerStars Hand #dLPnij-1nPs-0112: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17543s
+PokerStars Hand #dLPnij-1nPs-0113: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17543s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: VAYSMAN (685000 in chips)
 Seat 2: GHEBA (585000 in chips)
@@ -4021,7 +4062,7 @@ Seat 4: ZAKI showed [Ts 3c]
 Seat 5: ROSSITTO showed [Jh 7d]
 Seat 6: LASKOWITZ showed [6s 6c]
 
-PokerStars Hand #dLPnij-1nPs-0113: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17779s
+PokerStars Hand #dLPnij-1nPs-0114: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17779s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: GHEBA (585000 in chips)
 Seat 2: MULLALY (2445000 in chips)

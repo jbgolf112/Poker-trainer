@@ -84,7 +84,43 @@ Seat 5: LIVSCHITZ showed [Qc Ts]
 Seat 6: ZAVOROTNIJS showed [Qd 3d]
 Seat 7: AUSMUS showed [Kc Qh]
 
-PokerStars Hand #DdKOB_X5BA8-0003: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 931s
+PokerStars Hand #DdKOB_X5BA8-0003: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 791s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: SEWARD (114000 in chips)
+Seat 2: PERRY (565000 in chips)
+Seat 3: NEGREANU (386000 in chips)
+Seat 4: ZAVOROTNIJS (451000 in chips)
+Seat 5: AUSMUS (494000 in chips)
+Seat 6: BRO. WILSON (112000 in chips)
+BRO. WILSON: posts the ante 8000
+AUSMUS: posts small blind 4000
+BRO. WILSON: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to SEWARD [6s 6h]
+Dealt to PERRY [Kc 4c]
+Dealt to NEGREANU [Ks 5d]
+Dealt to ZAVOROTNIJS [8d 2d]
+Dealt to AUSMUS [Ad 4s]
+Dealt to BRO. WILSON [Qs Qc]
+SEWARD: raises 114000 to 114000 and is all-in
+PERRY: folds
+NEGREANU: folds
+ZAVOROTNIJS: folds
+AUSMUS: folds
+BRO. WILSON: calls 96000 and is all-in
+*** FLOP *** [Jd 5s 7c]
+*** TURN *** [Jd 5s 7c] [Th]
+*** RIVER *** [Jd 5s 7c Th] [Jc]
+*** SUMMARY ***
+Board [Jd 5s 7c Th Jc]
+Seat 1: SEWARD showed [6s 6h]
+Seat 2: PERRY showed [Kc 4c]
+Seat 3: NEGREANU showed [Ks 5d]
+Seat 4: ZAVOROTNIJS showed [8d 2d]
+Seat 5: AUSMUS showed [Ad 4s]
+Seat 6: BRO. WILSON showed [Qs Qc]
+
+PokerStars Hand #DdKOB_X5BA8-0004: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 931s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: PERRY (565000 in chips)
 Seat 2: NEGREANU (386000 in chips)
@@ -126,7 +162,7 @@ Seat 4: AUSMUS showed [Ad Ks]
 Seat 5: BRO. WILSON showed [8d 6s]
 Seat 6: SEWARD showed [Ac 8c]
 
-PokerStars Hand #DdKOB_X5BA8-0004: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1062s
+PokerStars Hand #DdKOB_X5BA8-0005: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1062s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: NEGREANU (386000 in chips)
 Seat 2: ZAVOROTNIJS (435000 in chips)
@@ -164,7 +200,7 @@ Seat 4: BRO. WILSON showed [Qd Qc]
 Seat 5: SEWARD showed [Kh 8d]
 Seat 6: PERRY showed [Jc 5d]
 
-PokerStars Hand #DdKOB_X5BA8-0005: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1194s
+PokerStars Hand #DdKOB_X5BA8-0006: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1194s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ZAVOROTNIJS (435000 in chips)
 Seat 2: AUSMUS (490000 in chips)
@@ -193,7 +229,7 @@ Seat 3: BRO. WILSON showed [9h 5d]
 Seat 4: PERRY showed [Qd 8s]
 Seat 5: NEGREANU showed [As 2c]
 
-PokerStars Hand #DdKOB_X5BA8-0006: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1297s
+PokerStars Hand #DdKOB_X5BA8-0007: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1297s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ZAVOROTNIJS (419000 in chips)
 Seat 2: AUSMUS (490000 in chips)
@@ -234,7 +270,7 @@ Seat 4: PERRY showed [Ad 2c]
 Seat 5: NEGREANU showed [7s 7h]
 Seat 6: LEHR
 
-PokerStars Hand #DdKOB_X5BA8-0007: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1549s
+PokerStars Hand #DdKOB_X5BA8-0008: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1549s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: AUSMUS (490000 in chips)
 Seat 2: BRO. WILSON (262000 in chips)
@@ -274,7 +310,7 @@ Seat 4: NEGREANU showed [8d 3h]
 Seat 5: LEHR showed [Qs 4d]
 Seat 6: ZAVOROTNIJS
 
-PokerStars Hand #DdKOB_X5BA8-0008: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1744s
+PokerStars Hand #DdKOB_X5BA8-0009: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1744s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BRO. WILSON (262000 in chips)
 Seat 2: PERRY (509000 in chips)
@@ -315,7 +351,7 @@ Seat 4: LEHR showed [Qh Js]
 Seat 5: ZAVOROTNIJS showed [Qs 4s]
 Seat 6: AUSMUS showed [6s 5d]
 
-PokerStars Hand #DdKOB_X5BA8-0009: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1941s
+PokerStars Hand #DdKOB_X5BA8-0010: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 1941s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: PERRY (509000 in chips)
 Seat 2: NEGREANU (498000 in chips)
@@ -351,7 +387,7 @@ Seat 4: ZAVOROTNIJS showed [9h 3d]
 Seat 5: AUSMUS showed [Kc 5s]
 Seat 6: BRO. WILSON
 
-PokerStars Hand #DdKOB_X5BA8-0010: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2030s
+PokerStars Hand #DdKOB_X5BA8-0011: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2030s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: NEGREANU (526000 in chips)
 Seat 2: LEHR (198000 in chips)
@@ -392,7 +428,7 @@ Seat 4: AUSMUS showed [Ts 3d]
 Seat 5: BRO. WILSON showed [7s 6d]
 Seat 6: PERRY showed [7c 5c]
 
-PokerStars Hand #DdKOB_X5BA8-0011: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2296s
+PokerStars Hand #DdKOB_X5BA8-0012: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2296s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LEHR (198000 in chips)
 Seat 2: ZAVOROTNIJS (379000 in chips)
@@ -434,7 +470,7 @@ Seat 4: BRO. WILSON showed [Qh 8d]
 Seat 5: PERRY showed [Tc 2h]
 Seat 6: NEGREANU showed [Jh 8s]
 
-PokerStars Hand #DdKOB_X5BA8-0012: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2512s
+PokerStars Hand #DdKOB_X5BA8-0013: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2512s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ZAVOROTNIJS (329000 in chips)
 Seat 2: AUSMUS (426000 in chips)
@@ -471,7 +507,7 @@ Seat 4: PERRY showed [Tc 6d]
 Seat 5: NEGREANU showed [Qs 5s]
 Seat 6: LEHR showed [Kh 5c]
 
-PokerStars Hand #DdKOB_X5BA8-0013: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2623s
+PokerStars Hand #DdKOB_X5BA8-0014: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (4000/8000) - video 2623s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: AUSMUS (426000 in chips)
 Seat 2: BRO. WILSON (299000 in chips)
@@ -511,7 +547,7 @@ Seat 4: NEGREANU showed [6d 4s]
 Seat 5: LEHR showed [Js 6h]
 Seat 6: ZAVOROTNIJS showed [Kd 4d]
 
-PokerStars Hand #DdKOB_X5BA8-0014: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 2773s
+PokerStars Hand #DdKOB_X5BA8-0015: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 2773s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BRO. WILSON (299000 in chips)
 Seat 2: PERRY (537000 in chips)
@@ -548,7 +584,7 @@ Seat 4: LEHR showed [Kd 8c]
 Seat 5: ZAVOROTNIJS showed [As 6s]
 Seat 6: AUSMUS showed [Qs 8d]
 
-PokerStars Hand #DdKOB_X5BA8-0015: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3009s
+PokerStars Hand #DdKOB_X5BA8-0016: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3009s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: KATZ (174000 in chips)
 Seat 2: PERRY (537000 in chips)
@@ -595,7 +631,7 @@ Seat 5: ZAVOROTNIJS showed [Ah 7d]
 Seat 6: AUSMUS showed [Kc Qh]
 Seat 7: BRO. WILSON showed [As 7s]
 
-PokerStars Hand #DdKOB_X5BA8-0016: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3381s
+PokerStars Hand #DdKOB_X5BA8-0017: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3381s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: PERRY (537000 in chips)
 Seat 2: NEGREANU (576000 in chips)
@@ -643,7 +679,7 @@ Seat 5: AUSMUS showed [5h 5c]
 Seat 6: BRO. WILSON showed [Kc 7d]
 Seat 7: KATZ showed [Js 8c]
 
-PokerStars Hand #DdKOB_X5BA8-0017: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3627s
+PokerStars Hand #DdKOB_X5BA8-0018: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3627s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: NEGREANU (656000 in chips)
 Seat 2: LEHR (156000 in chips)
@@ -678,7 +714,7 @@ Seat 5: BRO. WILSON showed [Ac 3h]
 Seat 6: KATZ showed [Ks 2s]
 Seat 7: PERRY showed [9c 8h]
 
-PokerStars Hand #DdKOB_X5BA8-0018: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3718s
+PokerStars Hand #DdKOB_X5BA8-0019: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3718s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LEHR (156000 in chips)
 Seat 2: ZAVOROTNIJS (179000 in chips)
@@ -722,7 +758,7 @@ Seat 5: KATZ showed [Kd 6d]
 Seat 6: PERRY showed [Th 6s]
 Seat 7: NEGREANU showed [7h 4s]
 
-PokerStars Hand #DdKOB_X5BA8-0019: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3897s
+PokerStars Hand #DdKOB_X5BA8-0020: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 3897s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: ZAVOROTNIJS (179000 in chips)
 Seat 2: AUSMUS (546000 in chips)
@@ -773,7 +809,7 @@ Seat 5: PERRY showed [8c 3d]
 Seat 6: NEGREANU showed [As 9d]
 Seat 7: LEHR showed [Qc 5s]
 
-PokerStars Hand #DdKOB_X5BA8-0020: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4265s
+PokerStars Hand #DdKOB_X5BA8-0021: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4265s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: AUSMUS (722000 in chips)
 Seat 2: BRO. WILSON (246000 in chips)
@@ -811,7 +847,7 @@ Seat 5: NEGREANU showed [Kd 7d]
 Seat 6: LEHR showed [Ad 4d]
 Seat 7: ZAVOROTNIJS showed [9h 2s]
 
-PokerStars Hand #DdKOB_X5BA8-0021: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4380s
+PokerStars Hand #DdKOB_X5BA8-0022: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4380s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: BRO. WILSON (246000 in chips)
 Seat 2: KATZ (106000 in chips)
@@ -842,7 +878,7 @@ Seat 5: LEHR
 Seat 6: ZAVOROTNIJS showed [8c 5s]
 Seat 7: AUSMUS showed [Qh 9s]
 
-PokerStars Hand #DdKOB_X5BA8-0022: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4454s
+PokerStars Hand #DdKOB_X5BA8-0023: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4454s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: KATZ (106000 in chips)
 Seat 2: PERRY (512000 in chips)
@@ -877,7 +913,7 @@ Seat 5: ZAVOROTNIJS showed [Ah 5d]
 Seat 6: AUSMUS showed [Qd 5c]
 Seat 7: BRO. WILSON showed [7s 6c]
 
-PokerStars Hand #DdKOB_X5BA8-0023: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4552s
+PokerStars Hand #DdKOB_X5BA8-0024: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4552s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: PERRY (512000 in chips)
 Seat 2: NEGREANU (711000 in chips)
@@ -914,7 +950,7 @@ Seat 5: AUSMUS showed [4h 3s]
 Seat 6: BRO. WILSON showed [3h 2h]
 Seat 7: KATZ showed [Qd Jd]
 
-PokerStars Hand #DdKOB_X5BA8-0024: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4637s
+PokerStars Hand #DdKOB_X5BA8-0025: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4637s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: NEGREANU (711000 in chips)
 Seat 2: LEHR (166000 in chips)
@@ -961,7 +997,7 @@ Seat 5: BRO. WILSON showed [Ts 7s]
 Seat 6: KATZ showed [8h 6d]
 Seat 7: PERRY showed [Qc Jd]
 
-PokerStars Hand #DdKOB_X5BA8-0025: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4853s
+PokerStars Hand #DdKOB_X5BA8-0026: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 4853s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LEHR (166000 in chips)
 Seat 2: ZAVOROTNIJS (71000 in chips)
@@ -1004,7 +1040,7 @@ Seat 5: KATZ showed [6d 3s]
 Seat 6: PERRY showed [Tc 9d]
 Seat 7: NEGREANU showed [Qh 8c]
 
-PokerStars Hand #DdKOB_X5BA8-0026: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5047s
+PokerStars Hand #DdKOB_X5BA8-0027: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5047s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: ZAVOROTNIJS (71000 in chips)
 Seat 2: AUSMUS (690000 in chips)
@@ -1045,7 +1081,7 @@ Seat 5: PERRY showed [Kh 5c]
 Seat 6: NEGREANU showed [Qs 5s]
 Seat 7: LEHR showed [7h 2d]
 
-PokerStars Hand #DdKOB_X5BA8-0027: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5151s
+PokerStars Hand #DdKOB_X5BA8-0028: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5151s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: AUSMUS (690000 in chips)
 Seat 2: BRO. WILSON (216000 in chips)
@@ -1080,7 +1116,7 @@ Seat 5: NEGREANU showed [As Tc]
 Seat 6: LEHR showed [7s 3h]
 Seat 7: ZAVOROTNIJS
 
-PokerStars Hand #DdKOB_X5BA8-0028: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5229s
+PokerStars Hand #DdKOB_X5BA8-0029: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5229s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: BRO. WILSON (216000 in chips)
 Seat 2: KATZ (111000 in chips)
@@ -1124,7 +1160,7 @@ Seat 5: LEHR showed [Jd Jc]
 Seat 6: ZAVOROTNIJS showed [Qh 8s]
 Seat 7: AUSMUS showed [Ad Ac]
 
-PokerStars Hand #DdKOB_X5BA8-0029: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5414s
+PokerStars Hand #DdKOB_X5BA8-0030: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (5000/10000) - video 5414s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: KATZ (111000 in chips)
 Seat 2: PERRY (579000 in chips)
@@ -1156,7 +1192,7 @@ Seat 4: ZAVOROTNIJS showed [8s 7d]
 Seat 5: AUSMUS showed [Js 3s]
 Seat 6: BRO. WILSON showed [6s 2d]
 
-PokerStars Hand #DdKOB_X5BA8-0030: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 5762s
+PokerStars Hand #DdKOB_X5BA8-0031: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 5762s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1073000 in chips)
 Seat 2: BRO. WILSON (190000 in chips)
@@ -1193,7 +1229,7 @@ Seat 3: BRA. WILSON showed [9c 4s]
 Seat 4: PERRY showed [Qd 7c]
 Seat 5: NEGREANU showed [Jd Ts]
 
-PokerStars Hand #DdKOB_X5BA8-0031: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 5966s
+PokerStars Hand #DdKOB_X5BA8-0032: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 5966s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRO. WILSON (190000 in chips)
 Seat 2: BRA. WILSON (473000 in chips)
@@ -1232,7 +1268,7 @@ Seat 3: PERRY showed [8d 3h]
 Seat 4: NEGREANU showed [Kd 7d]
 Seat 5: AUSMUS showed [Jc 7c]
 
-PokerStars Hand #DdKOB_X5BA8-0032: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6157s
+PokerStars Hand #DdKOB_X5BA8-0033: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6157s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRA. WILSON (473000 in chips)
 Seat 2: PERRY (634000 in chips)
@@ -1259,7 +1295,7 @@ Seat 3: NEGREANU showed [7c 3d]
 Seat 4: AUSMUS showed [Th 4s]
 Seat 5: BRO. WILSON showed [Js Jc]
 
-PokerStars Hand #DdKOB_X5BA8-0033: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6242s
+PokerStars Hand #DdKOB_X5BA8-0034: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6242s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PERRY (634000 in chips)
 Seat 2: NEGREANU (550000 in chips)
@@ -1300,7 +1336,7 @@ Seat 3: AUSMUS showed [Ac 8s]
 Seat 4: BRO. WILSON showed [5s 2c]
 Seat 5: BRA. WILSON showed [Qs 6s]
 
-PokerStars Hand #DdKOB_X5BA8-0034: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6587s
+PokerStars Hand #DdKOB_X5BA8-0035: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6587s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (663000 in chips)
 Seat 2: AUSMUS (1139000 in chips)
@@ -1336,7 +1372,7 @@ Seat 3: BRO. WILSON showed [9c 8d]
 Seat 4: BRA. WILSON showed [5d 4s]
 Seat 5: PERRY showed [Kd 8s]
 
-PokerStars Hand #DdKOB_X5BA8-0035: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6816s
+PokerStars Hand #DdKOB_X5BA8-0036: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 6816s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1139000 in chips)
 Seat 2: BRO. WILSON (190000 in chips)
@@ -1371,7 +1407,7 @@ Seat 3: BRA. WILSON showed [6c 5h]
 Seat 4: PERRY showed [As 7s]
 Seat 5: NEGREANU showed [Ts 4s]
 
-PokerStars Hand #DdKOB_X5BA8-0036: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 7017s
+PokerStars Hand #DdKOB_X5BA8-0037: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 7017s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRO. WILSON (190000 in chips)
 Seat 2: BRA. WILSON (330000 in chips)
@@ -1403,7 +1439,7 @@ Seat 3: PERRY
 Seat 4: NEGREANU
 Seat 5: AUSMUS showed [6c 4s]
 
-PokerStars Hand #DdKOB_X5BA8-0037: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 7130s
+PokerStars Hand #DdKOB_X5BA8-0038: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (6000/12000) - video 7130s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRA. WILSON (305000 in chips)
 Seat 2: PERRY (706000 in chips)
@@ -1444,7 +1480,7 @@ Seat 3: NEGREANU showed [Qh 7s]
 Seat 4: AUSMUS showed [9d 4d]
 Seat 5: BRO. WILSON showed [Jh 9h]
 
-PokerStars Hand #DdKOB_X5BA8-0038: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7516s
+PokerStars Hand #DdKOB_X5BA8-0039: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7516s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BECKER (105000 in chips)
 Seat 2: ANDREWS (200000 in chips)
@@ -1473,7 +1509,7 @@ Seat 4: PALMA
 Seat 5: MCKEEHEN showed [Ts 6h]
 Seat 6: WINTER showed [Jh 4h]
 
-PokerStars Hand #DdKOB_X5BA8-0039: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7569s
+PokerStars Hand #DdKOB_X5BA8-0040: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7569s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ANDREWS (200000 in chips)
 Seat 2: MATEOS (1465000 in chips)
@@ -1511,7 +1547,7 @@ Seat 4: MCKEEHEN showed [Js Ts]
 Seat 5: WINTER showed [Th 8c]
 Seat 6: BECKER showed [Tc 8d]
 
-PokerStars Hand #DdKOB_X5BA8-0040: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7814s
+PokerStars Hand #DdKOB_X5BA8-0041: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7814s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (825000 in chips)
 Seat 2: MCKEEHEN (550000 in chips)
@@ -1540,7 +1576,7 @@ Seat 3: WINTER showed [Qs 8s]
 Seat 4: ANDREWS showed [6d 5h]
 Seat 5: MATEOS showed [Jh 7d]
 
-PokerStars Hand #DdKOB_X5BA8-0041: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7911s
+PokerStars Hand #DdKOB_X5BA8-0042: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 7911s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MCKEEHEN (620000 in chips)
 Seat 2: WINTER (380000 in chips)
@@ -1575,7 +1611,7 @@ Seat 3: ANDREWS showed [Td 8h]
 Seat 4: MATEOS showed [Kh 4s]
 Seat 5: PALMA showed [Qc 9s]
 
-PokerStars Hand #DdKOB_X5BA8-0042: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8052s
+PokerStars Hand #DdKOB_X5BA8-0043: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8052s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (380000 in chips)
 Seat 2: ANDREWS (160000 in chips)
@@ -1609,7 +1645,7 @@ Seat 3: MATEOS showed [6s 6h]
 Seat 4: PALMA showed [7s 4d]
 Seat 5: MCKEEHEN showed [5h 5d]
 
-PokerStars Hand #DdKOB_X5BA8-0043: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8187s
+PokerStars Hand #DdKOB_X5BA8-0044: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8187s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (360000 in chips)
 Seat 2: MATEOS (1305000 in chips)
@@ -1637,7 +1673,7 @@ Seat 3: PALMA showed [Ah 7d]
 Seat 4: MCKEEHEN showed [6d 4s]
 Seat 5: WINTER showed [Kc 4d]
 
-PokerStars Hand #DdKOB_X5BA8-0044: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8271s
+PokerStars Hand #DdKOB_X5BA8-0045: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8271s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MATEOS (1305000 in chips)
 Seat 2: PALMA (795000 in chips)
@@ -1677,7 +1713,7 @@ Seat 3: MCKEEHEN
 Seat 4: WINTER showed [Ac 7s]
 Seat 5: ANDREWS showed [As 3s]
 
-PokerStars Hand #DdKOB_X5BA8-0045: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8543s
+PokerStars Hand #DdKOB_X5BA8-0046: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8543s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WINTER (340000 in chips)
 Seat 2: MULLALY (675000 in chips)
@@ -1718,7 +1754,7 @@ Seat 5: ZAKI showed [Ac 5d]
 Seat 6: OGANYAN showed [Tc 8d]
 Seat 7: WEISSMAN showed [9s 9d]
 
-PokerStars Hand #DdKOB_X5BA8-0046: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8695s
+PokerStars Hand #DdKOB_X5BA8-0047: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 8695s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MULLALY (675000 in chips)
 Seat 2: SMITH (390000 in chips)
@@ -1763,7 +1799,7 @@ Seat 4: OGANYAN showed [Jh 5h]
 Seat 5: WEISSMAN showed [6h 2c]
 Seat 6: WINTER showed [As 9s]
 
-PokerStars Hand #DdKOB_X5BA8-0047: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9208s
+PokerStars Hand #DdKOB_X5BA8-0048: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9208s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SMITH (645000 in chips)
 Seat 2: MATEOS (1360000 in chips)
@@ -1796,7 +1832,7 @@ Seat 4: WEISSMAN showed [Kc 7d]
 Seat 5: WINTER showed [Tc 7c]
 Seat 6: MULLALY showed [Ah 4d]
 
-PokerStars Hand #DdKOB_X5BA8-0048: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9370s
+PokerStars Hand #DdKOB_X5BA8-0049: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9370s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MATEOS (1360000 in chips)
 Seat 2: OGANYAN (235000 in chips)
@@ -1825,7 +1861,7 @@ Seat 4: WINTER showed [Jd 3s]
 Seat 5: MULLALY showed [As 8d]
 Seat 6: SMITH
 
-PokerStars Hand #DdKOB_X5BA8-0049: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9432s
+PokerStars Hand #DdKOB_X5BA8-0050: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9432s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: OGANYAN (235000 in chips)
 Seat 2: WEISSMAN (970000 in chips)
@@ -1864,7 +1900,7 @@ Seat 4: MULLALY showed [6c 3s]
 Seat 5: SMITH showed [Ad 9s]
 Seat 6: MATEOS showed [Kd 4c]
 
-PokerStars Hand #DdKOB_X5BA8-0050: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9618s
+PokerStars Hand #DdKOB_X5BA8-0051: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9618s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WEISSMAN (970000 in chips)
 Seat 2: MULLALY (710000 in chips)
@@ -1897,7 +1933,7 @@ Seat 3: SMITH showed [Js 5d]
 Seat 4: MATEOS showed [Kh 8s]
 Seat 5: OGANYAN showed [Ah 5h]
 
-PokerStars Hand #DdKOB_X5BA8-0051: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9759s
+PokerStars Hand #DdKOB_X5BA8-0052: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9759s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BRO. WILSON (310000 in chips)
 Seat 2: MULLALY (710000 in chips)
@@ -1935,7 +1971,7 @@ Seat 4: MATEOS showed [Kh 2d]
 Seat 5: OGANYAN showed [Qs 9c]
 Seat 6: WEISSMAN showed [Ad Jd]
 
-PokerStars Hand #DdKOB_X5BA8-0052: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9916s
+PokerStars Hand #DdKOB_X5BA8-0053: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 9916s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MULLALY (710000 in chips)
 Seat 2: SMITH (730000 in chips)
@@ -1968,7 +2004,7 @@ Seat 4: OGANYAN showed [Qh Qd]
 Seat 5: WEISSMAN showed [As 4d]
 Seat 6: BRO. WILSON showed [Ks Jd]
 
-PokerStars Hand #DdKOB_X5BA8-0053: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 10012s
+PokerStars Hand #DdKOB_X5BA8-0054: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/15000) - video 10012s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SMITH (730000 in chips)
 Seat 2: MATEOS (1060000 in chips)
@@ -2005,7 +2041,7 @@ Seat 4: WEISSMAN showed [3s 3d]
 Seat 5: BRO. WILSON showed [Qh Td]
 Seat 6: MULLALY showed [Js 4h]
 
-PokerStars Hand #DdKOB_X5BA8-0054: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10173s
+PokerStars Hand #DdKOB_X5BA8-0055: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10173s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MATEOS (1060000 in chips)
 Seat 2: OGANYAN (485000 in chips)
@@ -2049,7 +2085,7 @@ Seat 4: BRO. WILSON showed [8h 3d]
 Seat 5: MULLALY showed [Jc 7h]
 Seat 6: SMITH showed [Ad Jh]
 
-PokerStars Hand #DdKOB_X5BA8-0055: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10486s
+PokerStars Hand #DdKOB_X5BA8-0056: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10486s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: OGANYAN (485000 in chips)
 Seat 2: WEISSMAN (1195000 in chips)
@@ -2088,7 +2124,7 @@ Seat 4: MULLALY showed [8h 6c]
 Seat 5: SMITH showed [Ts Tc]
 Seat 6: MATEOS showed [Ac 9s]
 
-PokerStars Hand #DdKOB_X5BA8-0056: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10747s
+PokerStars Hand #DdKOB_X5BA8-0057: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10747s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WEISSMAN (1195000 in chips)
 Seat 2: BRO. WILSON (270000 in chips)
@@ -2119,7 +2155,7 @@ Seat 4: SMITH
 Seat 5: MATEOS showed [Ah 7c]
 Seat 6: OGANYAN showed [Qh 8s]
 
-PokerStars Hand #DdKOB_X5BA8-0057: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10836s
+PokerStars Hand #DdKOB_X5BA8-0058: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 10836s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BRO. WILSON (270000 in chips)
 Seat 2: MULLALY (720000 in chips)
@@ -2164,7 +2200,7 @@ Seat 4: MATEOS showed [Jh 6d]
 Seat 5: OGANYAN showed [Qd 7d]
 Seat 6: WEISSMAN showed [7s 3c]
 
-PokerStars Hand #DdKOB_X5BA8-0058: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11392s
+PokerStars Hand #DdKOB_X5BA8-0059: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11392s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SMITH (925000 in chips)
 Seat 2: MATEOS (870000 in chips)
@@ -2197,7 +2233,7 @@ Seat 4: WEISSMAN showed [7d 3c]
 Seat 5: BRO. WILSON showed [8h 6c]
 Seat 6: MULLALY showed [Qh Qd]
 
-PokerStars Hand #DdKOB_X5BA8-0059: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11508s
+PokerStars Hand #DdKOB_X5BA8-0060: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11508s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MATEOS (830000 in chips)
 Seat 2: OGANYAN (665000 in chips)
@@ -2237,7 +2273,7 @@ Seat 4: BRO. WILSON showed [Jh Tc]
 Seat 5: MULLALY showed [Kd Kc]
 Seat 6: SMITH showed [Qh 4s]
 
-PokerStars Hand #DdKOB_X5BA8-0060: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11713s
+PokerStars Hand #DdKOB_X5BA8-0061: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11713s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: OGANYAN (1370000 in chips)
 Seat 2: WEISSMAN (935000 in chips)
@@ -2269,7 +2305,7 @@ Seat 4: MULLALY showed [Tc 2d]
 Seat 5: SMITH showed [6h 4d]
 Seat 6: MATEOS showed [Kd 2s]
 
-PokerStars Hand #DdKOB_X5BA8-0061: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11800s
+PokerStars Hand #DdKOB_X5BA8-0062: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11800s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WEISSMAN (985000 in chips)
 Seat 2: BRO. WILSON (200000 in chips)
@@ -2300,7 +2336,7 @@ Seat 4: SMITH showed [9h 4d]
 Seat 5: MATEOS showed [Kc 2d]
 Seat 6: OGANYAN showed [Jh 3s]
 
-PokerStars Hand #DdKOB_X5BA8-0062: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11858s
+PokerStars Hand #DdKOB_X5BA8-0063: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11858s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BRO. WILSON (200000 in chips)
 Seat 2: MULLALY (155000 in chips)
@@ -2332,7 +2368,7 @@ Seat 4: MATEOS showed [8d 5h]
 Seat 5: OGANYAN showed [As 4d]
 Seat 6: WEISSMAN showed [8h 2s]
 
-PokerStars Hand #DdKOB_X5BA8-0063: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11931s
+PokerStars Hand #DdKOB_X5BA8-0064: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 11931s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MULLALY (155000 in chips)
 Seat 2: SMITH (925000 in chips)
@@ -2378,7 +2414,7 @@ Seat 4: OGANYAN showed [Tc 6c]
 Seat 5: WEISSMAN showed [Kh 8h]
 Seat 6: BRO. WILSON showed [Ks 3s]
 
-PokerStars Hand #DdKOB_X5BA8-0064: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 12279s
+PokerStars Hand #DdKOB_X5BA8-0065: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 12279s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SMITH (925000 in chips)
 Seat 2: MATEOS (780000 in chips)
@@ -2409,7 +2445,7 @@ Seat 4: WEISSMAN showed [7s 2s]
 Seat 5: BRO. WILSON showed [7h 3d]
 Seat 6: MULLALY showed [Jh 9c]
 
-PokerStars Hand #DdKOB_X5BA8-0065: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 12341s
+PokerStars Hand #DdKOB_X5BA8-0066: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (10000/20000) - video 12341s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MATEOS (780000 in chips)
 Seat 2: OGANYAN (1595000 in chips)
@@ -2440,7 +2476,7 @@ Seat 4: BRO. WILSON showed [6c 2c]
 Seat 5: MULLALY showed [Jc 4s]
 Seat 6: SMITH showed [Jd 6d]
 
-PokerStars Hand #DdKOB_X5BA8-0066: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13007s
+PokerStars Hand #DdKOB_X5BA8-0067: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13007s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (900000 in chips)
 Seat 2: MCKEEHEN (1000000 in chips)
@@ -2467,7 +2503,7 @@ Seat 3: AUSMUS showed [9c 3d]
 Seat 4: PALMA showed [Qc 4h]
 Seat 5: NEGREANU showed [9s 2c]
 
-PokerStars Hand #DdKOB_X5BA8-0067: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13116s
+PokerStars Hand #DdKOB_X5BA8-0068: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13116s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MCKEEHEN (1065000 in chips)
 Seat 2: AUSMUS (1170000 in chips)
@@ -2500,7 +2536,7 @@ Seat 3: PALMA showed [Ts 7s]
 Seat 4: NEGREANU showed [Jd 6h]
 Seat 5: ANDREWS showed [Kh Td]
 
-PokerStars Hand #DdKOB_X5BA8-0068: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13210s
+PokerStars Hand #DdKOB_X5BA8-0069: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13210s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1170000 in chips)
 Seat 2: PALMA (700000 in chips)
@@ -2528,7 +2564,7 @@ Seat 3: NEGREANU showed [9s 5d]
 Seat 4: ANDREWS showed [8s 8d]
 Seat 5: MCKEEHEN showed [7d 3s]
 
-PokerStars Hand #DdKOB_X5BA8-0069: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13384s
+PokerStars Hand #DdKOB_X5BA8-0070: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13384s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (700000 in chips)
 Seat 2: NEGREANU (515000 in chips)
@@ -2561,7 +2597,7 @@ Seat 3: ANDREWS showed [Kh 2c]
 Seat 4: MCKEEHEN showed [Jc 3s]
 Seat 5: AUSMUS showed [7d 5c]
 
-PokerStars Hand #DdKOB_X5BA8-0070: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13512s
+PokerStars Hand #DdKOB_X5BA8-0071: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13512s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (605000 in chips)
 Seat 2: ANDREWS (975000 in chips)
@@ -2591,7 +2627,7 @@ Seat 3: MCKEEHEN showed [Qd 3d]
 Seat 4: AUSMUS showed [Kd 8d]
 Seat 5: PALMA showed [As 4s]
 
-PokerStars Hand #DdKOB_X5BA8-0071: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13626s
+PokerStars Hand #DdKOB_X5BA8-0072: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13626s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (1200000 in chips)
 Seat 2: MCKEEHEN (1000000 in chips)
@@ -2619,7 +2655,7 @@ Seat 3: AUSMUS showed [Ks Tc]
 Seat 4: PALMA showed [4h 3c]
 Seat 5: NEGREANU showed [4d 2h]
 
-PokerStars Hand #DdKOB_X5BA8-0072: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13823s
+PokerStars Hand #DdKOB_X5BA8-0073: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13823s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (920000 in chips)
 Seat 2: PALMA (635000 in chips)
@@ -2654,7 +2690,7 @@ Seat 3: NEGREANU showed [Ts 2h]
 Seat 4: ANDREWS showed [6c 5s]
 Seat 5: MCKEEHEN showed [6s 2s]
 
-PokerStars Hand #DdKOB_X5BA8-0073: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13959s
+PokerStars Hand #DdKOB_X5BA8-0074: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 13959s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (585000 in chips)
 Seat 2: NEGREANU (530000 in chips)
@@ -2688,7 +2724,7 @@ Seat 3: ANDREWS showed [9h 7s]
 Seat 4: MCKEEHEN showed [Td 8d]
 Seat 5: AUSMUS showed [9s 6c]
 
-PokerStars Hand #DdKOB_X5BA8-0074: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14107s
+PokerStars Hand #DdKOB_X5BA8-0075: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14107s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (530000 in chips)
 Seat 2: ANDREWS (1275000 in chips)
@@ -2716,7 +2752,7 @@ Seat 3: MCKEEHEN showed [6c 2d]
 Seat 4: AUSMUS showed [9d 7h]
 Seat 5: PALMA showed [5c 4h]
 
-PokerStars Hand #DdKOB_X5BA8-0075: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14310s
+PokerStars Hand #DdKOB_X5BA8-0076: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14310s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (1340000 in chips)
 Seat 2: MCKEEHEN (975000 in chips)
@@ -2744,7 +2780,7 @@ Seat 2: MCKEEHEN showed [Qs Tc]
 Seat 3: AUSMUS showed [5d 5c]
 Seat 4: NEGREANU showed [Qd 2c]
 
-PokerStars Hand #DdKOB_X5BA8-0076: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14458s
+PokerStars Hand #DdKOB_X5BA8-0077: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14458s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: MCKEEHEN (850000 in chips)
 Seat 2: AUSMUS (1170000 in chips)
@@ -2770,7 +2806,7 @@ Seat 2: AUSMUS
 Seat 3: NEGREANU showed [Ad 8h]
 Seat 4: ANDREWS showed [2s 2h]
 
-PokerStars Hand #DdKOB_X5BA8-0077: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14682s
+PokerStars Hand #DdKOB_X5BA8-0078: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14682s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ANDREWS (1820000 in chips)
 Seat 2: MATEOS (2115000 in chips)
@@ -2803,7 +2839,7 @@ Seat 4: MCKEEHEN showed [6s 3d]
 Seat 5: AUSMUS showed [Jh 9d]
 Seat 6: WEISSMAN showed [3s 3c]
 
-PokerStars Hand #DdKOB_X5BA8-0078: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14763s
+PokerStars Hand #DdKOB_X5BA8-0079: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 14763s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MATEOS (2065000 in chips)
 Seat 2: OGANYAN (2365000 in chips)
@@ -2847,7 +2883,7 @@ Seat 4: AUSMUS showed [6s 5s]
 Seat 5: WEISSMAN showed [Qh 6c]
 Seat 6: ANDREWS showed [Ts 8c]
 
-PokerStars Hand #DdKOB_X5BA8-0079: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15031s
+PokerStars Hand #DdKOB_X5BA8-0080: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15031s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: OGANYAN (2365000 in chips)
 Seat 2: MCKEEHEN (835000 in chips)
@@ -2890,7 +2926,7 @@ Seat 4: WEISSMAN showed [Ac 6s]
 Seat 5: ANDREWS showed [Jd 9s]
 Seat 6: MATEOS showed [Ad 8h]
 
-PokerStars Hand #DdKOB_X5BA8-0080: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15226s
+PokerStars Hand #DdKOB_X5BA8-0081: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15226s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MCKEEHEN (835000 in chips)
 Seat 2: AUSMUS (1005000 in chips)
@@ -2927,7 +2963,7 @@ Seat 4: ANDREWS showed [Ks 3h]
 Seat 5: MATEOS showed [Ah 7s]
 Seat 6: OGANYAN showed [Qd 4d]
 
-PokerStars Hand #DdKOB_X5BA8-0081: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15351s
+PokerStars Hand #DdKOB_X5BA8-0082: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15351s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: AUSMUS (1105000 in chips)
 Seat 2: WEISSMAN (495000 in chips)
@@ -2959,7 +2995,7 @@ Seat 4: MATEOS showed [Tc 7s]
 Seat 5: OGANYAN showed [Ad 5s]
 Seat 6: MCKEEHEN showed [7h 3h]
 
-PokerStars Hand #DdKOB_X5BA8-0082: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15523s
+PokerStars Hand #DdKOB_X5BA8-0083: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15523s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WEISSMAN (495000 in chips)
 Seat 2: ANDREWS (1370000 in chips)
@@ -3000,7 +3036,7 @@ Seat 4: OGANYAN showed [Ah 6h]
 Seat 5: MCKEEHEN showed [Ad 4h]
 Seat 6: AUSMUS showed [Js 2h]
 
-PokerStars Hand #DdKOB_X5BA8-0083: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15785s
+PokerStars Hand #DdKOB_X5BA8-0084: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/25000) - video 15785s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ANDREWS (1370000 in chips)
 Seat 2: MATEOS (2780000 in chips)
@@ -3037,7 +3073,7 @@ Seat 4: MCKEEHEN showed [Jc 4d]
 Seat 5: AUSMUS showed [6d 2h]
 Seat 6: WEISSMAN showed [5c 2c]
 
-PokerStars Hand #DdKOB_X5BA8-0084: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 15976s
+PokerStars Hand #DdKOB_X5BA8-0085: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 15976s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MATEOS (2780000 in chips)
 Seat 2: OGANYAN (2420000 in chips)
@@ -3069,7 +3105,7 @@ Seat 4: AUSMUS showed [4c 3c]
 Seat 5: WEISSMAN showed [4h 2d]
 Seat 6: ANDREWS showed [Jc 6h]
 
-PokerStars Hand #DdKOB_X5BA8-0085: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16039s
+PokerStars Hand #DdKOB_X5BA8-0086: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16039s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: OGANYAN (2495000 in chips)
 Seat 2: MCKEEHEN (770000 in chips)
@@ -3114,7 +3150,7 @@ Seat 4: WEISSMAN showed [Js 6h]
 Seat 5: ANDREWS showed [Kh Jd]
 Seat 6: MATEOS showed [7s 6s]
 
-PokerStars Hand #DdKOB_X5BA8-0086: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16251s
+PokerStars Hand #DdKOB_X5BA8-0087: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16251s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: MCKEEHEN (1015000 in chips)
 Seat 2: AUSMUS (1040000 in chips)
@@ -3158,7 +3194,7 @@ Seat 4: ANDREWS showed [9s 5d]
 Seat 5: MATEOS showed [9d 5s]
 Seat 6: OGANYAN showed [9h 2h]
 
-PokerStars Hand #DdKOB_X5BA8-0087: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16493s
+PokerStars Hand #DdKOB_X5BA8-0088: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16493s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: AUSMUS (1040000 in chips)
 Seat 2: WEISSMAN (305000 in chips)
@@ -3203,7 +3239,7 @@ Seat 4: MATEOS showed [Qd 9d]
 Seat 5: OGANYAN showed [Td 3s]
 Seat 6: MCKEEHEN showed [Qc 8d]
 
-PokerStars Hand #DdKOB_X5BA8-0088: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16823s
+PokerStars Hand #DdKOB_X5BA8-0089: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16823s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WEISSMAN (305000 in chips)
 Seat 2: ANDREWS (1170000 in chips)
@@ -3239,7 +3275,7 @@ Seat 4: OGANYAN showed [Td 3s]
 Seat 5: MCKEEHEN showed [Kd 7s]
 Seat 6: AUSMUS showed [Qs Js]
 
-PokerStars Hand #DdKOB_X5BA8-0089: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16905s
+PokerStars Hand #DdKOB_X5BA8-0090: Tournament #1, Poker Masters 2026 | Event #7 - Day 1 with Daniel Negreanu, Sean Perry & Jeremy Ausmus - Level I (15000/30000) - video 16905s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ANDREWS (1275000 in chips)
 Seat 2: MATEOS (2335000 in chips)

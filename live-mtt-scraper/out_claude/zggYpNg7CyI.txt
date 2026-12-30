@@ -1890,7 +1890,43 @@ Seat 4: GREGG showed [8c 7d]
 Seat 5: VAYSMAN showed [Ac 4c]
 Seat 6: AUSMUS showed [Jh Ts]
 
-PokerStars Hand #zggYpNg7CyI-0048: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (6000/12000) - video 7625s
+PokerStars Hand #zggYpNg7CyI-0048: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (6000/12000) - video 7480s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WARREN (45000 in chips)
+Seat 2: PALMA (788000 in chips)
+Seat 3: GREGG (298000 in chips)
+Seat 4: VAYSMAN (647000 in chips)
+Seat 5: AUSMUS (657000 in chips)
+Seat 6: ZAVOROTNIJS (407000 in chips)
+ZAVOROTNIJS: posts the ante 12000
+AUSMUS: posts small blind 6000
+ZAVOROTNIJS: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to WARREN [Kh Jd]
+Dealt to PALMA [9h 6s]
+Dealt to GREGG [8h 5d]
+Dealt to VAYSMAN [As Qd]
+Dealt to AUSMUS [3s 3h]
+Dealt to ZAVOROTNIJS [8d 7c]
+WARREN: raises 44000 to 44000
+PALMA: folds
+GREGG: folds
+VAYSMAN: raises 647000 to 647000 and is all-in
+AUSMUS: folds
+ZAVOROTNIJS: folds
+WARREN: calls 1000 and is all-in
+*** FLOP *** [Ad 9s Ac]
+*** TURN *** [Ad 9s Ac] [3d]
+*** SUMMARY ***
+Board [Ad 9s Ac 3d]
+Seat 1: WARREN showed [Kh Jd]
+Seat 2: PALMA showed [9h 6s]
+Seat 3: GREGG showed [8h 5d]
+Seat 4: VAYSMAN showed [As Qd]
+Seat 5: AUSMUS showed [3s 3h]
+Seat 6: ZAVOROTNIJS showed [8d 7c]
+
+PokerStars Hand #zggYpNg7CyI-0049: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (6000/12000) - video 7625s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GREGG (298000 in chips)
 Seat 2: VAYSMAN (722000 in chips)
@@ -1919,7 +1955,7 @@ Seat 3: AUSMUS showed [Qs Jd]
 Seat 4: ZAVOROTNIJS showed [Ah Js]
 Seat 5: PALMA showed [9s 6h]
 
-PokerStars Hand #zggYpNg7CyI-0049: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 7755s
+PokerStars Hand #zggYpNg7CyI-0050: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 7755s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LEHR (865000 in chips)
 Seat 2: BRO. WILSON (510000 in chips)
@@ -1956,7 +1992,7 @@ Seat 4: MULLALY showed [8s 7c]
 Seat 5: GHEBA showed [Ks Jh]
 Seat 6: COLEMAN showed [Qs 7d]
 
-PokerStars Hand #zggYpNg7CyI-0050: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 7921s
+PokerStars Hand #zggYpNg7CyI-0051: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 7921s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BRO. WILSON (510000 in chips)
 Seat 2: BRA. WILSON (365000 in chips)
@@ -1990,7 +2026,7 @@ Seat 3: MULLALY showed [Qh Qd]
 Seat 4: GHEBA showed [5d 2c]
 Seat 5: LEHR showed [9c 4d]
 
-PokerStars Hand #zggYpNg7CyI-0051: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8102s
+PokerStars Hand #zggYpNg7CyI-0052: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8102s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRA. WILSON (365000 in chips)
 Seat 2: GHEBA (730000 in chips)
@@ -2031,7 +2067,7 @@ Seat 3: ZAVOROTNIJS showed [Qh 7c]
 Seat 4: LEHR showed [Qd Jd]
 Seat 5: BRO. WILSON showed [6s 5s]
 
-PokerStars Hand #zggYpNg7CyI-0052: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8355s
+PokerStars Hand #zggYpNg7CyI-0053: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8355s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (730000 in chips)
 Seat 2: ZAVOROTNIJS (435000 in chips)
@@ -2061,7 +2097,7 @@ Seat 3: LEHR showed [9d 4s]
 Seat 4: BRO. WILSON showed [Qh Js]
 Seat 5: BRA. WILSON showed [Ts 2d]
 
-PokerStars Hand #zggYpNg7CyI-0053: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8500s
+PokerStars Hand #zggYpNg7CyI-0054: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8500s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ZAVOROTNIJS (570000 in chips)
 Seat 2: LEHR (935000 in chips)
@@ -2089,7 +2125,7 @@ Seat 3: BRO. WILSON showed [3s 2d]
 Seat 4: BRA. WILSON showed [Js 9c]
 Seat 5: GHEBA showed [5s 3h]
 
-PokerStars Hand #zggYpNg7CyI-0054: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8565s
+PokerStars Hand #zggYpNg7CyI-0055: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8565s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LEHR (975000 in chips)
 Seat 2: BRO. WILSON (475000 in chips)
@@ -2125,7 +2161,7 @@ Seat 3: BRA. WILSON showed [3h 2d]
 Seat 4: GHEBA showed [Qd 2h]
 Seat 5: ZAVOROTNIJS showed [Jd 4d]
 
-PokerStars Hand #zggYpNg7CyI-0055: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8737s
+PokerStars Hand #zggYpNg7CyI-0056: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8737s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRO. WILSON (475000 in chips)
 Seat 2: BRA. WILSON (270000 in chips)
@@ -2153,7 +2189,7 @@ Seat 3: GHEBA showed [As Ks]
 Seat 4: ZAVOROTNIJS showed [Ts 5d]
 Seat 5: LEHR showed [Kd 7c]
 
-PokerStars Hand #zggYpNg7CyI-0056: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8876s
+PokerStars Hand #zggYpNg7CyI-0057: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 8876s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRA. WILSON (270000 in chips)
 Seat 2: GHEBA (815000 in chips)
@@ -2192,7 +2228,7 @@ Seat 3: ZAVOROTNIJS showed [Td 2c]
 Seat 4: LEHR showed [6d 2h]
 Seat 5: BRO. WILSON showed [8c 7d]
 
-PokerStars Hand #zggYpNg7CyI-0057: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9070s
+PokerStars Hand #zggYpNg7CyI-0058: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9070s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (750000 in chips)
 Seat 2: ZAVOROTNIJS (575000 in chips)
@@ -2231,7 +2267,7 @@ Seat 3: LEHR showed [Kh Td]
 Seat 4: BRO. WILSON showed [6d 3s]
 Seat 5: BRA. WILSON showed [Ts 3c]
 
-PokerStars Hand #zggYpNg7CyI-0058: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9277s
+PokerStars Hand #zggYpNg7CyI-0059: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9277s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ZAVOROTNIJS (575000 in chips)
 Seat 2: LEHR (795000 in chips)
@@ -2259,7 +2295,7 @@ Seat 3: BRO. WILSON showed [Ac 6d]
 Seat 4: BRA. WILSON showed [6s 4d]
 Seat 5: GHEBA showed [7d 2c]
 
-PokerStars Hand #zggYpNg7CyI-0059: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9501s
+PokerStars Hand #zggYpNg7CyI-0060: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9501s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BRO. WILSON (475000 in chips)
 Seat 2: BRA. WILSON (425000 in chips)
@@ -2299,7 +2335,7 @@ Seat 3: GHEBA showed [As 9h]
 Seat 4: ZAVOROTNIJS showed [Kd 5s]
 Seat 5: LEHR showed [Qh 9c]
 
-PokerStars Hand #zggYpNg7CyI-0060: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9867s
+PokerStars Hand #zggYpNg7CyI-0061: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9867s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: BRA. WILSON (425000 in chips)
 Seat 2: SEWARD (490000 in chips)
@@ -2333,7 +2369,7 @@ Seat 5: ZAVOROTNIJS showed [Td 8s]
 Seat 6: LEHR showed [Qc 3d]
 Seat 7: BRO. WILSON showed [9d 3s]
 
-PokerStars Hand #zggYpNg7CyI-0061: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9919s
+PokerStars Hand #zggYpNg7CyI-0062: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9919s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: SEWARD (490000 in chips)
 Seat 2: RHEEM (1050000 in chips)
@@ -2369,7 +2405,7 @@ Seat 5: LEHR showed [Qs Th]
 Seat 6: BRO. WILSON showed [Jd 9s]
 Seat 7: BRA. WILSON showed [8d 4h]
 
-PokerStars Hand #zggYpNg7CyI-0062: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9984s
+PokerStars Hand #zggYpNg7CyI-0063: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 9984s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: RHEEM (1050000 in chips)
 Seat 2: GHEBA (830000 in chips)
@@ -2406,7 +2442,7 @@ Seat 5: BRO. WILSON showed [Ts 8d]
 Seat 6: BRA. WILSON showed [Jd 6s]
 Seat 7: SEWARD showed [Ad Ks]
 
-PokerStars Hand #zggYpNg7CyI-0063: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 10079s
+PokerStars Hand #zggYpNg7CyI-0064: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/15000) - video 10079s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: GHEBA (830000 in chips)
 Seat 2: ZAVOROTNIJS (575000 in chips)
@@ -2450,7 +2486,7 @@ Seat 5: BRA. WILSON showed [6s 2c]
 Seat 6: SEWARD showed [Qs Js]
 Seat 7: RHEEM showed [Qc Td]
 
-PokerStars Hand #zggYpNg7CyI-0064: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10244s
+PokerStars Hand #zggYpNg7CyI-0065: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10244s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: ZAVOROTNIJS (575000 in chips)
 Seat 2: LEHR (715000 in chips)
@@ -2485,7 +2521,7 @@ Seat 5: SEWARD showed [8d 2d]
 Seat 6: RHEEM showed [Ac 9c]
 Seat 7: GHEBA showed [Kh Ts]
 
-PokerStars Hand #zggYpNg7CyI-0065: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10342s
+PokerStars Hand #zggYpNg7CyI-0066: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10342s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LEHR (715000 in chips)
 Seat 2: BRO. WILSON (435000 in chips)
@@ -2522,7 +2558,7 @@ Seat 5: RHEEM showed [Ts 9c]
 Seat 6: GHEBA showed [9d 2h]
 Seat 7: ZAVOROTNIJS showed [Ah 7h]
 
-PokerStars Hand #zggYpNg7CyI-0066: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10435s
+PokerStars Hand #zggYpNg7CyI-0067: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10435s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: BRO. WILSON (435000 in chips)
 Seat 2: BRA. WILSON (305000 in chips)
@@ -2563,7 +2599,7 @@ Seat 5: GHEBA showed [8s 3h]
 Seat 6: ZAVOROTNIJS showed [Qs Jh]
 Seat 7: LEHR showed [Js Th]
 
-PokerStars Hand #zggYpNg7CyI-0067: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10551s
+PokerStars Hand #zggYpNg7CyI-0068: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10551s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: BRA. WILSON (305000 in chips)
 Seat 2: SEWARD (665000 in chips)
@@ -2600,7 +2636,7 @@ Seat 5: ZAVOROTNIJS showed [7h 2d]
 Seat 6: LEHR showed [8d 5h]
 Seat 7: BRO. WILSON showed [6c 4h]
 
-PokerStars Hand #zggYpNg7CyI-0068: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10658s
+PokerStars Hand #zggYpNg7CyI-0069: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10658s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: SEWARD (755000 in chips)
 Seat 2: RHEEM (1035000 in chips)
@@ -2637,7 +2673,7 @@ Seat 5: LEHR showed [Tc 5c]
 Seat 6: BRO. WILSON showed [Ts 7c]
 Seat 7: BRA. WILSON showed [Ac Jc]
 
-PokerStars Hand #zggYpNg7CyI-0069: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10749s
+PokerStars Hand #zggYpNg7CyI-0070: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10749s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: RHEEM (1035000 in chips)
 Seat 2: GHEBA (780000 in chips)
@@ -2673,7 +2709,7 @@ Seat 5: BRO. WILSON showed [Kh Jd]
 Seat 6: BRA. WILSON showed [5h 2s]
 Seat 7: SEWARD showed [Jc 7h]
 
-PokerStars Hand #zggYpNg7CyI-0070: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10849s
+PokerStars Hand #zggYpNg7CyI-0071: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 10849s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: GHEBA (830000 in chips)
 Seat 2: ZAVOROTNIJS (615000 in chips)
@@ -2709,7 +2745,7 @@ Seat 5: BRA. WILSON showed [Qd Js]
 Seat 6: SEWARD showed [6s 4d]
 Seat 7: RHEEM showed [Jc 3h]
 
-PokerStars Hand #zggYpNg7CyI-0071: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11100s
+PokerStars Hand #zggYpNg7CyI-0072: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11100s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LEHR (780000 in chips)
 Seat 2: BRO. WILSON (375000 in chips)
@@ -2754,7 +2790,7 @@ Seat 5: RHEEM showed [8d 2s]
 Seat 6: GHEBA showed [7d 5s]
 Seat 7: ZAVOROTNIJS showed [6c 4h]
 
-PokerStars Hand #zggYpNg7CyI-0072: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11328s
+PokerStars Hand #zggYpNg7CyI-0073: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11328s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BRO. WILSON (275000 in chips)
 Seat 2: SEWARD (705000 in chips)
@@ -2787,7 +2823,7 @@ Seat 4: GHEBA showed [5h 2h]
 Seat 5: ZAVOROTNIJS showed [Ks 2s]
 Seat 6: LEHR showed [Ac 9d]
 
-PokerStars Hand #zggYpNg7CyI-0073: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11422s
+PokerStars Hand #zggYpNg7CyI-0074: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11422s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SEWARD (705000 in chips)
 Seat 2: RHEEM (1075000 in chips)
@@ -2826,7 +2862,7 @@ Seat 4: ZAVOROTNIJS showed [Qc 7h]
 Seat 5: LEHR showed [Kd 9c]
 Seat 6: BRO. WILSON showed [Ah Qs]
 
-PokerStars Hand #zggYpNg7CyI-0074: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11571s
+PokerStars Hand #zggYpNg7CyI-0075: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11571s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: RHEEM (1075000 in chips)
 Seat 2: GHEBA (940000 in chips)
@@ -2853,7 +2889,7 @@ Seat 3: ZAVOROTNIJS showed [3d 2c]
 Seat 4: LEHR showed [Ts 5h]
 Seat 5: SEWARD showed [5s 3c]
 
-PokerStars Hand #zggYpNg7CyI-0075: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11639s
+PokerStars Hand #zggYpNg7CyI-0076: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11639s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (940000 in chips)
 Seat 2: ZAVOROTNIJS (705000 in chips)
@@ -2886,7 +2922,7 @@ Seat 3: LEHR showed [Jd 3h]
 Seat 4: SEWARD showed [Js 5s]
 Seat 5: RHEEM showed [As 4c]
 
-PokerStars Hand #zggYpNg7CyI-0076: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11755s
+PokerStars Hand #zggYpNg7CyI-0077: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11755s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ZAVOROTNIJS (775000 in chips)
 Seat 2: LEHR (730000 in chips)
@@ -2919,7 +2955,7 @@ Seat 3: SEWARD showed [Jh Ts]
 Seat 4: RHEEM showed [7s 2s]
 Seat 5: GHEBA showed [Qd 2h]
 
-PokerStars Hand #zggYpNg7CyI-0077: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11871s
+PokerStars Hand #zggYpNg7CyI-0078: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11871s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LEHR (730000 in chips)
 Seat 2: SEWARD (685000 in chips)
@@ -2952,7 +2988,7 @@ Seat 3: RHEEM showed [Td 7h]
 Seat 4: GHEBA showed [Ts 9h]
 Seat 5: ZAVOROTNIJS showed [8c 6s]
 
-PokerStars Hand #zggYpNg7CyI-0078: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11984s
+PokerStars Hand #zggYpNg7CyI-0079: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 11984s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SEWARD (685000 in chips)
 Seat 2: RHEEM (1045000 in chips)
@@ -2981,7 +3017,7 @@ Seat 3: GHEBA showed [6h 2c]
 Seat 4: ZAVOROTNIJS showed [7s 5s]
 Seat 5: LEHR showed [3s 3h]
 
-PokerStars Hand #zggYpNg7CyI-0079: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12072s
+PokerStars Hand #zggYpNg7CyI-0080: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12072s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: RHEEM (1135000 in chips)
 Seat 2: GHEBA (860000 in chips)
@@ -3011,7 +3047,7 @@ Seat 3: ZAVOROTNIJS showed [8s 8h]
 Seat 4: LEHR showed [Jd 8d]
 Seat 5: SEWARD showed [Ts 2h]
 
-PokerStars Hand #zggYpNg7CyI-0080: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12184s
+PokerStars Hand #zggYpNg7CyI-0081: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12184s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (735000 in chips)
 Seat 2: ZAVOROTNIJS (785000 in chips)
@@ -3039,7 +3075,7 @@ Seat 3: LEHR showed [9s 7c]
 Seat 4: SEWARD showed [6d 3s]
 Seat 5: RHEEM showed [Th 2d]
 
-PokerStars Hand #zggYpNg7CyI-0081: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12248s
+PokerStars Hand #zggYpNg7CyI-0082: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12248s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ZAVOROTNIJS (835000 in chips)
 Seat 2: LEHR (680000 in chips)
@@ -3079,7 +3115,7 @@ Seat 3: SEWARD showed [9c 4h]
 Seat 4: RHEEM showed [Ah 4d]
 Seat 5: GHEBA showed [As Ks]
 
-PokerStars Hand #zggYpNg7CyI-0082: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12499s
+PokerStars Hand #zggYpNg7CyI-0083: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12499s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LEHR (680000 in chips)
 Seat 2: SEWARD (595000 in chips)
@@ -3107,7 +3143,7 @@ Seat 3: RHEEM showed [Kh 7s]
 Seat 4: GHEBA showed [Jd Th]
 Seat 5: ZAVOROTNIJS showed [7h 2h]
 
-PokerStars Hand #zggYpNg7CyI-0083: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12567s
+PokerStars Hand #zggYpNg7CyI-0084: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (10000/20000) - video 12567s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SEWARD (595000 in chips)
 Seat 2: RHEEM (1425000 in chips)
@@ -3136,7 +3172,7 @@ Seat 3: GHEBA showed [Kc 4d]
 Seat 4: ZAVOROTNIJS showed [Qh 6s]
 Seat 5: LEHR showed [9d 8c]
 
-PokerStars Hand #zggYpNg7CyI-0084: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13076s
+PokerStars Hand #zggYpNg7CyI-0085: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13076s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1170000 in chips)
 Seat 2: VAYSMAN (730000 in chips)
@@ -3165,7 +3201,7 @@ Seat 3: AUSMUS showed [9s 9h]
 Seat 4: SOVEREL showed [6c 2h]
 Seat 5: DWAN showed [Qh 7h]
 
-PokerStars Hand #zggYpNg7CyI-0085: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13170s
+PokerStars Hand #zggYpNg7CyI-0086: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13170s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (730000 in chips)
 Seat 2: AUSMUS (730000 in chips)
@@ -3198,7 +3234,7 @@ Seat 3: SOVEREL showed [Kd 4d]
 Seat 4: DWAN showed [5d 3d]
 Seat 5: PALMA showed [9s 7d]
 
-PokerStars Hand #zggYpNg7CyI-0086: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13540s
+PokerStars Hand #zggYpNg7CyI-0087: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13540s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (740000 in chips)
 Seat 2: DWAN (1200000 in chips)
@@ -3226,7 +3262,7 @@ Seat 3: PALMA showed [7c 2h]
 Seat 4: VAYSMAN showed [8c 3d]
 Seat 5: AUSMUS showed [Ks 7h]
 
-PokerStars Hand #zggYpNg7CyI-0087: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13603s
+PokerStars Hand #zggYpNg7CyI-0088: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13603s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (1265000 in chips)
 Seat 2: PALMA (1025000 in chips)
@@ -3255,7 +3291,7 @@ Seat 3: VAYSMAN showed [4c 2c]
 Seat 4: AUSMUS showed [8d 4h]
 Seat 5: SOVEREL showed [Ad Jh]
 
-PokerStars Hand #zggYpNg7CyI-0088: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13669s
+PokerStars Hand #zggYpNg7CyI-0089: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13669s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1025000 in chips)
 Seat 2: VAYSMAN (575000 in chips)
@@ -3294,7 +3330,7 @@ Seat 3: AUSMUS showed [Ac 2d]
 Seat 4: SOVEREL showed [Ks Ts]
 Seat 5: DWAN showed [8c 7s]
 
-PokerStars Hand #zggYpNg7CyI-0089: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13899s
+PokerStars Hand #zggYpNg7CyI-0090: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 13899s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (575000 in chips)
 Seat 2: AUSMUS (665000 in chips)
@@ -3332,7 +3368,7 @@ Seat 3: SOVEREL showed [7s 2c]
 Seat 4: DWAN showed [Ad 6h]
 Seat 5: PALMA showed [Th 4s]
 
-PokerStars Hand #zggYpNg7CyI-0090: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14097s
+PokerStars Hand #zggYpNg7CyI-0091: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14097s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (665000 in chips)
 Seat 2: SOVEREL (970000 in chips)
@@ -3362,7 +3398,7 @@ Seat 3: DWAN showed [Kh Jh]
 Seat 4: PALMA showed [Ah Js]
 Seat 5: VAYSMAN showed [As 4h]
 
-PokerStars Hand #zggYpNg7CyI-0091: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14186s
+PokerStars Hand #zggYpNg7CyI-0092: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14186s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (920000 in chips)
 Seat 2: DWAN (865000 in chips)
@@ -3391,7 +3427,7 @@ Seat 3: PALMA showed [Ad Ts]
 Seat 4: VAYSMAN showed [9c 7c]
 Seat 5: AUSMUS showed [8h 3s]
 
-PokerStars Hand #zggYpNg7CyI-0092: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14276s
+PokerStars Hand #zggYpNg7CyI-0093: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14276s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (815000 in chips)
 Seat 2: PALMA (1425000 in chips)
@@ -3428,7 +3464,7 @@ Seat 3: VAYSMAN showed [Jd 6d]
 Seat 4: AUSMUS showed [Th 3h]
 Seat 5: SOVEREL showed [7h 5h]
 
-PokerStars Hand #zggYpNg7CyI-0093: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14420s
+PokerStars Hand #zggYpNg7CyI-0094: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14420s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1595000 in chips)
 Seat 2: VAYSMAN (510000 in chips)
@@ -3457,7 +3493,7 @@ Seat 3: AUSMUS showed [7c 6c]
 Seat 4: SOVEREL showed [Ah Ts]
 Seat 5: DWAN showed [Kd 3h]
 
-PokerStars Hand #zggYpNg7CyI-0094: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14514s
+PokerStars Hand #zggYpNg7CyI-0095: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14514s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (510000 in chips)
 Seat 2: AUSMUS (600000 in chips)
@@ -3490,7 +3526,7 @@ Seat 3: SOVEREL showed [Qh Td]
 Seat 4: DWAN showed [8d 4s]
 Seat 5: PALMA showed [Th 9d]
 
-PokerStars Hand #zggYpNg7CyI-0095: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14604s
+PokerStars Hand #zggYpNg7CyI-0096: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14604s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (600000 in chips)
 Seat 2: SOVEREL (865000 in chips)
@@ -3520,7 +3556,7 @@ Seat 3: DWAN showed [Jc 8c]
 Seat 4: PALMA showed [Qs Jd]
 Seat 5: VAYSMAN showed [As Ac]
 
-PokerStars Hand #zggYpNg7CyI-0096: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14695s
+PokerStars Hand #zggYpNg7CyI-0097: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14695s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (815000 in chips)
 Seat 2: DWAN (750000 in chips)
@@ -3557,7 +3593,7 @@ Seat 3: PALMA showed [Ah 8h]
 Seat 4: VAYSMAN showed [Td 9d]
 Seat 5: AUSMUS showed [Kc 5h]
 
-PokerStars Hand #zggYpNg7CyI-0097: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14848s
+PokerStars Hand #zggYpNg7CyI-0098: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14848s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (750000 in chips)
 Seat 2: PALMA (1150000 in chips)
@@ -3587,7 +3623,7 @@ Seat 3: VAYSMAN showed [6h 6d]
 Seat 4: AUSMUS showed [Kh 5s]
 Seat 5: SOVEREL showed [Kd Qs]
 
-PokerStars Hand #zggYpNg7CyI-0098: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14941s
+PokerStars Hand #zggYpNg7CyI-0099: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 14941s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1100000 in chips)
 Seat 2: VAYSMAN (970000 in chips)
@@ -3616,7 +3652,7 @@ Seat 3: AUSMUS showed [4h 3s]
 Seat 4: SOVEREL showed [Qs 6s]
 Seat 5: DWAN showed [Td Tc]
 
-PokerStars Hand #zggYpNg7CyI-0099: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15020s
+PokerStars Hand #zggYpNg7CyI-0100: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15020s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (970000 in chips)
 Seat 2: AUSMUS (535000 in chips)
@@ -3645,7 +3681,7 @@ Seat 3: SOVEREL showed [Kd 6c]
 Seat 4: DWAN showed [Qc 3d]
 Seat 5: PALMA showed [8c 5d]
 
-PokerStars Hand #zggYpNg7CyI-0100: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15104s
+PokerStars Hand #zggYpNg7CyI-0101: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15104s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (535000 in chips)
 Seat 2: SOVEREL (915000 in chips)
@@ -3681,7 +3717,7 @@ Seat 3: DWAN showed [Ks 3h]
 Seat 4: PALMA showed [4h 4d]
 Seat 5: VAYSMAN showed [Js 9s]
 
-PokerStars Hand #zggYpNg7CyI-0101: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15243s
+PokerStars Hand #zggYpNg7CyI-0102: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15243s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (915000 in chips)
 Seat 2: DWAN (690000 in chips)
@@ -3709,7 +3745,7 @@ Seat 3: PALMA showed [Js 5s]
 Seat 4: VAYSMAN showed [Qh 2c]
 Seat 5: AUSMUS showed [Th 7c]
 
-PokerStars Hand #zggYpNg7CyI-0102: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15293s
+PokerStars Hand #zggYpNg7CyI-0103: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15293s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (690000 in chips)
 Seat 2: PALMA (1025000 in chips)
@@ -3738,7 +3774,7 @@ Seat 3: VAYSMAN showed [4c 3s]
 Seat 4: AUSMUS showed [Qs 9d]
 Seat 5: SOVEREL showed [7h 2h]
 
-PokerStars Hand #zggYpNg7CyI-0103: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15381s
+PokerStars Hand #zggYpNg7CyI-0104: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15381s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1025000 in chips)
 Seat 2: VAYSMAN (1105000 in chips)
@@ -3766,7 +3802,7 @@ Seat 3: AUSMUS showed [Ad 8c]
 Seat 4: SOVEREL showed [Qh 9c]
 Seat 5: DWAN showed [Qs 7d]
 
-PokerStars Hand #zggYpNg7CyI-0104: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15434s
+PokerStars Hand #zggYpNg7CyI-0105: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/25000) - video 15434s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (1105000 in chips)
 Seat 2: AUSMUS (460000 in chips)
@@ -3794,7 +3830,7 @@ Seat 3: SOVEREL showed [Jd 9h]
 Seat 4: DWAN showed [8c 3d]
 Seat 5: PALMA showed [9d 6h]
 
-PokerStars Hand #zggYpNg7CyI-0105: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 15509s
+PokerStars Hand #zggYpNg7CyI-0106: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 15509s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (460000 in chips)
 Seat 2: SOVEREL (1055000 in chips)
@@ -3822,7 +3858,7 @@ Seat 3: DWAN showed [9c 5d]
 Seat 4: PALMA showed [Tc 2s]
 Seat 5: VAYSMAN showed [Qc 9s]
 
-PokerStars Hand #zggYpNg7CyI-0106: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 15581s
+PokerStars Hand #zggYpNg7CyI-0107: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 15581s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (1055000 in chips)
 Seat 2: DWAN (625000 in chips)
@@ -3851,7 +3887,7 @@ Seat 3: PALMA showed [Th 8h]
 Seat 4: VAYSMAN showed [9c 8s]
 Seat 5: AUSMUS showed [Js Jh]
 
-PokerStars Hand #zggYpNg7CyI-0107: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 15662s
+PokerStars Hand #zggYpNg7CyI-0108: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 15662s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (625000 in chips)
 Seat 2: PALMA (965000 in chips)
@@ -3878,7 +3914,7 @@ Seat 3: VAYSMAN showed [7h 4c]
 Seat 4: AUSMUS showed [5s 4d]
 Seat 5: SOVEREL showed [As 4s]
 
-PokerStars Hand #zggYpNg7CyI-0108: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16032s
+PokerStars Hand #zggYpNg7CyI-0109: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16032s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (965000 in chips)
 Seat 2: VAYSMAN (1030000 in chips)
@@ -3907,7 +3943,7 @@ Seat 3: AUSMUS showed [8d 2d]
 Seat 4: SOVEREL showed [Ah 8s]
 Seat 5: DWAN showed [Td 2s]
 
-PokerStars Hand #zggYpNg7CyI-0109: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16171s
+PokerStars Hand #zggYpNg7CyI-0110: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16171s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (970000 in chips)
 Seat 2: AUSMUS (595000 in chips)
@@ -3936,7 +3972,7 @@ Seat 3: SOVEREL showed [7d 3h]
 Seat 4: DWAN showed [Kd Ts]
 Seat 5: PALMA showed [6s 6d]
 
-PokerStars Hand #zggYpNg7CyI-0110: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16280s
+PokerStars Hand #zggYpNg7CyI-0111: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16280s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (595000 in chips)
 Seat 2: SOVEREL (1130000 in chips)
@@ -3977,7 +4013,7 @@ Seat 3: DWAN showed [Kh 8s]
 Seat 4: PALMA showed [As Qh]
 Seat 5: VAYSMAN showed [Jd Jc]
 
-PokerStars Hand #zggYpNg7CyI-0111: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16634s
+PokerStars Hand #zggYpNg7CyI-0112: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16634s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (1130000 in chips)
 Seat 2: DWAN (550000 in chips)
@@ -4015,7 +4051,7 @@ Seat 3: PALMA
 Seat 4: VAYSMAN showed [9s 4d]
 Seat 5: AUSMUS showed [As 2s]
 
-PokerStars Hand #zggYpNg7CyI-0112: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16875s
+PokerStars Hand #zggYpNg7CyI-0113: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 16875s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (550000 in chips)
 Seat 2: PALMA (1555000 in chips)
@@ -4054,7 +4090,7 @@ Seat 3: VAYSMAN showed [Qc 8d]
 Seat 4: AUSMUS showed [7d 3h]
 Seat 5: SOVEREL showed [Ah 7s]
 
-PokerStars Hand #zggYpNg7CyI-0113: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17070s
+PokerStars Hand #zggYpNg7CyI-0114: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17070s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1740000 in chips)
 Seat 2: VAYSMAN (440000 in chips)
@@ -4082,7 +4118,7 @@ Seat 3: AUSMUS showed [Kc 3d]
 Seat 4: SOVEREL showed [Jc 9s]
 Seat 5: DWAN showed [Js 6d]
 
-PokerStars Hand #zggYpNg7CyI-0114: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17153s
+PokerStars Hand #zggYpNg7CyI-0115: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17153s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (440000 in chips)
 Seat 2: AUSMUS (685000 in chips)
@@ -4109,7 +4145,7 @@ Seat 3: SOVEREL showed [Qs 2c]
 Seat 4: DWAN showed [Jc 6d]
 Seat 5: PALMA showed [Ac 5h]
 
-PokerStars Hand #zggYpNg7CyI-0115: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17262s
+PokerStars Hand #zggYpNg7CyI-0116: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17262s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (685000 in chips)
 Seat 2: SOVEREL (930000 in chips)
@@ -4137,7 +4173,7 @@ Seat 3: DWAN showed [5s 5c]
 Seat 4: PALMA showed [7c 2c]
 Seat 5: VAYSMAN showed [6c 3c]
 
-PokerStars Hand #zggYpNg7CyI-0116: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17327s
+PokerStars Hand #zggYpNg7CyI-0117: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17327s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (1005000 in chips)
 Seat 2: DWAN (475000 in chips)
@@ -4165,7 +4201,7 @@ Seat 3: PALMA showed [Kh 5d]
 Seat 4: VAYSMAN showed [8c 2s]
 Seat 5: AUSMUS showed [Js 3s]
 
-PokerStars Hand #zggYpNg7CyI-0117: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17437s
+PokerStars Hand #zggYpNg7CyI-0118: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17437s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (475000 in chips)
 Seat 2: PALMA (1815000 in chips)
@@ -4205,7 +4241,7 @@ Seat 3: VAYSMAN showed [Qs Qc]
 Seat 4: AUSMUS showed [9s 4h]
 Seat 5: SOVEREL showed [6c 2s]
 
-PokerStars Hand #zggYpNg7CyI-0118: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17595s
+PokerStars Hand #zggYpNg7CyI-0119: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17595s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1815000 in chips)
 Seat 2: VAYSMAN (805000 in chips)
@@ -4233,7 +4269,7 @@ Seat 3: AUSMUS showed [Ks 7d]
 Seat 4: SOVEREL showed [As 3c]
 Seat 5: DWAN showed [9h 2d]
 
-PokerStars Hand #zggYpNg7CyI-0119: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17765s
+PokerStars Hand #zggYpNg7CyI-0120: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17765s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (805000 in chips)
 Seat 2: AUSMUS (610000 in chips)
@@ -4260,7 +4296,7 @@ Seat 3: SOVEREL showed [Th 3c]
 Seat 4: DWAN showed [6h 5h]
 Seat 5: PALMA showed [Kh 2s]
 
-PokerStars Hand #zggYpNg7CyI-0120: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17826s
+PokerStars Hand #zggYpNg7CyI-0121: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17826s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (610000 in chips)
 Seat 2: SOVEREL (930000 in chips)
@@ -4290,7 +4326,7 @@ Seat 3: DWAN showed [8d 5d]
 Seat 4: PALMA showed [As 6h]
 Seat 5: VAYSMAN showed [8c 2d]
 
-PokerStars Hand #zggYpNg7CyI-0121: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17960s
+PokerStars Hand #zggYpNg7CyI-0122: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 17960s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (930000 in chips)
 Seat 2: DWAN (35000 in chips)
@@ -4327,7 +4363,7 @@ Seat 3: PALMA showed [9h 8c]
 Seat 4: VAYSMAN showed [Qd 9s]
 Seat 5: AUSMUS showed [Kc 5d]
 
-PokerStars Hand #zggYpNg7CyI-0122: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18095s
+PokerStars Hand #zggYpNg7CyI-0123: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18095s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (135000 in chips)
 Seat 2: PALMA (1965000 in chips)
@@ -4356,7 +4392,7 @@ Seat 3: VAYSMAN showed [Ac 7d]
 Seat 4: AUSMUS showed [Kc 2c]
 Seat 5: SOVEREL showed [As 5d]
 
-PokerStars Hand #zggYpNg7CyI-0123: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18193s
+PokerStars Hand #zggYpNg7CyI-0124: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18193s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (1965000 in chips)
 Seat 2: VAYSMAN (650000 in chips)
@@ -4395,7 +4431,7 @@ Seat 3: AUSMUS showed [Ks 8h]
 Seat 4: SOVEREL showed [Ah Kd]
 Seat 5: DWAN showed [3c 2h]
 
-PokerStars Hand #zggYpNg7CyI-0124: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18332s
+PokerStars Hand #zggYpNg7CyI-0125: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18332s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (650000 in chips)
 Seat 2: AUSMUS (530000 in chips)
@@ -4429,7 +4465,7 @@ Seat 3: SOVEREL showed [Jc 9d]
 Seat 4: DWAN showed [Qs 9h]
 Seat 5: PALMA showed [9s 5c]
 
-PokerStars Hand #zggYpNg7CyI-0125: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18466s
+PokerStars Hand #zggYpNg7CyI-0126: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18466s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (530000 in chips)
 Seat 2: SOVEREL (895000 in chips)
@@ -4462,7 +4498,7 @@ Seat 3: DWAN showed [Js 2h]
 Seat 4: PALMA showed [Qd 7c]
 Seat 5: VAYSMAN showed [3s 3d]
 
-PokerStars Hand #zggYpNg7CyI-0126: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18587s
+PokerStars Hand #zggYpNg7CyI-0127: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18587s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SOVEREL (1000000 in chips)
 Seat 2: DWAN (180000 in chips)
@@ -4490,7 +4526,7 @@ Seat 3: PALMA showed [Qs 7h]
 Seat 4: VAYSMAN showed [Qh 9s]
 Seat 5: AUSMUS showed [9c 3c]
 
-PokerStars Hand #zggYpNg7CyI-0127: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 18694s
+PokerStars Hand #zggYpNg7CyI-0128: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 18694s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: DWAN (90000 in chips)
 Seat 2: PALMA (2130000 in chips)
@@ -4521,7 +4557,7 @@ Seat 3: VAYSMAN
 Seat 4: AUSMUS
 Seat 5: SOVEREL showed [8d 8c]
 
-PokerStars Hand #zggYpNg7CyI-0128: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 18787s
+PokerStars Hand #zggYpNg7CyI-0129: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 18787s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (2130000 in chips)
 Seat 2: VAYSMAN (570000 in chips)
@@ -4555,7 +4591,7 @@ Seat 3: AUSMUS showed [4h 4d]
 Seat 4: SOVEREL showed [9s 8h]
 Seat 5: DWAN showed [Ad 7s]
 
-PokerStars Hand #zggYpNg7CyI-0129: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19088s
+PokerStars Hand #zggYpNg7CyI-0130: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19088s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (475000 in chips)
 Seat 2: SOVEREL (850000 in chips)
@@ -4584,7 +4620,7 @@ Seat 2: SOVEREL
 Seat 3: PALMA showed [Ac 7c]
 Seat 4: VAYSMAN showed [6s 6c]
 
-PokerStars Hand #zggYpNg7CyI-0130: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19252s
+PokerStars Hand #zggYpNg7CyI-0131: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19252s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SOVEREL (850000 in chips)
 Seat 2: PALMA (1620000 in chips)
@@ -4608,7 +4644,7 @@ Seat 2: PALMA showed [9d 4c]
 Seat 3: VAYSMAN showed [Ts 4s]
 Seat 4: AUSMUS showed [Jc 6d]
 
-PokerStars Hand #zggYpNg7CyI-0131: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19305s
+PokerStars Hand #zggYpNg7CyI-0132: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19305s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: PALMA (1620000 in chips)
 Seat 2: VAYSMAN (1320000 in chips)
@@ -4637,7 +4673,7 @@ Seat 2: VAYSMAN showed [Ts 3d]
 Seat 3: AUSMUS showed [Qh 6h]
 Seat 4: SOVEREL showed [Ah Kh]
 
-PokerStars Hand #zggYpNg7CyI-0132: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19526s
+PokerStars Hand #zggYpNg7CyI-0133: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19526s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: PALMA (1620000 in chips)
 Seat 2: ZAVOROTNIJS (1155000 in chips)
@@ -4670,7 +4706,7 @@ Seat 4: VAYSMAN showed [9h 9d]
 Seat 5: SOVEREL showed [Qd Jd]
 Seat 6: SEWARD showed [8h 2h]
 
-PokerStars Hand #zggYpNg7CyI-0133: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19708s
+PokerStars Hand #zggYpNg7CyI-0134: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19708s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ZAVOROTNIJS (1155000 in chips)
 Seat 2: LEHR (1535000 in chips)
@@ -4702,7 +4738,7 @@ Seat 4: SOVEREL showed [Ah 5s]
 Seat 5: SEWARD showed [Qs Jh]
 Seat 6: PALMA showed [8h 3c]
 
-PokerStars Hand #zggYpNg7CyI-0134: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19786s
+PokerStars Hand #zggYpNg7CyI-0135: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 19786s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LEHR (1535000 in chips)
 Seat 2: VAYSMAN (1240000 in chips)
@@ -4742,7 +4778,7 @@ Seat 4: SEWARD showed [9s 2d]
 Seat 5: PALMA showed [Ah Kh]
 Seat 6: ZAVOROTNIJS showed [Js Th]
 
-PokerStars Hand #zggYpNg7CyI-0135: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20193s
+PokerStars Hand #zggYpNg7CyI-0136: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20193s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: VAYSMAN (1240000 in chips)
 Seat 2: SOVEREL (1685000 in chips)
@@ -4784,7 +4820,7 @@ Seat 4: PALMA
 Seat 5: ZAVOROTNIJS showed [Qc 9d]
 Seat 6: LEHR showed [Qs Jc]
 
-PokerStars Hand #zggYpNg7CyI-0136: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20365s
+PokerStars Hand #zggYpNg7CyI-0137: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20365s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SOVEREL (1565000 in chips)
 Seat 2: SEWARD (1245000 in chips)
@@ -4817,7 +4853,7 @@ Seat 4: ZAVOROTNIJS showed [Ad 9h]
 Seat 5: LEHR showed [Kd Js]
 Seat 6: VAYSMAN showed [Qs 4c]
 
-PokerStars Hand #zggYpNg7CyI-0137: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20438s
+PokerStars Hand #zggYpNg7CyI-0138: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20438s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SEWARD (1155000 in chips)
 Seat 2: PALMA (425000 in chips)
@@ -4851,7 +4887,7 @@ Seat 4: LEHR showed [As Qd]
 Seat 5: VAYSMAN showed [6h 2d]
 Seat 6: SOVEREL showed [Ah 4h]
 
-PokerStars Hand #zggYpNg7CyI-0138: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20621s
+PokerStars Hand #zggYpNg7CyI-0139: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20621s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: PALMA (425000 in chips)
 Seat 2: ZAVOROTNIJS (2780000 in chips)
@@ -4890,7 +4926,7 @@ Seat 4: VAYSMAN showed [Qc Jc]
 Seat 5: SOVEREL showed [9c 8c]
 Seat 6: SEWARD showed [7c 2h]
 
-PokerStars Hand #zggYpNg7CyI-0139: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20768s
+PokerStars Hand #zggYpNg7CyI-0140: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20768s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: ZAVOROTNIJS (2780000 in chips)
 Seat 2: LEHR (1415000 in chips)
@@ -4923,7 +4959,7 @@ Seat 4: SOVEREL showed [8c 7c]
 Seat 5: SEWARD showed [Ad 3s]
 Seat 6: PALMA showed [Ac Kd]
 
-PokerStars Hand #zggYpNg7CyI-0140: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20850s
+PokerStars Hand #zggYpNg7CyI-0141: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20850s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LEHR (1415000 in chips)
 Seat 2: VAYSMAN (1060000 in chips)
@@ -4954,7 +4990,7 @@ Seat 4: SEWARD showed [Jc 6h]
 Seat 5: PALMA showed [Ks 5d]
 Seat 6: ZAVOROTNIJS showed [Kh Ts]
 
-PokerStars Hand #zggYpNg7CyI-0141: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20916s
+PokerStars Hand #zggYpNg7CyI-0142: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20916s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: VAYSMAN (1060000 in chips)
 Seat 2: SOVEREL (1565000 in chips)
@@ -4985,7 +5021,7 @@ Seat 4: PALMA showed [Js 8d]
 Seat 5: ZAVOROTNIJS showed [Jd 6s]
 Seat 6: LEHR
 
-PokerStars Hand #zggYpNg7CyI-0142: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20997s
+PokerStars Hand #zggYpNg7CyI-0143: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 20997s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SOVEREL (1565000 in chips)
 Seat 2: SEWARD (1055000 in chips)
@@ -5017,7 +5053,7 @@ Seat 4: ZAVOROTNIJS showed [Kc Qd]
 Seat 5: LEHR showed [Jc 4d]
 Seat 6: VAYSMAN showed [9d 2h]
 
-PokerStars Hand #zggYpNg7CyI-0143: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 21091s
+PokerStars Hand #zggYpNg7CyI-0144: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 21091s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: SEWARD (1055000 in chips)
 Seat 2: PALMA (505000 in chips)

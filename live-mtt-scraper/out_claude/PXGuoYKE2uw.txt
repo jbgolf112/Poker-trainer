@@ -2026,7 +2026,49 @@ Seat 4: KATZ showed [Ad 3h]
 Seat 5: PALMA showed [Qh 7d]
 Seat 6: LEHR showed [6s 5s]
 
-PokerStars Hand #PXGuoYKE2uw-0053: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10895s
+PokerStars Hand #PXGuoYKE2uw-0053: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10528s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: GHEBA (1325000 in chips)
+Seat 2: WANTMAN (475000 in chips)
+Seat 3: KATZ (245000 in chips)
+Seat 4: PALMA (370000 in chips)
+Seat 5: LEHR (165000 in chips)
+Seat 6: NEGREANU (840000 in chips)
+NEGREANU: posts the ante 15000
+LEHR: posts small blind 10000
+NEGREANU: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to WANTMAN [8s 4h]
+Dealt to KATZ [6s 4d]
+Dealt to PALMA [7c 6h]
+Dealt to LEHR [Kh 8c]
+Dealt to NEGREANU [As 9s]
+GHEBA: folds
+WANTMAN: folds
+KATZ: folds
+PALMA: folds
+LEHR: raises 160000 to 160000
+NEGREANU: calls 145000
+*** FLOP *** [3h Th Ac]
+LEHR: checks
+NEGREANU: checks
+*** TURN *** [3h Th Ac] [6c]
+LEHR: checks
+NEGREANU: checks
+*** RIVER *** [3h Th Ac 6c] [3s]
+LEHR: checks
+NEGREANU: bets 20000
+LEHR: calls 5000 and is all-in
+*** SUMMARY ***
+Board [3h Th Ac 6c 3s]
+Seat 1: GHEBA
+Seat 2: WANTMAN showed [8s 4h]
+Seat 3: KATZ showed [6s 4d]
+Seat 4: PALMA showed [7c 6h]
+Seat 5: LEHR showed [Kh 8c]
+Seat 6: NEGREANU showed [As 9s]
+
+PokerStars Hand #PXGuoYKE2uw-0054: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 10895s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (370000 in chips)
 Seat 2: NEGREANU (1090000 in chips)
@@ -2060,7 +2102,7 @@ Seat 3: GHEBA showed [8s 8c]
 Seat 4: WANTMAN showed [Qh 9c]
 Seat 5: KATZ showed [4s 2s]
 
-PokerStars Hand #PXGuoYKE2uw-0054: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11025s
+PokerStars Hand #PXGuoYKE2uw-0055: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11025s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (1175000 in chips)
 Seat 2: GHEBA (1240000 in chips)
@@ -2088,7 +2130,7 @@ Seat 3: WANTMAN showed [Kd 9s]
 Seat 4: KATZ showed [9h 2h]
 Seat 5: PALMA showed [Ad 4s]
 
-PokerStars Hand #PXGuoYKE2uw-0055: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11099s
+PokerStars Hand #PXGuoYKE2uw-0056: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11099s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (1240000 in chips)
 Seat 2: WANTMAN (405000 in chips)
@@ -2116,7 +2158,7 @@ Seat 3: KATZ showed [Qs 6d]
 Seat 4: PALMA showed [Kc 3h]
 Seat 5: NEGREANU showed [Qh 7d]
 
-PokerStars Hand #PXGuoYKE2uw-0056: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11170s
+PokerStars Hand #PXGuoYKE2uw-0057: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11170s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WANTMAN (405000 in chips)
 Seat 2: KATZ (190000 in chips)
@@ -2155,7 +2197,7 @@ Seat 3: PALMA showed [Jd 3s]
 Seat 4: NEGREANU showed [5h 5c]
 Seat 5: GHEBA showed [8c 3h]
 
-PokerStars Hand #PXGuoYKE2uw-0057: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11344s
+PokerStars Hand #PXGuoYKE2uw-0058: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11344s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: KATZ (190000 in chips)
 Seat 2: PALMA (400000 in chips)
@@ -2189,7 +2231,7 @@ Seat 3: NEGREANU showed [As Ah]
 Seat 4: GHEBA showed [7d 5d]
 Seat 5: WANTMAN showed [Jc 6h]
 
-PokerStars Hand #PXGuoYKE2uw-0058: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11462s
+PokerStars Hand #PXGuoYKE2uw-0059: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11462s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (400000 in chips)
 Seat 2: NEGREANU (1310000 in chips)
@@ -2219,7 +2261,7 @@ Seat 3: GHEBA showed [Kc Ts]
 Seat 4: WANTMAN showed [Ks Qc]
 Seat 5: KATZ showed [Ac 8s]
 
-PokerStars Hand #PXGuoYKE2uw-0059: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11558s
+PokerStars Hand #PXGuoYKE2uw-0060: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11558s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (1310000 in chips)
 Seat 2: GHEBA (1175000 in chips)
@@ -2246,7 +2288,7 @@ Seat 3: WANTMAN showed [Jh 9s]
 Seat 4: KATZ showed [Kd 9c]
 Seat 5: PALMA
 
-PokerStars Hand #PXGuoYKE2uw-0060: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11628s
+PokerStars Hand #PXGuoYKE2uw-0061: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11628s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (1175000 in chips)
 Seat 2: WANTMAN (465000 in chips)
@@ -2274,7 +2316,7 @@ Seat 3: KATZ showed [7d 5s]
 Seat 4: PALMA showed [Ah 8s]
 Seat 5: NEGREANU showed [Qh 6d]
 
-PokerStars Hand #PXGuoYKE2uw-0061: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11683s
+PokerStars Hand #PXGuoYKE2uw-0062: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 11683s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WANTMAN (465000 in chips)
 Seat 2: KATZ (130000 in chips)
@@ -2320,7 +2362,7 @@ Seat 3: PALMA showed [7c 5h]
 Seat 4: NEGREANU showed [Qc Jc]
 Seat 5: GHEBA showed [Kd Qh]
 
-PokerStars Hand #PXGuoYKE2uw-0062: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12043s
+PokerStars Hand #PXGuoYKE2uw-0063: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12043s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: KATZ (130000 in chips)
 Seat 2: PALMA (330000 in chips)
@@ -2348,7 +2390,7 @@ Seat 3: NEGREANU showed [5d 3c]
 Seat 4: GHEBA showed [As 3h]
 Seat 5: WANTMAN showed [Kh 8d]
 
-PokerStars Hand #PXGuoYKE2uw-0063: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12117s
+PokerStars Hand #PXGuoYKE2uw-0064: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12117s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (330000 in chips)
 Seat 2: NEGREANU (1645000 in chips)
@@ -2376,7 +2418,7 @@ Seat 3: GHEBA showed [Td 4c]
 Seat 4: WANTMAN showed [Ah 8s]
 Seat 5: KATZ showed [4h 2d]
 
-PokerStars Hand #PXGuoYKE2uw-0064: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12166s
+PokerStars Hand #PXGuoYKE2uw-0065: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12166s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (1645000 in chips)
 Seat 2: GHEBA (1015000 in chips)
@@ -2404,7 +2446,7 @@ Seat 3: WANTMAN showed [7h 2d]
 Seat 4: KATZ showed [7d 3c]
 Seat 5: PALMA showed [Js 6c]
 
-PokerStars Hand #PXGuoYKE2uw-0065: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12228s
+PokerStars Hand #PXGuoYKE2uw-0066: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12228s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (1055000 in chips)
 Seat 2: WANTMAN (250000 in chips)
@@ -2431,7 +2473,7 @@ Seat 3: KATZ showed [9d 4d]
 Seat 4: PALMA showed [6c 2d]
 Seat 5: NEGREANU showed [7s 7c]
 
-PokerStars Hand #PXGuoYKE2uw-0066: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12277s
+PokerStars Hand #PXGuoYKE2uw-0067: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/15000) - video 12277s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WANTMAN (250000 in chips)
 Seat 2: KATZ (130000 in chips)
@@ -2468,7 +2510,7 @@ Seat 3: PALMA showed [Th 7d]
 Seat 4: NEGREANU showed [Ts 3d]
 Seat 5: GHEBA showed [Qd Tc]
 
-PokerStars Hand #PXGuoYKE2uw-0067: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13171s
+PokerStars Hand #PXGuoYKE2uw-0068: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13171s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (330000 in chips)
 Seat 2: NEGREANU (1610000 in chips)
@@ -2503,7 +2545,7 @@ Seat 3: GHEBA showed [6c 4h]
 Seat 4: WANTMAN showed [Kh 5c]
 Seat 5: KATZ showed [9d 8d]
 
-PokerStars Hand #PXGuoYKE2uw-0068: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13323s
+PokerStars Hand #PXGuoYKE2uw-0069: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13323s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (1500000 in chips)
 Seat 2: GHEBA (890000 in chips)
@@ -2541,7 +2583,7 @@ Seat 3: WANTMAN showed [Kd Js]
 Seat 4: KATZ showed [7c 6c]
 Seat 5: PALMA showed [Ac Td]
 
-PokerStars Hand #PXGuoYKE2uw-0069: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13543s
+PokerStars Hand #PXGuoYKE2uw-0070: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13543s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (580000 in chips)
 Seat 2: WANTMAN (450000 in chips)
@@ -2568,7 +2610,7 @@ Seat 3: KATZ showed [9h 6h]
 Seat 4: PALMA showed [Qd 2c]
 Seat 5: NEGREANU showed [Qc Td]
 
-PokerStars Hand #PXGuoYKE2uw-0070: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13620s
+PokerStars Hand #PXGuoYKE2uw-0071: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13620s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WANTMAN (450000 in chips)
 Seat 2: KATZ (210000 in chips)
@@ -2606,7 +2648,7 @@ Seat 3: PALMA showed [Js Tc]
 Seat 4: NEGREANU showed [Kc 9h]
 Seat 5: GHEBA showed [8s 5s]
 
-PokerStars Hand #PXGuoYKE2uw-0071: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13780s
+PokerStars Hand #PXGuoYKE2uw-0072: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13780s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: KATZ (210000 in chips)
 Seat 2: PALMA (810000 in chips)
@@ -2644,7 +2686,7 @@ Seat 3: NEGREANU showed [Qc Tc]
 Seat 4: GHEBA showed [Qs 3h]
 Seat 5: WANTMAN showed [Kd 4c]
 
-PokerStars Hand #PXGuoYKE2uw-0072: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13971s
+PokerStars Hand #PXGuoYKE2uw-0073: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 13971s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (740000 in chips)
 Seat 2: NEGREANU (1580000 in chips)
@@ -2677,7 +2719,7 @@ Seat 3: GHEBA showed [Kh 8d]
 Seat 4: WANTMAN showed [Ah 4h]
 Seat 5: KATZ showed [Ks 5s]
 
-PokerStars Hand #PXGuoYKE2uw-0073: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14274s
+PokerStars Hand #PXGuoYKE2uw-0074: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14274s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (1640000 in chips)
 Seat 2: GHEBA (480000 in chips)
@@ -2713,7 +2755,7 @@ Seat 3: WANTMAN showed [6d 2s]
 Seat 4: PALMA showed [Jh Jd]
 Seat 5: MATEOS showed [6h 5h]
 
-PokerStars Hand #PXGuoYKE2uw-0074: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14441s
+PokerStars Hand #PXGuoYKE2uw-0075: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14441s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GHEBA (1000000 in chips)
 Seat 2: WANTMAN (620000 in chips)
@@ -2741,7 +2783,7 @@ Seat 3: PALMA showed [5s 3c]
 Seat 4: MATEOS showed [Ac 9s]
 Seat 5: NEGREANU showed [7s 2d]
 
-PokerStars Hand #PXGuoYKE2uw-0075: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14501s
+PokerStars Hand #PXGuoYKE2uw-0076: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14501s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WANTMAN (620000 in chips)
 Seat 2: PALMA (200000 in chips)
@@ -2769,7 +2811,7 @@ Seat 3: MATEOS showed [Kc Js]
 Seat 4: NEGREANU showed [7c 2c]
 Seat 5: GHEBA showed [8d 6s]
 
-PokerStars Hand #PXGuoYKE2uw-0076: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14577s
+PokerStars Hand #PXGuoYKE2uw-0077: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14577s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PALMA (200000 in chips)
 Seat 2: MATEOS (445000 in chips)
@@ -2798,7 +2840,7 @@ Seat 3: NEGREANU showed [Jh 3d]
 Seat 4: GHEBA showed [Ah 8s]
 Seat 5: WANTMAN showed [As 3h]
 
-PokerStars Hand #PXGuoYKE2uw-0077: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14659s
+PokerStars Hand #PXGuoYKE2uw-0078: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14659s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MATEOS (445000 in chips)
 Seat 2: NEGREANU (1590000 in chips)
@@ -2827,7 +2869,7 @@ Seat 3: GHEBA showed [9h 5d]
 Seat 4: WANTMAN showed [Qh 6s]
 Seat 5: PALMA showed [Ac Js]
 
-PokerStars Hand #PXGuoYKE2uw-0078: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14735s
+PokerStars Hand #PXGuoYKE2uw-0079: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 14735s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: NEGREANU (1680000 in chips)
 Seat 2: GHEBA (950000 in chips)
@@ -2865,7 +2907,7 @@ Seat 3: WANTMAN showed [Js 5c]
 Seat 4: PALMA showed [As Qd]
 Seat 5: MATEOS showed [Ad 4h]
 
-PokerStars Hand #PXGuoYKE2uw-0079: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15230s
+PokerStars Hand #PXGuoYKE2uw-0080: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15230s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: GHEBA (950000 in chips)
 Seat 2: WANTMAN (620000 in chips)
@@ -2889,7 +2931,7 @@ Seat 2: WANTMAN showed [Ad Tc]
 Seat 3: MATEOS showed [Jc 7h]
 Seat 4: NEGREANU showed [7c 3d]
 
-PokerStars Hand #PXGuoYKE2uw-0080: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15339s
+PokerStars Hand #PXGuoYKE2uw-0081: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15339s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WANTMAN (670000 in chips)
 Seat 2: MATEOS (355000 in chips)
@@ -2913,7 +2955,7 @@ Seat 2: MATEOS showed [Ac Th]
 Seat 3: NEGREANU showed [Ah 6c]
 Seat 4: GHEBA showed [5h 2s]
 
-PokerStars Hand #PXGuoYKE2uw-0081: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15419s
+PokerStars Hand #PXGuoYKE2uw-0082: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15419s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: MATEOS (405000 in chips)
 Seat 2: NEGREANU (1880000 in chips)
@@ -2937,7 +2979,7 @@ Seat 2: NEGREANU showed [As 5s]
 Seat 3: GHEBA showed [6s 4s]
 Seat 4: WANTMAN showed [Tc 8s]
 
-PokerStars Hand #PXGuoYKE2uw-0082: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15527s
+PokerStars Hand #PXGuoYKE2uw-0083: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15527s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: NEGREANU (1930000 in chips)
 Seat 2: GHEBA (900000 in chips)
@@ -2974,7 +3016,7 @@ Seat 2: GHEBA showed [Ad 8d]
 Seat 3: WANTMAN showed [As 7h]
 Seat 4: MATEOS showed [Qc Ts]
 
-PokerStars Hand #PXGuoYKE2uw-0083: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15831s
+PokerStars Hand #PXGuoYKE2uw-0084: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (10000/20000) - video 15831s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: GHEBA (1035000 in chips)
 Seat 2: WANTMAN (620000 in chips)
@@ -3009,7 +3051,7 @@ Seat 2: WANTMAN showed [Th 9h]
 Seat 3: MATEOS showed [Jc 6c]
 Seat 4: NEGREANU showed [Ts 7d]
 
-PokerStars Hand #PXGuoYKE2uw-0084: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16790s
+PokerStars Hand #PXGuoYKE2uw-0085: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16790s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: COLEMAN (140000 in chips)
 Seat 2: WILSON (665000 in chips)
@@ -3035,7 +3077,7 @@ Seat 3: SEWARD showed [As Ac]
 Seat 4: LONIS showed [Ts 6h]
 Seat 5: PERRY showed [Ah 4h]
 
-PokerStars Hand #PXGuoYKE2uw-0085: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16864s
+PokerStars Hand #PXGuoYKE2uw-0086: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16864s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WILSON (665000 in chips)
 Seat 2: SEWARD (1680000 in chips)
@@ -3063,7 +3105,7 @@ Seat 3: LONIS showed [Ad Td]
 Seat 4: PERRY showed [8s 3c]
 Seat 5: COLEMAN showed [8h 7c]
 
-PokerStars Hand #PXGuoYKE2uw-0086: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16994s
+PokerStars Hand #PXGuoYKE2uw-0087: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 16994s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SEWARD (1680000 in chips)
 Seat 2: LONIS (685000 in chips)
@@ -3090,7 +3132,7 @@ Seat 3: PERRY
 Seat 4: COLEMAN showed [8d 6h]
 Seat 5: WILSON showed [7d 4s]
 
-PokerStars Hand #PXGuoYKE2uw-0087: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17045s
+PokerStars Hand #PXGuoYKE2uw-0088: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17045s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LONIS (685000 in chips)
 Seat 2: PERRY (520000 in chips)
@@ -3117,7 +3159,7 @@ Seat 3: COLEMAN showed [Kh 4d]
 Seat 4: WILSON showed [9c 4h]
 Seat 5: SEWARD showed [Qh 8h]
 
-PokerStars Hand #PXGuoYKE2uw-0088: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17148s
+PokerStars Hand #PXGuoYKE2uw-0089: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17148s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PERRY (520000 in chips)
 Seat 2: COLEMAN (75000 in chips)
@@ -3155,7 +3197,7 @@ Seat 3: WILSON showed [Ad 7h]
 Seat 4: SEWARD showed [Kh 4c]
 Seat 5: LONIS showed [Ah 4s]
 
-PokerStars Hand #PXGuoYKE2uw-0089: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17379s
+PokerStars Hand #PXGuoYKE2uw-0090: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17379s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: COLEMAN (75000 in chips)
 Seat 2: WILSON (600000 in chips)
@@ -3189,7 +3231,7 @@ Seat 3: SEWARD showed [5d 2c]
 Seat 4: LONIS showed [Kd 7c]
 Seat 5: PERRY showed [8h 4d]
 
-PokerStars Hand #PXGuoYKE2uw-0090: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17530s
+PokerStars Hand #PXGuoYKE2uw-0091: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17530s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WILSON (600000 in chips)
 Seat 2: SEWARD (1640000 in chips)
@@ -3216,7 +3258,7 @@ Seat 3: LONIS showed [Td Tc]
 Seat 4: PERRY
 Seat 5: COLEMAN showed [6c 4d]
 
-PokerStars Hand #PXGuoYKE2uw-0091: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17683s
+PokerStars Hand #PXGuoYKE2uw-0092: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17683s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: SEWARD (1640000 in chips)
 Seat 2: LONIS (795000 in chips)
@@ -3255,7 +3297,7 @@ Seat 3: PERRY showed [Ts Tc]
 Seat 4: COLEMAN showed [Ah 4h]
 Seat 5: WILSON showed [Kh 8d]
 
-PokerStars Hand #PXGuoYKE2uw-0092: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17905s
+PokerStars Hand #PXGuoYKE2uw-0093: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 17905s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LONIS (680000 in chips)
 Seat 2: PERRY (455000 in chips)
@@ -3290,7 +3332,7 @@ Seat 3: COLEMAN showed [As Ks]
 Seat 4: WILSON showed [Kd 5s]
 Seat 5: SEWARD showed [Ah Qs]
 
-PokerStars Hand #PXGuoYKE2uw-0093: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18051s
+PokerStars Hand #PXGuoYKE2uw-0094: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18051s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: PERRY (455000 in chips)
 Seat 2: COLEMAN (310000 in chips)
@@ -3318,7 +3360,7 @@ Seat 3: WILSON showed [Qd 9c]
 Seat 4: SEWARD showed [Jh 7d]
 Seat 5: LONIS showed [7s 3h]
 
-PokerStars Hand #PXGuoYKE2uw-0094: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18148s
+PokerStars Hand #PXGuoYKE2uw-0095: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18148s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: COLEMAN (310000 in chips)
 Seat 2: WILSON (535000 in chips)
@@ -3346,7 +3388,7 @@ Seat 3: SEWARD showed [Ac Jd]
 Seat 4: LONIS
 Seat 5: PERRY showed [Qs 6h]
 
-PokerStars Hand #PXGuoYKE2uw-0095: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18358s
+PokerStars Hand #PXGuoYKE2uw-0096: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18358s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SEWARD (1840000 in chips)
 Seat 2: PERRY (390000 in chips)
@@ -3377,7 +3419,7 @@ Seat 2: PERRY showed [6d 3d]
 Seat 3: COLEMAN showed [9s 7s]
 Seat 4: WILSON showed [6s 5s]
 
-PokerStars Hand #PXGuoYKE2uw-0096: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18505s
+PokerStars Hand #PXGuoYKE2uw-0097: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18505s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: PERRY (390000 in chips)
 Seat 2: COLEMAN (245000 in chips)
@@ -3412,7 +3454,7 @@ Seat 2: COLEMAN showed [7c 2s]
 Seat 3: WILSON showed [2d 2c]
 Seat 4: SEWARD showed [8d 6c]
 
-PokerStars Hand #PXGuoYKE2uw-0097: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18709s
+PokerStars Hand #PXGuoYKE2uw-0098: Tournament #1, Poker Masters Event #9 $25,000 No Limit Hold'em Day 1 with Daniel Negreanu & Adrian Mateos - Level I (15000/25000) - video 18709s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: COLEMAN (245000 in chips)
 Seat 2: WILSON (445000 in chips)

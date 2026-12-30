@@ -1174,7 +1174,30 @@ Seat 1: AUSMUS showed [8s 5s]
 Seat 2: FOXEN showed [As 8d]
 Seat 3: PAN showed [Jc 7s]
 
-PokerStars Hand #bpc-ZVAeP_g-0050: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 4816s
+PokerStars Hand #bpc-ZVAeP_g-0050: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 4738s
+Table 'pokergo' 9-max Seat #1 is the button
+Seat 1: FOXEN (6850000 in chips)
+Seat 2: PAN (640000 in chips)
+Seat 3: AUSMUS (1265000 in chips)
+AUSMUS: posts the ante 80000
+PAN: posts small blind 40000
+AUSMUS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to FOXEN [Kc 8c]
+Dealt to PAN [Ac 9s]
+Dealt to AUSMUS [Qc 2d]
+FOXEN: raises 1185000 to 1185000
+PAN: calls 600000 and is all-in
+AUSMUS: folds
+*** FLOP *** [Ad 9d 4h]
+FOXEN: checks
+*** SUMMARY ***
+Board [Ad 9d 4h]
+Seat 1: FOXEN showed [Kc 8c]
+Seat 2: PAN showed [Ac 9s]
+Seat 3: AUSMUS showed [Qc 2d]
+
+PokerStars Hand #bpc-ZVAeP_g-0051: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 4816s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1440000 in chips)
 Seat 2: AUSMUS (1105000 in chips)
@@ -1193,7 +1216,7 @@ Seat 1: PAN showed [Jc 6c]
 Seat 2: AUSMUS showed [4d 3h]
 Seat 3: FOXEN showed [3s 3d]
 
-PokerStars Hand #bpc-ZVAeP_g-0051: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 4967s
+PokerStars Hand #bpc-ZVAeP_g-0052: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 4967s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1065000 in chips)
 Seat 2: FOXEN (6250000 in chips)
@@ -1213,7 +1236,7 @@ Seat 1: AUSMUS showed [5c 2h]
 Seat 2: FOXEN showed [Ts Tc]
 Seat 3: PAN showed [Jc 3d]
 
-PokerStars Hand #bpc-ZVAeP_g-0052: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5020s
+PokerStars Hand #bpc-ZVAeP_g-0053: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5020s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (6410000 in chips)
 Seat 2: PAN (1280000 in chips)
@@ -1233,7 +1256,7 @@ Seat 1: FOXEN showed [8d 5h]
 Seat 2: PAN showed [Jd 2c]
 Seat 3: AUSMUS showed [9d 3s]
 
-PokerStars Hand #bpc-ZVAeP_g-0053: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5058s
+PokerStars Hand #bpc-ZVAeP_g-0054: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5058s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1240000 in chips)
 Seat 2: AUSMUS (905000 in chips)
@@ -1259,7 +1282,7 @@ Seat 1: PAN showed [Ac 9h]
 Seat 2: AUSMUS showed [Jh Ts]
 Seat 3: FOXEN showed [9d 5d]
 
-PokerStars Hand #bpc-ZVAeP_g-0054: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5206s
+PokerStars Hand #bpc-ZVAeP_g-0055: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5206s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (865000 in chips)
 Seat 2: FOXEN (7100000 in chips)
@@ -1285,7 +1308,7 @@ Seat 1: AUSMUS showed [8c 5h]
 Seat 2: FOXEN showed [Jd 7c]
 Seat 3: PAN showed [Ah Kc]
 
-PokerStars Hand #bpc-ZVAeP_g-0055: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5309s
+PokerStars Hand #bpc-ZVAeP_g-0056: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5309s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (6390000 in chips)
 Seat 2: PAN (1500000 in chips)
@@ -1305,7 +1328,7 @@ Seat 1: FOXEN showed [9s 5h]
 Seat 2: PAN showed [6c 4s]
 Seat 3: AUSMUS showed [Qh 8c]
 
-PokerStars Hand #bpc-ZVAeP_g-0056: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5356s
+PokerStars Hand #bpc-ZVAeP_g-0057: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5356s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1460000 in chips)
 Seat 2: AUSMUS (705000 in chips)
@@ -1324,7 +1347,7 @@ Seat 1: PAN showed [Ac 4d]
 Seat 2: AUSMUS showed [6h 5s]
 Seat 3: FOXEN showed [4h 3c]
 
-PokerStars Hand #bpc-ZVAeP_g-0057: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5410s
+PokerStars Hand #bpc-ZVAeP_g-0058: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5410s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (665000 in chips)
 Seat 2: FOXEN (6630000 in chips)
@@ -1344,7 +1367,7 @@ Seat 1: AUSMUS showed [8d 6c]
 Seat 2: FOXEN showed [Jd 9s]
 Seat 3: PAN showed [Jh 9d]
 
-PokerStars Hand #bpc-ZVAeP_g-0058: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5467s
+PokerStars Hand #bpc-ZVAeP_g-0059: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5467s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (6790000 in chips)
 Seat 2: PAN (1300000 in chips)
@@ -1364,7 +1387,7 @@ Seat 1: FOXEN showed [9d 8c]
 Seat 2: PAN showed [Kd Ts]
 Seat 3: AUSMUS showed [6d 2s]
 
-PokerStars Hand #bpc-ZVAeP_g-0059: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5521s
+PokerStars Hand #bpc-ZVAeP_g-0060: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5521s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1260000 in chips)
 Seat 2: AUSMUS (505000 in chips)
@@ -1383,7 +1406,7 @@ Seat 1: PAN showed [Ad Ts]
 Seat 2: AUSMUS
 Seat 3: FOXEN showed [Qs 2c]
 
-PokerStars Hand #bpc-ZVAeP_g-0060: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5551s
+PokerStars Hand #bpc-ZVAeP_g-0061: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5551s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (465000 in chips)
 Seat 2: FOXEN (6830000 in chips)
@@ -1403,7 +1426,7 @@ Seat 1: AUSMUS showed [9c 4h]
 Seat 2: FOXEN showed [Th 6s]
 Seat 3: PAN showed [Js 5s]
 
-PokerStars Hand #bpc-ZVAeP_g-0061: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5610s
+PokerStars Hand #bpc-ZVAeP_g-0062: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5610s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (6990000 in chips)
 Seat 2: PAN (1300000 in chips)
@@ -1423,7 +1446,7 @@ Seat 1: FOXEN showed [8c 5d]
 Seat 2: PAN showed [Jc 8s]
 Seat 3: AUSMUS showed [Th 7d]
 
-PokerStars Hand #bpc-ZVAeP_g-0062: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5688s
+PokerStars Hand #bpc-ZVAeP_g-0063: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5688s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1260000 in chips)
 Seat 2: AUSMUS (305000 in chips)
@@ -1443,7 +1466,7 @@ Seat 1: PAN showed [Js 6c]
 Seat 2: AUSMUS showed [8h 5h]
 Seat 3: FOXEN showed [5s 2c]
 
-PokerStars Hand #bpc-ZVAeP_g-0063: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5731s
+PokerStars Hand #bpc-ZVAeP_g-0064: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5731s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (465000 in chips)
 Seat 2: FOXEN (7030000 in chips)
@@ -1463,7 +1486,7 @@ Seat 1: AUSMUS showed [As 4d]
 Seat 2: FOXEN showed [Ts 3c]
 Seat 3: PAN showed [9s 7d]
 
-PokerStars Hand #bpc-ZVAeP_g-0064: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5966s
+PokerStars Hand #bpc-ZVAeP_g-0065: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (40000/80000) - video 5966s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1080000 in chips)
 Seat 2: FOXEN (6615000 in chips)
@@ -1483,7 +1506,7 @@ Seat 1: AUSMUS showed [9h 3c]
 Seat 2: FOXEN showed [9c 6d]
 Seat 3: PAN showed [Qc Ts]
 
-PokerStars Hand #bpc-ZVAeP_g-0065: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6121s
+PokerStars Hand #bpc-ZVAeP_g-0066: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6121s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (6775000 in chips)
 Seat 2: PAN (900000 in chips)
@@ -1503,7 +1526,7 @@ Seat 1: FOXEN showed [As 5s]
 Seat 2: PAN showed [Qs 4h]
 Seat 3: AUSMUS showed [8h 7c]
 
-PokerStars Hand #bpc-ZVAeP_g-0066: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6168s
+PokerStars Hand #bpc-ZVAeP_g-0067: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6168s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (850000 in chips)
 Seat 2: AUSMUS (875000 in chips)
@@ -1522,7 +1545,7 @@ Seat 1: PAN showed [9h 5h]
 Seat 2: AUSMUS showed [Jh 4s]
 Seat 3: FOXEN showed [8d 6c]
 
-PokerStars Hand #bpc-ZVAeP_g-0067: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6214s
+PokerStars Hand #bpc-ZVAeP_g-0068: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6214s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (825000 in chips)
 Seat 2: FOXEN (7075000 in chips)
@@ -1548,7 +1571,7 @@ Seat 1: AUSMUS showed [Qd 7s]
 Seat 2: FOXEN showed [Qc 3s]
 Seat 3: PAN showed [Ad 7c]
 
-PokerStars Hand #bpc-ZVAeP_g-0068: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6313s
+PokerStars Hand #bpc-ZVAeP_g-0069: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6313s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (6325000 in chips)
 Seat 2: PAN (1600000 in chips)
@@ -1567,7 +1590,7 @@ Seat 1: FOXEN showed [6d 2c]
 Seat 2: PAN showed [4h 3h]
 Seat 3: AUSMUS showed [Qs 7d]
 
-PokerStars Hand #bpc-ZVAeP_g-0069: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6368s
+PokerStars Hand #bpc-ZVAeP_g-0070: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6368s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1550000 in chips)
 Seat 2: AUSMUS (875000 in chips)
@@ -1588,7 +1611,7 @@ Seat 1: PAN showed [7c 6c]
 Seat 2: AUSMUS showed [Th Tc]
 Seat 3: FOXEN showed [Jd 3s]
 
-PokerStars Hand #bpc-ZVAeP_g-0070: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6426s
+PokerStars Hand #bpc-ZVAeP_g-0071: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6426s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1075000 in chips)
 Seat 2: FOXEN (6125000 in chips)
@@ -1608,7 +1631,7 @@ Seat 1: AUSMUS showed [6c 2c]
 Seat 2: FOXEN showed [Qs 3c]
 Seat 3: PAN showed [Ts 9c]
 
-PokerStars Hand #bpc-ZVAeP_g-0071: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6531s
+PokerStars Hand #bpc-ZVAeP_g-0072: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6531s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1300000 in chips)
 Seat 2: AUSMUS (875000 in chips)
@@ -1635,7 +1658,7 @@ Seat 1: PAN showed [Ts 2d]
 Seat 2: AUSMUS showed [9h 7h]
 Seat 3: FOXEN showed [Ks Kh]
 
-PokerStars Hand #bpc-ZVAeP_g-0072: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6652s
+PokerStars Hand #bpc-ZVAeP_g-0073: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6652s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1850000 in chips)
 Seat 2: FOXEN (5600000 in chips)
@@ -1655,7 +1678,7 @@ Seat 1: AUSMUS showed [Qh 3s]
 Seat 2: FOXEN showed [Ts 5s]
 Seat 3: PAN showed [Kd 6d]
 
-PokerStars Hand #bpc-ZVAeP_g-0073: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6727s
+PokerStars Hand #bpc-ZVAeP_g-0074: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6727s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (5800000 in chips)
 Seat 2: PAN (1100000 in chips)
@@ -1681,7 +1704,7 @@ Seat 1: FOXEN showed [8d 6s]
 Seat 2: PAN showed [Jh 4h]
 Seat 3: AUSMUS showed [6c 5c]
 
-PokerStars Hand #bpc-ZVAeP_g-0074: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6840s
+PokerStars Hand #bpc-ZVAeP_g-0075: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6840s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1050000 in chips)
 Seat 2: AUSMUS (2200000 in chips)
@@ -1700,7 +1723,7 @@ Seat 1: PAN showed [8s 4s]
 Seat 2: AUSMUS showed [Ks 2h]
 Seat 3: FOXEN showed [Ts 7c]
 
-PokerStars Hand #bpc-ZVAeP_g-0075: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6888s
+PokerStars Hand #bpc-ZVAeP_g-0076: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6888s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (2150000 in chips)
 Seat 2: FOXEN (5550000 in chips)
@@ -1721,7 +1744,7 @@ Seat 1: AUSMUS showed [Js 2h]
 Seat 2: FOXEN showed [8h 5d]
 Seat 3: PAN showed [Ad 8s]
 
-PokerStars Hand #bpc-ZVAeP_g-0076: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6963s
+PokerStars Hand #bpc-ZVAeP_g-0077: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 6963s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (5450000 in chips)
 Seat 2: PAN (1150000 in chips)
@@ -1750,7 +1773,7 @@ Seat 1: FOXEN showed [5h 3s]
 Seat 2: PAN showed [Ks 5c]
 Seat 3: AUSMUS showed [8c 7c]
 
-PokerStars Hand #bpc-ZVAeP_g-0077: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 7117s
+PokerStars Hand #bpc-ZVAeP_g-0078: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 7117s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PAN (1100000 in chips)
 Seat 2: AUSMUS (1750000 in chips)
@@ -1769,7 +1792,7 @@ Seat 1: PAN showed [9d 8h]
 Seat 2: AUSMUS showed [Kh 7d]
 Seat 3: FOXEN showed [Qd Jh]
 
-PokerStars Hand #bpc-ZVAeP_g-0078: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 7184s
+PokerStars Hand #bpc-ZVAeP_g-0079: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 7184s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1700000 in chips)
 Seat 2: FOXEN (5950000 in chips)
@@ -1788,7 +1811,7 @@ Seat 1: AUSMUS
 Seat 2: FOXEN showed [Kd 9s]
 Seat 3: PAN showed [Tc 9c]
 
-PokerStars Hand #bpc-ZVAeP_g-0079: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 7590s
+PokerStars Hand #bpc-ZVAeP_g-0080: Tournament #1, SUPERSTARS BATTLE! Alex Foxen & Jeremy Ausmus Headline USPO Event #7 Final Table! - Level I (50000/100000) - video 7590s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1500000 in chips)
 Seat 2: FOXEN (7250000 in chips)

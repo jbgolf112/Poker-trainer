@@ -1458,7 +1458,45 @@ Seat 4: BREWER showed [5s 4s]
 Seat 5: WINTER showed [Ts 7h]
 Seat 6: GIERSE showed [7s 3c]
 
-PokerStars Hand #q9P9HjrupDU-0041: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6075s
+PokerStars Hand #q9P9HjrupDU-0041: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 5867s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: LASKOWITZ (1515000 in chips)
+Seat 2: YAROSHEVSKYY (635000 in chips)
+Seat 3: BREWER (375000 in chips)
+Seat 4: WINTER (770000 in chips)
+Seat 5: GIERSE (1940000 in chips)
+Seat 6: AUSMUS (965000 in chips)
+AUSMUS: posts the ante 30000
+GIERSE: posts small blind 15000
+AUSMUS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LASKOWITZ [Jc 5h]
+Dealt to YAROSHEVSKYY [Qc 2h]
+Dealt to BREWER [6h 2d]
+Dealt to WINTER [Qh Qd]
+Dealt to GIERSE [Ah Js]
+Dealt to AUSMUS [Ad Ts]
+LASKOWITZ: folds
+YAROSHEVSKYY: folds
+BREWER: folds
+WINTER: raises 65000 to 65000
+GIERSE: raises 935000 to 935000
+AUSMUS: folds
+WINTER: calls 705000 and is all-in
+*** FLOP *** [Td 8h Kd]
+GIERSE: checks
+*** TURN *** [Td 8h Kd] [Kh]
+GIERSE: checks
+*** SUMMARY ***
+Board [Td 8h Kd Kh]
+Seat 1: LASKOWITZ showed [Jc 5h]
+Seat 2: YAROSHEVSKYY showed [Qc 2h]
+Seat 3: BREWER showed [6h 2d]
+Seat 4: WINTER showed [Qh Qd]
+Seat 5: GIERSE showed [Ah Js]
+Seat 6: AUSMUS showed [Ad Ts]
+
+PokerStars Hand #q9P9HjrupDU-0042: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6075s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: YAROSHEVSKYY (635000 in chips)
 Seat 2: BREWER (375000 in chips)
@@ -1491,7 +1529,7 @@ Seat 4: GIERSE showed [Jh 3d]
 Seat 5: AUSMUS showed [Kc 6h]
 Seat 6: LASKOWITZ showed [Ac Jc]
 
-PokerStars Hand #q9P9HjrupDU-0042: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6196s
+PokerStars Hand #q9P9HjrupDU-0043: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6196s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BREWER (375000 in chips)
 Seat 2: WINTER (1600000 in chips)
@@ -1530,7 +1568,7 @@ Seat 4: AUSMUS showed [9h 9d]
 Seat 5: LASKOWITZ showed [Tc 4s]
 Seat 6: YAROSHEVSKYY showed [Ac 3d]
 
-PokerStars Hand #q9P9HjrupDU-0043: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6471s
+PokerStars Hand #q9P9HjrupDU-0044: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6471s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: GIERSE (1060000 in chips)
 Seat 2: AUSMUS (1060000 in chips)
@@ -1567,7 +1605,7 @@ Seat 4: YAROSHEVSKYY showed [9h 3h]
 Seat 5: BREWER showed [8d 2d]
 Seat 6: WINTER showed [Qh Js]
 
-PokerStars Hand #q9P9HjrupDU-0044: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6657s
+PokerStars Hand #q9P9HjrupDU-0045: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6657s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: AUSMUS (1175000 in chips)
 Seat 2: LASKOWITZ (1530000 in chips)
@@ -1610,7 +1648,7 @@ Seat 4: BREWER showed [7h 6d]
 Seat 5: WINTER showed [9h 5h]
 Seat 6: GIERSE showed [Ah 3s]
 
-PokerStars Hand #q9P9HjrupDU-0045: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6983s
+PokerStars Hand #q9P9HjrupDU-0046: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 6983s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LASKOWITZ (1955000 in chips)
 Seat 2: YAROSHEVSKYY (560000 in chips)
@@ -1654,7 +1692,7 @@ Seat 4: WINTER showed [Ah Ac]
 Seat 5: GIERSE showed [Ts Td]
 Seat 6: AUSMUS showed [Kh 4h]
 
-PokerStars Hand #q9P9HjrupDU-0046: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7333s
+PokerStars Hand #q9P9HjrupDU-0047: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7333s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: YAROSHEVSKYY (560000 in chips)
 Seat 2: BREWER (270000 in chips)
@@ -1685,7 +1723,7 @@ Seat 4: GIERSE showed [5s 3s]
 Seat 5: AUSMUS showed [6d 4h]
 Seat 6: LASKOWITZ
 
-PokerStars Hand #q9P9HjrupDU-0047: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7402s
+PokerStars Hand #q9P9HjrupDU-0048: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7402s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BREWER (270000 in chips)
 Seat 2: WINTER (1980000 in chips)
@@ -1726,7 +1764,7 @@ Seat 4: AUSMUS showed [5d 4h]
 Seat 5: LASKOWITZ showed [9d 5h]
 Seat 6: YAROSHEVSKYY showed [Qd 4d]
 
-PokerStars Hand #q9P9HjrupDU-0048: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7531s
+PokerStars Hand #q9P9HjrupDU-0049: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7531s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WINTER (1915000 in chips)
 Seat 2: GIERSE (635000 in chips)
@@ -1757,7 +1795,7 @@ Seat 4: LASKOWITZ showed [Kd 3d]
 Seat 5: YAROSHEVSKYY
 Seat 6: BREWER showed [6s 5d]
 
-PokerStars Hand #q9P9HjrupDU-0049: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7601s
+PokerStars Hand #q9P9HjrupDU-0050: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7601s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: GIERSE (710000 in chips)
 Seat 2: AUSMUS (1100000 in chips)
@@ -1787,7 +1825,7 @@ Seat 4: YAROSHEVSKYY showed [4c 2d]
 Seat 5: BREWER showed [6c 2h]
 Seat 6: WINTER showed [8h 2s]
 
-PokerStars Hand #q9P9HjrupDU-0050: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7643s
+PokerStars Hand #q9P9HjrupDU-0051: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7643s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: AUSMUS (1100000 in chips)
 Seat 2: LASKOWITZ (1640000 in chips)
@@ -1819,7 +1857,7 @@ Seat 4: BREWER showed [Kh 9s]
 Seat 5: WINTER showed [Qs 4d]
 Seat 6: GIERSE showed [Jc 4s]
 
-PokerStars Hand #q9P9HjrupDU-0051: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7695s
+PokerStars Hand #q9P9HjrupDU-0052: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7695s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LASKOWITZ (1715000 in chips)
 Seat 2: YAROSHEVSKYY (625000 in chips)
@@ -1858,7 +1896,7 @@ Seat 4: WINTER showed [Js 2s]
 Seat 5: GIERSE showed [9c 8s]
 Seat 6: AUSMUS showed [As Ad]
 
-PokerStars Hand #q9P9HjrupDU-0052: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7818s
+PokerStars Hand #q9P9HjrupDU-0053: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7818s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: YAROSHEVSKYY (625000 in chips)
 Seat 2: WINTER (1915000 in chips)
@@ -1885,7 +1923,7 @@ Seat 3: GIERSE showed [Jd 4d]
 Seat 4: AUSMUS showed [3h 2s]
 Seat 5: LASKOWITZ showed [Jc 8s]
 
-PokerStars Hand #q9P9HjrupDU-0053: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7890s
+PokerStars Hand #q9P9HjrupDU-0054: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7890s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (1915000 in chips)
 Seat 2: GIERSE (635000 in chips)
@@ -1910,7 +1948,7 @@ Seat 3: AUSMUS
 Seat 4: LASKOWITZ showed [Ah Qd]
 Seat 5: YAROSHEVSKYY showed [8c 3d]
 
-PokerStars Hand #q9P9HjrupDU-0054: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7954s
+PokerStars Hand #q9P9HjrupDU-0055: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 7954s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GIERSE (635000 in chips)
 Seat 2: AUSMUS (1295000 in chips)
@@ -1937,7 +1975,7 @@ Seat 3: LASKOWITZ showed [9h 2c]
 Seat 4: YAROSHEVSKYY showed [Ah 8s]
 Seat 5: WINTER showed [Qc 6s]
 
-PokerStars Hand #q9P9HjrupDU-0055: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 8080s
+PokerStars Hand #q9P9HjrupDU-0056: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 8080s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1370000 in chips)
 Seat 2: LASKOWITZ (1790000 in chips)
@@ -1963,7 +2001,7 @@ Seat 3: YAROSHEVSKYY showed [Ac 8s]
 Seat 4: WINTER showed [Jc Td]
 Seat 5: GIERSE showed [5h 3s]
 
-PokerStars Hand #q9P9HjrupDU-0056: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 8280s
+PokerStars Hand #q9P9HjrupDU-0057: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (15000/30000) - video 8280s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (1950000 in chips)
 Seat 2: GIERSE (490000 in chips)
@@ -2003,7 +2041,7 @@ Seat 3: AUSMUS showed [8h 5s]
 Seat 4: LASKOWITZ showed [As Qd]
 Seat 5: YAROSHEVSKYY showed [8c 3h]
 
-PokerStars Hand #q9P9HjrupDU-0057: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8561s
+PokerStars Hand #q9P9HjrupDU-0058: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8561s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GIERSE (490000 in chips)
 Seat 2: AUSMUS (1405000 in chips)
@@ -2041,7 +2079,7 @@ Seat 3: LASKOWITZ showed [As Qc]
 Seat 4: YAROSHEVSKYY showed [Qs 5h]
 Seat 5: WINTER showed [8d 3h]
 
-PokerStars Hand #q9P9HjrupDU-0058: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8788s
+PokerStars Hand #q9P9HjrupDU-0059: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8788s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1215000 in chips)
 Seat 2: LASKOWITZ (1870000 in chips)
@@ -2069,7 +2107,7 @@ Seat 3: YAROSHEVSKYY showed [Ac 2c]
 Seat 4: WINTER showed [8h 6d]
 Seat 5: GIERSE showed [Qc 6s]
 
-PokerStars Hand #q9P9HjrupDU-0059: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8861s
+PokerStars Hand #q9P9HjrupDU-0060: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8861s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (1870000 in chips)
 Seat 2: YAROSHEVSKYY (545000 in chips)
@@ -2102,7 +2140,7 @@ Seat 3: WINTER showed [Ad 7s]
 Seat 4: GIERSE showed [Td 4d]
 Seat 5: AUSMUS showed [Ac Ts]
 
-PokerStars Hand #q9P9HjrupDU-0060: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8980s
+PokerStars Hand #q9P9HjrupDU-0061: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 8980s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: YAROSHEVSKYY (545000 in chips)
 Seat 2: WINTER (2060000 in chips)
@@ -2131,7 +2169,7 @@ Seat 3: GIERSE showed [Js 3s]
 Seat 4: AUSMUS showed [Jh Jd]
 Seat 5: LASKOWITZ showed [Ts 7h]
 
-PokerStars Hand #q9P9HjrupDU-0061: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9067s
+PokerStars Hand #q9P9HjrupDU-0062: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9067s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (1975000 in chips)
 Seat 2: GIERSE (390000 in chips)
@@ -2160,7 +2198,7 @@ Seat 3: AUSMUS showed [Kd 2c]
 Seat 4: LASKOWITZ showed [Jh Th]
 Seat 5: YAROSHEVSKYY showed [9s 9c]
 
-PokerStars Hand #q9P9HjrupDU-0062: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9205s
+PokerStars Hand #q9P9HjrupDU-0063: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9205s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GIERSE (390000 in chips)
 Seat 2: AUSMUS (1355000 in chips)
@@ -2187,7 +2225,7 @@ Seat 3: LASKOWITZ showed [7d 2h]
 Seat 4: YAROSHEVSKYY showed [6c 3h]
 Seat 5: WINTER showed [8c 2s]
 
-PokerStars Hand #q9P9HjrupDU-0063: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9258s
+PokerStars Hand #q9P9HjrupDU-0064: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9258s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1355000 in chips)
 Seat 2: LASKOWITZ (1855000 in chips)
@@ -2215,7 +2253,7 @@ Seat 3: YAROSHEVSKYY showed [Kd Qc]
 Seat 4: WINTER showed [Qd 8d]
 Seat 5: GIERSE showed [Ks 7h]
 
-PokerStars Hand #q9P9HjrupDU-0064: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9315s
+PokerStars Hand #q9P9HjrupDU-0065: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9315s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (1855000 in chips)
 Seat 2: YAROSHEVSKYY (785000 in chips)
@@ -2254,7 +2292,7 @@ Seat 3: WINTER showed [Ah Qc]
 Seat 4: GIERSE showed [Ac 9c]
 Seat 5: AUSMUS showed [5c 3s]
 
-PokerStars Hand #q9P9HjrupDU-0065: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9542s
+PokerStars Hand #q9P9HjrupDU-0066: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9542s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: YAROSHEVSKYY (785000 in chips)
 Seat 2: WINTER (2160000 in chips)
@@ -2283,7 +2321,7 @@ Seat 3: GIERSE showed [Jd 2c]
 Seat 4: AUSMUS showed [Qh Td]
 Seat 5: LASKOWITZ showed [Kc 6d]
 
-PokerStars Hand #q9P9HjrupDU-0066: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9628s
+PokerStars Hand #q9P9HjrupDU-0067: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9628s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (2160000 in chips)
 Seat 2: GIERSE (390000 in chips)
@@ -2320,7 +2358,7 @@ Seat 3: AUSMUS showed [4h 3d]
 Seat 4: LASKOWITZ showed [Ah Th]
 Seat 5: YAROSHEVSKYY showed [As 6s]
 
-PokerStars Hand #q9P9HjrupDU-0067: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9793s
+PokerStars Hand #q9P9HjrupDU-0068: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9793s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GIERSE (860000 in chips)
 Seat 2: AUSMUS (1255000 in chips)
@@ -2349,7 +2387,7 @@ Seat 3: LASKOWITZ showed [Js 9s]
 Seat 4: YAROSHEVSKYY showed [Jc 4d]
 Seat 5: WINTER showed [Ah 3d]
 
-PokerStars Hand #q9P9HjrupDU-0068: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9878s
+PokerStars Hand #q9P9HjrupDU-0069: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 9878s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1255000 in chips)
 Seat 2: LASKOWITZ (1210000 in chips)
@@ -2387,7 +2425,7 @@ Seat 3: YAROSHEVSKYY
 Seat 4: WINTER showed [As 9s]
 Seat 5: GIERSE showed [Qd Ts]
 
-PokerStars Hand #q9P9HjrupDU-0069: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10170s
+PokerStars Hand #q9P9HjrupDU-0070: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10170s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (1210000 in chips)
 Seat 2: YAROSHEVSKYY (605000 in chips)
@@ -2414,7 +2452,7 @@ Seat 3: WINTER showed [9c 2c]
 Seat 4: GIERSE
 Seat 5: AUSMUS showed [8c 4d]
 
-PokerStars Hand #q9P9HjrupDU-0070: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10230s
+PokerStars Hand #q9P9HjrupDU-0071: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10230s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: YAROSHEVSKYY (605000 in chips)
 Seat 2: WINTER (2750000 in chips)
@@ -2440,7 +2478,7 @@ Seat 3: GIERSE showed [Jc 9d]
 Seat 4: AUSMUS showed [4d 3c]
 Seat 5: LASKOWITZ
 
-PokerStars Hand #q9P9HjrupDU-0071: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10293s
+PokerStars Hand #q9P9HjrupDU-0072: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10293s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (2850000 in chips)
 Seat 2: GIERSE (360000 in chips)
@@ -2467,7 +2505,7 @@ Seat 3: AUSMUS showed [6s 4h]
 Seat 4: LASKOWITZ showed [Ad 4c]
 Seat 5: YAROSHEVSKYY showed [Ts 9d]
 
-PokerStars Hand #q9P9HjrupDU-0072: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10350s
+PokerStars Hand #q9P9HjrupDU-0073: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10350s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GIERSE (460000 in chips)
 Seat 2: AUSMUS (1155000 in chips)
@@ -2493,7 +2531,7 @@ Seat 3: LASKOWITZ showed [Kh 2h]
 Seat 4: YAROSHEVSKYY showed [Tc 2s]
 Seat 5: WINTER
 
-PokerStars Hand #q9P9HjrupDU-0073: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10412s
+PokerStars Hand #q9P9HjrupDU-0074: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10412s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: AUSMUS (1155000 in chips)
 Seat 2: LASKOWITZ (1210000 in chips)
@@ -2530,7 +2568,7 @@ Seat 3: YAROSHEVSKYY showed [5d 2h]
 Seat 4: WINTER showed [5s 2d]
 Seat 5: GIERSE showed [Td 9s]
 
-PokerStars Hand #q9P9HjrupDU-0074: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10604s
+PokerStars Hand #q9P9HjrupDU-0075: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10604s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (1690000 in chips)
 Seat 2: YAROSHEVSKYY (505000 in chips)
@@ -2553,7 +2591,7 @@ Seat 2: YAROSHEVSKYY showed [Jd Th]
 Seat 3: WINTER showed [5d 2s]
 Seat 4: AUSMUS showed [4s 3c]
 
-PokerStars Hand #q9P9HjrupDU-0075: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10668s
+PokerStars Hand #q9P9HjrupDU-0076: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10668s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (585000 in chips)
 Seat 2: WINTER (2850000 in chips)
@@ -2578,7 +2616,7 @@ Seat 2: WINTER showed [Th 4h]
 Seat 3: AUSMUS showed [Qc Jh]
 Seat 4: LASKOWITZ showed [7s 3d]
 
-PokerStars Hand #q9P9HjrupDU-0076: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10806s
+PokerStars Hand #q9P9HjrupDU-0077: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10806s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (1240000 in chips)
 Seat 2: LASKOWITZ (1590000 in chips)
@@ -2606,7 +2644,7 @@ Seat 2: LASKOWITZ showed [Kh 8c]
 Seat 3: YAROSHEVSKYY showed [Ts 6s]
 Seat 4: WINTER showed [Qc Js]
 
-PokerStars Hand #q9P9HjrupDU-0077: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10943s
+PokerStars Hand #q9P9HjrupDU-0078: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (20000/40000) - video 10943s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (1590000 in chips)
 Seat 2: YAROSHEVSKYY (485000 in chips)
@@ -2630,7 +2668,7 @@ Seat 2: YAROSHEVSKYY showed [9s 9d]
 Seat 3: WINTER showed [4h 3c]
 Seat 4: AUSMUS showed [5s 4d]
 
-PokerStars Hand #q9P9HjrupDU-0078: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 11562s
+PokerStars Hand #q9P9HjrupDU-0079: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 11562s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (2955000 in chips)
 Seat 2: AUSMUS (950000 in chips)
@@ -2660,7 +2698,7 @@ Seat 2: AUSMUS showed [Ac 8d]
 Seat 3: LASKOWITZ showed [9s 8h]
 Seat 4: YAROSHEVSKYY showed [Ah 9h]
 
-PokerStars Hand #q9P9HjrupDU-0079: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 11715s
+PokerStars Hand #q9P9HjrupDU-0080: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 11715s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (950000 in chips)
 Seat 2: LASKOWITZ (1685000 in chips)
@@ -2690,7 +2728,7 @@ Seat 2: LASKOWITZ showed [Ks 4s]
 Seat 3: YAROSHEVSKYY showed [Ts 7s]
 Seat 4: WINTER showed [Qh Tc]
 
-PokerStars Hand #q9P9HjrupDU-0080: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 11844s
+PokerStars Hand #q9P9HjrupDU-0081: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 11844s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (1685000 in chips)
 Seat 2: YAROSHEVSKYY (1120000 in chips)
@@ -2723,7 +2761,7 @@ Seat 2: YAROSHEVSKYY showed [Kh 5d]
 Seat 3: WINTER
 Seat 4: AUSMUS showed [Ts 8h]
 
-PokerStars Hand #q9P9HjrupDU-0081: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12082s
+PokerStars Hand #q9P9HjrupDU-0082: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12082s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (805000 in chips)
 Seat 2: WINTER (2610000 in chips)
@@ -2747,7 +2785,7 @@ Seat 2: WINTER showed [Ac 4d]
 Seat 3: AUSMUS showed [Th 5d]
 Seat 4: LASKOWITZ showed [Qc 2d]
 
-PokerStars Hand #q9P9HjrupDU-0082: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12145s
+PokerStars Hand #q9P9HjrupDU-0083: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12145s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (2610000 in chips)
 Seat 2: AUSMUS (1075000 in chips)
@@ -2771,7 +2809,7 @@ Seat 2: AUSMUS showed [Qh 6h]
 Seat 3: LASKOWITZ showed [8h 4d]
 Seat 4: YAROSHEVSKYY showed [8s 3c]
 
-PokerStars Hand #q9P9HjrupDU-0083: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12195s
+PokerStars Hand #q9P9HjrupDU-0084: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12195s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (1075000 in chips)
 Seat 2: LASKOWITZ (1560000 in chips)
@@ -2800,7 +2838,7 @@ Seat 2: LASKOWITZ showed [9d 3d]
 Seat 3: YAROSHEVSKYY showed [8d 6d]
 Seat 4: WINTER showed [Kd 9h]
 
-PokerStars Hand #q9P9HjrupDU-0084: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12320s
+PokerStars Hand #q9P9HjrupDU-0085: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12320s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (1560000 in chips)
 Seat 2: YAROSHEVSKYY (805000 in chips)
@@ -2830,7 +2868,7 @@ Seat 2: YAROSHEVSKYY showed [As 2h]
 Seat 3: WINTER showed [Jd 6d]
 Seat 4: AUSMUS showed [Qc Jh]
 
-PokerStars Hand #q9P9HjrupDU-0085: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12506s
+PokerStars Hand #q9P9HjrupDU-0086: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12506s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (615000 in chips)
 Seat 2: WINTER (2550000 in chips)
@@ -2866,7 +2904,7 @@ Seat 2: WINTER showed [Kd 2c]
 Seat 3: AUSMUS showed [Ad 6d]
 Seat 4: LASKOWITZ showed [9c 6c]
 
-PokerStars Hand #q9P9HjrupDU-0086: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12817s
+PokerStars Hand #q9P9HjrupDU-0087: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12817s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (2550000 in chips)
 Seat 2: AUSMUS (1125000 in chips)
@@ -2893,7 +2931,7 @@ Seat 2: AUSMUS
 Seat 3: LASKOWITZ showed [Ah 2c]
 Seat 4: YAROSHEVSKYY showed [Ad 7c]
 
-PokerStars Hand #q9P9HjrupDU-0087: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12973s
+PokerStars Hand #q9P9HjrupDU-0088: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 12973s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (1125000 in chips)
 Seat 2: LASKOWITZ (1345000 in chips)
@@ -2917,7 +2955,7 @@ Seat 2: LASKOWITZ showed [Ks Qs]
 Seat 3: YAROSHEVSKYY showed [7s 2s]
 Seat 4: WINTER showed [8c 5d]
 
-PokerStars Hand #q9P9HjrupDU-0088: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13046s
+PokerStars Hand #q9P9HjrupDU-0089: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13046s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (1470000 in chips)
 Seat 2: YAROSHEVSKYY (1155000 in chips)
@@ -2940,7 +2978,7 @@ Seat 2: YAROSHEVSKYY showed [Td 7d]
 Seat 3: WINTER
 Seat 4: AUSMUS showed [6h 5d]
 
-PokerStars Hand #q9P9HjrupDU-0089: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13109s
+PokerStars Hand #q9P9HjrupDU-0090: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13109s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (1155000 in chips)
 Seat 2: WINTER (2425000 in chips)
@@ -2963,7 +3001,7 @@ Seat 2: WINTER showed [8d 4h]
 Seat 3: AUSMUS showed [9c 5s]
 Seat 4: LASKOWITZ showed [As 7d]
 
-PokerStars Hand #q9P9HjrupDU-0090: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13158s
+PokerStars Hand #q9P9HjrupDU-0091: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13158s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (2425000 in chips)
 Seat 2: AUSMUS (1000000 in chips)
@@ -2986,7 +3024,7 @@ Seat 2: AUSMUS showed [8h 4s]
 Seat 3: LASKOWITZ showed [Ah 5c]
 Seat 4: YAROSHEVSKYY showed [Qc 5h]
 
-PokerStars Hand #q9P9HjrupDU-0091: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13213s
+PokerStars Hand #q9P9HjrupDU-0092: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13213s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (1000000 in chips)
 Seat 2: LASKOWITZ (1720000 in chips)
@@ -3010,7 +3048,7 @@ Seat 2: LASKOWITZ showed [5d 4h]
 Seat 3: YAROSHEVSKYY showed [8c 3c]
 Seat 4: WINTER showed [8s 7d]
 
-PokerStars Hand #q9P9HjrupDU-0092: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13379s
+PokerStars Hand #q9P9HjrupDU-0093: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13379s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (1030000 in chips)
 Seat 2: WINTER (2275000 in chips)
@@ -3033,7 +3071,7 @@ Seat 2: WINTER showed [Jh 6c]
 Seat 3: AUSMUS showed [Qc 3h]
 Seat 4: LASKOWITZ showed [Th 3s]
 
-PokerStars Hand #q9P9HjrupDU-0093: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13441s
+PokerStars Hand #q9P9HjrupDU-0094: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13441s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (2275000 in chips)
 Seat 2: AUSMUS (1150000 in chips)
@@ -3056,7 +3094,7 @@ Seat 2: AUSMUS showed [Jh 5h]
 Seat 3: LASKOWITZ showed [7d 3s]
 Seat 4: YAROSHEVSKYY showed [Ts 2c]
 
-PokerStars Hand #q9P9HjrupDU-0094: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13493s
+PokerStars Hand #q9P9HjrupDU-0095: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13493s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (1150000 in chips)
 Seat 2: LASKOWITZ (1720000 in chips)
@@ -3090,7 +3128,7 @@ Seat 2: LASKOWITZ showed [9s 7d]
 Seat 3: YAROSHEVSKYY showed [Ks Js]
 Seat 4: WINTER showed [7s 2c]
 
-PokerStars Hand #q9P9HjrupDU-0095: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13745s
+PokerStars Hand #q9P9HjrupDU-0096: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13745s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (1720000 in chips)
 Seat 2: YAROSHEVSKYY (1385000 in chips)
@@ -3113,7 +3151,7 @@ Seat 2: YAROSHEVSKYY
 Seat 3: WINTER showed [Jc 5s]
 Seat 4: AUSMUS showed [5c 2h]
 
-PokerStars Hand #q9P9HjrupDU-0096: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13785s
+PokerStars Hand #q9P9HjrupDU-0097: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 13785s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (1385000 in chips)
 Seat 2: WINTER (1920000 in chips)
@@ -3137,7 +3175,7 @@ Seat 2: WINTER showed [Th 7d]
 Seat 3: AUSMUS showed [Ac 9c]
 Seat 4: LASKOWITZ showed [Jh 3s]
 
-PokerStars Hand #q9P9HjrupDU-0097: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14008s
+PokerStars Hand #q9P9HjrupDU-0098: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14008s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (1150000 in chips)
 Seat 2: LASKOWITZ (1935000 in chips)
@@ -3163,7 +3201,7 @@ Seat 2: LASKOWITZ showed [Kc 4d]
 Seat 3: YAROSHEVSKYY showed [8s 8h]
 Seat 4: WINTER showed [9h 4s]
 
-PokerStars Hand #q9P9HjrupDU-0098: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14087s
+PokerStars Hand #q9P9HjrupDU-0099: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14087s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (1935000 in chips)
 Seat 2: YAROSHEVSKYY (1420000 in chips)
@@ -3195,7 +3233,7 @@ Seat 2: YAROSHEVSKYY
 Seat 3: WINTER showed [8h 6c]
 Seat 4: AUSMUS showed [As 9h]
 
-PokerStars Hand #q9P9HjrupDU-0099: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14265s
+PokerStars Hand #q9P9HjrupDU-0100: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14265s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (1420000 in chips)
 Seat 2: WINTER (1670000 in chips)
@@ -3220,7 +3258,7 @@ Seat 2: WINTER showed [Ah Qs]
 Seat 3: AUSMUS showed [6s 5d]
 Seat 4: LASKOWITZ showed [Ks 3c]
 
-PokerStars Hand #q9P9HjrupDU-0100: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14375s
+PokerStars Hand #q9P9HjrupDU-0101: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (25000/50000) - video 14375s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (1895000 in chips)
 Seat 2: AUSMUS (905000 in chips)
@@ -3253,7 +3291,7 @@ Seat 2: AUSMUS showed [5c 2h]
 Seat 3: LASKOWITZ showed [3h 3d]
 Seat 4: YAROSHEVSKYY showed [Kd Td]
 
-PokerStars Hand #q9P9HjrupDU-0101: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 14692s
+PokerStars Hand #q9P9HjrupDU-0102: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 14692s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (905000 in chips)
 Seat 2: LASKOWITZ (2340000 in chips)
@@ -3284,7 +3322,7 @@ Seat 2: LASKOWITZ showed [Th 4s]
 Seat 3: YAROSHEVSKYY showed [Js 8d]
 Seat 4: WINTER showed [Qh 5d]
 
-PokerStars Hand #q9P9HjrupDU-0102: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 14813s
+PokerStars Hand #q9P9HjrupDU-0103: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 14813s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (2340000 in chips)
 Seat 2: YAROSHEVSKYY (1285000 in chips)
@@ -3309,7 +3347,7 @@ Seat 2: YAROSHEVSKYY showed [Ks 3d]
 Seat 3: WINTER showed [Ts 6s]
 Seat 4: AUSMUS showed [Kd 7d]
 
-PokerStars Hand #q9P9HjrupDU-0103: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 14916s
+PokerStars Hand #q9P9HjrupDU-0104: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 14916s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (1285000 in chips)
 Seat 2: WINTER (1640000 in chips)
@@ -3338,7 +3376,7 @@ Seat 2: WINTER showed [Ac Qs]
 Seat 3: AUSMUS showed [Jc 7c]
 Seat 4: LASKOWITZ showed [Kd 9d]
 
-PokerStars Hand #q9P9HjrupDU-0104: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15029s
+PokerStars Hand #q9P9HjrupDU-0105: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15029s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (1860000 in chips)
 Seat 2: AUSMUS (1025000 in chips)
@@ -3370,7 +3408,7 @@ Seat 2: AUSMUS showed [2s 2d]
 Seat 3: LASKOWITZ showed [6s 5h]
 Seat 4: YAROSHEVSKYY showed [Qd Td]
 
-PokerStars Hand #q9P9HjrupDU-0105: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15179s
+PokerStars Hand #q9P9HjrupDU-0106: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15179s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (1025000 in chips)
 Seat 2: LASKOWITZ (1970000 in chips)
@@ -3395,7 +3433,7 @@ Seat 2: LASKOWITZ showed [Kd 4d]
 Seat 3: YAROSHEVSKYY showed [7s 5d]
 Seat 4: WINTER showed [Td 3d]
 
-PokerStars Hand #q9P9HjrupDU-0106: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15281s
+PokerStars Hand #q9P9HjrupDU-0107: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15281s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LASKOWITZ (1850000 in chips)
 Seat 2: YAROSHEVSKYY (1315000 in chips)
@@ -3427,7 +3465,7 @@ Seat 2: YAROSHEVSKYY showed [9d 4h]
 Seat 3: WINTER showed [Ad Kd]
 Seat 4: AUSMUS showed [5d 5c]
 
-PokerStars Hand #q9P9HjrupDU-0107: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15495s
+PokerStars Hand #q9P9HjrupDU-0108: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15495s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: YAROSHEVSKYY (1315000 in chips)
 Seat 2: WINTER (3035000 in chips)
@@ -3445,7 +3483,7 @@ Seat 1: YAROSHEVSKYY showed [Jh 3c]
 Seat 2: WINTER showed [6h 5c]
 Seat 3: LASKOWITZ showed [Kd 3h]
 
-PokerStars Hand #q9P9HjrupDU-0108: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15557s
+PokerStars Hand #q9P9HjrupDU-0109: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15557s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3035000 in chips)
 Seat 2: LASKOWITZ (1850000 in chips)
@@ -3465,7 +3503,7 @@ Seat 1: WINTER showed [Qd 8d]
 Seat 2: LASKOWITZ showed [Js 6c]
 Seat 3: YAROSHEVSKYY showed [9c 2d]
 
-PokerStars Hand #q9P9HjrupDU-0109: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15604s
+PokerStars Hand #q9P9HjrupDU-0110: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15604s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (1820000 in chips)
 Seat 2: YAROSHEVSKYY (1195000 in chips)
@@ -3485,7 +3523,7 @@ Seat 1: LASKOWITZ showed [Qs 9h]
 Seat 2: YAROSHEVSKYY showed [Ks Jd]
 Seat 3: WINTER showed [Ts 9s]
 
-PokerStars Hand #q9P9HjrupDU-0110: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15692s
+PokerStars Hand #q9P9HjrupDU-0111: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15692s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: YAROSHEVSKYY (1315000 in chips)
 Seat 2: WINTER (3065000 in chips)
@@ -3504,7 +3542,7 @@ Seat 1: YAROSHEVSKYY showed [Th 6d]
 Seat 2: WINTER showed [7h 3d]
 Seat 3: LASKOWITZ showed [8h 3c]
 
-PokerStars Hand #q9P9HjrupDU-0111: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15738s
+PokerStars Hand #q9P9HjrupDU-0112: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15738s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3035000 in chips)
 Seat 2: LASKOWITZ (1850000 in chips)
@@ -3528,7 +3566,7 @@ Seat 1: WINTER showed [Th 6d]
 Seat 2: LASKOWITZ showed [9c 2c]
 Seat 3: YAROSHEVSKYY showed [Qs 8h]
 
-PokerStars Hand #q9P9HjrupDU-0112: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15842s
+PokerStars Hand #q9P9HjrupDU-0113: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 15842s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2075000 in chips)
 Seat 2: YAROSHEVSKYY (1090000 in chips)
@@ -3559,7 +3597,7 @@ Seat 1: LASKOWITZ showed [Qc 4c]
 Seat 2: YAROSHEVSKYY showed [9s 6s]
 Seat 3: WINTER showed [Ah 8h]
 
-PokerStars Hand #q9P9HjrupDU-0113: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16023s
+PokerStars Hand #q9P9HjrupDU-0114: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16023s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: YAROSHEVSKYY (1330000 in chips)
 Seat 2: WINTER (2795000 in chips)
@@ -3579,7 +3617,7 @@ Seat 1: YAROSHEVSKYY showed [Kh 9c]
 Seat 2: WINTER showed [7c 5h]
 Seat 3: LASKOWITZ showed [Td 3h]
 
-PokerStars Hand #q9P9HjrupDU-0114: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16069s
+PokerStars Hand #q9P9HjrupDU-0115: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16069s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (2765000 in chips)
 Seat 2: LASKOWITZ (1955000 in chips)
@@ -3599,7 +3637,7 @@ Seat 1: WINTER showed [Qh 6h]
 Seat 2: LASKOWITZ showed [Ks 7h]
 Seat 3: YAROSHEVSKYY showed [4d 2s]
 
-PokerStars Hand #q9P9HjrupDU-0115: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16122s
+PokerStars Hand #q9P9HjrupDU-0116: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16122s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (1925000 in chips)
 Seat 2: YAROSHEVSKYY (1360000 in chips)
@@ -3617,7 +3655,7 @@ Seat 1: LASKOWITZ
 Seat 2: YAROSHEVSKYY showed [7d 3s]
 Seat 3: WINTER showed [Ks Tc]
 
-PokerStars Hand #q9P9HjrupDU-0116: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16160s
+PokerStars Hand #q9P9HjrupDU-0117: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16160s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: YAROSHEVSKYY (1330000 in chips)
 Seat 2: WINTER (2945000 in chips)
@@ -3641,7 +3679,7 @@ Seat 1: YAROSHEVSKYY showed [9h 4c]
 Seat 2: WINTER showed [Js 5h]
 Seat 3: LASKOWITZ showed [4d 3d]
 
-PokerStars Hand #q9P9HjrupDU-0117: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16241s
+PokerStars Hand #q9P9HjrupDU-0118: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16241s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3065000 in chips)
 Seat 2: LASKOWITZ (1805000 in chips)
@@ -3662,7 +3700,7 @@ Seat 1: WINTER showed [Jh 3s]
 Seat 2: LASKOWITZ showed [As 6h]
 Seat 3: YAROSHEVSKYY showed [9d 9c]
 
-PokerStars Hand #q9P9HjrupDU-0118: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16365s
+PokerStars Hand #q9P9HjrupDU-0119: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 16365s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (1745000 in chips)
 Seat 2: YAROSHEVSKYY (1390000 in chips)
@@ -3694,7 +3732,7 @@ Seat 1: LASKOWITZ showed [Kh 3c]
 Seat 2: YAROSHEVSKYY showed [Qh Js]
 Seat 3: WINTER showed [Ks Td]
 
-PokerStars Hand #q9P9HjrupDU-0119: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17139s
+PokerStars Hand #q9P9HjrupDU-0120: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17139s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (4455000 in chips)
 Seat 2: LASKOWITZ (1745000 in chips)
@@ -3711,7 +3749,7 @@ WINTER: folds
 Seat 1: WINTER showed [9c 7d]
 Seat 2: LASKOWITZ showed [Ac Ts]
 
-PokerStars Hand #q9P9HjrupDU-0120: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17198s
+PokerStars Hand #q9P9HjrupDU-0121: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17198s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (1880000 in chips)
 Seat 2: WINTER (4320000 in chips)
@@ -3740,7 +3778,7 @@ Board [Kd 3d Kc 2d 4s]
 Seat 1: LASKOWITZ showed [Kh 7h]
 Seat 2: WINTER showed [8c 3s]
 
-PokerStars Hand #q9P9HjrupDU-0121: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17439s
+PokerStars Hand #q9P9HjrupDU-0122: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17439s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3940000 in chips)
 Seat 2: LASKOWITZ (2260000 in chips)
@@ -3762,7 +3800,7 @@ Board [7c 7s Js]
 Seat 1: WINTER showed [Ks 5d]
 Seat 2: LASKOWITZ showed [7h 5c]
 
-PokerStars Hand #q9P9HjrupDU-0122: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17556s
+PokerStars Hand #q9P9HjrupDU-0123: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17556s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2380000 in chips)
 Seat 2: WINTER (3820000 in chips)
@@ -3791,7 +3829,7 @@ Board [9c 2s Qh 5d 3d]
 Seat 1: LASKOWITZ showed [Qc 2d]
 Seat 2: WINTER showed [Js Td]
 
-PokerStars Hand #q9P9HjrupDU-0123: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17795s
+PokerStars Hand #q9P9HjrupDU-0124: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17795s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3190000 in chips)
 Seat 2: LASKOWITZ (3010000 in chips)
@@ -3818,7 +3856,7 @@ Board [3s Jd 9s 9c Ts]
 Seat 1: WINTER showed [Ah 6d]
 Seat 2: LASKOWITZ showed [Th 3h]
 
-PokerStars Hand #q9P9HjrupDU-0124: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17935s
+PokerStars Hand #q9P9HjrupDU-0125: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (30000/60000) - video 17935s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (3145000 in chips)
 Seat 2: WINTER (3055000 in chips)
@@ -3841,7 +3879,7 @@ Board [8h 7s Qh Qc]
 Seat 1: LASKOWITZ showed [Jd 6c]
 Seat 2: WINTER showed [8d 3d]
 
-PokerStars Hand #q9P9HjrupDU-0125: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18052s
+PokerStars Hand #q9P9HjrupDU-0126: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18052s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3195000 in chips)
 Seat 2: LASKOWITZ (3005000 in chips)
@@ -3862,7 +3900,7 @@ Board [7c 2h 5c]
 Seat 1: WINTER showed [5h 2c]
 Seat 2: LASKOWITZ showed [Jd 4d]
 
-PokerStars Hand #q9P9HjrupDU-0126: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18143s
+PokerStars Hand #q9P9HjrupDU-0127: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18143s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2845000 in chips)
 Seat 2: WINTER (3355000 in chips)
@@ -3886,7 +3924,7 @@ Board [Ad Qs 7c 6s]
 Seat 1: LASKOWITZ showed [Jh Th]
 Seat 2: WINTER showed [9d 7s]
 
-PokerStars Hand #q9P9HjrupDU-0127: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18416s
+PokerStars Hand #q9P9HjrupDU-0128: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18416s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (4435000 in chips)
 Seat 2: LASKOWITZ (1765000 in chips)
@@ -3908,7 +3946,7 @@ Board [Th Ts 6s]
 Seat 1: WINTER showed [Jd 3h]
 Seat 2: LASKOWITZ showed [Qs 2h]
 
-PokerStars Hand #q9P9HjrupDU-0128: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18513s
+PokerStars Hand #q9P9HjrupDU-0129: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18513s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (1925000 in chips)
 Seat 2: WINTER (4275000 in chips)
@@ -3925,7 +3963,7 @@ LASKOWITZ: folds
 Seat 1: LASKOWITZ showed [5c 3d]
 Seat 2: WINTER showed [4d 2d]
 
-PokerStars Hand #q9P9HjrupDU-0129: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18573s
+PokerStars Hand #q9P9HjrupDU-0130: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18573s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (4355000 in chips)
 Seat 2: LASKOWITZ (1845000 in chips)
@@ -3952,7 +3990,7 @@ Board [2s Jd Th 4d 6s]
 Seat 1: WINTER showed [Ks Qh]
 Seat 2: LASKOWITZ showed [Qc 5h]
 
-PokerStars Hand #q9P9HjrupDU-0130: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18742s
+PokerStars Hand #q9P9HjrupDU-0131: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18742s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2005000 in chips)
 Seat 2: WINTER (4195000 in chips)
@@ -3978,7 +4016,7 @@ Board [3c As 2h 2c]
 Seat 1: LASKOWITZ showed [Jh 3s]
 Seat 2: WINTER showed [7s 5c]
 
-PokerStars Hand #q9P9HjrupDU-0131: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18923s
+PokerStars Hand #q9P9HjrupDU-0132: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18923s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3735000 in chips)
 Seat 2: LASKOWITZ (2465000 in chips)
@@ -3995,7 +4033,7 @@ WINTER: folds
 Seat 1: WINTER showed [6s 3h]
 Seat 2: LASKOWITZ showed [Qd Th]
 
-PokerStars Hand #q9P9HjrupDU-0132: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18978s
+PokerStars Hand #q9P9HjrupDU-0133: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 18978s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2545000 in chips)
 Seat 2: WINTER (3655000 in chips)
@@ -4016,7 +4054,7 @@ Board [Kc Th Ks]
 Seat 1: LASKOWITZ showed [7h 3c]
 Seat 2: WINTER showed [8d 3d]
 
-PokerStars Hand #q9P9HjrupDU-0133: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19047s
+PokerStars Hand #q9P9HjrupDU-0134: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19047s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3495000 in chips)
 Seat 2: LASKOWITZ (2705000 in chips)
@@ -4040,7 +4078,7 @@ Board [Jc 7s 9c 3d]
 Seat 1: WINTER showed [Td 4s]
 Seat 2: LASKOWITZ showed [Kh 4h]
 
-PokerStars Hand #q9P9HjrupDU-0134: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19157s
+PokerStars Hand #q9P9HjrupDU-0135: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19157s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2545000 in chips)
 Seat 2: WINTER (3655000 in chips)
@@ -4061,7 +4099,7 @@ Board [7h Ah Js]
 Seat 1: LASKOWITZ showed [8c 4h]
 Seat 2: WINTER showed [4d 3s]
 
-PokerStars Hand #q9P9HjrupDU-0135: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19221s
+PokerStars Hand #q9P9HjrupDU-0136: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19221s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3495000 in chips)
 Seat 2: LASKOWITZ (2705000 in chips)
@@ -4082,7 +4120,7 @@ Board [Kh Ah Ks]
 Seat 1: WINTER showed [7h 5c]
 Seat 2: LASKOWITZ showed [9d 2c]
 
-PokerStars Hand #q9P9HjrupDU-0136: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19285s
+PokerStars Hand #q9P9HjrupDU-0137: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19285s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2545000 in chips)
 Seat 2: WINTER (3655000 in chips)
@@ -4103,7 +4141,7 @@ Board [Jh 5d Qh]
 Seat 1: LASKOWITZ showed [Kd 8s]
 Seat 2: WINTER showed [Td 7d]
 
-PokerStars Hand #q9P9HjrupDU-0137: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19370s
+PokerStars Hand #q9P9HjrupDU-0138: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19370s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3395000 in chips)
 Seat 2: LASKOWITZ (2805000 in chips)
@@ -4120,7 +4158,7 @@ WINTER: folds
 Seat 1: WINTER showed [3h 2h]
 Seat 2: LASKOWITZ showed [Kc 8h]
 
-PokerStars Hand #q9P9HjrupDU-0138: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19424s
+PokerStars Hand #q9P9HjrupDU-0139: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19424s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2885000 in chips)
 Seat 2: WINTER (3315000 in chips)
@@ -4148,7 +4186,7 @@ Board [9s 2h 8h 3h Td]
 Seat 1: LASKOWITZ showed [Th 4d]
 Seat 2: WINTER showed [Qh Ts]
 
-PokerStars Hand #q9P9HjrupDU-0139: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19589s
+PokerStars Hand #q9P9HjrupDU-0140: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19589s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3725000 in chips)
 Seat 2: LASKOWITZ (2475000 in chips)
@@ -4164,7 +4202,7 @@ LASKOWITZ: folds
 Seat 1: WINTER showed [Qd 7s]
 Seat 2: LASKOWITZ showed [Qs 5c]
 
-PokerStars Hand #q9P9HjrupDU-0140: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19637s
+PokerStars Hand #q9P9HjrupDU-0141: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19637s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2315000 in chips)
 Seat 2: WINTER (3885000 in chips)
@@ -4190,7 +4228,7 @@ Board [Js 2c 7d 3c 9s]
 Seat 1: LASKOWITZ showed [Ks 3d]
 Seat 2: WINTER showed [6s 3s]
 
-PokerStars Hand #q9P9HjrupDU-0141: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19906s
+PokerStars Hand #q9P9HjrupDU-0142: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 19906s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2315000 in chips)
 Seat 2: WINTER (3885000 in chips)
@@ -4218,7 +4256,7 @@ Board [Qs 4c 7d 4s 4d]
 Seat 1: LASKOWITZ showed [9d 7s]
 Seat 2: WINTER showed [6d 5d]
 
-PokerStars Hand #q9P9HjrupDU-0142: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20191s
+PokerStars Hand #q9P9HjrupDU-0143: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20191s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (3255000 in chips)
 Seat 2: LASKOWITZ (2945000 in chips)
@@ -4240,7 +4278,7 @@ Board [4d Qs 5h]
 Seat 1: WINTER showed [Kd 3d]
 Seat 2: LASKOWITZ showed [9h 7s]
 
-PokerStars Hand #q9P9HjrupDU-0143: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20316s
+PokerStars Hand #q9P9HjrupDU-0144: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20316s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2245000 in chips)
 Seat 2: WINTER (3955000 in chips)
@@ -4257,7 +4295,7 @@ LASKOWITZ: folds
 Seat 1: LASKOWITZ showed [Jd 2s]
 Seat 2: WINTER showed [Ts Tc]
 
-PokerStars Hand #q9P9HjrupDU-0144: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20375s
+PokerStars Hand #q9P9HjrupDU-0145: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20375s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (4035000 in chips)
 Seat 2: LASKOWITZ (2165000 in chips)
@@ -4274,7 +4312,7 @@ WINTER: folds
 Seat 1: WINTER showed [2s 2c]
 Seat 2: LASKOWITZ showed [3s 3d]
 
-PokerStars Hand #q9P9HjrupDU-0145: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20441s
+PokerStars Hand #q9P9HjrupDU-0146: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20441s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2245000 in chips)
 Seat 2: WINTER (3955000 in chips)
@@ -4297,7 +4335,7 @@ Board [8h Qh Tc 9h]
 Seat 1: LASKOWITZ showed [6d 5c]
 Seat 2: WINTER showed [5s 4h]
 
-PokerStars Hand #q9P9HjrupDU-0146: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20528s
+PokerStars Hand #q9P9HjrupDU-0147: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20528s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (4035000 in chips)
 Seat 2: LASKOWITZ (2165000 in chips)
@@ -4318,7 +4356,7 @@ Board [6s 9s Jc]
 Seat 1: WINTER showed [Ad Js]
 Seat 2: LASKOWITZ showed [5d 2d]
 
-PokerStars Hand #q9P9HjrupDU-0147: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20603s
+PokerStars Hand #q9P9HjrupDU-0148: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20603s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2005000 in chips)
 Seat 2: WINTER (4195000 in chips)
@@ -4335,7 +4373,7 @@ LASKOWITZ: folds
 Seat 1: LASKOWITZ showed [Kh 2d]
 Seat 2: WINTER showed [Qd Td]
 
-PokerStars Hand #q9P9HjrupDU-0148: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20656s
+PokerStars Hand #q9P9HjrupDU-0149: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (40000/80000) - video 20656s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WINTER (4275000 in chips)
 Seat 2: LASKOWITZ (1925000 in chips)
@@ -4352,7 +4390,7 @@ WINTER: folds
 Seat 1: WINTER showed [9s 2d]
 Seat 2: LASKOWITZ showed [9h 7d]
 
-PokerStars Hand #q9P9HjrupDU-0149: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (50000/100000) - video 20772s
+PokerStars Hand #q9P9HjrupDU-0150: Tournament #1, Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus - Level I (50000/100000) - video 20772s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: LASKOWITZ (2000000 in chips)
 Seat 2: WINTER (4200000 in chips)

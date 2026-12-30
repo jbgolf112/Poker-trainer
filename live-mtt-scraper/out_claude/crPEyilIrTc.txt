@@ -238,7 +238,43 @@ Seat 4: WILSON showed [6c 2d]
 Seat 5: COLEMAN showed [9d 4h]
 Seat 6: VAYSMAN showed [Jc 9s]
 
-PokerStars Hand #crPEyilIrTc-0007: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 1844s
+PokerStars Hand #crPEyilIrTc-0007: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 1683s
+Table 'pokergo' 9-max Seat #4 is the button
+Seat 1: WINTER (303000 in chips)
+Seat 2: WEISSMAN (650000 in chips)
+Seat 3: WILSON (174000 in chips)
+Seat 4: COLEMAN (164000 in chips)
+Seat 5: VAYSMAN (515000 in chips)
+Seat 6: KHAVIN (108000 in chips)
+KHAVIN: posts the ante 10000
+VAYSMAN: posts small blind 5000
+KHAVIN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to WINTER [Qd 8h]
+Dealt to WEISSMAN [Ad 5c]
+Dealt to WILSON [Jc 2h]
+Dealt to COLEMAN [As 6c]
+Dealt to VAYSMAN [Js 9s]
+Dealt to KHAVIN [Kh Kd]
+WINTER: folds
+WEISSMAN: folds
+WILSON: folds
+COLEMAN: raises 164000 to 164000 and is all-in
+VAYSMAN: folds
+KHAVIN: calls 88000 and is all-in
+*** FLOP *** [3c 4h 9h]
+*** TURN *** [3c 4h 9h] [Tc]
+*** RIVER *** [3c 4h 9h Tc] [7c]
+*** SUMMARY ***
+Board [3c 4h 9h Tc 7c]
+Seat 1: WINTER showed [Qd 8h]
+Seat 2: WEISSMAN showed [Ad 5c]
+Seat 3: WILSON showed [Jc 2h]
+Seat 4: COLEMAN showed [As 6c]
+Seat 5: VAYSMAN showed [Js 9s]
+Seat 6: KHAVIN showed [Kh Kd]
+
+PokerStars Hand #crPEyilIrTc-0008: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 1844s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WEISSMAN (650000 in chips)
 Seat 2: WILSON (174000 in chips)
@@ -277,7 +313,7 @@ Seat 4: VAYSMAN showed [Kc Tc]
 Seat 5: KHAVIN showed [Ad 5c]
 Seat 6: WINTER showed [Ks 3h]
 
-PokerStars Hand #crPEyilIrTc-0008: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2010s
+PokerStars Hand #crPEyilIrTc-0009: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2010s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WILSON (174000 in chips)
 Seat 2: COLEMAN (66000 in chips)
@@ -309,7 +345,7 @@ Seat 3: VAYSMAN showed [7d 5c]
 Seat 4: WINTER showed [Kh Qc]
 Seat 5: WEISSMAN showed [5h 3h]
 
-PokerStars Hand #crPEyilIrTc-0009: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2125s
+PokerStars Hand #crPEyilIrTc-0010: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2125s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: COLEMAN (66000 in chips)
 Seat 2: VAYSMAN (741000 in chips)
@@ -349,7 +385,7 @@ Seat 3: WINTER showed [Ad 9h]
 Seat 4: WEISSMAN showed [Ah 6c]
 Seat 5: WILSON showed [9s 8c]
 
-PokerStars Hand #crPEyilIrTc-0010: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2553s
+PokerStars Hand #crPEyilIrTc-0011: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2553s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: COLEMAN (66000 in chips)
 Seat 2: VAYSMAN (741000 in chips)
@@ -395,7 +431,7 @@ Seat 5: WEISSMAN showed [Ac 3d]
 Seat 6: WILSON showed [9c 8s]
 Seat 7: DENG showed [As 2h]
 
-PokerStars Hand #crPEyilIrTc-0011: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2744s
+PokerStars Hand #crPEyilIrTc-0012: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2744s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: VAYSMAN (791000 in chips)
 Seat 2: GHEBA (102000 in chips)
@@ -430,7 +466,7 @@ Seat 5: WILSON showed [Ts 6d]
 Seat 6: DENG showed [8d 5h]
 Seat 7: COLEMAN showed [7h 5s]
 
-PokerStars Hand #crPEyilIrTc-0012: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2837s
+PokerStars Hand #crPEyilIrTc-0013: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2837s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: GHEBA (102000 in chips)
 Seat 2: WINTER (395000 in chips)
@@ -466,7 +502,7 @@ Seat 5: DENG showed [Qh 2h]
 Seat 6: COLEMAN showed [Kh 5c]
 Seat 7: VAYSMAN showed [Jh 7d]
 
-PokerStars Hand #crPEyilIrTc-0013: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2907s
+PokerStars Hand #crPEyilIrTc-0014: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2907s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WINTER (395000 in chips)
 Seat 2: WEISSMAN (625000 in chips)
@@ -502,7 +538,7 @@ Seat 5: COLEMAN showed [6h 5c]
 Seat 6: VAYSMAN showed [3s 2d]
 Seat 7: GHEBA showed [8d 2c]
 
-PokerStars Hand #crPEyilIrTc-0014: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2978s
+PokerStars Hand #crPEyilIrTc-0015: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 2978s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WEISSMAN (625000 in chips)
 Seat 2: WILSON (107000 in chips)
@@ -538,7 +574,7 @@ Seat 5: VAYSMAN showed [Td 8d]
 Seat 6: GHEBA showed [Qh 6s]
 Seat 7: WINTER showed [Jd 4h]
 
-PokerStars Hand #crPEyilIrTc-0015: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 3045s
+PokerStars Hand #crPEyilIrTc-0016: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (5000/10000) - video 3045s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WILSON (107000 in chips)
 Seat 2: DENG (248000 in chips)
@@ -579,7 +615,7 @@ Seat 5: GHEBA showed [Qc 7d]
 Seat 6: WINTER showed [Kd Kc]
 Seat 7: WEISSMAN showed [Ad 2c]
 
-PokerStars Hand #crPEyilIrTc-0016: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3161s
+PokerStars Hand #crPEyilIrTc-0017: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3161s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: DENG (248000 in chips)
 Seat 2: VAYSMAN (766000 in chips)
@@ -611,7 +647,7 @@ Seat 4: WINTER showed [9c 3d]
 Seat 5: WEISSMAN showed [Qd 9d]
 Seat 6: WILSON showed [Tc 4d]
 
-PokerStars Hand #crPEyilIrTc-0017: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3249s
+PokerStars Hand #crPEyilIrTc-0018: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3249s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: VAYSMAN (766000 in chips)
 Seat 2: GHEBA (77000 in chips)
@@ -642,7 +678,7 @@ Seat 4: WEISSMAN showed [6s 5h]
 Seat 5: WILSON showed [Js 8d]
 Seat 6: DENG showed [Jd 2s]
 
-PokerStars Hand #crPEyilIrTc-0018: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3309s
+PokerStars Hand #crPEyilIrTc-0019: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3309s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: GHEBA (107000 in chips)
 Seat 2: WINTER (486000 in chips)
@@ -685,7 +721,7 @@ Seat 4: WILSON showed [Js 8c]
 Seat 5: DENG showed [Th 8s]
 Seat 6: VAYSMAN showed [Kc Jc]
 
-PokerStars Hand #crPEyilIrTc-0019: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3562s
+PokerStars Hand #crPEyilIrTc-0020: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3562s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WINTER (416000 in chips)
 Seat 2: WEISSMAN (629000 in chips)
@@ -717,7 +753,7 @@ Seat 4: DENG showed [8h 7h]
 Seat 5: VAYSMAN showed [Jh 9d]
 Seat 6: GHEBA showed [6c 3d]
 
-PokerStars Hand #crPEyilIrTc-0020: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3623s
+PokerStars Hand #crPEyilIrTc-0021: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3623s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WEISSMAN (629000 in chips)
 Seat 2: WILSON (77000 in chips)
@@ -749,7 +785,7 @@ Seat 4: VAYSMAN showed [Jc 5d]
 Seat 5: GHEBA showed [Qh Jh]
 Seat 6: WINTER showed [8h 7c]
 
-PokerStars Hand #crPEyilIrTc-0021: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3705s
+PokerStars Hand #crPEyilIrTc-0022: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3705s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WILSON (77000 in chips)
 Seat 2: DENG (218000 in chips)
@@ -786,7 +822,7 @@ Seat 4: GHEBA showed [Th 7d]
 Seat 5: WINTER showed [Qh Qc]
 Seat 6: WEISSMAN showed [Kh 4s]
 
-PokerStars Hand #crPEyilIrTc-0022: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3873s
+PokerStars Hand #crPEyilIrTc-0023: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 3873s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: DENG (218000 in chips)
 Seat 2: VAYSMAN (836000 in chips)
@@ -823,7 +859,7 @@ Seat 4: WINTER showed [9c 2h]
 Seat 5: WEISSMAN showed [7c 3c]
 Seat 6: WILSON showed [Jd 4d]
 
-PokerStars Hand #crPEyilIrTc-0023: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4037s
+PokerStars Hand #crPEyilIrTc-0024: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4037s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: VAYSMAN (836000 in chips)
 Seat 2: GHEBA (107000 in chips)
@@ -855,7 +891,7 @@ Seat 4: WEISSMAN showed [7h 5s]
 Seat 5: WILSON showed [Js 9h]
 Seat 6: DENG showed [Qh 2c]
 
-PokerStars Hand #crPEyilIrTc-0024: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4108s
+PokerStars Hand #crPEyilIrTc-0025: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4108s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: GHEBA (107000 in chips)
 Seat 2: WINTER (345000 in chips)
@@ -892,7 +928,7 @@ Seat 4: WILSON showed [4h 3d]
 Seat 5: DENG showed [Ks 4d]
 Seat 6: VAYSMAN showed [Qc 7s]
 
-PokerStars Hand #crPEyilIrTc-0025: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4217s
+PokerStars Hand #crPEyilIrTc-0026: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4217s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WINTER (389000 in chips)
 Seat 2: WEISSMAN (593000 in chips)
@@ -929,7 +965,7 @@ Seat 4: DENG showed [9h 2h]
 Seat 5: VAYSMAN showed [Jc 8d]
 Seat 6: GHEBA showed [Qh 9s]
 
-PokerStars Hand #crPEyilIrTc-0026: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4341s
+PokerStars Hand #crPEyilIrTc-0027: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4341s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WEISSMAN (638000 in chips)
 Seat 2: WILSON (184000 in chips)
@@ -973,7 +1009,7 @@ Seat 4: VAYSMAN showed [Kd Qs]
 Seat 5: GHEBA showed [Tc 7s]
 Seat 6: WINTER showed [Ac 7h]
 
-PokerStars Hand #crPEyilIrTc-0027: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4555s
+PokerStars Hand #crPEyilIrTc-0028: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4555s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: WILSON (184000 in chips)
 Seat 2: DENG (188000 in chips)
@@ -1003,7 +1039,7 @@ Seat 4: GHEBA showed [Kh 2h]
 Seat 5: WINTER showed [Td 5h]
 Seat 6: WEISSMAN showed [Qh 2d]
 
-PokerStars Hand #crPEyilIrTc-0028: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4647s
+PokerStars Hand #crPEyilIrTc-0029: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (6000/12000) - video 4647s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: DENG (188000 in chips)
 Seat 2: VAYSMAN (749000 in chips)
@@ -1047,7 +1083,7 @@ Seat 4: WINTER showed [Jc 6c]
 Seat 5: WEISSMAN showed [Ad Js]
 Seat 6: WILSON showed [Td 4s]
 
-PokerStars Hand #crPEyilIrTc-0029: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5078s
+PokerStars Hand #crPEyilIrTc-0030: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5078s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MATEOS (415000 in chips)
 Seat 2: LASKOWITZ (905000 in chips)
@@ -1074,7 +1110,7 @@ Seat 3: LICHTENBERGER showed [Ah 7d]
 Seat 4: LIVSCHITZ showed [Kd Js]
 Seat 5: WILSON showed [6c 5c]
 
-PokerStars Hand #crPEyilIrTc-0030: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5131s
+PokerStars Hand #crPEyilIrTc-0031: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5131s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (905000 in chips)
 Seat 2: LICHTENBERGER (475000 in chips)
@@ -1112,7 +1148,7 @@ Seat 3: LIVSCHITZ showed [Kh 2c]
 Seat 4: WILSON showed [Jd 4d]
 Seat 5: MATEOS showed [7s 7c]
 
-PokerStars Hand #crPEyilIrTc-0031: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5395s
+PokerStars Hand #crPEyilIrTc-0032: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5395s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LICHTENBERGER (475000 in chips)
 Seat 2: LIVSCHITZ (985000 in chips)
@@ -1146,7 +1182,7 @@ Seat 3: WILSON showed [5s 2d]
 Seat 4: MATEOS showed [Ah Qc]
 Seat 5: LASKOWITZ showed [Kc 8h]
 
-PokerStars Hand #crPEyilIrTc-0032: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5547s
+PokerStars Hand #crPEyilIrTc-0033: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5547s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LIVSCHITZ (985000 in chips)
 Seat 2: WILSON (535000 in chips)
@@ -1174,7 +1210,7 @@ Seat 3: MATEOS showed [Ad 9h]
 Seat 4: LASKOWITZ showed [Qc 5h]
 Seat 5: LICHTENBERGER showed [Jc 8c]
 
-PokerStars Hand #crPEyilIrTc-0033: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5622s
+PokerStars Hand #crPEyilIrTc-0034: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5622s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WILSON (535000 in chips)
 Seat 2: MATEOS (350000 in chips)
@@ -1214,7 +1250,7 @@ Seat 3: LASKOWITZ showed [5d 2s]
 Seat 4: LICHTENBERGER showed [9s 7h]
 Seat 5: LIVSCHITZ showed [Qc Ts]
 
-PokerStars Hand #crPEyilIrTc-0034: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5836s
+PokerStars Hand #crPEyilIrTc-0035: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5836s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: MATEOS (350000 in chips)
 Seat 2: LASKOWITZ (865000 in chips)
@@ -1241,7 +1277,7 @@ Seat 3: LICHTENBERGER showed [6s 5h]
 Seat 4: LIVSCHITZ showed [Qs 3s]
 Seat 5: WILSON showed [3d 2d]
 
-PokerStars Hand #crPEyilIrTc-0035: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5893s
+PokerStars Hand #crPEyilIrTc-0036: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 5893s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (905000 in chips)
 Seat 2: LICHTENBERGER (210000 in chips)
@@ -1275,7 +1311,7 @@ Seat 3: LIVSCHITZ showed [Qh 5d]
 Seat 4: WILSON
 Seat 5: MATEOS showed [Jc 8c]
 
-PokerStars Hand #crPEyilIrTc-0036: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6143s
+PokerStars Hand #crPEyilIrTc-0037: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6143s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LASKOWITZ (905000 in chips)
 Seat 2: BERK (375000 in chips)
@@ -1310,7 +1346,7 @@ Seat 5: WILSON showed [5d 2c]
 Seat 6: MATEOS
 Seat 7: GREGG showed [9d 3h]
 
-PokerStars Hand #crPEyilIrTc-0037: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6199s
+PokerStars Hand #crPEyilIrTc-0038: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6199s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: BERK (375000 in chips)
 Seat 2: LICHTENBERGER (485000 in chips)
@@ -1357,7 +1393,7 @@ Seat 5: MATEOS showed [Ks 6h]
 Seat 6: GREGG
 Seat 7: LASKOWITZ showed [Kc Js]
 
-PokerStars Hand #crPEyilIrTc-0038: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6426s
+PokerStars Hand #crPEyilIrTc-0039: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6426s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LICHTENBERGER (485000 in chips)
 Seat 2: LIVSCHITZ (1070000 in chips)
@@ -1393,7 +1429,7 @@ Seat 5: GREGG showed [7d 2h]
 Seat 6: LASKOWITZ showed [5d 3s]
 Seat 7: BERK showed [9s 2c]
 
-PokerStars Hand #crPEyilIrTc-0039: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6483s
+PokerStars Hand #crPEyilIrTc-0040: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6483s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LIVSCHITZ (1070000 in chips)
 Seat 2: WILSON (495000 in chips)
@@ -1430,7 +1466,7 @@ Seat 5: LASKOWITZ showed [Ks 8h]
 Seat 6: BERK showed [Kd Js]
 Seat 7: LICHTENBERGER showed [Jc 6c]
 
-PokerStars Hand #crPEyilIrTc-0040: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6562s
+PokerStars Hand #crPEyilIrTc-0041: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6562s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WILSON (495000 in chips)
 Seat 2: MATEOS (155000 in chips)
@@ -1475,7 +1511,7 @@ Seat 5: BERK showed [Qd 6h]
 Seat 6: LICHTENBERGER showed [7h 3h]
 Seat 7: LIVSCHITZ showed [Kd 5d]
 
-PokerStars Hand #crPEyilIrTc-0041: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6824s
+PokerStars Hand #crPEyilIrTc-0042: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 6824s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: MATEOS (155000 in chips)
 Seat 2: GREGG (465000 in chips)
@@ -1510,7 +1546,7 @@ Seat 5: LICHTENBERGER showed [Ks 8d]
 Seat 6: LIVSCHITZ showed [9d 2d]
 Seat 7: WILSON showed [Qd 9s]
 
-PokerStars Hand #crPEyilIrTc-0042: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7059s
+PokerStars Hand #crPEyilIrTc-0043: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7059s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LASKOWITZ (1045000 in chips)
 Seat 2: BERK (275000 in chips)
@@ -1556,7 +1592,7 @@ Seat 5: WILSON showed [Jd 2s]
 Seat 6: MATEOS showed [Kc 5d]
 Seat 7: GREGG showed [Qs Ts]
 
-PokerStars Hand #crPEyilIrTc-0043: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7256s
+PokerStars Hand #crPEyilIrTc-0044: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7256s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: BERK (275000 in chips)
 Seat 2: LICHTENBERGER (490000 in chips)
@@ -1593,7 +1629,7 @@ Seat 5: MATEOS showed [8d 5d]
 Seat 6: GREGG showed [Kd 8c]
 Seat 7: LASKOWITZ showed [7s 2c]
 
-PokerStars Hand #crPEyilIrTc-0044: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7348s
+PokerStars Hand #crPEyilIrTc-0045: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7348s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LICHTENBERGER (490000 in chips)
 Seat 2: LIVSCHITZ (890000 in chips)
@@ -1632,7 +1668,7 @@ Seat 5: GREGG
 Seat 6: LASKOWITZ showed [Ts 4d]
 Seat 7: BERK showed [9c 7c]
 
-PokerStars Hand #crPEyilIrTc-0045: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7462s
+PokerStars Hand #crPEyilIrTc-0046: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/15000) - video 7462s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LIVSCHITZ (890000 in chips)
 Seat 2: WILSON (455000 in chips)
@@ -1677,7 +1713,7 @@ Seat 5: LASKOWITZ showed [Jh 8h]
 Seat 6: BERK showed [7c 3s]
 Seat 7: LICHTENBERGER showed [9h 5h]
 
-PokerStars Hand #crPEyilIrTc-0046: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 7657s
+PokerStars Hand #crPEyilIrTc-0047: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 7657s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WILSON (455000 in chips)
 Seat 2: MATEOS (290000 in chips)
@@ -1721,7 +1757,7 @@ Seat 5: BERK showed [8c 4s]
 Seat 6: LICHTENBERGER showed [Ah Qd]
 Seat 7: LIVSCHITZ showed [Jd Jc]
 
-PokerStars Hand #crPEyilIrTc-0047: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 7973s
+PokerStars Hand #crPEyilIrTc-0048: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 7973s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: GREGG (530000 in chips)
 Seat 2: LASKOWITZ (1090000 in chips)
@@ -1755,7 +1791,7 @@ Seat 4: LICHTENBERGER showed [9h 3h]
 Seat 5: LIVSCHITZ showed [Ac Ts]
 Seat 6: WILSON showed [Ah Qd]
 
-PokerStars Hand #crPEyilIrTc-0048: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8094s
+PokerStars Hand #crPEyilIrTc-0049: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8094s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: LASKOWITZ (1090000 in chips)
 Seat 2: BERK (235000 in chips)
@@ -1787,7 +1823,7 @@ Seat 4: LIVSCHITZ showed [Js Tc]
 Seat 5: WILSON showed [8h 2c]
 Seat 6: GREGG showed [Qh 8c]
 
-PokerStars Hand #crPEyilIrTc-0049: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8171s
+PokerStars Hand #crPEyilIrTc-0050: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8171s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BERK (285000 in chips)
 Seat 2: LICHTENBERGER (880000 in chips)
@@ -1829,7 +1865,7 @@ Seat 4: WILSON showed [Qs 7h]
 Seat 5: GREGG showed [Js 7s]
 Seat 6: LASKOWITZ showed [6s 2d]
 
-PokerStars Hand #crPEyilIrTc-0050: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8604s
+PokerStars Hand #crPEyilIrTc-0051: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8604s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WILSON (455000 in chips)
 Seat 2: GREGG (600000 in chips)
@@ -1868,7 +1904,7 @@ Seat 3: LASKOWITZ showed [2s 2h]
 Seat 4: BERK showed [8h 5d]
 Seat 5: LICHTENBERGER showed [Qd 7s]
 
-PokerStars Hand #crPEyilIrTc-0051: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8922s
+PokerStars Hand #crPEyilIrTc-0052: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 8922s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GREGG (1250000 in chips)
 Seat 2: LASKOWITZ (520000 in chips)
@@ -1904,7 +1940,7 @@ Seat 3: BERK showed [Jd 6s]
 Seat 4: LICHTENBERGER showed [Tc 7s]
 Seat 5: WILSON showed [4c 2d]
 
-PokerStars Hand #crPEyilIrTc-0052: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9086s
+PokerStars Hand #crPEyilIrTc-0053: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9086s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (520000 in chips)
 Seat 2: BERK (235000 in chips)
@@ -1942,7 +1978,7 @@ Seat 3: LICHTENBERGER showed [8d 5d]
 Seat 4: WILSON showed [6d 4c]
 Seat 5: GREGG showed [Ah 3s]
 
-PokerStars Hand #crPEyilIrTc-0053: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9252s
+PokerStars Hand #crPEyilIrTc-0054: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9252s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BERK (235000 in chips)
 Seat 2: LICHTENBERGER (915000 in chips)
@@ -1970,7 +2006,7 @@ Seat 3: WILSON showed [Kc 9c]
 Seat 4: GREGG showed [9d 7h]
 Seat 5: LASKOWITZ showed [6c 3s]
 
-PokerStars Hand #crPEyilIrTc-0054: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9320s
+PokerStars Hand #crPEyilIrTc-0055: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9320s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LICHTENBERGER (915000 in chips)
 Seat 2: WILSON (465000 in chips)
@@ -1998,7 +2034,7 @@ Seat 3: GREGG showed [Qd 8d]
 Seat 4: LASKOWITZ showed [Jd 3c]
 Seat 5: BERK showed [Jh 6d]
 
-PokerStars Hand #crPEyilIrTc-0055: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9389s
+PokerStars Hand #crPEyilIrTc-0056: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9389s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WILSON (465000 in chips)
 Seat 2: GREGG (1205000 in chips)
@@ -2037,7 +2073,7 @@ Seat 3: LASKOWITZ showed [8d 6d]
 Seat 4: BERK showed [Tc 3h]
 Seat 5: LICHTENBERGER showed [Ac 5d]
 
-PokerStars Hand #crPEyilIrTc-0056: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9587s
+PokerStars Hand #crPEyilIrTc-0057: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9587s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GREGG (1220000 in chips)
 Seat 2: LASKOWITZ (470000 in chips)
@@ -2065,7 +2101,7 @@ Seat 3: BERK showed [Qs Tc]
 Seat 4: LICHTENBERGER showed [Jh 5d]
 Seat 5: WILSON showed [8h 5s]
 
-PokerStars Hand #crPEyilIrTc-0057: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9656s
+PokerStars Hand #crPEyilIrTc-0058: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9656s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LASKOWITZ (470000 in chips)
 Seat 2: BERK (285000 in chips)
@@ -2094,7 +2130,7 @@ Seat 3: LICHTENBERGER showed [Qs Td]
 Seat 4: WILSON showed [9d 9c]
 Seat 5: GREGG showed [Qh Jd]
 
-PokerStars Hand #crPEyilIrTc-0058: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9739s
+PokerStars Hand #crPEyilIrTc-0059: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9739s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: BERK (285000 in chips)
 Seat 2: LICHTENBERGER (855000 in chips)
@@ -2129,7 +2165,7 @@ Seat 3: WILSON showed [6s 4s]
 Seat 4: GREGG showed [Qc Th]
 Seat 5: LASKOWITZ showed [Kh 5s]
 
-PokerStars Hand #crPEyilIrTc-0059: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9906s
+PokerStars Hand #crPEyilIrTc-0060: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9906s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LICHTENBERGER (855000 in chips)
 Seat 2: WILSON (510000 in chips)
@@ -2162,7 +2198,7 @@ Seat 3: GREGG showed [As Tc]
 Seat 4: LASKOWITZ showed [Kd 8c]
 Seat 5: BERK showed [Ts 8d]
 
-PokerStars Hand #crPEyilIrTc-0060: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 10107s
+PokerStars Hand #crPEyilIrTc-0061: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 10107s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WILSON (400000 in chips)
 Seat 2: GREGG (1380000 in chips)
@@ -2200,7 +2236,7 @@ Seat 3: LASKOWITZ showed [9c 7s]
 Seat 4: BERK showed [Kh 3d]
 Seat 5: LICHTENBERGER showed [Qs Th]
 
-PokerStars Hand #crPEyilIrTc-0061: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 10284s
+PokerStars Hand #crPEyilIrTc-0062: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 10284s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GREGG (1450000 in chips)
 Seat 2: LASKOWITZ (420000 in chips)
@@ -2233,7 +2269,7 @@ Seat 3: BERK showed [Qc Td]
 Seat 4: LICHTENBERGER showed [As Qd]
 Seat 5: WILSON showed [Js 4c]
 
-PokerStars Hand #crPEyilIrTc-0062: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10474s
+PokerStars Hand #crPEyilIrTc-0063: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10474s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (1055000 in chips)
 Seat 2: WINTER (900000 in chips)
@@ -2269,7 +2305,7 @@ Seat 3: WEISSMAN
 Seat 4: ANDREWS showed [9h 5h]
 Seat 5: LIVSCHITZ showed [9d 6s]
 
-PokerStars Hand #crPEyilIrTc-0063: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10668s
+PokerStars Hand #crPEyilIrTc-0064: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10668s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (900000 in chips)
 Seat 2: WEISSMAN (1780000 in chips)
@@ -2296,7 +2332,7 @@ Seat 3: ANDREWS showed [Jh 5h]
 Seat 4: LIVSCHITZ
 Seat 5: VAYSMAN showed [4h 3d]
 
-PokerStars Hand #crPEyilIrTc-0064: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10735s
+PokerStars Hand #crPEyilIrTc-0065: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10735s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WEISSMAN (1780000 in chips)
 Seat 2: ANDREWS (360000 in chips)
@@ -2334,7 +2370,7 @@ Seat 3: LIVSCHITZ showed [8c 2d]
 Seat 4: VAYSMAN showed [Jd 8h]
 Seat 5: WINTER showed [9d 2c]
 
-PokerStars Hand #crPEyilIrTc-0065: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10874s
+PokerStars Hand #crPEyilIrTc-0066: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10874s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (360000 in chips)
 Seat 2: LIVSCHITZ (595000 in chips)
@@ -2362,7 +2398,7 @@ Seat 3: VAYSMAN showed [As 3d]
 Seat 4: WINTER showed [Ad 7c]
 Seat 5: WEISSMAN showed [Jd 7h]
 
-PokerStars Hand #crPEyilIrTc-0066: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10957s
+PokerStars Hand #crPEyilIrTc-0067: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 10957s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LIVSCHITZ (595000 in chips)
 Seat 2: VAYSMAN (980000 in chips)
@@ -2391,7 +2427,7 @@ Seat 3: WINTER showed [9s 4h]
 Seat 4: WEISSMAN showed [Kh 3h]
 Seat 5: ANDREWS showed [As Kc]
 
-PokerStars Hand #crPEyilIrTc-0067: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11080s
+PokerStars Hand #crPEyilIrTc-0068: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11080s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (930000 in chips)
 Seat 2: WINTER (975000 in chips)
@@ -2421,7 +2457,7 @@ Seat 3: WEISSMAN showed [Ks Qd]
 Seat 4: ANDREWS showed [As Qs]
 Seat 5: LIVSCHITZ showed [4c 3s]
 
-PokerStars Hand #crPEyilIrTc-0068: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11215s
+PokerStars Hand #crPEyilIrTc-0069: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11215s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (925000 in chips)
 Seat 2: WEISSMAN (1565000 in chips)
@@ -2449,7 +2485,7 @@ Seat 3: ANDREWS showed [5h 3c]
 Seat 4: LIVSCHITZ showed [7h 4d]
 Seat 5: VAYSMAN showed [Th 2c]
 
-PokerStars Hand #crPEyilIrTc-0069: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11289s
+PokerStars Hand #crPEyilIrTc-0070: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11289s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WEISSMAN (1630000 in chips)
 Seat 2: ANDREWS (740000 in chips)
@@ -2488,7 +2524,7 @@ Seat 3: LIVSCHITZ showed [9c 7d]
 Seat 4: VAYSMAN showed [Ad 6h]
 Seat 5: WINTER showed [Td 2c]
 
-PokerStars Hand #crPEyilIrTc-0070: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11502s
+PokerStars Hand #crPEyilIrTc-0071: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11502s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (740000 in chips)
 Seat 2: LIVSCHITZ (530000 in chips)
@@ -2521,7 +2557,7 @@ Seat 3: VAYSMAN showed [Ac 5s]
 Seat 4: WINTER showed [4d 2s]
 Seat 5: WEISSMAN showed [5d 3s]
 
-PokerStars Hand #crPEyilIrTc-0071: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11611s
+PokerStars Hand #crPEyilIrTc-0072: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11611s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LIVSCHITZ (530000 in chips)
 Seat 2: VAYSMAN (950000 in chips)
@@ -2552,7 +2588,7 @@ Seat 3: WINTER showed [5c 3s]
 Seat 4: WEISSMAN showed [Ac 8c]
 Seat 5: ANDREWS showed [9c 6d]
 
-PokerStars Hand #crPEyilIrTc-0072: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11712s
+PokerStars Hand #crPEyilIrTc-0073: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11712s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (950000 in chips)
 Seat 2: WINTER (935000 in chips)
@@ -2581,7 +2617,7 @@ Seat 3: WEISSMAN showed [4h 2d]
 Seat 4: ANDREWS showed [7d 6h]
 Seat 5: LIVSCHITZ showed [2h 2c]
 
-PokerStars Hand #crPEyilIrTc-0073: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11791s
+PokerStars Hand #crPEyilIrTc-0074: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11791s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (935000 in chips)
 Seat 2: WEISSMAN (1600000 in chips)
@@ -2609,7 +2645,7 @@ Seat 3: ANDREWS showed [Kd 3c]
 Seat 4: LIVSCHITZ showed [Js Jh]
 Seat 5: VAYSMAN showed [7h 7c]
 
-PokerStars Hand #crPEyilIrTc-0074: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11875s
+PokerStars Hand #crPEyilIrTc-0075: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 11875s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WEISSMAN (1550000 in chips)
 Seat 2: ANDREWS (665000 in chips)
@@ -2651,7 +2687,7 @@ Seat 3: LIVSCHITZ showed [7c 2c]
 Seat 4: VAYSMAN showed [Jc Tc]
 Seat 5: WINTER showed [Kd 9h]
 
-PokerStars Hand #crPEyilIrTc-0075: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12220s
+PokerStars Hand #crPEyilIrTc-0076: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12220s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (440000 in chips)
 Seat 2: LIVSCHITZ (655000 in chips)
@@ -2684,7 +2720,7 @@ Seat 3: VAYSMAN showed [6h 5h]
 Seat 4: WINTER showed [8h 3c]
 Seat 5: WEISSMAN showed [9s 2s]
 
-PokerStars Hand #crPEyilIrTc-0076: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12337s
+PokerStars Hand #crPEyilIrTc-0077: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12337s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LIVSCHITZ (655000 in chips)
 Seat 2: VAYSMAN (1225000 in chips)
@@ -2717,7 +2753,7 @@ Seat 3: WINTER showed [5c 3d]
 Seat 4: WEISSMAN showed [Qs 2s]
 Seat 5: ANDREWS showed [7h 6d]
 
-PokerStars Hand #crPEyilIrTc-0077: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12481s
+PokerStars Hand #crPEyilIrTc-0078: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12481s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: VAYSMAN (1225000 in chips)
 Seat 2: WINTER (870000 in chips)
@@ -2745,7 +2781,7 @@ Seat 3: WEISSMAN showed [Qs 7s]
 Seat 4: ANDREWS showed [Th 5s]
 Seat 5: LIVSCHITZ showed [9s 5c]
 
-PokerStars Hand #crPEyilIrTc-0078: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12539s
+PokerStars Hand #crPEyilIrTc-0079: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12539s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WINTER (870000 in chips)
 Seat 2: WEISSMAN (1465000 in chips)
@@ -2784,7 +2820,7 @@ Seat 3: ANDREWS showed [Kc 7s]
 Seat 4: LIVSCHITZ showed [Kd 3h]
 Seat 5: VAYSMAN showed [5h 4c]
 
-PokerStars Hand #crPEyilIrTc-0079: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12757s
+PokerStars Hand #crPEyilIrTc-0080: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12757s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: WEISSMAN (1615000 in chips)
 Seat 2: ANDREWS (540000 in chips)
@@ -2822,7 +2858,7 @@ Seat 3: LIVSCHITZ showed [Ah Jh]
 Seat 4: VAYSMAN showed [As Js]
 Seat 5: WINTER showed [Tc 2s]
 
-PokerStars Hand #crPEyilIrTc-0080: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12915s
+PokerStars Hand #crPEyilIrTc-0081: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 12915s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: ANDREWS (540000 in chips)
 Seat 2: LIVSCHITZ (615000 in chips)
@@ -2851,7 +2887,7 @@ Seat 3: VAYSMAN showed [Qh 7h]
 Seat 4: WINTER showed [Ks Jc]
 Seat 5: WEISSMAN showed [Qc 9h]
 
-PokerStars Hand #crPEyilIrTc-0081: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 13030s
+PokerStars Hand #crPEyilIrTc-0082: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 13030s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: LIVSCHITZ (615000 in chips)
 Seat 2: VAYSMAN (1115000 in chips)
@@ -2882,7 +2918,7 @@ Seat 3: WINTER showed [7c 4c]
 Seat 4: WEISSMAN
 Seat 5: ANDREWS showed [6d 4d]
 
-PokerStars Hand #crPEyilIrTc-0082: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 13378s
+PokerStars Hand #crPEyilIrTc-0083: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 13378s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WINTER (880000 in chips)
 Seat 2: WEISSMAN (1780000 in chips)
@@ -2907,7 +2943,7 @@ Seat 2: WEISSMAN showed [7s 3d]
 Seat 3: LIVSCHITZ showed [7h 2c]
 Seat 4: VAYSMAN showed [As Kd]
 
-PokerStars Hand #crPEyilIrTc-0083: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 13458s
+PokerStars Hand #crPEyilIrTc-0084: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/25000) - video 13458s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WEISSMAN (1780000 in chips)
 Seat 2: LIVSCHITZ (525000 in chips)
@@ -2940,7 +2976,7 @@ Seat 2: LIVSCHITZ showed [8d 7d]
 Seat 3: VAYSMAN showed [As 7s]
 Seat 4: WINTER showed [8s 8h]
 
-PokerStars Hand #crPEyilIrTc-0084: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 13713s
+PokerStars Hand #crPEyilIrTc-0085: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 13713s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LIVSCHITZ (780000 in chips)
 Seat 2: VAYSMAN (980000 in chips)
@@ -2964,7 +3000,7 @@ Seat 2: VAYSMAN showed [9d 8c]
 Seat 3: WINTER showed [Ks Kd]
 Seat 4: WEISSMAN showed [Qc 4h]
 
-PokerStars Hand #crPEyilIrTc-0085: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 13801s
+PokerStars Hand #crPEyilIrTc-0086: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 13801s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: VAYSMAN (980000 in chips)
 Seat 2: WINTER (835000 in chips)
@@ -2995,7 +3031,7 @@ Seat 2: WINTER showed [3c 2s]
 Seat 3: WEISSMAN showed [5c 3h]
 Seat 4: LIVSCHITZ showed [Kh 9s]
 
-PokerStars Hand #crPEyilIrTc-0086: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14311s
+PokerStars Hand #crPEyilIrTc-0087: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14311s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WEISSMAN (1780000 in chips)
 Seat 2: LIVSCHITZ (705000 in chips)
@@ -3020,7 +3056,7 @@ Seat 2: LIVSCHITZ showed [Jc 7h]
 Seat 3: VAYSMAN showed [Js 7d]
 Seat 4: WINTER showed [Kd 5h]
 
-PokerStars Hand #crPEyilIrTc-0087: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14405s
+PokerStars Hand #crPEyilIrTc-0088: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14405s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: LIVSCHITZ (705000 in chips)
 Seat 2: VAYSMAN (725000 in chips)
@@ -3055,7 +3091,7 @@ Seat 2: VAYSMAN showed [Qd 9c]
 Seat 3: WINTER showed [Ts 9s]
 Seat 4: WEISSMAN showed [7c 2c]
 
-PokerStars Hand #crPEyilIrTc-0088: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14629s
+PokerStars Hand #crPEyilIrTc-0089: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14629s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: VAYSMAN (725000 in chips)
 Seat 2: WINTER (1420000 in chips)
@@ -3079,7 +3115,7 @@ Seat 2: WINTER showed [Qc 8s]
 Seat 3: WEISSMAN showed [Ks 4s]
 Seat 4: LIVSCHITZ showed [7h 2d]
 
-PokerStars Hand #crPEyilIrTc-0089: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14833s
+PokerStars Hand #crPEyilIrTc-0090: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14833s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LIVSCHITZ (645000 in chips)
 Seat 2: WINTER (1495000 in chips)
@@ -3111,7 +3147,7 @@ Seat 5: LASKOWITZ
 Seat 6: WEISSMAN showed [Ts 9s]
 Seat 7: GREGG showed [7d 4c]
 
-PokerStars Hand #crPEyilIrTc-0090: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14891s
+PokerStars Hand #crPEyilIrTc-0091: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 14891s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WINTER (1495000 in chips)
 Seat 2: VAYSMAN (725000 in chips)
@@ -3153,7 +3189,7 @@ Seat 5: WEISSMAN showed [8s 7h]
 Seat 6: GREGG showed [3h 3c]
 Seat 7: LIVSCHITZ showed [As 9d]
 
-PokerStars Hand #crPEyilIrTc-0091: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15077s
+PokerStars Hand #crPEyilIrTc-0092: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15077s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: VAYSMAN (725000 in chips)
 Seat 2: WILSON (925000 in chips)
@@ -3188,7 +3224,7 @@ Seat 5: GREGG showed [Ah 6s]
 Seat 6: LIVSCHITZ showed [Kc 7d]
 Seat 7: WINTER showed [6d 2d]
 
-PokerStars Hand #crPEyilIrTc-0092: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15170s
+PokerStars Hand #crPEyilIrTc-0093: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15170s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WILSON (925000 in chips)
 Seat 2: LASKOWITZ (1025000 in chips)
@@ -3232,7 +3268,7 @@ Seat 5: LIVSCHITZ showed [Ts 2s]
 Seat 6: WINTER showed [9s 9c]
 Seat 7: VAYSMAN showed [As Ks]
 
-PokerStars Hand #crPEyilIrTc-0093: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15438s
+PokerStars Hand #crPEyilIrTc-0094: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15438s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LASKOWITZ (1025000 in chips)
 Seat 2: WEISSMAN (815000 in chips)
@@ -3268,7 +3304,7 @@ Seat 5: WINTER showed [8s 4h]
 Seat 6: VAYSMAN showed [8c 5s]
 Seat 7: WILSON showed [6c 2s]
 
-PokerStars Hand #crPEyilIrTc-0094: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15512s
+PokerStars Hand #crPEyilIrTc-0095: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15512s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WEISSMAN (815000 in chips)
 Seat 2: GREGG (990000 in chips)
@@ -3305,7 +3341,7 @@ Seat 5: VAYSMAN showed [7s 6s]
 Seat 6: WILSON showed [Ah 5h]
 Seat 7: LASKOWITZ showed [Qh 6h]
 
-PokerStars Hand #crPEyilIrTc-0095: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15602s
+PokerStars Hand #crPEyilIrTc-0096: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15602s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: GREGG (990000 in chips)
 Seat 2: LIVSCHITZ (1470000 in chips)
@@ -3352,7 +3388,7 @@ Seat 5: WILSON showed [8c 5d]
 Seat 6: LASKOWITZ showed [Js 6c]
 Seat 7: WEISSMAN showed [Kc 7h]
 
-PokerStars Hand #crPEyilIrTc-0096: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15884s
+PokerStars Hand #crPEyilIrTc-0097: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15884s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LIVSCHITZ (1470000 in chips)
 Seat 2: WINTER (1370000 in chips)
@@ -3388,7 +3424,7 @@ Seat 5: LASKOWITZ showed [Js 2c]
 Seat 6: WEISSMAN showed [Kh 6c]
 Seat 7: GREGG showed [8d 4c]
 
-PokerStars Hand #crPEyilIrTc-0097: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15957s
+PokerStars Hand #crPEyilIrTc-0098: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15957s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WINTER (1370000 in chips)
 Seat 2: VAYSMAN (1410000 in chips)
@@ -3425,7 +3461,7 @@ Seat 5: WEISSMAN showed [Jc 8s]
 Seat 6: GREGG showed [Kc 6c]
 Seat 7: LIVSCHITZ showed [9d 4d]
 
-PokerStars Hand #crPEyilIrTc-0098: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16055s
+PokerStars Hand #crPEyilIrTc-0099: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16055s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: VAYSMAN (1350000 in chips)
 Seat 2: WILSON (1195000 in chips)
@@ -3461,7 +3497,7 @@ Seat 5: GREGG showed [Td 9h]
 Seat 6: LIVSCHITZ showed [Th 8s]
 Seat 7: WINTER showed [6h 4d]
 
-PokerStars Hand #crPEyilIrTc-0099: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16157s
+PokerStars Hand #crPEyilIrTc-0100: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16157s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WILSON (1195000 in chips)
 Seat 2: LASKOWITZ (845000 in chips)
@@ -3508,7 +3544,7 @@ Seat 5: LIVSCHITZ showed [Qc Jd]
 Seat 6: WINTER showed [As Th]
 Seat 7: VAYSMAN showed [9d 8c]
 
-PokerStars Hand #crPEyilIrTc-0100: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16416s
+PokerStars Hand #crPEyilIrTc-0101: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16416s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: LASKOWITZ (845000 in chips)
 Seat 2: WEISSMAN (995000 in chips)
@@ -3549,7 +3585,7 @@ Seat 5: WINTER showed [Kd 5d]
 Seat 6: VAYSMAN showed [8c 4c]
 Seat 7: WILSON showed [Qd 6d]
 
-PokerStars Hand #crPEyilIrTc-0101: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16535s
+PokerStars Hand #crPEyilIrTc-0102: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 16535s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: WEISSMAN (995000 in chips)
 Seat 2: GREGG (805000 in chips)

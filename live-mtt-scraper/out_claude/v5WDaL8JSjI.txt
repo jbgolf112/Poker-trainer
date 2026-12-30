@@ -153,7 +153,36 @@ Seat 3: AUSMUS showed [As Ah]
 Seat 4: SOVEREL showed [Jc Ts]
 Seat 5: ROSSITTO showed [3s 2h]
 
-PokerStars Hand #v5WDaL8JSjI-0006: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1047s
+PokerStars Hand #v5WDaL8JSjI-0006: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 944s
+Table 'pokergo' 9-max Seat #3 is the button
+Seat 1: FOXEN (1030000 in chips)
+Seat 2: AUSMUS (4420000 in chips)
+Seat 3: SOVEREL (1905000 in chips)
+Seat 4: ROSSITTO (390000 in chips)
+Seat 5: WILSON (510000 in chips)
+WILSON: posts the ante 30000
+ROSSITTO: posts small blind 15000
+WILSON: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SOVEREL [Kc Td]
+Dealt to ROSSITTO [Ah 9h]
+Dealt to WILSON [Qh 3s]
+FOXEN: folds
+AUSMUS: folds
+SOVEREL: raises 480000 to 480000
+ROSSITTO: calls 375000 and is all-in
+WILSON: folds
+*** FLOP *** [As Jh Qc]
+SOVEREL: checks
+*** SUMMARY ***
+Board [As Jh Qc]
+Seat 1: FOXEN
+Seat 2: AUSMUS
+Seat 3: SOVEREL showed [Kc Td]
+Seat 4: ROSSITTO showed [Ah 9h]
+Seat 5: WILSON showed [Qh 3s]
+
+PokerStars Hand #v5WDaL8JSjI-0007: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1047s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (4420000 in chips)
 Seat 2: SOVEREL (2355000 in chips)
@@ -189,7 +218,7 @@ Seat 2: SOVEREL showed [Tc 4h]
 Seat 3: WILSON showed [Ts 5s]
 Seat 4: FOXEN showed [Jc 7c]
 
-PokerStars Hand #v5WDaL8JSjI-0007: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1310s
+PokerStars Hand #v5WDaL8JSjI-0008: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1310s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SOVEREL (2355000 in chips)
 Seat 2: WILSON (435000 in chips)
@@ -212,7 +241,7 @@ Seat 2: WILSON showed [Ks 5h]
 Seat 3: FOXEN showed [Qs 6d]
 Seat 4: AUSMUS showed [Ts 4s]
 
-PokerStars Hand #v5WDaL8JSjI-0008: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1375s
+PokerStars Hand #v5WDaL8JSjI-0009: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1375s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WILSON (435000 in chips)
 Seat 2: FOXEN (1130000 in chips)
@@ -244,7 +273,7 @@ Seat 2: FOXEN
 Seat 3: AUSMUS showed [Kc 6d]
 Seat 4: SOVEREL showed [Ah 9h]
 
-PokerStars Hand #v5WDaL8JSjI-0009: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1592s
+PokerStars Hand #v5WDaL8JSjI-0010: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1592s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: FOXEN (1130000 in chips)
 Seat 2: AUSMUS (4800000 in chips)
@@ -268,7 +297,7 @@ Seat 2: AUSMUS showed [Jc 4h]
 Seat 3: SOVEREL showed [Qc 8d]
 Seat 4: WILSON showed [Th 5s]
 
-PokerStars Hand #v5WDaL8JSjI-0010: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1780s
+PokerStars Hand #v5WDaL8JSjI-0011: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (15000/30000) - video 1780s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WILSON (435000 in chips)
 Seat 2: FOXEN (1055000 in chips)
@@ -303,7 +332,7 @@ Seat 2: FOXEN showed [8c 2s]
 Seat 3: AUSMUS showed [Ac Js]
 Seat 4: SOVEREL showed [9d 4d]
 
-PokerStars Hand #v5WDaL8JSjI-0011: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2048s
+PokerStars Hand #v5WDaL8JSjI-0012: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2048s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: FOXEN (1055000 in chips)
 Seat 2: AUSMUS (4050000 in chips)
@@ -327,7 +356,7 @@ Seat 2: AUSMUS showed [Ah 7h]
 Seat 3: SOVEREL showed [Ts 9d]
 Seat 4: WILSON showed [Js 6h]
 
-PokerStars Hand #v5WDaL8JSjI-0012: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2115s
+PokerStars Hand #v5WDaL8JSjI-0013: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2115s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: AUSMUS (4150000 in chips)
 Seat 2: SOVEREL (2695000 in chips)
@@ -350,7 +379,7 @@ Seat 2: SOVEREL showed [Ad Qs]
 Seat 3: WILSON showed [Qc 4d]
 Seat 4: FOXEN showed [Tc 4c]
 
-PokerStars Hand #v5WDaL8JSjI-0013: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2164s
+PokerStars Hand #v5WDaL8JSjI-0014: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2164s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SOVEREL (2795000 in chips)
 Seat 2: WILSON (335000 in chips)
@@ -375,7 +404,7 @@ Seat 2: WILSON showed [8d 3s]
 Seat 3: FOXEN showed [As 4s]
 Seat 4: AUSMUS showed [Ah 5s]
 
-PokerStars Hand #v5WDaL8JSjI-0014: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2235s
+PokerStars Hand #v5WDaL8JSjI-0015: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2235s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WILSON (335000 in chips)
 Seat 2: FOXEN (935000 in chips)
@@ -405,7 +434,7 @@ Seat 2: FOXEN showed [Qh 6c]
 Seat 3: AUSMUS showed [4s 3c]
 Seat 4: SOVEREL showed [Ah 4c]
 
-PokerStars Hand #v5WDaL8JSjI-0015: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2379s
+PokerStars Hand #v5WDaL8JSjI-0016: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2379s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (4170000 in chips)
 Seat 2: SOVEREL (3150000 in chips)
@@ -430,7 +459,7 @@ Seat 1: AUSMUS showed [4s 4d]
 Seat 2: SOVEREL showed [Tc 7h]
 Seat 3: FOXEN showed [9c 7s]
 
-PokerStars Hand #v5WDaL8JSjI-0016: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2486s
+PokerStars Hand #v5WDaL8JSjI-0017: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2486s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (3130000 in chips)
 Seat 2: FOXEN (815000 in chips)
@@ -461,7 +490,7 @@ Seat 1: SOVEREL showed [Ac 2h]
 Seat 2: FOXEN showed [Kh 3h]
 Seat 3: AUSMUS showed [Td 3d]
 
-PokerStars Hand #v5WDaL8JSjI-0017: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2637s
+PokerStars Hand #v5WDaL8JSjI-0018: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2637s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (795000 in chips)
 Seat 2: AUSMUS (4170000 in chips)
@@ -494,7 +523,7 @@ Seat 1: FOXEN showed [Ks Td]
 Seat 2: AUSMUS showed [7d 4c]
 Seat 3: SOVEREL showed [Jd 9d]
 
-PokerStars Hand #v5WDaL8JSjI-0018: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2908s
+PokerStars Hand #v5WDaL8JSjI-0019: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 2908s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (4150000 in chips)
 Seat 2: SOVEREL (2990000 in chips)
@@ -520,7 +549,7 @@ Seat 1: AUSMUS showed [Jd Tc]
 Seat 2: SOVEREL showed [3c 2d]
 Seat 3: FOXEN showed [5h 4s]
 
-PokerStars Hand #v5WDaL8JSjI-0019: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3036s
+PokerStars Hand #v5WDaL8JSjI-0020: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3036s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (2970000 in chips)
 Seat 2: FOXEN (1375000 in chips)
@@ -540,7 +569,7 @@ Seat 1: SOVEREL showed [7c 4s]
 Seat 2: FOXEN showed [Kc Qc]
 Seat 3: AUSMUS showed [9c 3h]
 
-PokerStars Hand #v5WDaL8JSjI-0020: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3103s
+PokerStars Hand #v5WDaL8JSjI-0021: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3103s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (1455000 in chips)
 Seat 2: AUSMUS (3830000 in chips)
@@ -570,7 +599,7 @@ Seat 1: FOXEN showed [Js Th]
 Seat 2: AUSMUS showed [6c 5s]
 Seat 3: SOVEREL showed [Ts 2s]
 
-PokerStars Hand #v5WDaL8JSjI-0021: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3256s
+PokerStars Hand #v5WDaL8JSjI-0022: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3256s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (3810000 in chips)
 Seat 2: SOVEREL (2465000 in chips)
@@ -602,7 +631,7 @@ Seat 1: AUSMUS showed [Ac Kc]
 Seat 2: SOVEREL showed [6d 5h]
 Seat 3: FOXEN showed [Th 8c]
 
-PokerStars Hand #v5WDaL8JSjI-0022: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3769s
+PokerStars Hand #v5WDaL8JSjI-0023: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 3769s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (2445000 in chips)
 Seat 2: FOXEN (3935000 in chips)
@@ -631,7 +660,7 @@ Seat 1: SOVEREL showed [Ks Td]
 Seat 2: FOXEN showed [Ad Ts]
 Seat 3: AUSMUS showed [Ah 7d]
 
-PokerStars Hand #v5WDaL8JSjI-0023: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4096s
+PokerStars Hand #v5WDaL8JSjI-0024: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4096s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1660000 in chips)
 Seat 2: SOVEREL (2580000 in chips)
@@ -651,7 +680,7 @@ Seat 1: AUSMUS showed [Kh 9d]
 Seat 2: SOVEREL showed [8h 5d]
 Seat 3: FOXEN showed [Td 2h]
 
-PokerStars Hand #v5WDaL8JSjI-0024: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4138s
+PokerStars Hand #v5WDaL8JSjI-0025: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4138s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (2560000 in chips)
 Seat 2: FOXEN (3935000 in chips)
@@ -679,7 +708,7 @@ Seat 1: SOVEREL showed [Tc 2h]
 Seat 2: FOXEN showed [7h 5h]
 Seat 3: AUSMUS showed [Qh Jd]
 
-PokerStars Hand #v5WDaL8JSjI-0025: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4348s
+PokerStars Hand #v5WDaL8JSjI-0026: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4348s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (3690000 in chips)
 Seat 2: AUSMUS (2005000 in chips)
@@ -705,7 +734,7 @@ Seat 1: FOXEN showed [Ah Js]
 Seat 2: AUSMUS showed [Qd 8d]
 Seat 3: SOVEREL showed [As 6h]
 
-PokerStars Hand #v5WDaL8JSjI-0026: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4501s
+PokerStars Hand #v5WDaL8JSjI-0027: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4501s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1985000 in chips)
 Seat 2: SOVEREL (2140000 in chips)
@@ -736,7 +765,7 @@ Seat 1: AUSMUS showed [9h 2s]
 Seat 2: SOVEREL showed [8s 8c]
 Seat 3: FOXEN showed [7s 3h]
 
-PokerStars Hand #v5WDaL8JSjI-0027: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4636s
+PokerStars Hand #v5WDaL8JSjI-0028: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (20000/40000) - video 4636s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (2100000 in chips)
 Seat 2: FOXEN (4170000 in chips)
@@ -762,7 +791,7 @@ Seat 1: SOVEREL showed [Qd Jd]
 Seat 2: FOXEN showed [Js 9s]
 Seat 3: AUSMUS showed [6s 2d]
 
-PokerStars Hand #v5WDaL8JSjI-0028: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4825s
+PokerStars Hand #v5WDaL8JSjI-0029: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4825s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4430000 in chips)
 Seat 2: AUSMUS (1905000 in chips)
@@ -782,7 +811,7 @@ Seat 1: FOXEN showed [Qd 9d]
 Seat 2: AUSMUS showed [Js 2c]
 Seat 3: SOVEREL showed [Jh 4s]
 
-PokerStars Hand #v5WDaL8JSjI-0029: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4886s
+PokerStars Hand #v5WDaL8JSjI-0030: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4886s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1880000 in chips)
 Seat 2: SOVEREL (1820000 in chips)
@@ -801,7 +830,7 @@ Seat 1: AUSMUS showed [8c 2h]
 Seat 2: SOVEREL showed [6d 2s]
 Seat 3: FOXEN showed [9h 2c]
 
-PokerStars Hand #v5WDaL8JSjI-0030: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4929s
+PokerStars Hand #v5WDaL8JSjI-0031: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4929s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (1795000 in chips)
 Seat 2: FOXEN (4580000 in chips)
@@ -821,7 +850,7 @@ Seat 1: SOVEREL showed [7d 4c]
 Seat 2: FOXEN showed [Ks 5d]
 Seat 3: AUSMUS showed [Jh 7c]
 
-PokerStars Hand #v5WDaL8JSjI-0031: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4998s
+PokerStars Hand #v5WDaL8JSjI-0032: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 4998s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4680000 in chips)
 Seat 2: AUSMUS (1780000 in chips)
@@ -847,7 +876,7 @@ Seat 1: FOXEN showed [Js 3h]
 Seat 2: AUSMUS showed [Ah 2c]
 Seat 3: SOVEREL showed [9d 7h]
 
-PokerStars Hand #v5WDaL8JSjI-0032: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5122s
+PokerStars Hand #v5WDaL8JSjI-0033: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5122s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (1605000 in chips)
 Seat 2: SOVEREL (1970000 in chips)
@@ -869,7 +898,7 @@ Seat 1: AUSMUS showed [Ah Tc]
 Seat 2: SOVEREL showed [Qs 2d]
 Seat 3: FOXEN showed [Kc 2h]
 
-PokerStars Hand #v5WDaL8JSjI-0033: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5217s
+PokerStars Hand #v5WDaL8JSjI-0034: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5217s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (1945000 in chips)
 Seat 2: FOXEN (4280000 in chips)
@@ -889,7 +918,7 @@ Seat 1: SOVEREL
 Seat 2: FOXEN showed [Qs 6d]
 Seat 3: AUSMUS showed [Ad 8s]
 
-PokerStars Hand #v5WDaL8JSjI-0034: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5282s
+PokerStars Hand #v5WDaL8JSjI-0035: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5282s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4230000 in chips)
 Seat 2: AUSMUS (2080000 in chips)
@@ -909,7 +938,7 @@ Seat 1: FOXEN showed [Kd Jd]
 Seat 2: AUSMUS showed [9d 6c]
 Seat 3: SOVEREL showed [Jc 3d]
 
-PokerStars Hand #v5WDaL8JSjI-0035: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5323s
+PokerStars Hand #v5WDaL8JSjI-0036: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5323s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (2055000 in chips)
 Seat 2: SOVEREL (1845000 in chips)
@@ -938,7 +967,7 @@ Seat 1: AUSMUS showed [Td 3d]
 Seat 2: SOVEREL showed [Kc 2d]
 Seat 3: FOXEN showed [2s 2c]
 
-PokerStars Hand #v5WDaL8JSjI-0036: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5497s
+PokerStars Hand #v5WDaL8JSjI-0037: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5497s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (1745000 in chips)
 Seat 2: FOXEN (4455000 in chips)
@@ -958,7 +987,7 @@ Seat 1: SOVEREL showed [As 7d]
 Seat 2: FOXEN
 Seat 3: AUSMUS showed [Kc Qc]
 
-PokerStars Hand #v5WDaL8JSjI-0037: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5527s
+PokerStars Hand #v5WDaL8JSjI-0038: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5527s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4430000 in chips)
 Seat 2: AUSMUS (2190000 in chips)
@@ -989,7 +1018,7 @@ Seat 1: FOXEN showed [Th 2s]
 Seat 2: AUSMUS showed [9s 9c]
 Seat 3: SOVEREL showed [5h 4h]
 
-PokerStars Hand #v5WDaL8JSjI-0038: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5864s
+PokerStars Hand #v5WDaL8JSjI-0039: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5864s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (3810000 in chips)
 Seat 2: SOVEREL (15000 in chips)
@@ -1017,7 +1046,7 @@ Seat 1: AUSMUS showed [Qs 6d]
 Seat 2: SOVEREL showed [8c 5d]
 Seat 3: FOXEN showed [Ts 8d]
 
-PokerStars Hand #v5WDaL8JSjI-0039: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5980s
+PokerStars Hand #v5WDaL8JSjI-0040: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 5980s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SOVEREL (80000 in chips)
 Seat 2: FOXEN (4365000 in chips)
@@ -1044,7 +1073,7 @@ Seat 1: SOVEREL showed [6c 5s]
 Seat 2: FOXEN showed [8h 7d]
 Seat 3: AUSMUS showed [8d 4c]
 
-PokerStars Hand #v5WDaL8JSjI-0040: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6143s
+PokerStars Hand #v5WDaL8JSjI-0041: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6143s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4565000 in chips)
 Seat 2: AUSMUS (3610000 in chips)
@@ -1071,7 +1100,7 @@ Seat 1: FOXEN showed [8s 2h]
 Seat 2: AUSMUS showed [Ah 9c]
 Seat 3: SOVEREL showed [Kc 5h]
 
-PokerStars Hand #v5WDaL8JSjI-0041: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6669s
+PokerStars Hand #v5WDaL8JSjI-0042: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6669s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (3690000 in chips)
 Seat 2: FOXEN (4565000 in chips)
@@ -1097,7 +1126,7 @@ Board [3h 9c 4c 5c Td]
 Seat 1: AUSMUS showed [7h 2d]
 Seat 2: FOXEN showed [8h 7c]
 
-PokerStars Hand #v5WDaL8JSjI-0042: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6777s
+PokerStars Hand #v5WDaL8JSjI-0043: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6777s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4690000 in chips)
 Seat 2: AUSMUS (3565000 in chips)
@@ -1117,7 +1146,7 @@ Board [7d Ah 3c]
 Seat 1: FOXEN
 Seat 2: AUSMUS showed [8s 2h]
 
-PokerStars Hand #v5WDaL8JSjI-0043: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6827s
+PokerStars Hand #v5WDaL8JSjI-0044: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6827s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (3465000 in chips)
 Seat 2: FOXEN (4790000 in chips)
@@ -1143,7 +1172,7 @@ Board [9c 6h 6c 6d Qd]
 Seat 1: AUSMUS showed [Ah Kh]
 Seat 2: FOXEN showed [As 5d]
 
-PokerStars Hand #v5WDaL8JSjI-0044: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6942s
+PokerStars Hand #v5WDaL8JSjI-0045: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 6942s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4615000 in chips)
 Seat 2: AUSMUS (3640000 in chips)
@@ -1164,7 +1193,7 @@ Board [6h Jc Jd]
 Seat 1: FOXEN showed [As Qd]
 Seat 2: AUSMUS showed [Kd 4c]
 
-PokerStars Hand #v5WDaL8JSjI-0045: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 7020s
+PokerStars Hand #v5WDaL8JSjI-0046: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (25000/50000) - video 7020s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (3465000 in chips)
 Seat 2: FOXEN (4790000 in chips)
@@ -1192,7 +1221,7 @@ Board [8d 8s Qd 4c 3h]
 Seat 1: AUSMUS showed [Js Td]
 Seat 2: FOXEN showed [Ah 9h]
 
-PokerStars Hand #v5WDaL8JSjI-0046: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 7296s
+PokerStars Hand #v5WDaL8JSjI-0047: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 7296s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (6190000 in chips)
 Seat 2: AUSMUS (2065000 in chips)
@@ -1220,7 +1249,7 @@ Board [6h Jd Ah 2s 8c]
 Seat 1: FOXEN showed [Jh 2d]
 Seat 2: AUSMUS showed [Kd 8s]
 
-PokerStars Hand #v5WDaL8JSjI-0047: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 7498s
+PokerStars Hand #v5WDaL8JSjI-0048: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 7498s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (2935000 in chips)
 Seat 2: FOXEN (5320000 in chips)
@@ -1247,7 +1276,7 @@ Board [9d Kd Ks 8s 6c]
 Seat 1: AUSMUS showed [Ac Qh]
 Seat 2: FOXEN showed [Ad 5s]
 
-PokerStars Hand #v5WDaL8JSjI-0048: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 7668s
+PokerStars Hand #v5WDaL8JSjI-0049: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 7668s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (5020000 in chips)
 Seat 2: AUSMUS (3235000 in chips)
@@ -1277,7 +1306,7 @@ Board [Qc 9s 3c Ac Jc]
 Seat 1: FOXEN showed [Qd 6d]
 Seat 2: AUSMUS showed [Jd 8c]
 
-PokerStars Hand #v5WDaL8JSjI-0049: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8049s
+PokerStars Hand #v5WDaL8JSjI-0050: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8049s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (4100000 in chips)
 Seat 2: FOXEN (4155000 in chips)
@@ -1304,7 +1333,7 @@ Board [Ad Ah 9d 7h 2d]
 Seat 1: AUSMUS showed [Kd 8s]
 Seat 2: FOXEN showed [9c 8c]
 
-PokerStars Hand #v5WDaL8JSjI-0050: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8243s
+PokerStars Hand #v5WDaL8JSjI-0051: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8243s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4470000 in chips)
 Seat 2: AUSMUS (3785000 in chips)
@@ -1326,7 +1355,7 @@ Board [4s 3s Ah]
 Seat 1: FOXEN showed [8d 4d]
 Seat 2: AUSMUS showed [6c 2s]
 
-PokerStars Hand #v5WDaL8JSjI-0051: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8334s
+PokerStars Hand #v5WDaL8JSjI-0052: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8334s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (3945000 in chips)
 Seat 2: FOXEN (4310000 in chips)
@@ -1343,7 +1372,7 @@ AUSMUS: folds
 Seat 1: AUSMUS showed [9d 2d]
 Seat 2: FOXEN showed [Ks Qs]
 
-PokerStars Hand #v5WDaL8JSjI-0052: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8391s
+PokerStars Hand #v5WDaL8JSjI-0053: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8391s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4460000 in chips)
 Seat 2: AUSMUS (3795000 in chips)
@@ -1370,7 +1399,7 @@ Board [Qs 9s 4h Jh Th]
 Seat 1: FOXEN showed [8d 5d]
 Seat 2: AUSMUS showed [6c 4s]
 
-PokerStars Hand #v5WDaL8JSjI-0053: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8519s
+PokerStars Hand #v5WDaL8JSjI-0054: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8519s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (3585000 in chips)
 Seat 2: FOXEN (4670000 in chips)
@@ -1397,7 +1426,7 @@ Board [9h 8c Tc Js Kd]
 Seat 1: AUSMUS showed [Jh 2s]
 Seat 2: FOXEN showed [9s 6h]
 
-PokerStars Hand #v5WDaL8JSjI-0054: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8707s
+PokerStars Hand #v5WDaL8JSjI-0055: Tournament #1, Kristen Foxen & Jeremy Ausmus Chase $198,000 Prize at U.S. Poker Open! - Level I (30000/60000) - video 8707s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: FOXEN (4290000 in chips)
 Seat 2: AUSMUS (3965000 in chips)
