@@ -983,7 +983,7 @@ def to_ps(h, n):
         st = p.get("stack")
         lines.append(f"Seat {i}: {p['_name']} ({fmt_amt(st) if st else 0} in chips)")
     if ante and blinds.get("ante_each"):
-        lines += [f"{p['_name']}: posts the ante {fmt_amt(ante)}" for p in order]
+        lines += [f"{p['_name']}: posts the ante {fmt_amt(min(ante, p.get('stack') or ante))}" for p in order]
     elif ante and bbp is not None:
         lines.append(f"{bbp['_name']}: posts the ante {fmt_amt(ante)}")
     if sbp is not None and sb:

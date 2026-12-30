@@ -5,7 +5,7 @@ import re
 import cv2
 import numpy as np
 from glyphs import ink_mask, level_card, norm
-from pokergo import LineReader, _chips, assign_positions, blinds_text
+from pokergo import LineReader, _amt, _chips, assign_positions, blinds_text
 from reader import CardReader
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -174,7 +174,7 @@ def action(txt):
     """Canonical action label. '' for prompts such as '2,000 TO CALL' or 'OPTION' and for winnings;
     None when a label was cut or misread, so it can be read again."""
     t = re.sub(r"\s", "", txt.upper()).replace("RAISET0", "RAISETO")
-    if not t or re.fullmatch(r"OPTION|\+?\d.*|ALL-?INTOCALL|.*T[O0]CALL?", t):
+    if not t or re.fullmatch(r"OPTION|\+?\d[\d.,]*(T[O0].*)?|ALL-?INT.*", t):
         return ""
     if t in ("CHECK", "FOLD"):
         return t
@@ -186,6 +186,13 @@ def action(txt):
     return f"{verb} {n:,}"
 
 
+def ante_each(raw):
+    """Per-seat ante: 600 for '300 / 600 - 600', 0 for '300 / 600 - 600 (BB)', a big blind ante."""
+    t = re.sub(r"\s", "", raw.upper())
+    m = re.search(r"/[\d.,]+K?-([\d.,]+K?)$", t)
+    return (_amt(m.group(1)) if m else 0) or 0
+
+
 def read_frame(im, cards, rd):
     pods = []
     for i, y in enumerate(POD_Y):
@@ -195,7 +202,7 @@ def read_frame(im, cards, rd):
             continue
         cs = [cards.read(im, x + dx, y + dy, w, h, "h") for dx, dy, w, h in HOLE]
         text = [_name(rd(("name", i, x), im, (x - 5, y + 51, x + 212, y + 89))),
-                action(rd.until(action, ("act", i, x), im, (x - 5, y + 95, x + 214, y + 135))) or "",
+                action(rd.until(lambda t: action(t) is not None, ("act", i, x), im, (x - 5, y + 95, x + 214, y + 135))) or "",
                 rd(("stack", i, x), im, (x - 90, y + 100, x - 12, y + 131))]
         pods.append({"cards": cs, "text": text, "to_act": _to_act(im, x, y)})
     board = []
@@ -206,7 +213,6 @@ def read_frame(im, cards, rd):
     blinds = rd(("blinds",), im, (1548, 943, 1846, 982))
     level = blinds_text(blinds)
     return {"pods": pods, "board": board, "info": [level] if level else [],
-            # '300 / 600 - 600 (BB)' is a big blind ante; without '(BB)' every seat posts it.
-            "ante_each": "B" not in blinds.upper() if level else None,
+            "ante_each": ante_each(blinds) if level else None,
             "pot": _chips(rd.until(_chips, ("pot",), im, (1545, 893, 1738, 930))),
             "hand": rd(("hand",), im, (1800, 893, 1870, 930)), "table": read_ticker(im, rd)}
