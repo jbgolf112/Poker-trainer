@@ -1,88 +1,87 @@
 {
- "updated": "2026-12-29T23:10:02-07:00",
+ "updated": "2026-12-29T23:59:04-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 43,
  "queue_hours": 181.79,
  "status_counts": {
-  "done": 40,
-  "skipped": 2,
-  "downloaded": 1
+  "done": 41,
+  "skipped": 2
  },
  "overall": {
-  "streams_done": 40,
-  "hours_scraped": 168.12,
-  "hands_exported": 3871,
-  "hands_parsed_ok": 3871,
-  "headers_ok": 3871,
+  "streams_done": 41,
+  "hours_scraped": 173.98,
+  "hands_exported": 4020,
+  "hands_parsed_ok": 4020,
+  "headers_ok": 4020,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 23.03,
+  "hands_per_video_hour": 23.11,
   "streets": {
-   "flop": 1939,
-   "turn": 1439,
-   "river": 973,
-   "preflop_only": 1932
+   "flop": 2009,
+   "turn": 1486,
+   "river": 1003,
+   "preflop_only": 2011
   },
   "vpip": {
-   "player_hands": 18059,
-   "vpip": 5955,
+   "player_hands": 18723,
+   "vpip": 6170,
    "pct": 33.0
   },
   "rfi": {
-   "opps": 11657,
-   "raises": 5168,
-   "pct": 44.3
+   "opps": 12069,
+   "raises": 5358,
+   "pct": 44.4
   },
   "threebet_vs_rfi": {
-   "opps": 6960,
-   "threebets": 733,
+   "opps": 7232,
+   "threebets": 758,
    "pct": 10.5
   },
   "flop_cbet": {
-   "opps": 1978,
-   "cbets": 1259,
-   "pct": 63.7
+   "opps": 2047,
+   "cbets": 1310,
+   "pct": 64.0
   }
  },
  "by_tier": {
   "live_high_limit_crushers": {
-   "streams_done": 6,
-   "hours_scraped": 30.65,
-   "hands_exported": 626,
-   "hands_parsed_ok": 626,
-   "headers_ok": 626,
+   "streams_done": 7,
+   "hours_scraped": 36.51,
+   "hands_exported": 775,
+   "hands_parsed_ok": 775,
+   "headers_ok": 775,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.42,
+   "hands_per_video_hour": 21.23,
    "streets": {
-    "flop": 343,
-    "preflop_only": 283,
-    "turn": 249,
-    "river": 183
+    "flop": 413,
+    "preflop_only": 362,
+    "turn": 296,
+    "river": 213
    },
    "vpip": {
-    "player_hands": 3420,
-    "vpip": 1066,
-    "pct": 31.2
+    "player_hands": 4084,
+    "vpip": 1281,
+    "pct": 31.4
    },
    "rfi": {
-    "opps": 2131,
-    "raises": 944,
-    "pct": 44.3
+    "opps": 2543,
+    "raises": 1134,
+    "pct": 44.6
    },
    "threebet_vs_rfi": {
-    "opps": 1418,
-    "threebets": 135,
+    "opps": 1690,
+    "threebets": 160,
     "pct": 9.5
    },
    "flop_cbet": {
-    "opps": 330,
-    "cbets": 230,
-    "pct": 69.7
+    "opps": 399,
+    "cbets": 281,
+    "pct": 70.4
    }
   },
   "live_mtt_main": {
@@ -164,41 +163,41 @@
  },
  "by_channel": {
   "PokerGO": {
-   "streams_done": 40,
-   "hours_scraped": 168.12,
-   "hands_exported": 3871,
-   "hands_parsed_ok": 3871,
-   "headers_ok": 3871,
+   "streams_done": 41,
+   "hours_scraped": 173.98,
+   "hands_exported": 4020,
+   "hands_parsed_ok": 4020,
+   "headers_ok": 4020,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.03,
+   "hands_per_video_hour": 23.11,
    "streets": {
-    "flop": 1939,
-    "turn": 1439,
-    "river": 973,
-    "preflop_only": 1932
+    "flop": 2009,
+    "turn": 1486,
+    "river": 1003,
+    "preflop_only": 2011
    },
    "vpip": {
-    "player_hands": 18059,
-    "vpip": 5955,
+    "player_hands": 18723,
+    "vpip": 6170,
     "pct": 33.0
    },
    "rfi": {
-    "opps": 11657,
-    "raises": 5168,
-    "pct": 44.3
+    "opps": 12069,
+    "raises": 5358,
+    "pct": 44.4
    },
    "threebet_vs_rfi": {
-    "opps": 6960,
-    "threebets": 733,
+    "opps": 7232,
+    "threebets": 758,
     "pct": 10.5
    },
    "flop_cbet": {
-    "opps": 1978,
-    "cbets": 1259,
-    "pct": 63.7
+    "opps": 2047,
+    "cbets": 1310,
+    "pct": 64.0
    }
   }
  },
@@ -1468,12 +1467,44 @@
     "T": 4352
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 43,
+   "video_id": "q9P9HjrupDU",
+   "channel": "PokerGO",
+   "tier": "live_high_limit_crushers",
+   "title": "Poker Masters GRAND FINALE | $50,000 No Limit Hold'em Final Table with Dan Smith & Jeremy Ausmus",
+   "hours": 5.86,
+   "hands_exported": 149,
+   "hands_parsed_ok": 149,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 32.4,
+   "rfi_pct": 46.1,
+   "threebet_pct": 9.2,
+   "flop_cbet_pct": 73.9,
+   "card_rank_counts": {
+    "2": 3755,
+    "3": 5023,
+    "4": 3473,
+    "5": 4227,
+    "6": 4526,
+    "7": 5139,
+    "8": 3222,
+    "9": 5609,
+    "A": 9093,
+    "J": 6315,
+    "K": 6730,
+    "Q": 8256,
+    "T": 6059
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 40,
- "hours_scraped": 168.12,
- "hands_exported": 3871,
- "hands_parsed": 3871,
+ "total_streams_done": 41,
+ "hours_scraped": 173.98,
+ "hands_exported": 4020,
+ "hands_parsed": 4020,
  "duplicate_card_count": 0
 }
