@@ -187,10 +187,13 @@ def action(txt):
 
 
 def ante_each(raw):
-    """Per-seat ante: 600 for '300 / 600 - 600', 0 for '300 / 600 - 600 (BB)', a big blind ante."""
+    """Per-seat ante: 600 for '300 / 600 - 600', 0 for '300 / 600 - 600 (BB)', a big blind ante,
+    None when the end of the line did not read."""
     t = re.sub(r"\s", "", raw.upper())
-    m = re.search(r"/[\d.,]+K?-([\d.,]+K?)$", t)
-    return (_amt(m.group(1)) if m else 0) or 0
+    if "B" in t:
+        return 0
+    m = re.search(r"/[\d.,]+[KM]?-([\d.,]+[KM]?)$", t)
+    return _amt(m.group(1)) if m else None
 
 
 def read_frame(im, cards, rd):
@@ -202,7 +205,7 @@ def read_frame(im, cards, rd):
             continue
         cs = [cards.read(im, x + dx, y + dy, w, h, "h") for dx, dy, w, h in HOLE]
         text = [_name(rd(("name", i, x), im, (x - 5, y + 51, x + 212, y + 89))),
-                action(rd.until(lambda t: action(t) is not None, ("act", i, x), im, (x - 5, y + 95, x + 214, y + 135))) or "",
+                action(rd.until(lambda t: t and action(t) is not None, ("act", i, x), im, (x - 5, y + 95, x + 214, y + 135))) or "",
                 rd(("stack", i, x), im, (x - 90, y + 100, x - 12, y + 131))]
         pods.append({"cards": cs, "text": text, "to_act": _to_act(im, x, y)})
     board = []
