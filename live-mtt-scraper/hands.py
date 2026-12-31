@@ -86,12 +86,24 @@ def _num(raw):
         return None
     body, suf = m.group(1), m.group(2)
     if suf:
-        v = float(body.replace(",", "."))
+        # With a K/M/B suffix a single separator is a decimal point ('3.925M' = 3,925,000);
+        # only two or more separator groups mean thousands separators ('1.125.000K').
+        if re.fullmatch(r"\d{1,3}([.,]\d{3}){2,}", body):
+            v = float(re.sub(r"[.,]", "", body))
+        else:
+            norm = body.replace(",", ".")
+            if norm.count(".") > 1:
+                parts = norm.split(".")
+                norm = "".join(parts[:-1]) + "." + parts[-1]
+            v = float(norm)
         return v * {"K": 1_000, "M": 1_000_000, "B": 1_000_000_000}[suf]
     # thousands separators: 6,500 / 6.500 / 71,000
     if re.fullmatch(r"\d{1,3}([.,]\d{3})+", body):
         return float(re.sub(r"[.,]", "", body))
-    return float(body.replace(",", ""))
+    norm = body.replace(",", "")
+    if norm.count(".") > 1:
+        norm = norm.replace(".", "")
+    return float(norm)
 
 def stack_of(text):
     """Stack is the pod token written with a K/M suffix (e.g. 3.3M, 158.5K, 71K)."""
