@@ -138,7 +138,8 @@ def read_counts(im, rd):
     for i in range(9):
         x = 30 + 206 * i
         if _bar(im, 1036, 1040, x + 8, x + 182)[0] < 0.8:
-            break
+            out.append([None, "", None])  # past the last seat, or hidden behind a wipe
+            continue
         m = re.match(r"\s*(\d{1,2})(?!\d)[\s.]*(.*)$", rd(("cc_name", i), im, (x + 4, 990, x + 188, 1028)))
         stack = _chips(rd.until(_chips, ("cc_stack", i), im, (x + 6, 1036, x + 184, 1070)))
         out.append([int(m.group(1)) if m else None, _name(m.group(2)) if m else "", stack])
@@ -202,7 +203,7 @@ def _counts(g):
     lists = [r["counts"] for r in g if r.get("counts")]
     seats = []
     for i in range(9):
-        cells = [c[i] for c in lists if len(c) > i]
+        cells = [c[i] for c in lists if len(c) > i and c[i] != [None, "", None]]
         stack = _maj(c[2] for c in cells)
         seat = _maj(c[0] for c in cells)
         if not stack or not seat:
@@ -228,7 +229,8 @@ def _steady_board(g):
             break
         card.append(c)
         # Dealt when any card first held for two reads: the operator may have corrected it later.
-        first.append(next((a[0] for a, b in zip(seen, seen[1:]) if a[1] == b[1]), seen[0][0]))
+        first.append(next((a[0] for a, b in zip(seen, seen[1:]) if a[1] == b[1]),
+                          next(k for k, x in seen if x == c)))
     if len(card) < 3:
         card = []
     for i, c in enumerate(card):
