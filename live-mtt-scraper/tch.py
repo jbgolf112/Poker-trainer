@@ -138,7 +138,7 @@ def read_counts(im, rd):
     for i in range(9):
         x = 30 + 206 * i
         if _bar(im, 1036, 1040, x + 8, x + 182)[0] < 0.8:
-            out.append([None, "", None])  # past the last seat, or hidden behind a wipe
+            out.append(None)  # past the last seat, or hidden behind a wipe
             continue
         m = re.match(r"\s*(\d{1,2})(?!\d)[\s.]*(.*)$", rd(("cc_name", i), im, (x + 4, 990, x + 188, 1028)))
         stack = _chips(rd.until(_chips, ("cc_stack", i), im, (x + 6, 1036, x + 184, 1070)))
@@ -203,12 +203,13 @@ def _counts(g):
     lists = [r["counts"] for r in g if r.get("counts")]
     seats = []
     for i in range(9):
-        cells = [c[i] for c in lists if len(c) > i and c[i] != [None, "", None]]
+        cells = [c[i] for c in lists if len(c) > i and c[i]]
         stack = _maj(c[2] for c in cells)
         seat = _maj(c[0] for c in cells)
         if not stack or not seat:
-            if len(cells) >= max(3, 0.2 * len(lists)):
-                return None  # a drawn seat that did not read: a short table would shift every position
+            if len(cells) >= max(3, 0.2 * len(lists)) or \
+                    sum(any(x and x[0] and x[2] for x in c[i + 1:]) for c in lists) >= max(3, 0.2 * len(lists)):
+                return None  # a seat is there but did not read: a short table would shift every position
             break
         names = Counter(c[1] for c in cells if c[0] == seat and _key(c[1]))
         # The whole name is the longest one read; prefer it unless it was seen only once by chance.

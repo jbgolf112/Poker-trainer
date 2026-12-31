@@ -389,7 +389,8 @@ def _collect(rows, seats, pot_lag=0):
             acts.append({"t": r["t"] - 0.01, "seat": actor, "action": "pot", "amount": now - pot, "board_n": bn})
             if pot_lag and before is not None and r["t"] - since <= pot_lag:
                 acts[-1]["seat"] = before  # the next player lights up before the pot catches up
-            elif pot_lag and actor is None:
+            elif pot_lag and actor is None and last_lit != next(
+                    (e["seat"] for e in reversed(acts[:-1]) if e["action"] in ("bets", "raises", "all-in")), None):
                 acts[-1]["seat"] = last_lit  # a call that ends the hand turns straight into the result
         if now:
             pot = now
@@ -643,7 +644,7 @@ def build_hands(rows, meta, segments=None, dead_sb=False, pot_lag=0):
         modes = Counter(r["ante_each"] for r in g if r.get("ante_each") is not None)
         each = modes.most_common(1)[0][0] if modes else 0
         shown = Counter(r["bb_ante"] for r in g if r.get("bb_ante") is not None)
-        # A clipped read of the level loses the ante, so 0 counts only when no frame shows one.
+        # A clipped read of the level loses the ante, so one that was read twice beats any number of 0s.
         bb_ante = max(shown, key=lambda a: (a > 0 and shown[a] > 1, shown[a])) if shown else bb
         antes = {s["pos"]: min(each or (bb_ante if s["pos"] == "BB" else 0), s["stack"]) for s in seats}
         if not any(b == 0 for v in vis for _, b in v):
