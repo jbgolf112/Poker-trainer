@@ -390,7 +390,8 @@ def _collect(rows, seats, pot_lag=0):
             if pot_lag and before is not None and r["t"] - since <= pot_lag:
                 acts[-1]["seat"] = before  # the next player lights up before the pot catches up
             elif pot_lag and actor is None and last_lit != next(
-                    (e["seat"] for e in reversed(acts[:-1]) if e["action"] in ("bets", "raises", "all-in")), None):
+                    (e["seat"] for e in reversed(acts[:-1]) if e["board_n"] == bn and
+                     e["action"] in ("bets", "raises", "all-in")), None):
                 acts[-1]["seat"] = last_lit  # a call that ends the hand turns straight into the result
         if now:
             pot = now

@@ -203,7 +203,7 @@ def _counts(g):
     lists = [r["counts"] for r in g if r.get("counts")]
     seats = []
     for i in range(9):
-        cells = [c[i] for c in lists if len(c) > i and c[i]]
+        cells = [c[i] for c in lists if len(c) > i and c[i] and any(c[i])]
         stack = _maj(c[2] for c in cells)
         seat = _maj(c[0] for c in cells)
         if not stack or not seat:
