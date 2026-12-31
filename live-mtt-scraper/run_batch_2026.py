@@ -58,7 +58,7 @@ WORKERS = max(1, ARGS.workers)
 SUMMARY_NAME = ARGS.summary_name
 DEFAULT_LAYOUT = QUEUE == os.path.join(WORK, "batch_2026_queue.json") and STATE == os.path.join(WORK, "batch_2026_state.json") and XDIR == os.path.join(WORK, "out_batch_2026")
 FMT = "bestvideo[height<=720][ext=mp4]/bestvideo[height<=720]"
-FPS_BY_STYLE = {"pokergo": "1", "champions": "1"}  # PokerGO action labels can clear within 2 s
+FPS_BY_STYLE = {"pokergo": "1", "champions": "1", "tch": "1"}  # PokerGO action labels can clear within 2 s
 JS_RUNTIME = ["--js-runtimes", "node"] if shutil.which("node") and not shutil.which("deno") else []
 DL_RETRIES = 3
 BACKOFF = [300, 900, 1800]          # seconds before retry 1, 2, 3 after a 429 / bot check

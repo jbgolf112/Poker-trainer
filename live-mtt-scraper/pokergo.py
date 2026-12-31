@@ -362,7 +362,7 @@ def _cut_off(old, new):
     return b.startswith(a) and (new / old >= 9 or len(b) > len(a))
 
 
-def _collect(rows, seats):
+def _collect(rows, seats, pot_lag=0):
     from hands import action_of
     n = len(seats)
     votes = [([], []) for _ in range(n)]
@@ -370,7 +370,7 @@ def _collect(rows, seats):
     vis = [[] for _ in range(n)]
     board_votes = [[] for _ in range(5)]
     acts, last, bn = [], [None] * n, 0
-    pot, actor = None, None
+    pot, actor, before, since, last_lit = None, None, None, 0, None
     for r, now in zip(rows, _settled_pots(rows)):
         b = 0
         while b < 5 and r["board"][b]:
@@ -386,6 +386,8 @@ def _collect(rows, seats):
             now = None  # digits still fading in, or chips already pushed to the winner
         if now and pot and now > pot:
             acts.append({"t": r["t"] - 0.01, "seat": actor, "action": "pot", "amount": now - pot, "board_n": bn})
+            if pot_lag and before is not None and r["t"] - since <= pot_lag:
+                acts[-1]["seat"] = before  # the next player lights up before the pot catches up
         if now:
             pot = now
             actor = None
@@ -393,7 +395,10 @@ def _collect(rows, seats):
         if len(lit) > 1:
             lit = [p for p in lit if not p["text"][1]]
         if len(lit) == 1:
-            actor = _match(lit[0]["text"][0], seats)
+            now_lit = _match(lit[0]["text"][0], seats)
+            if now_lit != last_lit:
+                before, since, last_lit = last_lit, r["t"], now_lit
+            actor = now_lit
         for p in r["pods"]:
             if not p["text"]:
                 continue
@@ -594,7 +599,7 @@ def _replay(seats, vis, acts, bb, sb, max_bn, antes):
     return out
 
 
-def _pot_agrees(rows, seats, order, sb, bb, antes):
+def _pot_agrees(rows, seats, order, dead, antes, sb, bb):
     """Compare recorded chips with the largest pot shown, to catch actions that were off screen."""
     start = min((o["t"] for o in order if not o.get("inferred")), default=0) - 1
     # Before the first action the previous hand's pot can still be on screen.
@@ -609,7 +614,7 @@ def _pot_agrees(rows, seats, order, sb, bb, antes):
         if o["amount"]:
             new = put.get(k, 0) + o["amount"] if o["action"] == "calls" else o["amount"]
             last, put[k] = new - put.get(k, 0), new
-    total = sum(put.values()) + sum(antes.values())
+    total = sum(put.values()) + sum(antes.values()) + dead
     sums = [total, total - last]  # the final bet may have been on screen too briefly for its pot to settle
     if any(o.get("allin") and o["action"] == "calls" for o in order):
         # Chips an all-in caller could not match go back to the bettor and leave the shown pot.
@@ -619,11 +624,11 @@ def _pot_agrees(rows, seats, order, sb, bb, antes):
     return min(abs(x - shown) for x in sums) <= max(0.01 * shown, 0.25 * bb)
 
 
-def build_hands(rows, meta):
+def build_hands(rows, meta, segments=None, dead_sb=False, pot_lag=0):
     from collections import Counter
     from hands import parse_blinds
     hands, unread = [], 0
-    for g in _segments(rows):
+    for g in _segments(rows) if segments is None else segments:
         seats = _seat_ring(g)
         by = {s["pos"]: s for s in seats}
         levels = [parse_blinds(r["info"]) for r in g if r.get("info")]
@@ -631,7 +636,7 @@ def build_hands(rows, meta):
         if not levels or "BB" not in by:
             continue
         sb, bb = levels.most_common(1)[0][0]
-        votes, vis, bv, acts = _collect(g, seats)
+        votes, vis, bv, acts = _collect(g, seats, pot_lag)
         modes = Counter(r["ante_each"] for r in g if r.get("ante_each") is not None)
         each = modes.most_common(1)[0][0] if modes else 0
         antes = {s["pos"]: min(each or (bb if s["pos"] == "BB" else 0), s["stack"]) for s in seats}
@@ -650,7 +655,7 @@ def build_hands(rows, meta):
         if not order or any(a.get("incomplete") for a in acts):
             unread += bool(order)
             continue
-        if not _pot_agrees(g, seats, order, sb, bb, antes):
+        if not _pot_agrees(g, seats, order, sb if dead_sb and "SB" not in by else 0, antes, sb, bb):
             unread += 1
             continue
         used = Counter(board)

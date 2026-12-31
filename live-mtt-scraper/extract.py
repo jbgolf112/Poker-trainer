@@ -80,49 +80,6 @@ def probe_duration(video):
         return 0.0
 
 
-def tch_frame(im, rd):
-    """TCH pods slide sideways and stack 2-3 rows, so locate cards by detection."""
-    from carddet import detect_cards
-    hits=[]
-    for x,y,w,h,_ in detect_cards(im):
-        if y < 650:
-            continue
-        hh = 53 if h < 46 else h
-        x0=max(0,x); y0=max(0,y)
-        r=rd.read(im[y0:y0+hh, x0:x0+w])
-        if not r or r.get("rank_dist", 99) > 22:
-            continue
-        hits.append({"x": x, "y": y, "w": w, "h": hh, "card": r["card"]})
-    board_hits=[c for c in hits if c["x"] > 1400 and c["y"] > 820]
-    hole=[c for c in hits if c["x"] < 700]
-    hole.sort(key=lambda c: (c["y"], c["x"]))
-    rows=[]
-    for c in hole:
-        if rows and abs(c["y"] - rows[-1][0]["y"]) < 28:
-            rows[-1].append(c)
-        else:
-            rows.append([c])
-    pods=[]
-    for row in rows:
-        row.sort(key=lambda c: c["x"])
-        i=0
-        while i < len(row):
-            a=row[i]
-            b=row[i+1] if i+1 < len(row) and row[i+1]["x"] - (a["x"]+a["w"]) < 30 else None
-            cards=[a["card"], b["card"] if b else None]
-            x1=(b["x"]+b["w"]) if b else a["x"]+a["w"]
-            y0=min(a["y"], b["y"] if b else a["y"])
-            text_box=(max(0, a["x"]-250), max(0, y0-12), min(1920, x1+90), min(1080, y0+a["h"]+62))
-            pods.append({"cards": cards, "text": [], "_pod": {"text": text_box, "cards": [(a["x"], a["y"], a["w"], a["h"])]}})
-            i += 2 if b else 1
-    board=[None]*5
-    for c in sorted(board_hits, key=lambda c: c["x"]):
-        slot=int(round((c["x"]-1558)/63))
-        if 0 <= slot < 5:
-            board[slot]=c["card"]
-    return pods, board
-
-
 def ocr_padded(im, box, scale=3, pad=24):
     """EPT blinds bar: padding stops OCR dropping the thousands separator."""
     global _OCR_ONCE
@@ -155,6 +112,9 @@ def run_span_pokergo(video, style, out, fps, start, dur):
     if style == "champions":
         from champions import Cards, Reader, read_frame
         cards, rd = Cards(), Reader()
+    elif style == "tch":
+        from tch import Cards, Reader, read_frame
+        cards, rd = Cards(), Reader()
     else:
         from pokergo import LineReader, read_frame
         cards, rd = CardReader(style), LineReader()
@@ -170,7 +130,7 @@ def run_span_pokergo(video, style, out, fps, start, dur):
             "ocr_calls": rd.calls, "ocr_cache_hits": rd.hits}
 
 def run_span(video, style, out, fps, start, dur):
-    if style in ("pokergo", "champions"):
+    if style in ("pokergo", "champions", "tch"):
         return run_span_pokergo(video, style, out, fps, start, dur)
     rd = CardReader(style)
     L = LAYOUTS[style]
@@ -182,14 +142,11 @@ def run_span(video, style, out, fps, start, dur):
     t0 = time.time(); n = 0; skipped = 0
     with open(out, "w", encoding="utf-8") as fo:
         for t, im in frames(video, fps, start, dur):
-            if style == "tch":
-                pods, board = tch_frame(im, rd)
-            else:
-                pods = []
-                for i, pod in enumerate(L["pods"]):
-                    cards = [(rd.read(crop(im, b)) or {}).get("card") for b in pod["cards"]]
-                    pods.append({"cards": cards, "text": [], "_pod": pod})
-                board = [(rd.read(crop(im, b)) or {}).get("card") for b in L["board"]]
+            pods = []
+            for i, pod in enumerate(L["pods"]):
+                cards = [(rd.read(crop(im, b)) or {}).get("card") for b in pod["cards"]]
+                pods.append({"cards": cards, "text": [], "_pod": pod})
+            board = [(rd.read(crop(im, b)) or {}).get("card") for b in L["board"]]
             any_cards = any(board) or any(any(p["cards"]) for p in pods)
             if not any_cards:
                 skipped += 1

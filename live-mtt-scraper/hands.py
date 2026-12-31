@@ -86,12 +86,24 @@ def _num(raw):
         return None
     body, suf = m.group(1), m.group(2)
     if suf:
-        v = float(body.replace(",", "."))
+        # With a K/M/B suffix a single separator is a decimal point ('3.925M' = 3,925,000);
+        # only two or more separator groups mean thousands separators ('1.125.000K').
+        if re.fullmatch(r"\d{1,3}([.,]\d{3}){2,}", body):
+            v = float(re.sub(r"[.,]", "", body))
+        else:
+            norm = body.replace(",", ".")
+            if norm.count(".") > 1:
+                parts = norm.split(".")
+                norm = "".join(parts[:-1]) + "." + parts[-1]
+            v = float(norm)
         return v * {"K": 1_000, "M": 1_000_000, "B": 1_000_000_000}[suf]
     # thousands separators: 6,500 / 6.500 / 71,000
     if re.fullmatch(r"\d{1,3}([.,]\d{3})+", body):
         return float(re.sub(r"[.,]", "", body))
-    return float(body.replace(",", ""))
+    norm = body.replace(",", "")
+    if norm.count(".") > 1:
+        norm = norm.replace(".", "")
+    return float(norm)
 
 def stack_of(text):
     """Stack is the pod token written with a K/M suffix (e.g. 3.3M, 158.5K, 71K)."""
@@ -852,7 +864,7 @@ def arrange_seats(h):
     overlay dropped folded players, a placeholder seat keeps the blind structure valid
     for the MDA parser; placeholders are listed in the returned notes.
     """
-    if h.get("style") in ("pokergo", "champions"):
+    if h.get("style") in ("pokergo", "champions", "tch"):
         from pokergo import seat_order
         return seat_order(h)
     players = [dict(p) for p in (h["players"] or [])]
@@ -1057,8 +1069,11 @@ def main():
     a = ap.parse_args()
     rows = load(a.obs)
     meta = {"style": a.style, "tier": a.tier, "video_id": a.video_id, "title": a.title}
-    if a.style in ("pokergo", "champions"):
-        from pokergo import build_hands
+    if a.style in ("pokergo", "champions", "tch"):
+        if a.style == "tch":
+            from tch import build_hands
+        else:
+            from pokergo import build_hands
         hands, dropped = build_hands(rows, meta)
         if dropped:
             print(f"dropped {dropped} hands with conflicting cards, an unread bet or a pot mismatch")
