@@ -1,129 +1,128 @@
 {
- "updated": "2026-12-31T15:30:33-07:00",
+ "updated": "2026-12-31T15:39:23-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 88,
  "queue_hours": 277.62,
  "status_counts": {
-  "done": 8,
-  "downloaded": 1,
+  "done": 9,
   "downloading": 1,
   "pending": 78
  },
  "overall": {
-  "streams_done": 8,
-  "hours_scraped": 20.08,
-  "hands_exported": 521,
-  "hands_parsed_ok": 521,
-  "headers_ok": 521,
+  "streams_done": 9,
+  "hours_scraped": 22.7,
+  "hands_exported": 600,
+  "hands_parsed_ok": 600,
+  "headers_ok": 600,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 25.95,
+  "hands_per_video_hour": 26.43,
   "streets": {
-   "preflop_only": 251,
-   "flop": 270,
-   "turn": 172,
-   "river": 139
+   "preflop_only": 296,
+   "flop": 304,
+   "turn": 197,
+   "river": 156
   },
   "vpip": {
-   "player_hands": 2810,
-   "vpip": 799,
+   "player_hands": 3203,
+   "vpip": 910,
    "pct": 28.4
   },
   "rfi": {
-   "opps": 1715,
-   "raises": 678,
-   "pct": 39.5
+   "opps": 1951,
+   "raises": 758,
+   "pct": 38.9
   },
   "threebet_vs_rfi": {
-   "opps": 1183,
-   "threebets": 98,
-   "pct": 8.3
+   "opps": 1340,
+   "threebets": 105,
+   "pct": 7.8
   },
   "flop_cbet": {
-   "opps": 227,
-   "cbets": 160,
-   "pct": 70.5
+   "opps": 267,
+   "cbets": 194,
+   "pct": 72.7
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 8,
-   "hours_scraped": 20.08,
-   "hands_exported": 521,
-   "hands_parsed_ok": 521,
-   "headers_ok": 521,
+   "streams_done": 9,
+   "hours_scraped": 22.7,
+   "hands_exported": 600,
+   "hands_parsed_ok": 600,
+   "headers_ok": 600,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 25.95,
+   "hands_per_video_hour": 26.43,
    "streets": {
-    "preflop_only": 251,
-    "flop": 270,
-    "turn": 172,
-    "river": 139
+    "preflop_only": 296,
+    "flop": 304,
+    "turn": 197,
+    "river": 156
    },
    "vpip": {
-    "player_hands": 2810,
-    "vpip": 799,
+    "player_hands": 3203,
+    "vpip": 910,
     "pct": 28.4
    },
    "rfi": {
-    "opps": 1715,
-    "raises": 678,
-    "pct": 39.5
+    "opps": 1951,
+    "raises": 758,
+    "pct": 38.9
    },
    "threebet_vs_rfi": {
-    "opps": 1183,
-    "threebets": 98,
-    "pct": 8.3
+    "opps": 1340,
+    "threebets": 105,
+    "pct": 7.8
    },
    "flop_cbet": {
-    "opps": 227,
-    "cbets": 160,
-    "pct": 70.5
+    "opps": 267,
+    "cbets": 194,
+    "pct": 72.7
    }
   }
  },
  "by_channel": {
   "TCHLIVEPoker": {
-   "streams_done": 8,
-   "hours_scraped": 20.08,
-   "hands_exported": 521,
-   "hands_parsed_ok": 521,
-   "headers_ok": 521,
+   "streams_done": 9,
+   "hours_scraped": 22.7,
+   "hands_exported": 600,
+   "hands_parsed_ok": 600,
+   "headers_ok": 600,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 25.95,
+   "hands_per_video_hour": 26.43,
    "streets": {
-    "preflop_only": 251,
-    "flop": 270,
-    "turn": 172,
-    "river": 139
+    "preflop_only": 296,
+    "flop": 304,
+    "turn": 197,
+    "river": 156
    },
    "vpip": {
-    "player_hands": 2810,
-    "vpip": 799,
+    "player_hands": 3203,
+    "vpip": 910,
     "pct": 28.4
    },
    "rfi": {
-    "opps": 1715,
-    "raises": 678,
-    "pct": 39.5
+    "opps": 1951,
+    "raises": 758,
+    "pct": 38.9
    },
    "threebet_vs_rfi": {
-    "opps": 1183,
-    "threebets": 98,
-    "pct": 8.3
+    "opps": 1340,
+    "threebets": 105,
+    "pct": 7.8
    },
    "flop_cbet": {
-    "opps": 227,
-    "cbets": 160,
-    "pct": 70.5
+    "opps": 267,
+    "cbets": 194,
+    "pct": 72.7
    }
   }
  },
@@ -535,12 +534,63 @@
     "missing_ranks_never_read": [],
     "note": "all ranks templated"
    }
+  },
+  {
+   "seq": 9,
+   "video_id": "6i2xNSXEHJM",
+   "channel": "TCHLIVEPoker",
+   "tier": "live_mtt_low_mid",
+   "title": "$100,000GTD Trailblazer Kickoff Final Table | TCH Dallas",
+   "hours": 2.63,
+   "hands_exported": 79,
+   "hands_parsed_ok": 79,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 28.2,
+   "rfi_pct": 33.9,
+   "threebet_pct": 4.5,
+   "flop_cbet_pct": 85.0,
+   "card_rank_counts": {
+    "2": 2326,
+    "3": 1673,
+    "4": 2349,
+    "5": 2181,
+    "6": 1851,
+    "7": 2554,
+    "8": 2428,
+    "9": 1860,
+    "A": 3921,
+    "J": 3455,
+    "K": 3324,
+    "Q": 3776,
+    "T": 3685
+   },
+   "tch_rank_check": {
+    "template_ranks": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "A",
+     "J",
+     "K",
+     "Q",
+     "T"
+    ],
+    "ranks_without_template": [],
+    "missing_ranks_never_read": [],
+    "note": "all ranks templated"
+   }
   }
  ],
  "failed": [],
- "total_streams_done": 8,
- "hours_scraped": 20.08,
- "hands_exported": 521,
- "hands_parsed": 521,
+ "total_streams_done": 9,
+ "hours_scraped": 22.7,
+ "hands_exported": 600,
+ "hands_parsed": 600,
  "duplicate_card_count": 0
 }
