@@ -123,7 +123,7 @@ def run_span_pokergo(video, style, out, fps, start, dur):
     with open(out, "w", encoding="utf-8") as fo:
         for t, im in frames(video, fps, start, dur):
             r = read_frame(im, cards, rd)
-            skipped += not r["table"]
+            skipped += not (r["table"] or any(p["text"] for p in r["pods"]))
             fo.write(json.dumps({"t": round(t, 2), **r}) + "\n")
             n += 1
     return {"frames": n, "seconds": round(time.time() - t0, 1), "no_card_frames_ocr_skipped": skipped,

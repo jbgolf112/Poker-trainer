@@ -173,7 +173,7 @@ def read_frame(im, cards, rd):
         lv = level(txt)
         if lv:
             out["info"] = [f"BLINDS {lv[0]}/{lv[1]} BBA"]
-            out["ante"] = lv[2]
+            out["bb_ante"] = lv[2]
     return out
 
 
@@ -206,11 +206,13 @@ def _counts(g):
         stack = _maj(c[2] for c in cells)
         seat = _maj(c[0] for c in cells)
         if not stack or not seat:
+            if len(cells) >= max(3, 0.2 * len(lists)):
+                return None  # a drawn seat that did not read: a short table would shift every position
             break
         names = Counter(c[1] for c in cells if c[0] == seat and _key(c[1]))
         # The whole name is the longest one read; prefer it unless it was seen only once by chance.
         top = max(names, key=lambda n: (names[n] >= 2, len(_key(n)), names[n])) if names else ""
-        seats.append({"seat": seat, "name": top, "stack": stack})
+        seats.append({"seat": seat, "name": top or f"UNREAD {'ABCDEFGHI'[i]}", "stack": stack})
     if len(seats) < 2 or len({s["seat"] for s in seats}) < len(seats):
         return None
     return sorted(seats, key=lambda s: s["seat"])
@@ -225,7 +227,8 @@ def _steady_board(g):
         if sum(x == c for _, x in seen) < 2:
             break
         card.append(c)
-        first.append(next(k for k, x in seen))
+        # Dealt when any card first held for two reads: the operator may have corrected it later.
+        first.append(next(a[0] for a, b in zip(seen, seen[1:]) if a[1] == b[1]) if len(seen) > 1 else seen[0][0])
     if len(card) < 3:
         card = []
     for i, c in enumerate(card):
@@ -276,11 +279,11 @@ def _ring(g, seats):
             if p["text"] and len(_key(p["text"][0])) >= 2:
                 lab = LABELS.get(p["text"][3])
                 pods[p["text"][0], "SB" if n == 2 and lab == "BTN" else lab] += 1
-    votes, unknown = defaultdict(Counter), []
+    votes, unknown = defaultdict(Counter), Counter()
     for (name, lab), k in pods.items():
         i = _match(name, seats)
         if i is None:
-            unknown.append((name, lab, k))
+            unknown[name, lab] += k
         elif lab:
             votes[i][lab] += k
     def fits(o):
@@ -295,10 +298,14 @@ def _ring(g, seats):
     table = [{"name": s["name"], "stack": s["stack"], "pos": p} for s, p in zip(seats, order)]
     # A pod whose name matched no seat names the seat in its position: that name scrolls on the panel.
     renamed = defaultdict(Counter)
-    for name, lab, k in unknown:
-        if lab in order and order.index(lab) not in votes:
-            renamed[order.index(lab)][name] += k
-        elif k >= 5:
+    free = {o: i for i, o in enumerate(order) if i not in votes}
+    if n != 9 and order[(order.index("BB") + 1) % n] in free:
+        free.setdefault("UTG", free[order[(order.index("BB") + 1) % n]])
+    placed = {name for name, lab in unknown if lab in free}
+    for (name, lab), k in unknown.items():
+        if lab in free:
+            renamed[free[lab]][name] += k
+        elif k >= 5 and name not in placed:
             return None  # a player who is not on the list, so the list is not this hand's
     for i, v in renamed.items():
         table[i]["name"] = v.most_common(1)[0][0]

@@ -382,6 +382,7 @@ def _collect(rows, seats, pot_lag=0):
         if new_street:
             bn = b
             pot, actor = now or pot, None
+            before = last_lit = None
         if now and pot and now < pot:
             now = None  # digits still fading in, or chips already pushed to the winner
         if now and pot and now > pot:
@@ -639,7 +640,9 @@ def build_hands(rows, meta, segments=None, dead_sb=False, pot_lag=0):
         votes, vis, bv, acts = _collect(g, seats, pot_lag)
         modes = Counter(r["ante_each"] for r in g if r.get("ante_each") is not None)
         each = modes.most_common(1)[0][0] if modes else 0
-        antes = {s["pos"]: min(each or (bb if s["pos"] == "BB" else 0), s["stack"]) for s in seats}
+        shown = Counter(r["bb_ante"] for r in g if r.get("bb_ante") is not None)
+        bb_ante = shown.most_common(1)[0][0] if shown else bb
+        antes = {s["pos"]: min(each or (bb_ante if s["pos"] == "BB" else 0), s["stack"]) for s in seats}
         if not any(b == 0 for v in vis for _, b in v):
             continue  # joined after the flop: the preflop action was never on screen
         board = []
@@ -671,7 +674,7 @@ def build_hands(rows, meta, segments=None, dead_sb=False, pot_lag=0):
         seen_t = [t for v in vis for t, _ in v]
         hands.append({"hand_id": "", "video_id": meta["video_id"], "title": meta["title"], "style": meta["style"],
                       "tier": meta["tier"], "game": "NLH", "format": "MTT", "start_s": min(seen_t), "end_s": max(seen_t),
-                      "blinds": {"sb": sb, "bb": bb, "ante": each or bb, "raw": f"{sb}/{bb} BBA" if not each else f"{sb}/{bb} ante {each}",
+                      "blinds": {"sb": sb, "bb": bb, "ante": each or bb_ante, "raw": f"{sb}/{bb} BBA" if not each else f"{sb}/{bb} ante {each}",
                                  **({"ante_each": True} if each else {})}, "players": players,
                       "board": board, "duplicate_cards": dup, "n_frames": len(g), "flop_t": flop_t})
     kept = [h for h in hands if not h["duplicate_cards"]]

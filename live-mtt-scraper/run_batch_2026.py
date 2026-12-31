@@ -259,7 +259,7 @@ def card_stats(vid, style):
     if style == "tch":
         try:
             import numpy as np
-            z = np.load(os.path.join(WORK, "templates", "tch.npz"))
+            z = np.load(os.path.join(WORK, "templates", "tch_live.npz"))
             have = sorted({k[1] for k in z.files if k.startswith("r")})
         except Exception:
             have = []
