@@ -1,0 +1,291 @@
+{
+ "updated": "2026-12-31T14:48:25-07:00",
+ "batch": "2026 live NLH MTT, 5 calibrated channels",
+ "queue_streams": 88,
+ "queue_hours": 277.62,
+ "status_counts": {
+  "done": 3,
+  "extracting": 1,
+  "downloading": 1,
+  "pending": 83
+ },
+ "overall": {
+  "streams_done": 3,
+  "hours_scraped": 6.79,
+  "hands_exported": 192,
+  "hands_parsed_ok": 192,
+  "headers_ok": 192,
+  "parser_crashes": 0,
+  "hands_with_duplicate_cards": 0,
+  "hands_with_button_seat_0": 0,
+  "hands_with_placeholder_blind_seat": 0,
+  "hands_per_video_hour": 28.28,
+  "streets": {
+   "preflop_only": 86,
+   "flop": 106,
+   "turn": 68,
+   "river": 51
+  },
+  "vpip": {
+   "player_hands": 1002,
+   "vpip": 305,
+   "pct": 30.4
+  },
+  "rfi": {
+   "opps": 613,
+   "raises": 268,
+   "pct": 43.7
+  },
+  "threebet_vs_rfi": {
+   "opps": 449,
+   "threebets": 34,
+   "pct": 7.6
+  },
+  "flop_cbet": {
+   "opps": 99,
+   "cbets": 65,
+   "pct": 65.7
+  }
+ },
+ "by_tier": {
+  "live_mtt_low_mid": {
+   "streams_done": 3,
+   "hours_scraped": 6.79,
+   "hands_exported": 192,
+   "hands_parsed_ok": 192,
+   "headers_ok": 192,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 28.28,
+   "streets": {
+    "preflop_only": 86,
+    "flop": 106,
+    "turn": 68,
+    "river": 51
+   },
+   "vpip": {
+    "player_hands": 1002,
+    "vpip": 305,
+    "pct": 30.4
+   },
+   "rfi": {
+    "opps": 613,
+    "raises": 268,
+    "pct": 43.7
+   },
+   "threebet_vs_rfi": {
+    "opps": 449,
+    "threebets": 34,
+    "pct": 7.6
+   },
+   "flop_cbet": {
+    "opps": 99,
+    "cbets": 65,
+    "pct": 65.7
+   }
+  }
+ },
+ "by_channel": {
+  "TCHLIVEPoker": {
+   "streams_done": 3,
+   "hours_scraped": 6.79,
+   "hands_exported": 192,
+   "hands_parsed_ok": 192,
+   "headers_ok": 192,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 28.28,
+   "streets": {
+    "preflop_only": 86,
+    "flop": 106,
+    "turn": 68,
+    "river": 51
+   },
+   "vpip": {
+    "player_hands": 1002,
+    "vpip": 305,
+    "pct": 30.4
+   },
+   "rfi": {
+    "opps": 613,
+    "raises": 268,
+    "pct": 43.7
+   },
+   "threebet_vs_rfi": {
+    "opps": 449,
+    "threebets": 34,
+    "pct": 7.6
+   },
+   "flop_cbet": {
+    "opps": 99,
+    "cbets": 65,
+    "pct": 65.7
+   }
+  }
+ },
+ "streams": [
+  {
+   "seq": 1,
+   "video_id": "NV9ZPruiBUM",
+   "channel": "TCHLIVEPoker",
+   "tier": "live_mtt_low_mid",
+   "title": "$250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas",
+   "hours": 2.52,
+   "hands_exported": 80,
+   "hands_parsed_ok": 80,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 36.7,
+   "rfi_pct": 46.4,
+   "threebet_pct": 9.8,
+   "flop_cbet_pct": 69.6,
+   "card_rank_counts": {
+    "2": 1922,
+    "3": 1491,
+    "4": 2716,
+    "5": 1379,
+    "6": 1567,
+    "7": 2625,
+    "8": 2032,
+    "9": 1938,
+    "A": 3576,
+    "J": 3189,
+    "K": 3182,
+    "Q": 3553,
+    "T": 3048
+   },
+   "tch_rank_check": {
+    "template_ranks": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "A",
+     "J",
+     "K",
+     "Q",
+     "T"
+    ],
+    "ranks_without_template": [],
+    "missing_ranks_never_read": [],
+    "note": "all ranks templated"
+   }
+  },
+  {
+   "seq": 2,
+   "video_id": "rzlrUqpL7U8",
+   "channel": "TCHLIVEPoker",
+   "tier": "live_mtt_low_mid",
+   "title": "$50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas",
+   "hours": 2.33,
+   "hands_exported": 68,
+   "hands_parsed_ok": 68,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 27.8,
+   "rfi_pct": 42.3,
+   "threebet_pct": 9.0,
+   "flop_cbet_pct": 76.7,
+   "card_rank_counts": {
+    "2": 1889,
+    "3": 1532,
+    "4": 1590,
+    "5": 1897,
+    "6": 1603,
+    "7": 1271,
+    "8": 1847,
+    "9": 2417,
+    "A": 3045,
+    "J": 2141,
+    "K": 2538,
+    "Q": 2675,
+    "T": 2239
+   },
+   "tch_rank_check": {
+    "template_ranks": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "A",
+     "J",
+     "K",
+     "Q",
+     "T"
+    ],
+    "ranks_without_template": [],
+    "missing_ranks_never_read": [],
+    "note": "all ranks templated"
+   }
+  },
+  {
+   "seq": 3,
+   "video_id": "ZWlbFng3_L4",
+   "channel": "TCHLIVEPoker",
+   "tier": "live_mtt_low_mid",
+   "title": "$100,000GTD New Year's Launch Final Table | TCH LIVE Austin",
+   "hours": 1.95,
+   "hands_exported": 44,
+   "hands_parsed_ok": 44,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 25.8,
+   "rfi_pct": 42.2,
+   "threebet_pct": 3.5,
+   "flop_cbet_pct": 43.5,
+   "card_rank_counts": {
+    "2": 1152,
+    "3": 1061,
+    "4": 1407,
+    "5": 611,
+    "6": 1150,
+    "7": 761,
+    "8": 1009,
+    "9": 1276,
+    "A": 2376,
+    "J": 1981,
+    "K": 2678,
+    "Q": 2745,
+    "T": 1862
+   },
+   "tch_rank_check": {
+    "template_ranks": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "A",
+     "J",
+     "K",
+     "Q",
+     "T"
+    ],
+    "ranks_without_template": [],
+    "missing_ranks_never_read": [],
+    "note": "all ranks templated"
+   }
+  }
+ ],
+ "failed": [],
+ "total_streams_done": 3,
+ "hours_scraped": 6.79,
+ "hands_exported": 192,
+ "hands_parsed": 192,
+ "duplicate_card_count": 0
+}

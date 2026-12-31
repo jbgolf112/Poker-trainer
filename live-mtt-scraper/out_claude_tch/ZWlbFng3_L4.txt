@@ -1,0 +1,1629 @@
+PokerStars Hand #ZWlbFng3_L4-0001: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 518s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JACOB (3560000 in chips)
+Seat 2: DENNIS (6830000 in chips)
+Seat 3: TAGIR (860000 in chips)
+Seat 4: RUSSEL (2920000 in chips)
+Seat 5: ROBERT (240000 in chips)
+Seat 6: PRAVEEN (1800000 in chips)
+Seat 7: COLTRANE (2090000 in chips)
+Seat 8: WINSTON (1800000 in chips)
+Seat 9: JOHN (8920000 in chips)
+JOHN: posts the ante 80000
+WINSTON: posts small blind 40000
+JOHN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JACOB [6c 3c]
+Dealt to TAGIR [Th 4c]
+Dealt to RUSSEL [Kd 2s]
+Dealt to ROBERT [Ac 6d]
+Dealt to PRAVEEN [7d 4s]
+Dealt to COLTRANE [Jh Td]
+Dealt to WINSTON [Ad Qd]
+Dealt to JOHN [Ts 7c]
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+ROBERT: raises 240000 to 240000 and is all-in
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: raises 480000 to 480000
+JOHN: folds
+*** FLOP *** [8d 2d Kc]
+WINSTON: checks
+*** TURN *** [8d 2d Kc] [9h]
+WINSTON: checks
+*** RIVER *** [8d 2d Kc 9h] [8c]
+WINSTON: checks
+*** SUMMARY ***
+Board [8d 2d Kc 9h 8c]
+Seat 1: JACOB showed [6c 3c]
+Seat 2: DENNIS
+Seat 3: TAGIR showed [Th 4c]
+Seat 4: RUSSEL showed [Kd 2s]
+Seat 5: ROBERT showed [Ac 6d]
+Seat 6: PRAVEEN showed [7d 4s]
+Seat 7: COLTRANE showed [Jh Td]
+Seat 8: WINSTON showed [Ad Qd]
+Seat 9: JOHN showed [Ts 7c]
+
+PokerStars Hand #ZWlbFng3_L4-0002: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 655s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: DENNIS (6830000 in chips)
+Seat 2: TAGIR (860000 in chips)
+Seat 3: RUSSEL (2920000 in chips)
+Seat 4: PRAVEEN (1800000 in chips)
+Seat 5: COLTRANE (2090000 in chips)
+Seat 6: WINSTON (2200000 in chips)
+Seat 7: JOHN (8760000 in chips)
+Seat 8: JACOB (3560000 in chips)
+JACOB: posts the ante 80000
+JOHN: posts small blind 40000
+JACOB: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DENNIS [8d 7d]
+Dealt to TAGIR [Ks 2c]
+Dealt to RUSSEL [8s 6d]
+Dealt to PRAVEEN [4s 3s]
+Dealt to WINSTON [Kd Jd]
+Dealt to JOHN [Qd 6h]
+Dealt to JACOB [Kh 3h]
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: raises 160000 to 160000
+JOHN: folds
+JACOB: calls 80000
+*** FLOP *** [4c 9c 6c]
+JACOB: checks
+WINSTON: checks
+*** TURN *** [4c 9c 6c] [Th]
+JACOB: checks
+WINSTON: checks
+*** RIVER *** [4c 9c 6c Th] [Kc]
+JACOB: checks
+WINSTON: checks
+*** SUMMARY ***
+Board [4c 9c 6c Th Kc]
+Seat 1: DENNIS showed [8d 7d]
+Seat 2: TAGIR showed [Ks 2c]
+Seat 3: RUSSEL showed [8s 6d]
+Seat 4: PRAVEEN showed [4s 3s]
+Seat 5: COLTRANE
+Seat 6: WINSTON showed [Kd Jd]
+Seat 7: JOHN showed [Qd 6h]
+Seat 8: JACOB showed [Kh 3h]
+
+PokerStars Hand #ZWlbFng3_L4-0003: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 791s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TAGIR (860000 in chips)
+Seat 2: RUSSEL (2920000 in chips)
+Seat 3: PRAVEEN (1800000 in chips)
+Seat 4: COLTRANE (2090000 in chips)
+Seat 5: WINSTON (2480000 in chips)
+Seat 6: JOHN (8720000 in chips)
+Seat 7: JACOB (3320000 in chips)
+Seat 8: DENNIS (6830000 in chips)
+DENNIS: posts the ante 80000
+JACOB: posts small blind 40000
+DENNIS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TAGIR [Qh 3h]
+Dealt to RUSSEL [5h 3c]
+Dealt to PRAVEEN [Ac Js]
+Dealt to COLTRANE [As 4d]
+Dealt to JOHN [Qs Jh]
+Dealt to JACOB [Ad Jc]
+Dealt to DENNIS [9h 8d]
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: raises 250000 to 250000
+COLTRANE: folds
+WINSTON: folds
+JOHN: calls 250000
+JACOB: folds
+DENNIS: calls 170000
+*** FLOP *** [5d Kd Jd]
+DENNIS: checks
+PRAVEEN: checks
+JOHN: checks
+*** TURN *** [5d Kd Jd] [6c]
+DENNIS: bets 325000
+PRAVEEN: calls 325000
+JOHN: folds
+*** RIVER *** [5d Kd Jd 6c] [7d]
+DENNIS: checks
+PRAVEEN: checks
+*** SUMMARY ***
+Board [5d Kd Jd 6c 7d]
+Seat 1: TAGIR showed [Qh 3h]
+Seat 2: RUSSEL showed [5h 3c]
+Seat 3: PRAVEEN showed [Ac Js]
+Seat 4: COLTRANE showed [As 4d]
+Seat 5: WINSTON
+Seat 6: JOHN showed [Qs Jh]
+Seat 7: JACOB showed [Ad Jc]
+Seat 8: DENNIS showed [9h 8d]
+
+PokerStars Hand #ZWlbFng3_L4-0004: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 954s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RUSSEL (2920000 in chips)
+Seat 2: PRAVEEN (1230000 in chips)
+Seat 3: COLTRANE (2090000 in chips)
+Seat 4: WINSTON (2480000 in chips)
+Seat 5: JOHN (8470000 in chips)
+Seat 6: JACOB (3280000 in chips)
+Seat 7: DENNIS (7690000 in chips)
+Seat 8: TAGIR (860000 in chips)
+TAGIR: posts the ante 80000
+DENNIS: posts small blind 40000
+TAGIR: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RUSSEL [8d 3d]
+Dealt to PRAVEEN [Ks 2c]
+Dealt to COLTRANE [Kh Qd]
+Dealt to WINSTON [Jc 8h]
+Dealt to JOHN [Jh 9c]
+Dealt to JACOB [4d 4c]
+Dealt to DENNIS [6h 6c]
+Dealt to TAGIR [Tc 7h]
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: raises 200000 to 200000
+WINSTON: folds
+JOHN: folds
+JACOB: calls 200000
+DENNIS: folds
+TAGIR: folds
+*** FLOP *** [9h 3c Qc]
+COLTRANE: checks
+JACOB: bets 160000
+COLTRANE: calls 160000
+*** TURN *** [9h 3c Qc] [As]
+COLTRANE: checks
+JACOB: checks
+*** RIVER *** [9h 3c Qc As] [Ts]
+COLTRANE: bets 325000
+JACOB: folds
+*** SUMMARY ***
+Board [9h 3c Qc As Ts]
+Seat 1: RUSSEL showed [8d 3d]
+Seat 2: PRAVEEN showed [Ks 2c]
+Seat 3: COLTRANE showed [Kh Qd]
+Seat 4: WINSTON showed [Jc 8h]
+Seat 5: JOHN showed [Jh 9c]
+Seat 6: JACOB showed [4d 4c]
+Seat 7: DENNIS showed [6h 6c]
+Seat 8: TAGIR showed [Tc 7h]
+
+PokerStars Hand #ZWlbFng3_L4-0005: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1101s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: PRAVEEN (1230000 in chips)
+Seat 2: COLTRANE (2650000 in chips)
+Seat 3: WINSTON (2480000 in chips)
+Seat 4: JOHN (8470000 in chips)
+Seat 5: JACOB (2920000 in chips)
+Seat 6: DENNIS (7650000 in chips)
+Seat 7: TAGIR (700000 in chips)
+Seat 8: RUSSEL (2920000 in chips)
+RUSSEL: posts the ante 80000
+TAGIR: posts small blind 40000
+RUSSEL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PRAVEEN [Qd 5d]
+Dealt to COLTRANE [Ac 4h]
+Dealt to WINSTON [6h 5h]
+Dealt to JOHN [Jd Th]
+Dealt to JACOB [8c 5c]
+Dealt to DENNIS [Ah Js]
+Dealt to TAGIR [Jc 8d]
+Dealt to RUSSEL [Jh 4d]
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+DENNIS: raises 300000 to 300000
+TAGIR: folds
+RUSSEL: folds
+*** SUMMARY ***
+Seat 1: PRAVEEN showed [Qd 5d]
+Seat 2: COLTRANE showed [Ac 4h]
+Seat 3: WINSTON showed [6h 5h]
+Seat 4: JOHN showed [Jd Th]
+Seat 5: JACOB showed [8c 5c]
+Seat 6: DENNIS showed [Ah Js]
+Seat 7: TAGIR showed [Jc 8d]
+Seat 8: RUSSEL showed [Jh 4d]
+
+PokerStars Hand #ZWlbFng3_L4-0006: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1171s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: COLTRANE (2650000 in chips)
+Seat 2: WINSTON (2480000 in chips)
+Seat 3: JOHN (8470000 in chips)
+Seat 4: JACOB (2920000 in chips)
+Seat 5: DENNIS (7850000 in chips)
+Seat 6: TAGIR (660000 in chips)
+Seat 7: RUSSEL (2760000 in chips)
+Seat 8: PRAVEEN (1230000 in chips)
+PRAVEEN: posts the ante 80000
+RUSSEL: posts small blind 40000
+PRAVEEN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to COLTRANE [Kc 9d]
+Dealt to WINSTON [Qh 4s]
+Dealt to JACOB [Qd Js]
+Dealt to DENNIS [Qc 7s]
+Dealt to RUSSEL [Ac 9h]
+Dealt to PRAVEEN [Ts 6c]
+COLTRANE: folds
+WINSTON: folds
+JOHN: folds
+DENNIS: folds
+TAGIR: folds
+PRAVEEN: checks
+JACOB: raises 160000 to 160000
+RUSSEL: folds
+PRAVEEN: folds
+*** SUMMARY ***
+Seat 1: COLTRANE showed [Kc 9d]
+Seat 2: WINSTON showed [Qh 4s]
+Seat 3: JOHN
+Seat 4: JACOB showed [Qd Js]
+Seat 5: DENNIS showed [Qc 7s]
+Seat 6: TAGIR
+Seat 7: RUSSEL showed [Ac 9h]
+Seat 8: PRAVEEN showed [Ts 6c]
+
+PokerStars Hand #ZWlbFng3_L4-0007: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1249s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: WINSTON (2480000 in chips)
+Seat 2: JOHN (8470000 in chips)
+Seat 3: JACOB (3120000 in chips)
+Seat 4: DENNIS (7850000 in chips)
+Seat 5: TAGIR (660000 in chips)
+Seat 6: RUSSEL (2720000 in chips)
+Seat 7: PRAVEEN (1070000 in chips)
+Seat 8: COLTRANE (2650000 in chips)
+COLTRANE: posts the ante 80000
+PRAVEEN: posts small blind 40000
+COLTRANE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WINSTON [Qh Tc]
+Dealt to JACOB [Kc Qc]
+Dealt to DENNIS [Jh 7h]
+Dealt to TAGIR [3h 2d]
+Dealt to RUSSEL [Ac 3s]
+Dealt to PRAVEEN [8h 7c]
+Dealt to COLTRANE [5s 2s]
+WINSTON: folds
+JOHN: folds
+JACOB: raises 160000 to 160000
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: folds
+*** SUMMARY ***
+Seat 1: WINSTON showed [Qh Tc]
+Seat 2: JOHN
+Seat 3: JACOB showed [Kc Qc]
+Seat 4: DENNIS showed [Jh 7h]
+Seat 5: TAGIR showed [3h 2d]
+Seat 6: RUSSEL showed [Ac 3s]
+Seat 7: PRAVEEN showed [8h 7c]
+Seat 8: COLTRANE showed [5s 2s]
+
+PokerStars Hand #ZWlbFng3_L4-0008: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1314s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOHN (8470000 in chips)
+Seat 2: JACOB (3320000 in chips)
+Seat 3: DENNIS (7850000 in chips)
+Seat 4: TAGIR (660000 in chips)
+Seat 5: RUSSEL (2720000 in chips)
+Seat 6: PRAVEEN (1030000 in chips)
+Seat 7: COLTRANE (2490000 in chips)
+Seat 8: WINSTON (2480000 in chips)
+WINSTON: posts the ante 80000
+COLTRANE: posts small blind 40000
+WINSTON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JOHN [Jd 9d]
+Dealt to JACOB [Jc Th]
+Dealt to DENNIS [Ah Qh]
+Dealt to TAGIR [5h 4h]
+Dealt to PRAVEEN [4s 2h]
+Dealt to COLTRANE [Ks 2d]
+Dealt to WINSTON [9c 7d]
+JOHN: folds
+JACOB: folds
+DENNIS: raises 250000 to 250000
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: folds
+*** SUMMARY ***
+Seat 1: JOHN showed [Jd 9d]
+Seat 2: JACOB showed [Jc Th]
+Seat 3: DENNIS showed [Ah Qh]
+Seat 4: TAGIR showed [5h 4h]
+Seat 5: RUSSEL
+Seat 6: PRAVEEN showed [4s 2h]
+Seat 7: COLTRANE showed [Ks 2d]
+Seat 8: WINSTON showed [9c 7d]
+
+PokerStars Hand #ZWlbFng3_L4-0009: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1375s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JACOB (3320000 in chips)
+Seat 2: DENNIS (8050000 in chips)
+Seat 3: TAGIR (660000 in chips)
+Seat 4: RUSSEL (2720000 in chips)
+Seat 5: PRAVEEN (1030000 in chips)
+Seat 6: COLTRANE (2450000 in chips)
+Seat 7: WINSTON (2320000 in chips)
+Seat 8: JOHN (8470000 in chips)
+JOHN: posts the ante 80000
+WINSTON: posts small blind 40000
+JOHN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JACOB [4c 3s]
+Dealt to TAGIR [Js 2c]
+Dealt to RUSSEL [6c 2d]
+Dealt to PRAVEEN [Kc 3c]
+Dealt to COLTRANE [Ac 4h]
+Dealt to WINSTON [Tc 3d]
+Dealt to JOHN [Jd 4d]
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: raises 200000 to 200000
+WINSTON: folds
+JOHN: folds
+*** SUMMARY ***
+Seat 1: JACOB showed [4c 3s]
+Seat 2: DENNIS
+Seat 3: TAGIR showed [Js 2c]
+Seat 4: RUSSEL showed [6c 2d]
+Seat 5: PRAVEEN showed [Kc 3c]
+Seat 6: COLTRANE showed [Ac 4h]
+Seat 7: WINSTON showed [Tc 3d]
+Seat 8: JOHN showed [Jd 4d]
+
+PokerStars Hand #ZWlbFng3_L4-0010: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1440s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: DENNIS (8050000 in chips)
+Seat 2: TAGIR (660000 in chips)
+Seat 3: RUSSEL (2720000 in chips)
+Seat 4: PRAVEEN (1030000 in chips)
+Seat 5: COLTRANE (2650000 in chips)
+Seat 6: WINSTON (2280000 in chips)
+Seat 7: JOHN (8310000 in chips)
+Seat 8: JACOB (3320000 in chips)
+JACOB: posts the ante 80000
+JOHN: posts small blind 40000
+JACOB: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DENNIS [Js 2d]
+Dealt to TAGIR [Ks Qd]
+Dealt to RUSSEL [Th 2s]
+Dealt to PRAVEEN [Ac 5s]
+Dealt to COLTRANE [8h 6h]
+Dealt to WINSTON [9c 3h]
+Dealt to JOHN [6d 4s]
+Dealt to JACOB [Ts 4c]
+DENNIS: folds
+TAGIR: raises 660000 to 660000 and is all-in
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+*** SUMMARY ***
+Seat 1: DENNIS showed [Js 2d]
+Seat 2: TAGIR showed [Ks Qd]
+Seat 3: RUSSEL showed [Th 2s]
+Seat 4: PRAVEEN showed [Ac 5s]
+Seat 5: COLTRANE showed [8h 6h]
+Seat 6: WINSTON showed [9c 3h]
+Seat 7: JOHN showed [6d 4s]
+Seat 8: JACOB showed [Ts 4c]
+
+PokerStars Hand #ZWlbFng3_L4-0011: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1507s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TAGIR (860000 in chips)
+Seat 2: RUSSEL (2720000 in chips)
+Seat 3: PRAVEEN (1030000 in chips)
+Seat 4: COLTRANE (2650000 in chips)
+Seat 5: WINSTON (2280000 in chips)
+Seat 6: JOHN (8270000 in chips)
+Seat 7: JACOB (3160000 in chips)
+Seat 8: DENNIS (8050000 in chips)
+DENNIS: posts the ante 80000
+JACOB: posts small blind 40000
+DENNIS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TAGIR [5s 3s]
+Dealt to RUSSEL [Kd Qc]
+Dealt to PRAVEEN [Qs 7s]
+Dealt to COLTRANE [8d 4d]
+Dealt to WINSTON [Js 2h]
+Dealt to JOHN [7h 6d]
+Dealt to JACOB [Th 8c]
+Dealt to DENNIS [Qh 5d]
+TAGIR: folds
+RUSSEL: raises 160000 to 160000
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+*** SUMMARY ***
+Seat 1: TAGIR showed [5s 3s]
+Seat 2: RUSSEL showed [Kd Qc]
+Seat 3: PRAVEEN showed [Qs 7s]
+Seat 4: COLTRANE showed [8d 4d]
+Seat 5: WINSTON showed [Js 2h]
+Seat 6: JOHN showed [7h 6d]
+Seat 7: JACOB showed [Th 8c]
+Seat 8: DENNIS showed [Qh 5d]
+
+PokerStars Hand #ZWlbFng3_L4-0012: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1560s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RUSSEL (2920000 in chips)
+Seat 2: PRAVEEN (1030000 in chips)
+Seat 3: COLTRANE (2650000 in chips)
+Seat 4: WINSTON (2280000 in chips)
+Seat 5: JOHN (8270000 in chips)
+Seat 6: JACOB (3120000 in chips)
+Seat 7: DENNIS (7890000 in chips)
+Seat 8: TAGIR (860000 in chips)
+TAGIR: posts the ante 80000
+DENNIS: posts small blind 40000
+TAGIR: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RUSSEL [Qs 3s]
+Dealt to PRAVEEN [Qd 7s]
+Dealt to COLTRANE [Ks 8s]
+Dealt to WINSTON [Jh 8d]
+Dealt to JOHN [Ts 5c]
+Dealt to JACOB [6c 5h]
+Dealt to DENNIS [7d 5s]
+Dealt to TAGIR [9d 3h]
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: raises 200000 to 200000
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+*** SUMMARY ***
+Seat 1: RUSSEL showed [Qs 3s]
+Seat 2: PRAVEEN showed [Qd 7s]
+Seat 3: COLTRANE showed [Ks 8s]
+Seat 4: WINSTON showed [Jh 8d]
+Seat 5: JOHN showed [Ts 5c]
+Seat 6: JACOB showed [6c 5h]
+Seat 7: DENNIS showed [7d 5s]
+Seat 8: TAGIR showed [9d 3h]
+
+PokerStars Hand #ZWlbFng3_L4-0013: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1611s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: PRAVEEN (1030000 in chips)
+Seat 2: COLTRANE (2850000 in chips)
+Seat 3: WINSTON (2280000 in chips)
+Seat 4: JOHN (8270000 in chips)
+Seat 5: JACOB (3120000 in chips)
+Seat 6: DENNIS (7850000 in chips)
+Seat 7: TAGIR (700000 in chips)
+Seat 8: RUSSEL (2920000 in chips)
+RUSSEL: posts the ante 80000
+TAGIR: posts small blind 40000
+RUSSEL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PRAVEEN [Th 3d]
+Dealt to COLTRANE [5s 3h]
+Dealt to WINSTON [Qs 9d]
+Dealt to JACOB [Ah 3c]
+Dealt to DENNIS [Ac Js]
+Dealt to TAGIR [Jd 7d]
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+DENNIS: raises 300000 to 300000
+TAGIR: folds
+RUSSEL: folds
+*** SUMMARY ***
+Seat 1: PRAVEEN showed [Th 3d]
+Seat 2: COLTRANE showed [5s 3h]
+Seat 3: WINSTON showed [Qs 9d]
+Seat 4: JOHN
+Seat 5: JACOB showed [Ah 3c]
+Seat 6: DENNIS showed [Ac Js]
+Seat 7: TAGIR showed [Jd 7d]
+Seat 8: RUSSEL
+
+PokerStars Hand #ZWlbFng3_L4-0014: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1676s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: COLTRANE (2850000 in chips)
+Seat 2: WINSTON (2280000 in chips)
+Seat 3: JOHN (8270000 in chips)
+Seat 4: JACOB (3120000 in chips)
+Seat 5: DENNIS (8050000 in chips)
+Seat 6: TAGIR (660000 in chips)
+Seat 7: RUSSEL (2760000 in chips)
+Seat 8: PRAVEEN (1030000 in chips)
+PRAVEEN: posts the ante 80000
+RUSSEL: posts small blind 40000
+PRAVEEN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to COLTRANE [Kd Kc]
+Dealt to WINSTON [Qs 3h]
+Dealt to JACOB [Ks Js]
+Dealt to DENNIS [9h 6s]
+Dealt to TAGIR [8h 3s]
+Dealt to RUSSEL [Jh 5d]
+Dealt to PRAVEEN [Qc 8d]
+COLTRANE: raises 200000 to 200000
+WINSTON: folds
+JOHN: folds
+JACOB: calls 200000
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+*** FLOP *** [7s 4s 2h]
+COLTRANE: bets 300000
+JACOB: calls 300000
+*** TURN *** [7s 4s 2h] [2c]
+COLTRANE: bets 500000
+JACOB: calls 500000
+*** RIVER *** [7s 4s 2h 2c] [As]
+COLTRANE: bets 775000
+JACOB: calls 775000
+*** SUMMARY ***
+Board [7s 4s 2h 2c As]
+Seat 1: COLTRANE showed [Kd Kc]
+Seat 2: WINSTON showed [Qs 3h]
+Seat 3: JOHN
+Seat 4: JACOB showed [Ks Js]
+Seat 5: DENNIS showed [9h 6s]
+Seat 6: TAGIR showed [8h 3s]
+Seat 7: RUSSEL showed [Jh 5d]
+Seat 8: PRAVEEN showed [Qc 8d]
+
+PokerStars Hand #ZWlbFng3_L4-0015: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1869s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: WINSTON (2280000 in chips)
+Seat 2: JOHN (8270000 in chips)
+Seat 3: JACOB (5100000 in chips)
+Seat 4: DENNIS (8050000 in chips)
+Seat 5: TAGIR (660000 in chips)
+Seat 6: RUSSEL (2720000 in chips)
+Seat 7: PRAVEEN (865000 in chips)
+Seat 8: COLTRANE (1080000 in chips)
+COLTRANE: posts the ante 80000
+PRAVEEN: posts small blind 40000
+COLTRANE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to WINSTON [Ac Qh]
+Dealt to JOHN [9s 3s]
+Dealt to JACOB [Jh 7c]
+Dealt to TAGIR [Td 7h]
+Dealt to PRAVEEN [7d 2c]
+Dealt to COLTRANE [9d 2d]
+WINSTON: raises 160000 to 160000
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: folds
+*** SUMMARY ***
+Seat 1: WINSTON showed [Ac Qh]
+Seat 2: JOHN showed [9s 3s]
+Seat 3: JACOB showed [Jh 7c]
+Seat 4: DENNIS
+Seat 5: TAGIR showed [Td 7h]
+Seat 6: RUSSEL
+Seat 7: PRAVEEN showed [7d 2c]
+Seat 8: COLTRANE showed [9d 2d]
+
+PokerStars Hand #ZWlbFng3_L4-0016: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1935s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOHN (8270000 in chips)
+Seat 2: JACOB (5100000 in chips)
+Seat 3: DENNIS (8050000 in chips)
+Seat 4: TAGIR (660000 in chips)
+Seat 5: RUSSEL (2720000 in chips)
+Seat 6: PRAVEEN (825000 in chips)
+Seat 7: COLTRANE (915000 in chips)
+Seat 8: WINSTON (2480000 in chips)
+WINSTON: posts the ante 80000
+COLTRANE: posts small blind 40000
+WINSTON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JOHN [Ah Jh]
+Dealt to JACOB [Qh 3h]
+Dealt to DENNIS [4s 4d]
+Dealt to TAGIR [Th 8c]
+Dealt to RUSSEL [As 3s]
+Dealt to PRAVEEN [Ts 7c]
+Dealt to COLTRANE [Ac 6d]
+Dealt to WINSTON [Ad 6h]
+JOHN: raises 305000 to 305000
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: folds
+*** SUMMARY ***
+Seat 1: JOHN showed [Ah Jh]
+Seat 2: JACOB showed [Qh 3h]
+Seat 3: DENNIS showed [4s 4d]
+Seat 4: TAGIR showed [Th 8c]
+Seat 5: RUSSEL showed [As 3s]
+Seat 6: PRAVEEN showed [Ts 7c]
+Seat 7: COLTRANE showed [Ac 6d]
+Seat 8: WINSTON showed [Ad 6h]
+
+PokerStars Hand #ZWlbFng3_L4-0017: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (40000/80000) - video 1997s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JACOB (5100000 in chips)
+Seat 2: DENNIS (8050000 in chips)
+Seat 3: TAGIR (660000 in chips)
+Seat 4: RUSSEL (2720000 in chips)
+Seat 5: PRAVEEN (825000 in chips)
+Seat 6: COLTRANE (875000 in chips)
+Seat 7: WINSTON (2320000 in chips)
+Seat 8: JOHN (8470000 in chips)
+JOHN: posts the ante 80000
+WINSTON: posts small blind 40000
+JOHN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JACOB [As 3c]
+Dealt to TAGIR [9d 8d]
+Dealt to RUSSEL [Qc 3h]
+Dealt to PRAVEEN [Qd Tc]
+Dealt to COLTRANE [Kh Qh]
+Dealt to WINSTON [Td 2c]
+Dealt to JOHN [6d 3d]
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: raises 875000 to 875000 and is all-in
+WINSTON: folds
+JOHN: folds
+*** SUMMARY ***
+Seat 1: JACOB showed [As 3c]
+Seat 2: DENNIS
+Seat 3: TAGIR showed [9d 8d]
+Seat 4: RUSSEL showed [Qc 3h]
+Seat 5: PRAVEEN showed [Qd Tc]
+Seat 6: COLTRANE showed [Kh Qh]
+Seat 7: WINSTON showed [Td 2c]
+Seat 8: JOHN showed [6d 3d]
+
+PokerStars Hand #ZWlbFng3_L4-0018: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2136s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TAGIR (660000 in chips)
+Seat 2: RUSSEL (2720000 in chips)
+Seat 3: PRAVEEN (825000 in chips)
+Seat 4: COLTRANE (1080000 in chips)
+Seat 5: WINSTON (2280000 in chips)
+Seat 6: JOHN (8260000 in chips)
+Seat 7: JACOB (4900000 in chips)
+Seat 8: DENNIS (8300000 in chips)
+DENNIS: posts the ante 100000
+JACOB: posts small blind 50000
+DENNIS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to TAGIR [9h 2c]
+Dealt to RUSSEL [Kd 2d]
+Dealt to PRAVEEN [Ks Th]
+Dealt to COLTRANE [Ah 6h]
+Dealt to WINSTON [Qd Td]
+Dealt to JOHN [8d 3s]
+Dealt to JACOB [Qc 3c]
+Dealt to DENNIS [Kc 9d]
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: folds
+COLTRANE: raises 1075000 to 1075000 and is all-in
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+*** SUMMARY ***
+Seat 1: TAGIR showed [9h 2c]
+Seat 2: RUSSEL showed [Kd 2d]
+Seat 3: PRAVEEN showed [Ks Th]
+Seat 4: COLTRANE showed [Ah 6h]
+Seat 5: WINSTON showed [Qd Td]
+Seat 6: JOHN showed [8d 3s]
+Seat 7: JACOB showed [Qc 3c]
+Seat 8: DENNIS showed [Kc 9d]
+
+PokerStars Hand #ZWlbFng3_L4-0019: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2195s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RUSSEL (2720000 in chips)
+Seat 2: PRAVEEN (825000 in chips)
+Seat 3: COLTRANE (1330000 in chips)
+Seat 4: WINSTON (2280000 in chips)
+Seat 5: JOHN (8260000 in chips)
+Seat 6: JACOB (4850000 in chips)
+Seat 7: DENNIS (8100000 in chips)
+Seat 8: TAGIR (660000 in chips)
+TAGIR: posts the ante 100000
+DENNIS: posts small blind 50000
+TAGIR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to RUSSEL [Kh Th]
+Dealt to PRAVEEN [5h 3d]
+Dealt to COLTRANE [Ac 8s]
+Dealt to WINSTON [Qs 7d]
+Dealt to JOHN [As Js]
+Dealt to JACOB [6d 3h]
+Dealt to DENNIS [Qd Tc]
+Dealt to TAGIR [Ks 4c]
+RUSSEL: raises 200000 to 200000
+PRAVEEN: folds
+COLTRANE: folds
+WINSTON: folds
+JOHN: calls 200000
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+*** FLOP *** [9c 4s 7s]
+RUSSEL: checks
+JOHN: checks
+*** TURN *** [9c 4s 7s] [Kd]
+RUSSEL: bets 250000
+JOHN: calls 250000
+*** RIVER *** [9c 4s 7s Kd] [9h]
+RUSSEL: checks
+JOHN: checks
+*** SUMMARY ***
+Board [9c 4s 7s Kd 9h]
+Seat 1: RUSSEL showed [Kh Th]
+Seat 2: PRAVEEN showed [5h 3d]
+Seat 3: COLTRANE showed [Ac 8s]
+Seat 4: WINSTON showed [Qs 7d]
+Seat 5: JOHN showed [As Js]
+Seat 6: JACOB showed [6d 3h]
+Seat 7: DENNIS showed [Qd Tc]
+Seat 8: TAGIR showed [Ks 4c]
+
+PokerStars Hand #ZWlbFng3_L4-0020: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2319s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: PRAVEEN (825000 in chips)
+Seat 2: COLTRANE (1330000 in chips)
+Seat 3: WINSTON (2280000 in chips)
+Seat 4: JOHN (7810000 in chips)
+Seat 5: JACOB (4850000 in chips)
+Seat 6: DENNIS (8050000 in chips)
+Seat 7: TAGIR (460000 in chips)
+Seat 8: RUSSEL (3420000 in chips)
+RUSSEL: posts the ante 100000
+TAGIR: posts small blind 50000
+RUSSEL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PRAVEEN [8s 4h]
+Dealt to COLTRANE [2h 2c]
+Dealt to WINSTON [Ac 3s]
+Dealt to JACOB [As Qs]
+Dealt to DENNIS [7h 5s]
+Dealt to TAGIR [5d 3d]
+Dealt to RUSSEL [6d 4s]
+PRAVEEN: folds
+COLTRANE: raises 1325000 to 1325000 and is all-in
+WINSTON: folds
+JOHN: folds
+JACOB: calls 1325000
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+*** FLOP *** [7s 7d 4d]
+JACOB: checks
+*** TURN *** [7s 7d 4d] [7c]
+JACOB: checks
+*** RIVER *** [7s 7d 4d 7c] [Ah]
+JACOB: checks
+*** SUMMARY ***
+Board [7s 7d 4d 7c Ah]
+Seat 1: PRAVEEN showed [8s 4h]
+Seat 2: COLTRANE showed [2h 2c]
+Seat 3: WINSTON showed [Ac 3s]
+Seat 4: JOHN
+Seat 5: JACOB showed [As Qs]
+Seat 6: DENNIS showed [7h 5s]
+Seat 7: TAGIR showed [5d 3d]
+Seat 8: RUSSEL showed [6d 4s]
+
+PokerStars Hand #ZWlbFng3_L4-0021: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2488s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: WINSTON (2280000 in chips)
+Seat 2: JOHN (7810000 in chips)
+Seat 3: JACOB (6420000 in chips)
+Seat 4: DENNIS (8050000 in chips)
+Seat 5: TAGIR (410000 in chips)
+Seat 6: RUSSEL (3220000 in chips)
+Seat 7: PRAVEEN (825000 in chips)
+PRAVEEN: posts the ante 100000
+RUSSEL: posts small blind 50000
+PRAVEEN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WINSTON [9d 4c]
+Dealt to JOHN [Qs 5d]
+Dealt to DENNIS [6d 4s]
+Dealt to TAGIR [9h 8d]
+Dealt to RUSSEL [Tc 7d]
+Dealt to PRAVEEN [6s 3c]
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+TAGIR: raises 410000 to 410000 and is all-in
+RUSSEL: folds
+PRAVEEN: folds
+*** SUMMARY ***
+Seat 1: WINSTON showed [9d 4c]
+Seat 2: JOHN showed [Qs 5d]
+Seat 3: JACOB
+Seat 4: DENNIS showed [6d 4s]
+Seat 5: TAGIR showed [9h 8d]
+Seat 6: RUSSEL showed [Tc 7d]
+Seat 7: PRAVEEN showed [6s 3c]
+
+PokerStars Hand #ZWlbFng3_L4-0022: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2577s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: JOHN (7810000 in chips)
+Seat 2: JACOB (6420000 in chips)
+Seat 3: DENNIS (8050000 in chips)
+Seat 4: TAGIR (660000 in chips)
+Seat 5: RUSSEL (3170000 in chips)
+Seat 6: PRAVEEN (625000 in chips)
+Seat 7: WINSTON (2280000 in chips)
+WINSTON: posts the ante 100000
+PRAVEEN: posts small blind 50000
+WINSTON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JACOB [Qs 3s]
+Dealt to DENNIS [Jd 3d]
+Dealt to TAGIR [7h 4d]
+Dealt to RUSSEL [6h 5h]
+Dealt to PRAVEEN [Jh 7c]
+Dealt to WINSTON [6c 3h]
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+RUSSEL: raises 200000 to 200000
+PRAVEEN: folds
+WINSTON: folds
+*** SUMMARY ***
+Seat 1: JOHN
+Seat 2: JACOB showed [Qs 3s]
+Seat 3: DENNIS showed [Jd 3d]
+Seat 4: TAGIR showed [7h 4d]
+Seat 5: RUSSEL showed [6h 5h]
+Seat 6: PRAVEEN showed [Jh 7c]
+Seat 7: WINSTON showed [6c 3h]
+
+PokerStars Hand #ZWlbFng3_L4-0023: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2622s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: JACOB (6420000 in chips)
+Seat 2: DENNIS (8050000 in chips)
+Seat 3: TAGIR (660000 in chips)
+Seat 4: RUSSEL (3420000 in chips)
+Seat 5: PRAVEEN (575000 in chips)
+Seat 6: WINSTON (2080000 in chips)
+Seat 7: JOHN (7810000 in chips)
+JOHN: posts the ante 100000
+WINSTON: posts small blind 50000
+JOHN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JACOB [9d 7s]
+Dealt to DENNIS [Th 6h]
+Dealt to TAGIR [Td 5h]
+Dealt to RUSSEL [Jc 3h]
+Dealt to PRAVEEN [As Js]
+Dealt to WINSTON [Ad Qd]
+Dealt to JOHN [3s 2h]
+JACOB: folds
+DENNIS: folds
+TAGIR: folds
+RUSSEL: folds
+PRAVEEN: raises 575000 to 575000 and is all-in
+WINSTON: calls 525000
+JOHN: folds
+*** FLOP *** [Qh 4c Ac]
+WINSTON: checks
+*** TURN *** [Qh 4c Ac] [Ts]
+WINSTON: checks
+*** RIVER *** [Qh 4c Ac Ts] [3d]
+WINSTON: checks
+*** SUMMARY ***
+Board [Qh 4c Ac Ts 3d]
+Seat 1: JACOB showed [9d 7s]
+Seat 2: DENNIS showed [Th 6h]
+Seat 3: TAGIR showed [Td 5h]
+Seat 4: RUSSEL showed [Jc 3h]
+Seat 5: PRAVEEN showed [As Js]
+Seat 6: WINSTON showed [Ad Qd]
+Seat 7: JOHN showed [3s 2h]
+
+PokerStars Hand #ZWlbFng3_L4-0024: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2729s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: DENNIS (8050000 in chips)
+Seat 2: TAGIR (660000 in chips)
+Seat 3: RUSSEL (3420000 in chips)
+Seat 4: WINSTON (2860000 in chips)
+Seat 5: JOHN (7610000 in chips)
+Seat 6: JACOB (6420000 in chips)
+JACOB: posts the ante 100000
+JOHN: posts small blind 50000
+JACOB: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DENNIS [9d 2h]
+Dealt to TAGIR [9c 4h]
+Dealt to RUSSEL [Jh 7h]
+Dealt to WINSTON [Ks Qc]
+Dealt to JOHN [8h 2d]
+Dealt to JACOB [Ac 3c]
+DENNIS: folds
+TAGIR: folds
+RUSSEL: raises 200000 to 200000
+WINSTON: calls 200000
+JOHN: folds
+JACOB: calls 100000
+*** FLOP *** [3h 5h 2s]
+JACOB: bets 250000
+RUSSEL: calls 250000
+WINSTON: calls 250000
+*** TURN *** [3h 5h 2s] [6s]
+JACOB: bets 750000
+RUSSEL: folds
+WINSTON: folds
+*** SUMMARY ***
+Board [3h 5h 2s 6s]
+Seat 1: DENNIS showed [9d 2h]
+Seat 2: TAGIR showed [9c 4h]
+Seat 3: RUSSEL showed [Jh 7h]
+Seat 4: WINSTON showed [Ks Qc]
+Seat 5: JOHN showed [8h 2d]
+Seat 6: JACOB showed [Ac 3c]
+
+PokerStars Hand #ZWlbFng3_L4-0025: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 2878s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TAGIR (660000 in chips)
+Seat 2: RUSSEL (2970000 in chips)
+Seat 3: WINSTON (2410000 in chips)
+Seat 4: JOHN (7560000 in chips)
+Seat 5: JACOB (7370000 in chips)
+Seat 6: DENNIS (8050000 in chips)
+DENNIS: posts the ante 100000
+JACOB: posts small blind 50000
+DENNIS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to TAGIR [9h 8s]
+Dealt to RUSSEL [Ad Qs]
+Dealt to WINSTON [Jc 5s]
+Dealt to JACOB [9d 6d]
+TAGIR: raises 660000 to 660000 and is all-in
+RUSSEL: calls 660000
+WINSTON: folds
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+*** FLOP *** [6c Ac 3h]
+RUSSEL: checks
+*** TURN *** [6c Ac 3h] [3c]
+RUSSEL: checks
+*** RIVER *** [6c Ac 3h 3c] [2h]
+RUSSEL: checks
+*** SUMMARY ***
+Board [6c Ac 3h 3c 2h]
+Seat 1: TAGIR showed [9h 8s]
+Seat 2: RUSSEL showed [Ad Qs]
+Seat 3: WINSTON showed [Jc 5s]
+Seat 4: JOHN
+Seat 5: JACOB showed [9d 6d]
+Seat 6: DENNIS
+
+PokerStars Hand #ZWlbFng3_L4-0026: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3013s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: WINSTON (2410000 in chips)
+Seat 2: JOHN (7560000 in chips)
+Seat 3: JACOB (7320000 in chips)
+Seat 4: DENNIS (7850000 in chips)
+Seat 5: RUSSEL (3880000 in chips)
+RUSSEL: posts the ante 100000
+DENNIS: posts small blind 50000
+RUSSEL: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WINSTON [Jh 2d]
+Dealt to JOHN [6c 2h]
+Dealt to JACOB [Td 9c]
+Dealt to DENNIS [Js 3d]
+Dealt to RUSSEL [Kh 4d]
+WINSTON: folds
+JOHN: folds
+JACOB: raises 250000 to 250000
+DENNIS: folds
+RUSSEL: folds
+*** SUMMARY ***
+Seat 1: WINSTON showed [Jh 2d]
+Seat 2: JOHN showed [6c 2h]
+Seat 3: JACOB showed [Td 9c]
+Seat 4: DENNIS showed [Js 3d]
+Seat 5: RUSSEL showed [Kh 4d]
+
+PokerStars Hand #ZWlbFng3_L4-0027: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3062s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JOHN (7560000 in chips)
+Seat 2: JACOB (7570000 in chips)
+Seat 3: DENNIS (7800000 in chips)
+Seat 4: RUSSEL (3680000 in chips)
+Seat 5: WINSTON (2410000 in chips)
+WINSTON: posts the ante 100000
+RUSSEL: posts small blind 50000
+WINSTON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JOHN [8d 2h]
+Dealt to JACOB [Jd Th]
+Dealt to DENNIS [8s 6c]
+Dealt to RUSSEL [Kc 6h]
+Dealt to WINSTON [Qs 2c]
+JOHN: folds
+JACOB: raises 250000 to 250000
+DENNIS: folds
+RUSSEL: folds
+WINSTON: folds
+*** SUMMARY ***
+Seat 1: JOHN showed [8d 2h]
+Seat 2: JACOB showed [Jd Th]
+Seat 3: DENNIS showed [8s 6c]
+Seat 4: RUSSEL showed [Kc 6h]
+Seat 5: WINSTON showed [Qs 2c]
+
+PokerStars Hand #ZWlbFng3_L4-0028: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3119s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JACOB (7820000 in chips)
+Seat 2: DENNIS (7800000 in chips)
+Seat 3: RUSSEL (3630000 in chips)
+Seat 4: WINSTON (2210000 in chips)
+Seat 5: JOHN (7560000 in chips)
+JOHN: posts the ante 100000
+WINSTON: posts small blind 50000
+JOHN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JACOB [Ks 4s]
+Dealt to DENNIS [Ad 7s]
+Dealt to RUSSEL [Ah 4h]
+Dealt to WINSTON [5d 3h]
+Dealt to JOHN [Qd Tc]
+JACOB: folds
+DENNIS: folds
+RUSSEL: raises 200000 to 200000
+WINSTON: folds
+JOHN: raises 505000 to 505000
+RUSSEL: calls 305000
+*** FLOP *** [9s Qs 4d]
+JOHN: bets 610000
+RUSSEL: calls 610000
+*** TURN *** [9s Qs 4d] [7d]
+JOHN: bets 1005000
+RUSSEL: folds
+*** SUMMARY ***
+Board [9s Qs 4d 7d]
+Seat 1: JACOB showed [Ks 4s]
+Seat 2: DENNIS showed [Ad 7s]
+Seat 3: RUSSEL showed [Ah 4h]
+Seat 4: WINSTON showed [5d 3h]
+Seat 5: JOHN showed [Qd Tc]
+
+PokerStars Hand #ZWlbFng3_L4-0029: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3258s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: DENNIS (7800000 in chips)
+Seat 2: RUSSEL (2520000 in chips)
+Seat 3: WINSTON (2160000 in chips)
+Seat 4: JOHN (8730000 in chips)
+Seat 5: JACOB (7820000 in chips)
+JACOB: posts the ante 100000
+JOHN: posts small blind 50000
+JACOB: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DENNIS [7s 3s]
+Dealt to WINSTON [4h 3h]
+Dealt to JOHN [Qs Jd]
+Dealt to JACOB [Ts 8d]
+DENNIS: folds
+RUSSEL: folds
+WINSTON: folds
+JOHN: raises 400000 to 400000
+JACOB: calls 300000
+*** FLOP *** [7d Qc Ad]
+JOHN: bets 205000
+JACOB: folds
+*** SUMMARY ***
+Board [7d Qc Ad]
+Seat 1: DENNIS showed [7s 3s]
+Seat 2: RUSSEL
+Seat 3: WINSTON showed [4h 3h]
+Seat 4: JOHN showed [Qs Jd]
+Seat 5: JACOB showed [Ts 8d]
+
+PokerStars Hand #ZWlbFng3_L4-0030: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3334s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RUSSEL (2520000 in chips)
+Seat 2: WINSTON (2160000 in chips)
+Seat 3: JOHN (9230000 in chips)
+Seat 4: JACOB (7320000 in chips)
+Seat 5: DENNIS (7800000 in chips)
+DENNIS: posts the ante 100000
+JACOB: posts small blind 50000
+DENNIS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to RUSSEL [6h 6c]
+Dealt to WINSTON [As 2c]
+Dealt to JOHN [Ah Kd]
+Dealt to JACOB [8c 4d]
+Dealt to DENNIS [Qc 9c]
+RUSSEL: raises 200000 to 200000
+WINSTON: folds
+JOHN: raises 610000 to 610000
+JACOB: folds
+DENNIS: folds
+RUSSEL: raises 2515000 to 2515000 and is all-in
+JOHN: calls 1905000
+*** FLOP *** [Ks 8h Kh]
+JOHN: checks
+*** TURN *** [Ks 8h Kh] [2d]
+JOHN: checks
+*** RIVER *** [Ks 8h Kh 2d] [2h]
+JOHN: checks
+*** SUMMARY ***
+Board [Ks 8h Kh 2d 2h]
+Seat 1: RUSSEL showed [6h 6c]
+Seat 2: WINSTON showed [As 2c]
+Seat 3: JOHN showed [Ah Kd]
+Seat 4: JACOB showed [8c 4d]
+Seat 5: DENNIS showed [Qc 9c]
+
+PokerStars Hand #ZWlbFng3_L4-0031: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3449s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN (11990000 in chips)
+Seat 2: JACOB (7270000 in chips)
+Seat 3: DENNIS (7600000 in chips)
+Seat 4: WINSTON (2160000 in chips)
+WINSTON: posts the ante 100000
+DENNIS: posts small blind 50000
+WINSTON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JOHN [Kh Qc]
+Dealt to JACOB [5s 4s]
+Dealt to DENNIS [Qh 8d]
+Dealt to WINSTON [4d 3d]
+JOHN: raises 400000 to 400000
+JACOB: folds
+DENNIS: folds
+WINSTON: folds
+*** SUMMARY ***
+Seat 1: JOHN showed [Kh Qc]
+Seat 2: JACOB showed [5s 4s]
+Seat 3: DENNIS showed [Qh 8d]
+Seat 4: WINSTON showed [4d 3d]
+
+PokerStars Hand #ZWlbFng3_L4-0032: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3494s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JACOB (7270000 in chips)
+Seat 2: DENNIS (7550000 in chips)
+Seat 3: WINSTON (1960000 in chips)
+Seat 4: JOHN (12240000 in chips)
+JOHN: posts the ante 100000
+WINSTON: posts small blind 50000
+JOHN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JACOB [Th 2s]
+Dealt to WINSTON [Ad Tc]
+Dealt to JOHN [Qs 5d]
+JACOB: folds
+DENNIS: folds
+WINSTON: raises 250000 to 250000
+JOHN: folds
+*** SUMMARY ***
+Seat 1: JACOB showed [Th 2s]
+Seat 2: DENNIS
+Seat 3: WINSTON showed [Ad Tc]
+Seat 4: JOHN showed [Qs 5d]
+
+PokerStars Hand #ZWlbFng3_L4-0033: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3566s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: DENNIS (7550000 in chips)
+Seat 2: WINSTON (2160000 in chips)
+Seat 3: JOHN (12040000 in chips)
+Seat 4: JACOB (7270000 in chips)
+JACOB: posts the ante 100000
+JOHN: posts small blind 50000
+JACOB: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DENNIS [Tc 6h]
+Dealt to JOHN [Kh 3c]
+Dealt to JACOB [Qs Th]
+DENNIS: folds
+WINSTON: folds
+JOHN: raises 400000 to 400000
+JACOB: calls 300000
+*** FLOP *** [9s 2s 4h]
+JOHN: checks
+JACOB: bets 300000
+JOHN: folds
+*** SUMMARY ***
+Board [9s 2s 4h]
+Seat 1: DENNIS showed [Tc 6h]
+Seat 2: WINSTON
+Seat 3: JOHN showed [Kh 3c]
+Seat 4: JACOB showed [Qs Th]
+
+PokerStars Hand #ZWlbFng3_L4-0034: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3630s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WINSTON (2160000 in chips)
+Seat 2: JOHN (11640000 in chips)
+Seat 3: JACOB (7670000 in chips)
+Seat 4: DENNIS (7550000 in chips)
+DENNIS: posts the ante 100000
+JACOB: posts small blind 50000
+DENNIS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WINSTON [7h 6c]
+Dealt to JOHN [Qd 6d]
+Dealt to JACOB [3d 2d]
+Dealt to DENNIS [Ah Jc]
+WINSTON: folds
+JOHN: raises 330000 to 330000
+JACOB: folds
+DENNIS: raises 700000 to 700000
+JOHN: calls 370000
+*** FLOP *** [Tc As Ts]
+DENNIS: bets 400000
+JOHN: folds
+*** SUMMARY ***
+Board [Tc As Ts]
+Seat 1: WINSTON showed [7h 6c]
+Seat 2: JOHN showed [Qd 6d]
+Seat 3: JACOB showed [3d 2d]
+Seat 4: DENNIS showed [Ah Jc]
+
+PokerStars Hand #ZWlbFng3_L4-0035: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3769s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JACOB (7870000 in chips)
+Seat 2: DENNIS (8250000 in chips)
+Seat 3: WINSTON (1960000 in chips)
+Seat 4: JOHN (10940000 in chips)
+JOHN: posts the ante 100000
+WINSTON: posts small blind 50000
+JOHN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JACOB [Qh Td]
+Dealt to DENNIS [Qc Tc]
+Dealt to WINSTON [3c 2d]
+Dealt to JOHN [7c 4d]
+JACOB: raises 250000 to 250000
+DENNIS: calls 250000
+WINSTON: folds
+JOHN: folds
+*** FLOP *** [Ac 3d 8d]
+JACOB: bets 225000
+DENNIS: raises 500000 to 500000
+JACOB: folds
+*** SUMMARY ***
+Board [Ac 3d 8d]
+Seat 1: JACOB showed [Qh Td]
+Seat 2: DENNIS showed [Qc Tc]
+Seat 3: WINSTON showed [3c 2d]
+Seat 4: JOHN showed [7c 4d]
+
+PokerStars Hand #ZWlbFng3_L4-0036: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 3868s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: DENNIS (8980000 in chips)
+Seat 2: WINSTON (1910000 in chips)
+Seat 3: JOHN (10740000 in chips)
+Seat 4: JACOB (7400000 in chips)
+JACOB: posts the ante 100000
+JOHN: posts small blind 50000
+JACOB: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DENNIS [Qd Jh]
+Dealt to WINSTON [As 8s]
+Dealt to JOHN [4c 2s]
+Dealt to JACOB [7h 3h]
+DENNIS: raises 300000 to 300000
+WINSTON: calls 300000
+JOHN: folds
+JACOB: calls 200000
+*** FLOP *** [9s 4s 8h]
+JACOB: checks
+DENNIS: checks
+WINSTON: bets 400000
+JACOB: folds
+DENNIS: calls 400000
+*** TURN *** [9s 4s 8h] [6d]
+DENNIS: checks
+WINSTON: checks
+*** RIVER *** [9s 4s 8h 6d] [8d]
+DENNIS: bets 700000
+WINSTON: calls 700000
+*** SUMMARY ***
+Board [9s 4s 8h 6d 8d]
+Seat 1: DENNIS showed [Qd Jh]
+Seat 2: WINSTON showed [As 8s]
+Seat 3: JOHN showed [4c 2s]
+Seat 4: JACOB showed [7h 3h]
+
+PokerStars Hand #ZWlbFng3_L4-0037: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 4077s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WINSTON (3760000 in chips)
+Seat 2: JOHN (10690000 in chips)
+Seat 3: JACOB (7000000 in chips)
+Seat 4: DENNIS (7580000 in chips)
+DENNIS: posts the ante 100000
+JACOB: posts small blind 50000
+DENNIS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to WINSTON [Jc Th]
+Dealt to JOHN [Jh 8c]
+Dealt to DENNIS [Kd Qd]
+WINSTON: raises 200000 to 200000
+JOHN: folds
+JACOB: folds
+DENNIS: calls 100000
+*** FLOP *** [As Kc 5s]
+DENNIS: checks
+WINSTON: bets 330000
+DENNIS: folds
+*** SUMMARY ***
+Board [As Kc 5s]
+Seat 1: WINSTON showed [Jc Th]
+Seat 2: JOHN showed [Jh 8c]
+Seat 3: JACOB
+Seat 4: DENNIS showed [Kd Qd]
+
+PokerStars Hand #ZWlbFng3_L4-0038: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 4163s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN (10690000 in chips)
+Seat 2: JACOB (6950000 in chips)
+Seat 3: DENNIS (7280000 in chips)
+Seat 4: WINSTON (4110000 in chips)
+WINSTON: posts the ante 100000
+DENNIS: posts small blind 50000
+WINSTON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JOHN [Ks 4h]
+Dealt to JACOB [9h 8d]
+Dealt to WINSTON [As Qd]
+JOHN: raises 505000 to 505000
+JACOB: folds
+DENNIS: folds
+WINSTON: calls 405000
+*** FLOP *** [Ad 6s 6c]
+WINSTON: checks
+JOHN: checks
+*** TURN *** [Ad 6s 6c] [4c]
+WINSTON: checks
+JOHN: checks
+*** RIVER *** [Ad 6s 6c 4c] [7s]
+WINSTON: bets 400000
+JOHN: calls 400000
+*** SUMMARY ***
+Board [Ad 6s 6c 4c 7s]
+Seat 1: JOHN showed [Ks 4h]
+Seat 2: JACOB showed [9h 8d]
+Seat 3: DENNIS
+Seat 4: WINSTON showed [As Qd]
+
+PokerStars Hand #ZWlbFng3_L4-0039: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (50000/100000) - video 4350s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JACOB (6950000 in chips)
+Seat 2: DENNIS (7230000 in chips)
+Seat 3: WINSTON (5060000 in chips)
+Seat 4: JOHN (9790000 in chips)
+JOHN: posts the ante 100000
+WINSTON: posts small blind 50000
+JOHN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JACOB [8d 2c]
+Dealt to DENNIS [Th Td]
+Dealt to WINSTON [Kd Qs]
+Dealt to JOHN [6d 5h]
+JACOB: folds
+DENNIS: raises 350000 to 350000
+WINSTON: calls 300000
+JOHN: calls 250000
+*** FLOP *** [Jc 4s 3h]
+WINSTON: checks
+JOHN: checks
+DENNIS: bets 400000
+WINSTON: folds
+JOHN: calls 400000
+*** TURN *** [Jc 4s 3h] [2h]
+JOHN: checks
+DENNIS: checks
+*** RIVER *** [Jc 4s 3h 2h] [3c]
+JOHN: bets 905000
+DENNIS: calls 905000
+*** SUMMARY ***
+Board [Jc 4s 3h 2h 3c]
+Seat 1: JACOB showed [8d 2c]
+Seat 2: DENNIS showed [Th Td]
+Seat 3: WINSTON showed [Kd Qs]
+Seat 4: JOHN showed [6d 5h]
+
+PokerStars Hand #ZWlbFng3_L4-0040: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5387s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WINSTON (4710000 in chips)
+Seat 2: JOHN (11720000 in chips)
+Seat 3: JACOB (6700000 in chips)
+Seat 4: DENNIS (5900000 in chips)
+DENNIS: posts the ante 125000
+JACOB: posts small blind 75000
+DENNIS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WINSTON [7d 3d]
+Dealt to JOHN [Qs 5h]
+Dealt to JACOB [Jh 3c]
+Dealt to DENNIS [Jc Th]
+WINSTON: folds
+JOHN: raises 525000 to 525000
+JACOB: folds
+DENNIS: calls 400000
+*** FLOP *** [Ks Ah Jd]
+DENNIS: checks
+JOHN: bets 1100000
+DENNIS: folds
+*** SUMMARY ***
+Board [Ks Ah Jd]
+Seat 1: WINSTON showed [7d 3d]
+Seat 2: JOHN showed [Qs 5h]
+Seat 3: JACOB showed [Jh 3c]
+Seat 4: DENNIS showed [Jc Th]
+
+PokerStars Hand #ZWlbFng3_L4-0041: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5479s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN (12440000 in chips)
+Seat 2: JACOB (6620000 in chips)
+Seat 3: DENNIS (5250000 in chips)
+Seat 4: WINSTON (4710000 in chips)
+WINSTON: posts the ante 125000
+DENNIS: posts small blind 75000
+WINSTON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JOHN [Ks 2s]
+Dealt to JACOB [Qd 6h]
+Dealt to DENNIS [Qc 5c]
+Dealt to WINSTON [Jh 8d]
+JOHN: raises 425000 to 425000
+JACOB: folds
+DENNIS: calls 350000
+WINSTON: folds
+*** FLOP *** [3h Qh Kc]
+DENNIS: checks
+JOHN: checks
+*** TURN *** [3h Qh Kc] [2h]
+DENNIS: bets 400000
+JOHN: calls 400000
+*** RIVER *** [3h Qh Kc 2h] [8s]
+DENNIS: checks
+JOHN: bets 1525000
+DENNIS: calls 1525000
+*** SUMMARY ***
+Board [3h Qh Kc 2h 8s]
+Seat 1: JOHN showed [Ks 2s]
+Seat 2: JACOB showed [Qd 6h]
+Seat 3: DENNIS showed [Qc 5c]
+Seat 4: WINSTON showed [Jh 8d]
+
+PokerStars Hand #ZWlbFng3_L4-0042: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5562s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JACOB (6620000 in chips)
+Seat 2: DENNIS (2900000 in chips)
+Seat 3: WINSTON (4460000 in chips)
+Seat 4: JOHN (15040000 in chips)
+JOHN: posts the ante 125000
+WINSTON: posts small blind 75000
+JOHN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JACOB [Kd 3c]
+Dealt to DENNIS [Qc 2h]
+Dealt to WINSTON [8c 5c]
+Dealt to JOHN [7h 4s]
+JACOB: folds
+DENNIS: folds
+WINSTON: calls 50000
+JOHN: checks
+*** FLOP *** [8s 3d Qd]
+WINSTON: bets 425000
+JOHN: folds
+*** SUMMARY ***
+Board [8s 3d Qd]
+Seat 1: JACOB showed [Kd 3c]
+Seat 2: DENNIS showed [Qc 2h]
+Seat 3: WINSTON showed [8c 5c]
+Seat 4: JOHN showed [7h 4s]
+
+PokerStars Hand #ZWlbFng3_L4-0043: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5647s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: DENNIS (4420000 in chips)
+Seat 2: WINSTON (4710000 in chips)
+Seat 3: JOHN (14790000 in chips)
+Seat 4: JACOB (6620000 in chips)
+JACOB: posts the ante 125000
+JOHN: posts small blind 75000
+JACOB: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to DENNIS [As 9c]
+Dealt to WINSTON [Kd Kc]
+Dealt to JOHN [Js 2c]
+Dealt to JACOB [Qs Th]
+DENNIS: raises 325000 to 325000
+WINSTON: raises 1050000 to 1050000
+JOHN: folds
+JACOB: folds
+DENNIS: folds
+*** SUMMARY ***
+Seat 1: DENNIS showed [As 9c]
+Seat 2: WINSTON showed [Kd Kc]
+Seat 3: JOHN showed [Js 2c]
+Seat 4: JACOB showed [Qs Th]
+
+PokerStars Hand #ZWlbFng3_L4-0044: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5730s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WINSTON (5360000 in chips)
+Seat 2: JOHN (13270000 in chips)
+Seat 3: JACOB (6370000 in chips)
+Seat 4: DENNIS (4100000 in chips)
+DENNIS: posts the ante 125000
+JACOB: posts small blind 75000
+DENNIS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to WINSTON [8d 7c]
+Dealt to JOHN [6c 4s]
+Dealt to JACOB [6d 2d]
+Dealt to DENNIS [Qh 9d]
+WINSTON: folds
+JOHN: folds
+JACOB: calls 50000
+DENNIS: checks
+*** FLOP *** [6h Jd Ts]
+JACOB: bets 125000
+DENNIS: calls 125000
+*** TURN *** [6h Jd Ts] [Qc]
+JACOB: checks
+DENNIS: bets 250000
+JACOB: calls 250000
+*** RIVER *** [6h Jd Ts Qc] [8s]
+JACOB: checks
+DENNIS: bets 600000
+JACOB: folds
+*** SUMMARY ***
+Board [6h Jd Ts Qc 8s]
+Seat 1: WINSTON showed [8d 7c]
+Seat 2: JOHN showed [6c 4s]
+Seat 3: JACOB showed [6d 2d]
+Seat 4: DENNIS showed [Qh 9d]
+
