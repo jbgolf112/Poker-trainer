@@ -271,7 +271,7 @@ def card_stats(vid, style):
             "ranks_without_template": missing,
             "missing_ranks_never_read": unseen_missing,
             "note": ("TCH templates lack some ranks; any rank without a template is either rejected (unread) "
-                     "or misread as the nearest template. Spot-check frames for these ranks and top up templates/tch.npz."
+                     "or misread as the nearest template. Spot-check frames for these ranks and top up templates/tch_live.npz."
                      if missing else "all ranks templated"),
         }
     return out

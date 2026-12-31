@@ -641,7 +641,8 @@ def build_hands(rows, meta, segments=None, dead_sb=False, pot_lag=0):
         modes = Counter(r["ante_each"] for r in g if r.get("ante_each") is not None)
         each = modes.most_common(1)[0][0] if modes else 0
         shown = Counter(r["bb_ante"] for r in g if r.get("bb_ante") is not None)
-        bb_ante = shown.most_common(1)[0][0] if shown else bb
+        # A clipped read of the level loses the ante, so 0 counts only when no frame shows one.
+        bb_ante = max(shown, key=lambda a: (a > 0, shown[a])) if shown else bb
         antes = {s["pos"]: min(each or (bb_ante if s["pos"] == "BB" else 0), s["stack"]) for s in seats}
         if not any(b == 0 for v in vis for _, b in v):
             continue  # joined after the flop: the preflop action was never on screen

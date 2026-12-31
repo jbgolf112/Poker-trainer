@@ -228,7 +228,7 @@ def _steady_board(g):
             break
         card.append(c)
         # Dealt when any card first held for two reads: the operator may have corrected it later.
-        first.append(next(a[0] for a, b in zip(seen, seen[1:]) if a[1] == b[1]) if len(seen) > 1 else seen[0][0])
+        first.append(next((a[0] for a, b in zip(seen, seen[1:]) if a[1] == b[1]), seen[0][0]))
     if len(card) < 3:
         card = []
     for i, c in enumerate(card):
@@ -301,9 +301,12 @@ def _ring(g, seats):
     free = {o: i for i, o in enumerate(order) if i not in votes}
     if n != 9 and order[(order.index("BB") + 1) % n] in free:
         free.setdefault("UTG", free[order[(order.index("BB") + 1) % n]])
-    placed = {name for name, lab in unknown if lab in free}
+    reads = Counter()
     for (name, lab), k in unknown.items():
-        if lab in free:
+        reads[name, "free" if lab in free else "taken" if lab else "none"] += k
+    placed = {name for name, _ in unknown if reads[name, "free"] > reads[name, "taken"]}
+    for (name, lab), k in unknown.items():
+        if lab in free and name in placed:
             renamed[free[lab]][name] += k
         elif k >= 5 and name not in placed:
             return None  # a player who is not on the list, so the list is not this hand's
