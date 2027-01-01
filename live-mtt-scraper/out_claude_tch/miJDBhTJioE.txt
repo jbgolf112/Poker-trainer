@@ -1,0 +1,3042 @@
+PokerStars Hand #miJDBhTJioE-0001: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 78s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: HASAN (950000 in chips)
+Seat 2: VLAD (7075000 in chips)
+Seat 3: DJ (1125000 in chips)
+Seat 4: JASON (2850000 in chips)
+Seat 5: RGV KRIS (1250000 in chips)
+Seat 6: PETER (3250000 in chips)
+Seat 7: JUNE (2600000 in chips)
+Seat 8: GEORGIE (1950000 in chips)
+Seat 9: CHASE (12300000 in chips)
+CHASE: posts the ante 125000
+GEORGIE: posts small blind 75000
+CHASE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to HASAN [8h 2h]
+Dealt to VLAD [Qd 6d]
+Dealt to DJ [7h 4d]
+Dealt to JASON [Kh 3s]
+Dealt to RGV KRIS [Qs Js]
+Dealt to PETER [9s 9c]
+Dealt to JUNE [Qh Jc]
+Dealt to GEORGIE [9d 7d]
+Dealt to CHASE [Ts 6s]
+HASAN: folds
+VLAD: folds
+DJ: folds
+JASON: folds
+RGV KRIS: folds
+PETER: raises 250000 to 250000
+JUNE: folds
+GEORGIE: folds
+CHASE: calls 125000
+*** FLOP *** [2d 2s 5d]
+CHASE: checks
+PETER: checks
+*** TURN *** [2d 2s 5d] [Th]
+CHASE: bets 450000
+PETER: calls 450000
+*** RIVER *** [2d 2s 5d Th] [Ad]
+CHASE: checks
+PETER: checks
+*** SUMMARY ***
+Board [2d 2s 5d Th Ad]
+Seat 1: HASAN showed [8h 2h]
+Seat 2: VLAD showed [Qd 6d]
+Seat 3: DJ showed [7h 4d]
+Seat 4: JASON showed [Kh 3s]
+Seat 5: RGV KRIS showed [Qs Js]
+Seat 6: PETER showed [9s 9c]
+Seat 7: JUNE showed [Qh Jc]
+Seat 8: GEORGIE showed [9d 7d]
+Seat 9: CHASE showed [Ts 6s]
+
+PokerStars Hand #miJDBhTJioE-0002: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 275s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: VLAD (7075000 in chips)
+Seat 2: DJ (1125000 in chips)
+Seat 3: JASON (2850000 in chips)
+Seat 4: RGV KRIS (1250000 in chips)
+Seat 5: PETER (2550000 in chips)
+Seat 6: JUNE (2600000 in chips)
+Seat 7: GEORGIE (1875000 in chips)
+Seat 8: CHASE (13075000 in chips)
+Seat 9: HASAN (950000 in chips)
+HASAN: posts the ante 125000
+CHASE: posts small blind 75000
+HASAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to VLAD [7s 5c]
+Dealt to JASON [Ad 9d]
+Dealt to RGV KRIS [Tc 6d]
+Dealt to PETER [Ac 2s]
+Dealt to JUNE [5d 4c]
+Dealt to CHASE [Ts 8d]
+Dealt to HASAN [Ah Kd]
+VLAD: folds
+DJ: folds
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: raises 300000 to 300000
+HASAN: raises 825000 to 825000 and is all-in
+*** SUMMARY ***
+Seat 1: VLAD showed [7s 5c]
+Seat 2: DJ
+Seat 3: JASON showed [Ad 9d]
+Seat 4: RGV KRIS showed [Tc 6d]
+Seat 5: PETER showed [Ac 2s]
+Seat 6: JUNE showed [5d 4c]
+Seat 7: GEORGIE
+Seat 8: CHASE showed [Ts 8d]
+Seat 9: HASAN showed [Ah Kd]
+
+PokerStars Hand #miJDBhTJioE-0003: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 391s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DJ (1125000 in chips)
+Seat 2: JASON (2850000 in chips)
+Seat 3: RGV KRIS (1250000 in chips)
+Seat 4: PETER (2550000 in chips)
+Seat 5: JUNE (2600000 in chips)
+Seat 6: GEORGIE (1875000 in chips)
+Seat 7: CHASE (12775000 in chips)
+Seat 8: HASAN (1250000 in chips)
+Seat 9: VLAD (7075000 in chips)
+VLAD: posts the ante 125000
+HASAN: posts small blind 75000
+VLAD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to DJ [7c 5c]
+Dealt to JASON [Qs 2c]
+Dealt to RGV KRIS [Jd 3s]
+Dealt to PETER [7s 7h]
+Dealt to JUNE [Qc Ts]
+Dealt to GEORGIE [7d 6h]
+Dealt to CHASE [5h 4d]
+Dealt to HASAN [Td 5s]
+Dealt to VLAD [9s 3d]
+DJ: folds
+JASON: folds
+RGV KRIS: folds
+PETER: raises 250000 to 250000
+GEORGIE: folds
+CHASE: folds
+HASAN: folds
+*** SUMMARY ***
+Seat 1: DJ showed [7c 5c]
+Seat 2: JASON showed [Qs 2c]
+Seat 3: RGV KRIS showed [Jd 3s]
+Seat 4: PETER showed [7s 7h]
+Seat 5: JUNE showed [Qc Ts]
+Seat 6: GEORGIE showed [7d 6h]
+Seat 7: CHASE showed [5h 4d]
+Seat 8: HASAN showed [Td 5s]
+Seat 9: VLAD showed [9s 3d]
+
+PokerStars Hand #miJDBhTJioE-0004: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 474s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JASON (2850000 in chips)
+Seat 2: RGV KRIS (1250000 in chips)
+Seat 3: PETER (2875000 in chips)
+Seat 4: JUNE (2600000 in chips)
+Seat 5: GEORGIE (1875000 in chips)
+Seat 6: CHASE (12775000 in chips)
+Seat 7: HASAN (1175000 in chips)
+Seat 8: VLAD (6825000 in chips)
+Seat 9: DJ (1125000 in chips)
+DJ: posts the ante 125000
+VLAD: posts small blind 75000
+DJ: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JASON [Kh 4d]
+Dealt to RGV KRIS [Jc 8s]
+Dealt to PETER [7d 2s]
+Dealt to JUNE [3s 2d]
+Dealt to GEORGIE [Js 7h]
+Dealt to CHASE [Ac 9d]
+Dealt to HASAN [8h 2c]
+Dealt to VLAD [5d 5c]
+Dealt to DJ [Ad 5s]
+JASON: folds
+RGV KRIS: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: raises 250000 to 250000
+HASAN: folds
+VLAD: calls 175000
+*** FLOP *** [4h Th Td]
+VLAD: checks
+DJ: checks
+PETER: checks
+CHASE: bets 200000
+VLAD: calls 200000
+DJ: folds
+PETER: folds
+*** TURN *** [4h Th Td] [As]
+VLAD: bets 325000
+CHASE: calls 325000
+*** RIVER *** [4h Th Td As] [7c]
+VLAD: checks
+CHASE: checks
+*** SUMMARY ***
+Board [4h Th Td As 7c]
+Seat 1: JASON showed [Kh 4d]
+Seat 2: RGV KRIS showed [Jc 8s]
+Seat 3: PETER showed [7d 2s]
+Seat 4: JUNE showed [3s 2d]
+Seat 5: GEORGIE showed [Js 7h]
+Seat 6: CHASE showed [Ac 9d]
+Seat 7: HASAN showed [8h 2c]
+Seat 8: VLAD showed [5d 5c]
+Seat 9: DJ showed [Ad 5s]
+
+PokerStars Hand #miJDBhTJioE-0005: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 712s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RGV KRIS (1250000 in chips)
+Seat 2: PETER (2875000 in chips)
+Seat 3: JUNE (2600000 in chips)
+Seat 4: GEORGIE (1875000 in chips)
+Seat 5: CHASE (13800000 in chips)
+Seat 6: HASAN (1175000 in chips)
+Seat 7: VLAD (6050000 in chips)
+Seat 8: DJ (875000 in chips)
+Seat 9: JASON (2850000 in chips)
+JASON: posts the ante 125000
+DJ: posts small blind 75000
+JASON: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Jd 6h]
+Dealt to PETER [As Kd]
+Dealt to JUNE [Qh 8s]
+Dealt to CHASE [Ah 8c]
+Dealt to HASAN [Kc Ts]
+Dealt to VLAD [5h 5d]
+Dealt to DJ [Ad Th]
+Dealt to JASON [8h 3h]
+RGV KRIS: folds
+PETER: raises 275000 to 275000
+JUNE: folds
+GEORGIE: folds
+CHASE: folds
+HASAN: folds
+VLAD: raises 675000 to 675000
+DJ: folds
+JASON: folds
+PETER: raises 2875000 to 2875000 and is all-in
+VLAD: folds
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [Jd 6h]
+Seat 2: PETER showed [As Kd]
+Seat 3: JUNE showed [Qh 8s]
+Seat 4: GEORGIE
+Seat 5: CHASE showed [Ah 8c]
+Seat 6: HASAN showed [Kc Ts]
+Seat 7: VLAD showed [5h 5d]
+Seat 8: DJ showed [Ad Th]
+Seat 9: JASON showed [8h 3h]
+
+PokerStars Hand #miJDBhTJioE-0006: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 970s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: PETER (3875000 in chips)
+Seat 2: JUNE (2600000 in chips)
+Seat 3: GEORGIE (1875000 in chips)
+Seat 4: CHASE (13800000 in chips)
+Seat 5: HASAN (1175000 in chips)
+Seat 6: VLAD (5375000 in chips)
+Seat 7: DJ (800000 in chips)
+Seat 8: JASON (2600000 in chips)
+Seat 9: RGV KRIS (1250000 in chips)
+RGV KRIS: posts the ante 125000
+JASON: posts small blind 75000
+RGV KRIS: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PETER [Jh 3c]
+Dealt to JUNE [5c 2c]
+Dealt to GEORGIE [Th 4c]
+Dealt to CHASE [Qh Jd]
+Dealt to HASAN [Js 7c]
+Dealt to DJ [Ac Kc]
+Dealt to JASON [Qc 7h]
+Dealt to RGV KRIS [9s 7s]
+PETER: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: raises 250000 to 250000
+HASAN: folds
+VLAD: folds
+DJ: raises 800000 to 800000 and is all-in
+JASON: folds
+RGV KRIS: folds
+CHASE: folds
+*** SUMMARY ***
+Seat 1: PETER showed [Jh 3c]
+Seat 2: JUNE showed [5c 2c]
+Seat 3: GEORGIE showed [Th 4c]
+Seat 4: CHASE showed [Qh Jd]
+Seat 5: HASAN showed [Js 7c]
+Seat 6: VLAD
+Seat 7: DJ showed [Ac Kc]
+Seat 8: JASON showed [Qc 7h]
+Seat 9: RGV KRIS showed [9s 7s]
+
+PokerStars Hand #miJDBhTJioE-0007: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 1075s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JUNE (2600000 in chips)
+Seat 2: GEORGIE (1875000 in chips)
+Seat 3: CHASE (13550000 in chips)
+Seat 4: HASAN (1175000 in chips)
+Seat 5: VLAD (5375000 in chips)
+Seat 6: DJ (1375000 in chips)
+Seat 7: JASON (2525000 in chips)
+Seat 8: RGV KRIS (1000000 in chips)
+Seat 9: PETER (3875000 in chips)
+PETER: posts the ante 125000
+RGV KRIS: posts small blind 75000
+PETER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JUNE [Kd 4h]
+Dealt to GEORGIE [Js 5d]
+Dealt to CHASE [8d 5c]
+Dealt to HASAN [6c 3h]
+Dealt to VLAD [Th 7c]
+Dealt to DJ [Tc 9h]
+Dealt to JASON [9s 2d]
+Dealt to RGV KRIS [Ac Qh]
+Dealt to PETER [Jh Jc]
+JUNE: folds
+GEORGIE: folds
+CHASE: folds
+HASAN: folds
+VLAD: folds
+DJ: folds
+JASON: folds
+RGV KRIS: raises 1000000 to 1000000 and is all-in
+PETER: calls 875000
+*** FLOP *** [4d Td 9d]
+PETER: checks
+*** TURN *** [4d Td 9d] [Ah]
+PETER: checks
+*** RIVER *** [4d Td 9d Ah] [7s]
+PETER: calls 1000000
+*** SUMMARY ***
+Board [4d Td 9d Ah 7s]
+Seat 1: JUNE showed [Kd 4h]
+Seat 2: GEORGIE showed [Js 5d]
+Seat 3: CHASE showed [8d 5c]
+Seat 4: HASAN showed [6c 3h]
+Seat 5: VLAD showed [Th 7c]
+Seat 6: DJ showed [Tc 9h]
+Seat 7: JASON showed [9s 2d]
+Seat 8: RGV KRIS showed [Ac Qh]
+Seat 9: PETER showed [Jh Jc]
+
+PokerStars Hand #miJDBhTJioE-0008: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 1236s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: GEORGIE (1875000 in chips)
+Seat 2: CHASE (13550000 in chips)
+Seat 3: HASAN (1175000 in chips)
+Seat 4: VLAD (5375000 in chips)
+Seat 5: DJ (1375000 in chips)
+Seat 6: JASON (2525000 in chips)
+Seat 7: RGV KRIS (2125000 in chips)
+Seat 8: PETER (2750000 in chips)
+Seat 9: JUNE (2600000 in chips)
+JUNE: posts the ante 125000
+PETER: posts small blind 75000
+JUNE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to GEORGIE [Jd 9s]
+Dealt to CHASE [Jc 7d]
+Dealt to HASAN [Qc 9d]
+Dealt to VLAD [8h 5s]
+Dealt to DJ [Ts 3d]
+Dealt to JASON [Jh 3c]
+Dealt to RGV KRIS [5d 4d]
+Dealt to PETER [Ad 4c]
+Dealt to JUNE [8c 4s]
+CHASE: folds
+HASAN: folds
+VLAD: folds
+DJ: folds
+JASON: folds
+RGV KRIS: folds
+PETER: calls 50000
+JUNE: checks
+GEORGIE: folds
+*** FLOP *** [Ah 5h Qs]
+PETER: checks
+JUNE: checks
+*** TURN *** [Ah 5h Qs] [Kc]
+PETER: bets 150000
+JUNE: folds
+*** SUMMARY ***
+Board [Ah 5h Qs Kc]
+Seat 1: GEORGIE showed [Jd 9s]
+Seat 2: CHASE showed [Jc 7d]
+Seat 3: HASAN showed [Qc 9d]
+Seat 4: VLAD showed [8h 5s]
+Seat 5: DJ showed [Ts 3d]
+Seat 6: JASON showed [Jh 3c]
+Seat 7: RGV KRIS showed [5d 4d]
+Seat 8: PETER showed [Ad 4c]
+Seat 9: JUNE showed [8c 4s]
+
+PokerStars Hand #miJDBhTJioE-0009: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 1365s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: CHASE (13550000 in chips)
+Seat 2: HASAN (1175000 in chips)
+Seat 3: VLAD (5375000 in chips)
+Seat 4: DJ (1375000 in chips)
+Seat 5: JASON (2525000 in chips)
+Seat 6: RGV KRIS (2125000 in chips)
+Seat 7: PETER (3000000 in chips)
+Seat 8: JUNE (2350000 in chips)
+Seat 9: GEORGIE (1875000 in chips)
+GEORGIE: posts the ante 125000
+JUNE: posts small blind 75000
+GEORGIE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to CHASE [Kh 4c]
+Dealt to HASAN [Qs Td]
+Dealt to VLAD [Ks Qd]
+Dealt to JASON [Jh 3s]
+Dealt to PETER [Th 6d]
+Dealt to JUNE [Ah 2c]
+Dealt to GEORGIE [7h 3d]
+CHASE: folds
+HASAN: folds
+VLAD: folds
+DJ: raises 250000 to 250000
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+JUNE: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [Kh 4c]
+Seat 2: HASAN showed [Qs Td]
+Seat 3: VLAD showed [Ks Qd]
+Seat 4: DJ
+Seat 5: JASON showed [Jh 3s]
+Seat 6: RGV KRIS
+Seat 7: PETER showed [Th 6d]
+Seat 8: JUNE showed [Ah 2c]
+Seat 9: GEORGIE showed [7h 3d]
+
+PokerStars Hand #miJDBhTJioE-0010: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 1440s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: HASAN (1175000 in chips)
+Seat 2: VLAD (5375000 in chips)
+Seat 3: DJ (1700000 in chips)
+Seat 4: JASON (2525000 in chips)
+Seat 5: RGV KRIS (2125000 in chips)
+Seat 6: PETER (3000000 in chips)
+Seat 7: JUNE (2275000 in chips)
+Seat 8: GEORGIE (1625000 in chips)
+Seat 9: CHASE (13550000 in chips)
+CHASE: posts the ante 125000
+GEORGIE: posts small blind 75000
+CHASE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to HASAN [Jd 4s]
+Dealt to VLAD [Ts Tc]
+Dealt to DJ [9c 3h]
+Dealt to JASON [Qc 5c]
+Dealt to RGV KRIS [8c 3c]
+Dealt to PETER [7c 5s]
+Dealt to JUNE [Ks 6h]
+Dealt to GEORGIE [8d 7d]
+Dealt to CHASE [3s 3d]
+HASAN: folds
+VLAD: raises 275000 to 275000
+DJ: folds
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: calls 150000
+*** FLOP *** [9s Kc Ad]
+CHASE: checks
+VLAD: bets 175000
+CHASE: folds
+*** SUMMARY ***
+Board [9s Kc Ad]
+Seat 1: HASAN showed [Jd 4s]
+Seat 2: VLAD showed [Ts Tc]
+Seat 3: DJ showed [9c 3h]
+Seat 4: JASON showed [Qc 5c]
+Seat 5: RGV KRIS showed [8c 3c]
+Seat 6: PETER showed [7c 5s]
+Seat 7: JUNE showed [Ks 6h]
+Seat 8: GEORGIE showed [8d 7d]
+Seat 9: CHASE showed [3s 3d]
+
+PokerStars Hand #miJDBhTJioE-0011: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/125000) - video 1566s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: VLAD (5850000 in chips)
+Seat 2: DJ (1700000 in chips)
+Seat 3: JASON (2525000 in chips)
+Seat 4: RGV KRIS (2125000 in chips)
+Seat 5: PETER (3000000 in chips)
+Seat 6: JUNE (2275000 in chips)
+Seat 7: GEORGIE (1550000 in chips)
+Seat 8: CHASE (13150000 in chips)
+Seat 9: HASAN (1175000 in chips)
+HASAN: posts the ante 125000
+CHASE: posts small blind 75000
+HASAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to VLAD [Ad 8d]
+Dealt to DJ [Js 2d]
+Dealt to JASON [Kh Ts]
+Dealt to RGV KRIS [Th 9d]
+Dealt to PETER [Ac 9h]
+Dealt to JUNE [Kd Tc]
+Dealt to GEORGIE [5c 4d]
+Dealt to CHASE [Jd 3c]
+Dealt to HASAN [Qh 7h]
+VLAD: raises 250000 to 250000
+*** SUMMARY ***
+Seat 1: VLAD showed [Ad 8d]
+Seat 2: DJ showed [Js 2d]
+Seat 3: JASON showed [Kh Ts]
+Seat 4: RGV KRIS showed [Th 9d]
+Seat 5: PETER showed [Ac 9h]
+Seat 6: JUNE showed [Kd Tc]
+Seat 7: GEORGIE showed [5c 4d]
+Seat 8: CHASE showed [Jd 3c]
+Seat 9: HASAN showed [Qh 7h]
+
+PokerStars Hand #miJDBhTJioE-0012: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 1696s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DJ (1700000 in chips)
+Seat 2: JASON (2525000 in chips)
+Seat 3: RGV KRIS (2125000 in chips)
+Seat 4: PETER (3000000 in chips)
+Seat 5: JUNE (2275000 in chips)
+Seat 6: GEORGIE (1550000 in chips)
+Seat 7: CHASE (13075000 in chips)
+Seat 8: HASAN (925000 in chips)
+Seat 9: VLAD (6175000 in chips)
+VLAD: posts the ante 150000
+HASAN: posts small blind 75000
+VLAD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DJ [9d 5d]
+Dealt to JASON [5h 3d]
+Dealt to RGV KRIS [7c 4c]
+Dealt to JUNE [Qc Jc]
+Dealt to GEORGIE [Kh 9h]
+Dealt to CHASE [Ks Tc]
+Dealt to HASAN [Ad 8d]
+Dealt to VLAD [Ac 6c]
+DJ: folds
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+JUNE: raises 300000 to 300000
+GEORGIE: folds
+CHASE: raises 700000 to 700000
+HASAN: folds
+VLAD: folds
+JUNE: raises 2275000 to 2275000 and is all-in
+*** SUMMARY ***
+Seat 1: DJ showed [9d 5d]
+Seat 2: JASON showed [5h 3d]
+Seat 3: RGV KRIS showed [7c 4c]
+Seat 4: PETER
+Seat 5: JUNE showed [Qc Jc]
+Seat 6: GEORGIE showed [Kh 9h]
+Seat 7: CHASE showed [Ks Tc]
+Seat 8: HASAN showed [Ad 8d]
+Seat 9: VLAD showed [Ac 6c]
+
+PokerStars Hand #miJDBhTJioE-0013: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 1950s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JASON (2525000 in chips)
+Seat 2: RGV KRIS (2125000 in chips)
+Seat 3: PETER (3000000 in chips)
+Seat 4: JUNE (3350000 in chips)
+Seat 5: GEORGIE (1550000 in chips)
+Seat 6: CHASE (12375000 in chips)
+Seat 7: HASAN (850000 in chips)
+Seat 8: VLAD (5875000 in chips)
+Seat 9: DJ (1700000 in chips)
+DJ: posts the ante 150000
+VLAD: posts small blind 75000
+DJ: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JASON [5s 4h]
+Dealt to RGV KRIS [Jd 4d]
+Dealt to PETER [5c 3s]
+Dealt to JUNE [8s 2s]
+Dealt to GEORGIE [Kd 3d]
+Dealt to CHASE [Kc Th]
+Dealt to HASAN [8h 6c]
+Dealt to VLAD [9d 7d]
+JASON: folds
+RGV KRIS: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: raises 300000 to 300000
+HASAN: folds
+VLAD: folds
+DJ: folds
+PETER: folds
+*** SUMMARY ***
+Seat 1: JASON showed [5s 4h]
+Seat 2: RGV KRIS showed [Jd 4d]
+Seat 3: PETER showed [5c 3s]
+Seat 4: JUNE showed [8s 2s]
+Seat 5: GEORGIE showed [Kd 3d]
+Seat 6: CHASE showed [Kc Th]
+Seat 7: HASAN showed [8h 6c]
+Seat 8: VLAD showed [9d 7d]
+Seat 9: DJ
+
+PokerStars Hand #miJDBhTJioE-0014: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 2031s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RGV KRIS (2125000 in chips)
+Seat 2: PETER (3000000 in chips)
+Seat 3: JUNE (3350000 in chips)
+Seat 4: GEORGIE (1550000 in chips)
+Seat 5: CHASE (12750000 in chips)
+Seat 6: HASAN (850000 in chips)
+Seat 7: VLAD (5800000 in chips)
+Seat 8: DJ (1400000 in chips)
+Seat 9: JASON (2525000 in chips)
+JASON: posts the ante 150000
+DJ: posts small blind 75000
+JASON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Qc 5s]
+Dealt to PETER [Ah 6h]
+Dealt to JUNE [6c 4c]
+Dealt to GEORGIE [Tc 3s]
+Dealt to CHASE [Qs 5d]
+Dealt to HASAN [Qh Jc]
+Dealt to VLAD [4d 3c]
+Dealt to DJ [Jd 2h]
+Dealt to JASON [3d 2c]
+RGV KRIS: folds
+PETER: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: folds
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [Qc 5s]
+Seat 2: PETER showed [Ah 6h]
+Seat 3: JUNE showed [6c 4c]
+Seat 4: GEORGIE showed [Tc 3s]
+Seat 5: CHASE showed [Qs 5d]
+Seat 6: HASAN showed [Qh Jc]
+Seat 7: VLAD showed [4d 3c]
+Seat 8: DJ showed [Jd 2h]
+Seat 9: JASON showed [3d 2c]
+
+PokerStars Hand #miJDBhTJioE-0015: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 2139s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: PETER (3000000 in chips)
+Seat 2: JUNE (3350000 in chips)
+Seat 3: GEORGIE (1550000 in chips)
+Seat 4: CHASE (12750000 in chips)
+Seat 5: HASAN (850000 in chips)
+Seat 6: VLAD (5800000 in chips)
+Seat 7: DJ (1325000 in chips)
+Seat 8: JASON (2600000 in chips)
+Seat 9: RGV KRIS (2125000 in chips)
+RGV KRIS: posts the ante 150000
+JASON: posts small blind 75000
+RGV KRIS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PETER [Qd Qc]
+Dealt to JUNE [Qh 3h]
+Dealt to GEORGIE [5c 4s]
+Dealt to CHASE [9c 2h]
+Dealt to HASAN [Kc Td]
+Dealt to VLAD [8s 5s]
+Dealt to DJ [3c 2c]
+Dealt to JASON [7h 6c]
+Dealt to RGV KRIS [Ac Ks]
+PETER: raises 350000 to 350000
+JUNE: folds
+GEORGIE: folds
+CHASE: folds
+HASAN: folds
+DJ: folds
+JASON: folds
+RGV KRIS: raises 1975000 to 1975000 and is all-in
+PETER: calls 1625000
+VLAD: folds
+*** FLOP *** [Tc 9d Qs]
+PETER: checks
+*** TURN *** [Tc 9d Qs] [Js]
+PETER: checks
+*** RIVER *** [Tc 9d Qs Js] [6d]
+PETER: calls 1025000 and is all-in
+*** SUMMARY ***
+Board [Tc 9d Qs Js 6d]
+Seat 1: PETER showed [Qd Qc]
+Seat 2: JUNE showed [Qh 3h]
+Seat 3: GEORGIE showed [5c 4s]
+Seat 4: CHASE showed [9c 2h]
+Seat 5: HASAN showed [Kc Td]
+Seat 6: VLAD showed [8s 5s]
+Seat 7: DJ showed [3c 2c]
+Seat 8: JASON showed [7h 6c]
+Seat 9: RGV KRIS showed [Ac Ks]
+
+PokerStars Hand #miJDBhTJioE-0016: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 2281s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JUNE (3350000 in chips)
+Seat 2: GEORGIE (1550000 in chips)
+Seat 3: CHASE (12750000 in chips)
+Seat 4: HASAN (850000 in chips)
+Seat 5: VLAD (5800000 in chips)
+Seat 6: DJ (1325000 in chips)
+Seat 7: JASON (2525000 in chips)
+Seat 8: RGV KRIS (4175000 in chips)
+Seat 9: PETER (1025000 in chips)
+PETER: posts the ante 150000
+RGV KRIS: posts small blind 75000
+PETER: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JUNE [6d 2d]
+Dealt to GEORGIE [Th 4h]
+Dealt to CHASE [5d 4c]
+Dealt to HASAN [Qc 9s]
+Dealt to VLAD [Tc 5s]
+Dealt to DJ [7h 2h]
+Dealt to JASON [Ad Qh]
+Dealt to RGV KRIS [Ac 5h]
+Dealt to PETER [Kh Kc]
+GEORGIE: folds
+CHASE: folds
+HASAN: folds
+VLAD: folds
+DJ: folds
+JASON: raises 325000 to 325000
+RGV KRIS: folds
+PETER: raises 875000 to 875000 and is all-in
+JUNE: folds
+JASON: calls 550000
+*** FLOP *** [6c 7d 8s]
+JASON: checks
+*** TURN *** [6c 7d 8s] [6s]
+JASON: checks
+*** RIVER *** [6c 7d 8s 6s] [3d]
+JASON: checks
+*** SUMMARY ***
+Board [6c 7d 8s 6s 3d]
+Seat 1: JUNE showed [6d 2d]
+Seat 2: GEORGIE showed [Th 4h]
+Seat 3: CHASE showed [5d 4c]
+Seat 4: HASAN showed [Qc 9s]
+Seat 5: VLAD showed [Tc 5s]
+Seat 6: DJ showed [7h 2h]
+Seat 7: JASON showed [Ad Qh]
+Seat 8: RGV KRIS showed [Ac 5h]
+Seat 9: PETER showed [Kh Kc]
+
+PokerStars Hand #miJDBhTJioE-0017: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 2416s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: GEORGIE (1550000 in chips)
+Seat 2: CHASE (12750000 in chips)
+Seat 3: HASAN (850000 in chips)
+Seat 4: VLAD (5800000 in chips)
+Seat 5: DJ (1325000 in chips)
+Seat 6: JASON (1650000 in chips)
+Seat 7: RGV KRIS (4100000 in chips)
+Seat 8: PETER (1975000 in chips)
+Seat 9: JUNE (3350000 in chips)
+JUNE: posts the ante 150000
+PETER: posts small blind 75000
+JUNE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to GEORGIE [8c 6s]
+Dealt to CHASE [Ts 5h]
+Dealt to HASAN [Qh Qc]
+Dealt to VLAD [9s 2h]
+Dealt to DJ [As Td]
+Dealt to JASON [Qs 3d]
+Dealt to RGV KRIS [Js 4s]
+Dealt to PETER [Ac Kc]
+Dealt to JUNE [Jh 7s]
+GEORGIE: folds
+CHASE: folds
+HASAN: raises 850000 to 850000 and is all-in
+VLAD: folds
+DJ: raises 1325000 to 1325000 and is all-in
+JASON: folds
+RGV KRIS: folds
+PETER: raises 1975000 to 1975000 and is all-in
+JUNE: folds
+*** FLOP *** [4d 5c 6c]
+*** TURN *** [4d 5c 6c] [9d]
+*** RIVER *** [4d 5c 6c 9d] [Jc]
+*** SUMMARY ***
+Board [4d 5c 6c 9d Jc]
+Seat 1: GEORGIE showed [8c 6s]
+Seat 2: CHASE showed [Ts 5h]
+Seat 3: HASAN showed [Qh Qc]
+Seat 4: VLAD showed [9s 2h]
+Seat 5: DJ showed [As Td]
+Seat 6: JASON showed [Qs 3d]
+Seat 7: RGV KRIS showed [Js 4s]
+Seat 8: PETER showed [Ac Kc]
+Seat 9: JUNE showed [Jh 7s]
+
+PokerStars Hand #miJDBhTJioE-0018: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 2803s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: VLAD (5800000 in chips)
+Seat 2: JASON (1650000 in chips)
+Seat 3: RGV KRIS (4475000 in chips)
+Seat 4: PETER (4450000 in chips)
+Seat 5: JUNE (2975000 in chips)
+Seat 6: GEORGIE (1250000 in chips)
+Seat 7: CHASE (12750000 in chips)
+CHASE: posts the ante 150000
+GEORGIE: posts small blind 75000
+CHASE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to VLAD [Kd 3h]
+Dealt to JASON [Jc Td]
+Dealt to RGV KRIS [5s 5h]
+Dealt to PETER [Ks 7s]
+Dealt to JUNE [Qd 9c]
+Dealt to GEORGIE [8s 7c]
+Dealt to CHASE [Ac Qc]
+VLAD: folds
+JASON: folds
+RGV KRIS: raises 300000 to 300000
+PETER: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: raises 1000000 to 1000000
+*** SUMMARY ***
+Seat 1: VLAD showed [Kd 3h]
+Seat 2: JASON showed [Jc Td]
+Seat 3: RGV KRIS showed [5s 5h]
+Seat 4: PETER showed [Ks 7s]
+Seat 5: JUNE showed [Qd 9c]
+Seat 6: GEORGIE showed [8s 7c]
+Seat 7: CHASE showed [Ac Qc]
+
+PokerStars Hand #miJDBhTJioE-0019: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 2878s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: JASON (1650000 in chips)
+Seat 2: RGV KRIS (4175000 in chips)
+Seat 3: PETER (4450000 in chips)
+Seat 4: JUNE (2975000 in chips)
+Seat 5: GEORGIE (1175000 in chips)
+Seat 6: CHASE (13125000 in chips)
+Seat 7: VLAD (5800000 in chips)
+VLAD: posts the ante 150000
+CHASE: posts small blind 75000
+VLAD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JASON [5s 2s]
+Dealt to RGV KRIS [Js 6d]
+Dealt to PETER [8h 8c]
+Dealt to JUNE [Tc 7s]
+Dealt to GEORGIE [Ts 3s]
+Dealt to CHASE [Qh 4c]
+Dealt to VLAD [Kd 3h]
+JASON: folds
+RGV KRIS: folds
+PETER: raises 300000 to 300000
+GEORGIE: folds
+CHASE: folds
+VLAD: calls 150000
+JUNE: folds
+*** FLOP *** [9c 7d 4s]
+VLAD: checks
+PETER: bets 400000
+*** SUMMARY ***
+Board [9c 7d 4s]
+Seat 1: JASON showed [5s 2s]
+Seat 2: RGV KRIS showed [Js 6d]
+Seat 3: PETER showed [8h 8c]
+Seat 4: JUNE showed [Tc 7s]
+Seat 5: GEORGIE showed [Ts 3s]
+Seat 6: CHASE showed [Qh 4c]
+Seat 7: VLAD showed [Kd 3h]
+
+PokerStars Hand #miJDBhTJioE-0020: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 2998s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RGV KRIS (4175000 in chips)
+Seat 2: PETER (4975000 in chips)
+Seat 3: JUNE (2975000 in chips)
+Seat 4: GEORGIE (1175000 in chips)
+Seat 5: CHASE (13050000 in chips)
+Seat 6: VLAD (5350000 in chips)
+Seat 7: JASON (1650000 in chips)
+JASON: posts the ante 150000
+VLAD: posts small blind 75000
+JASON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Kd 3h]
+Dealt to PETER [8s 2c]
+Dealt to JUNE [Qh 8c]
+Dealt to GEORGIE [Js 5d]
+Dealt to CHASE [5s 3c]
+Dealt to VLAD [Qc 6c]
+Dealt to JASON [6d 2s]
+RGV KRIS: folds
+PETER: folds
+JUNE: folds
+GEORGIE: folds
+CHASE: raises 1425000 to 1425000
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [Kd 3h]
+Seat 2: PETER showed [8s 2c]
+Seat 3: JUNE showed [Qh 8c]
+Seat 4: GEORGIE showed [Js 5d]
+Seat 5: CHASE showed [5s 3c]
+Seat 6: VLAD showed [Qc 6c]
+Seat 7: JASON showed [6d 2s]
+
+PokerStars Hand #miJDBhTJioE-0021: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3073s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: PETER (4975000 in chips)
+Seat 2: JUNE (2975000 in chips)
+Seat 3: GEORGIE (1175000 in chips)
+Seat 4: CHASE (13050000 in chips)
+Seat 5: VLAD (5650000 in chips)
+Seat 6: JASON (1350000 in chips)
+Seat 7: RGV KRIS (4175000 in chips)
+RGV KRIS: posts the ante 150000
+JASON: posts small blind 75000
+RGV KRIS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PETER [Qh 9d]
+Dealt to JUNE [As 7h]
+Dealt to GEORGIE [6h 5c]
+Dealt to VLAD [Qd 6c]
+Dealt to JASON [8d 2h]
+Dealt to RGV KRIS [7c 5s]
+PETER: folds
+JUNE: raises 375000 to 375000
+GEORGIE: folds
+CHASE: folds
+*** SUMMARY ***
+Seat 1: PETER showed [Qh 9d]
+Seat 2: JUNE showed [As 7h]
+Seat 3: GEORGIE showed [6h 5c]
+Seat 4: CHASE
+Seat 5: VLAD showed [Qd 6c]
+Seat 6: JASON showed [8d 2h]
+Seat 7: RGV KRIS showed [7c 5s]
+
+PokerStars Hand #miJDBhTJioE-0022: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3137s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: JUNE (3350000 in chips)
+Seat 2: GEORGIE (1175000 in chips)
+Seat 3: CHASE (13050000 in chips)
+Seat 4: VLAD (5650000 in chips)
+Seat 5: JASON (1275000 in chips)
+Seat 6: RGV KRIS (3875000 in chips)
+Seat 7: PETER (4975000 in chips)
+PETER: posts the ante 150000
+RGV KRIS: posts small blind 75000
+PETER: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JUNE [Ad 2d]
+Dealt to GEORGIE [Kc 8h]
+Dealt to CHASE [Ks Qs]
+Dealt to VLAD [Tc 3c]
+Dealt to JASON [Qd 3d]
+Dealt to RGV KRIS [Qc Jd]
+Dealt to PETER [Jh Th]
+JUNE: raises 300000 to 300000
+GEORGIE: folds
+CHASE: calls 300000
+VLAD: folds
+CHASE: raises 700000 to 700000
+JASON: folds
+JUNE: calls 400000
+RGV KRIS: folds
+PETER: folds
+*** FLOP *** [5d Qh 6c]
+JUNE: checks
+CHASE: bets 650000
+*** SUMMARY ***
+Board [5d Qh 6c]
+Seat 1: JUNE showed [Ad 2d]
+Seat 2: GEORGIE showed [Kc 8h]
+Seat 3: CHASE showed [Ks Qs]
+Seat 4: VLAD showed [Tc 3c]
+Seat 5: JASON showed [Qd 3d]
+Seat 6: RGV KRIS showed [Qc Jd]
+Seat 7: PETER showed [Jh Th]
+
+PokerStars Hand #miJDBhTJioE-0023: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3462s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JASON (1275000 in chips)
+Seat 2: RGV KRIS (3800000 in chips)
+Seat 3: PETER (6150000 in chips)
+Seat 4: JUNE (2275000 in chips)
+Seat 5: CHASE (13825000 in chips)
+Seat 6: VLAD (6025000 in chips)
+VLAD: posts the ante 150000
+CHASE: posts small blind 75000
+VLAD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JASON [6s 4d]
+Dealt to RGV KRIS [Ac 7c]
+Dealt to PETER [7s 2d]
+Dealt to JUNE [3c 2s]
+Dealt to CHASE [Qs 5d]
+Dealt to VLAD [9d 8s]
+JASON: folds
+RGV KRIS: raises 300000 to 300000
+JUNE: folds
+*** SUMMARY ***
+Seat 1: JASON showed [6s 4d]
+Seat 2: RGV KRIS showed [Ac 7c]
+Seat 3: PETER showed [7s 2d]
+Seat 4: JUNE showed [3c 2s]
+Seat 5: CHASE showed [Qs 5d]
+Seat 6: VLAD showed [9d 8s]
+
+PokerStars Hand #miJDBhTJioE-0024: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3530s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RGV KRIS (4175000 in chips)
+Seat 2: PETER (6150000 in chips)
+Seat 3: JUNE (2275000 in chips)
+Seat 4: CHASE (13750000 in chips)
+Seat 5: VLAD (5725000 in chips)
+Seat 6: JASON (1275000 in chips)
+JASON: posts the ante 150000
+VLAD: posts small blind 75000
+JASON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Ad Js]
+Dealt to PETER [Qh 4s]
+Dealt to JUNE [Qs Jc]
+Dealt to CHASE [Kd 9h]
+Dealt to VLAD [8s 2h]
+Dealt to JASON [Ac 9s]
+RGV KRIS: raises 300000 to 300000
+PETER: folds
+JUNE: raises 700000 to 700000
+CHASE: folds
+VLAD: folds
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [Ad Js]
+Seat 2: PETER showed [Qh 4s]
+Seat 3: JUNE showed [Qs Jc]
+Seat 4: CHASE showed [Kd 9h]
+Seat 5: VLAD showed [8s 2h]
+Seat 6: JASON showed [Ac 9s]
+
+PokerStars Hand #miJDBhTJioE-0025: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3628s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: PETER (6150000 in chips)
+Seat 2: JUNE (2950000 in chips)
+Seat 3: CHASE (13750000 in chips)
+Seat 4: VLAD (5650000 in chips)
+Seat 5: JASON (975000 in chips)
+Seat 6: RGV KRIS (3875000 in chips)
+RGV KRIS: posts the ante 150000
+JASON: posts small blind 75000
+RGV KRIS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PETER [Kc 7c]
+Dealt to VLAD [8h 5d]
+Dealt to JASON [Ad 2d]
+Dealt to RGV KRIS [Td 4c]
+PETER: raises 350000 to 350000
+JUNE: folds
+CHASE: folds
+VLAD: folds
+JASON: folds
+RGV KRIS: folds
+*** SUMMARY ***
+Seat 1: PETER showed [Kc 7c]
+Seat 2: JUNE
+Seat 3: CHASE
+Seat 4: VLAD showed [8h 5d]
+Seat 5: JASON showed [Ad 2d]
+Seat 6: RGV KRIS showed [Td 4c]
+
+PokerStars Hand #miJDBhTJioE-0026: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3734s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JUNE (2950000 in chips)
+Seat 2: CHASE (13750000 in chips)
+Seat 3: VLAD (5650000 in chips)
+Seat 4: JASON (900000 in chips)
+Seat 5: RGV KRIS (3575000 in chips)
+Seat 6: PETER (6525000 in chips)
+PETER: posts the ante 150000
+RGV KRIS: posts small blind 75000
+PETER: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JUNE [9d 5s]
+Dealt to CHASE [Jc 6s]
+Dealt to VLAD [Kd 8c]
+Dealt to JASON [Js 4h]
+Dealt to RGV KRIS [Qd 9h]
+Dealt to PETER [Kc 7d]
+JUNE: folds
+CHASE: folds
+VLAD: folds
+JASON: folds
+RGV KRIS: calls 75000
+PETER: checks
+*** FLOP *** [5h 3c 2c]
+RGV KRIS: checks
+PETER: bets 150000
+*** SUMMARY ***
+Board [5h 3c 2c]
+Seat 1: JUNE showed [9d 5s]
+Seat 2: CHASE showed [Jc 6s]
+Seat 3: VLAD showed [Kd 8c]
+Seat 4: JASON showed [Js 4h]
+Seat 5: RGV KRIS showed [Qd 9h]
+Seat 6: PETER showed [Kc 7d]
+
+PokerStars Hand #miJDBhTJioE-0027: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3831s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: CHASE (13750000 in chips)
+Seat 2: VLAD (5650000 in chips)
+Seat 3: JASON (900000 in chips)
+Seat 4: RGV KRIS (3425000 in chips)
+Seat 5: PETER (6675000 in chips)
+Seat 6: JUNE (2950000 in chips)
+JUNE: posts the ante 150000
+PETER: posts small blind 75000
+JUNE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to CHASE [Jh 6s]
+Dealt to VLAD [6d 5c]
+Dealt to JASON [Ts 3s]
+Dealt to RGV KRIS [Td 9d]
+Dealt to PETER [8d 2d]
+CHASE: folds
+VLAD: folds
+JASON: folds
+RGV KRIS: raises 300000 to 300000
+PETER: folds
+JUNE: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [Jh 6s]
+Seat 2: VLAD showed [6d 5c]
+Seat 3: JASON showed [Ts 3s]
+Seat 4: RGV KRIS showed [Td 9d]
+Seat 5: PETER showed [8d 2d]
+Seat 6: JUNE
+
+PokerStars Hand #miJDBhTJioE-0028: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3884s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: VLAD (5650000 in chips)
+Seat 2: JASON (900000 in chips)
+Seat 3: RGV KRIS (3800000 in chips)
+Seat 4: PETER (6600000 in chips)
+Seat 5: JUNE (2650000 in chips)
+Seat 6: CHASE (13750000 in chips)
+CHASE: posts the ante 150000
+JUNE: posts small blind 75000
+CHASE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to VLAD [9c 2d]
+Dealt to JASON [Td 4c]
+Dealt to RGV KRIS [Ts 5c]
+Dealt to PETER [8c 6h]
+Dealt to JUNE [Jh 4d]
+Dealt to CHASE [Qd 8s]
+VLAD: folds
+*** SUMMARY ***
+Seat 1: VLAD showed [9c 2d]
+Seat 2: JASON showed [Td 4c]
+Seat 3: RGV KRIS showed [Ts 5c]
+Seat 4: PETER showed [8c 6h]
+Seat 5: JUNE showed [Jh 4d]
+Seat 6: CHASE showed [Qd 8s]
+
+PokerStars Hand #miJDBhTJioE-0029: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (75000/150000) - video 3936s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JASON (900000 in chips)
+Seat 2: RGV KRIS (3800000 in chips)
+Seat 3: PETER (6600000 in chips)
+Seat 4: JUNE (2575000 in chips)
+Seat 5: CHASE (13825000 in chips)
+Seat 6: VLAD (5650000 in chips)
+VLAD: posts the ante 150000
+CHASE: posts small blind 75000
+VLAD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JASON [7s 5d]
+Dealt to RGV KRIS [6h 3h]
+Dealt to PETER [Kh 2h]
+Dealt to JUNE [8d 4d]
+Dealt to VLAD [8h 5h]
+JASON: folds
+RGV KRIS: folds
+PETER: raises 300000 to 300000
+JUNE: folds
+CHASE: folds
+VLAD: calls 150000
+*** FLOP *** [Kd 3d 9h]
+VLAD: checks
+PETER: bets 425000
+VLAD: folds
+*** SUMMARY ***
+Board [Kd 3d 9h]
+Seat 1: JASON showed [7s 5d]
+Seat 2: RGV KRIS showed [6h 3h]
+Seat 3: PETER showed [Kh 2h]
+Seat 4: JUNE showed [8d 4d]
+Seat 5: CHASE
+Seat 6: VLAD showed [8h 5h]
+
+PokerStars Hand #miJDBhTJioE-0030: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 4118s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RGV KRIS (3800000 in chips)
+Seat 2: PETER (7125000 in chips)
+Seat 3: JUNE (2575000 in chips)
+Seat 4: CHASE (13750000 in chips)
+Seat 5: VLAD (5200000 in chips)
+Seat 6: JASON (900000 in chips)
+JASON: posts the ante 200000
+VLAD: posts small blind 100000
+JASON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [As 9h]
+Dealt to PETER [5c 4h]
+Dealt to CHASE [Ts 8d]
+Dealt to VLAD [Ac 4d]
+Dealt to JASON [Ad Tc]
+RGV KRIS: folds
+PETER: folds
+JUNE: folds
+CHASE: raises 400000 to 400000
+VLAD: folds
+JASON: raises 700000 to 700000 and is all-in
+CHASE: calls 300000
+*** FLOP *** [2s 7d 5s]
+CHASE: checks
+*** TURN *** [2s 7d 5s] [9c]
+CHASE: checks
+*** RIVER *** [2s 7d 5s 9c] [3d]
+CHASE: checks
+*** SUMMARY ***
+Board [2s 7d 5s 9c 3d]
+Seat 1: RGV KRIS showed [As 9h]
+Seat 2: PETER showed [5c 4h]
+Seat 3: JUNE
+Seat 4: CHASE showed [Ts 8d]
+Seat 5: VLAD showed [Ac 4d]
+Seat 6: JASON showed [Ad Tc]
+
+PokerStars Hand #miJDBhTJioE-0031: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 4259s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: PETER (7125000 in chips)
+Seat 2: JUNE (2575000 in chips)
+Seat 3: CHASE (13050000 in chips)
+Seat 4: VLAD (5100000 in chips)
+Seat 5: JASON (1700000 in chips)
+Seat 6: RGV KRIS (3800000 in chips)
+RGV KRIS: posts the ante 200000
+JASON: posts small blind 100000
+RGV KRIS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PETER [9d 2s]
+Dealt to JUNE [Qh 4d]
+Dealt to CHASE [3s 2d]
+Dealt to VLAD [7d 4c]
+Dealt to JASON [Kd Qd]
+Dealt to RGV KRIS [5c 3c]
+PETER: folds
+JUNE: folds
+CHASE: folds
+VLAD: folds
+JASON: raises 1700000 to 1700000 and is all-in
+*** SUMMARY ***
+Seat 1: PETER showed [9d 2s]
+Seat 2: JUNE showed [Qh 4d]
+Seat 3: CHASE showed [3s 2d]
+Seat 4: VLAD showed [7d 4c]
+Seat 5: JASON showed [Kd Qd]
+Seat 6: RGV KRIS showed [5c 3c]
+
+PokerStars Hand #miJDBhTJioE-0032: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 4339s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JUNE (2575000 in chips)
+Seat 2: CHASE (13050000 in chips)
+Seat 3: VLAD (5100000 in chips)
+Seat 4: JASON (2100000 in chips)
+Seat 5: RGV KRIS (3400000 in chips)
+Seat 6: PETER (7125000 in chips)
+PETER: posts the ante 200000
+RGV KRIS: posts small blind 100000
+PETER: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to JUNE [Ks Js]
+Dealt to CHASE [Ah 2h]
+Dealt to VLAD [8s 8d]
+Dealt to JASON [9d 4h]
+Dealt to RGV KRIS [Qs 6h]
+Dealt to PETER [Kc 5h]
+JUNE: raises 500000 to 500000
+CHASE: folds
+VLAD: raises 1450000 to 1450000
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+*** SUMMARY ***
+Seat 1: JUNE showed [Ks Js]
+Seat 2: CHASE showed [Ah 2h]
+Seat 3: VLAD showed [8s 8d]
+Seat 4: JASON showed [9d 4h]
+Seat 5: RGV KRIS showed [Qs 6h]
+Seat 6: PETER showed [Kc 5h]
+
+PokerStars Hand #miJDBhTJioE-0033: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 4489s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: CHASE (13050000 in chips)
+Seat 2: VLAD (6100000 in chips)
+Seat 3: JASON (2100000 in chips)
+Seat 4: RGV KRIS (3300000 in chips)
+Seat 5: PETER (6725000 in chips)
+Seat 6: JUNE (2075000 in chips)
+JUNE: posts the ante 200000
+PETER: posts small blind 100000
+JUNE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to CHASE [9d 6s]
+Dealt to VLAD [8s 5d]
+Dealt to JASON [Ah Qs]
+Dealt to RGV KRIS [Ts 4s]
+Dealt to JUNE [3s 2c]
+CHASE: folds
+VLAD: folds
+JASON: raises 2100000 to 2100000 and is all-in
+RGV KRIS: folds
+PETER: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [9d 6s]
+Seat 2: VLAD showed [8s 5d]
+Seat 3: JASON showed [Ah Qs]
+Seat 4: RGV KRIS showed [Ts 4s]
+Seat 5: PETER
+Seat 6: JUNE showed [3s 2c]
+
+PokerStars Hand #miJDBhTJioE-0034: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 4562s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: VLAD (6100000 in chips)
+Seat 2: JASON (2600000 in chips)
+Seat 3: RGV KRIS (3300000 in chips)
+Seat 4: PETER (6625000 in chips)
+Seat 5: JUNE (1675000 in chips)
+Seat 6: CHASE (13050000 in chips)
+CHASE: posts the ante 200000
+JUNE: posts small blind 100000
+CHASE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to VLAD [Ts 5d]
+Dealt to JASON [Ac 2h]
+Dealt to RGV KRIS [Ad 9d]
+Dealt to PETER [Qs Qc]
+Dealt to JUNE [As Kh]
+Dealt to CHASE [7c 3h]
+VLAD: folds
+JASON: folds
+RGV KRIS: raises 400000 to 400000
+PETER: raises 1100000 to 1100000
+JUNE: raises 1675000 to 1675000 and is all-in
+CHASE: folds
+RGV KRIS: folds
+PETER: calls 575000
+*** FLOP *** [Jd Td Th]
+PETER: checks
+*** TURN *** [Jd Td Th] [Qh]
+PETER: checks
+*** RIVER *** [Jd Td Th Qh] [5c]
+PETER: checks
+*** SUMMARY ***
+Board [Jd Td Th Qh 5c]
+Seat 1: VLAD showed [Ts 5d]
+Seat 2: JASON showed [Ac 2h]
+Seat 3: RGV KRIS showed [Ad 9d]
+Seat 4: PETER showed [Qs Qc]
+Seat 5: JUNE showed [As Kh]
+Seat 6: CHASE showed [7c 3h]
+
+PokerStars Hand #miJDBhTJioE-0035: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 4770s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JASON (2600000 in chips)
+Seat 2: RGV KRIS (2900000 in chips)
+Seat 3: PETER (9100000 in chips)
+Seat 4: CHASE (12650000 in chips)
+Seat 5: VLAD (6100000 in chips)
+VLAD: posts the ante 200000
+CHASE: posts small blind 100000
+VLAD: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to JASON [3h 2h]
+Dealt to RGV KRIS [Ad Ks]
+Dealt to PETER [Tc 4c]
+Dealt to CHASE [9h 6h]
+Dealt to VLAD [As 7h]
+JASON: folds
+RGV KRIS: raises 2900000 to 2900000 and is all-in
+*** SUMMARY ***
+Seat 1: JASON showed [3h 2h]
+Seat 2: RGV KRIS showed [Ad Ks]
+Seat 3: PETER showed [Tc 4c]
+Seat 4: CHASE showed [9h 6h]
+Seat 5: VLAD showed [As 7h]
+
+PokerStars Hand #miJDBhTJioE-0036: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 4929s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PETER (9600000 in chips)
+Seat 2: CHASE (12550000 in chips)
+Seat 3: VLAD (5600000 in chips)
+Seat 4: JASON (2200000 in chips)
+Seat 5: RGV KRIS (3400000 in chips)
+RGV KRIS: posts the ante 200000
+JASON: posts small blind 100000
+RGV KRIS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PETER [8d 7s]
+Dealt to CHASE [8s 8c]
+Dealt to VLAD [Js 6s]
+Dealt to JASON [Qs 2h]
+Dealt to RGV KRIS [Ad 4h]
+PETER: folds
+CHASE: raises 400000 to 400000
+JASON: folds
+RGV KRIS: calls 200000
+VLAD: folds
+*** FLOP *** [3s 2d 5h]
+RGV KRIS: bets 275000
+CHASE: raises 600000 to 600000
+RGV KRIS: calls 325000
+*** TURN *** [3s 2d 5h] [Jc]
+RGV KRIS: checks
+CHASE: bets 500000
+RGV KRIS: calls 500000
+*** RIVER *** [3s 2d 5h Jc] [6h]
+RGV KRIS: checks
+CHASE: checks
+*** SUMMARY ***
+Board [3s 2d 5h Jc 6h]
+Seat 1: PETER showed [8d 7s]
+Seat 2: CHASE showed [8s 8c]
+Seat 3: VLAD showed [Js 6s]
+Seat 4: JASON showed [Qs 2h]
+Seat 5: RGV KRIS showed [Ad 4h]
+
+PokerStars Hand #miJDBhTJioE-0037: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 5142s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: CHASE (11050000 in chips)
+Seat 2: VLAD (5600000 in chips)
+Seat 3: JASON (2100000 in chips)
+Seat 4: RGV KRIS (5000000 in chips)
+Seat 5: PETER (9600000 in chips)
+PETER: posts the ante 200000
+RGV KRIS: posts small blind 100000
+PETER: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to CHASE [9h 4s]
+Dealt to VLAD [Ks 8c]
+Dealt to JASON [Kh 2d]
+Dealt to PETER [Jh 9d]
+CHASE: folds
+VLAD: raises 400000 to 400000
+JASON: folds
+RGV KRIS: folds
+PETER: calls 200000
+*** FLOP *** [As Qc 6d]
+PETER: checks
+VLAD: bets 200000
+PETER: calls 200000
+*** TURN *** [As Qc 6d] [Jc]
+PETER: checks
+VLAD: checks
+*** RIVER *** [As Qc 6d Jc] [6h]
+PETER: checks
+VLAD: checks
+*** SUMMARY ***
+Board [As Qc 6d Jc 6h]
+Seat 1: CHASE showed [9h 4s]
+Seat 2: VLAD showed [Ks 8c]
+Seat 3: JASON showed [Kh 2d]
+Seat 4: RGV KRIS
+Seat 5: PETER showed [Jh 9d]
+
+PokerStars Hand #miJDBhTJioE-0038: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 5308s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: VLAD (5000000 in chips)
+Seat 2: JASON (2100000 in chips)
+Seat 3: RGV KRIS (4900000 in chips)
+Seat 4: PETER (10300000 in chips)
+Seat 5: CHASE (11050000 in chips)
+CHASE: posts the ante 200000
+PETER: posts small blind 100000
+CHASE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to VLAD [8h 7d]
+Dealt to JASON [As Ah]
+Dealt to RGV KRIS [6s 2h]
+Dealt to PETER [9h 3d]
+Dealt to CHASE [Jc 2c]
+VLAD: folds
+JASON: raises 400000 to 400000
+RGV KRIS: folds
+*** SUMMARY ***
+Seat 1: VLAD showed [8h 7d]
+Seat 2: JASON showed [As Ah]
+Seat 3: RGV KRIS showed [6s 2h]
+Seat 4: PETER showed [9h 3d]
+Seat 5: CHASE showed [Jc 2c]
+
+PokerStars Hand #miJDBhTJioE-0039: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 5424s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JASON (2600000 in chips)
+Seat 2: RGV KRIS (4900000 in chips)
+Seat 3: PETER (10200000 in chips)
+Seat 4: CHASE (10650000 in chips)
+Seat 5: VLAD (5000000 in chips)
+VLAD: posts the ante 200000
+CHASE: posts small blind 100000
+VLAD: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to JASON [Ks Kc]
+Dealt to RGV KRIS [Td 4h]
+Dealt to PETER [9c 5h]
+Dealt to CHASE [Qh 6h]
+Dealt to VLAD [Ad 7d]
+JASON: raises 500000 to 500000
+PETER: folds
+CHASE: folds
+VLAD: calls 300000
+RGV KRIS: folds
+*** FLOP *** [Js Jc 6d]
+VLAD: checks
+JASON: bets 500000
+VLAD: calls 500000
+*** TURN *** [Js Jc 6d] [Tc]
+VLAD: bets 600000
+JASON: raises 1600000 to 1600000 and is all-in
+VLAD: folds
+*** SUMMARY ***
+Board [Js Jc 6d Tc]
+Seat 1: JASON showed [Ks Kc]
+Seat 2: RGV KRIS showed [Td 4h]
+Seat 3: PETER showed [9c 5h]
+Seat 4: CHASE showed [Qh 6h]
+Seat 5: VLAD showed [Ad 7d]
+
+PokerStars Hand #miJDBhTJioE-0040: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 5629s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RGV KRIS (4900000 in chips)
+Seat 2: PETER (10200000 in chips)
+Seat 3: CHASE (10550000 in chips)
+Seat 4: VLAD (3200000 in chips)
+Seat 5: JASON (4500000 in chips)
+JASON: posts the ante 200000
+VLAD: posts small blind 100000
+JASON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Ts 3s]
+Dealt to PETER [8d 3d]
+Dealt to VLAD [Jd 4s]
+Dealt to JASON [Ad Kh]
+RGV KRIS: folds
+PETER: folds
+CHASE: raises 400000 to 400000
+VLAD: folds
+JASON: raises 4300000 to 4300000 and is all-in
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [Ts 3s]
+Seat 2: PETER showed [8d 3d]
+Seat 3: CHASE
+Seat 4: VLAD showed [Jd 4s]
+Seat 5: JASON showed [Ad Kh]
+
+PokerStars Hand #miJDBhTJioE-0041: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 5760s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PETER (10200000 in chips)
+Seat 2: CHASE (10150000 in chips)
+Seat 3: VLAD (3100000 in chips)
+Seat 4: JASON (5000000 in chips)
+Seat 5: RGV KRIS (4900000 in chips)
+RGV KRIS: posts the ante 200000
+JASON: posts small blind 100000
+RGV KRIS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to CHASE [5c 4d]
+Dealt to VLAD [Qd Th]
+Dealt to JASON [5d 3h]
+Dealt to RGV KRIS [9h 5h]
+PETER: raises 450000 to 450000
+CHASE: folds
+VLAD: folds
+RGV KRIS: folds
+*** SUMMARY ***
+Seat 1: PETER
+Seat 2: CHASE showed [5c 4d]
+Seat 3: VLAD showed [Qd Th]
+Seat 4: JASON showed [5d 3h]
+Seat 5: RGV KRIS showed [9h 5h]
+
+PokerStars Hand #miJDBhTJioE-0042: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 5839s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: CHASE (10150000 in chips)
+Seat 2: VLAD (3100000 in chips)
+Seat 3: JASON (4900000 in chips)
+Seat 4: RGV KRIS (4500000 in chips)
+Seat 5: PETER (10700000 in chips)
+PETER: posts the ante 200000
+RGV KRIS: posts small blind 100000
+PETER: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to CHASE [Js 7h]
+Dealt to RGV KRIS [9d 9c]
+Dealt to PETER [4d 3c]
+CHASE: raises 400000 to 400000
+JASON: folds
+RGV KRIS: calls 300000
+PETER: calls 200000
+VLAD: folds
+*** FLOP *** [6d 4h Qc]
+RGV KRIS: checks
+PETER: checks
+CHASE: bets 550000
+RGV KRIS: calls 550000
+*** TURN *** [6d 4h Qc] [Td]
+RGV KRIS: checks
+CHASE: bets 1000000
+RGV KRIS: folds
+PETER: folds
+*** SUMMARY ***
+Board [6d 4h Qc Td]
+Seat 1: CHASE showed [Js 7h]
+Seat 2: VLAD
+Seat 3: JASON
+Seat 4: RGV KRIS showed [9d 9c]
+Seat 5: PETER showed [4d 3c]
+
+PokerStars Hand #miJDBhTJioE-0043: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 5999s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: VLAD (3100000 in chips)
+Seat 2: JASON (4900000 in chips)
+Seat 3: RGV KRIS (3550000 in chips)
+Seat 4: PETER (10100000 in chips)
+Seat 5: CHASE (11700000 in chips)
+CHASE: posts the ante 200000
+PETER: posts small blind 100000
+CHASE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to VLAD [Qd Tc]
+Dealt to JASON [Ks 3s]
+Dealt to RGV KRIS [Td 5s]
+Dealt to PETER [Kh 8d]
+Dealt to CHASE [8h 4d]
+VLAD: raises 400000 to 400000
+JASON: folds
+RGV KRIS: folds
+*** SUMMARY ***
+Seat 1: VLAD showed [Qd Tc]
+Seat 2: JASON showed [Ks 3s]
+Seat 3: RGV KRIS showed [Td 5s]
+Seat 4: PETER showed [Kh 8d]
+Seat 5: CHASE showed [8h 4d]
+
+PokerStars Hand #miJDBhTJioE-0044: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 6077s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JASON (4900000 in chips)
+Seat 2: RGV KRIS (3550000 in chips)
+Seat 3: PETER (10000000 in chips)
+Seat 4: CHASE (11300000 in chips)
+Seat 5: VLAD (3600000 in chips)
+VLAD: posts the ante 200000
+CHASE: posts small blind 100000
+VLAD: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to JASON [Kd 4c]
+Dealt to RGV KRIS [Kh Qh]
+Dealt to PETER [Ah 3c]
+Dealt to CHASE [Kc 6d]
+Dealt to VLAD [Qd Tc]
+JASON: folds
+RGV KRIS: raises 400000 to 400000
+PETER: raises 1200000 to 1200000
+CHASE: folds
+*** SUMMARY ***
+Seat 1: JASON showed [Kd 4c]
+Seat 2: RGV KRIS showed [Kh Qh]
+Seat 3: PETER showed [Ah 3c]
+Seat 4: CHASE showed [Kc 6d]
+Seat 5: VLAD showed [Qd Tc]
+
+PokerStars Hand #miJDBhTJioE-0045: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 6170s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RGV KRIS (3150000 in chips)
+Seat 2: PETER (10900000 in chips)
+Seat 3: CHASE (11200000 in chips)
+Seat 4: VLAD (3200000 in chips)
+Seat 5: JASON (4900000 in chips)
+JASON: posts the ante 200000
+VLAD: posts small blind 100000
+JASON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Ks Ts]
+Dealt to PETER [Jc 4s]
+Dealt to CHASE [Qc 6h]
+Dealt to VLAD [Js 2d]
+Dealt to JASON [Ac Td]
+RGV KRIS: raises 3150000 to 3150000 and is all-in
+PETER: folds
+CHASE: folds
+JASON: folds
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [Ks Ts]
+Seat 2: PETER showed [Jc 4s]
+Seat 3: CHASE showed [Qc 6h]
+Seat 4: VLAD showed [Js 2d]
+Seat 5: JASON showed [Ac Td]
+
+PokerStars Hand #miJDBhTJioE-0046: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 6249s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PETER (10900000 in chips)
+Seat 2: CHASE (11200000 in chips)
+Seat 3: VLAD (3100000 in chips)
+Seat 4: JASON (4500000 in chips)
+Seat 5: RGV KRIS (3650000 in chips)
+RGV KRIS: posts the ante 200000
+JASON: posts small blind 100000
+RGV KRIS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PETER [7s 5h]
+Dealt to CHASE [As 2s]
+Dealt to VLAD [Qc 2c]
+Dealt to JASON [Kd 7d]
+Dealt to RGV KRIS [6h 5d]
+PETER: folds
+CHASE: raises 400000 to 400000
+VLAD: folds
+JASON: folds
+*** SUMMARY ***
+Seat 1: PETER showed [7s 5h]
+Seat 2: CHASE showed [As 2s]
+Seat 3: VLAD showed [Qc 2c]
+Seat 4: JASON showed [Kd 7d]
+Seat 5: RGV KRIS showed [6h 5d]
+
+PokerStars Hand #miJDBhTJioE-0047: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (100000/200000) - video 6316s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: CHASE (11700000 in chips)
+Seat 2: VLAD (3100000 in chips)
+Seat 3: JASON (4400000 in chips)
+Seat 4: RGV KRIS (3250000 in chips)
+Seat 5: PETER (10900000 in chips)
+PETER: posts the ante 200000
+RGV KRIS: posts small blind 100000
+PETER: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to CHASE [Jc Ts]
+Dealt to VLAD [Tc 9d]
+Dealt to JASON [8c 5s]
+Dealt to RGV KRIS [8d 4h]
+CHASE: raises 400000 to 400000
+VLAD: folds
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [Jc Ts]
+Seat 2: VLAD showed [Tc 9d]
+Seat 3: JASON showed [8c 5s]
+Seat 4: RGV KRIS showed [8d 4h]
+Seat 5: PETER
+
+PokerStars Hand #miJDBhTJioE-0048: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 6464s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JASON (4400000 in chips)
+Seat 2: RGV KRIS (3150000 in chips)
+Seat 3: PETER (10300000 in chips)
+Seat 4: CHASE (12400000 in chips)
+Seat 5: VLAD (3100000 in chips)
+VLAD: posts the ante 250000
+CHASE: posts small blind 125000
+VLAD: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to JASON [Kd 7c]
+Dealt to RGV KRIS [8s 2d]
+Dealt to PETER [8h 6c]
+Dealt to VLAD [8c 5h]
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+CHASE: raises 600000 to 600000
+*** SUMMARY ***
+Seat 1: JASON showed [Kd 7c]
+Seat 2: RGV KRIS showed [8s 2d]
+Seat 3: PETER showed [8h 6c]
+Seat 4: CHASE
+Seat 5: VLAD showed [8c 5h]
+
+PokerStars Hand #miJDBhTJioE-0049: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 6539s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RGV KRIS (3150000 in chips)
+Seat 2: PETER (10300000 in chips)
+Seat 3: CHASE (12900000 in chips)
+Seat 4: VLAD (2600000 in chips)
+Seat 5: JASON (4400000 in chips)
+JASON: posts the ante 250000
+VLAD: posts small blind 125000
+JASON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Kc 3d]
+Dealt to CHASE [Kd Jc]
+Dealt to VLAD [6h 6d]
+Dealt to JASON [7c 6c]
+RGV KRIS: folds
+PETER: folds
+CHASE: raises 500000 to 500000
+VLAD: raises 2600000 to 2600000 and is all-in
+JASON: folds
+CHASE: folds
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [Kc 3d]
+Seat 2: PETER
+Seat 3: CHASE showed [Kd Jc]
+Seat 4: VLAD showed [6h 6d]
+Seat 5: JASON showed [7c 6c]
+
+PokerStars Hand #miJDBhTJioE-0050: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 6654s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PETER (10300000 in chips)
+Seat 2: CHASE (12400000 in chips)
+Seat 3: VLAD (3600000 in chips)
+Seat 4: JASON (3900000 in chips)
+Seat 5: RGV KRIS (3150000 in chips)
+RGV KRIS: posts the ante 250000
+JASON: posts small blind 125000
+RGV KRIS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PETER [Th 9d]
+Dealt to VLAD [6h 5s]
+Dealt to JASON [4d 2d]
+Dealt to RGV KRIS [7h 2c]
+PETER: raises 550000 to 550000
+*** SUMMARY ***
+Seat 1: PETER showed [Th 9d]
+Seat 2: CHASE
+Seat 3: VLAD showed [6h 5s]
+Seat 4: JASON showed [4d 2d]
+Seat 5: RGV KRIS showed [7h 2c]
+
+PokerStars Hand #miJDBhTJioE-0051: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 6727s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: CHASE (12400000 in chips)
+Seat 2: VLAD (3600000 in chips)
+Seat 3: JASON (3775000 in chips)
+Seat 4: RGV KRIS (2650000 in chips)
+Seat 5: PETER (10925000 in chips)
+PETER: posts the ante 250000
+RGV KRIS: posts small blind 125000
+PETER: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to CHASE [8c 7s]
+Dealt to JASON [Ac Kh]
+Dealt to RGV KRIS [Jh 2d]
+CHASE: folds
+VLAD: folds
+JASON: raises 3775000 to 3775000 and is all-in
+RGV KRIS: folds
+PETER: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [8c 7s]
+Seat 2: VLAD
+Seat 3: JASON showed [Ac Kh]
+Seat 4: RGV KRIS showed [Jh 2d]
+Seat 5: PETER
+
+PokerStars Hand #miJDBhTJioE-0052: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 6797s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: VLAD (3600000 in chips)
+Seat 2: JASON (4400000 in chips)
+Seat 3: RGV KRIS (2525000 in chips)
+Seat 4: PETER (10425000 in chips)
+Seat 5: CHASE (12400000 in chips)
+CHASE: posts the ante 250000
+PETER: posts small blind 125000
+CHASE: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to VLAD [9c 3s]
+Dealt to JASON [Kc Qh]
+Dealt to RGV KRIS [As Jd]
+Dealt to PETER [7s 3c]
+Dealt to CHASE [7c 6h]
+VLAD: folds
+JASON: raises 500000 to 500000
+RGV KRIS: raises 2525000 to 2525000 and is all-in
+CHASE: folds
+*** SUMMARY ***
+Seat 1: VLAD showed [9c 3s]
+Seat 2: JASON showed [Kc Qh]
+Seat 3: RGV KRIS showed [As Jd]
+Seat 4: PETER showed [7s 3c]
+Seat 5: CHASE showed [7c 6h]
+
+PokerStars Hand #miJDBhTJioE-0053: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 6945s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JASON (3900000 in chips)
+Seat 2: RGV KRIS (3650000 in chips)
+Seat 3: PETER (10300000 in chips)
+Seat 4: CHASE (11900000 in chips)
+Seat 5: VLAD (3600000 in chips)
+VLAD: posts the ante 250000
+CHASE: posts small blind 125000
+VLAD: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to JASON [Td 2s]
+Dealt to RGV KRIS [Tc 4h]
+Dealt to PETER [Kh 5h]
+Dealt to CHASE [Ts 6c]
+RGV KRIS: folds
+PETER: raises 500000 to 500000
+CHASE: folds
+VLAD: calls 250000
+JASON: folds
+*** FLOP *** [Ad 6s 8d]
+VLAD: checks
+PETER: bets 500000
+VLAD: calls 500000
+*** TURN *** [Ad 6s 8d] [Kc]
+VLAD: checks
+PETER: checks
+*** RIVER *** [Ad 6s 8d Kc] [Js]
+VLAD: checks
+PETER: checks
+*** SUMMARY ***
+Board [Ad 6s 8d Kc Js]
+Seat 1: JASON showed [Td 2s]
+Seat 2: RGV KRIS showed [Tc 4h]
+Seat 3: PETER showed [Kh 5h]
+Seat 4: CHASE showed [Ts 6c]
+Seat 5: VLAD
+
+PokerStars Hand #miJDBhTJioE-0054: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 7122s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RGV KRIS (3650000 in chips)
+Seat 2: PETER (11675000 in chips)
+Seat 3: CHASE (11775000 in chips)
+Seat 4: VLAD (2350000 in chips)
+Seat 5: JASON (3900000 in chips)
+JASON: posts the ante 250000
+VLAD: posts small blind 125000
+JASON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [6c 4c]
+Dealt to PETER [Kd Jc]
+Dealt to CHASE [7c 2s]
+Dealt to VLAD [Qc 6h]
+RGV KRIS: folds
+PETER: raises 550000 to 550000
+VLAD: folds
+JASON: folds
+CHASE: folds
+*** SUMMARY ***
+Seat 1: RGV KRIS showed [6c 4c]
+Seat 2: PETER showed [Kd Jc]
+Seat 3: CHASE showed [7c 2s]
+Seat 4: VLAD showed [Qc 6h]
+Seat 5: JASON
+
+PokerStars Hand #miJDBhTJioE-0055: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 7204s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PETER (12300000 in chips)
+Seat 2: CHASE (11775000 in chips)
+Seat 3: VLAD (2225000 in chips)
+Seat 4: JASON (3400000 in chips)
+Seat 5: RGV KRIS (3650000 in chips)
+RGV KRIS: posts the ante 250000
+JASON: posts small blind 125000
+RGV KRIS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PETER [Qd 5c]
+Dealt to VLAD [8c 7h]
+Dealt to JASON [7c 5s]
+Dealt to RGV KRIS [9h 2c]
+CHASE: raises 500000 to 500000
+VLAD: folds
+JASON: folds
+RGV KRIS: folds
+*** SUMMARY ***
+Seat 1: PETER showed [Qd 5c]
+Seat 2: CHASE
+Seat 3: VLAD showed [8c 7h]
+Seat 4: JASON showed [7c 5s]
+Seat 5: RGV KRIS showed [9h 2c]
+
+PokerStars Hand #miJDBhTJioE-0056: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 7244s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: CHASE (12400000 in chips)
+Seat 2: VLAD (2225000 in chips)
+Seat 3: JASON (3275000 in chips)
+Seat 4: RGV KRIS (3150000 in chips)
+Seat 5: PETER (12300000 in chips)
+PETER: posts the ante 250000
+RGV KRIS: posts small blind 125000
+PETER: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to CHASE [Qc 7c]
+Dealt to VLAD [Qh 8h]
+Dealt to JASON [7d 5d]
+Dealt to RGV KRIS [4h 3d]
+CHASE: raises 500000 to 500000
+VLAD: folds
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [Qc 7c]
+Seat 2: VLAD showed [Qh 8h]
+Seat 3: JASON showed [7d 5d]
+Seat 4: RGV KRIS showed [4h 3d]
+Seat 5: PETER
+
+PokerStars Hand #miJDBhTJioE-0057: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 7312s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: VLAD (2225000 in chips)
+Seat 2: JASON (3275000 in chips)
+Seat 3: RGV KRIS (3025000 in chips)
+Seat 4: PETER (11800000 in chips)
+Seat 5: CHASE (13025000 in chips)
+CHASE: posts the ante 250000
+PETER: posts small blind 125000
+CHASE: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Qh Jc]
+Dealt to CHASE [As 7c]
+VLAD: raises 2225000 to 2225000 and is all-in
+*** SUMMARY ***
+Seat 1: VLAD
+Seat 2: JASON
+Seat 3: RGV KRIS showed [Qh Jc]
+Seat 4: PETER
+Seat 5: CHASE showed [As 7c]
+
+PokerStars Hand #miJDBhTJioE-0058: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 7410s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JASON (3275000 in chips)
+Seat 2: RGV KRIS (3025000 in chips)
+Seat 3: PETER (11675000 in chips)
+Seat 4: CHASE (12525000 in chips)
+Seat 5: VLAD (2850000 in chips)
+VLAD: posts the ante 250000
+CHASE: posts small blind 125000
+VLAD: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to JASON [Qs 8h]
+Dealt to RGV KRIS [Jh 2c]
+Dealt to PETER [7s 3c]
+Dealt to CHASE [Ad 6d]
+Dealt to VLAD [7h 7d]
+JASON: folds
+RGV KRIS: folds
+PETER: folds
+CHASE: raises 2600000 to 2600000 and is all-in
+VLAD: calls 2350000 and is all-in
+*** FLOP *** [Tc Qh 4s]
+*** TURN *** [Tc Qh 4s] [Ks]
+*** RIVER *** [Tc Qh 4s Ks] [Ts]
+*** SUMMARY ***
+Board [Tc Qh 4s Ks Ts]
+Seat 1: JASON showed [Qs 8h]
+Seat 2: RGV KRIS showed [Jh 2c]
+Seat 3: PETER showed [7s 3c]
+Seat 4: CHASE showed [Ad 6d]
+Seat 5: VLAD showed [7h 7d]
+
+PokerStars Hand #miJDBhTJioE-0059: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 7557s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RGV KRIS (3025000 in chips)
+Seat 2: PETER (11675000 in chips)
+Seat 3: CHASE (9925000 in chips)
+Seat 4: VLAD (5450000 in chips)
+Seat 5: JASON (3275000 in chips)
+JASON: posts the ante 250000
+VLAD: posts small blind 125000
+JASON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Ad 8d]
+Dealt to PETER [Ks 7h]
+Dealt to CHASE [8h 2d]
+Dealt to VLAD [Kc 2s]
+Dealt to JASON [9h 9d]
+RGV KRIS: raises 3025000 to 3025000 and is all-in
+PETER: folds
+CHASE: folds
+VLAD: folds
+JASON: calls 2775000 and is all-in
+*** FLOP *** [5s As 6d]
+*** TURN *** [5s As 6d] [6h]
+*** RIVER *** [5s As 6d 6h] [Js]
+*** SUMMARY ***
+Board [5s As 6d 6h Js]
+Seat 1: RGV KRIS showed [Ad 8d]
+Seat 2: PETER showed [Ks 7h]
+Seat 3: CHASE showed [8h 2d]
+Seat 4: VLAD showed [Kc 2s]
+Seat 5: JASON showed [9h 9d]
+
+PokerStars Hand #miJDBhTJioE-0060: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 7886s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: VLAD (6375000 in chips)
+Seat 2: RGV KRIS (5800000 in chips)
+Seat 3: PETER (11250000 in chips)
+Seat 4: CHASE (9925000 in chips)
+CHASE: posts the ante 250000
+PETER: posts small blind 125000
+CHASE: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to VLAD [6d 4c]
+Dealt to RGV KRIS [Jc 5h]
+Dealt to PETER [3d 2d]
+Dealt to CHASE [Kh Qd]
+VLAD: folds
+RGV KRIS: folds
+PETER: calls 125000
+CHASE: raises 800000 to 800000
+PETER: raises 2000000 to 2000000
+CHASE: raises 4000000 to 4000000
+PETER: calls 2000000
+*** FLOP *** [5c 8d Qh]
+PETER: checks
+CHASE: bets 1300000
+PETER: raises 5675000 to 5675000 and is all-in
+CHASE: calls 4375000 and is all-in
+*** TURN *** [5c 8d Qh] [7h]
+*** RIVER *** [5c 8d Qh 7h] [Js]
+*** SUMMARY ***
+Board [5c 8d Qh 7h Js]
+Seat 1: VLAD showed [6d 4c]
+Seat 2: RGV KRIS showed [Jc 5h]
+Seat 3: PETER showed [3d 2d]
+Seat 4: CHASE showed [Kh Qd]
+
+PokerStars Hand #miJDBhTJioE-0061: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 8394s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: RGV KRIS (5800000 in chips)
+Seat 2: PETER (1575000 in chips)
+Seat 3: CHASE (19600000 in chips)
+Seat 4: VLAD (6375000 in chips)
+VLAD: posts the ante 250000
+CHASE: posts small blind 125000
+VLAD: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [9d 2d]
+Dealt to PETER [Kh Kc]
+Dealt to CHASE [Ac 7c]
+Dealt to VLAD [8d 2s]
+RGV KRIS: folds
+PETER: raises 550000 to 550000
+CHASE: raises 6125000 to 6125000 and is all-in
+VLAD: folds
+PETER: calls 1025000 and is all-in
+*** FLOP *** [6s Kd 4h]
+*** TURN *** [6s Kd 4h] [9h]
+*** RIVER *** [6s Kd 4h 9h] [7d]
+*** SUMMARY ***
+Board [6s Kd 4h 9h 7d]
+Seat 1: RGV KRIS showed [9d 2d]
+Seat 2: PETER showed [Kh Kc]
+Seat 3: CHASE showed [Ac 7c]
+Seat 4: VLAD showed [8d 2s]
+
+PokerStars Hand #miJDBhTJioE-0062: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 8502s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: PETER (3650000 in chips)
+Seat 2: CHASE (18025000 in chips)
+Seat 3: VLAD (5875000 in chips)
+Seat 4: RGV KRIS (5800000 in chips)
+RGV KRIS: posts the ante 250000
+VLAD: posts small blind 125000
+RGV KRIS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PETER [8s 3h]
+Dealt to CHASE [4d 3c]
+Dealt to VLAD [5c 3s]
+Dealt to RGV KRIS [Jc 6c]
+PETER: folds
+CHASE: raises 500000 to 500000
+RGV KRIS: folds
+*** SUMMARY ***
+Seat 1: PETER showed [8s 3h]
+Seat 2: CHASE showed [4d 3c]
+Seat 3: VLAD showed [5c 3s]
+Seat 4: RGV KRIS showed [Jc 6c]
+
+PokerStars Hand #miJDBhTJioE-0063: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 8566s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: CHASE (18650000 in chips)
+Seat 2: VLAD (5750000 in chips)
+Seat 3: RGV KRIS (5300000 in chips)
+Seat 4: PETER (3650000 in chips)
+PETER: posts the ante 250000
+RGV KRIS: posts small blind 125000
+PETER: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to CHASE [Qc 3c]
+Dealt to VLAD [8s 3h]
+Dealt to RGV KRIS [Tc 7d]
+CHASE: raises 500000 to 500000
+VLAD: folds
+RGV KRIS: folds
+PETER: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [Qc 3c]
+Seat 2: VLAD showed [8s 3h]
+Seat 3: RGV KRIS showed [Tc 7d]
+Seat 4: PETER
+
+PokerStars Hand #miJDBhTJioE-0064: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 8617s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: VLAD (5750000 in chips)
+Seat 2: RGV KRIS (5175000 in chips)
+Seat 3: PETER (3150000 in chips)
+Seat 4: CHASE (19275000 in chips)
+CHASE: posts the ante 250000
+PETER: posts small blind 125000
+CHASE: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to VLAD [Js 4h]
+Dealt to RGV KRIS [Td 4s]
+Dealt to PETER [9d 8h]
+Dealt to CHASE [Jh 6c]
+VLAD: folds
+RGV KRIS: folds
+PETER: calls 125000
+CHASE: checks
+*** FLOP *** [Ad 3c Qd]
+PETER: checks
+CHASE: bets 350000
+*** SUMMARY ***
+Board [Ad 3c Qd]
+Seat 1: VLAD showed [Js 4h]
+Seat 2: RGV KRIS showed [Td 4s]
+Seat 3: PETER showed [9d 8h]
+Seat 4: CHASE showed [Jh 6c]
+
+PokerStars Hand #miJDBhTJioE-0065: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (125000/250000) - video 8696s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: RGV KRIS (5175000 in chips)
+Seat 2: PETER (2900000 in chips)
+Seat 3: CHASE (19525000 in chips)
+Seat 4: VLAD (5750000 in chips)
+VLAD: posts the ante 250000
+CHASE: posts small blind 125000
+VLAD: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RGV KRIS [Jh 7c]
+Dealt to PETER [8s 2h]
+Dealt to CHASE [Ad 5c]
+Dealt to VLAD [Jd Jc]
+CHASE: raises 5500000 to 5500000 and is all-in
+VLAD: calls 5250000 and is all-in
+RGV KRIS: folds
+PETER: folds
+*** FLOP *** [4c 4h Kd]
+*** TURN *** [4c 4h Kd] [7h]
+*** RIVER *** [4c 4h Kd 7h] [3s]
+*** SUMMARY ***
+Board [4c 4h Kd 7h 3s]
+Seat 1: RGV KRIS showed [Jh 7c]
+Seat 2: PETER showed [8s 2h]
+Seat 3: CHASE showed [Ad 5c]
+Seat 4: VLAD showed [Jd Jc]
+
+PokerStars Hand #miJDBhTJioE-0066: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 9384s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: PETER (2900000 in chips)
+Seat 2: CHASE (14025000 in chips)
+Seat 3: VLAD (11250000 in chips)
+Seat 4: RGV KRIS (5175000 in chips)
+RGV KRIS: posts the ante 300000
+VLAD: posts small blind 150000
+RGV KRIS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PETER [Ad 5d]
+Dealt to CHASE [9c 7d]
+Dealt to VLAD [Th Td]
+Dealt to RGV KRIS [Kd Qd]
+PETER: raises 800000 to 800000
+CHASE: folds
+VLAD: raises 4875000 to 4875000 and is all-in
+RGV KRIS: folds
+*** SUMMARY ***
+Seat 1: PETER showed [Ad 5d]
+Seat 2: CHASE showed [9c 7d]
+Seat 3: VLAD showed [Th Td]
+Seat 4: RGV KRIS showed [Kd Qd]
+
+PokerStars Hand #miJDBhTJioE-0067: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 9457s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: CHASE (14025000 in chips)
+Seat 2: VLAD (12650000 in chips)
+Seat 3: RGV KRIS (4575000 in chips)
+Seat 4: PETER (2100000 in chips)
+PETER: posts the ante 300000
+RGV KRIS: posts small blind 150000
+PETER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHASE [Jh 4s]
+Dealt to VLAD [6s 5h]
+Dealt to RGV KRIS [As 6c]
+Dealt to PETER [Qs Qc]
+CHASE: folds
+VLAD: folds
+RGV KRIS: raises 1800000 to 1800000 and is all-in
+PETER: calls 1500000 and is all-in
+*** FLOP *** [8h Kc 8d]
+*** TURN *** [8h Kc 8d] [Td]
+*** RIVER *** [8h Kc 8d Td] [Ks]
+*** SUMMARY ***
+Board [8h Kc 8d Td Ks]
+Seat 1: CHASE showed [Jh 4s]
+Seat 2: VLAD showed [6s 5h]
+Seat 3: RGV KRIS showed [As 6c]
+Seat 4: PETER showed [Qs Qc]
+
+PokerStars Hand #miJDBhTJioE-0068: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 9536s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: VLAD (12650000 in chips)
+Seat 2: RGV KRIS (2775000 in chips)
+Seat 3: PETER (3900000 in chips)
+Seat 4: CHASE (14025000 in chips)
+CHASE: posts the ante 300000
+PETER: posts small blind 150000
+CHASE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to VLAD [6c 2d]
+Dealt to RGV KRIS [5c 4d]
+Dealt to PETER [Qc 7s]
+Dealt to CHASE [Kc 3s]
+VLAD: folds
+RGV KRIS: folds
+PETER: calls 150000
+CHASE: raises 3900000 to 3900000 and is all-in
+*** SUMMARY ***
+Seat 1: VLAD showed [6c 2d]
+Seat 2: RGV KRIS showed [5c 4d]
+Seat 3: PETER showed [Qc 7s]
+Seat 4: CHASE showed [Kc 3s]
+
+PokerStars Hand #miJDBhTJioE-0069: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 9647s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: PETER (4350000 in chips)
+Seat 2: CHASE (14175000 in chips)
+Seat 3: VLAD (12050000 in chips)
+Seat 4: RGV KRIS (2775000 in chips)
+RGV KRIS: posts the ante 300000
+VLAD: posts small blind 150000
+RGV KRIS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PETER [As Ac]
+Dealt to VLAD [9c 6c]
+Dealt to RGV KRIS [Kc Tc]
+PETER: raises 700000 to 700000
+CHASE: folds
+VLAD: calls 550000
+RGV KRIS: raises 2475000 to 2475000 and is all-in
+PETER: calls 1775000
+*** FLOP *** [Th Jh 2c]
+VLAD: checks
+PETER: checks
+*** TURN *** [Th Jh 2c] [8d]
+VLAD: checks
+PETER: checks
+*** RIVER *** [Th Jh 2c 8d] [9h]
+*** SUMMARY ***
+Board [Th Jh 2c 8d 9h]
+Seat 1: PETER showed [As Ac]
+Seat 2: CHASE
+Seat 3: VLAD showed [9c 6c]
+Seat 4: RGV KRIS showed [Kc Tc]
+
+PokerStars Hand #miJDBhTJioE-0070: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 9950s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (11350000 in chips)
+Seat 2: PETER (6225000 in chips)
+Seat 3: CHASE (15775000 in chips)
+CHASE: posts the ante 300000
+PETER: posts small blind 150000
+CHASE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to VLAD [Ac 8d]
+Dealt to PETER [8h 8c]
+Dealt to CHASE [Tc 2s]
+VLAD: raises 725000 to 725000
+PETER: calls 575000
+*** FLOP *** [Ad Kh 2d]
+PETER: checks
+VLAD: checks
+VLAD: bets 775000
+*** SUMMARY ***
+Board [Ad Kh 2d]
+Seat 1: VLAD showed [Ac 8d]
+Seat 2: PETER showed [8h 8c]
+Seat 3: CHASE showed [Tc 2s]
+
+PokerStars Hand #miJDBhTJioE-0071: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10036s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (5500000 in chips)
+Seat 2: CHASE (15175000 in chips)
+Seat 3: VLAD (12675000 in chips)
+VLAD: posts the ante 300000
+CHASE: posts small blind 150000
+VLAD: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PETER [Qs 6d]
+Dealt to CHASE [4d 3c]
+Dealt to VLAD [8c 3d]
+PETER: folds
+CHASE: raises 750000 to 750000
+*** SUMMARY ***
+Seat 1: PETER showed [Qs 6d]
+Seat 2: CHASE showed [4d 3c]
+Seat 3: VLAD showed [8c 3d]
+
+PokerStars Hand #miJDBhTJioE-0072: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10084s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (15775000 in chips)
+Seat 2: VLAD (12075000 in chips)
+Seat 3: PETER (5500000 in chips)
+PETER: posts the ante 300000
+VLAD: posts small blind 150000
+PETER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHASE [Jd 9d]
+Dealt to VLAD [Jh 4d]
+Dealt to PETER [Td 9c]
+CHASE: raises 600000 to 600000
+VLAD: folds
+PETER: calls 300000
+*** FLOP *** [5h Ad 7s]
+PETER: checks
+CHASE: bets 1000000
+*** SUMMARY ***
+Board [5h Ad 7s]
+Seat 1: CHASE showed [Jd 9d]
+Seat 2: VLAD showed [Jh 4d]
+Seat 3: PETER showed [Td 9c]
+
+PokerStars Hand #miJDBhTJioE-0073: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10156s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (11925000 in chips)
+Seat 2: PETER (4600000 in chips)
+Seat 3: CHASE (16825000 in chips)
+CHASE: posts the ante 300000
+PETER: posts small blind 150000
+CHASE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to VLAD [4c 2c]
+Dealt to PETER [Ad 4d]
+Dealt to CHASE [Js 9c]
+VLAD: folds
+PETER: calls 150000
+CHASE: checks
+*** FLOP *** [Kh 7c 8c]
+PETER: checks
+CHASE: bets 700000
+*** SUMMARY ***
+Board [Kh 7c 8c]
+Seat 1: VLAD showed [4c 2c]
+Seat 2: PETER showed [Ad 4d]
+Seat 3: CHASE showed [Js 9c]
+
+PokerStars Hand #miJDBhTJioE-0074: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10330s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (16975000 in chips)
+Seat 2: VLAD (7325000 in chips)
+Seat 3: PETER (9050000 in chips)
+PETER: posts the ante 300000
+VLAD: posts small blind 150000
+PETER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHASE [Ac Tc]
+Dealt to VLAD [Qd 7c]
+Dealt to PETER [Jc 8d]
+CHASE: raises 600000 to 600000
+VLAD: folds
+PETER: raises 1600000 to 1600000
+CHASE: raises 8750000 to 8750000 and is all-in
+*** SUMMARY ***
+Seat 1: CHASE showed [Ac Tc]
+Seat 2: VLAD showed [Qd 7c]
+Seat 3: PETER showed [Jc 8d]
+
+PokerStars Hand #miJDBhTJioE-0075: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10423s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (7175000 in chips)
+Seat 2: PETER (7150000 in chips)
+Seat 3: CHASE (19025000 in chips)
+CHASE: posts the ante 300000
+PETER: posts small blind 150000
+CHASE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to VLAD [9h 2s]
+Dealt to PETER [Jh 8d]
+Dealt to CHASE [9c 4d]
+VLAD: folds
+PETER: calls 150000
+CHASE: raises 900000 to 900000
+PETER: calls 600000
+*** FLOP *** [5d Qc 2h]
+PETER: checks
+CHASE: bets 600000
+PETER: raises 1500000 to 1500000
+*** SUMMARY ***
+Board [5d Qc 2h]
+Seat 1: VLAD showed [9h 2s]
+Seat 2: PETER showed [Jh 8d]
+Seat 3: CHASE showed [9c 4d]
+
+PokerStars Hand #miJDBhTJioE-0076: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10560s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (8950000 in chips)
+Seat 2: CHASE (17225000 in chips)
+Seat 3: VLAD (7175000 in chips)
+VLAD: posts the ante 300000
+CHASE: posts small blind 150000
+VLAD: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PETER [4c 2h]
+Dealt to CHASE [Ac 6h]
+Dealt to VLAD [Qd Jh]
+PETER: folds
+CHASE: raises 750000 to 750000
+VLAD: calls 450000
+*** FLOP *** [8c 4d 7c]
+CHASE: bets 1250000
+VLAD: folds
+*** SUMMARY ***
+Board [8c 4d 7c]
+Seat 1: PETER showed [4c 2h]
+Seat 2: CHASE showed [Ac 6h]
+Seat 3: VLAD showed [Qd Jh]
+
+PokerStars Hand #miJDBhTJioE-0077: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10671s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (18275000 in chips)
+Seat 2: VLAD (6125000 in chips)
+Seat 3: PETER (8950000 in chips)
+PETER: posts the ante 300000
+VLAD: posts small blind 150000
+PETER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHASE [Ac 6h]
+Dealt to VLAD [Kd 9d]
+Dealt to PETER [Ad 3h]
+CHASE: raises 600000 to 600000
+VLAD: raises 6125000 to 6125000 and is all-in
+PETER: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [Ac 6h]
+Seat 2: VLAD showed [Kd 9d]
+Seat 3: PETER showed [Ad 3h]
+
+PokerStars Hand #miJDBhTJioE-0078: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10753s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (7325000 in chips)
+Seat 2: PETER (8350000 in chips)
+Seat 3: CHASE (17675000 in chips)
+CHASE: posts the ante 300000
+PETER: posts small blind 150000
+CHASE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to VLAD [Js 5c]
+Dealt to PETER [Ah Jc]
+Dealt to CHASE [Kh 9s]
+VLAD: folds
+PETER: raises 600000 to 600000
+CHASE: calls 300000
+*** FLOP *** [4s 2d Ad]
+PETER: bets 450000
+*** SUMMARY ***
+Board [4s 2d Ad]
+Seat 1: VLAD showed [Js 5c]
+Seat 2: PETER showed [Ah Jc]
+Seat 3: CHASE showed [Kh 9s]
+
+PokerStars Hand #miJDBhTJioE-0079: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 10829s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (9250000 in chips)
+Seat 2: CHASE (16775000 in chips)
+Seat 3: VLAD (7325000 in chips)
+VLAD: posts the ante 300000
+CHASE: posts small blind 150000
+VLAD: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PETER [7h 3h]
+Dealt to CHASE [Ac Kc]
+Dealt to VLAD [Jc 5h]
+PETER: raises 750000 to 750000
+CHASE: raises 2200000 to 2200000
+VLAD: folds
+PETER: calls 1450000
+*** FLOP *** [Ad Qc Qs]
+CHASE: checks
+PETER: checks
+*** TURN *** [Ad Qc Qs] [Th]
+CHASE: bets 1200000
+PETER: raises 2500000 to 2500000
+CHASE: calls 1300000
+*** RIVER *** [Ad Qc Qs Th] [9d]
+CHASE: checks
+PETER: checks
+*** SUMMARY ***
+Board [Ad Qc Qs Th 9d]
+Seat 1: PETER showed [7h 3h]
+Seat 2: CHASE showed [Ac Kc]
+Seat 3: VLAD showed [Jc 5h]
+
+PokerStars Hand #miJDBhTJioE-0080: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 11057s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (22075000 in chips)
+Seat 2: VLAD (6725000 in chips)
+Seat 3: PETER (4550000 in chips)
+PETER: posts the ante 300000
+VLAD: posts small blind 150000
+PETER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHASE [3h 2h]
+Dealt to VLAD [Jc 5d]
+Dealt to PETER [Qh Qd]
+CHASE: raises 600000 to 600000
+VLAD: folds
+PETER: raises 1500000 to 1500000
+*** SUMMARY ***
+Seat 1: CHASE showed [3h 2h]
+Seat 2: VLAD showed [Jc 5d]
+Seat 3: PETER showed [Qh Qd]
+
+PokerStars Hand #miJDBhTJioE-0081: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 11138s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (6575000 in chips)
+Seat 2: PETER (5300000 in chips)
+Seat 3: CHASE (21475000 in chips)
+CHASE: posts the ante 300000
+PETER: posts small blind 150000
+CHASE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to VLAD [Jh 6s]
+Dealt to PETER [Ac Ks]
+Dealt to CHASE [Qh 4h]
+VLAD: folds
+PETER: calls 150000
+CHASE: checks
+*** FLOP *** [4s 7d 8d]
+PETER: checks
+CHASE: checks
+*** TURN *** [4s 7d 8d] [4c]
+PETER: checks
+CHASE: bets 700000
+*** SUMMARY ***
+Board [4s 7d 8d 4c]
+Seat 1: VLAD showed [Jh 6s]
+Seat 2: PETER showed [Ac Ks]
+Seat 3: CHASE showed [Qh 4h]
+
+PokerStars Hand #miJDBhTJioE-0082: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 11219s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (5000000 in chips)
+Seat 2: CHASE (21775000 in chips)
+Seat 3: VLAD (6575000 in chips)
+VLAD: posts the ante 300000
+CHASE: posts small blind 150000
+VLAD: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PETER [5d 3d]
+Dealt to CHASE [Jd 3c]
+Dealt to VLAD [Th 7h]
+PETER: folds
+CHASE: calls 150000
+VLAD: checks
+*** FLOP *** [5s Qd Jc]
+CHASE: bets 700000
+*** SUMMARY ***
+Board [5s Qd Jc]
+Seat 1: PETER showed [5d 3d]
+Seat 2: CHASE showed [Jd 3c]
+Seat 3: VLAD showed [Th 7h]
+
+PokerStars Hand #miJDBhTJioE-0083: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 11302s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (22375000 in chips)
+Seat 2: VLAD (5975000 in chips)
+Seat 3: PETER (5000000 in chips)
+PETER: posts the ante 300000
+VLAD: posts small blind 150000
+PETER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHASE [Tc 2c]
+Dealt to VLAD [Th Td]
+Dealt to PETER [5c 2d]
+CHASE: raises 600000 to 600000
+VLAD: raises 5975000 to 5975000 and is all-in
+*** SUMMARY ***
+Seat 1: CHASE showed [Tc 2c]
+Seat 2: VLAD showed [Th Td]
+Seat 3: PETER showed [5c 2d]
+
+PokerStars Hand #miJDBhTJioE-0084: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 11346s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (7175000 in chips)
+Seat 2: PETER (4400000 in chips)
+Seat 3: CHASE (21775000 in chips)
+CHASE: posts the ante 300000
+PETER: posts small blind 150000
+CHASE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to VLAD [Qs 6s]
+Dealt to PETER [6h 4d]
+Dealt to CHASE [Kd 3c]
+VLAD: raises 600000 to 600000
+PETER: folds
+CHASE: raises 1800000 to 1800000
+*** SUMMARY ***
+Seat 1: VLAD showed [Qs 6s]
+Seat 2: PETER showed [6h 4d]
+Seat 3: CHASE showed [Kd 3c]
+
+PokerStars Hand #miJDBhTJioE-0085: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 11416s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (4250000 in chips)
+Seat 2: CHASE (22525000 in chips)
+Seat 3: VLAD (6575000 in chips)
+VLAD: posts the ante 300000
+CHASE: posts small blind 150000
+VLAD: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PETER [8s 8c]
+Dealt to VLAD [7d 2c]
+PETER: raises 750000 to 750000
+CHASE: folds
+*** SUMMARY ***
+Seat 1: PETER showed [8s 8c]
+Seat 2: CHASE
+Seat 3: VLAD showed [7d 2c]
+
+PokerStars Hand #miJDBhTJioE-0086: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (150000/300000) - video 11470s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (22375000 in chips)
+Seat 2: VLAD (5975000 in chips)
+Seat 3: PETER (5000000 in chips)
+PETER: posts the ante 300000
+VLAD: posts small blind 150000
+PETER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHASE [8c 2s]
+Dealt to VLAD [Td 3d]
+Dealt to PETER [As Jd]
+CHASE: folds
+VLAD: raises 700000 to 700000
+PETER: calls 400000
+*** FLOP *** [Kc Tc Ts]
+VLAD: bets 550000
+PETER: calls 550000
+*** TURN *** [Kc Tc Ts] [9s]
+VLAD: bets 1200000
+PETER: calls 1200000
+*** RIVER *** [Kc Tc Ts 9s] [3h]
+VLAD: bets 2250000
+*** SUMMARY ***
+Board [Kc Tc Ts 9s 3h]
+Seat 1: CHASE showed [8c 2s]
+Seat 2: VLAD showed [Td 3d]
+Seat 3: PETER showed [As Jd]
+
+PokerStars Hand #miJDBhTJioE-0087: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 11745s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (2100000 in chips)
+Seat 2: CHASE (22525000 in chips)
+Seat 3: VLAD (8725000 in chips)
+VLAD: posts the ante 400000
+CHASE: posts small blind 200000
+VLAD: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to PETER [Js 6s]
+Dealt to CHASE [9c 5s]
+Dealt to VLAD [Tc 8s]
+PETER: raises 2100000 to 2100000 and is all-in
+*** SUMMARY ***
+Seat 1: PETER showed [Js 6s]
+Seat 2: CHASE showed [9c 5s]
+Seat 3: VLAD showed [Tc 8s]
+
+PokerStars Hand #miJDBhTJioE-0088: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 11823s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (22325000 in chips)
+Seat 2: VLAD (7925000 in chips)
+Seat 3: PETER (3100000 in chips)
+PETER: posts the ante 400000
+VLAD: posts small blind 200000
+PETER: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CHASE [Ts 8s]
+Dealt to VLAD [Kh 6d]
+Dealt to PETER [Tc 9c]
+CHASE: raises 800000 to 800000
+VLAD: folds
+PETER: calls 400000
+*** FLOP *** [9d Qc 6c]
+PETER: checks
+CHASE: checks
+*** TURN *** [9d Qc 6c] [Ad]
+PETER: checks
+CHASE: bets 600000
+PETER: raises 1900000 to 1900000 and is all-in
+*** SUMMARY ***
+Board [9d Qc 6c Ad]
+Seat 1: CHASE showed [Ts 8s]
+Seat 2: VLAD showed [Kh 6d]
+Seat 3: PETER showed [Tc 9c]
+
+PokerStars Hand #miJDBhTJioE-0089: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 11941s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (7725000 in chips)
+Seat 2: PETER (4700000 in chips)
+Seat 3: CHASE (20925000 in chips)
+CHASE: posts the ante 400000
+PETER: posts small blind 200000
+CHASE: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to VLAD [9c 4s]
+Dealt to PETER [Qc 5s]
+Dealt to CHASE [Kc 7s]
+VLAD: folds
+PETER: calls 200000
+CHASE: checks
+CHASE: raises 4700000 to 4700000 and is all-in
+PETER: folds
+*** SUMMARY ***
+Seat 1: VLAD showed [9c 4s]
+Seat 2: PETER showed [Qc 5s]
+Seat 3: CHASE showed [Kc 7s]
+
+PokerStars Hand #miJDBhTJioE-0090: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 11999s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (4300000 in chips)
+Seat 2: CHASE (21325000 in chips)
+Seat 3: VLAD (7725000 in chips)
+VLAD: posts the ante 400000
+CHASE: posts small blind 200000
+VLAD: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to PETER [Js 4s]
+Dealt to CHASE [Qc 7d]
+Dealt to VLAD [9d 9c]
+PETER: folds
+CHASE: raises 1100000 to 1100000
+VLAD: raises 7325000 to 7325000 and is all-in
+*** SUMMARY ***
+Seat 1: PETER showed [Js 4s]
+Seat 2: CHASE showed [Qc 7d]
+Seat 3: VLAD showed [9d 9c]
+
+PokerStars Hand #miJDBhTJioE-0091: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 12087s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (20225000 in chips)
+Seat 2: VLAD (8825000 in chips)
+Seat 3: PETER (4300000 in chips)
+PETER: posts the ante 400000
+VLAD: posts small blind 200000
+PETER: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CHASE [Ts 4d]
+Dealt to VLAD [Qh 5d]
+Dealt to PETER [Kc 4h]
+CHASE: folds
+VLAD: raises 3900000 to 3900000 and is all-in
+PETER: folds
+*** SUMMARY ***
+Seat 1: CHASE showed [Ts 4d]
+Seat 2: VLAD showed [Qh 5d]
+Seat 3: PETER showed [Kc 4h]
+
+PokerStars Hand #miJDBhTJioE-0092: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 12138s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (9625000 in chips)
+Seat 2: PETER (3500000 in chips)
+Seat 3: CHASE (20225000 in chips)
+CHASE: posts the ante 400000
+PETER: posts small blind 200000
+CHASE: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to VLAD [Qh 3h]
+Dealt to PETER [Qc Ts]
+VLAD: folds
+PETER: raises 1000000 to 1000000
+CHASE: folds
+*** SUMMARY ***
+Seat 1: VLAD showed [Qh 3h]
+Seat 2: PETER showed [Qc Ts]
+Seat 3: CHASE
+
+PokerStars Hand #miJDBhTJioE-0093: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 12194s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PETER (4300000 in chips)
+Seat 2: CHASE (19425000 in chips)
+Seat 3: VLAD (9625000 in chips)
+VLAD: posts the ante 400000
+CHASE: posts small blind 200000
+VLAD: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to PETER [8c 2c]
+Dealt to CHASE [8s 8h]
+Dealt to VLAD [Qd 7c]
+PETER: folds
+CHASE: raises 9225000 to 9225000 and is all-in
+VLAD: folds
+*** SUMMARY ***
+Seat 1: PETER showed [8c 2c]
+Seat 2: CHASE showed [8s 8h]
+Seat 3: VLAD showed [Qd 7c]
+
+PokerStars Hand #miJDBhTJioE-0094: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 12241s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (20225000 in chips)
+Seat 2: VLAD (8825000 in chips)
+Seat 3: PETER (4300000 in chips)
+PETER: posts the ante 400000
+VLAD: posts small blind 200000
+PETER: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CHASE [Ah Js]
+Dealt to VLAD [Ac 9h]
+Dealt to PETER [Jh 9d]
+CHASE: raises 800000 to 800000
+VLAD: folds
+PETER: raises 3900000 to 3900000 and is all-in
+CHASE: calls 3100000
+*** FLOP *** [4h 7h Tc]
+CHASE: checks
+*** TURN *** [4h 7h Tc] [4c]
+CHASE: calls 3900000
+*** RIVER *** [4h 7h Tc 4c] [7d]
+CHASE: checks
+*** SUMMARY ***
+Board [4h 7h Tc 4c 7d]
+Seat 1: CHASE showed [Ah Js]
+Seat 2: VLAD showed [Ac 9h]
+Seat 3: PETER showed [Jh 9d]
+
+PokerStars Hand #miJDBhTJioE-0095: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 12987s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (22525000 in chips)
+Seat 2: VLAD (10825000 in chips)
+VLAD: posts the ante 400000
+CHASE: posts small blind 200000
+VLAD: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to VLAD [9h 6d]
+CHASE: raises 1000000 to 1000000
+VLAD: folds
+*** SUMMARY ***
+Seat 1: CHASE
+Seat 2: VLAD showed [9h 6d]
+
+PokerStars Hand #miJDBhTJioE-0096: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 13504s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (17500000 in chips)
+Seat 2: VLAD (15050000 in chips)
+VLAD: posts the ante 400000
+CHASE: posts small blind 200000
+VLAD: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CHASE [8c 4c]
+CHASE: calls 200000
+VLAD: checks
+*** FLOP *** [Qs 5c 3h]
+VLAD: checks
+CHASE: checks
+*** TURN *** [Qs 5c 3h] [7d]
+VLAD: checks
+CHASE: bets 900000
+VLAD: raises 2800000 to 2800000
+*** SUMMARY ***
+Board [Qs 5c 3h 7d]
+Seat 1: CHASE showed [8c 4c]
+Seat 2: VLAD
+
+PokerStars Hand #miJDBhTJioE-0097: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 13614s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: VLAD (16350000 in chips)
+Seat 2: CHASE (16970000 in chips)
+CHASE: posts the ante 400000
+VLAD: posts small blind 200000
+CHASE: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to VLAD [Kh 7c]
+Dealt to CHASE [Ac 2d]
+VLAD: raises 1000000 to 1000000
+CHASE: calls 600000
+*** FLOP *** [2h Td 4s]
+CHASE: checks
+VLAD: checks
+*** TURN *** [2h Td 4s] [9d]
+CHASE: checks
+VLAD: checks
+*** RIVER *** [2h Td 4s 9d] [5c]
+CHASE: checks
+VLAD: checks
+*** SUMMARY ***
+Board [2h Td 4s 9d 5c]
+Seat 1: VLAD showed [Kh 7c]
+Seat 2: CHASE showed [Ac 2d]
+
+PokerStars Hand #miJDBhTJioE-0098: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 13720s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (17970000 in chips)
+Seat 2: VLAD (15350000 in chips)
+VLAD: posts the ante 400000
+CHASE: posts small blind 200000
+VLAD: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CHASE [8h 6d]
+Dealt to VLAD [Jc 2c]
+CHASE: calls 200000
+VLAD: checks
+*** FLOP *** [Ks Qs 4s]
+VLAD: checks
+CHASE: checks
+*** TURN *** [Ks Qs 4s] [3h]
+VLAD: bets 400000
+*** SUMMARY ***
+Board [Ks Qs 4s 3h]
+Seat 1: CHASE showed [8h 6d]
+Seat 2: VLAD showed [Jc 2c]
+
+PokerStars Hand #miJDBhTJioE-0099: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 14001s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: CHASE (1420000 in chips)
+Seat 2: VLAD (31900000 in chips)
+VLAD: posts the ante 400000
+CHASE: posts small blind 200000
+VLAD: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CHASE [8d 7c]
+Dealt to VLAD [Qd 5c]
+CHASE: raises 1420000 to 1420000 and is all-in
+VLAD: calls 1020000
+*** FLOP *** [8s Ts As]
+VLAD: checks
+*** TURN *** [8s Ts As] [Qc]
+VLAD: checks
+*** RIVER *** [8s Ts As Qc] [Jc]
+VLAD: checks
+*** SUMMARY ***
+Board [8s Ts As Qc Jc]
+Seat 1: CHASE showed [8d 7c]
+Seat 2: VLAD showed [Qd 5c]
+
