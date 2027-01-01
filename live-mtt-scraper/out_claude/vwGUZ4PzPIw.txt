@@ -828,32 +828,6 @@ Board [Kd 5h 9c As 2s]
 Seat 1: BERK showed [Qc 8s]
 Seat 2: TICE showed [Ts 7c]
 
-PokerStars Hand #vwGUZ4PzPIw-0032: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5691s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: TICE (2090000 in chips)
-Seat 2: BERK (6535000 in chips)
-BERK: posts the ante 80000
-TICE: posts small blind 40000
-BERK: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to TICE [Jd 4h]
-Dealt to BERK [Jc 6d]
-TICE: calls 40000
-BERK: checks
-*** FLOP *** [Qs Tc Th]
-BERK: checks
-TICE: checks
-*** TURN *** [Qs Tc Th] [3h]
-BERK: checks
-TICE: checks
-*** RIVER *** [Qs Tc Th 3h] [3d]
-BERK: checks
-TICE: checks
-*** SUMMARY ***
-Board [Qs Tc Th 3h 3d]
-Seat 1: TICE showed [Jd 4h]
-Seat 2: BERK showed [Jc 6d]
-
 PokerStars Hand #vwGUZ4PzPIw-0033: Tournament #1, Landon Tice, Sean Winter & Chris Hunichen Chase $207,000 Prize at PokerGO Cup! - Level I (40000/80000) - video 5880s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: BERK (6495000 in chips)

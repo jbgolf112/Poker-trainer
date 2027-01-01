@@ -2007,35 +2007,6 @@ Seat 1: WILSON showed [Kh Tc]
 Seat 2: ZOBIAN showed [Td 9c]
 Seat 3: RHEEM showed [5h 2c]
 
-PokerStars Hand #NooggI_0ans-0068: Tournament #1, Brandon Wilson, Chino Rheem & Aram Zobian Headline USPO Event #9 Final Table with $292,800 Up Top! - Level I (40000/80000) - video 7709s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: RHEEM (2255000 in chips)
-Seat 2: WILSON (1820000 in chips)
-Seat 3: ZOBIAN (3555000 in chips)
-ZOBIAN: posts the ante 80000
-WILSON: posts small blind 40000
-ZOBIAN: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to RHEEM [Qh Jc]
-Dealt to WILSON [Js 3h]
-Dealt to ZOBIAN [Ks Ts]
-RHEEM: raises 160000 to 160000
-WILSON: folds
-ZOBIAN: calls 80000
-*** FLOP *** [Ah Ac 4h]
-ZOBIAN: checks
-RHEEM: bets 80000
-ZOBIAN: calls 80000
-*** TURN *** [Ah Ac 4h] [Qc]
-ZOBIAN: checks
-RHEEM: bets 200000
-ZOBIAN: folds
-*** SUMMARY ***
-Board [Ah Ac 4h Qc]
-Seat 1: RHEEM showed [Qh Jc]
-Seat 2: WILSON showed [Js 3h]
-Seat 3: ZOBIAN showed [Ks Ts]
-
 PokerStars Hand #NooggI_0ans-0069: Tournament #1, Brandon Wilson, Chino Rheem & Aram Zobian Headline USPO Event #9 Final Table with $292,800 Up Top! - Level I (40000/80000) - video 8010s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (1580000 in chips)

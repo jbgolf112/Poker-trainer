@@ -964,61 +964,6 @@ Seat 7: JOE
 Seat 8: LYONS DEN showed [6h 4c]
 Seat 9: CHASE showed [Js 3d]
 
-PokerStars Hand #XhEHah3sXUg-0022: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 3789s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: ERIC (1880000 in chips)
-Seat 2: AUSTIN (2800000 in chips)
-Seat 3: SETH (6730000 in chips)
-Seat 4: NARAYAN (1650000 in chips)
-Seat 5: POCHO (5400000 in chips)
-Seat 6: JOE (4690000 in chips)
-Seat 7: LYONS DEN (2100000 in chips)
-Seat 8: CHASE (3640000 in chips)
-Seat 9: SATHEESH (2250000 in chips)
-SATHEESH: posts the ante 150000
-CHASE: posts small blind 75000
-SATHEESH: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to ERIC [Qd 7d]
-Dealt to AUSTIN [Jd 9d]
-Dealt to SETH [As 4h]
-Dealt to NARAYAN [6s 3c]
-Dealt to POCHO [Qs 6h]
-Dealt to JOE [6c 2d]
-Dealt to LYONS DEN [7s 6d]
-Dealt to CHASE [Kc Td]
-Dealt to SATHEESH [Kd Tc]
-ERIC: folds
-AUSTIN: folds
-SETH: folds
-NARAYAN: folds
-POCHO: folds
-JOE: folds
-LYONS DEN: folds
-CHASE: raises 250000 to 250000
-SATHEESH: calls 100000
-CHASE: raises 350000 to 350000
-SATHEESH: calls 100000
-*** FLOP *** [Jc 8c Ts]
-CHASE: bets 300000
-SATHEESH: calls 300000
-*** TURN *** [Jc 8c Ts] [9c]
-CHASE: bets 1450000
-SATHEESH: calls 1450000 and is all-in
-*** RIVER *** [Jc 8c Ts 9c] [Kh]
-CHASE: checks
-*** SUMMARY ***
-Board [Jc 8c Ts 9c Kh]
-Seat 1: ERIC showed [Qd 7d]
-Seat 2: AUSTIN showed [Jd 9d]
-Seat 3: SETH showed [As 4h]
-Seat 4: NARAYAN showed [6s 3c]
-Seat 5: POCHO showed [Qs 6h]
-Seat 6: JOE showed [6c 2d]
-Seat 7: LYONS DEN showed [7s 6d]
-Seat 8: CHASE showed [Kc Td]
-Seat 9: SATHEESH showed [Kd Tc]
-
 PokerStars Hand #XhEHah3sXUg-0023: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 4081s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: AUSTIN (2800000 in chips)
@@ -3415,32 +3360,6 @@ Board [4s Jc 6c Qs Kh]
 Seat 1: SATHEESH showed [Ad 3d]
 Seat 2: POCHO
 
-PokerStars Hand #XhEHah3sXUg-0102: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12903s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: POCHO (19900000 in chips)
-Seat 2: SATHEESH (11180000 in chips)
-SATHEESH: posts the ante 350000
-POCHO: posts small blind 175000
-SATHEESH: posts big blind 350000
-*** HOLE CARDS ***
-Dealt to POCHO [As 9s]
-Dealt to SATHEESH [5d 2d]
-POCHO: raises 775000 to 775000
-SATHEESH: calls 425000
-*** FLOP *** [Jh 6s Qd]
-SATHEESH: checks
-POCHO: checks
-*** TURN *** [Jh 6s Qd] [6h]
-SATHEESH: checks
-POCHO: checks
-*** RIVER *** [Jh 6s Qd 6h] [7h]
-SATHEESH: checks
-POCHO: checks
-*** SUMMARY ***
-Board [Jh 6s Qd 6h 7h]
-Seat 1: POCHO showed [As 9s]
-Seat 2: SATHEESH showed [5d 2d]
-
 PokerStars Hand #XhEHah3sXUg-0103: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 13122s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: POCHO (16030000 in chips)
@@ -3612,27 +3531,6 @@ Board [Qc Kh 5d 3s Qd]
 Seat 1: SATHEESH showed [8c 7d]
 Seat 2: POCHO showed [Tc 6h]
 
-PokerStars Hand #XhEHah3sXUg-0111: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 13846s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: POCHO (25050000 in chips)
-Seat 2: SATHEESH (6030000 in chips)
-SATHEESH: posts the ante 350000
-POCHO: posts small blind 175000
-SATHEESH: posts big blind 350000
-*** HOLE CARDS ***
-Dealt to POCHO [Kc 2d]
-Dealt to SATHEESH [As 3d]
-POCHO: raises 700000 to 700000
-SATHEESH: calls 350000
-*** FLOP *** [9c Jh Kd]
-SATHEESH: checks
-POCHO: bets 700000
-SATHEESH: folds
-*** SUMMARY ***
-Board [9c Jh Kd]
-Seat 1: POCHO showed [Kc 2d]
-Seat 2: SATHEESH showed [As 3d]
-
 PokerStars Hand #XhEHah3sXUg-0112: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 13965s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: POCHO (26280000 in chips)
@@ -3647,32 +3545,6 @@ SATHEESH: folds
 *** SUMMARY ***
 Seat 1: POCHO showed [6s 6d]
 Seat 2: SATHEESH
-
-PokerStars Hand #XhEHah3sXUg-0113: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 14027s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: SATHEESH (4100000 in chips)
-Seat 2: POCHO (26980000 in chips)
-POCHO: posts the ante 350000
-SATHEESH: posts small blind 175000
-POCHO: posts big blind 350000
-*** HOLE CARDS ***
-Dealt to POCHO [9h 2d]
-SATHEESH: calls 175000
-POCHO: checks
-*** FLOP *** [5d 2s Th]
-POCHO: checks
-SATHEESH: checks
-*** TURN *** [5d 2s Th] [5h]
-POCHO: checks
-SATHEESH: checks
-*** RIVER *** [5d 2s Th 5h] [8d]
-POCHO: checks
-SATHEESH: bets 800000
-POCHO: calls 800000
-*** SUMMARY ***
-Board [5d 2s Th 5h 8d]
-Seat 1: SATHEESH
-Seat 2: POCHO showed [9h 2d]
 
 PokerStars Hand #XhEHah3sXUg-0114: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 14135s
 Table 'tch' 9-max Seat #1 is the button

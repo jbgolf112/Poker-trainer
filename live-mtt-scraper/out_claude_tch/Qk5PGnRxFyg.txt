@@ -927,50 +927,6 @@ Seat 7: CHAN showed [Tc 7s]
 Seat 8: RUSSELL showed [Kc 5d]
 Seat 9: TEXAS KIM showed [Td 2s]
 
-PokerStars Hand #Qk5PGnRxFyg-0023: Tournament #1, $2,000,000GTD Main Event Feature Table Day 2 | WSOPC | TCH Social Austin - Level I (25000/50000) - video 5284s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: XINGUO (2855000 in chips)
-Seat 2: ETHAN (915000 in chips)
-Seat 3: TREY (1170000 in chips)
-Seat 4: JOSE (2275000 in chips)
-Seat 5: SCOTT (1395000 in chips)
-Seat 6: CHAN (1230000 in chips)
-Seat 7: RUSSELL (385000 in chips)
-Seat 8: TEXAS KIM (905000 in chips)
-Seat 9: RANDY (930000 in chips)
-RANDY: posts the ante 50000
-TEXAS KIM: posts small blind 25000
-RANDY: posts big blind 50000
-*** HOLE CARDS ***
-Dealt to XINGUO [7s 4d]
-Dealt to ETHAN [Tc 9c]
-Dealt to TREY [6h 3d]
-Dealt to JOSE [Qs 7c]
-Dealt to SCOTT [Jd 4s]
-Dealt to CHAN [As 3s]
-Dealt to RUSSELL [Th 5h]
-Dealt to TEXAS KIM [8s 2c]
-Dealt to RANDY [Ah 8d]
-XINGUO: folds
-ETHAN: folds
-TREY: folds
-JOSE: folds
-SCOTT: folds
-CHAN: raises 1230000 to 1230000 and is all-in
-RUSSELL: folds
-TEXAS KIM: folds
-RANDY: folds
-*** SUMMARY ***
-Seat 1: XINGUO showed [7s 4d]
-Seat 2: ETHAN showed [Tc 9c]
-Seat 3: TREY showed [6h 3d]
-Seat 4: JOSE showed [Qs 7c]
-Seat 5: SCOTT showed [Jd 4s]
-Seat 6: CHAN showed [As 3s]
-Seat 7: RUSSELL showed [Th 5h]
-Seat 8: TEXAS KIM showed [8s 2c]
-Seat 9: RANDY showed [Ah 8d]
-
 PokerStars Hand #Qk5PGnRxFyg-0024: Tournament #1, $2,000,000GTD Main Event Feature Table Day 2 | WSOPC | TCH Social Austin - Level I (25000/50000) - video 5410s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: ETHAN (915000 in chips)
@@ -1784,49 +1740,6 @@ Seat 6: XINGUO showed [Kd Th]
 Seat 7: ETHAN showed [Qh 7h]
 Seat 8: LUCAS
 Seat 9: JOSE showed [Tc 7d]
-
-PokerStars Hand #Qk5PGnRxFyg-0041: Tournament #1, $2,000,000GTD Main Event Feature Table Day 2 | WSOPC | TCH Social Austin - Level I (30000/60000) - video 9631s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: RAGHURMAN (1370000 in chips)
-Seat 2: RUSSELL (1000000 in chips)
-Seat 3: TEXAS KIM (1625000 in chips)
-Seat 4: RANDY (2900000 in chips)
-Seat 5: XINGUO (2855000 in chips)
-Seat 6: ETHAN (605000 in chips)
-Seat 7: LUCAS (5345000 in chips)
-Seat 8: JOSE (2150000 in chips)
-Seat 9: SCOTT (635000 in chips)
-SCOTT: posts the ante 60000
-JOSE: posts small blind 30000
-SCOTT: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to RAGHURMAN [9c 4d]
-Dealt to RUSSELL [3h 2s]
-Dealt to TEXAS KIM [9s 8s]
-Dealt to RANDY [Ad 6s]
-Dealt to XINGUO [Qd 5h]
-Dealt to ETHAN [9h 5d]
-Dealt to LUCAS [3c 2h]
-Dealt to JOSE [Th 8h]
-Dealt to SCOTT [Ac Qs]
-RAGHURMAN: folds
-RUSSELL: folds
-TEXAS KIM: raises 125000 to 125000
-RANDY: folds
-XINGUO: folds
-ETHAN: folds
-LUCAS: folds
-JOSE: folds
-*** SUMMARY ***
-Seat 1: RAGHURMAN showed [9c 4d]
-Seat 2: RUSSELL showed [3h 2s]
-Seat 3: TEXAS KIM showed [9s 8s]
-Seat 4: RANDY showed [Ad 6s]
-Seat 5: XINGUO showed [Qd 5h]
-Seat 6: ETHAN showed [9h 5d]
-Seat 7: LUCAS showed [3c 2h]
-Seat 8: JOSE showed [Th 8h]
-Seat 9: SCOTT showed [Ac Qs]
 
 PokerStars Hand #Qk5PGnRxFyg-0042: Tournament #1, $2,000,000GTD Main Event Feature Table Day 2 | WSOPC | TCH Social Austin - Level I (30000/60000) - video 9729s
 Table 'tch' 9-max Seat #7 is the button

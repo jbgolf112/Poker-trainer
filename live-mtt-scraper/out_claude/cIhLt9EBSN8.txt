@@ -380,50 +380,6 @@ Seat 4: STEPHENS showed [As 4h]
 Seat 5: WINTER showed [Kc 6h]
 Seat 6: SEPIOL showed [8d 2d]
 
-PokerStars Hand #cIhLt9EBSN8-0010: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (15000/30000) - video 2074s
-Table 'pokergo' 9-max Seat #4 is the button
-Seat 1: KATZ (350000 in chips)
-Seat 2: BERK (1490000 in chips)
-Seat 3: STEPHENS (1185000 in chips)
-Seat 4: WINTER (540000 in chips)
-Seat 5: SEPIOL (1090000 in chips)
-Seat 6: KORALLA (1250000 in chips)
-KORALLA: posts the ante 30000
-SEPIOL: posts small blind 15000
-KORALLA: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to KATZ [Qd 8h]
-Dealt to BERK [Qs 6d]
-Dealt to STEPHENS [4d 2d]
-Dealt to WINTER [8d 5s]
-Dealt to SEPIOL [Ah 3d]
-Dealt to KORALLA [Ad 3s]
-KATZ: folds
-BERK: folds
-STEPHENS: folds
-WINTER: folds
-SEPIOL: calls 15000
-KORALLA: checks
-*** FLOP *** [9d 5c 4s]
-SEPIOL: checks
-KORALLA: bets 50000
-SEPIOL: calls 50000
-*** TURN *** [9d 5c 4s] [5h]
-SEPIOL: checks
-KORALLA: checks
-*** RIVER *** [9d 5c 4s 5h] [9c]
-SEPIOL: checks
-KORALLA: bets 100000
-SEPIOL: calls 100000
-*** SUMMARY ***
-Board [9d 5c 4s 5h 9c]
-Seat 1: KATZ showed [Qd 8h]
-Seat 2: BERK showed [Qs 6d]
-Seat 3: STEPHENS showed [4d 2d]
-Seat 4: WINTER showed [8d 5s]
-Seat 5: SEPIOL showed [Ah 3d]
-Seat 6: KORALLA showed [Ad 3s]
-
 PokerStars Hand #cIhLt9EBSN8-0011: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (15000/30000) - video 2225s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: BERK (1490000 in chips)
@@ -3190,47 +3146,6 @@ Seat 5: FERGUSON showed [6c 5d]
 Seat 6: COLLOPY showed [Qc 7d]
 Seat 7: MULLALY showed [Ts Td]
 
-PokerStars Hand #cIhLt9EBSN8-0087: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (75000/125000) - video 15978s
-Table 'pokergo' 9-max Seat #4 is the button
-Seat 1: STEPHENS (3400000 in chips)
-Seat 2: KORALLA (4650000 in chips)
-Seat 3: FERGUSON (3500000 in chips)
-Seat 4: COLLOPY (3225000 in chips)
-Seat 5: MULLALY (6700000 in chips)
-Seat 6: GHEBA (5400000 in chips)
-GHEBA: posts the ante 125000
-MULLALY: posts small blind 75000
-GHEBA: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to STEPHENS [9s 3h]
-Dealt to KORALLA [Tc 6s]
-Dealt to FERGUSON [Kh 3d]
-Dealt to COLLOPY [As Qc]
-Dealt to MULLALY [6c 5s]
-Dealt to GHEBA [Ad Qs]
-STEPHENS: folds
-KORALLA: folds
-FERGUSON: folds
-COLLOPY: raises 275000 to 275000
-MULLALY: folds
-GHEBA: raises 875000 to 875000
-COLLOPY: raises 3225000 to 3225000 and is all-in
-GHEBA: calls 2350000
-*** FLOP *** [4h 2h Jh]
-GHEBA: checks
-*** TURN *** [4h 2h Jh] [6h]
-GHEBA: checks
-*** RIVER *** [4h 2h Jh 6h] [Qd]
-GHEBA: checks
-*** SUMMARY ***
-Board [4h 2h Jh 6h Qd]
-Seat 1: STEPHENS showed [9s 3h]
-Seat 2: KORALLA showed [Tc 6s]
-Seat 3: FERGUSON showed [Kh 3d]
-Seat 4: COLLOPY showed [As Qc]
-Seat 5: MULLALY showed [6c 5s]
-Seat 6: GHEBA showed [Ad Qs]
-
 PokerStars Hand #cIhLt9EBSN8-0088: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (75000/125000) - video 16133s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: KORALLA (4650000 in chips)
@@ -3995,44 +3910,6 @@ Seat 2: MULLALY showed [7s 3d]
 Seat 3: GHEBA showed [Qc 5s]
 Seat 4: STEPHENS showed [9c 6h]
 Seat 5: KORALLA showed [8s 3s]
-
-PokerStars Hand #cIhLt9EBSN8-0110: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (75000/150000) - video 19792s
-Table 'pokergo' 9-max Seat #3 is the button
-Seat 1: MULLALY (9800000 in chips)
-Seat 2: GHEBA (5075000 in chips)
-Seat 3: STEPHENS (2450000 in chips)
-Seat 4: KORALLA (6750000 in chips)
-Seat 5: FERGUSON (2800000 in chips)
-FERGUSON: posts the ante 150000
-KORALLA: posts small blind 75000
-FERGUSON: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to MULLALY [9c 3c]
-Dealt to GHEBA [Th 9s]
-Dealt to STEPHENS [Tc 4c]
-Dealt to KORALLA [Jc 5s]
-Dealt to FERGUSON [Js 8d]
-MULLALY: folds
-GHEBA: folds
-STEPHENS: folds
-KORALLA: raises 350000 to 350000
-FERGUSON: calls 200000
-*** FLOP *** [Kc Qc Qd]
-KORALLA: checks
-FERGUSON: checks
-*** TURN *** [Kc Qc Qd] [Qs]
-KORALLA: checks
-FERGUSON: checks
-*** RIVER *** [Kc Qc Qd Qs] [4s]
-KORALLA: checks
-FERGUSON: checks
-*** SUMMARY ***
-Board [Kc Qc Qd Qs 4s]
-Seat 1: MULLALY showed [9c 3c]
-Seat 2: GHEBA showed [Th 9s]
-Seat 3: STEPHENS showed [Tc 4c]
-Seat 4: KORALLA showed [Jc 5s]
-Seat 5: FERGUSON showed [Js 8d]
 
 PokerStars Hand #cIhLt9EBSN8-0111: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (100000/200000) - video 19924s
 Table 'pokergo' 9-max Seat #3 is the button
@@ -5003,23 +4880,6 @@ Board [Jd 9d Ad]
 Seat 1: MULLALY showed [7d 5d]
 Seat 2: STEPHENS showed [Qh 4h]
 
-PokerStars Hand #cIhLt9EBSN8-0152: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (150000/300000) - video 25431s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: STEPHENS (8750000 in chips)
-Seat 2: MULLALY (18125000 in chips)
-MULLALY: posts the ante 300000
-STEPHENS: posts small blind 150000
-MULLALY: posts big blind 300000
-*** HOLE CARDS ***
-Dealt to STEPHENS [Jh 6h]
-Dealt to MULLALY [8s 4s]
-STEPHENS: calls 150000
-MULLALY: raises 1200000 to 1200000
-STEPHENS: folds
-*** SUMMARY ***
-Seat 1: STEPHENS showed [Jh 6h]
-Seat 2: MULLALY showed [8s 4s]
-
 PokerStars Hand #cIhLt9EBSN8-0153: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (150000/300000) - video 25637s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: STEPHENS (9050000 in chips)
@@ -5333,33 +5193,6 @@ STEPHENS: checks
 Board [7s Ks Qd 4c Jc]
 Seat 1: STEPHENS showed [Ac 6d]
 Seat 2: MULLALY showed [Td 6h]
-
-PokerStars Hand #cIhLt9EBSN8-0168: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (250000/500000) - video 27469s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: MULLALY (15675000 in chips)
-Seat 2: STEPHENS (11200000 in chips)
-STEPHENS: posts the ante 500000
-MULLALY: posts small blind 250000
-STEPHENS: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to MULLALY [5c 3d]
-Dealt to STEPHENS [Kc 7s]
-MULLALY: calls 250000
-STEPHENS: checks
-*** FLOP *** [6s 3c 7c]
-STEPHENS: bets 1300000
-MULLALY: calls 1300000
-*** TURN *** [6s 3c 7c] [5h]
-STEPHENS: checks
-MULLALY: bets 1500000
-STEPHENS: calls 1500000
-*** RIVER *** [6s 3c 7c 5h] [Jh]
-STEPHENS: checks
-MULLALY: checks
-*** SUMMARY ***
-Board [6s 3c 7c 5h Jh]
-Seat 1: MULLALY showed [5c 3d]
-Seat 2: STEPHENS showed [Kc 7s]
 
 PokerStars Hand #cIhLt9EBSN8-0169: Tournament #1, $130,000 First-Place Prize at PokerGO Cup! $3,000 Showcase Final Table! - Level I (250000/500000) - video 27984s
 Table 'pokergo' 9-max Seat #1 is the button

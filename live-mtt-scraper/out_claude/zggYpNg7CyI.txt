@@ -285,52 +285,6 @@ Seat 5: YAROSHEVSKYY showed [8d 6d]
 Seat 6: PALMA showed [5d 4s]
 Seat 7: GREGG showed [8c 2s]
 
-PokerStars Hand #zggYpNg7CyI-0008: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (4000/8000) - video 1350s
-Table 'pokergo' 9-max Seat #5 is the button
-Seat 1: NEGREANU (298000 in chips)
-Seat 2: ZAVOROTNIJS (209000 in chips)
-Seat 3: WARREN (347000 in chips)
-Seat 4: YAROSHEVSKYY (168000 in chips)
-Seat 5: PALMA (573000 in chips)
-Seat 6: GREGG (136000 in chips)
-Seat 7: VAYSMAN (392000 in chips)
-VAYSMAN: posts the ante 8000
-GREGG: posts small blind 4000
-VAYSMAN: posts big blind 8000
-*** HOLE CARDS ***
-Dealt to NEGREANU [Qs 5c]
-Dealt to ZAVOROTNIJS [Qh 2h]
-Dealt to WARREN [9d 7s]
-Dealt to YAROSHEVSKYY [Jh 3s]
-Dealt to PALMA [Ac Kc]
-Dealt to GREGG [Qc 3d]
-Dealt to VAYSMAN [Ad Kh]
-NEGREANU: folds
-ZAVOROTNIJS: folds
-WARREN: folds
-YAROSHEVSKYY: folds
-PALMA: raises 18000 to 18000
-GREGG: folds
-VAYSMAN: raises 75000 to 75000
-PALMA: raises 143000 to 143000
-VAYSMAN: raises 384000 to 384000 and is all-in
-PALMA: calls 241000
-*** FLOP *** [4c 7c Ks]
-PALMA: checks
-*** TURN *** [4c 7c Ks] [9s]
-PALMA: checks
-*** RIVER *** [4c 7c Ks 9s] [Th]
-PALMA: checks
-*** SUMMARY ***
-Board [4c 7c Ks 9s Th]
-Seat 1: NEGREANU showed [Qs 5c]
-Seat 2: ZAVOROTNIJS showed [Qh 2h]
-Seat 3: WARREN showed [9d 7s]
-Seat 4: YAROSHEVSKYY showed [Jh 3s]
-Seat 5: PALMA showed [Ac Kc]
-Seat 6: GREGG showed [Qc 3d]
-Seat 7: VAYSMAN showed [Ad Kh]
-
 PokerStars Hand #zggYpNg7CyI-0009: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (4000/8000) - video 1569s
 Table 'pokergo' 9-max Seat #5 is the button
 Seat 1: ZAVOROTNIJS (209000 in chips)
@@ -813,45 +767,6 @@ Seat 4: ZAVOROTNIJS showed [Tc 3c]
 Seat 5: WARREN showed [7h 7d]
 Seat 6: YAROSHEVSKYY showed [Js 5d]
 Seat 7: PALMA showed [Ks 8c]
-
-PokerStars Hand #zggYpNg7CyI-0021: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (5000/10000) - video 3048s
-Table 'pokergo' 9-max Seat #5 is the button
-Seat 1: VAYSMAN (370000 in chips)
-Seat 2: NEGREANU (216000 in chips)
-Seat 3: ZAVOROTNIJS (228000 in chips)
-Seat 4: WARREN (334000 in chips)
-Seat 5: YAROSHEVSKYY (255000 in chips)
-Seat 6: PALMA (604000 in chips)
-Seat 7: GREGG (116000 in chips)
-GREGG: posts the ante 10000
-PALMA: posts small blind 5000
-GREGG: posts big blind 10000
-*** HOLE CARDS ***
-Dealt to YAROSHEVSKYY [Ad Ts]
-Dealt to PALMA [5d 2d]
-Dealt to GREGG [Qh 4h]
-VAYSMAN: folds
-NEGREANU: folds
-ZAVOROTNIJS: folds
-WARREN: folds
-YAROSHEVSKYY: raises 24000 to 24000
-PALMA: folds
-GREGG: calls 14000
-*** FLOP *** [5c 6c Js]
-GREGG: checks
-YAROSHEVSKYY: checks
-*** TURN *** [5c 6c Js] [8h]
-GREGG: bets 18000
-YAROSHEVSKYY: calls 18000
-*** SUMMARY ***
-Board [5c 6c Js 8h]
-Seat 1: VAYSMAN
-Seat 2: NEGREANU
-Seat 3: ZAVOROTNIJS
-Seat 4: WARREN
-Seat 5: YAROSHEVSKYY showed [Ad Ts]
-Seat 6: PALMA showed [5d 2d]
-Seat 7: GREGG showed [Qh 4h]
 
 PokerStars Hand #zggYpNg7CyI-0022: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (5000/10000) - video 3194s
 Table 'pokergo' 9-max Seat #5 is the button
@@ -4497,34 +4412,6 @@ Seat 2: SOVEREL showed [Kh Jd]
 Seat 3: DWAN showed [Js 2h]
 Seat 4: PALMA showed [Qd 7c]
 Seat 5: VAYSMAN showed [3s 3d]
-
-PokerStars Hand #zggYpNg7CyI-0127: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (15000/30000) - video 18587s
-Table 'pokergo' 9-max Seat #3 is the button
-Seat 1: SOVEREL (1000000 in chips)
-Seat 2: DWAN (180000 in chips)
-Seat 3: PALMA (2015000 in chips)
-Seat 4: VAYSMAN (560000 in chips)
-Seat 5: AUSMUS (530000 in chips)
-AUSMUS: posts the ante 30000
-VAYSMAN: posts small blind 15000
-AUSMUS: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to SOVEREL [Jd 8c]
-Dealt to DWAN [Kh 7s]
-Dealt to PALMA [Qs 7h]
-Dealt to VAYSMAN [Qh 9s]
-Dealt to AUSMUS [9c 3c]
-SOVEREL: folds
-DWAN: folds
-PALMA: raises 60000 to 60000
-VAYSMAN: folds
-AUSMUS: folds
-*** SUMMARY ***
-Seat 1: SOVEREL showed [Jd 8c]
-Seat 2: DWAN showed [Kh 7s]
-Seat 3: PALMA showed [Qs 7h]
-Seat 4: VAYSMAN showed [Qh 9s]
-Seat 5: AUSMUS showed [9c 3c]
 
 PokerStars Hand #zggYpNg7CyI-0128: Tournament #1, Ausmus, Rheem, Palma & Soverel Headline Day 1 of Poker Masters Event #8 $15K No-Limit Hold'em! - Level I (20000/40000) - video 18694s
 Table 'pokergo' 9-max Seat #3 is the button

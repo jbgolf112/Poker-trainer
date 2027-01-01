@@ -812,48 +812,6 @@ Seat 4: CT showed [Kh 7h]
 Seat 5: KOEGEL showed [9d 5c]
 Seat 6: THE MAYOR showed [Ks 8d]
 
-PokerStars Hand #80_IeCQvWPk-0021: Tournament #1, $100,000GTD Kickoff | Trailblazer Poker Tour | TCH Dallas - Level I (30000/60000) - video 2721s
-Table 'tch' 9-max Seat #4 is the button
-Seat 1: ALEXEY (1000000 in chips)
-Seat 2: RIKESH (3390000 in chips)
-Seat 3: CT (3515000 in chips)
-Seat 4: KOEGEL (2850000 in chips)
-Seat 5: THE MAYOR (755000 in chips)
-Seat 6: KALY (3080000 in chips)
-KALY: posts the ante 60000
-THE MAYOR: posts small blind 30000
-KALY: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to ALEXEY [Jh 9c]
-Dealt to RIKESH [Tc 8d]
-Dealt to CT [6s 2h]
-Dealt to KOEGEL [Qc 7s]
-Dealt to THE MAYOR [Th 5h]
-Dealt to KALY [Qh 6c]
-ALEXEY: folds
-RIKESH: folds
-CT: folds
-KOEGEL: folds
-THE MAYOR: calls 30000
-KALY: checks
-*** FLOP *** [5d 3d 7d]
-THE MAYOR: checks
-KALY: checks
-*** TURN *** [5d 3d 7d] [2d]
-THE MAYOR: checks
-KALY: checks
-*** RIVER *** [5d 3d 7d 2d] [Ad]
-THE MAYOR: checks
-KALY: checks
-*** SUMMARY ***
-Board [5d 3d 7d 2d Ad]
-Seat 1: ALEXEY showed [Jh 9c]
-Seat 2: RIKESH showed [Tc 8d]
-Seat 3: CT showed [6s 2h]
-Seat 4: KOEGEL showed [Qc 7s]
-Seat 5: THE MAYOR showed [Th 5h]
-Seat 6: KALY showed [Qh 6c]
-
 PokerStars Hand #80_IeCQvWPk-0022: Tournament #1, $100,000GTD Kickoff | Trailblazer Poker Tour | TCH Dallas - Level I (30000/60000) - video 2832s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: RIKESH (3390000 in chips)
@@ -1845,35 +1803,6 @@ Seat 1: KOEGEL showed [Tc 5h]
 Seat 2: ALEXEY showed [Kd 7s]
 Seat 3: RIKESH showed [9d 3d]
 Seat 4: CT showed [Kh 6c]
-
-PokerStars Hand #80_IeCQvWPk-0051: Tournament #1, $100,000GTD Kickoff | Trailblazer Poker Tour | TCH Dallas - Level I (50000/100000) - video 6154s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: ALEXEY (2010000 in chips)
-Seat 2: RIKESH (5345000 in chips)
-Seat 3: CT (2915000 in chips)
-Seat 4: KOEGEL (4360000 in chips)
-KOEGEL: posts the ante 100000
-CT: posts small blind 50000
-KOEGEL: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to ALEXEY [9s 5h]
-Dealt to RIKESH [Js 8d]
-Dealt to CT [Ad Jc]
-Dealt to KOEGEL [Ah Jd]
-ALEXEY: folds
-RIKESH: folds
-CT: raises 200000 to 200000
-KOEGEL: raises 2915000 to 2915000 and is all-in
-CT: calls 2715000 and is all-in
-*** FLOP *** [Th 3h 4s]
-*** TURN *** [Th 3h 4s] [8h]
-*** RIVER *** [Th 3h 4s 8h] [Td]
-*** SUMMARY ***
-Board [Th 3h 4s 8h Td]
-Seat 1: ALEXEY showed [9s 5h]
-Seat 2: RIKESH showed [Js 8d]
-Seat 3: CT showed [Ad Jc]
-Seat 4: KOEGEL showed [Ah Jd]
 
 PokerStars Hand #80_IeCQvWPk-0052: Tournament #1, $100,000GTD Kickoff | Trailblazer Poker Tour | TCH Dallas - Level I (50000/100000) - video 6233s
 Table 'tch' 9-max Seat #2 is the button

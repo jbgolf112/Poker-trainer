@@ -1790,41 +1790,6 @@ Seat 3: KOEGEL showed [7d 6d]
 Seat 4: KEVIN H showed [Ac Td]
 Seat 5: BILOL showed [9c 5c]
 
-PokerStars Hand #tDySqyY6n0k-0049: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/30000) - video 5410s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: JD (445000 in chips)
-Seat 2: KOEGEL (900000 in chips)
-Seat 3: KEVIN H (375000 in chips)
-Seat 4: BILOL (1485000 in chips)
-Seat 5: CASEY (400000 in chips)
-CASEY: posts the ante 30000
-BILOL: posts small blind 15000
-CASEY: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to JD [9d 2c]
-Dealt to KOEGEL [Kh 8c]
-Dealt to BILOL [Ah 9h]
-Dealt to CASEY [Ad Qc]
-JD: folds
-KOEGEL: folds
-KEVIN H: folds
-BILOL: calls 15000
-CASEY: raises 370000 to 370000 and is all-in
-BILOL: calls 340000
-*** FLOP *** [4s 2h 3d]
-BILOL: checks
-*** TURN *** [4s 2h 3d] [5c]
-BILOL: checks
-*** RIVER *** [4s 2h 3d 5c] [8h]
-BILOL: checks
-*** SUMMARY ***
-Board [4s 2h 3d 5c 8h]
-Seat 1: JD showed [9d 2c]
-Seat 2: KOEGEL showed [Kh 8c]
-Seat 3: KEVIN H
-Seat 4: BILOL showed [Ah 9h]
-Seat 5: CASEY showed [Ad Qc]
-
 PokerStars Hand #tDySqyY6n0k-0050: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/30000) - video 5511s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: KOEGEL (900000 in chips)
@@ -2137,35 +2102,6 @@ KOEGEL: checks
 Board [2c 9h Kd Ad 3d]
 Seat 1: KOEGEL showed [6s 3s]
 Seat 2: BILOL showed [Qc 5h]
-
-PokerStars Hand #tDySqyY6n0k-0062: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (20000/40000) - video 7374s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: BILOL (2085000 in chips)
-Seat 2: KOEGEL (1520000 in chips)
-KOEGEL: posts the ante 40000
-BILOL: posts small blind 20000
-KOEGEL: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to BILOL [Kd Jd]
-Dealt to KOEGEL [Kh Qd]
-BILOL: raises 100000 to 100000
-KOEGEL: calls 60000
-*** FLOP *** [2h Td Jc]
-KOEGEL: checks
-BILOL: bets 40000
-KOEGEL: calls 40000
-*** TURN *** [2h Td Jc] [3c]
-KOEGEL: checks
-BILOL: checks
-BILOL: bets 75000
-KOEGEL: calls 75000
-*** RIVER *** [2h Td Jc 3c] [Tc]
-KOEGEL: bets 200000
-BILOL: calls 200000
-*** SUMMARY ***
-Board [2h Td Jc 3c Tc]
-Seat 1: BILOL showed [Kd Jd]
-Seat 2: KOEGEL showed [Kh Qd]
 
 PokerStars Hand #tDySqyY6n0k-0063: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (20000/40000) - video 7607s
 Table 'tch' 9-max Seat #1 is the button
@@ -2557,27 +2493,6 @@ BILOL: folds
 *** SUMMARY ***
 Seat 1: KOEGEL showed [4c 2d]
 Seat 2: BILOL showed [Th 5d]
-
-PokerStars Hand #tDySqyY6n0k-0083: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (20000/40000) - video 8660s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: BILOL (2375000 in chips)
-Seat 2: KOEGEL (1230000 in chips)
-KOEGEL: posts the ante 40000
-BILOL: posts small blind 20000
-KOEGEL: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to BILOL [Ks Qd]
-Dealt to KOEGEL [Qc 7d]
-BILOL: raises 120000 to 120000
-KOEGEL: calls 80000
-*** FLOP *** [2d 9c Jh]
-KOEGEL: checks
-BILOL: bets 125000
-KOEGEL: folds
-*** SUMMARY ***
-Board [2d 9c Jh]
-Seat 1: BILOL showed [Ks Qd]
-Seat 2: KOEGEL showed [Qc 7d]
 
 PokerStars Hand #tDySqyY6n0k-0084: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (25000/50000) - video 8914s
 Table 'tch' 9-max Seat #1 is the button

@@ -216,45 +216,6 @@ Seat 6: ANGEL L showed [Qs 7c]
 Seat 7: SENO showed [Qd 8s]
 Seat 8: FRAN
 
-PokerStars Hand #6ov0_e4y5Fk-0006: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (20000/40000) - video 1694s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: PARTNER (1730000 in chips)
-Seat 2: DANIEL (325000 in chips)
-Seat 3: OCTAVIO (620000 in chips)
-Seat 4: ZAMORA (1080000 in chips)
-Seat 5: ANGEL L (385000 in chips)
-Seat 6: SENO (1690000 in chips)
-Seat 7: FRAN (770000 in chips)
-Seat 8: RAFAEL (870000 in chips)
-RAFAEL: posts the ante 40000
-FRAN: posts small blind 20000
-RAFAEL: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to PARTNER [Jh 6c]
-Dealt to OCTAVIO [As 7s]
-Dealt to ZAMORA [Ad 7d]
-Dealt to ANGEL L [Kh Kd]
-Dealt to SENO [Ah 2h]
-PARTNER: folds
-DANIEL: folds
-OCTAVIO: raises 80000 to 80000
-ZAMORA: calls 80000
-ANGEL L: folds
-SENO: raises 385000 to 385000
-FRAN: folds
-RAFAEL: folds
-OCTAVIO: folds
-ZAMORA: folds
-*** SUMMARY ***
-Seat 1: PARTNER showed [Jh 6c]
-Seat 2: DANIEL
-Seat 3: OCTAVIO showed [As 7s]
-Seat 4: ZAMORA showed [Ad 7d]
-Seat 5: ANGEL L showed [Kh Kd]
-Seat 6: SENO showed [Ah 2h]
-Seat 7: FRAN
-Seat 8: RAFAEL
-
 PokerStars Hand #6ov0_e4y5Fk-0007: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (20000/40000) - video 1833s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: DANIEL (325000 in chips)
@@ -1725,36 +1686,6 @@ Seat 1: PARTNER showed [Tc 2s]
 Seat 2: ZAMORA showed [Kc 4d]
 Seat 3: SENO showed [9s 5c]
 
-PokerStars Hand #6ov0_e4y5Fk-0049: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (50000/100000) - video 9201s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: ZAMORA (375000 in chips)
-Seat 2: SENO (3290000 in chips)
-Seat 3: PARTNER (3760000 in chips)
-PARTNER: posts the ante 100000
-SENO: posts small blind 50000
-PARTNER: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to ZAMORA [6d 5s]
-Dealt to SENO [7d 4s]
-Dealt to PARTNER [9c 5d]
-ZAMORA: folds
-SENO: calls 50000
-PARTNER: checks
-*** FLOP *** [As Ac Ks]
-SENO: checks
-PARTNER: checks
-*** TURN *** [As Ac Ks] [2s]
-SENO: checks
-PARTNER: checks
-*** RIVER *** [As Ac Ks 2s] [Qh]
-SENO: bets 200000
-PARTNER: folds
-*** SUMMARY ***
-Board [As Ac Ks 2s Qh]
-Seat 1: ZAMORA showed [6d 5s]
-Seat 2: SENO showed [7d 4s]
-Seat 3: PARTNER showed [9c 5d]
-
 PokerStars Hand #6ov0_e4y5Fk-0050: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (50000/100000) - video 9820s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: SENO (3680000 in chips)
@@ -1851,48 +1782,6 @@ SENO: calls 200000
 Board [As 9c Ad 3c 7d]
 Seat 1: PARTNER showed [Tc 7s]
 Seat 2: SENO showed [Kh 8c]
-
-PokerStars Hand #6ov0_e4y5Fk-0054: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (50000/100000) - video 10278s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: SENO (3890000 in chips)
-Seat 2: PARTNER (3540000 in chips)
-PARTNER: posts the ante 100000
-SENO: posts small blind 50000
-PARTNER: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to SENO [Ac 8c]
-Dealt to PARTNER [Qc 8h]
-SENO: calls 50000
-PARTNER: checks
-*** FLOP *** [6h Ad 9c]
-PARTNER: checks
-SENO: bets 150000
-PARTNER: folds
-*** SUMMARY ***
-Board [6h Ad 9c]
-Seat 1: SENO showed [Ac 8c]
-Seat 2: PARTNER showed [Qc 8h]
-
-PokerStars Hand #6ov0_e4y5Fk-0055: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (75000/150000) - video 10465s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: SENO (4390000 in chips)
-Seat 2: PARTNER (3040000 in chips)
-PARTNER: posts the ante 150000
-SENO: posts small blind 75000
-PARTNER: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to SENO [9h 8h]
-Dealt to PARTNER [Jc 6c]
-SENO: raises 300000 to 300000
-PARTNER: calls 150000
-*** FLOP *** [7d 3s 8s]
-PARTNER: checks
-SENO: bets 175000
-PARTNER: folds
-*** SUMMARY ***
-Board [7d 3s 8s]
-Seat 1: SENO showed [9h 8h]
-Seat 2: PARTNER showed [Jc 6c]
 
 PokerStars Hand #6ov0_e4y5Fk-0056: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (75000/150000) - video 10567s
 Table 'tch' 9-max Seat #1 is the button
@@ -2051,27 +1940,6 @@ PARTNER: folds
 *** SUMMARY ***
 Seat 1: PARTNER showed [9h 6c]
 Seat 2: SENO showed [Jd 9d]
-
-PokerStars Hand #6ov0_e4y5Fk-0064: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (75000/150000) - video 11205s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: SENO (5950000 in chips)
-Seat 2: PARTNER (1480000 in chips)
-PARTNER: posts the ante 150000
-SENO: posts small blind 75000
-PARTNER: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to SENO [8d 2c]
-Dealt to PARTNER [Tc 2h]
-SENO: calls 75000
-PARTNER: checks
-*** FLOP *** [2d Ad Js]
-PARTNER: bets 250000
-SENO: raises 1179000 to 1179000 and is all-in
-PARTNER: folds
-*** SUMMARY ***
-Board [2d Ad Js]
-Seat 1: SENO showed [8d 2c]
-Seat 2: PARTNER showed [Tc 2h]
 
 PokerStars Hand #6ov0_e4y5Fk-0065: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (75000/150000) - video 11602s
 Table 'tch' 9-max Seat #1 is the button

@@ -1015,44 +1015,6 @@ Seat 3: KLS showed [8c 6c]
 Seat 4: DAMON D showed [Kc 9s]
 Seat 5: AJ showed [Ac 2s]
 
-PokerStars Hand #Kmuvgoio6YA-0026: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (50000/100000) - video 3255s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: PATRICK C (2430000 in chips)
-Seat 2: KLS (2410000 in chips)
-Seat 3: DAMON D (1770000 in chips)
-Seat 4: AJ (1055000 in chips)
-Seat 5: DARRYL S (5660000 in chips)
-DARRYL S: posts the ante 100000
-AJ: posts small blind 50000
-DARRYL S: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to PATRICK C [7c 5s]
-Dealt to KLS [8c 3c]
-Dealt to DAMON D [Ks 9c]
-Dealt to AJ [5c 3d]
-Dealt to DARRYL S [Kd 8d]
-PATRICK C: folds
-KLS: folds
-DAMON D: raises 300000 to 300000
-AJ: folds
-DARRYL S: calls 200000
-*** FLOP *** [6h 4s Qc]
-DARRYL S: checks
-DAMON D: checks
-*** TURN *** [6h 4s Qc] [4h]
-DARRYL S: checks
-DAMON D: checks
-*** RIVER *** [6h 4s Qc 4h] [Ad]
-DARRYL S: checks
-DAMON D: checks
-*** SUMMARY ***
-Board [6h 4s Qc 4h Ad]
-Seat 1: PATRICK C showed [7c 5s]
-Seat 2: KLS showed [8c 3c]
-Seat 3: DAMON D showed [Ks 9c]
-Seat 4: AJ showed [5c 3d]
-Seat 5: DARRYL S showed [Kd 8d]
-
 PokerStars Hand #Kmuvgoio6YA-0027: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (50000/100000) - video 3355s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: KLS (2410000 in chips)

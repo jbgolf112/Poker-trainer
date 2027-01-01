@@ -2534,33 +2534,6 @@ Board [5c Kd Kc]
 Seat 1: SHORR showed [7d 6h]
 Seat 2: WILSON showed [Jd 2s]
 
-PokerStars Hand #q4oFM3e3TsY-0103: Tournament #1, $210,000 to the Champion! Big Huni, Shannon Shorr, Darren Elias at PokerGO Cup #6! - Level I (75000/150000) - video 15270s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: WILSON (2100000 in chips)
-Seat 2: SHORR (6650000 in chips)
-SHORR: posts the ante 150000
-WILSON: posts small blind 75000
-SHORR: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to WILSON [4c 3c]
-Dealt to SHORR [3d 2h]
-WILSON: calls 75000
-SHORR: raises 500000 to 500000
-WILSON: calls 350000
-*** FLOP *** [3h Tc 8c]
-SHORR: checks
-WILSON: checks
-*** TURN *** [3h Tc 8c] [As]
-SHORR: bets 400000
-WILSON: calls 400000
-*** RIVER *** [3h Tc 8c As] [Td]
-SHORR: checks
-WILSON: checks
-*** SUMMARY ***
-Board [3h Tc 8c As Td]
-Seat 1: WILSON showed [4c 3c]
-Seat 2: SHORR showed [3d 2h]
-
 PokerStars Hand #q4oFM3e3TsY-0104: Tournament #1, $210,000 to the Champion! Big Huni, Shannon Shorr, Darren Elias at PokerGO Cup #6! - Level I (75000/150000) - video 15482s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SHORR (6575000 in chips)

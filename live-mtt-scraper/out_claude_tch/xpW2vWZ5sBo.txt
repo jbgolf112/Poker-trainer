@@ -1391,37 +1391,6 @@ Seat 2: KEITH showed [3h 2d]
 Seat 3: JUNE showed [9s 7h]
 Seat 4: JOEY showed [6c 4c]
 
-PokerStars Hand #xpW2vWZ5sBo-0041: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (30000/60000) - video 5815s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: KEITH (1105000 in chips)
-Seat 2: JUNE (1460000 in chips)
-Seat 3: JOEY (4445000 in chips)
-Seat 4: YANG (2095000 in chips)
-YANG: posts the ante 60000
-JOEY: posts small blind 30000
-YANG: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to KEITH [Kc 3c]
-Dealt to JUNE [Th 2c]
-Dealt to JOEY [Td 4d]
-Dealt to YANG [8d 4c]
-KEITH: folds
-JUNE: folds
-JOEY: calls 30000
-YANG: checks
-*** FLOP *** [3s 5h 9d]
-JOEY: checks
-YANG: checks
-*** TURN *** [3s 5h 9d] [Ad]
-JOEY: bets 75000
-YANG: calls 75000
-*** SUMMARY ***
-Board [3s 5h 9d Ad]
-Seat 1: KEITH showed [Kc 3c]
-Seat 2: JUNE showed [Th 2c]
-Seat 3: JOEY showed [Td 4d]
-Seat 4: YANG showed [8d 4c]
-
 PokerStars Hand #xpW2vWZ5sBo-0042: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (30000/60000) - video 5889s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: JUNE (1460000 in chips)
@@ -2080,31 +2049,6 @@ Seat 1: JUNE showed [Js Jc]
 Seat 2: JOEY showed [7d 2c]
 Seat 3: YANG showed [Kd Td]
 
-PokerStars Hand #xpW2vWZ5sBo-0070: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (40000/80000) - video 9633s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JOEY (5865000 in chips)
-Seat 2: YANG (3240000 in chips)
-YANG: posts the ante 80000
-JOEY: posts small blind 40000
-YANG: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to JOEY [Th 7c]
-Dealt to YANG [8h 2d]
-JOEY: calls 40000
-YANG: checks
-*** FLOP *** [9c 9h 5d]
-YANG: checks
-JOEY: checks
-*** TURN *** [9c 9h 5d] [2s]
-YANG: checks
-JOEY: checks
-YANG: bets 80000
-JOEY: folds
-*** SUMMARY ***
-Board [9c 9h 5d 2s]
-Seat 1: JOEY showed [Th 7c]
-Seat 2: YANG showed [8h 2d]
-
 PokerStars Hand #xpW2vWZ5sBo-0071: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (40000/80000) - video 9874s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: YANG (2860000 in chips)
@@ -2227,26 +2171,6 @@ JOEY: calls 110000
 Board [Ks Jc 9d 5h 6c]
 Seat 1: JOEY showed [Ac 9s]
 Seat 2: YANG showed [Kd 6s]
-
-PokerStars Hand #xpW2vWZ5sBo-0077: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (40000/80000) - video 10447s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JOEY (5210000 in chips)
-Seat 2: YANG (3895000 in chips)
-YANG: posts the ante 80000
-JOEY: posts small blind 40000
-YANG: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to JOEY [Ad 6s]
-Dealt to YANG [As 4d]
-JOEY: raises 175000 to 175000
-YANG: calls 95000
-*** FLOP *** [3s 4s Kc]
-YANG: bets 125000
-JOEY: folds
-*** SUMMARY ***
-Board [3s 4s Kc]
-Seat 1: JOEY showed [Ad 6s]
-Seat 2: YANG showed [As 4d]
 
 PokerStars Hand #xpW2vWZ5sBo-0078: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (40000/80000) - video 10641s
 Table 'tch' 9-max Seat #1 is the button

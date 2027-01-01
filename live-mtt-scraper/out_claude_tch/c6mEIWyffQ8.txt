@@ -1838,57 +1838,6 @@ Seat 7: ESSA showed [8s 5s]
 Seat 8: GRACE S showed [6c 2d]
 Seat 9: GIL showed [Ts 7c]
 
-PokerStars Hand #c6mEIWyffQ8-0040: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (80000/160000) - video 4337s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: DAVID (3060000 in chips)
-Seat 2: RALPH P (5800000 in chips)
-Seat 3: JP (6180000 in chips)
-Seat 4: ANDREW (3830000 in chips)
-Seat 5: DANNY BOY (815000 in chips)
-Seat 6: ESSA (4300000 in chips)
-Seat 7: GRACE S (2820000 in chips)
-Seat 8: GIL (8310000 in chips)
-Seat 9: JACK V (1020000 in chips)
-JACK V: posts the ante 160000
-GIL: posts small blind 80000
-JACK V: posts big blind 160000
-*** HOLE CARDS ***
-Dealt to DAVID [6s 4c]
-Dealt to RALPH P [7s 5d]
-Dealt to ANDREW [8h 6d]
-Dealt to DANNY BOY [8d 2h]
-Dealt to ESSA [8c 3h]
-Dealt to GRACE S [Ad Jc]
-Dealt to GIL [Qd 9s]
-Dealt to JACK V [Ac Qh]
-DAVID: folds
-RALPH P: folds
-JP: folds
-ANDREW: folds
-DANNY BOY: folds
-ESSA: folds
-GRACE S: raises 400000 to 400000
-GIL: folds
-JACK V: raises 860000 to 860000 and is all-in
-GRACE S: calls 460000
-*** FLOP *** [Kh 5h Th]
-GRACE S: checks
-*** TURN *** [Kh 5h Th] [Td]
-GRACE S: checks
-*** RIVER *** [Kh 5h Th Td] [Tc]
-GRACE S: checks
-*** SUMMARY ***
-Board [Kh 5h Th Td Tc]
-Seat 1: DAVID showed [6s 4c]
-Seat 2: RALPH P showed [7s 5d]
-Seat 3: JP
-Seat 4: ANDREW showed [8h 6d]
-Seat 5: DANNY BOY showed [8d 2h]
-Seat 6: ESSA showed [8c 3h]
-Seat 7: GRACE S showed [Ad Jc]
-Seat 8: GIL showed [Qd 9s]
-Seat 9: JACK V showed [Ac Qh]
-
 PokerStars Hand #c6mEIWyffQ8-0041: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (80000/160000) - video 4454s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: RALPH P (5800000 in chips)
@@ -3552,33 +3501,6 @@ Seat 2: GRACE S showed [Qd 2d]
 Seat 3: GIL showed [Jh 7h]
 Seat 4: DAVID showed [Ac 4d]
 Seat 5: RALPH P showed [Kc 4s]
-
-PokerStars Hand #c6mEIWyffQ8-0084: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 9069s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: GRACE S (3000000 in chips)
-Seat 2: GIL (7410000 in chips)
-Seat 3: DAVID (4450000 in chips)
-Seat 4: RALPH P (11230000 in chips)
-Seat 5: ESSA (10000000 in chips)
-ESSA: posts the ante 250000
-RALPH P: posts small blind 125000
-ESSA: posts big blind 250000
-*** HOLE CARDS ***
-Dealt to GRACE S [Ks Qh]
-Dealt to DAVID [Kh Js]
-Dealt to RALPH P [Kc 8c]
-Dealt to ESSA [Jc 9h]
-GRACE S: raises 3000000 to 3000000 and is all-in
-GIL: folds
-DAVID: folds
-RALPH P: folds
-ESSA: calls 2750000
-*** SUMMARY ***
-Seat 1: GRACE S showed [Ks Qh]
-Seat 2: GIL
-Seat 3: DAVID showed [Kh Js]
-Seat 4: RALPH P showed [Kc 8c]
-Seat 5: ESSA showed [Jc 9h]
 
 PokerStars Hand #c6mEIWyffQ8-0085: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 9187s
 Table 'tch' 9-max Seat #3 is the button

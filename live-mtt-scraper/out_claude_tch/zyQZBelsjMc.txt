@@ -2880,22 +2880,6 @@ CACHISA: folds
 Seat 1: CACHISA showed [Tc 8d]
 Seat 2: MELINDA showed [8s 3d]
 
-PokerStars Hand #zyQZBelsjMc-0084: Tournament #1, $50,000GTD Ladies Event Final Table | WSOPC | TCH Social Austin - Level I (25000/50000) - video 11790s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: MELINDA (1895000 in chips)
-Seat 2: CACHISA (665000 in chips)
-CACHISA: posts the ante 50000
-MELINDA: posts small blind 25000
-CACHISA: posts big blind 50000
-*** HOLE CARDS ***
-Dealt to MELINDA [Ac Qh]
-Dealt to CACHISA [Ts 2d]
-MELINDA: raises 150000 to 150000
-CACHISA: folds
-*** SUMMARY ***
-Seat 1: MELINDA showed [Ac Qh]
-Seat 2: CACHISA showed [Ts 2d]
-
 PokerStars Hand #zyQZBelsjMc-0085: Tournament #1, $50,000GTD Ladies Event Final Table | WSOPC | TCH Social Austin - Level I (25000/50000) - video 11881s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: MELINDA (2020000 in chips)
@@ -2932,27 +2916,6 @@ MELINDA: folds
 Board [6s 6h Kd]
 Seat 1: CACHISA showed [Kc Qh]
 Seat 2: MELINDA showed [Qs 7d]
-
-PokerStars Hand #zyQZBelsjMc-0087: Tournament #1, $50,000GTD Ladies Event Final Table | WSOPC | TCH Social Austin - Level I (25000/50000) - video 12081s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: MELINDA (1870000 in chips)
-Seat 2: CACHISA (690000 in chips)
-CACHISA: posts the ante 50000
-MELINDA: posts small blind 25000
-CACHISA: posts big blind 50000
-*** HOLE CARDS ***
-Dealt to MELINDA [9d 4s]
-Dealt to CACHISA [Qs 4c]
-MELINDA: calls 25000
-CACHISA: checks
-*** FLOP *** [9s 7c 3h]
-CACHISA: checks
-MELINDA: bets 100000
-CACHISA: folds
-*** SUMMARY ***
-Board [9s 7c 3h]
-Seat 1: MELINDA showed [9d 4s]
-Seat 2: CACHISA showed [Qs 4c]
 
 PokerStars Hand #zyQZBelsjMc-0088: Tournament #1, $50,000GTD Ladies Event Final Table | WSOPC | TCH Social Austin - Level I (25000/50000) - video 12231s
 Table 'tch' 9-max Seat #1 is the button

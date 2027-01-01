@@ -369,51 +369,6 @@ Seat 6: VJ showed [8h 6c]
 Seat 7: ARNOLD showed [6h 3c]
 Seat 8: ABRAHAM showed [8c 6s]
 
-PokerStars Hand #r3g14i_xcrI-0009: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (20000/40000) - video 2022s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: GRAY (975000 in chips)
-Seat 2: JACK (970000 in chips)
-Seat 3: RANDI (265000 in chips)
-Seat 4: HASSAM (2665000 in chips)
-Seat 5: VJ (340000 in chips)
-Seat 6: ARNOLD (290000 in chips)
-Seat 7: ABRAHAM (1220000 in chips)
-Seat 8: QUAD J (595000 in chips)
-QUAD J: posts the ante 40000
-ABRAHAM: posts small blind 20000
-QUAD J: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to GRAY [4s 4c]
-Dealt to JACK [7h 2h]
-Dealt to RANDI [As 3d]
-Dealt to HASSAM [7d 2s]
-Dealt to VJ [Ah Ac]
-Dealt to ARNOLD [Jh 7s]
-Dealt to ABRAHAM [9h 9c]
-Dealt to QUAD J [5d 4d]
-GRAY: folds
-JACK: folds
-RANDI: raises 265000 to 265000 and is all-in
-HASSAM: folds
-VJ: calls 265000
-ARNOLD: folds
-ABRAHAM: raises 555000 to 555000 and is all-in
-QUAD J: folds
-VJ: calls 75000 and is all-in
-*** FLOP *** [8c Kh 6h]
-*** TURN *** [8c Kh 6h] [3c]
-*** RIVER *** [8c Kh 6h 3c] [3s]
-*** SUMMARY ***
-Board [8c Kh 6h 3c 3s]
-Seat 1: GRAY showed [4s 4c]
-Seat 2: JACK showed [7h 2h]
-Seat 3: RANDI showed [As 3d]
-Seat 4: HASSAM showed [7d 2s]
-Seat 5: VJ showed [Ah Ac]
-Seat 6: ARNOLD showed [Jh 7s]
-Seat 7: ABRAHAM showed [9h 9c]
-Seat 8: QUAD J showed [5d 4d]
-
 PokerStars Hand #r3g14i_xcrI-0010: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (20000/40000) - video 2180s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: JACK (970000 in chips)
@@ -1736,39 +1691,6 @@ Seat 1: HASSAM showed [Kd 4s]
 Seat 2: GRAY showed [5h 4c]
 Seat 3: JACK showed [Td 2c]
 
-PokerStars Hand #r3g14i_xcrI-0053: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 6508s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: GRAY (1170000 in chips)
-Seat 2: JACK (1610000 in chips)
-Seat 3: HASSAM (4445000 in chips)
-HASSAM: posts the ante 60000
-JACK: posts small blind 30000
-HASSAM: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to GRAY [Ah 3h]
-Dealt to JACK [Qc Td]
-Dealt to HASSAM [Kd 7c]
-GRAY: raises 155000 to 155000
-JACK: calls 125000
-HASSAM: calls 95000
-*** FLOP *** [Kc Kh 9d]
-JACK: checks
-HASSAM: checks
-GRAY: bets 185000
-JACK: folds
-HASSAM: calls 185000
-*** TURN *** [Kc Kh 9d] [8c]
-HASSAM: checks
-GRAY: checks
-*** RIVER *** [Kc Kh 9d 8c] [3s]
-HASSAM: bets 285000
-GRAY: calls 285000
-*** SUMMARY ***
-Board [Kc Kh 9d 8c 3s]
-Seat 1: GRAY showed [Ah 3h]
-Seat 2: JACK showed [Qc Td]
-Seat 3: HASSAM showed [Kd 7c]
-
 PokerStars Hand #r3g14i_xcrI-0054: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 6734s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JACK (1455000 in chips)
@@ -2291,34 +2213,6 @@ Seat 1: JACK showed [Jd 9d]
 Seat 2: HASSAM showed [Td 4s]
 Seat 3: GRAY showed [Th 4c]
 
-PokerStars Hand #r3g14i_xcrI-0077: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 8514s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: HASSAM (4735000 in chips)
-Seat 2: GRAY (660000 in chips)
-Seat 3: JACK (2445000 in chips)
-JACK: posts the ante 80000
-GRAY: posts small blind 40000
-JACK: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to HASSAM [Ks Jc]
-Dealt to GRAY [9d 7c]
-Dealt to JACK [2h 2c]
-HASSAM: raises 200000 to 200000
-GRAY: folds
-JACK: calls 120000
-*** FLOP *** [8c 6s 6c]
-JACK: checks
-HASSAM: checks
-*** TURN *** [8c 6s 6c] [Ah]
-JACK: checks
-HASSAM: bets 250000
-JACK: raises 2165000 to 2165000 and is all-in
-*** SUMMARY ***
-Board [8c 6s 6c Ah]
-Seat 1: HASSAM showed [Ks Jc]
-Seat 2: GRAY showed [9d 7c]
-Seat 3: JACK showed [2h 2c]
-
 PokerStars Hand #r3g14i_xcrI-0078: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 8630s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: GRAY (620000 in chips)
@@ -2358,27 +2252,6 @@ GRAY: folds
 Seat 1: JACK showed [8s 8d]
 Seat 2: HASSAM showed [9h 7s]
 Seat 3: GRAY showed [7d 2c]
-
-PokerStars Hand #r3g14i_xcrI-0080: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 8759s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: HASSAM (4855000 in chips)
-Seat 2: GRAY (660000 in chips)
-Seat 3: JACK (2325000 in chips)
-JACK: posts the ante 80000
-GRAY: posts small blind 40000
-JACK: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to HASSAM [6d 6c]
-Dealt to GRAY [Ks Kh]
-Dealt to JACK [Qs Jc]
-HASSAM: raises 200000 to 200000
-GRAY: raises 660000 to 660000 and is all-in
-JACK: folds
-HASSAM: folds
-*** SUMMARY ***
-Seat 1: HASSAM showed [6d 6c]
-Seat 2: GRAY showed [Ks Kh]
-Seat 3: JACK showed [Qs Jc]
 
 PokerStars Hand #r3g14i_xcrI-0081: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 9505s
 Table 'tch' 9-max Seat #1 is the button

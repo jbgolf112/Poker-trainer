@@ -2266,23 +2266,6 @@ CHUNG: folds
 Seat 1: CHUNG showed [8d 4c]
 Seat 2: PAUL
 
-PokerStars Hand #UuYAKU34qw8-0065: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 7952s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: PAUL (7110000 in chips)
-Seat 2: CHUNG (2285000 in chips)
-CHUNG: posts the ante 150000
-PAUL: posts small blind 75000
-CHUNG: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to PAUL [Qc 9d]
-Dealt to CHUNG [As Kd]
-PAUL: calls 75000
-CHUNG: raises 2135000 to 2135000 and is all-in
-PAUL: folds
-*** SUMMARY ***
-Seat 1: PAUL showed [Qc 9d]
-Seat 2: CHUNG showed [As Kd]
-
 PokerStars Hand #UuYAKU34qw8-0066: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 8625s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUNG (1685000 in chips)
@@ -2328,21 +2311,6 @@ CHUNG: folds
 Board [8d Qs Kd 3c]
 Seat 1: CHUNG showed [Ts 9d]
 Seat 2: PAUL showed [Ks 4s]
-
-PokerStars Hand #UuYAKU34qw8-0068: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 8855s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: PAUL (8510000 in chips)
-Seat 2: CHUNG (885000 in chips)
-CHUNG: posts the ante 200000
-PAUL: posts small blind 100000
-CHUNG: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to PAUL [Qc 9s]
-PAUL: raises 700000 to 700000
-CHUNG: folds
-*** SUMMARY ***
-Seat 1: PAUL showed [Qc 9s]
-Seat 2: CHUNG
 
 PokerStars Hand #UuYAKU34qw8-0069: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 9203s
 Table 'tch' 9-max Seat #1 is the button

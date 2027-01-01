@@ -252,56 +252,6 @@ Seat 6: JOSHUA showed [Qd 4h]
 Seat 7: WILLIAM showed [Js 5c]
 Seat 8: CEDRIC showed [Ah 5h]
 
-PokerStars Hand #YK0WN0102D4-0007: Tournament #1, $25,000GTD Donkey Derby Final Table | TCH LIVE Dallas - Level I (10000/20000) - video 647s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: GLENN (610000 in chips)
-Seat 2: IZZY (285000 in chips)
-Seat 3: BHANUTEJA (630000 in chips)
-Seat 4: STEPHEN (295000 in chips)
-Seat 5: JOSHUA (770000 in chips)
-Seat 6: WILLIAM (1285000 in chips)
-Seat 7: CEDRIC (570000 in chips)
-Seat 8: JAMES (500000 in chips)
-JAMES: posts the ante 20000
-CEDRIC: posts small blind 10000
-JAMES: posts big blind 20000
-*** HOLE CARDS ***
-Dealt to GLENN [Ah Tc]
-Dealt to IZZY [Ac 5c]
-Dealt to BHANUTEJA [Jd 9c]
-Dealt to JOSHUA [7s 6h]
-Dealt to WILLIAM [6c 4d]
-Dealt to CEDRIC [Qc 8h]
-Dealt to JAMES [As Th]
-GLENN: raises 80000 to 80000
-IZZY: folds
-BHANUTEJA: folds
-STEPHEN: folds
-JOSHUA: folds
-WILLIAM: folds
-CEDRIC: folds
-JAMES: calls 60000
-*** FLOP *** [5h 4s Ad]
-JAMES: checks
-GLENN: bets 30000
-JAMES: calls 30000
-*** TURN *** [5h 4s Ad] [4h]
-JAMES: checks
-GLENN: checks
-*** RIVER *** [5h 4s Ad 4h] [5s]
-JAMES: checks
-GLENN: checks
-*** SUMMARY ***
-Board [5h 4s Ad 4h 5s]
-Seat 1: GLENN showed [Ah Tc]
-Seat 2: IZZY showed [Ac 5c]
-Seat 3: BHANUTEJA showed [Jd 9c]
-Seat 4: STEPHEN
-Seat 5: JOSHUA showed [7s 6h]
-Seat 6: WILLIAM showed [6c 4d]
-Seat 7: CEDRIC showed [Qc 8h]
-Seat 8: JAMES showed [As Th]
-
 PokerStars Hand #YK0WN0102D4-0008: Tournament #1, $25,000GTD Donkey Derby Final Table | TCH LIVE Dallas - Level I (10000/20000) - video 798s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: IZZY (285000 in chips)
@@ -2152,34 +2102,6 @@ Seat 1: WILLIAM showed [Ad 3s]
 Seat 2: CEDRIC showed [5d 3c]
 Seat 3: IZZY showed [Js Th]
 Seat 4: JOSHUA showed [Qc Jd]
-
-PokerStars Hand #YK0WN0102D4-0059: Tournament #1, $25,000GTD Donkey Derby Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 7391s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: CEDRIC (1040000 in chips)
-Seat 2: IZZY (365000 in chips)
-Seat 3: JOSHUA (1655000 in chips)
-Seat 4: WILLIAM (1875000 in chips)
-WILLIAM: posts the ante 60000
-JOSHUA: posts small blind 30000
-WILLIAM: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to CEDRIC [8h 6h]
-Dealt to IZZY [9d 8s]
-Dealt to JOSHUA [3d 2h]
-Dealt to WILLIAM [Ac 7c]
-CEDRIC: folds
-IZZY: folds
-JOSHUA: raises 120000 to 120000
-WILLIAM: calls 60000
-*** FLOP *** [8d 2d 3h]
-JOSHUA: bets 175000
-WILLIAM: folds
-*** SUMMARY ***
-Board [8d 2d 3h]
-Seat 1: CEDRIC showed [8h 6h]
-Seat 2: IZZY showed [9d 8s]
-Seat 3: JOSHUA showed [3d 2h]
-Seat 4: WILLIAM showed [Ac 7c]
 
 PokerStars Hand #YK0WN0102D4-0060: Tournament #1, $25,000GTD Donkey Derby Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 7848s
 Table 'tch' 9-max Seat #2 is the button

@@ -246,56 +246,6 @@ Seat 6: JUSTIN M showed [Jc 6d]
 Seat 7: THIAGO showed [Kh 6c]
 Seat 8: JAMES W showed [Th 2h]
 
-PokerStars Hand #bY0MMijOwJg-0007: Tournament #1, $25,000GTD Recovery Run Poker Tournament Final Table | TCH LIVE Dallas - Level I (15000/30000) - video 514s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: ZACH M (495000 in chips)
-Seat 2: TP (2570000 in chips)
-Seat 3: PHILLIP P (720000 in chips)
-Seat 4: JUSTIN W (650000 in chips)
-Seat 5: JUSTIN M (505000 in chips)
-Seat 6: THIAGO (880000 in chips)
-Seat 7: JAMES W (2410000 in chips)
-Seat 8: CHRIS F (600000 in chips)
-CHRIS F: posts the ante 30000
-JAMES W: posts small blind 15000
-CHRIS F: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to ZACH M [Jd 3c]
-Dealt to TP [8s 4c]
-Dealt to PHILLIP P [8d 5c]
-Dealt to JUSTIN W [5h 2d]
-Dealt to JUSTIN M [9d 5d]
-Dealt to THIAGO [Qs 4s]
-Dealt to JAMES W [Kc 2c]
-Dealt to CHRIS F [Kd 6c]
-ZACH M: folds
-TP: folds
-PHILLIP P: folds
-JUSTIN W: folds
-JUSTIN M: folds
-THIAGO: folds
-JAMES W: calls 15000
-CHRIS F: checks
-*** FLOP *** [Ks Jc 7d]
-JAMES W: bets 60000
-CHRIS F: calls 60000
-*** TURN *** [Ks Jc 7d] [8h]
-JAMES W: bets 100000
-CHRIS F: raises 480000 to 480000 and is all-in
-JAMES W: calls 380000
-*** RIVER *** [Ks Jc 7d 8h] [4h]
-JAMES W: checks
-*** SUMMARY ***
-Board [Ks Jc 7d 8h 4h]
-Seat 1: ZACH M showed [Jd 3c]
-Seat 2: TP showed [8s 4c]
-Seat 3: PHILLIP P showed [8d 5c]
-Seat 4: JUSTIN W showed [5h 2d]
-Seat 5: JUSTIN M showed [9d 5d]
-Seat 6: THIAGO showed [Qs 4s]
-Seat 7: JAMES W showed [Kc 2c]
-Seat 8: CHRIS F showed [Kd 6c]
-
 PokerStars Hand #bY0MMijOwJg-0008: Tournament #1, $25,000GTD Recovery Run Poker Tournament Final Table | TCH LIVE Dallas - Level I (15000/30000) - video 657s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: TP (2570000 in chips)

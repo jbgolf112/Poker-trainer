@@ -1373,32 +1373,6 @@ Seat 2: JAEWOO K showed [7d 4s]
 Seat 3: JOON P showed [Qd 8c]
 Seat 4: JESSICA R showed [Kc Jh]
 
-PokerStars Hand #iMMiPk0SY-w-0040: Tournament #1, $500,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (250000/500000) - video 8335s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: JAEWOO K (14825000 in chips)
-Seat 2: JOON P (25400000 in chips)
-Seat 3: JESSICA R (19350000 in chips)
-Seat 4: HAYDEN H (17450000 in chips)
-HAYDEN H: posts the ante 500000
-JESSICA R: posts small blind 250000
-HAYDEN H: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to JAEWOO K [7c 6d]
-Dealt to JOON P [As Ts]
-Dealt to HAYDEN H [Qs 6h]
-JAEWOO K: raises 1000000 to 1000000
-JOON P: folds
-HAYDEN H: calls 500000
-JESSICA R: folds
-*** FLOP *** [7h 5h 6c]
-HAYDEN H: checks
-*** SUMMARY ***
-Board [7h 5h 6c]
-Seat 1: JAEWOO K showed [7c 6d]
-Seat 2: JOON P showed [As Ts]
-Seat 3: JESSICA R
-Seat 4: HAYDEN H showed [Qs 6h]
-
 PokerStars Hand #iMMiPk0SY-w-0041: Tournament #1, $500,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (250000/500000) - video 8425s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: JOON P (27150000 in chips)
@@ -1488,41 +1462,6 @@ Seat 2: JAEWOO K showed [Jd 5s]
 Seat 3: JOON P showed [6c 5d]
 Seat 4: JESSICA R showed [8h 2c]
 
-PokerStars Hand #iMMiPk0SY-w-0044: Tournament #1, $500,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (250000/500000) - video 8784s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: JAEWOO K (13275000 in chips)
-Seat 2: JOON P (24750000 in chips)
-Seat 3: JESSICA R (20500000 in chips)
-Seat 4: HAYDEN H (18500000 in chips)
-HAYDEN H: posts the ante 500000
-JESSICA R: posts small blind 250000
-HAYDEN H: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to JAEWOO K [8d 6d]
-Dealt to JOON P [Qs 5s]
-Dealt to JESSICA R [As 6c]
-Dealt to HAYDEN H [Ks 8h]
-JAEWOO K: folds
-JOON P: raises 1000000 to 1000000
-JESSICA R: calls 750000
-HAYDEN H: folds
-*** FLOP *** [Ac 7c Js]
-JESSICA R: checks
-JOON P: bets 1000000
-JESSICA R: calls 1000000
-*** TURN *** [Ac 7c Js] [Qc]
-JESSICA R: checks
-JOON P: checks
-*** RIVER *** [Ac 7c Js Qc] [3d]
-JESSICA R: checks
-JOON P: checks
-*** SUMMARY ***
-Board [Ac 7c Js Qc 3d]
-Seat 1: JAEWOO K showed [8d 6d]
-Seat 2: JOON P showed [Qs 5s]
-Seat 3: JESSICA R showed [As 6c]
-Seat 4: HAYDEN H showed [Ks 8h]
-
 PokerStars Hand #iMMiPk0SY-w-0045: Tournament #1, $500,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (300000/600000) - video 9372s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: JOON P (24950000 in chips)
@@ -1611,40 +1550,6 @@ Seat 1: HAYDEN H
 Seat 2: JAEWOO K showed [Qd 3s]
 Seat 3: JOON P showed [Kh 9d]
 Seat 4: JESSICA R showed [Kd 3c]
-
-PokerStars Hand #iMMiPk0SY-w-0048: Tournament #1, $500,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (300000/600000) - video 9711s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: JAEWOO K (16275000 in chips)
-Seat 2: JOON P (24250000 in chips)
-Seat 3: JESSICA R (22000000 in chips)
-Seat 4: HAYDEN H (14500000 in chips)
-HAYDEN H: posts the ante 600000
-JESSICA R: posts small blind 300000
-HAYDEN H: posts big blind 600000
-*** HOLE CARDS ***
-Dealt to JAEWOO K [5d 2s]
-Dealt to JOON P [Ad 7h]
-Dealt to JESSICA R [9h 4h]
-Dealt to HAYDEN H [Js 9s]
-JAEWOO K: folds
-JOON P: raises 1200000 to 1200000
-JESSICA R: folds
-HAYDEN H: calls 600000
-*** FLOP *** [3d 4c 3c]
-HAYDEN H: checks
-JOON P: checks
-*** TURN *** [3d 4c 3c] [4s]
-HAYDEN H: checks
-JOON P: checks
-*** RIVER *** [3d 4c 3c 4s] [4d]
-HAYDEN H: checks
-JOON P: checks
-*** SUMMARY ***
-Board [3d 4c 3c 4s 4d]
-Seat 1: JAEWOO K showed [5d 2s]
-Seat 2: JOON P showed [Ad 7h]
-Seat 3: JESSICA R showed [9h 4h]
-Seat 4: HAYDEN H showed [Js 9s]
 
 PokerStars Hand #iMMiPk0SY-w-0049: Tournament #1, $500,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (300000/600000) - video 9854s
 Table 'tch' 9-max Seat #2 is the button

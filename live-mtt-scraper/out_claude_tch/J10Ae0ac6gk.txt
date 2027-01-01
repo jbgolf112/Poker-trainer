@@ -752,43 +752,6 @@ Seat 3: GB showed [Js 8h]
 Seat 4: CRISTOBAL
 Seat 5: RANDI L showed [9d 3d]
 
-PokerStars Hand #J10Ae0ac6gk-0024: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (60000/120000) - video 3576s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: DREADZOE (2300000 in chips)
-Seat 2: GB (3175000 in chips)
-Seat 3: CRISTOBAL (2635000 in chips)
-Seat 4: RANDI L (4990000 in chips)
-Seat 5: SKIDOG (2945000 in chips)
-SKIDOG: posts the ante 120000
-RANDI L: posts small blind 60000
-SKIDOG: posts big blind 120000
-*** HOLE CARDS ***
-Dealt to DREADZOE [Kc 5s]
-Dealt to GB [7h 4h]
-Dealt to RANDI L [Jd 5h]
-Dealt to SKIDOG [Jc 8h]
-DREADZOE: folds
-GB: folds
-CRISTOBAL: folds
-RANDI L: calls 60000
-SKIDOG: checks
-*** FLOP *** [4s 4d Ac]
-RANDI L: checks
-SKIDOG: checks
-*** TURN *** [4s 4d Ac] [6s]
-RANDI L: checks
-SKIDOG: checks
-*** RIVER *** [4s 4d Ac 6s] [6c]
-RANDI L: bets 400000
-SKIDOG: calls 400000
-*** SUMMARY ***
-Board [4s 4d Ac 6s 6c]
-Seat 1: DREADZOE showed [Kc 5s]
-Seat 2: GB showed [7h 4h]
-Seat 3: CRISTOBAL
-Seat 4: RANDI L showed [Jd 5h]
-Seat 5: SKIDOG showed [Jc 8h]
-
 PokerStars Hand #J10Ae0ac6gk-0025: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (60000/120000) - video 3674s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: GB (3175000 in chips)

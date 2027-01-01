@@ -910,84 +910,6 @@ Seat 5: VINCENTE showed [Ad 9d]
 Seat 6: JOBS NOT FINISHED showed [As 2d]
 Seat 7: BRENT showed [Jc 2h]
 
-PokerStars Hand #QovWFqQXOgg-0022: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (100000/200000) - video 2935s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: ES (8895000 in chips)
-Seat 2: SCOOP2434 (2420000 in chips)
-Seat 3: JOEY JR (9040000 in chips)
-Seat 4: VINCENTE (2220000 in chips)
-Seat 5: JOBS NOT FINISHED (7990000 in chips)
-Seat 6: BRENT (6030000 in chips)
-Seat 7: TRAVIS (2470000 in chips)
-TRAVIS: posts the ante 200000
-BRENT: posts small blind 100000
-TRAVIS: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to ES [Qc Jd]
-Dealt to SCOOP2434 [5s 5c]
-Dealt to JOEY JR [7c 6c]
-Dealt to VINCENTE [Tc 8c]
-Dealt to JOBS NOT FINISHED [Th 6s]
-Dealt to BRENT [Kh Kd]
-ES: folds
-SCOOP2434: raises 2420000 to 2420000 and is all-in
-JOEY JR: folds
-VINCENTE: folds
-JOBS NOT FINISHED: folds
-BRENT: calls 2320000
-TRAVIS: folds
-*** FLOP *** [Jh 5h 2c]
-BRENT: checks
-*** TURN *** [Jh 5h 2c] [As]
-BRENT: checks
-*** RIVER *** [Jh 5h 2c As] [4c]
-BRENT: checks
-*** SUMMARY ***
-Board [Jh 5h 2c As 4c]
-Seat 1: ES showed [Qc Jd]
-Seat 2: SCOOP2434 showed [5s 5c]
-Seat 3: JOEY JR showed [7c 6c]
-Seat 4: VINCENTE showed [Tc 8c]
-Seat 5: JOBS NOT FINISHED showed [Th 6s]
-Seat 6: BRENT showed [Kh Kd]
-Seat 7: TRAVIS
-
-PokerStars Hand #QovWFqQXOgg-0023: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (100000/200000) - video 3089s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: SCOOP2434 (5215000 in chips)
-Seat 2: JOEY JR (9040000 in chips)
-Seat 3: VINCENTE (2220000 in chips)
-Seat 4: JOBS NOT FINISHED (7990000 in chips)
-Seat 5: BRENT (3610000 in chips)
-Seat 6: TRAVIS (2095000 in chips)
-Seat 7: ES (8895000 in chips)
-ES: posts the ante 200000
-TRAVIS: posts small blind 100000
-ES: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to SCOOP2434 [9s 7h]
-Dealt to JOEY JR [Kd 2c]
-Dealt to VINCENTE [5h 5c]
-Dealt to JOBS NOT FINISHED [As 3s]
-Dealt to BRENT [Ts 7s]
-Dealt to TRAVIS [Ah 3h]
-Dealt to ES [Kh 2s]
-SCOOP2434: folds
-JOEY JR: folds
-VINCENTE: raises 2220000 to 2220000 and is all-in
-JOBS NOT FINISHED: folds
-BRENT: folds
-TRAVIS: folds
-ES: folds
-*** SUMMARY ***
-Seat 1: SCOOP2434 showed [9s 7h]
-Seat 2: JOEY JR showed [Kd 2c]
-Seat 3: VINCENTE showed [5h 5c]
-Seat 4: JOBS NOT FINISHED showed [As 3s]
-Seat 5: BRENT showed [Ts 7s]
-Seat 6: TRAVIS showed [Ah 3h]
-Seat 7: ES showed [Kh 2s]
-
 PokerStars Hand #QovWFqQXOgg-0024: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (100000/200000) - video 3157s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: JOEY JR (9040000 in chips)
@@ -1027,83 +949,6 @@ Seat 4: BRENT showed [9c 6d]
 Seat 5: TRAVIS showed [5d 4c]
 Seat 6: ES showed [Qc Td]
 Seat 7: SCOOP2434
-
-PokerStars Hand #QovWFqQXOgg-0025: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (100000/200000) - video 3843s
-Table 'tch' 9-max Seat #4 is the button
-Seat 1: ES (8895000 in chips)
-Seat 2: SCOOP2434 (4715000 in chips)
-Seat 3: JOEY JR (10575000 in chips)
-Seat 4: JOBS NOT FINISHED (9800000 in chips)
-Seat 5: BRENT (3235000 in chips)
-Seat 6: TRAVIS (1970000 in chips)
-TRAVIS: posts the ante 200000
-BRENT: posts small blind 100000
-TRAVIS: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to ES [Th 6s]
-Dealt to SCOOP2434 [Jd 7h]
-Dealt to JOEY JR [5d 4s]
-Dealt to JOBS NOT FINISHED [Jc 2c]
-Dealt to BRENT [Jh 8d]
-Dealt to TRAVIS [5h 3d]
-ES: folds
-SCOOP2434: folds
-JOEY JR: folds
-JOBS NOT FINISHED: raises 615000 to 615000
-BRENT: folds
-TRAVIS: folds
-*** SUMMARY ***
-Seat 1: ES showed [Th 6s]
-Seat 2: SCOOP2434 showed [Jd 7h]
-Seat 3: JOEY JR showed [5d 4s]
-Seat 4: JOBS NOT FINISHED showed [Jc 2c]
-Seat 5: BRENT showed [Jh 8d]
-Seat 6: TRAVIS showed [5h 3d]
-
-PokerStars Hand #QovWFqQXOgg-0026: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (150000/300000) - video 3995s
-Table 'tch' 9-max Seat #4 is the button
-Seat 1: SCOOP2434 (4715000 in chips)
-Seat 2: JOEY JR (10575000 in chips)
-Seat 3: JOBS NOT FINISHED (10300000 in chips)
-Seat 4: BRENT (3110000 in chips)
-Seat 5: TRAVIS (1595000 in chips)
-Seat 6: ES (8895000 in chips)
-ES: posts the ante 300000
-TRAVIS: posts small blind 150000
-ES: posts big blind 300000
-*** HOLE CARDS ***
-Dealt to JOEY JR [6s 3s]
-Dealt to JOBS NOT FINISHED [Ad Qh]
-Dealt to BRENT [5h 3c]
-Dealt to TRAVIS [Td 4s]
-Dealt to ES [5d 3d]
-SCOOP2434: folds
-JOEY JR: raises 500000 to 500000
-JOBS NOT FINISHED: calls 500000
-BRENT: folds
-TRAVIS: folds
-ES: calls 200000
-*** FLOP *** [Kh Kc 2h]
-ES: checks
-JOEY JR: bets 600000
-JOBS NOT FINISHED: calls 600000
-ES: folds
-*** TURN *** [Kh Kc 2h] [6d]
-JOEY JR: checks
-JOBS NOT FINISHED: bets 700000
-JOEY JR: calls 700000
-*** RIVER *** [Kh Kc 2h 6d] [7h]
-JOEY JR: checks
-JOBS NOT FINISHED: bets 1700000
-JOEY JR: folds
-*** SUMMARY ***
-Board [Kh Kc 2h 6d 7h]
-Seat 1: SCOOP2434
-Seat 2: JOEY JR showed [6s 3s]
-Seat 3: JOBS NOT FINISHED showed [Ad Qh]
-Seat 4: BRENT showed [5h 3c]
-Seat 5: TRAVIS showed [Td 4s]
-Seat 6: ES showed [5d 3d]
 
 PokerStars Hand #QovWFqQXOgg-0027: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (150000/300000) - video 4312s
 Table 'tch' 9-max Seat #4 is the button
@@ -1226,30 +1071,6 @@ Seat 3: SCOOP2434 showed [Qh 3s]
 Seat 4: JOEY JR showed [Jd 9d]
 Seat 5: JOBS NOT FINISHED showed [Kc 5c]
 Seat 6: BRENT showed [Qd Th]
-
-PokerStars Hand #QovWFqQXOgg-0030: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (150000/300000) - video 5728s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: JOEY JR (4785000 in chips)
-Seat 2: JOBS NOT FINISHED (9340000 in chips)
-Seat 3: ES (7045000 in chips)
-Seat 4: SCOOP2434 (14810000 in chips)
-SCOOP2434: posts the ante 300000
-ES: posts small blind 150000
-SCOOP2434: posts big blind 300000
-*** HOLE CARDS ***
-Dealt to JOEY JR [7h 4d]
-Dealt to JOBS NOT FINISHED [As Js]
-Dealt to ES [Ks 4c]
-Dealt to SCOOP2434 [9h 6h]
-JOEY JR: folds
-JOBS NOT FINISHED: raises 750000 to 750000
-ES: folds
-SCOOP2434: folds
-*** SUMMARY ***
-Seat 1: JOEY JR showed [7h 4d]
-Seat 2: JOBS NOT FINISHED showed [As Js]
-Seat 3: ES showed [Ks 4c]
-Seat 4: SCOOP2434 showed [9h 6h]
 
 PokerStars Hand #QovWFqQXOgg-0031: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (150000/300000) - video 5799s
 Table 'tch' 9-max Seat #2 is the button
@@ -1974,32 +1795,6 @@ Board [4s 8s Ad]
 Seat 1: JOBS NOT FINISHED showed [Jc 2c]
 Seat 2: JOEY JR showed [As Td]
 
-PokerStars Hand #QovWFqQXOgg-0061: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (175000/350000) - video 8876s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JOEY JR (23025000 in chips)
-Seat 2: JOBS NOT FINISHED (16150000 in chips)
-JOBS NOT FINISHED: posts the ante 350000
-JOEY JR: posts small blind 175000
-JOBS NOT FINISHED: posts big blind 350000
-*** HOLE CARDS ***
-Dealt to JOEY JR [Kc 7c]
-Dealt to JOBS NOT FINISHED [Kh 6h]
-JOEY JR: raises 700000 to 700000
-JOBS NOT FINISHED: calls 350000
-*** FLOP *** [4s 5s 4d]
-JOBS NOT FINISHED: bets 350000
-JOEY JR: calls 350000
-*** TURN *** [4s 5s 4d] [Qd]
-JOBS NOT FINISHED: checks
-JOEY JR: checks
-*** RIVER *** [4s 5s 4d Qd] [5c]
-JOBS NOT FINISHED: bets 800000
-JOEY JR: calls 800000
-*** SUMMARY ***
-Board [4s 5s 4d Qd 5c]
-Seat 1: JOEY JR showed [Kc 7c]
-Seat 2: JOBS NOT FINISHED showed [Kh 6h]
-
 PokerStars Hand #QovWFqQXOgg-0062: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (175000/350000) - video 9064s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOBS NOT FINISHED (15975000 in chips)
@@ -2099,33 +1894,6 @@ JOEY JR: calls 750000
 Board [5d 6h 3c Kh 4c]
 Seat 1: JOEY JR showed [Ac 6s]
 Seat 2: JOBS NOT FINISHED showed [Kd 5c]
-
-PokerStars Hand #QovWFqQXOgg-0066: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (175000/350000) - video 9565s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JOBS NOT FINISHED (15975000 in chips)
-Seat 2: JOEY JR (23200000 in chips)
-JOEY JR: posts the ante 350000
-JOBS NOT FINISHED: posts small blind 175000
-JOEY JR: posts big blind 350000
-*** HOLE CARDS ***
-Dealt to JOBS NOT FINISHED [6d 5c]
-Dealt to JOEY JR [Kd 9h]
-JOBS NOT FINISHED: calls 175000
-JOEY JR: checks
-*** FLOP *** [8c Tc Jd]
-JOEY JR: checks
-JOBS NOT FINISHED: bets 400000
-JOEY JR: calls 400000
-*** TURN *** [8c Tc Jd] [2c]
-JOEY JR: checks
-JOBS NOT FINISHED: checks
-*** RIVER *** [8c Tc Jd 2c] [7h]
-JOEY JR: bets 2200000
-JOBS NOT FINISHED: folds
-*** SUMMARY ***
-Board [8c Tc Jd 2c 7h]
-Seat 1: JOBS NOT FINISHED showed [6d 5c]
-Seat 2: JOEY JR showed [Kd 9h]
 
 PokerStars Hand #QovWFqQXOgg-0067: Tournament #1, $300,000GTD Signature Series Opener Final Table | TCH Dallas - Level I (175000/350000) - video 9798s
 Table 'tch' 9-max Seat #1 is the button

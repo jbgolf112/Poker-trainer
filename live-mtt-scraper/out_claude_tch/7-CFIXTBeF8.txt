@@ -3254,34 +3254,6 @@ Board [4s 5s 6h 5h]
 Seat 1: YIP showed [Jh Ts]
 Seat 2: NO FOLDS GIVENS showed [7h 3s]
 
-PokerStars Hand #7-CFIXTBeF8-0093: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 16461s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: NO FOLDS GIVENS (2290000 in chips)
-Seat 2: YIP (2870000 in chips)
-YIP: posts the ante 60000
-NO FOLDS GIVENS: posts small blind 30000
-YIP: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to NO FOLDS GIVENS [As 6d]
-Dealt to YIP [4d 3s]
-NO FOLDS GIVENS: raises 120000 to 120000
-YIP: calls 60000
-*** FLOP *** [4c 6s 2c]
-YIP: checks
-NO FOLDS GIVENS: checks
-*** TURN *** [4c 6s 2c] [Tc]
-YIP: checks
-NO FOLDS GIVENS: bets 125000
-YIP: calls 125000
-*** RIVER *** [4c 6s 2c Tc] [5s]
-YIP: checks
-NO FOLDS GIVENS: bets 300000
-NO FOLDS GIVENS: raises 600000 to 600000
-*** SUMMARY ***
-Board [4c 6s 2c Tc 5s]
-Seat 1: NO FOLDS GIVENS showed [As 6d]
-Seat 2: YIP showed [4d 3s]
-
 PokerStars Hand #7-CFIXTBeF8-0094: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 16599s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: YIP (3415000 in chips)

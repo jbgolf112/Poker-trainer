@@ -2946,57 +2946,6 @@ VLAD: folds
 Seat 1: CHASE
 Seat 2: VLAD showed [9h 6d]
 
-PokerStars Hand #miJDBhTJioE-0096: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 13130s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: CHASE (22525000 in chips)
-Seat 2: VLAD (10825000 in chips)
-VLAD: posts the ante 400000
-CHASE: posts small blind 200000
-VLAD: posts big blind 400000
-*** HOLE CARDS ***
-Dealt to CHASE [9d 2d]
-Dealt to VLAD [Jd Td]
-CHASE: raises 800000 to 800000
-VLAD: calls 400000
-*** FLOP *** [Kc Kd 6d]
-VLAD: checks
-CHASE: bets 600000
-VLAD: calls 600000
-*** TURN *** [Kc Kd 6d] [2c]
-VLAD: checks
-CHASE: bets 900000
-VLAD: calls 900000
-*** RIVER *** [Kc Kd 6d 2c] [As]
-VLAD: checks
-CHASE: checks
-*** SUMMARY ***
-Board [Kc Kd 6d 2c As]
-Seat 1: CHASE showed [9d 2d]
-Seat 2: VLAD showed [Jd Td]
-
-PokerStars Hand #miJDBhTJioE-0097: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 13504s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: CHASE (17500000 in chips)
-Seat 2: VLAD (15050000 in chips)
-VLAD: posts the ante 400000
-CHASE: posts small blind 200000
-VLAD: posts big blind 400000
-*** HOLE CARDS ***
-Dealt to CHASE [8c 4c]
-CHASE: calls 200000
-VLAD: checks
-*** FLOP *** [Qs 5c 3h]
-VLAD: checks
-CHASE: checks
-*** TURN *** [Qs 5c 3h] [7d]
-VLAD: checks
-CHASE: bets 900000
-VLAD: raises 2800000 to 2800000
-*** SUMMARY ***
-Board [Qs 5c 3h 7d]
-Seat 1: CHASE showed [8c 4c]
-Seat 2: VLAD
-
 PokerStars Hand #miJDBhTJioE-0098: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 13614s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: VLAD (16350000 in chips)
@@ -3022,28 +2971,6 @@ VLAD: checks
 Board [2h Td 4s 9d 5c]
 Seat 1: VLAD showed [Kh 7c]
 Seat 2: CHASE showed [Ac 2d]
-
-PokerStars Hand #miJDBhTJioE-0099: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 13720s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: CHASE (17970000 in chips)
-Seat 2: VLAD (15350000 in chips)
-VLAD: posts the ante 400000
-CHASE: posts small blind 200000
-VLAD: posts big blind 400000
-*** HOLE CARDS ***
-Dealt to CHASE [8h 6d]
-Dealt to VLAD [Jc 2c]
-CHASE: calls 200000
-VLAD: checks
-*** FLOP *** [Ks Qs 4s]
-VLAD: checks
-CHASE: checks
-*** TURN *** [Ks Qs 4s] [3h]
-VLAD: bets 400000
-*** SUMMARY ***
-Board [Ks Qs 4s 3h]
-Seat 1: CHASE showed [8h 6d]
-Seat 2: VLAD showed [Jc 2c]
 
 PokerStars Hand #miJDBhTJioE-0100: Tournament #1, $500,000GTD Pokeratlas Title Event Final Table | TCH Houston - Level I (200000/400000) - video 14001s
 Table 'tch' 9-max Seat #1 is the button

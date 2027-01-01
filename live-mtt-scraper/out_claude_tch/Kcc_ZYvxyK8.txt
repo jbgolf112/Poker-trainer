@@ -1664,36 +1664,6 @@ Seat 6: DANNY showed [Td 2s]
 Seat 7: NABAT showed [Qh 3h]
 Seat 8: CR8ZY showed [Jh 7s]
 
-PokerStars Hand #Kcc_ZYvxyK8-0037: Tournament #1, $100,000GTD Red, White And Boom Poker Tournament Final Table | TCH LIVE Dallas - Level I (60000/120000) - video 5223s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: ALI (1225000 in chips)
-Seat 2: GB (2330000 in chips)
-Seat 3: CHASE (2050000 in chips)
-Seat 4: MITCHELL A (1370000 in chips)
-Seat 5: DANNY (5965000 in chips)
-Seat 6: NABAT (1330000 in chips)
-Seat 7: CR8ZY (6690000 in chips)
-Seat 8: STEFAN R (2065000 in chips)
-STEFAN R: posts the ante 120000
-CR8ZY: posts small blind 60000
-STEFAN R: posts big blind 120000
-*** HOLE CARDS ***
-Dealt to ALI [Qh 8d]
-Dealt to GB [Ac 4d]
-Dealt to MITCHELL A [Kd 5s]
-ALI: folds
-GB: folds
-CHASE: folds
-*** SUMMARY ***
-Seat 1: ALI showed [Qh 8d]
-Seat 2: GB showed [Ac 4d]
-Seat 3: CHASE
-Seat 4: MITCHELL A showed [Kd 5s]
-Seat 5: DANNY
-Seat 6: NABAT
-Seat 7: CR8ZY
-Seat 8: STEFAN R
-
 PokerStars Hand #Kcc_ZYvxyK8-0038: Tournament #1, $100,000GTD Red, White And Boom Poker Tournament Final Table | TCH LIVE Dallas - Level I (60000/120000) - video 5268s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: GB (2330000 in chips)
@@ -3303,32 +3273,6 @@ Board [Ts 6d 5h 9d 4h]
 Seat 1: CR8ZY showed [Jd 4c]
 Seat 2: DANNY showed [5c 3c]
 
-PokerStars Hand #Kcc_ZYvxyK8-0092: Tournament #1, $100,000GTD Red, White And Boom Poker Tournament Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 12247s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DANNY (13875000 in chips)
-Seat 2: CR8ZY (9090000 in chips)
-CR8ZY: posts the ante 250000
-DANNY: posts small blind 125000
-CR8ZY: posts big blind 250000
-*** HOLE CARDS ***
-Dealt to DANNY [9d 5c]
-Dealt to CR8ZY [6c 5d]
-DANNY: calls 125000
-CR8ZY: checks
-*** FLOP *** [As 4d 6h]
-CR8ZY: checks
-DANNY: checks
-*** TURN *** [As 4d 6h] [3c]
-CR8ZY: bets 400000
-DANNY: calls 400000
-*** RIVER *** [As 4d 6h 3c] [7s]
-CR8ZY: bets 850000
-DANNY: calls 850000
-*** SUMMARY ***
-Board [As 4d 6h 3c 7s]
-Seat 1: DANNY showed [9d 5c]
-Seat 2: CR8ZY showed [6c 5d]
-
 PokerStars Hand #Kcc_ZYvxyK8-0093: Tournament #1, $100,000GTD Red, White And Boom Poker Tournament Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 12386s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CR8ZY (8965000 in chips)
@@ -3522,31 +3466,6 @@ CR8ZY: folds
 *** SUMMARY ***
 Seat 1: DANNY showed [5s 5c]
 Seat 2: CR8ZY showed [7c 2h]
-
-PokerStars Hand #Kcc_ZYvxyK8-0102: Tournament #1, $100,000GTD Red, White And Boom Poker Tournament Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 13536s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: CR8ZY (11890000 in chips)
-Seat 2: DANNY (11075000 in chips)
-DANNY: posts the ante 250000
-CR8ZY: posts small blind 125000
-DANNY: posts big blind 250000
-*** HOLE CARDS ***
-Dealt to CR8ZY [Qs Th]
-Dealt to DANNY [Ad 4c]
-CR8ZY: raises 750000 to 750000
-DANNY: calls 500000
-*** FLOP *** [Ac Qc 8c]
-DANNY: checks
-CR8ZY: bets 850000
-DANNY: calls 850000
-*** TURN *** [Ac Qc 8c] [Ks]
-DANNY: checks
-CR8ZY: bets 2000000
-DANNY: folds
-*** SUMMARY ***
-Board [Ac Qc 8c Ks]
-Seat 1: CR8ZY showed [Qs Th]
-Seat 2: DANNY showed [Ad 4c]
 
 PokerStars Hand #Kcc_ZYvxyK8-0103: Tournament #1, $100,000GTD Red, White And Boom Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 14451s
 Table 'tch' 9-max Seat #1 is the button

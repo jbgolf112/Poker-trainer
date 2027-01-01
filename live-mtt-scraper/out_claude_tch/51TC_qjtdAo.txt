@@ -1761,38 +1761,6 @@ Seat 1: YAO
 Seat 2: DONALD H showed [8h 8c]
 Seat 3: RANDI L showed [Qh Ts]
 
-PokerStars Hand #51TC_qjtdAo-0046: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 6248s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DONALD H (1670000 in chips)
-Seat 2: RANDI L (3375000 in chips)
-Seat 3: YAO (2680000 in chips)
-YAO: posts the ante 60000
-RANDI L: posts small blind 30000
-YAO: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to DONALD H [Qs 6c]
-Dealt to RANDI L [Jh 5d]
-Dealt to YAO [Js 7s]
-DONALD H: folds
-RANDI L: calls 30000
-YAO: checks
-*** FLOP *** [8d Th 4s]
-RANDI L: checks
-YAO: bets 80000
-RANDI L: calls 80000
-*** TURN *** [8d Th 4s] [7h]
-RANDI L: checks
-YAO: checks
-*** RIVER *** [8d Th 4s 7h] [9h]
-RANDI L: bets 200000
-YAO: raises 550000 to 550000
-RANDI L: calls 350000
-*** SUMMARY ***
-Board [8d Th 4s 7h 9h]
-Seat 1: DONALD H showed [Qs 6c]
-Seat 2: RANDI L showed [Jh 5d]
-Seat 3: YAO showed [Js 7s]
-
 PokerStars Hand #51TC_qjtdAo-0047: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 6413s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: RANDI L (3405000 in chips)
@@ -2181,26 +2149,6 @@ Seat 1: RANDI L showed [Ts 9h]
 Seat 2: YAO showed [Ah 2s]
 Seat 3: DONALD H showed [Td 3d]
 
-PokerStars Hand #51TC_qjtdAo-0063: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 8303s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: YAO (3825000 in chips)
-Seat 2: DONALD H (1110000 in chips)
-Seat 3: RANDI L (3900000 in chips)
-RANDI L: posts the ante 80000
-DONALD H: posts small blind 40000
-RANDI L: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to YAO [7d 3c]
-Dealt to DONALD H [Ad 2s]
-Dealt to RANDI L [Qc 3d]
-YAO: folds
-DONALD H: raises 1110000 to 1110000 and is all-in
-RANDI L: folds
-*** SUMMARY ***
-Seat 1: YAO showed [7d 3c]
-Seat 2: DONALD H showed [Ad 2s]
-Seat 3: RANDI L showed [Qc 3d]
-
 PokerStars Hand #51TC_qjtdAo-0064: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 8350s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DONALD H (1270000 in chips)
@@ -2339,23 +2287,6 @@ YAO: folds
 *** SUMMARY ***
 Seat 1: RANDI L showed [8d 7h]
 Seat 2: YAO showed [Jh 2s]
-
-PokerStars Hand #51TC_qjtdAo-0070: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 8963s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: YAO (2780000 in chips)
-Seat 2: RANDI L (5460000 in chips)
-RANDI L: posts the ante 80000
-YAO: posts small blind 40000
-RANDI L: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to YAO [Jh 2d]
-Dealt to RANDI L [Kd Qc]
-YAO: raises 300000 to 300000
-RANDI L: raises 900000 to 900000
-YAO: folds
-*** SUMMARY ***
-Seat 1: YAO showed [Jh 2d]
-Seat 2: RANDI L showed [Kd Qc]
 
 PokerStars Hand #51TC_qjtdAo-0071: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 9085s
 Table 'tch' 9-max Seat #1 is the button

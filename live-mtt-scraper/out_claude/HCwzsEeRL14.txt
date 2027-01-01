@@ -1826,38 +1826,6 @@ Seat 2: PETRANGELO showed [As 2s]
 Seat 3: FOXEN showed [Qs Jd]
 Seat 4: WILSON showed [Ac 4s]
 
-PokerStars Hand #HCwzsEeRL14-0058: Tournament #1, Super High Roller Bowl Final Table with $1,150,000 Top Prize! - Level I (20000/40000) - video 10011s
-Table 'pokergo' 9-max Seat #2 is the button
-Seat 1: PETRANGELO (2770000 in chips)
-Seat 2: FOXEN (1585000 in chips)
-Seat 3: WILSON (3220000 in chips)
-Seat 4: AUSMUS (825000 in chips)
-AUSMUS: posts the ante 40000
-WILSON: posts small blind 20000
-AUSMUS: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to PETRANGELO [Jh 2s]
-Dealt to FOXEN [As Kd]
-Dealt to WILSON [8c 5d]
-Dealt to AUSMUS [Ah Ks]
-PETRANGELO: folds
-FOXEN: raises 85000 to 85000
-WILSON: folds
-AUSMUS: raises 785000 to 785000 and is all-in
-FOXEN: calls 700000
-*** FLOP *** [5s Ad 3s]
-FOXEN: checks
-*** TURN *** [5s Ad 3s] [4d]
-FOXEN: checks
-*** RIVER *** [5s Ad 3s 4d] [8h]
-FOXEN: checks
-*** SUMMARY ***
-Board [5s Ad 3s 4d 8h]
-Seat 1: PETRANGELO showed [Jh 2s]
-Seat 2: FOXEN showed [As Kd]
-Seat 3: WILSON showed [8c 5d]
-Seat 4: AUSMUS showed [Ah Ks]
-
 PokerStars Hand #HCwzsEeRL14-0059: Tournament #1, Super High Roller Bowl Final Table with $1,150,000 Top Prize! - Level I (20000/40000) - video 10118s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: FOXEN (1615000 in chips)
@@ -2492,34 +2460,6 @@ Board [9c 8c 9s 5c Jd]
 Seat 1: PETRANGELO showed [As 6h]
 Seat 2: WILSON showed [Qd 8h]
 
-PokerStars Hand #HCwzsEeRL14-0084: Tournament #1, Super High Roller Bowl Final Table with $1,150,000 Top Prize! - Level I (25000/50000) - video 13859s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: WILSON (5140000 in chips)
-Seat 2: PETRANGELO (3260000 in chips)
-PETRANGELO: posts the ante 50000
-WILSON: posts small blind 25000
-PETRANGELO: posts big blind 50000
-*** HOLE CARDS ***
-Dealt to WILSON [7s 6d]
-Dealt to PETRANGELO [Ac 7d]
-WILSON: raises 125000 to 125000
-PETRANGELO: calls 75000
-*** FLOP *** [Qh 7h 5c]
-PETRANGELO: checks
-WILSON: checks
-*** TURN *** [Qh 7h 5c] [7c]
-PETRANGELO: checks
-WILSON: bets 200000
-PETRANGELO: calls 200000
-*** RIVER *** [Qh 7h 5c 7c] [Qc]
-PETRANGELO: checks
-WILSON: bets 550000
-PETRANGELO: calls 550000
-*** SUMMARY ***
-Board [Qh 7h 5c 7c Qc]
-Seat 1: WILSON showed [7s 6d]
-Seat 2: PETRANGELO showed [Ac 7d]
-
 PokerStars Hand #HCwzsEeRL14-0085: Tournament #1, Super High Roller Bowl Final Table with $1,150,000 Top Prize! - Level I (25000/50000) - video 14005s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: PETRANGELO (3235000 in chips)
@@ -2717,27 +2657,6 @@ PETRANGELO: folds
 *** SUMMARY ***
 Seat 1: PETRANGELO showed [9c 7s]
 Seat 2: WILSON showed [Ac Jd]
-
-PokerStars Hand #HCwzsEeRL14-0094: Tournament #1, Super High Roller Bowl Final Table with $1,150,000 Top Prize! - Level I (25000/50000) - video 14822s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: WILSON (6105000 in chips)
-Seat 2: PETRANGELO (2295000 in chips)
-PETRANGELO: posts the ante 50000
-WILSON: posts small blind 25000
-PETRANGELO: posts big blind 50000
-*** HOLE CARDS ***
-Dealt to WILSON [Qc Td]
-Dealt to PETRANGELO [9c 6h]
-WILSON: raises 110000 to 110000
-PETRANGELO: calls 60000
-*** FLOP *** [As 3h Qh]
-PETRANGELO: checks
-WILSON: bets 65000
-PETRANGELO: folds
-*** SUMMARY ***
-Board [As 3h Qh]
-Seat 1: WILSON showed [Qc Td]
-Seat 2: PETRANGELO showed [9c 6h]
 
 PokerStars Hand #HCwzsEeRL14-0095: Tournament #1, Super High Roller Bowl Final Table with $1,150,000 Top Prize! - Level I (25000/50000) - video 15061s
 Table 'pokergo' 9-max Seat #1 is the button

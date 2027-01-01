@@ -421,48 +421,6 @@ Seat 5: JOE C showed [Qh 4c]
 Seat 6: KEL showed [Td 8c]
 Seat 7: DOJTHE showed [As Js]
 
-PokerStars Hand #xgI_WHjOXUA-0010: Tournament #1, $1,000,000GTD Trailblazer Main Event Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 2152s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: SAMO (2930000 in chips)
-Seat 2: KAMRAN J (10300000 in chips)
-Seat 3: LONG M (9430000 in chips)
-Seat 4: JOE C (6700000 in chips)
-Seat 5: KEL (2770000 in chips)
-Seat 6: DOJTHE (24890000 in chips)
-Seat 7: JOSEPH G (6280000 in chips)
-JOSEPH G: posts the ante 300000
-DOJTHE: posts small blind 150000
-JOSEPH G: posts big blind 300000
-*** HOLE CARDS ***
-Dealt to SAMO [Kd Qc]
-Dealt to KAMRAN J [Jd 7s]
-Dealt to LONG M [Ac 7c]
-Dealt to JOE C [5h 4h]
-Dealt to KEL [Kh Tc]
-Dealt to DOJTHE [Qs Qd]
-Dealt to JOSEPH G [Jc 5c]
-SAMO: calls 300000
-KAMRAN J: folds
-LONG M: calls 300000
-JOE C: folds
-KEL: raises 2765000 to 2765000 and is all-in
-DOJTHE: raises 9425000 to 9425000 and is all-in
-JOSEPH G: folds
-SAMO: folds
-LONG M: calls 9125000 and is all-in
-*** FLOP *** [6d 6s Ks]
-*** TURN *** [6d 6s Ks] [5d]
-*** RIVER *** [6d 6s Ks 5d] [7d]
-*** SUMMARY ***
-Board [6d 6s Ks 5d 7d]
-Seat 1: SAMO showed [Kd Qc]
-Seat 2: KAMRAN J showed [Jd 7s]
-Seat 3: LONG M showed [Ac 7c]
-Seat 4: JOE C showed [5h 4h]
-Seat 5: KEL showed [Kh Tc]
-Seat 6: DOJTHE showed [Qs Qd]
-Seat 7: JOSEPH G showed [Jc 5c]
-
 PokerStars Hand #xgI_WHjOXUA-0011: Tournament #1, $1,000,000GTD Trailblazer Main Event Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 2295s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: KAMRAN J (10300000 in chips)
@@ -623,50 +581,6 @@ Seat 3: KAMRAN J showed [Th 6s]
 Seat 4: LONG M showed [As 5s]
 Seat 5: JOE C showed [Ac Kc]
 Seat 6: KEL showed [9h 6d]
-
-PokerStars Hand #xgI_WHjOXUA-0015: Tournament #1, $1,000,000GTD Trailblazer Main Event Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 3226s
-Table 'tch' 9-max Seat #4 is the button
-Seat 1: JOSEPH G (9100000 in chips)
-Seat 2: KAMRAN J (8900000 in chips)
-Seat 3: LONG M (6200000 in chips)
-Seat 4: JOE C (9300000 in chips)
-Seat 5: KEL (6150000 in chips)
-Seat 6: DOJTHE (23640000 in chips)
-DOJTHE: posts the ante 300000
-KEL: posts small blind 150000
-DOJTHE: posts big blind 300000
-*** HOLE CARDS ***
-Dealt to JOSEPH G [9h 4h]
-Dealt to KAMRAN J [As Tc]
-Dealt to LONG M [8h 3c]
-Dealt to JOE C [9c 8c]
-Dealt to KEL [Qd 6h]
-Dealt to DOJTHE [Ad Js]
-JOSEPH G: folds
-KAMRAN J: raises 700000 to 700000
-LONG M: folds
-JOE C: folds
-KEL: folds
-DOJTHE: calls 400000
-*** FLOP *** [Kc 5s Ac]
-DOJTHE: checks
-KAMRAN J: bets 850000
-DOJTHE: calls 850000
-*** TURN *** [Kc 5s Ac] [9d]
-DOJTHE: checks
-KAMRAN J: bets 1500000
-DOJTHE: calls 1500000
-*** RIVER *** [Kc 5s Ac 9d] [5d]
-DOJTHE: calls 1500000
-DOJTHE: checks
-*** SUMMARY ***
-Board [Kc 5s Ac 9d 5d]
-Seat 1: JOSEPH G showed [9h 4h]
-Seat 2: KAMRAN J showed [As Tc]
-Seat 3: LONG M showed [8h 3c]
-Seat 4: JOE C showed [9c 8c]
-Seat 5: KEL showed [Qd 6h]
-Seat 6: DOJTHE showed [Ad Js]
 
 PokerStars Hand #xgI_WHjOXUA-0016: Tournament #1, $1,000,000GTD Trailblazer Main Event Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 3390s
 Table 'tch' 9-max Seat #4 is the button
@@ -1971,36 +1885,6 @@ Seat 1: DOJTHE showed [Kc 4h]
 Seat 2: KAMRAN J showed [Qh 9c]
 Seat 3: JOE C showed [Js Jd]
 Seat 4: KEL showed [5s 5d]
-
-PokerStars Hand #xgI_WHjOXUA-0054: Tournament #1, $1,000,000GTD Trailblazer Main Event Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 9854s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DOJTHE (28790000 in chips)
-Seat 2: KAMRAN J (10400000 in chips)
-Seat 3: JOE C (22200000 in chips)
-JOE C: posts the ante 400000
-KAMRAN J: posts small blind 200000
-JOE C: posts big blind 400000
-*** HOLE CARDS ***
-Dealt to DOJTHE [6d 3h]
-Dealt to KAMRAN J [Qd 4c]
-Dealt to JOE C [Kc 7h]
-DOJTHE: folds
-KAMRAN J: calls 200000
-JOE C: checks
-*** FLOP *** [Td 9d Th]
-KAMRAN J: checks
-JOE C: checks
-*** TURN *** [Td 9d Th] [5d]
-KAMRAN J: checks
-JOE C: checks
-*** RIVER *** [Td 9d Th 5d] [7s]
-KAMRAN J: bets 1000000
-KAMRAN J: raises 2000000 to 2000000
-*** SUMMARY ***
-Board [Td 9d Th 5d 7s]
-Seat 1: DOJTHE showed [6d 3h]
-Seat 2: KAMRAN J showed [Qd 4c]
-Seat 3: JOE C showed [Kc 7h]
 
 PokerStars Hand #xgI_WHjOXUA-0055: Tournament #1, $1,000,000GTD Trailblazer Main Event Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 9923s
 Table 'tch' 9-max Seat #1 is the button

@@ -821,29 +821,6 @@ Board [6c Ks Ts 3c 4c]
 Seat 1: SCHULMAN showed [Ac 5h]
 Seat 2: WILSON showed [Js 8d]
 
-PokerStars Hand #sBQWPdJlZmo-0032: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5417s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: WILSON (4945000 in chips)
-Seat 2: SCHULMAN (5055000 in chips)
-SCHULMAN: posts the ante 80000
-WILSON: posts small blind 40000
-SCHULMAN: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to WILSON [Qd 5s]
-Dealt to SCHULMAN [Ks 8c]
-WILSON: calls 40000
-SCHULMAN: checks
-*** FLOP *** [Td 7d 3h]
-SCHULMAN: checks
-WILSON: checks
-*** TURN *** [Td 7d 3h] [Kh]
-SCHULMAN: bets 120000
-WILSON: folds
-*** SUMMARY ***
-Board [Td 7d 3h Kh]
-Seat 1: WILSON showed [Qd 5s]
-Seat 2: SCHULMAN showed [Ks 8c]
-
 PokerStars Hand #sBQWPdJlZmo-0033: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5700s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: WILSON (5430000 in chips)
@@ -870,32 +847,6 @@ WILSON: checks
 Board [9s Js Tc 7s Ks]
 Seat 1: WILSON showed [9h 9d]
 Seat 2: SCHULMAN showed [9c 4c]
-
-PokerStars Hand #sBQWPdJlZmo-0034: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 5828s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: SCHULMAN (4310000 in chips)
-Seat 2: WILSON (5690000 in chips)
-WILSON: posts the ante 80000
-SCHULMAN: posts small blind 40000
-WILSON: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to SCHULMAN [Qc 4d]
-Dealt to WILSON [7d 3s]
-SCHULMAN: calls 40000
-WILSON: checks
-*** FLOP *** [9h Jd Ah]
-WILSON: checks
-SCHULMAN: checks
-*** TURN *** [9h Jd Ah] [Jh]
-WILSON: checks
-SCHULMAN: checks
-*** RIVER *** [9h Jd Ah Jh] [6h]
-WILSON: checks
-SCHULMAN: checks
-*** SUMMARY ***
-Board [9h Jd Ah Jh 6h]
-Seat 1: SCHULMAN showed [Qc 4d]
-Seat 2: WILSON showed [7d 3s]
 
 PokerStars Hand #sBQWPdJlZmo-0035: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (40000/80000) - video 6080s
 Table 'pokergo' 9-max Seat #1 is the button
@@ -1360,60 +1311,6 @@ WILSON: checks
 Board [3c 9c 5h Ts Qc]
 Seat 1: WILSON showed [7c 5d]
 Seat 2: SCHULMAN showed [4d 3s]
-
-PokerStars Hand #sBQWPdJlZmo-0055: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 8751s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: SCHULMAN (4600000 in chips)
-Seat 2: WILSON (5400000 in chips)
-WILSON: posts the ante 125000
-SCHULMAN: posts small blind 75000
-WILSON: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to SCHULMAN [Qd 6h]
-Dealt to WILSON [Ac 9d]
-SCHULMAN: calls 50000
-WILSON: checks
-*** FLOP *** [8s 2h Ts]
-WILSON: checks
-SCHULMAN: checks
-*** TURN *** [8s 2h Ts] [9h]
-WILSON: checks
-SCHULMAN: bets 375000
-WILSON: calls 375000
-*** RIVER *** [8s 2h Ts 9h] [Kh]
-WILSON: checks
-SCHULMAN: bets 1500000
-WILSON: calls 1500000
-*** SUMMARY ***
-Board [8s 2h Ts 9h Kh]
-Seat 1: SCHULMAN showed [Qd 6h]
-Seat 2: WILSON showed [Ac 9d]
-
-PokerStars Hand #sBQWPdJlZmo-0056: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 9255s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: SCHULMAN (5075000 in chips)
-Seat 2: WILSON (4925000 in chips)
-WILSON: posts the ante 125000
-SCHULMAN: posts small blind 75000
-WILSON: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to SCHULMAN [Tc 6h]
-Dealt to WILSON [7d 4c]
-SCHULMAN: calls 50000
-WILSON: checks
-*** FLOP *** [9h Kd Qs]
-WILSON: checks
-SCHULMAN: checks
-*** TURN *** [9h Kd Qs] [4s]
-WILSON: checks
-SCHULMAN: checks
-*** RIVER *** [9h Kd Qs 4s] [9d]
-WILSON: bets 175000
-SCHULMAN: folds
-*** SUMMARY ***
-Board [9h Kd Qs 4s 9d]
-Seat 1: SCHULMAN showed [Tc 6h]
-Seat 2: WILSON showed [7d 4c]
 
 PokerStars Hand #sBQWPdJlZmo-0057: Tournament #1, Nick Schulman, Brock Wilson & Jeremy Becker Headline US Poker Open Final Table! - Level I (75000/125000) - video 9589s
 Table 'pokergo' 9-max Seat #1 is the button

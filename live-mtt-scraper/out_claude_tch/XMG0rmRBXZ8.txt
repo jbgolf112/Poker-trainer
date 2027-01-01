@@ -257,47 +257,6 @@ Seat 5: JOSH R showed [Kd 6h]
 Seat 6: JIPING showed [Jd 4c]
 Seat 7: MARK J showed [Th 4d]
 
-PokerStars Hand #XMG0rmRBXZ8-0007: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 2300s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: DAVID (1845000 in chips)
-Seat 2: MIKE (650000 in chips)
-Seat 3: PENNY P (1010000 in chips)
-Seat 4: JOSH R (1565000 in chips)
-Seat 5: JIPING (2270000 in chips)
-Seat 6: MARK J (565000 in chips)
-Seat 7: ANDRE (4180000 in chips)
-ANDRE: posts the ante 60000
-MARK J: posts small blind 30000
-ANDRE: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to DAVID [9h 5s]
-Dealt to MIKE [Ad 3s]
-Dealt to PENNY P [Js Jh]
-Dealt to JOSH R [7d 5h]
-Dealt to JIPING [Kc Tc]
-Dealt to MARK J [Th 9c]
-Dealt to ANDRE [7c 3c]
-DAVID: folds
-MIKE: folds
-PENNY P: raises 400000 to 400000
-JOSH R: folds
-JIPING: folds
-MARK J: folds
-ANDRE: calls 340000
-*** FLOP *** [3h 8s 5c]
-ANDRE: checks
-PENNY P: bets 610000 and is all-in
-ANDRE: raises 970000 to 970000
-*** SUMMARY ***
-Board [3h 8s 5c]
-Seat 1: DAVID showed [9h 5s]
-Seat 2: MIKE showed [Ad 3s]
-Seat 3: PENNY P showed [Js Jh]
-Seat 4: JOSH R showed [7d 5h]
-Seat 5: JIPING showed [Kc Tc]
-Seat 6: MARK J showed [Th 9c]
-Seat 7: ANDRE showed [7c 3c]
-
 PokerStars Hand #XMG0rmRBXZ8-0008: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 2440s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: MIKE (650000 in chips)
@@ -2708,42 +2667,6 @@ Seat 1: PENNY P showed [Ac 5d]
 Seat 2: JIPING showed [8s 3h]
 Seat 3: MARK J showed [4d 2d]
 Seat 4: ANDRE showed [9d 4s]
-
-PokerStars Hand #XMG0rmRBXZ8-0079: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9799s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: JIPING (1350000 in chips)
-Seat 2: MARK J (3375000 in chips)
-Seat 3: ANDRE (5775000 in chips)
-Seat 4: PENNY P (2775000 in chips)
-PENNY P: posts the ante 150000
-ANDRE: posts small blind 75000
-PENNY P: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to JIPING [9h 8c]
-Dealt to MARK J [8d 2d]
-Dealt to ANDRE [Jd 3d]
-Dealt to PENNY P [Jh 9s]
-JIPING: folds
-MARK J: folds
-ANDRE: calls 75000
-PENNY P: checks
-*** FLOP *** [Js 4c 6h]
-ANDRE: checks
-PENNY P: bets 400000
-ANDRE: raises 800000 to 800000
-PENNY P: calls 400000
-*** TURN *** [Js 4c 6h] [Jc]
-ANDRE: checks
-PENNY P: bets 1675000 and is all-in
-ANDRE: calls 1675000
-*** RIVER *** [Js 4c 6h Jc] [4s]
-ANDRE: checks
-*** SUMMARY ***
-Board [Js 4c 6h Jc 4s]
-Seat 1: JIPING showed [9h 8c]
-Seat 2: MARK J showed [8d 2d]
-Seat 3: ANDRE showed [Jd 3d]
-Seat 4: PENNY P showed [Jh 9s]
 
 PokerStars Hand #XMG0rmRBXZ8-0080: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9973s
 Table 'tch' 9-max Seat #2 is the button

@@ -816,40 +816,6 @@ Seat 2: BECKER showed [Js 3d]
 Seat 3: FRENCH showed [Qd 6d]
 Seat 4: SCHULMAN showed [Kh 5c]
 
-PokerStars Hand #D3aDnDa9WLE-0027: Tournament #1, Poker Masters 2026 | Event #5 - Final Table with Adrian Mateos & Nick Schulman - Level I (40000/80000) - video 4544s
-Table 'pokergo' 9-max Seat #2 is the button
-Seat 1: BECKER (2250000 in chips)
-Seat 2: FRENCH (730000 in chips)
-Seat 3: SCHULMAN (1765000 in chips)
-Seat 4: MATEOS (5880000 in chips)
-MATEOS: posts the ante 80000
-SCHULMAN: posts small blind 40000
-MATEOS: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to BECKER [Ah 9c]
-Dealt to FRENCH [As 6d]
-Dealt to SCHULMAN [Tc 8c]
-Dealt to MATEOS [5d 4h]
-BECKER: raises 185000 to 185000
-FRENCH: folds
-SCHULMAN: folds
-MATEOS: calls 105000
-*** FLOP *** [9d 5s 8h]
-MATEOS: bets 125000
-BECKER: calls 125000
-*** TURN *** [9d 5s 8h] [6s]
-MATEOS: bets 185000
-BECKER: calls 185000
-*** RIVER *** [9d 5s 8h 6s] [7d]
-MATEOS: checks
-BECKER: checks
-*** SUMMARY ***
-Board [9d 5s 8h 6s 7d]
-Seat 1: BECKER showed [Ah 9c]
-Seat 2: FRENCH showed [As 6d]
-Seat 3: SCHULMAN showed [Tc 8c]
-Seat 4: MATEOS showed [5d 4h]
-
 PokerStars Hand #D3aDnDa9WLE-0028: Tournament #1, Poker Masters 2026 | Event #5 - Final Table with Adrian Mateos & Nick Schulman - Level I (40000/80000) - video 4806s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: FRENCH (730000 in chips)
@@ -1190,30 +1156,6 @@ Seat 1: FRENCH
 Seat 2: SCHULMAN showed [Ah Kc]
 Seat 3: MATEOS showed [4s 2s]
 Seat 4: BECKER showed [9s 5c]
-
-PokerStars Hand #D3aDnDa9WLE-0041: Tournament #1, Poker Masters 2026 | Event #5 - Final Table with Adrian Mateos & Nick Schulman - Level I (40000/80000) - video 6155s
-Table 'pokergo' 9-max Seat #2 is the button
-Seat 1: SCHULMAN (1605000 in chips)
-Seat 2: MATEOS (6165000 in chips)
-Seat 3: BECKER (2155000 in chips)
-Seat 4: FRENCH (700000 in chips)
-FRENCH: posts the ante 80000
-BECKER: posts small blind 40000
-FRENCH: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to SCHULMAN [7d 4d]
-Dealt to MATEOS [9s 5c]
-Dealt to BECKER [Tc 5s]
-Dealt to FRENCH [Th 2c]
-SCHULMAN: folds
-MATEOS: folds
-BECKER: raises 620000 to 620000
-FRENCH: folds
-*** SUMMARY ***
-Seat 1: SCHULMAN showed [7d 4d]
-Seat 2: MATEOS showed [9s 5c]
-Seat 3: BECKER showed [Tc 5s]
-Seat 4: FRENCH showed [Th 2c]
 
 PokerStars Hand #D3aDnDa9WLE-0042: Tournament #1, Poker Masters 2026 | Event #5 - Final Table with Adrian Mateos & Nick Schulman - Level I (50000/100000) - video 6319s
 Table 'pokergo' 9-max Seat #2 is the button

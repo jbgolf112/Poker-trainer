@@ -220,42 +220,6 @@ Seat 6: KAYAM A showed [Ad Js]
 Seat 7: CARLOS showed [Th 8d]
 Seat 8: NATE K showed [Jc 9d]
 
-PokerStars Hand #BjNjoqVABPM-0006: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (20000/40000) - video 1025s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: KELLER (615000 in chips)
-Seat 2: BILL C (1300000 in chips)
-Seat 3: CARLOS (1090000 in chips)
-Seat 4: NATE K (1665000 in chips)
-Seat 5: JOSHUA B (1550000 in chips)
-Seat 6: HOWARD W (2060000 in chips)
-Seat 7: OUTLAW (455000 in chips)
-OUTLAW: posts the ante 40000
-HOWARD W: posts small blind 20000
-OUTLAW: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to KELLER [Ts 6c]
-Dealt to BILL C [Ac 6s]
-Dealt to CARLOS [Ah 7s]
-Dealt to NATE K [Qs 7h]
-Dealt to JOSHUA B [Kd 6h]
-Dealt to HOWARD W [Qd Jc]
-Dealt to OUTLAW [8s 7c]
-KELLER: folds
-BILL C: raises 100000 to 100000
-CARLOS: folds
-NATE K: folds
-JOSHUA B: folds
-OUTLAW: folds
-HOWARD W: folds
-*** SUMMARY ***
-Seat 1: KELLER showed [Ts 6c]
-Seat 2: BILL C showed [Ac 6s]
-Seat 3: CARLOS showed [Ah 7s]
-Seat 4: NATE K showed [Qs 7h]
-Seat 5: JOSHUA B showed [Kd 6h]
-Seat 6: HOWARD W showed [Qd Jc]
-Seat 7: OUTLAW showed [8s 7c]
-
 PokerStars Hand #BjNjoqVABPM-0007: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (20000/40000) - video 1087s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: BILL C (1400000 in chips)
@@ -1162,34 +1126,6 @@ Seat 2: KELLER
 Seat 3: BILL C showed [Ac Ts]
 Seat 4: CARLOS showed [Kh 6h]
 Seat 5: NATE K showed [6d 2h]
-
-PokerStars Hand #BjNjoqVABPM-0033: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (30000/60000) - video 3838s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: KELLER (2725000 in chips)
-Seat 2: BILL C (1995000 in chips)
-Seat 3: CARLOS (155000 in chips)
-Seat 4: NATE K (2085000 in chips)
-Seat 5: HOWARD W (3460000 in chips)
-HOWARD W: posts the ante 60000
-NATE K: posts small blind 30000
-HOWARD W: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to KELLER [Tc 3s]
-Dealt to BILL C [Jh 5c]
-Dealt to CARLOS [Kh Qh]
-Dealt to NATE K [Qs 9c]
-Dealt to HOWARD W [Qd Ts]
-KELLER: folds
-BILL C: folds
-CARLOS: raises 155000 to 155000 and is all-in
-NATE K: folds
-HOWARD W: raises 570000 to 570000
-*** SUMMARY ***
-Seat 1: KELLER showed [Tc 3s]
-Seat 2: BILL C showed [Jh 5c]
-Seat 3: CARLOS showed [Kh Qh]
-Seat 4: NATE K showed [Qs 9c]
-Seat 5: HOWARD W showed [Qd Ts]
 
 PokerStars Hand #BjNjoqVABPM-0034: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (30000/60000) - video 3923s
 Table 'tch' 9-max Seat #3 is the button
@@ -2177,36 +2113,6 @@ Seat 1: KELLER showed [8s 4c]
 Seat 2: BILL C showed [Kh 6c]
 Seat 3: NATE K showed [Qd Ts]
 Seat 4: HOWARD W showed [Kc 2d]
-
-PokerStars Hand #BjNjoqVABPM-0070: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 7618s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: BILL C (2550000 in chips)
-Seat 2: NATE K (1170000 in chips)
-Seat 3: HOWARD W (2140000 in chips)
-Seat 4: KELLER (4990000 in chips)
-KELLER: posts the ante 100000
-HOWARD W: posts small blind 50000
-KELLER: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to BILL C [Ac Qd]
-Dealt to NATE K [Jc Ts]
-Dealt to HOWARD W [Th Td]
-Dealt to KELLER [Qc 7s]
-BILL C: raises 400000 to 400000
-NATE K: folds
-HOWARD W: raises 2125000 to 2125000 and is all-in
-KELLER: folds
-BILL C: calls 1725000
-*** FLOP *** [4c 5h 9d]
-BILL C: checks
-*** TURN *** [4c 5h 9d] [4h]
-BILL C: checks
-*** SUMMARY ***
-Board [4c 5h 9d 4h]
-Seat 1: BILL C showed [Ac Qd]
-Seat 2: NATE K showed [Jc Ts]
-Seat 3: HOWARD W showed [Th Td]
-Seat 4: KELLER showed [Qc 7s]
 
 PokerStars Hand #BjNjoqVABPM-0071: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 7735s
 Table 'tch' 9-max Seat #2 is the button

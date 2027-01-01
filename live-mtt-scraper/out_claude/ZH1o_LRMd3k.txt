@@ -1486,27 +1486,6 @@ Board [7c Ts Kh 6s 4s]
 Seat 1: ELIAS showed [Ad 2d]
 Seat 2: GREGG showed [Qs 3c]
 
-PokerStars Hand #ZH1o_LRMd3k-0051: Tournament #1, Darren Elias, Big Huni, Jeremy Ausmus at PokerGO Cup Event #7 Final Table! - Level I (50000/100000) - video 6248s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: GREGG (3900000 in chips)
-Seat 2: ELIAS (4475000 in chips)
-ELIAS: posts the ante 100000
-GREGG: posts small blind 50000
-ELIAS: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to GREGG [Kh 8s]
-Dealt to ELIAS [Js 3h]
-GREGG: calls 50000
-ELIAS: checks
-*** FLOP *** [5d 2c 5c]
-ELIAS: checks
-GREGG: bets 100000
-ELIAS: folds
-*** SUMMARY ***
-Board [5d 2c 5c]
-Seat 1: GREGG showed [Kh 8s]
-Seat 2: ELIAS showed [Js 3h]
-
 PokerStars Hand #ZH1o_LRMd3k-0052: Tournament #1, Darren Elias, Big Huni, Jeremy Ausmus at PokerGO Cup Event #7 Final Table! - Level I (50000/100000) - video 6581s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: GREGG (3525000 in chips)

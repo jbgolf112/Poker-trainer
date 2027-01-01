@@ -296,55 +296,6 @@ Seat 6: JASON showed [7d 4h]
 Seat 7: CLYDE BUILT showed [Kc 6s]
 Seat 8: MIKE showed [Tc 7c]
 
-PokerStars Hand #U8XGR8_PlSs-0008: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (50000/100000) - video 1392s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: LOUISIANAMAL (1955000 in chips)
-Seat 2: CP.CHARLIEEE (4120000 in chips)
-Seat 3: GODZILLA (2270000 in chips)
-Seat 4: JASON (550000 in chips)
-Seat 5: CLYDE BUILT (2330000 in chips)
-Seat 6: MIKE (1040000 in chips)
-Seat 7: KYLE (4615000 in chips)
-Seat 8: ROBERT (1135000 in chips)
-ROBERT: posts the ante 100000
-KYLE: posts small blind 50000
-ROBERT: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to LOUISIANAMAL [Ah 2h]
-Dealt to CP.CHARLIEEE [Qs 8s]
-Dealt to GODZILLA [Qh 7d]
-Dealt to JASON [Ts 3c]
-Dealt to CLYDE BUILT [Jh 6h]
-Dealt to KYLE [5h 4d]
-Dealt to ROBERT [7h 2c]
-LOUISIANAMAL: folds
-CP.CHARLIEEE: folds
-GODZILLA: folds
-JASON: folds
-CLYDE BUILT: folds
-MIKE: folds
-KYLE: calls 50000
-ROBERT: checks
-*** FLOP *** [2s 9s 6s]
-KYLE: checks
-ROBERT: checks
-*** TURN *** [2s 9s 6s] [Kc]
-KYLE: checks
-ROBERT: checks
-*** RIVER *** [2s 9s 6s Kc] [Ac]
-KYLE: bets 125000
-ROBERT: calls 125000
-*** SUMMARY ***
-Board [2s 9s 6s Kc Ac]
-Seat 1: LOUISIANAMAL showed [Ah 2h]
-Seat 2: CP.CHARLIEEE showed [Qs 8s]
-Seat 3: GODZILLA showed [Qh 7d]
-Seat 4: JASON showed [Ts 3c]
-Seat 5: CLYDE BUILT showed [Jh 6h]
-Seat 6: MIKE
-Seat 7: KYLE showed [5h 4d]
-Seat 8: ROBERT showed [7h 2c]
-
 PokerStars Hand #U8XGR8_PlSs-0009: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (50000/100000) - video 1711s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: CP.CHARLIEEE (4120000 in chips)
@@ -384,43 +335,6 @@ Seat 5: MIKE showed [Qh 5d]
 Seat 6: KYLE showed [Ac Kd]
 Seat 7: ROBERT showed [Jh 3s]
 Seat 8: LOUISIANAMAL showed [Kc 8h]
-
-PokerStars Hand #U8XGR8_PlSs-0010: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (50000/100000) - video 1795s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: GODZILLA (2270000 in chips)
-Seat 2: JASON (800000 in chips)
-Seat 3: CLYDE BUILT (2330000 in chips)
-Seat 4: MIKE (1040000 in chips)
-Seat 5: KYLE (4640000 in chips)
-Seat 6: ROBERT (1260000 in chips)
-Seat 7: LOUISIANAMAL (1555000 in chips)
-Seat 8: CP.CHARLIEEE (4120000 in chips)
-CP.CHARLIEEE: posts the ante 100000
-LOUISIANAMAL: posts small blind 50000
-CP.CHARLIEEE: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to JASON [Kc Qs]
-Dealt to KYLE [Ac Kd]
-Dealt to CP.CHARLIEEE [As 2d]
-GODZILLA: folds
-JASON: folds
-CLYDE BUILT: folds
-MIKE: folds
-KYLE: raises 225000 to 225000
-ROBERT: folds
-LOUISIANAMAL: folds
-CP.CHARLIEEE: raises 650000 to 650000
-KYLE: raises 4640000 to 4640000 and is all-in
-CP.CHARLIEEE: folds
-*** SUMMARY ***
-Seat 1: GODZILLA
-Seat 2: JASON showed [Kc Qs]
-Seat 3: CLYDE BUILT
-Seat 4: MIKE
-Seat 5: KYLE showed [Ac Kd]
-Seat 6: ROBERT
-Seat 7: LOUISIANAMAL
-Seat 8: CP.CHARLIEEE showed [As 2d]
 
 PokerStars Hand #U8XGR8_PlSs-0011: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (50000/100000) - video 1869s
 Table 'tch' 9-max Seat #6 is the button
@@ -950,53 +864,6 @@ Seat 5: CLYDE BUILT showed [Qc 4s]
 Seat 6: MIKE showed [Jh 6h]
 Seat 7: KYLE showed [8c 7h]
 Seat 8: ROBERT showed [7s 6c]
-
-PokerStars Hand #U8XGR8_PlSs-0024: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (50000/100000) - video 3274s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: CP.CHARLIEEE (2945000 in chips)
-Seat 2: GODZILLA (2995000 in chips)
-Seat 3: JASON (900000 in chips)
-Seat 4: CLYDE BUILT (1780000 in chips)
-Seat 5: MIKE (540000 in chips)
-Seat 6: KYLE (5740000 in chips)
-Seat 7: ROBERT (1515000 in chips)
-Seat 8: LOUISIANAMAL (1745000 in chips)
-LOUISIANAMAL: posts the ante 100000
-ROBERT: posts small blind 50000
-LOUISIANAMAL: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to CP.CHARLIEEE [Qd Th]
-Dealt to GODZILLA [Ad 2s]
-Dealt to JASON [5d 4s]
-Dealt to CLYDE BUILT [Kh Kc]
-Dealt to MIKE [Qs Jc]
-Dealt to KYLE [Kd 5c]
-Dealt to LOUISIANAMAL [Ac Ks]
-CP.CHARLIEEE: folds
-GODZILLA: folds
-JASON: folds
-CLYDE BUILT: raises 275000 to 275000
-MIKE: folds
-KYLE: folds
-ROBERT: folds
-LOUISIANAMAL: raises 1645000 to 1645000 and is all-in
-CLYDE BUILT: calls 1370000
-*** FLOP *** [9c 7d 2d]
-CLYDE BUILT: checks
-*** TURN *** [9c 7d 2d] [8c]
-CLYDE BUILT: checks
-*** RIVER *** [9c 7d 2d 8c] [3c]
-CLYDE BUILT: checks
-*** SUMMARY ***
-Board [9c 7d 2d 8c 3c]
-Seat 1: CP.CHARLIEEE showed [Qd Th]
-Seat 2: GODZILLA showed [Ad 2s]
-Seat 3: JASON showed [5d 4s]
-Seat 4: CLYDE BUILT showed [Kh Kc]
-Seat 5: MIKE showed [Qs Jc]
-Seat 6: KYLE showed [Kd 5c]
-Seat 7: ROBERT
-Seat 8: LOUISIANAMAL showed [Ac Ks]
 
 PokerStars Hand #U8XGR8_PlSs-0025: Tournament #1, $100,000GTD Lone Star Ring Final Table | WSOPC | TCH Social Austin - Level I (50000/100000) - video 4396s
 Table 'tch' 9-max Seat #6 is the button

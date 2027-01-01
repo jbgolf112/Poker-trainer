@@ -42,62 +42,6 @@ Seat 7: RAIZER
 Seat 8: SONG Y showed [6s 6c]
 Seat 9: GLENN D showed [Qh Tc]
 
-PokerStars Hand #-ollv_ujcaI-0002: Tournament #1, $100,000GTD Signature Series Kickoff Final Table | TCH Dallas - Level I (20000/40000) - video 142s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: ANTHONY (2375000 in chips)
-Seat 2: JACOB S (3800000 in chips)
-Seat 3: NIKOLA M (590000 in chips)
-Seat 4: PLAYOFF P (1075000 in chips)
-Seat 5: JACOB L (640000 in chips)
-Seat 6: RAIZER (910000 in chips)
-Seat 7: SONG Y (795000 in chips)
-Seat 8: GLENN D (1040000 in chips)
-Seat 9: GULLOO (865000 in chips)
-GULLOO: posts the ante 40000
-GLENN D: posts small blind 20000
-GULLOO: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to ANTHONY [8s 4h]
-Dealt to JACOB S [7h 3h]
-Dealt to NIKOLA M [Th 3s]
-Dealt to PLAYOFF P [8c 4c]
-Dealt to JACOB L [Ac Kc]
-Dealt to RAIZER [5s 2s]
-Dealt to SONG Y [Qs 6h]
-Dealt to GLENN D [Jd 2h]
-Dealt to GULLOO [2d 2c]
-ANTHONY: folds
-JACOB S: folds
-NIKOLA M: folds
-PLAYOFF P: folds
-JACOB L: raises 80000 to 80000
-RAIZER: folds
-SONG Y: folds
-GLENN D: folds
-GULLOO: calls 40000
-*** FLOP *** [8d 6c 5h]
-GULLOO: checks
-JACOB L: bets 60000
-GULLOO: calls 60000
-*** TURN *** [8d 6c 5h] [9c]
-GULLOO: checks
-JACOB L: checks
-*** RIVER *** [8d 6c 5h 9c] [7s]
-GULLOO: checks
-JACOB L: bets 195000
-GULLOO: calls 195000
-*** SUMMARY ***
-Board [8d 6c 5h 9c 7s]
-Seat 1: ANTHONY showed [8s 4h]
-Seat 2: JACOB S showed [7h 3h]
-Seat 3: NIKOLA M showed [Th 3s]
-Seat 4: PLAYOFF P showed [8c 4c]
-Seat 5: JACOB L showed [Ac Kc]
-Seat 6: RAIZER showed [5s 2s]
-Seat 7: SONG Y showed [Qs 6h]
-Seat 8: GLENN D showed [Jd 2h]
-Seat 9: GULLOO showed [2d 2c]
-
 PokerStars Hand #-ollv_ujcaI-0003: Tournament #1, $100,000GTD Signature Series Kickoff Final Table | TCH Dallas - Level I (20000/40000) - video 328s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: JACOB S (3800000 in chips)
@@ -2111,37 +2055,6 @@ GULLOO: folds
 Seat 1: NIKOLA M showed [Kd 5h]
 Seat 2: GULLOO showed [6c 4d]
 Seat 3: ANTHONY showed [Th Tc]
-
-PokerStars Hand #-ollv_ujcaI-0057: Tournament #1, $100,000GTD Signature Series Kickoff Final Table | TCH Dallas - Level I (50000/100000) - video 7691s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: GULLOO (2540000 in chips)
-Seat 2: ANTHONY (5785000 in chips)
-Seat 3: NIKOLA M (3685000 in chips)
-NIKOLA M: posts the ante 100000
-ANTHONY: posts small blind 50000
-NIKOLA M: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to GULLOO [Qd 4c]
-Dealt to ANTHONY [Jd 7d]
-Dealt to NIKOLA M [Jc 8h]
-GULLOO: folds
-ANTHONY: calls 50000
-NIKOLA M: checks
-*** FLOP *** [9h 8c Ts]
-ANTHONY: checks
-NIKOLA M: bets 100000
-ANTHONY: calls 100000
-*** TURN *** [9h 8c Ts] [2d]
-ANTHONY: checks
-NIKOLA M: checks
-*** RIVER *** [9h 8c Ts 2d] [7c]
-ANTHONY: bets 750000
-NIKOLA M: calls 750000
-*** SUMMARY ***
-Board [9h 8c Ts 2d 7c]
-Seat 1: GULLOO showed [Qd 4c]
-Seat 2: ANTHONY showed [Jd 7d]
-Seat 3: NIKOLA M showed [Jc 8h]
 
 PokerStars Hand #-ollv_ujcaI-0058: Tournament #1, $100,000GTD Signature Series Kickoff Final Table | TCH Dallas - Level I (50000/100000) - video 7815s
 Table 'tch' 9-max Seat #1 is the button

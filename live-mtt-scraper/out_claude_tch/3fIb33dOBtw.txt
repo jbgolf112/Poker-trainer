@@ -2494,48 +2494,6 @@ Seat 4: STAND BY showed [Qs Jd]
 Seat 5: JOSH showed [As 5s]
 Seat 6: BTC showed [8c 4s]
 
-PokerStars Hand #3fIb33dOBtw-0060: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (30000/60000) - video 7603s
-Table 'tch' 9-max Seat #4 is the button
-Seat 1: DEE (1010000 in chips)
-Seat 2: STAND BY (2275000 in chips)
-Seat 3: JOSH (1120000 in chips)
-Seat 4: BTC (2500000 in chips)
-Seat 5: TAGIR (1125000 in chips)
-Seat 6: JASON (700000 in chips)
-JASON: posts the ante 60000
-TAGIR: posts small blind 30000
-JASON: posts big blind 60000
-*** HOLE CARDS ***
-Dealt to DEE [Ts 8d]
-Dealt to STAND BY [Ah 7h]
-Dealt to JOSH [Kh 2h]
-Dealt to BTC [Kd Jd]
-Dealt to TAGIR [Ks Qd]
-Dealt to JASON [8h 2c]
-DEE: folds
-STAND BY: raises 125000 to 125000
-JOSH: folds
-BTC: folds
-TAGIR: calls 95000
-JASON: folds
-*** FLOP *** [9c 2d 6h]
-TAGIR: checks
-STAND BY: checks
-*** TURN *** [9c 2d 6h] [8c]
-TAGIR: bets 130000
-STAND BY: calls 130000
-*** RIVER *** [9c 2d 6h 8c] [7s]
-TAGIR: checks
-STAND BY: checks
-*** SUMMARY ***
-Board [9c 2d 6h 8c 7s]
-Seat 1: DEE showed [Ts 8d]
-Seat 2: STAND BY showed [Ah 7h]
-Seat 3: JOSH showed [Kh 2h]
-Seat 4: BTC showed [Kd Jd]
-Seat 5: TAGIR showed [Ks Qd]
-Seat 6: JASON showed [8h 2c]
-
 PokerStars Hand #3fIb33dOBtw-0061: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (30000/60000) - video 7815s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: STAND BY (2650000 in chips)
@@ -3405,23 +3363,6 @@ Board [4h 7h Qh]
 Seat 1: JOSH showed [8c 5s]
 Seat 2: STAND BY showed [Ah 9d]
 
-PokerStars Hand #3fIb33dOBtw-0095: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 11599s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: STAND BY (2250000 in chips)
-Seat 2: JOSH (6475000 in chips)
-JOSH: posts the ante 100000
-STAND BY: posts small blind 50000
-JOSH: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to STAND BY [Th 3h]
-Dealt to JOSH [As Tc]
-STAND BY: calls 50000
-JOSH: raises 6375000 to 6375000 and is all-in
-STAND BY: folds
-*** SUMMARY ***
-Seat 1: STAND BY showed [Th 3h]
-Seat 2: JOSH showed [As Tc]
-
 PokerStars Hand #3fIb33dOBtw-0096: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 11673s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STAND BY (2200000 in chips)
@@ -3482,32 +3423,6 @@ STAND BY: folds
 Seat 1: STAND BY showed [Td 6c]
 Seat 2: JOSH showed [6h 2d]
 
-PokerStars Hand #3fIb33dOBtw-0099: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/125000) - video 11880s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JOSH (6450000 in chips)
-Seat 2: STAND BY (2275000 in chips)
-STAND BY: posts the ante 125000
-JOSH: posts small blind 75000
-STAND BY: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to JOSH [Qc 9h]
-Dealt to STAND BY [Kd 3h]
-JOSH: calls 50000
-STAND BY: checks
-*** FLOP *** [Jc 8d As]
-STAND BY: checks
-JOSH: checks
-*** TURN *** [Jc 8d As] [7h]
-STAND BY: checks
-JOSH: checks
-*** RIVER *** [Jc 8d As 7h] [Ac]
-STAND BY: checks
-JOSH: checks
-*** SUMMARY ***
-Board [Jc 8d As 7h Ac]
-Seat 1: JOSH showed [Qc 9h]
-Seat 2: STAND BY showed [Kd 3h]
-
 PokerStars Hand #3fIb33dOBtw-0100: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/125000) - video 12093s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STAND BY (2075000 in chips)
@@ -3530,33 +3445,6 @@ STAND BY: folds
 Board [2c 8d 3h Qs]
 Seat 1: STAND BY showed [Js 7c]
 Seat 2: JOSH showed [Qd 7d]
-
-PokerStars Hand #3fIb33dOBtw-0101: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/125000) - video 12169s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JOSH (6775000 in chips)
-Seat 2: STAND BY (1950000 in chips)
-STAND BY: posts the ante 125000
-JOSH: posts small blind 75000
-STAND BY: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to JOSH [7d 3d]
-Dealt to STAND BY [Th 9d]
-JOSH: calls 50000
-STAND BY: checks
-*** FLOP *** [2d Td Ah]
-STAND BY: checks
-JOSH: bets 150000
-STAND BY: calls 150000
-*** TURN *** [2d Td Ah] [8s]
-STAND BY: bets 225000
-JOSH: calls 225000
-*** RIVER *** [2d Td Ah 8s] [Tc]
-STAND BY: bets 400000
-JOSH: folds
-*** SUMMARY ***
-Board [2d Td Ah 8s Tc]
-Seat 1: JOSH showed [7d 3d]
-Seat 2: STAND BY showed [Th 9d]
 
 PokerStars Hand #3fIb33dOBtw-0102: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/125000) - video 12436s
 Table 'tch' 9-max Seat #1 is the button
@@ -3800,20 +3688,6 @@ STAND BY: folds
 Seat 1: STAND BY showed [5c 2d]
 Seat 2: JOSH
 
-PokerStars Hand #3fIb33dOBtw-0115: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/125000) - video 13226s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: STAND BY (1650000 in chips)
-Seat 2: JOSH (7075000 in chips)
-JOSH: posts the ante 125000
-STAND BY: posts small blind 75000
-JOSH: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to STAND BY [8c 3s]
-STAND BY: folds
-*** SUMMARY ***
-Seat 1: STAND BY showed [8c 3s]
-Seat 2: JOSH
-
 PokerStars Hand #3fIb33dOBtw-0116: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 13528s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOSH (5550000 in chips)
@@ -4000,22 +3874,6 @@ Board [Jc Ad 2h 8d]
 Seat 1: JOSH showed [Jd 3h]
 Seat 2: STAND BY showed [3c 2d]
 
-PokerStars Hand #3fIb33dOBtw-0126: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 14152s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: STAND BY (1700000 in chips)
-Seat 2: JOSH (6775000 in chips)
-JOSH: posts the ante 150000
-STAND BY: posts small blind 75000
-JOSH: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to STAND BY [Qs Ts]
-Dealt to JOSH [Tc 4h]
-STAND BY: raises 375000 to 375000
-JOSH: folds
-*** SUMMARY ***
-Seat 1: STAND BY showed [Qs Ts]
-Seat 2: JOSH showed [Tc 4h]
-
 PokerStars Hand #3fIb33dOBtw-0127: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 14234s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STAND BY (2075000 in chips)
@@ -4109,23 +3967,6 @@ Board [6h 5h Jd 6c Jh]
 Seat 1: JOSH showed [9s 8d]
 Seat 2: STAND BY showed [Qs 9h]
 
-PokerStars Hand #3fIb33dOBtw-0131: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 14488s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: STAND BY (1850000 in chips)
-Seat 2: JOSH (6625000 in chips)
-JOSH: posts the ante 150000
-STAND BY: posts small blind 75000
-JOSH: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to STAND BY [Qd 2d]
-Dealt to JOSH [As Jd]
-STAND BY: calls 75000
-JOSH: raises 6475000 to 6475000 and is all-in
-STAND BY: folds
-*** SUMMARY ***
-Seat 1: STAND BY showed [Qd 2d]
-Seat 2: JOSH showed [As Jd]
-
 PokerStars Hand #3fIb33dOBtw-0132: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 14736s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOSH (5375000 in chips)
@@ -4162,22 +4003,6 @@ STAND BY: folds
 Board [Qh Qs 6h Ks]
 Seat 1: STAND BY showed [Ad 3c]
 Seat 2: JOSH showed [Ah 6c]
-
-PokerStars Hand #3fIb33dOBtw-0134: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 14848s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JOSH (5650000 in chips)
-Seat 2: STAND BY (2750000 in chips)
-STAND BY: posts the ante 150000
-JOSH: posts small blind 75000
-STAND BY: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to JOSH [Qc 6s]
-Dealt to STAND BY [Qh 3c]
-JOSH: raises 400000 to 400000
-STAND BY: folds
-*** SUMMARY ***
-Seat 1: JOSH showed [Qc 6s]
-Seat 2: STAND BY showed [Qh 3c]
 
 PokerStars Hand #3fIb33dOBtw-0135: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 14921s
 Table 'tch' 9-max Seat #1 is the button
@@ -4294,26 +4119,6 @@ JOSH: folds
 Board [6s Th 7d Js]
 Seat 1: JOSH showed [Kd 2s]
 Seat 2: STAND BY showed [Jd 8h]
-
-PokerStars Hand #3fIb33dOBtw-0140: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (100000/200000) - video 15424s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: STAND BY (2975000 in chips)
-Seat 2: JOSH (5425000 in chips)
-JOSH: posts the ante 200000
-STAND BY: posts small blind 100000
-JOSH: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to STAND BY [Qd 4d]
-Dealt to JOSH [Jc 2c]
-STAND BY: calls 100000
-JOSH: checks
-*** FLOP *** [5h Qs 4h]
-JOSH: bets 250000
-JOSH: checks
-*** SUMMARY ***
-Board [5h Qs 4h]
-Seat 1: STAND BY showed [Qd 4d]
-Seat 2: JOSH showed [Jc 2c]
 
 PokerStars Hand #3fIb33dOBtw-0141: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (100000/200000) - video 15524s
 Table 'tch' 9-max Seat #1 is the button

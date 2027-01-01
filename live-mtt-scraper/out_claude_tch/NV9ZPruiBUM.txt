@@ -97,50 +97,6 @@ Seat 7: DORI showed [Td 7h]
 Seat 8: COLBY showed [Th 8s]
 Seat 9: EYAL showed [Qc 2d]
 
-PokerStars Hand #NV9ZPruiBUM-0003: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 367s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: MANNY (2800000 in chips)
-Seat 2: KEL (8725000 in chips)
-Seat 3: PHOENIX (10800000 in chips)
-Seat 4: WENDALL (10950000 in chips)
-Seat 5: MICHELLE (7325000 in chips)
-Seat 6: DORI (8425000 in chips)
-Seat 7: COLBY (5750000 in chips)
-Seat 8: EYAL (6475000 in chips)
-Seat 9: SUZANNE (5150000 in chips)
-SUZANNE: posts the ante 250000
-EYAL: posts small blind 125000
-SUZANNE: posts big blind 250000
-*** HOLE CARDS ***
-Dealt to MANNY [3s 3d]
-Dealt to KEL [Jd Th]
-Dealt to PHOENIX [Ac 3h]
-Dealt to WENDALL [9c 6c]
-Dealt to MICHELLE [7c 4d]
-Dealt to DORI [8d 5s]
-Dealt to COLBY [Qd Js]
-Dealt to EYAL [Kh 2d]
-Dealt to SUZANNE [7h 4h]
-MANNY: folds
-KEL: folds
-PHOENIX: raises 550000 to 550000
-WENDALL: folds
-MICHELLE: folds
-COLBY: folds
-DORI: folds
-EYAL: folds
-SUZANNE: folds
-*** SUMMARY ***
-Seat 1: MANNY showed [3s 3d]
-Seat 2: KEL showed [Jd Th]
-Seat 3: PHOENIX showed [Ac 3h]
-Seat 4: WENDALL showed [9c 6c]
-Seat 5: MICHELLE showed [7c 4d]
-Seat 6: DORI showed [8d 5s]
-Seat 7: COLBY showed [Qd Js]
-Seat 8: EYAL showed [Kh 2d]
-Seat 9: SUZANNE showed [7h 4h]
-
 PokerStars Hand #NV9ZPruiBUM-0004: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 435s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: KEL (6725000 in chips)
@@ -1417,26 +1373,6 @@ Seat 2: DORI showed [Kh Qd]
 Seat 3: SUZANNE showed [8d 4d]
 Seat 4: PHOENIX showed [Jc Th]
 
-PokerStars Hand #NV9ZPruiBUM-0036: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 5671s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: PHOENIX (20100000 in chips)
-Seat 2: MICHELLE (36550000 in chips)
-Seat 3: SUZANNE (9800000 in chips)
-SUZANNE: posts the ante 350000
-MICHELLE: posts small blind 175000
-SUZANNE: posts big blind 350000
-*** HOLE CARDS ***
-Dealt to PHOENIX [Jc 4h]
-Dealt to MICHELLE [Ks Qc]
-Dealt to SUZANNE [Kc 9h]
-PHOENIX: folds
-MICHELLE: raises 9400000 to 9400000 and is all-in
-SUZANNE: folds
-*** SUMMARY ***
-Seat 1: PHOENIX showed [Jc 4h]
-Seat 2: MICHELLE showed [Ks Qc]
-Seat 3: SUZANNE showed [Kc 9h]
-
 PokerStars Hand #NV9ZPruiBUM-0037: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 5714s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: MICHELLE (34800000 in chips)
@@ -2064,27 +2000,6 @@ PHOENIX: folds
 *** SUMMARY ***
 Seat 1: PHOENIX showed [Jh 8s]
 Seat 2: MICHELLE showed [9d 9c]
-
-PokerStars Hand #NV9ZPruiBUM-0064: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 7548s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: MICHELLE (25400000 in chips)
-Seat 2: PHOENIX (38500000 in chips)
-PHOENIX: posts the ante 400000
-MICHELLE: posts small blind 200000
-PHOENIX: posts big blind 400000
-*** HOLE CARDS ***
-Dealt to MICHELLE [5d 4h]
-Dealt to PHOENIX [8d 4d]
-MICHELLE: calls 200000
-PHOENIX: checks
-*** FLOP *** [2h 6h Kd]
-PHOENIX: checks
-MICHELLE: bets 700000
-PHOENIX: folds
-*** SUMMARY ***
-Board [2h 6h Kd]
-Seat 1: MICHELLE showed [5d 4h]
-Seat 2: PHOENIX showed [8d 4d]
 
 PokerStars Hand #NV9ZPruiBUM-0065: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 7725s
 Table 'tch' 9-max Seat #1 is the button

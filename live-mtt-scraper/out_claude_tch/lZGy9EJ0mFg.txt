@@ -1034,56 +1034,6 @@ Seat 6: MARS showed [Ah Qc]
 Seat 7: LUKE showed [Qs Qd]
 Seat 8: WILDER showed [Ad 4d]
 
-PokerStars Hand #lZGy9EJ0mFg-0024: Tournament #1, $30,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (15000/30000) - video 2503s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: TEJAS (610000 in chips)
-Seat 2: CHRIS RO (335000 in chips)
-Seat 3: DON (200000 in chips)
-Seat 4: SHAWN (350000 in chips)
-Seat 5: MARS (720000 in chips)
-Seat 6: LUKE (1370000 in chips)
-Seat 7: WILDER (365000 in chips)
-Seat 8: DUSTI (1200000 in chips)
-DUSTI: posts the ante 30000
-WILDER: posts small blind 15000
-DUSTI: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to TEJAS [Kc 2h]
-Dealt to CHRIS RO [As 4s]
-Dealt to DON [7d 5h]
-Dealt to SHAWN [Ts 9s]
-Dealt to MARS [Ah 3h]
-Dealt to LUKE [5d 2c]
-Dealt to WILDER [Kd 5s]
-Dealt to DUSTI [Ac 5c]
-TEJAS: folds
-CHRIS RO: raises 60000 to 60000
-DON: folds
-SHAWN: folds
-MARS: folds
-LUKE: folds
-WILDER: folds
-DUSTI: raises 330000 to 330000
-CHRIS RO: calls 270000
-CHRIS RO: calls 5000 and is all-in
-DUSTI: calls 5000
-*** FLOP *** [2d Qs 6c]
-DUSTI: checks
-*** TURN *** [2d Qs 6c] [9d]
-DUSTI: checks
-*** RIVER *** [2d Qs 6c 9d] [Ad]
-DUSTI: checks
-*** SUMMARY ***
-Board [2d Qs 6c 9d Ad]
-Seat 1: TEJAS showed [Kc 2h]
-Seat 2: CHRIS RO showed [As 4s]
-Seat 3: DON showed [7d 5h]
-Seat 4: SHAWN showed [Ts 9s]
-Seat 5: MARS showed [Ah 3h]
-Seat 6: LUKE showed [5d 2c]
-Seat 7: WILDER showed [Kd 5s]
-Seat 8: DUSTI showed [Ac 5c]
-
 PokerStars Hand #lZGy9EJ0mFg-0025: Tournament #1, $30,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (15000/30000) - video 2661s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: CHRIS RO (355000 in chips)

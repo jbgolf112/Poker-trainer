@@ -1590,34 +1590,6 @@ Seat 3: MOMO
 Seat 4: BOB showed [Kc 5s]
 Seat 5: TOMMY Y showed [Ad 7d]
 
-PokerStars Hand #xt9hEH-r-A0-0039: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (50000/100000) - video 7597s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: BHAMA (4320000 in chips)
-Seat 2: MOMO (4920000 in chips)
-Seat 3: BOB (6340000 in chips)
-Seat 4: TOMMY Y (320000 in chips)
-Seat 5: NICHOLAS (3325000 in chips)
-NICHOLAS: posts the ante 100000
-TOMMY Y: posts small blind 50000
-NICHOLAS: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to BHAMA [3s 2c]
-Dealt to MOMO [Th 9h]
-Dealt to BOB [8s 7c]
-Dealt to TOMMY Y [5d 2d]
-BHAMA: calls 100000
-MOMO: raises 225000 to 225000
-BOB: folds
-TOMMY Y: folds
-NICHOLAS: folds
-BHAMA: folds
-*** SUMMARY ***
-Seat 1: BHAMA showed [3s 2c]
-Seat 2: MOMO showed [Th 9h]
-Seat 3: BOB showed [8s 7c]
-Seat 4: TOMMY Y showed [5d 2d]
-Seat 5: NICHOLAS
-
 PokerStars Hand #xt9hEH-r-A0-0040: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (50000/100000) - video 7647s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: MOMO (5270000 in chips)
@@ -1746,75 +1718,6 @@ Seat 1: MOMO showed [6s 6c]
 Seat 2: BOB showed [9s 8c]
 Seat 3: TOMMY Y showed [Kd Qs]
 Seat 4: BHAMA
-
-PokerStars Hand #xt9hEH-r-A0-0044: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (50000/100000) - video 8159s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: BOB (5505000 in chips)
-Seat 2: TOMMY Y (440000 in chips)
-Seat 3: BHAMA (3870000 in chips)
-Seat 4: MOMO (8970000 in chips)
-MOMO: posts the ante 100000
-BHAMA: posts small blind 50000
-MOMO: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to BOB [Ah 3h]
-Dealt to TOMMY Y [Kc 6h]
-Dealt to BHAMA [Tc 4d]
-Dealt to MOMO [Ac 4c]
-BOB: raises 200000 to 200000
-TOMMY Y: folds
-BHAMA: folds
-MOMO: calls 100000
-*** FLOP *** [9h 5s 3c]
-MOMO: checks
-BOB: checks
-*** TURN *** [9h 5s 3c] [Kd]
-MOMO: bets 250000
-BOB: calls 250000
-*** RIVER *** [9h 5s 3c Kd] [3d]
-MOMO: bets 500000
-BOB: raises 5055000 to 5055000 and is all-in
-MOMO: folds
-*** SUMMARY ***
-Board [9h 5s 3c Kd 3d]
-Seat 1: BOB showed [Ah 3h]
-Seat 2: TOMMY Y showed [Kc 6h]
-Seat 3: BHAMA showed [Tc 4d]
-Seat 4: MOMO showed [Ac 4c]
-
-PokerStars Hand #xt9hEH-r-A0-0045: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (50000/100000) - video 9591s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: TOMMY Y (2950000 in chips)
-Seat 2: BHAMA (3900000 in chips)
-Seat 3: MOMO (6950000 in chips)
-Seat 4: BOB (5700000 in chips)
-BOB: posts the ante 100000
-MOMO: posts small blind 50000
-BOB: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to TOMMY Y [Ac Ks]
-Dealt to BHAMA [Jd 5d]
-Dealt to BOB [6h 4h]
-TOMMY Y: raises 375000 to 375000
-BHAMA: folds
-MOMO: folds
-BOB: calls 275000
-*** FLOP *** [Jh Ah 8c]
-BOB: checks
-TOMMY Y: bets 525000
-BOB: raises 1300000 to 1300000
-TOMMY Y: raises 2550000 to 2550000 and is all-in
-BOB: calls 1250000
-*** TURN *** [Jh Ah 8c] [4s]
-BOB: checks
-*** RIVER *** [Jh Ah 8c 4s] [Js]
-BOB: checks
-*** SUMMARY ***
-Board [Jh Ah 8c 4s Js]
-Seat 1: TOMMY Y showed [Ac Ks]
-Seat 2: BHAMA showed [Jd 5d]
-Seat 3: MOMO
-Seat 4: BOB showed [6h 4h]
 
 PokerStars Hand #xt9hEH-r-A0-0046: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (75000/125000) - video 9790s
 Table 'tch' 9-max Seat #2 is the button
@@ -2519,54 +2422,6 @@ Seat 1: TOMMY Y showed [8c 7c]
 Seat 2: BHAMA showed [Qs 9h]
 Seat 3: MOMO showed [Qd Jd]
 Seat 4: BOB showed [8h 3h]
-
-PokerStars Hand #xt9hEH-r-A0-0070: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (75000/150000) - video 12951s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: BHAMA (2450000 in chips)
-Seat 2: MOMO (9350000 in chips)
-Seat 3: BOB (2950000 in chips)
-Seat 4: TOMMY Y (2225000 in chips)
-TOMMY Y: posts the ante 150000
-BOB: posts small blind 75000
-TOMMY Y: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to BHAMA [Js 9c]
-Dealt to MOMO [Ac 8s]
-Dealt to BOB [Kd 8h]
-Dealt to TOMMY Y [7s 4s]
-BHAMA: raises 2450000 to 2450000 and is all-in
-MOMO: folds
-BOB: folds
-TOMMY Y: folds
-*** SUMMARY ***
-Seat 1: BHAMA showed [Js 9c]
-Seat 2: MOMO showed [Ac 8s]
-Seat 3: BOB showed [Kd 8h]
-Seat 4: TOMMY Y showed [7s 4s]
-
-PokerStars Hand #xt9hEH-r-A0-0071: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (75000/150000) - video 12999s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: MOMO (9350000 in chips)
-Seat 2: BOB (1650000 in chips)
-Seat 3: TOMMY Y (1925000 in chips)
-Seat 4: BHAMA (2825000 in chips)
-BHAMA: posts the ante 150000
-TOMMY Y: posts small blind 75000
-BHAMA: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to MOMO [Qc 6d]
-Dealt to BOB [9c 5d]
-Dealt to TOMMY Y [Th 4d]
-Dealt to BHAMA [7c 5s]
-MOMO: folds
-BOB: folds
-TOMMY Y: raises 350000 to 350000
-BHAMA: folds
-*** SUMMARY ***
-Seat 1: MOMO showed [Qc 6d]
-Seat 2: BOB showed [9c 5d]
-Seat 3: TOMMY Y showed [Th 4d]
-Seat 4: BHAMA showed [7c 5s]
 
 PokerStars Hand #xt9hEH-r-A0-0072: Tournament #1, $100,000GTD President's Day Final Table | TCH LIVE - Level I (75000/150000) - video 13054s
 Table 'tch' 9-max Seat #2 is the button

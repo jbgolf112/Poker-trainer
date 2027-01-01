@@ -1423,56 +1423,6 @@ Seat 7: DAVID showed [Qh 6c]
 Seat 8: JOHN
 Seat 9: KIM showed [7h 3h]
 
-PokerStars Hand #LBv60TfyN4o-0027: Tournament #1, Texas Poker Open 2026 | $2.2K Main Event | Day 1B - Level I (500/1000) - video 4430s
-Table 'champions' 9-max Seat #7 is the button
-Seat 1: FLORIAN (60000 in chips)
-Seat 2: JIMMY (29600 in chips)
-Seat 3: JASON (123800 in chips)
-Seat 4: WAYNE (142850 in chips)
-Seat 5: YOUN (58400 in chips)
-Seat 6: DAVID (66800 in chips)
-Seat 7: JOHN (63650 in chips)
-Seat 8: KIM (92500 in chips)
-Seat 9: WILL (12800 in chips)
-WILL: posts the ante 1000
-KIM: posts small blind 500
-WILL: posts big blind 1000
-*** HOLE CARDS ***
-Dealt to FLORIAN [Qs Qh]
-Dealt to JIMMY [6h 5s]
-Dealt to JASON [Jc 7d]
-Dealt to WAYNE [Qc Td]
-Dealt to YOUN [Ah Kh]
-Dealt to DAVID [7c 3s]
-Dealt to KIM [8d 3h]
-Dealt to WILL [Ts 2h]
-FLORIAN: raises 2200 to 2200
-JIMMY: folds
-JASON: folds
-WAYNE: raises 3400 to 3400
-YOUN: raises 12500 to 12500
-DAVID: folds
-JOHN: folds
-KIM: folds
-WILL: folds
-FLORIAN: raises 60000 to 60000 and is all-in
-WAYNE: folds
-YOUN: calls 45900 and is all-in
-*** FLOP *** [4d Jh 7s]
-*** TURN *** [4d Jh 7s] [5h]
-*** RIVER *** [4d Jh 7s 5h] [Js]
-*** SUMMARY ***
-Board [4d Jh 7s 5h Js]
-Seat 1: FLORIAN showed [Qs Qh]
-Seat 2: JIMMY showed [6h 5s]
-Seat 3: JASON showed [Jc 7d]
-Seat 4: WAYNE showed [Qc Td]
-Seat 5: YOUN showed [Ah Kh]
-Seat 6: DAVID showed [7c 3s]
-Seat 7: JOHN
-Seat 8: KIM showed [8d 3h]
-Seat 9: WILL showed [Ts 2h]
-
 PokerStars Hand #LBv60TfyN4o-0028: Tournament #1, Texas Poker Open 2026 | $2.2K Main Event | Day 1B - Level I (500/1000) - video 4627s
 Table 'champions' 9-max Seat #7 is the button
 Seat 1: JIMMY (29600 in chips)
@@ -1625,51 +1575,6 @@ Seat 5: FLORIAN showed [Td 9d]
 Seat 6: YOUN
 Seat 7: JASON showed [6d 5h]
 Seat 8: WAYNE showed [7d 2c]
-
-PokerStars Hand #LBv60TfyN4o-0031: Tournament #1, Texas Poker Open 2026 | $2.2K Main Event | Day 1B - Level I (600/1200) - video 5813s
-Table 'champions' 9-max Seat #6 is the button
-Seat 1: JOHN (47250 in chips)
-Seat 2: KIM (112200 in chips)
-Seat 3: WILL (10300 in chips)
-Seat 4: FLORIAN (211100 in chips)
-Seat 5: YOUN (60000 in chips)
-Seat 6: JASON (121200 in chips)
-Seat 7: WAYNE (82650 in chips)
-Seat 8: DAVID (60700 in chips)
-DAVID: posts the ante 1200
-WAYNE: posts small blind 600
-DAVID: posts big blind 1200
-*** HOLE CARDS ***
-Dealt to JOHN [Ah 2c]
-Dealt to KIM [9s 4h]
-Dealt to WILL [Ks 7s]
-Dealt to FLORIAN [Qh 3s]
-Dealt to YOUN [Jd 9h]
-Dealt to JASON [As 5h]
-Dealt to WAYNE [Qd 6c]
-Dealt to DAVID [Kc Ts]
-JOHN: folds
-KIM: folds
-WILL: folds
-FLORIAN: folds
-YOUN: raises 2700 to 2700
-JASON: folds
-WAYNE: folds
-DAVID: calls 1500
-*** FLOP *** [5c 2h Js]
-DAVID: checks
-YOUN: bets 3600
-DAVID: folds
-*** SUMMARY ***
-Board [5c 2h Js]
-Seat 1: JOHN showed [Ah 2c]
-Seat 2: KIM showed [9s 4h]
-Seat 3: WILL showed [Ks 7s]
-Seat 4: FLORIAN showed [Qh 3s]
-Seat 5: YOUN showed [Jd 9h]
-Seat 6: JASON showed [As 5h]
-Seat 7: WAYNE showed [Qd 6c]
-Seat 8: DAVID showed [Kc Ts]
 
 PokerStars Hand #LBv60TfyN4o-0032: Tournament #1, Texas Poker Open 2026 | $2.2K Main Event | Day 1B - Level I (600/1200) - video 5939s
 Table 'champions' 9-max Seat #6 is the button
@@ -2020,56 +1925,6 @@ Seat 5: YOUN showed [Jd 9c]
 Seat 6: JASON showed [6h 2c]
 Seat 7: WAYNE showed [Qh Jc]
 Seat 8: DAVID showed [4c 2h]
-
-PokerStars Hand #LBv60TfyN4o-0040: Tournament #1, Texas Poker Open 2026 | $2.2K Main Event | Day 1B - Level I (600/1200) - video 6855s
-Table 'champions' 9-max Seat #6 is the button
-Seat 1: KIM (113900 in chips)
-Seat 2: WILL (1300 in chips)
-Seat 3: FLORIAN (206200 in chips)
-Seat 4: YOUN (65100 in chips)
-Seat 5: JASON (124400 in chips)
-Seat 6: WAYNE (86350 in chips)
-Seat 7: DAVID (59500 in chips)
-Seat 8: JOHN (51000 in chips)
-JOHN: posts the ante 1200
-DAVID: posts small blind 600
-JOHN: posts big blind 1200
-*** HOLE CARDS ***
-Dealt to KIM [Ac 7h]
-Dealt to WILL [Ah 2s]
-Dealt to FLORIAN [Js 4h]
-Dealt to YOUN [Qh Ts]
-Dealt to JASON [Jh Th]
-Dealt to WAYNE [7s 3s]
-Dealt to DAVID [5c 4c]
-KIM: folds
-WILL: folds
-FLORIAN: folds
-YOUN: raises 2500 to 2500
-JASON: raises 6000 to 6000
-WAYNE: folds
-DAVID: folds
-JOHN: folds
-YOUN: calls 3500
-*** FLOP *** [Tc 5h As]
-YOUN: checks
-JASON: bets 3500
-YOUN: calls 3500
-*** TURN *** [Tc 5h As] [2d]
-YOUN: checks
-JASON: checks
-*** RIVER *** [Tc 5h As 2d] [9c]
-YOUN: bets 7500
-*** SUMMARY ***
-Board [Tc 5h As 2d 9c]
-Seat 1: KIM showed [Ac 7h]
-Seat 2: WILL showed [Ah 2s]
-Seat 3: FLORIAN showed [Js 4h]
-Seat 4: YOUN showed [Qh Ts]
-Seat 5: JASON showed [Jh Th]
-Seat 6: WAYNE showed [7s 3s]
-Seat 7: DAVID showed [5c 4c]
-Seat 8: JOHN
 
 PokerStars Hand #LBv60TfyN4o-0041: Tournament #1, Texas Poker Open 2026 | $2.2K Main Event | Day 1B - Level I (600/1200) - video 7005s
 Table 'champions' 9-max Seat #6 is the button

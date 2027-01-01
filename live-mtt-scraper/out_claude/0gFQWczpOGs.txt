@@ -2284,30 +2284,6 @@ Seat 3: WINTER showed [Qc Jc]
 Seat 4: VAYSMAN showed [8h 6c]
 Seat 5: WILSON showed [9c 3c]
 
-PokerStars Hand #0gFQWczpOGs-0068: Tournament #1, Poker Masters 2026 | Event #6 - FINAL TABLE with Tony Gregg & Sean Winter - Level I (40000/80000) - video 10126s
-Table 'pokergo' 9-max Seat #2 is the button
-Seat 1: VAYSMAN (840000 in chips)
-Seat 2: WILSON (830000 in chips)
-Seat 3: LIVSCHITZ (1405000 in chips)
-Seat 4: WINTER (4930000 in chips)
-WINTER: posts the ante 80000
-LIVSCHITZ: posts small blind 40000
-WINTER: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to VAYSMAN [5h 4d]
-Dealt to WILSON [8h 6c]
-Dealt to LIVSCHITZ [Ts Td]
-Dealt to WINTER [7c 2c]
-VAYSMAN: folds
-WILSON: folds
-LIVSCHITZ: raises 325000 to 325000
-WINTER: folds
-*** SUMMARY ***
-Seat 1: VAYSMAN showed [5h 4d]
-Seat 2: WILSON showed [8h 6c]
-Seat 3: LIVSCHITZ showed [Ts Td]
-Seat 4: WINTER showed [7c 2c]
-
 PokerStars Hand #0gFQWczpOGs-0069: Tournament #1, Poker Masters 2026 | Event #6 - FINAL TABLE with Tony Gregg & Sean Winter - Level I (50000/100000) - video 10554s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: WILSON (825000 in chips)
@@ -2533,23 +2509,6 @@ VAYSMAN: folds
 Board [8h 9h Ad Ac]
 Seat 1: WINTER showed [Qc Td]
 Seat 2: VAYSMAN showed [7s 6s]
-
-PokerStars Hand #0gFQWczpOGs-0078: Tournament #1, Poker Masters 2026 | Event #6 - FINAL TABLE with Tony Gregg & Sean Winter - Level I (50000/100000) - video 12130s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: VAYSMAN (1025000 in chips)
-Seat 2: WINTER (6975000 in chips)
-WINTER: posts the ante 100000
-VAYSMAN: posts small blind 50000
-WINTER: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to VAYSMAN [Jc 5c]
-Dealt to WINTER [Js 2d]
-VAYSMAN: calls 50000
-WINTER: raises 1025000 to 1025000
-VAYSMAN: folds
-*** SUMMARY ***
-Seat 1: VAYSMAN showed [Jc 5c]
-Seat 2: WINTER showed [Js 2d]
 
 PokerStars Hand #0gFQWczpOGs-0079: Tournament #1, Poker Masters 2026 | Event #6 - FINAL TABLE with Tony Gregg & Sean Winter - Level I (50000/100000) - video 12235s
 Table 'pokergo' 9-max Seat #1 is the button
@@ -2804,23 +2763,6 @@ WINTER: folds
 Board [Ks Kd 6c]
 Seat 1: WINTER showed [9s 5s]
 Seat 2: VAYSMAN showed [7s 5c]
-
-PokerStars Hand #0gFQWczpOGs-0091: Tournament #1, Poker Masters 2026 | Event #6 - FINAL TABLE with Tony Gregg & Sean Winter - Level I (75000/125000) - video 13489s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: VAYSMAN (2025000 in chips)
-Seat 2: WINTER (5975000 in chips)
-WINTER: posts the ante 125000
-VAYSMAN: posts small blind 75000
-WINTER: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to VAYSMAN [Tc 6d]
-Dealt to WINTER [As Qh]
-VAYSMAN: calls 50000
-WINTER: raises 625000 to 625000
-VAYSMAN: folds
-*** SUMMARY ***
-Seat 1: VAYSMAN showed [Tc 6d]
-Seat 2: WINTER showed [As Qh]
 
 PokerStars Hand #0gFQWczpOGs-0092: Tournament #1, Poker Masters 2026 | Event #6 - FINAL TABLE with Tony Gregg & Sean Winter - Level I (75000/125000) - video 13602s
 Table 'pokergo' 9-max Seat #1 is the button

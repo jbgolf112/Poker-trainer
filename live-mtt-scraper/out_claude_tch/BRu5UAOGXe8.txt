@@ -354,54 +354,6 @@ Seat 7: HUNTER showed [3s 3c]
 Seat 8: DAVID
 Seat 9: JOHN showed [Ad 2d]
 
-PokerStars Hand #BRu5UAOGXe8-0009: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (15000/25000) - video 934s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: JUSTIN (1535000 in chips)
-Seat 2: TOMAS (1165000 in chips)
-Seat 3: JOEL (365000 in chips)
-Seat 4: MATT (315000 in chips)
-Seat 5: KEVIN (1970000 in chips)
-Seat 6: HUNTER (795000 in chips)
-Seat 7: DAVID (1290000 in chips)
-Seat 8: JOHN (450000 in chips)
-Seat 9: JAMES (1265000 in chips)
-JAMES: posts the ante 25000
-JOHN: posts small blind 15000
-JAMES: posts big blind 25000
-*** HOLE CARDS ***
-Dealt to JUSTIN [Ac 4d]
-Dealt to TOMAS [Kh 4s]
-Dealt to JOEL [Ks 2d]
-Dealt to MATT [7h 3d]
-Dealt to KEVIN [5d 3h]
-Dealt to HUNTER [7s 6h]
-Dealt to DAVID [Qc 2c]
-Dealt to JOHN [Kd 5s]
-Dealt to JAMES [Ad 7d]
-JUSTIN: folds
-TOMAS: folds
-JOEL: folds
-MATT: folds
-KEVIN: folds
-HUNTER: folds
-DAVID: raises 50000 to 50000
-JOHN: folds
-JAMES: calls 25000
-*** FLOP *** [9d 3s 4c]
-JAMES: bets 50000
-DAVID: folds
-*** SUMMARY ***
-Board [9d 3s 4c]
-Seat 1: JUSTIN showed [Ac 4d]
-Seat 2: TOMAS showed [Kh 4s]
-Seat 3: JOEL showed [Ks 2d]
-Seat 4: MATT showed [7h 3d]
-Seat 5: KEVIN showed [5d 3h]
-Seat 6: HUNTER showed [7s 6h]
-Seat 7: DAVID showed [Qc 2c]
-Seat 8: JOHN showed [Kd 5s]
-Seat 9: JAMES showed [Ad 7d]
-
 PokerStars Hand #BRu5UAOGXe8-0010: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (15000/25000) - video 1026s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: TOMAS (1165000 in chips)
@@ -910,42 +862,6 @@ Seat 4: KEVIN showed [Ad 6d]
 Seat 5: HUNTER showed [Qc 8s]
 Seat 6: DAVID showed [Jd 2d]
 Seat 7: JOHN showed [5d 2c]
-
-PokerStars Hand #BRu5UAOGXe8-0022: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (15000/30000) - video 3389s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: JUSTIN (1790000 in chips)
-Seat 2: TOMAS (1505000 in chips)
-Seat 3: KEVIN (1820000 in chips)
-Seat 4: HUNTER (485000 in chips)
-Seat 5: DAVID (1170000 in chips)
-Seat 6: JOHN (975000 in chips)
-Seat 7: JAMES (1420000 in chips)
-JAMES: posts the ante 30000
-JOHN: posts small blind 15000
-JAMES: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to JUSTIN [Ad 6s]
-Dealt to TOMAS [As 9c]
-Dealt to KEVIN [Jd 5h]
-Dealt to HUNTER [7c 5c]
-Dealt to DAVID [Jc 7s]
-Dealt to JOHN [5s 3d]
-Dealt to JAMES [Tc 9s]
-JUSTIN: folds
-TOMAS: raises 75000 to 75000
-KEVIN: folds
-HUNTER: folds
-DAVID: folds
-JOHN: folds
-JAMES: folds
-*** SUMMARY ***
-Seat 1: JUSTIN showed [Ad 6s]
-Seat 2: TOMAS showed [As 9c]
-Seat 3: KEVIN showed [Jd 5h]
-Seat 4: HUNTER showed [7c 5c]
-Seat 5: DAVID showed [Jc 7s]
-Seat 6: JOHN showed [5s 3d]
-Seat 7: JAMES showed [Tc 9s]
 
 PokerStars Hand #BRu5UAOGXe8-0023: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (15000/30000) - video 3480s
 Table 'tch' 9-max Seat #5 is the button
@@ -3143,37 +3059,6 @@ Seat 1: TOMAS showed [Td 4c]
 Seat 2: DAVID showed [8d 3s]
 Seat 3: JUSTIN showed [5c 3c]
 
-PokerStars Hand #BRu5UAOGXe8-0089: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14200s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: TOMAS (1640000 in chips)
-Seat 2: DAVID (2825000 in chips)
-Seat 3: JUSTIN (5100000 in chips)
-JUSTIN: posts the ante 80000
-DAVID: posts small blind 40000
-JUSTIN: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to TOMAS [9d 8c]
-Dealt to DAVID [7s 6s]
-Dealt to JUSTIN [Td 5c]
-TOMAS: folds
-DAVID: calls 40000
-JUSTIN: checks
-*** FLOP *** [Qd Qh 6c]
-DAVID: bets 80000
-JUSTIN: calls 80000
-*** TURN *** [Qd Qh 6c] [3s]
-DAVID: checks
-JUSTIN: bets 150000
-DAVID: calls 150000
-*** RIVER *** [Qd Qh 6c 3s] [Qs]
-DAVID: checks
-JUSTIN: checks
-*** SUMMARY ***
-Board [Qd Qh 6c 3s Qs]
-Seat 1: TOMAS showed [9d 8c]
-Seat 2: DAVID showed [7s 6s]
-Seat 3: JUSTIN showed [Td 5c]
-
 PokerStars Hand #BRu5UAOGXe8-0090: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14345s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID (3215000 in chips)
@@ -3315,33 +3200,6 @@ Board [Kd Ad 9s]
 Seat 1: JUSTIN showed [6h 4c]
 Seat 2: TOMAS showed [Jh 5c]
 
-PokerStars Hand #BRu5UAOGXe8-0096: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 15953s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JUSTIN (2540000 in chips)
-Seat 2: TOMAS (6775000 in chips)
-TOMAS: posts the ante 80000
-JUSTIN: posts small blind 40000
-TOMAS: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to JUSTIN [Js 6d]
-Dealt to TOMAS [Jh Jd]
-JUSTIN: calls 40000
-TOMAS: raises 225000 to 225000
-JUSTIN: calls 145000
-*** FLOP *** [Ad Qd Jc]
-TOMAS: bets 100000
-JUSTIN: calls 100000
-*** TURN *** [Ad Qd Jc] [9d]
-TOMAS: bets 150000
-JUSTIN: calls 150000
-*** RIVER *** [Ad Qd Jc 9d] [Qs]
-TOMAS: bets 1200000
-JUSTIN: folds
-*** SUMMARY ***
-Board [Ad Qd Jc 9d Qs]
-Seat 1: JUSTIN showed [Js 6d]
-Seat 2: TOMAS showed [Jh Jd]
-
 PokerStars Hand #BRu5UAOGXe8-0097: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16278s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JUSTIN (1955000 in chips)
@@ -3357,32 +3215,6 @@ TOMAS: folds
 *** SUMMARY ***
 Seat 1: JUSTIN showed [Qd 9d]
 Seat 2: TOMAS showed [Qs 2d]
-
-PokerStars Hand #BRu5UAOGXe8-0098: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16320s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: TOMAS (7000000 in chips)
-Seat 2: JUSTIN (2155000 in chips)
-JUSTIN: posts the ante 100000
-TOMAS: posts small blind 50000
-JUSTIN: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to TOMAS [As 9h]
-Dealt to JUSTIN [Td 8h]
-TOMAS: raises 250000 to 250000
-JUSTIN: calls 150000
-*** FLOP *** [Qh Ks 3s]
-JUSTIN: checks
-TOMAS: checks
-*** TURN *** [Qh Ks 3s] [5s]
-JUSTIN: checks
-TOMAS: checks
-*** RIVER *** [Qh Ks 3s 5s] [4c]
-JUSTIN: checks
-TOMAS: checks
-*** SUMMARY ***
-Board [Qh Ks 3s 5s 4c]
-Seat 1: TOMAS showed [As 9h]
-Seat 2: JUSTIN showed [Td 8h]
 
 PokerStars Hand #BRu5UAOGXe8-0099: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16497s
 Table 'tch' 9-max Seat #1 is the button
@@ -3630,27 +3462,6 @@ Board [Js 5s Ah Ts Td]
 Seat 1: TOMAS showed [As Th]
 Seat 2: JUSTIN showed [Ad 7c]
 
-PokerStars Hand #BRu5UAOGXe8-0110: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 17446s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JUSTIN (1165000 in chips)
-Seat 2: TOMAS (7990000 in chips)
-TOMAS: posts the ante 100000
-JUSTIN: posts small blind 50000
-TOMAS: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to JUSTIN [Qc 7d]
-Dealt to TOMAS [Qd 9d]
-JUSTIN: raises 200000 to 200000
-TOMAS: raises 7890000 to 7890000 and is all-in
-JUSTIN: calls 645000 and is all-in
-*** FLOP *** [Jh 6d 3h]
-*** TURN *** [Jh 6d 3h] [7c]
-*** RIVER *** [Jh 6d 3h 7c] [5h]
-*** SUMMARY ***
-Board [Jh 6d 3h 7c 5h]
-Seat 1: JUSTIN showed [Qc 7d]
-Seat 2: TOMAS showed [Qd 9d]
-
 PokerStars Hand #BRu5UAOGXe8-0111: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 17558s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TOMAS (7445000 in chips)
@@ -3687,33 +3498,6 @@ JUSTIN: calls 1080000 and is all-in
 Board [8d 5h Qs Ks 3s]
 Seat 1: JUSTIN showed [Qc 2h]
 Seat 2: TOMAS showed [Ad 9d]
-
-PokerStars Hand #BRu5UAOGXe8-0113: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 17721s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: TOMAS (6245000 in chips)
-Seat 2: JUSTIN (2960000 in chips)
-JUSTIN: posts the ante 100000
-TOMAS: posts small blind 50000
-JUSTIN: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to TOMAS [Ad Ks]
-Dealt to JUSTIN [Qh 9d]
-TOMAS: raises 200000 to 200000
-JUSTIN: calls 100000
-*** FLOP *** [7h Qd Jc]
-JUSTIN: checks
-TOMAS: checks
-*** TURN *** [7h Qd Jc] [2h]
-JUSTIN: bets 300000
-TOMAS: calls 300000
-*** RIVER *** [7h Qd Jc 2h] [Ts]
-JUSTIN: bets 500000
-TOMAS: raises 5745000 to 5745000 and is all-in
-JUSTIN: raises 2360000 to 2360000 and is all-in
-*** SUMMARY ***
-Board [7h Qd Jc 2h Ts]
-Seat 1: TOMAS showed [Ad Ks]
-Seat 2: JUSTIN showed [Qh 9d]
 
 PokerStars Hand #BRu5UAOGXe8-0114: Tournament #1, $100,000GTD Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 17852s
 Table 'tch' 9-max Seat #1 is the button

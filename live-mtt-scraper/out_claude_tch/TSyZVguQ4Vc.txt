@@ -1057,38 +1057,6 @@ Seat 4: PAUL P showed [Jc Ts]
 Seat 5: BRIAN L
 Seat 6: MIKE showed [Kd Qh]
 
-PokerStars Hand #TSyZVguQ4Vc-0028: Tournament #1, $25,000GTD Trailblazer Warm Up Final Table | TCH Dallas - Level I (60000/120000) - video 5062s
-Table 'tch' 9-max Seat #4 is the button
-Seat 1: NATE (2430000 in chips)
-Seat 2: DUSTY B (2440000 in chips)
-Seat 3: AK (420000 in chips)
-Seat 4: PAUL P (1810000 in chips)
-Seat 5: BRIAN L (2950000 in chips)
-Seat 6: MIKE (2990000 in chips)
-MIKE: posts the ante 120000
-BRIAN L: posts small blind 60000
-MIKE: posts big blind 120000
-*** HOLE CARDS ***
-Dealt to NATE [9h 6c]
-Dealt to DUSTY B [9s 8c]
-Dealt to AK [7s 3d]
-Dealt to PAUL P [Ac Ks]
-Dealt to BRIAN L [Jh 4d]
-Dealt to MIKE [Tc 4h]
-NATE: folds
-DUSTY B: folds
-AK: folds
-PAUL P: raises 250000 to 250000
-BRIAN L: folds
-MIKE: folds
-*** SUMMARY ***
-Seat 1: NATE showed [9h 6c]
-Seat 2: DUSTY B showed [9s 8c]
-Seat 3: AK showed [7s 3d]
-Seat 4: PAUL P showed [Ac Ks]
-Seat 5: BRIAN L showed [Jh 4d]
-Seat 6: MIKE showed [Tc 4h]
-
 PokerStars Hand #TSyZVguQ4Vc-0029: Tournament #1, $25,000GTD Trailblazer Warm Up Final Table | TCH Dallas - Level I (60000/120000) - video 5294s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: DUSTY B (2440000 in chips)
@@ -1870,38 +1838,6 @@ Seat 1: NATE showed [Qc 2c]
 Seat 2: DUSTY B showed [Ah Jc]
 Seat 3: PAUL P showed [7d 4h]
 Seat 4: BRIAN L showed [Ad 4s]
-
-PokerStars Hand #TSyZVguQ4Vc-0056: Tournament #1, $25,000GTD Trailblazer Warm Up Final Table | TCH Dallas - Level I (100000/200000) - video 8790s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: DUSTY B (2580000 in chips)
-Seat 2: PAUL P (1500000 in chips)
-Seat 3: BRIAN L (3340000 in chips)
-Seat 4: NATE (5500000 in chips)
-NATE: posts the ante 200000
-BRIAN L: posts small blind 100000
-NATE: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to DUSTY B [As Jh]
-Dealt to PAUL P [Ac Kh]
-Dealt to BRIAN L [9s 9c]
-Dealt to NATE [Qd 6s]
-DUSTY B: raises 1000000 to 1000000
-PAUL P: raises 1495000 to 1495000 and is all-in
-BRIAN L: calls 1395000
-BRIAN L: raises 3335000 to 3335000 and is all-in
-NATE: calls 3135000
-DUSTY B: folds
-*** FLOP *** [Kc Tc 5h]
-NATE: checks
-*** TURN *** [Kc Tc 5h] [3h]
-NATE: checks
-*** RIVER *** [Kc Tc 5h 3h] [5s]
-*** SUMMARY ***
-Board [Kc Tc 5h 3h 5s]
-Seat 1: DUSTY B showed [As Jh]
-Seat 2: PAUL P showed [Ac Kh]
-Seat 3: BRIAN L showed [9s 9c]
-Seat 4: NATE showed [Qd 6s]
 
 PokerStars Hand #TSyZVguQ4Vc-0057: Tournament #1, $25,000GTD Trailblazer Warm Up Final Table | TCH Dallas - Level I (100000/200000) - video 9056s
 Table 'tch' 9-max Seat #2 is the button

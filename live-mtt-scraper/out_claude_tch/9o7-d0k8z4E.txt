@@ -2713,37 +2713,6 @@ Seat 1: BOGAR showed [Js Ts]
 Seat 2: DJ showed [9d 2s]
 Seat 3: JW showed [Qh 5h]
 
-PokerStars Hand #9o7-d0k8z4E-0074: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 12471s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DJ (3540000 in chips)
-Seat 2: JW (1100000 in chips)
-Seat 3: BOGAR (3080000 in chips)
-BOGAR: posts the ante 80000
-JW: posts small blind 40000
-BOGAR: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to DJ [Ts 9s]
-Dealt to JW [Tc 6d]
-Dealt to BOGAR [5d 5c]
-DJ: raises 160000 to 160000
-JW: folds
-BOGAR: calls 80000
-*** FLOP *** [Jh Kh 8s]
-BOGAR: checks
-DJ: checks
-*** TURN *** [Jh Kh 8s] [Jc]
-BOGAR: checks
-DJ: bets 190000
-BOGAR: calls 190000
-*** RIVER *** [Jh Kh 8s Jc] [8h]
-BOGAR: checks
-DJ: checks
-*** SUMMARY ***
-Board [Jh Kh 8s Jc 8h]
-Seat 1: DJ showed [Ts 9s]
-Seat 2: JW showed [Tc 6d]
-Seat 3: BOGAR showed [5d 5c]
-
 PokerStars Hand #9o7-d0k8z4E-0075: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 12669s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JW (1060000 in chips)
@@ -3103,45 +3072,6 @@ Board [Ac Kd Tc]
 Seat 1: DJ showed [Qh 2d]
 Seat 2: BOGAR showed [Jc 7c]
 
-PokerStars Hand #9o7-d0k8z4E-0092: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14536s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: BOGAR (3740000 in chips)
-Seat 2: DJ (3980000 in chips)
-DJ: posts the ante 80000
-BOGAR: posts small blind 40000
-DJ: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to BOGAR [Kd 7d]
-Dealt to DJ [3s 2c]
-BOGAR: raises 160000 to 160000
-DJ: folds
-*** SUMMARY ***
-Seat 1: BOGAR showed [Kd 7d]
-Seat 2: DJ showed [3s 2c]
-
-PokerStars Hand #9o7-d0k8z4E-0093: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 15515s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: BOGAR (3950000 in chips)
-Seat 2: DJ (3775000 in chips)
-DJ: posts the ante 100000
-BOGAR: posts small blind 50000
-DJ: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to BOGAR [8c 6h]
-Dealt to DJ [Kd 5h]
-BOGAR: calls 50000
-DJ: checks
-*** FLOP *** [Jd 5d 9c]
-DJ: checks
-BOGAR: checks
-*** TURN *** [Jd 5d 9c] [2h]
-DJ: bets 150000
-BOGAR: folds
-*** SUMMARY ***
-Board [Jd 5d 9c 2h]
-Seat 1: BOGAR showed [8c 6h]
-Seat 2: DJ showed [Kd 5h]
-
 PokerStars Hand #9o7-d0k8z4E-0094: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 15667s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: BOGAR (3900000 in chips)
@@ -3317,32 +3247,6 @@ BOGAR: folds
 Board [6s 8h 9h]
 Seat 1: BOGAR showed [Qc 5d]
 Seat 2: DJ showed [Tc 6h]
-
-PokerStars Hand #9o7-d0k8z4E-0103: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16377s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DJ (5225000 in chips)
-Seat 2: BOGAR (2500000 in chips)
-BOGAR: posts the ante 100000
-DJ: posts small blind 50000
-BOGAR: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to DJ [Ah 2s]
-Dealt to BOGAR [Jd 7c]
-DJ: raises 300000 to 300000
-BOGAR: calls 200000
-*** FLOP *** [3h 2c 9s]
-BOGAR: checks
-DJ: checks
-*** TURN *** [3h 2c 9s] [5c]
-BOGAR: checks
-DJ: checks
-*** RIVER *** [3h 2c 9s 5c] [Tc]
-BOGAR: checks
-DJ: checks
-*** SUMMARY ***
-Board [3h 2c 9s 5c Tc]
-Seat 1: DJ showed [Ah 2s]
-Seat 2: BOGAR showed [Jd 7c]
 
 PokerStars Hand #9o7-d0k8z4E-0104: Tournament #1, Big Tex High Roller Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16538s
 Table 'tch' 9-max Seat #1 is the button

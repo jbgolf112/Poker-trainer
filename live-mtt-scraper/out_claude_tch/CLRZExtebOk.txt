@@ -4139,34 +4139,6 @@ Seat 1: LARRY B showed [Js 8c]
 Seat 2: SUPA showed [Th 3c]
 Seat 3: DORI showed [8d 4h]
 
-PokerStars Hand #CLRZExtebOk-0123: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15169s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: SUPA (9400000 in chips)
-Seat 2: DORI (11400000 in chips)
-Seat 3: LARRY B (30400000 in chips)
-LARRY B: posts the ante 500000
-DORI: posts small blind 200000
-LARRY B: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to SUPA [Ad Tc]
-Dealt to DORI [Td 7d]
-Dealt to LARRY B [Kd 7c]
-SUPA: raises 1500000 to 1500000
-DORI: calls 1300000
-LARRY B: folds
-*** FLOP *** [Qh Th 4s]
-DORI: bets 7900000
-SUPA: calls 7900000 and is all-in
-*** TURN *** [Qh Th 4s] [5h]
-DORI: checks
-*** RIVER *** [Qh Th 4s 5h] [As]
-DORI: checks
-*** SUMMARY ***
-Board [Qh Th 4s 5h As]
-Seat 1: SUPA showed [Ad Tc]
-Seat 2: DORI showed [Td 7d]
-Seat 3: LARRY B showed [Kd 7c]
-
 PokerStars Hand #CLRZExtebOk-0124: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15329s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DORI (1800000 in chips)

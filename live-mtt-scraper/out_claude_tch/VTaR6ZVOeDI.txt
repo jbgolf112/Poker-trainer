@@ -886,32 +886,6 @@ Seat 2: JOHN M showed [7h 2s]
 Seat 3: RICH showed [9s 4c]
 Seat 4: WYATT showed [Qh 9c]
 
-PokerStars Hand #VTaR6ZVOeDI-0027: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (60000/120000) - video 4435s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: JOHN M (1020000 in chips)
-Seat 2: RICH (7550000 in chips)
-Seat 3: WYATT (1205000 in chips)
-Seat 4: TACOCO (1150000 in chips)
-TACOCO: posts the ante 120000
-WYATT: posts small blind 60000
-TACOCO: posts big blind 120000
-*** HOLE CARDS ***
-Dealt to JOHN M [Td 4h]
-Dealt to RICH [Ad 8c]
-Dealt to WYATT [Jh 8d]
-Dealt to TACOCO [Kh Tc]
-JOHN M: folds
-RICH: raises 275000 to 275000
-WYATT: calls 215000
-TACOCO: raises 1030000 to 1030000 and is all-in
-RICH: calls 755000
-WYATT: folds
-*** SUMMARY ***
-Seat 1: JOHN M showed [Td 4h]
-Seat 2: RICH showed [Ad 8c]
-Seat 3: WYATT showed [Jh 8d]
-Seat 4: TACOCO showed [Kh Tc]
-
 PokerStars Hand #VTaR6ZVOeDI-0028: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (60000/120000) - video 4554s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RICH (7275000 in chips)

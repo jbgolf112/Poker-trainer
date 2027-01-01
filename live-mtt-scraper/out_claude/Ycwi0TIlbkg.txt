@@ -358,36 +358,6 @@ Seat 5: RHEEM showed [Ks 2h]
 Seat 6: LASKOWITZ showed [Kc 3s]
 Seat 7: ZAKI showed [6h 6c]
 
-PokerStars Hand #Ycwi0TIlbkg-0010: Tournament #1, Poker Masters 2026 | Event #4 - Day 1 Coverage with Chino Rheem, Cherish Andrews & Ausmus - Level I (6000/12000) - video 1854s
-Table 'pokergo' 9-max Seat #5 is the button
-Seat 1: ANDREWS (275000 in chips)
-Seat 2: KRPAN (219000 in chips)
-Seat 3: PALMA (880000 in chips)
-Seat 4: RHEEM (306000 in chips)
-Seat 5: LASKOWITZ (373000 in chips)
-Seat 6: AUSMUS (464000 in chips)
-AUSMUS: posts the ante 12000
-AUSMUS: posts big blind 12000
-*** HOLE CARDS ***
-Dealt to ANDREWS [Ah 9c]
-Dealt to KRPAN [9h 6d]
-Dealt to PALMA [9s 3d]
-Dealt to RHEEM [6s 3s]
-Dealt to LASKOWITZ [Qc 2d]
-Dealt to AUSMUS [6c 2h]
-ANDREWS: folds
-KRPAN: folds
-PALMA: folds
-RHEEM: folds
-LASKOWITZ: folds
-*** SUMMARY ***
-Seat 1: ANDREWS showed [Ah 9c]
-Seat 2: KRPAN showed [9h 6d]
-Seat 3: PALMA showed [9s 3d]
-Seat 4: RHEEM showed [6s 3s]
-Seat 5: LASKOWITZ showed [Qc 2d]
-Seat 6: AUSMUS showed [6c 2h]
-
 PokerStars Hand #Ycwi0TIlbkg-0011: Tournament #1, Poker Masters 2026 | Event #4 - Day 1 Coverage with Chino Rheem, Cherish Andrews & Ausmus - Level I (6000/12000) - video 2041s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: PALMA (880000 in chips)
@@ -758,42 +728,6 @@ Seat 4: LASKOWITZ showed [9s 8s]
 Seat 5: RHEEM showed [Ah Ts]
 Seat 6: SIMAO showed [Ac Th]
 Seat 7: DWAN showed [Ks Kh]
-
-PokerStars Hand #Ycwi0TIlbkg-0021: Tournament #1, Poker Masters 2026 | Event #4 - Day 1 Coverage with Chino Rheem, Cherish Andrews & Ausmus - Level I (10000/15000) - video 3569s
-Table 'pokergo' 9-max Seat #5 is the button
-Seat 1: AUSMUS (530000 in chips)
-Seat 2: SEIDEL (495000 in chips)
-Seat 3: LASKOWITZ (495000 in chips)
-Seat 4: RHEEM (520000 in chips)
-Seat 5: SIMAO (650000 in chips)
-Seat 6: DWAN (1145000 in chips)
-Seat 7: HUNICHEN (395000 in chips)
-HUNICHEN: posts the ante 15000
-DWAN: posts small blind 10000
-HUNICHEN: posts big blind 15000
-*** HOLE CARDS ***
-Dealt to AUSMUS [9c 3h]
-Dealt to SEIDEL [Tc 2s]
-Dealt to LASKOWITZ [8d 4h]
-Dealt to RHEEM [Kh 2d]
-Dealt to SIMAO [7s 6d]
-Dealt to DWAN [8c 3c]
-Dealt to HUNICHEN [Ah 4d]
-AUSMUS: folds
-SEIDEL: folds
-LASKOWITZ: folds
-RHEEM: folds
-SIMAO: folds
-DWAN: raises 50000 to 50000
-DWAN: raises 415000 to 415000
-*** SUMMARY ***
-Seat 1: AUSMUS showed [9c 3h]
-Seat 2: SEIDEL showed [Tc 2s]
-Seat 3: LASKOWITZ showed [8d 4h]
-Seat 4: RHEEM showed [Kh 2d]
-Seat 5: SIMAO showed [7s 6d]
-Seat 6: DWAN showed [8c 3c]
-Seat 7: HUNICHEN showed [Ah 4d]
 
 PokerStars Hand #Ycwi0TIlbkg-0022: Tournament #1, Poker Masters 2026 | Event #4 - Day 1 Coverage with Chino Rheem, Cherish Andrews & Ausmus - Level I (10000/15000) - video 3673s
 Table 'pokergo' 9-max Seat #5 is the button
@@ -2979,46 +2913,6 @@ Seat 3: LICHTENBERGER showed [Qh 4s]
 Seat 4: WEISSMAN showed [Ad Kd]
 Seat 5: KRPAN showed [Kh Th]
 Seat 6: DENG showed [3s 3h]
-
-PokerStars Hand #Ycwi0TIlbkg-0084: Tournament #1, Poker Masters 2026 | Event #4 - Day 1 Coverage with Chino Rheem, Cherish Andrews & Ausmus - Level I (15000/30000) - video 12287s
-Table 'pokergo' 9-max Seat #4 is the button
-Seat 1: WARREN (350000 in chips)
-Seat 2: LICHTENBERGER (920000 in chips)
-Seat 3: WEISSMAN (10000 in chips)
-Seat 4: KRPAN (280000 in chips)
-Seat 5: DENG (1800000 in chips)
-Seat 6: PALMA (1460000 in chips)
-PALMA: posts the ante 30000
-DENG: posts small blind 15000
-PALMA: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to WARREN [Qs 2d]
-Dealt to LICHTENBERGER [7c 4c]
-Dealt to WEISSMAN [8h 8c]
-Dealt to KRPAN [Td 5h]
-Dealt to DENG [Th 9d]
-Dealt to PALMA [Ks 6s]
-WARREN: folds
-LICHTENBERGER: folds
-WEISSMAN: calls 10000 and is all-in
-KRPAN: folds
-DENG: calls 15000
-PALMA: checks
-*** FLOP *** [6c Jc 4s]
-DENG: checks
-PALMA: bets 30000
-DENG: folds
-*** TURN *** [6c Jc 4s] [5s]
-PALMA: checks
-*** RIVER *** [6c Jc 4s 5s] [Ad]
-*** SUMMARY ***
-Board [6c Jc 4s 5s Ad]
-Seat 1: WARREN showed [Qs 2d]
-Seat 2: LICHTENBERGER showed [7c 4c]
-Seat 3: WEISSMAN showed [8h 8c]
-Seat 4: KRPAN showed [Td 5h]
-Seat 5: DENG showed [Th 9d]
-Seat 6: PALMA showed [Ks 6s]
 
 PokerStars Hand #Ycwi0TIlbkg-0085: Tournament #1, Poker Masters 2026 | Event #4 - Day 1 Coverage with Chino Rheem, Cherish Andrews & Ausmus - Level I (15000/30000) - video 12489s
 Table 'pokergo' 9-max Seat #4 is the button

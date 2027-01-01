@@ -1538,59 +1538,6 @@ Seat 2: JACOB showed [Qd 6h]
 Seat 3: DENNIS showed [Qc 5c]
 Seat 4: WINSTON showed [Jh 8d]
 
-PokerStars Hand #ZWlbFng3_L4-0042: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5562s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: JACOB (6620000 in chips)
-Seat 2: DENNIS (2900000 in chips)
-Seat 3: WINSTON (4460000 in chips)
-Seat 4: JOHN (15040000 in chips)
-JOHN: posts the ante 125000
-WINSTON: posts small blind 75000
-JOHN: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to JACOB [Kd 3c]
-Dealt to DENNIS [Qc 2h]
-Dealt to WINSTON [8c 5c]
-Dealt to JOHN [7h 4s]
-JACOB: folds
-DENNIS: folds
-WINSTON: calls 50000
-JOHN: checks
-*** FLOP *** [8s 3d Qd]
-WINSTON: bets 425000
-JOHN: folds
-*** SUMMARY ***
-Board [8s 3d Qd]
-Seat 1: JACOB showed [Kd 3c]
-Seat 2: DENNIS showed [Qc 2h]
-Seat 3: WINSTON showed [8c 5c]
-Seat 4: JOHN showed [7h 4s]
-
-PokerStars Hand #ZWlbFng3_L4-0043: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5647s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: DENNIS (4420000 in chips)
-Seat 2: WINSTON (4710000 in chips)
-Seat 3: JOHN (14790000 in chips)
-Seat 4: JACOB (6620000 in chips)
-JACOB: posts the ante 125000
-JOHN: posts small blind 75000
-JACOB: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to DENNIS [As 9c]
-Dealt to WINSTON [Kd Kc]
-Dealt to JOHN [Js 2c]
-Dealt to JACOB [Qs Th]
-DENNIS: raises 325000 to 325000
-WINSTON: raises 1050000 to 1050000
-JOHN: folds
-JACOB: folds
-DENNIS: folds
-*** SUMMARY ***
-Seat 1: DENNIS showed [As 9c]
-Seat 2: WINSTON showed [Kd Kc]
-Seat 3: JOHN showed [Js 2c]
-Seat 4: JACOB showed [Qs Th]
-
 PokerStars Hand #ZWlbFng3_L4-0044: Tournament #1, $100,000GTD New Year's Launch Final Table | TCH LIVE Austin - Level I (75000/125000) - video 5730s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: WINSTON (5360000 in chips)

@@ -2022,35 +2022,6 @@ Board [3c 6s 6c Ad 4c]
 Seat 1: NEGREANU showed [Td 7d]
 Seat 2: SEWARD showed [Qd 9d]
 
-PokerStars Hand #mw1qnYW8QTk-0070: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (25000/50000) - video 9029s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: SEWARD (3285000 in chips)
-Seat 2: NEGREANU (4220000 in chips)
-NEGREANU: posts the ante 50000
-SEWARD: posts small blind 25000
-NEGREANU: posts big blind 50000
-*** HOLE CARDS ***
-Dealt to SEWARD [Qs 6d]
-Dealt to NEGREANU [9c 7c]
-SEWARD: calls 25000
-NEGREANU: raises 175000 to 175000
-SEWARD: calls 125000
-*** FLOP *** [2s 6h 8d]
-NEGREANU: bets 200000
-SEWARD: calls 200000
-*** TURN *** [2s 6h 8d] [9d]
-NEGREANU: checks
-SEWARD: checks
-*** RIVER *** [2s 6h 8d 9d] [8h]
-NEGREANU: checks
-SEWARD: bets 480000
-NEGREANU: calls 480000
-SEWARD: checks
-*** SUMMARY ***
-Board [2s 6h 8d 9d 8h]
-Seat 1: SEWARD showed [Qs 6d]
-Seat 2: NEGREANU showed [9c 7c]
-
 PokerStars Hand #mw1qnYW8QTk-0071: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (25000/50000) - video 9336s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SEWARD (2280000 in chips)
@@ -2608,34 +2579,6 @@ Board [Ts 8h 5s]
 Seat 1: SEWARD showed [Tc 6s]
 Seat 2: NEGREANU showed [6d 2h]
 
-PokerStars Hand #mw1qnYW8QTk-0096: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (40000/80000) - video 11888s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: NEGREANU (3990000 in chips)
-Seat 2: SEWARD (3515000 in chips)
-SEWARD: posts the ante 80000
-NEGREANU: posts small blind 40000
-SEWARD: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to NEGREANU [6d 3c]
-Dealt to SEWARD [7d 6c]
-NEGREANU: raises 180000 to 180000
-SEWARD: calls 100000
-*** FLOP *** [Jd 5c 7h]
-SEWARD: checks
-NEGREANU: bets 225000
-SEWARD: calls 225000
-*** TURN *** [Jd 5c 7h] [4d]
-SEWARD: checks
-NEGREANU: bets 600000
-SEWARD: calls 600000
-*** RIVER *** [Jd 5c 7h 4d] [8c]
-SEWARD: bets 550000
-NEGREANU: calls 550000
-*** SUMMARY ***
-Board [Jd 5c 7h 4d 8c]
-Seat 1: NEGREANU showed [6d 3c]
-Seat 2: SEWARD showed [7d 6c]
-
 PokerStars Hand #mw1qnYW8QTk-0097: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (40000/80000) - video 12133s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SEWARD (3475000 in chips)
@@ -2690,22 +2633,6 @@ Board [9d 7d 5s Ad Kc]
 Seat 1: NEGREANU showed [Kd 3d]
 Seat 2: SEWARD showed [Qd Ts]
 
-PokerStars Hand #mw1qnYW8QTk-0099: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (40000/80000) - video 12515s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: SEWARD (2725000 in chips)
-Seat 2: NEGREANU (4780000 in chips)
-NEGREANU: posts the ante 80000
-SEWARD: posts small blind 40000
-NEGREANU: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to SEWARD [Jh Jd]
-Dealt to NEGREANU [4s 3d]
-SEWARD: raises 180000 to 180000
-NEGREANU: folds
-*** SUMMARY ***
-Seat 1: SEWARD showed [Jh Jd]
-Seat 2: NEGREANU showed [4s 3d]
-
 PokerStars Hand #mw1qnYW8QTk-0100: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (40000/80000) - video 12702s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SEWARD (3045000 in chips)
@@ -2756,27 +2683,6 @@ Board [Kd 3d Ks 6c 5s]
 Seat 1: NEGREANU showed [4s 3s]
 Seat 2: SEWARD showed [Kh Kc]
 
-PokerStars Hand #mw1qnYW8QTk-0102: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (40000/80000) - video 13123s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: SEWARD (4005000 in chips)
-Seat 2: NEGREANU (3500000 in chips)
-NEGREANU: posts the ante 80000
-SEWARD: posts small blind 40000
-NEGREANU: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to SEWARD [2d 2c]
-Dealt to NEGREANU [7s 5s]
-SEWARD: calls 40000
-NEGREANU: checks
-*** FLOP *** [4h 4c Kd]
-NEGREANU: checks
-SEWARD: bets 80000
-NEGREANU: folds
-*** SUMMARY ***
-Board [4h 4c Kd]
-Seat 1: SEWARD showed [2d 2c]
-Seat 2: NEGREANU showed [7s 5s]
-
 PokerStars Hand #mw1qnYW8QTk-0103: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (50000/100000) - video 13672s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: SEWARD (4225000 in chips)
@@ -2804,24 +2710,6 @@ NEGREANU: folds
 Board [Ac 2c 6s 9c 6c]
 Seat 1: SEWARD showed [As 6h]
 Seat 2: NEGREANU showed [Qs Jc]
-
-PokerStars Hand #mw1qnYW8QTk-0104: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (50000/100000) - video 13941s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: NEGREANU (1900000 in chips)
-Seat 2: SEWARD (5600000 in chips)
-SEWARD: posts the ante 100000
-NEGREANU: posts small blind 50000
-SEWARD: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to NEGREANU [Ac 3d]
-Dealt to SEWARD [Kd 8s]
-NEGREANU: calls 50000
-SEWARD: raises 300000 to 300000
-NEGREANU: raises 1900000 to 1900000 and is all-in
-SEWARD: folds
-*** SUMMARY ***
-Seat 1: NEGREANU showed [Ac 3d]
-Seat 2: SEWARD showed [Kd 8s]
 
 PokerStars Hand #mw1qnYW8QTk-0105: Tournament #1, Daniel Negreanu Headlines Poker Masters Event #9 Final Table with $412,500 - Level I (50000/100000) - video 14171s
 Table 'pokergo' 9-max Seat #1 is the button

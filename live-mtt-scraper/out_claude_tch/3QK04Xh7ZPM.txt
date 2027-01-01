@@ -138,57 +138,6 @@ Seat 7: JON H
 Seat 8: BART showed [Ad 9h]
 Seat 9: SOFE DIVA showed [6h 6c]
 
-PokerStars Hand #3QK04Xh7ZPM-0004: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 418s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: DON H (1895000 in chips)
-Seat 2: KARSA K (1420000 in chips)
-Seat 3: SERGE (560000 in chips)
-Seat 4: ESSA (2535000 in chips)
-Seat 5: HARRIS H (3725000 in chips)
-Seat 6: JON H (250000 in chips)
-Seat 7: BART (1545000 in chips)
-Seat 8: SOFE DIVA (295000 in chips)
-Seat 9: ADIL (2715000 in chips)
-ADIL: posts the ante 80000
-SOFE DIVA: posts small blind 40000
-ADIL: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to DON H [Qc 8d]
-Dealt to KARSA K [9s 6h]
-Dealt to SERGE [Kh 6d]
-Dealt to ESSA [Th 2c]
-Dealt to HARRIS H [3s 3c]
-Dealt to JON H [Ah Qs]
-Dealt to BART [8c 4h]
-Dealt to SOFE DIVA [Ad 6c]
-Dealt to ADIL [Ac Jc]
-DON H: folds
-KARSA K: folds
-SERGE: folds
-ESSA: folds
-HARRIS H: folds
-JON H: raises 250000 to 250000 and is all-in
-BART: folds
-SOFE DIVA: raises 295000 to 295000 and is all-in
-ADIL: calls 215000
-*** FLOP *** [Js As Kd]
-ADIL: checks
-*** TURN *** [Js As Kd] [7h]
-ADIL: checks
-*** RIVER *** [Js As Kd 7h] [Ks]
-ADIL: checks
-*** SUMMARY ***
-Board [Js As Kd 7h Ks]
-Seat 1: DON H showed [Qc 8d]
-Seat 2: KARSA K showed [9s 6h]
-Seat 3: SERGE showed [Kh 6d]
-Seat 4: ESSA showed [Th 2c]
-Seat 5: HARRIS H showed [3s 3c]
-Seat 6: JON H showed [Ah Qs]
-Seat 7: BART showed [8c 4h]
-Seat 8: SOFE DIVA showed [Ad 6c]
-Seat 9: ADIL showed [Ac Jc]
-
 PokerStars Hand #3QK04Xh7ZPM-0005: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 628s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: KARSA K (1420000 in chips)

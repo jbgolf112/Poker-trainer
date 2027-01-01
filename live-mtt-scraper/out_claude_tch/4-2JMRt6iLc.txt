@@ -1096,52 +1096,6 @@ Seat 5: NARAYAN showed [Ah Kd]
 Seat 6: DAVID showed [9d 5c]
 Seat 7: XYZ showed [9c 4s]
 
-PokerStars Hand #4-2JMRt6iLc-0026: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 3546s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: LALA (4600000 in chips)
-Seat 2: RAJ (5450000 in chips)
-Seat 3: ADIL (225000 in chips)
-Seat 4: NARAYAN (11750000 in chips)
-Seat 5: DAVID (6900000 in chips)
-Seat 6: XYZ (10200000 in chips)
-Seat 7: JOHN (9325000 in chips)
-JOHN: posts the ante 300000
-XYZ: posts small blind 150000
-JOHN: posts big blind 300000
-*** HOLE CARDS ***
-Dealt to LALA [Qs 7s]
-Dealt to RAJ [Jd 2d]
-Dealt to ADIL [9s 3c]
-Dealt to NARAYAN [Jh 6d]
-Dealt to DAVID [Kh 8d]
-Dealt to XYZ [Tc 4c]
-Dealt to JOHN [8s 5s]
-LALA: folds
-RAJ: folds
-ADIL: folds
-NARAYAN: folds
-DAVID: folds
-XYZ: calls 150000
-JOHN: checks
-*** FLOP *** [4s 6c 9c]
-XYZ: bets 300000
-JOHN: calls 300000
-*** TURN *** [4s 6c 9c] [8c]
-XYZ: bets 400000
-JOHN: calls 400000
-*** RIVER *** [4s 6c 9c 8c] [Ac]
-XYZ: checks
-JOHN: checks
-*** SUMMARY ***
-Board [4s 6c 9c 8c Ac]
-Seat 1: LALA showed [Qs 7s]
-Seat 2: RAJ showed [Jd 2d]
-Seat 3: ADIL showed [9s 3c]
-Seat 4: NARAYAN showed [Jh 6d]
-Seat 5: DAVID showed [Kh 8d]
-Seat 6: XYZ showed [Tc 4c]
-Seat 7: JOHN showed [8s 5s]
-
 PokerStars Hand #4-2JMRt6iLc-0027: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 3673s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: RAJ (5450000 in chips)
@@ -3083,37 +3037,6 @@ Seat 1: DAVID showed [Jh 2c]
 Seat 2: LALA showed [Kd Tc]
 Seat 3: NARAYAN showed [9h 8d]
 
-PokerStars Hand #4-2JMRt6iLc-0087: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 11902s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: LALA (10275000 in chips)
-Seat 2: NARAYAN (7400000 in chips)
-Seat 3: DAVID (30800000 in chips)
-DAVID: posts the ante 500000
-NARAYAN: posts small blind 200000
-DAVID: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to LALA [7s 3s]
-Dealt to NARAYAN [Tc 9c]
-Dealt to DAVID [Th 9d]
-LALA: folds
-NARAYAN: calls 300000
-DAVID: checks
-*** FLOP *** [Jc Kd 9s]
-NARAYAN: checks
-DAVID: checks
-*** TURN *** [Jc Kd 9s] [5h]
-NARAYAN: bets 700000
-DAVID: calls 700000
-*** RIVER *** [Jc Kd 9s 5h] [Qd]
-NARAYAN: checks
-DAVID: bets 6200000
-NARAYAN: calls 6200000 and is all-in
-*** SUMMARY ***
-Board [Jc Kd 9s 5h Qd]
-Seat 1: LALA showed [7s 3s]
-Seat 2: NARAYAN showed [Tc 9c]
-Seat 3: DAVID showed [Th 9d]
-
 PokerStars Hand #4-2JMRt6iLc-0088: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 12023s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NARAYAN (7650000 in chips)
@@ -3276,27 +3199,6 @@ Board [5c Kd 4h]
 Seat 1: NARAYAN showed [5d 3c]
 Seat 2: DAVID showed [8s 6h]
 Seat 3: LALA showed [Jh 7d]
-
-PokerStars Hand #4-2JMRt6iLc-0095: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 12661s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DAVID (36950000 in chips)
-Seat 2: LALA (6275000 in chips)
-Seat 3: NARAYAN (5250000 in chips)
-NARAYAN: posts the ante 500000
-LALA: posts small blind 200000
-NARAYAN: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to DAVID [Td 8s]
-Dealt to LALA [Js 2c]
-Dealt to NARAYAN [Qd 4c]
-DAVID: raises 1000000 to 1000000
-LALA: folds
-NARAYAN: raises 4750000 to 4750000 and is all-in
-DAVID: calls 3750000
-*** SUMMARY ***
-Seat 1: DAVID showed [Td 8s]
-Seat 2: LALA showed [Js 2c]
-Seat 3: NARAYAN showed [Qd 4c]
 
 PokerStars Hand #4-2JMRt6iLc-0096: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 12713s
 Table 'tch' 9-max Seat #1 is the button
@@ -4015,27 +3917,6 @@ NARAYAN: folds
 Board [Js As 5d]
 Seat 1: DAVID showed [Jd 4d]
 Seat 2: NARAYAN showed [9c 8h]
-
-PokerStars Hand #4-2JMRt6iLc-0129: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (300000/600000) - video 14987s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DAVID (9950000 in chips)
-Seat 2: NARAYAN (38500000 in chips)
-NARAYAN: posts the ante 600000
-DAVID: posts small blind 300000
-NARAYAN: posts big blind 600000
-*** HOLE CARDS ***
-Dealt to DAVID [Tc 4d]
-Dealt to NARAYAN [7s 2c]
-DAVID: calls 300000
-NARAYAN: checks
-*** FLOP *** [8c Th Ts]
-NARAYAN: checks
-DAVID: bets 600000
-NARAYAN: folds
-*** SUMMARY ***
-Board [8c Th Ts]
-Seat 1: DAVID showed [Tc 4d]
-Seat 2: NARAYAN showed [7s 2c]
 
 PokerStars Hand #4-2JMRt6iLc-0130: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (300000/600000) - video 15080s
 Table 'tch' 9-max Seat #1 is the button

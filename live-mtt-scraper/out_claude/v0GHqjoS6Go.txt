@@ -1038,32 +1038,6 @@ DENG: folds
 Seat 1: DENG showed [Tc 5d]
 Seat 2: ZAVOROTNIJS showed [As 5s]
 
-PokerStars Hand #v0GHqjoS6Go-0037: Tournament #1, Poker Masters 2026 | Event #4 - Final Table with Nick Palma & Andrew Lichtenberger - Level I (75000/125000) - video 5410s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: ZAVOROTNIJS (4500000 in chips)
-Seat 2: DENG (5500000 in chips)
-DENG: posts the ante 125000
-ZAVOROTNIJS: posts small blind 75000
-DENG: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to ZAVOROTNIJS [Ah Jc]
-Dealt to DENG [Qc 7d]
-ZAVOROTNIJS: calls 50000
-DENG: checks
-*** FLOP *** [5c Jh 9d]
-DENG: checks
-ZAVOROTNIJS: bets 125000
-DENG: raises 425000 to 425000
-ZAVOROTNIJS: calls 300000
-*** TURN *** [5c Jh 9d] [4d]
-DENG: checks
-ZAVOROTNIJS: bets 650000
-DENG: folds
-*** SUMMARY ***
-Board [5c Jh 9d 4d]
-Seat 1: ZAVOROTNIJS showed [Ah Jc]
-Seat 2: DENG showed [Qc 7d]
-
 PokerStars Hand #v0GHqjoS6Go-0038: Tournament #1, Poker Masters 2026 | Event #4 - Final Table with Nick Palma & Andrew Lichtenberger - Level I (75000/125000) - video 5829s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: DENG (5215000 in chips)

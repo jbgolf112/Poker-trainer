@@ -2695,40 +2695,6 @@ Seat 2: RAF showed [8d 7c]
 Seat 3: ELIG showed [7d 5h]
 Seat 4: LORRAINE showed [7h 5s]
 
-PokerStars Hand #dxF-Rnn5rgk-0073: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (40000/80000) - video 9900s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: RAF (3315000 in chips)
-Seat 2: ELIG (1845000 in chips)
-Seat 3: LORRAINE (805000 in chips)
-Seat 4: LAZAR (1335000 in chips)
-LAZAR: posts the ante 80000
-LORRAINE: posts small blind 40000
-LAZAR: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to RAF [Th 3h]
-Dealt to ELIG [9s 8c]
-Dealt to LAZAR [Kh 7s]
-RAF: folds
-ELIG: raises 160000 to 160000
-LORRAINE: folds
-LAZAR: calls 80000
-*** FLOP *** [Ac 7d Ts]
-LAZAR: checks
-ELIG: bets 125000
-LAZAR: calls 125000
-*** TURN *** [Ac 7d Ts] [Td]
-LAZAR: bets 100000
-ELIG: calls 100000
-*** RIVER *** [Ac 7d Ts Td] [7h]
-LAZAR: bets 400000
-ELIG: raises 1460000 to 1460000 and is all-in
-*** SUMMARY ***
-Board [Ac 7d Ts Td 7h]
-Seat 1: RAF showed [Th 3h]
-Seat 2: ELIG showed [9s 8c]
-Seat 3: LORRAINE
-Seat 4: LAZAR showed [Kh 7s]
-
 PokerStars Hand #dxF-Rnn5rgk-0074: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (40000/80000) - video 10236s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: ELIG (590000 in chips)
@@ -2965,54 +2931,6 @@ Seat 1: LORRAINE showed [As 9d]
 Seat 2: LAZAR showed [7d 2h]
 Seat 3: RAF showed [Qd 8c]
 Seat 4: ELIG showed [Kc Jh]
-
-PokerStars Hand #dxF-Rnn5rgk-0083: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 11455s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: LAZAR (3375000 in chips)
-Seat 2: RAF (2125000 in chips)
-Seat 3: ELIG (425000 in chips)
-Seat 4: LORRAINE (1450000 in chips)
-LORRAINE: posts the ante 100000
-ELIG: posts small blind 50000
-LORRAINE: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to LAZAR [Ks 8h]
-Dealt to RAF [4c 2c]
-Dealt to ELIG [7s 2s]
-Dealt to LORRAINE [Qh 3c]
-LAZAR: raises 200000 to 200000
-RAF: folds
-ELIG: folds
-LORRAINE: folds
-*** SUMMARY ***
-Seat 1: LAZAR showed [Ks 8h]
-Seat 2: RAF showed [4c 2c]
-Seat 3: ELIG showed [7s 2s]
-Seat 4: LORRAINE showed [Qh 3c]
-
-PokerStars Hand #dxF-Rnn5rgk-0084: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 11502s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: RAF (2150000 in chips)
-Seat 2: ELIG (375000 in chips)
-Seat 3: LORRAINE (1250000 in chips)
-Seat 4: LAZAR (3625000 in chips)
-LAZAR: posts the ante 100000
-LORRAINE: posts small blind 50000
-LAZAR: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to RAF [Ad 4d]
-Dealt to ELIG [Qs 6h]
-Dealt to LAZAR [Kh 2h]
-RAF: raises 275000 to 275000
-ELIG: folds
-LORRAINE: folds
-LAZAR: raises 3525000 to 3525000 and is all-in
-RAF: folds
-*** SUMMARY ***
-Seat 1: RAF showed [Ad 4d]
-Seat 2: ELIG showed [Qs 6h]
-Seat 3: LORRAINE
-Seat 4: LAZAR showed [Kh 2h]
 
 PokerStars Hand #dxF-Rnn5rgk-0085: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 11654s
 Table 'tch' 9-max Seat #2 is the button

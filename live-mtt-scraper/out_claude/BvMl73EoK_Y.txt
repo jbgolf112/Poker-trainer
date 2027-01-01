@@ -1881,36 +1881,6 @@ Seat 2: LICHTENBERGER showed [Tc 5d]
 Seat 3: SEWARD showed [Ks 3h]
 Seat 4: KHAVIN showed [Th 4d]
 
-PokerStars Hand #BvMl73EoK_Y-0060: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (40000/80000) - video 8053s
-Table 'pokergo' 9-max Seat #2 is the button
-Seat 1: LICHTENBERGER (3855000 in chips)
-Seat 2: SEWARD (1105000 in chips)
-Seat 3: KHAVIN (780000 in chips)
-Seat 4: GRISE (3015000 in chips)
-GRISE: posts the ante 80000
-KHAVIN: posts small blind 40000
-GRISE: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to LICHTENBERGER [8d 2c]
-Dealt to SEWARD [Js Jc]
-Dealt to KHAVIN [6c 5d]
-Dealt to GRISE [Ad 4d]
-LICHTENBERGER: folds
-SEWARD: raises 160000 to 160000
-KHAVIN: folds
-GRISE: raises 1105000 to 1105000
-SEWARD: calls 945000 and is all-in
-*** FLOP *** [5h Jh 5s]
-GRISE: checks
-*** TURN *** [5h Jh 5s] [2s]
-GRISE: checks
-*** SUMMARY ***
-Board [5h Jh 5s 2s]
-Seat 1: LICHTENBERGER showed [8d 2c]
-Seat 2: SEWARD showed [Js Jc]
-Seat 3: KHAVIN showed [6c 5d]
-Seat 4: GRISE showed [Ad 4d]
-
 PokerStars Hand #BvMl73EoK_Y-0061: Tournament #1, $210,000 Up Top! Darren Elias, Lucky Chewy & Jeremy Becker at PokerGO Cup Final Table! - Level I (50000/100000) - video 8222s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: SEWARD (2325000 in chips)

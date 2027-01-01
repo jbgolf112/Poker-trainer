@@ -2402,32 +2402,6 @@ Board [2s Th 2h Qh]
 Seat 1: ZAKI showed [9d 7s]
 Seat 2: MULLALY showed [8h 4c]
 
-PokerStars Hand #Hhtz56aONI4-0092: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (75000/150000) - video 12106s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: MULLALY (5500000 in chips)
-Seat 2: ZAKI (4250000 in chips)
-ZAKI: posts the ante 150000
-MULLALY: posts small blind 75000
-ZAKI: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to MULLALY [Jh 7d]
-Dealt to ZAKI [6h 3s]
-MULLALY: calls 75000
-ZAKI: checks
-*** FLOP *** [Ks Ad 5h]
-ZAKI: checks
-MULLALY: checks
-*** TURN *** [Ks Ad 5h] [8s]
-ZAKI: checks
-MULLALY: checks
-*** RIVER *** [Ks Ad 5h 8s] [Ac]
-ZAKI: bets 275000
-MULLALY: folds
-*** SUMMARY ***
-Board [Ks Ad 5h 8s Ac]
-Seat 1: MULLALY showed [Jh 7d]
-Seat 2: ZAKI showed [6h 3s]
-
 PokerStars Hand #Hhtz56aONI4-0093: Tournament #1, Poker Masters 2026 | Event #1 $10K No-Limit Hold'em - Final Table - Level I (100000/200000) - video 12581s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: MULLALY (4325000 in chips)

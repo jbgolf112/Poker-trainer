@@ -1,50 +1,3 @@
-PokerStars Hand #rzlrUqpL7U8-0001: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 82s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: HERMAN G (2520000 in chips)
-Seat 2: RICHARD (1270000 in chips)
-Seat 3: SUPA (2170000 in chips)
-Seat 4: ANONYMOUS (785000 in chips)
-Seat 5: JEREMY (1150000 in chips)
-Seat 6: EGDADY (1270000 in chips)
-Seat 7: CAYLE (1565000 in chips)
-Seat 8: PAUL T (3235000 in chips)
-PAUL T: posts the ante 80000
-CAYLE: posts small blind 40000
-PAUL T: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to HERMAN G [Qc 8s]
-Dealt to RICHARD [9s 5h]
-Dealt to SUPA [9h 3d]
-Dealt to ANONYMOUS [Kc Jc]
-Dealt to JEREMY [Qd 3c]
-Dealt to EGDADY [5d 3h]
-Dealt to PAUL T [Ks Js]
-HERMAN G: folds
-RICHARD: folds
-SUPA: folds
-ANONYMOUS: raises 240000 to 240000
-JEREMY: folds
-EGDADY: folds
-CAYLE: folds
-PAUL T: calls 160000
-*** FLOP *** [4c Kd 6c]
-PAUL T: checks
-ANONYMOUS: bets 225000
-PAUL T: raises 545000 to 545000 and is all-in
-ANONYMOUS: calls 320000 and is all-in
-*** TURN *** [4c Kd 6c] [Ad]
-*** RIVER *** [4c Kd 6c Ad] [Jh]
-*** SUMMARY ***
-Board [4c Kd 6c Ad Jh]
-Seat 1: HERMAN G showed [Qc 8s]
-Seat 2: RICHARD showed [9s 5h]
-Seat 3: SUPA showed [9h 3d]
-Seat 4: ANONYMOUS showed [Kc Jc]
-Seat 5: JEREMY showed [Qd 3c]
-Seat 6: EGDADY showed [5d 3h]
-Seat 7: CAYLE
-Seat 8: PAUL T showed [Ks Js]
-
 PokerStars Hand #rzlrUqpL7U8-0002: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 249s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: RICHARD (1270000 in chips)
@@ -1672,37 +1625,6 @@ Seat 1: RICHARD showed [Ah 9c]
 Seat 2: ANONYMOUS
 Seat 3: CAYLE showed [8c 3d]
 Seat 4: PAUL T showed [Th 9d]
-
-PokerStars Hand #rzlrUqpL7U8-0047: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 5553s
-Table 'tch' 9-max Seat #2 is the button
-Seat 1: ANONYMOUS (2120000 in chips)
-Seat 2: CAYLE (2705000 in chips)
-Seat 3: PAUL T (8020000 in chips)
-Seat 4: RICHARD (1120000 in chips)
-RICHARD: posts the ante 150000
-PAUL T: posts small blind 75000
-RICHARD: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to CAYLE [9s 6h]
-Dealt to PAUL T [Ac 2d]
-Dealt to RICHARD [As 9h]
-ANONYMOUS: folds
-CAYLE: folds
-PAUL T: raises 475000 to 475000
-RICHARD: raises 970000 to 970000 and is all-in
-PAUL T: calls 495000
-*** FLOP *** [8c 6s 8s]
-PAUL T: checks
-*** TURN *** [8c 6s 8s] [Tc]
-PAUL T: checks
-*** RIVER *** [8c 6s 8s Tc] [Td]
-PAUL T: checks
-*** SUMMARY ***
-Board [8c 6s 8s Tc Td]
-Seat 1: ANONYMOUS
-Seat 2: CAYLE showed [9s 6h]
-Seat 3: PAUL T showed [Ac 2d]
-Seat 4: RICHARD showed [As 9h]
 
 PokerStars Hand #rzlrUqpL7U8-0048: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 5658s
 Table 'tch' 9-max Seat #2 is the button

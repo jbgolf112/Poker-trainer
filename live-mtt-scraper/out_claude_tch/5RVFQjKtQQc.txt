@@ -2724,39 +2724,6 @@ Seat 1: THOMAS B showed [7s 3h]
 Seat 2: ALEXIS C. M showed [Qd 5c]
 Seat 3: DAVID M showed [Qh 9d]
 
-PokerStars Hand #5RVFQjKtQQc-0079: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/500000) - video 13877s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: ALEXIS C. M (23500000 in chips)
-Seat 2: DAVID M (25800000 in chips)
-Seat 3: THOMAS B (20600000 in chips)
-THOMAS B: posts the ante 500000
-DAVID M: posts small blind 300000
-THOMAS B: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to ALEXIS C. M [8s 4s]
-Dealt to DAVID M [Jc 6h]
-Dealt to THOMAS B [Tc 8h]
-ALEXIS C. M: folds
-DAVID M: calls 200000
-THOMAS B: checks
-*** FLOP *** [2h Jd Js]
-DAVID M: checks
-THOMAS B: checks
-*** TURN *** [2h Jd Js] [Qc]
-DAVID M: checks
-THOMAS B: bets 800000
-DAVID M: calls 800000
-*** RIVER *** [2h Jd Js Qc] [9s]
-DAVID M: checks
-THOMAS B: checks
-DAVID M: calls 5500000
-DAVID M: raises 11000000 to 11000000
-*** SUMMARY ***
-Board [2h Jd Js Qc 9s]
-Seat 1: ALEXIS C. M showed [8s 4s]
-Seat 2: DAVID M showed [Jc 6h]
-Seat 3: THOMAS B showed [Tc 8h]
-
 PokerStars Hand #5RVFQjKtQQc-0080: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/500000) - video 14050s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID M (19000000 in chips)
@@ -3042,37 +3009,6 @@ Board [7h 6d 2c 3c 5h]
 Seat 1: DAVID M showed [Th 7d]
 Seat 2: THOMAS B showed [9c 8d]
 Seat 3: ALEXIS C. M showed [5s 2s]
-
-PokerStars Hand #5RVFQjKtQQc-0092: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/500000) - video 15809s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: ALEXIS C. M (17700000 in chips)
-Seat 2: DAVID M (23200000 in chips)
-Seat 3: THOMAS B (29000000 in chips)
-THOMAS B: posts the ante 500000
-DAVID M: posts small blind 300000
-THOMAS B: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to ALEXIS C. M [Th 4s]
-Dealt to DAVID M [Kd 4d]
-Dealt to THOMAS B [Ks 6d]
-ALEXIS C. M: folds
-DAVID M: calls 200000
-THOMAS B: checks
-*** FLOP *** [Js Qc Qh]
-DAVID M: checks
-THOMAS B: bets 500000
-DAVID M: calls 500000
-*** TURN *** [Js Qc Qh] [8h]
-DAVID M: checks
-THOMAS B: checks
-*** RIVER *** [Js Qc Qh 8h] [Jd]
-DAVID M: checks
-THOMAS B: checks
-*** SUMMARY ***
-Board [Js Qc Qh 8h Jd]
-Seat 1: ALEXIS C. M showed [Th 4s]
-Seat 2: DAVID M showed [Kd 4d]
-Seat 3: THOMAS B showed [Ks 6d]
 
 PokerStars Hand #5RVFQjKtQQc-0093: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/500000) - video 15949s
 Table 'tch' 9-max Seat #1 is the button
@@ -3515,35 +3451,6 @@ THOMAS B: raises 1500000 to 1500000
 Seat 1: THOMAS B showed [Ts 7s]
 Seat 2: DAVID M showed [8d 5c]
 
-PokerStars Hand #5RVFQjKtQQc-0112: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/600000) - video 18469s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: DAVID M (26000000 in chips)
-Seat 2: THOMAS B (42400000 in chips)
-THOMAS B: posts the ante 600000
-DAVID M: posts small blind 300000
-THOMAS B: posts big blind 600000
-*** HOLE CARDS ***
-Dealt to DAVID M [Ks 3d]
-Dealt to THOMAS B [7c 3c]
-DAVID M: raises 1400000 to 1400000
-THOMAS B: calls 800000
-*** FLOP *** [8s Kc 2c]
-THOMAS B: checks
-DAVID M: bets 1000000
-THOMAS B: raises 3200000 to 3200000
-DAVID M: calls 2200000
-*** TURN *** [8s Kc 2c] [5h]
-THOMAS B: checks
-DAVID M: checks
-THOMAS B: checks
-*** RIVER *** [8s Kc 2c 5h] [8c]
-THOMAS B: bets 5000000
-DAVID M: calls 5000000
-*** SUMMARY ***
-Board [8s Kc 2c 5h 8c]
-Seat 1: DAVID M showed [Ks 3d]
-Seat 2: THOMAS B showed [7c 3c]
-
 PokerStars Hand #5RVFQjKtQQc-0113: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/600000) - video 18859s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID M (22700000 in chips)
@@ -3601,32 +3508,6 @@ THOMAS B: bets 2000000
 Board [7s 8c Ts Th]
 Seat 1: DAVID M showed [6c 4h]
 Seat 2: THOMAS B showed [9s 6d]
-
-PokerStars Hand #5RVFQjKtQQc-0116: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/600000) - video 19116s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: THOMAS B (49700000 in chips)
-Seat 2: DAVID M (18700000 in chips)
-DAVID M: posts the ante 600000
-THOMAS B: posts small blind 300000
-DAVID M: posts big blind 600000
-*** HOLE CARDS ***
-Dealt to THOMAS B [Qc Td]
-Dealt to DAVID M [Ac 8d]
-THOMAS B: calls 300000
-DAVID M: raises 2200000 to 2200000
-THOMAS B: calls 1600000
-*** FLOP *** [7c Ts Kc]
-DAVID M: bets 1800000
-THOMAS B: calls 1800000
-*** TURN *** [7c Ts Kc] [8h]
-DAVID M: checks
-THOMAS B: checks
-*** RIVER *** [7c Ts Kc 8h] [2s]
-DAVID M: checks
-*** SUMMARY ***
-Board [7c Ts Kc 8h 2s]
-Seat 1: THOMAS B showed [Qc Td]
-Seat 2: DAVID M showed [Ac 8d]
 
 PokerStars Hand #5RVFQjKtQQc-0117: Tournament #1, $1,000,000GTD WSOPC Main Event Final Table | TCH Social Austin - Level I (300000/600000) - video 19338s
 Table 'tch' 9-max Seat #1 is the button

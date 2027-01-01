@@ -959,43 +959,6 @@ Seat 2: MATEOS showed [5s 5d]
 Seat 3: OGANYAN showed [Js 4h]
 Seat 4: MCKEEHEN showed [Qh 8s]
 
-PokerStars Hand #N0JkitxNTio-0033: Tournament #1, Poker Masters 2026 | Event #7 - Final Table with Cherish Andrews, Jeremy Ausmus & Adrian Mateos - Level I (25000/50000) - video 4468s
-Table 'pokergo' 9-max Seat #2 is the button
-Seat 1: MATEOS (1175000 in chips)
-Seat 2: OGANYAN (2925000 in chips)
-Seat 3: MCKEEHEN (2030000 in chips)
-Seat 4: AUSMUS (2570000 in chips)
-AUSMUS: posts the ante 50000
-MCKEEHEN: posts small blind 25000
-AUSMUS: posts big blind 50000
-*** HOLE CARDS ***
-Dealt to OGANYAN [7h 3h]
-Dealt to MCKEEHEN [Qd 2c]
-Dealt to AUSMUS [Qs 9s]
-MATEOS: folds
-OGANYAN: folds
-MCKEEHEN: calls 25000
-AUSMUS: checks
-*** FLOP *** [Ts 4c Ah]
-MCKEEHEN: checks
-AUSMUS: checks
-*** TURN *** [Ts 4c Ah] [Kh]
-MCKEEHEN: checks
-AUSMUS: checks
-*** RIVER *** [Ts 4c Ah Kh] [Jc]
-MCKEEHEN: bets 150000
-AUSMUS: raises 375000 to 375000
-MCKEEHEN: raises 600000 to 600000
-AUSMUS: raises 1000000 to 1000000
-MCKEEHEN: raises 1980000 to 1980000 and is all-in
-AUSMUS: calls 980000
-*** SUMMARY ***
-Board [Ts 4c Ah Kh Jc]
-Seat 1: MATEOS
-Seat 2: OGANYAN showed [7h 3h]
-Seat 3: MCKEEHEN showed [Qd 2c]
-Seat 4: AUSMUS showed [Qs 9s]
-
 PokerStars Hand #N0JkitxNTio-0034: Tournament #1, Poker Masters 2026 | Event #7 - Final Table with Cherish Andrews, Jeremy Ausmus & Adrian Mateos - Level I (25000/50000) - video 4717s
 Table 'pokergo' 9-max Seat #2 is the button
 Seat 1: OGANYAN (2925000 in chips)
@@ -1925,32 +1888,6 @@ Board [7h 6h Jh 3d 8s]
 Seat 1: OGANYAN showed [2h 2d]
 Seat 2: AUSMUS showed [Qs 6c]
 
-PokerStars Hand #N0JkitxNTio-0066: Tournament #1, Poker Masters 2026 | Event #7 - Final Table with Cherish Andrews, Jeremy Ausmus & Adrian Mateos - Level I (40000/80000) - video 10402s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: AUSMUS (6050000 in chips)
-Seat 2: OGANYAN (2650000 in chips)
-OGANYAN: posts the ante 80000
-AUSMUS: posts small blind 40000
-OGANYAN: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to AUSMUS [Tc 8c]
-Dealt to OGANYAN [3h 2h]
-AUSMUS: calls 40000
-OGANYAN: checks
-*** FLOP *** [5s 2c 9c]
-OGANYAN: checks
-AUSMUS: bets 80000
-OGANYAN: calls 80000
-*** TURN *** [5s 2c 9c] [Jd]
-OGANYAN: checks
-AUSMUS: bets 600000
-OGANYAN: folds
-AUSMUS: checks
-*** SUMMARY ***
-Board [5s 2c 9c Jd]
-Seat 1: AUSMUS showed [Tc 8c]
-Seat 2: OGANYAN showed [3h 2h]
-
 PokerStars Hand #N0JkitxNTio-0067: Tournament #1, Poker Masters 2026 | Event #7 - Final Table with Cherish Andrews, Jeremy Ausmus & Adrian Mateos - Level I (40000/80000) - video 11017s
 Table 'pokergo' 9-max Seat #1 is the button
 Seat 1: AUSMUS (4120000 in chips)
@@ -2026,31 +1963,6 @@ AUSMUS: calls 2960000 and is all-in
 Board [4h 6s 4d Ah 8d]
 Seat 1: AUSMUS showed [7h 5c]
 Seat 2: OGANYAN showed [Td 4c]
-
-PokerStars Hand #N0JkitxNTio-0070: Tournament #1, Poker Masters 2026 | Event #7 - Final Table with Cherish Andrews, Jeremy Ausmus & Adrian Mateos - Level I (40000/80000) - video 11645s
-Table 'pokergo' 9-max Seat #1 is the button
-Seat 1: OGANYAN (780000 in chips)
-Seat 2: AUSMUS (7920000 in chips)
-AUSMUS: posts the ante 80000
-OGANYAN: posts small blind 40000
-AUSMUS: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to OGANYAN [Jd 7h]
-Dealt to AUSMUS [7c 6d]
-OGANYAN: calls 40000
-AUSMUS: checks
-*** FLOP *** [Ad Ac 7s]
-AUSMUS: checks
-OGANYAN: bets 80000
-AUSMUS: raises 200000 to 200000
-OGANYAN: raises 700000 to 700000 and is all-in
-AUSMUS: calls 500000
-*** TURN *** [Ad Ac 7s] [5h]
-AUSMUS: bets 80000
-*** SUMMARY ***
-Board [Ad Ac 7s 5h]
-Seat 1: OGANYAN showed [Jd 7h]
-Seat 2: AUSMUS showed [7c 6d]
 
 PokerStars Hand #N0JkitxNTio-0071: Tournament #1, Poker Masters 2026 | Event #7 - Final Table with Cherish Andrews, Jeremy Ausmus & Adrian Mateos - Level I (50000/100000) - video 12119s
 Table 'pokergo' 9-max Seat #1 is the button

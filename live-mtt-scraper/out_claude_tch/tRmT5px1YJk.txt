@@ -638,57 +638,6 @@ Seat 6: GO POPS GO showed [Kd Tc]
 Seat 7: BOWEN showed [Kc 6c]
 Seat 8: RICKY showed [Qc 8d]
 
-PokerStars Hand #tRmT5px1YJk-0015: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 2242s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: MICHAEL B (6270000 in chips)
-Seat 2: DAVE S (240000 in chips)
-Seat 3: LARRY V (7350000 in chips)
-Seat 4: STACK EM (7045000 in chips)
-Seat 5: GO POPS GO (1800000 in chips)
-Seat 6: BOWEN (1325000 in chips)
-Seat 7: RICKY (3500000 in chips)
-Seat 8: SAUL S (2335000 in chips)
-SAUL S: posts the ante 200000
-RICKY: posts small blind 100000
-SAUL S: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to MICHAEL B [Qd 8s]
-Dealt to DAVE S [Kc Td]
-Dealt to LARRY V [6d 6c]
-Dealt to STACK EM [4c 3s]
-Dealt to BOWEN [Kh 8c]
-Dealt to RICKY [4h 3c]
-Dealt to SAUL S [Ts Tc]
-MICHAEL B: folds
-DAVE S: raises 240000 to 240000 and is all-in
-LARRY V: calls 240000
-SAUL S: calls 40000
-LARRY V: raises 600000 to 600000
-STACK EM: folds
-GO POPS GO: folds
-BOWEN: folds
-RICKY: folds
-SAUL S: calls 360000
-*** FLOP *** [Jc 7h Jh]
-SAUL S: checks
-LARRY V: checks
-*** TURN *** [Jc 7h Jh] [Qs]
-SAUL S: checks
-LARRY V: checks
-*** RIVER *** [Jc 7h Jh Qs] [Kd]
-SAUL S: checks
-LARRY V: checks
-*** SUMMARY ***
-Board [Jc 7h Jh Qs Kd]
-Seat 1: MICHAEL B showed [Qd 8s]
-Seat 2: DAVE S showed [Kc Td]
-Seat 3: LARRY V showed [6d 6c]
-Seat 4: STACK EM showed [4c 3s]
-Seat 5: GO POPS GO
-Seat 6: BOWEN showed [Kh 8c]
-Seat 7: RICKY showed [4h 3c]
-Seat 8: SAUL S showed [Ts Tc]
-
 PokerStars Hand #tRmT5px1YJk-0016: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 2454s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: DAVE S (1050000 in chips)
@@ -3053,34 +3002,6 @@ Board [Ad 9c 6c 8h 8d]
 Seat 1: GO POPS GO showed [7d 4h]
 Seat 2: RICKY showed [Kc 3h]
 
-PokerStars Hand #tRmT5px1YJk-0088: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 11916s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: RICKY (20750000 in chips)
-Seat 2: GO POPS GO (9200000 in chips)
-GO POPS GO: posts the ante 500000
-RICKY: posts small blind 250000
-GO POPS GO: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to RICKY [Th 7h]
-Dealt to GO POPS GO [Tc 4c]
-RICKY: raises 1200000 to 1200000
-GO POPS GO: calls 700000
-*** FLOP *** [6c 3s Jc]
-GO POPS GO: checks
-RICKY: checks
-*** TURN *** [6c 3s Jc] [Qd]
-GO POPS GO: checks
-RICKY: bets 1200000
-GO POPS GO: calls 1200000
-*** RIVER *** [6c 3s Jc Qd] [6d]
-GO POPS GO: checks
-RICKY: bets 2500000
-GO POPS GO: folds
-*** SUMMARY ***
-Board [6c 3s Jc Qd 6d]
-Seat 1: RICKY showed [Th 7h]
-Seat 2: GO POPS GO showed [Tc 4c]
-
 PokerStars Hand #tRmT5px1YJk-0089: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 12062s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: RICKY (24650000 in chips)
@@ -3167,27 +3088,6 @@ RICKY: folds
 *** SUMMARY ***
 Seat 1: GO POPS GO showed [Kh Js]
 Seat 2: RICKY showed [9d 4c]
-
-PokerStars Hand #tRmT5px1YJk-0093: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 12320s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: RICKY (20850000 in chips)
-Seat 2: GO POPS GO (9100000 in chips)
-GO POPS GO: posts the ante 500000
-RICKY: posts small blind 250000
-GO POPS GO: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to RICKY [Ac Qs]
-Dealt to GO POPS GO [Kh 3h]
-RICKY: calls 250000
-GO POPS GO: checks
-*** FLOP *** [Ts 8c Qc]
-GO POPS GO: checks
-RICKY: bets 700000
-GO POPS GO: folds
-*** SUMMARY ***
-Board [Ts 8c Qc]
-Seat 1: RICKY showed [Ac Qs]
-Seat 2: GO POPS GO showed [Kh 3h]
 
 PokerStars Hand #tRmT5px1YJk-0094: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 12404s
 Table 'tch' 9-max Seat #1 is the button
@@ -3290,22 +3190,6 @@ GO POPS GO: checks
 Board [Td 2h 7s 4s 6c]
 Seat 1: GO POPS GO showed [7d 5s]
 Seat 2: RICKY showed [Kd 4h]
-
-PokerStars Hand #tRmT5px1YJk-0098: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 12721s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: RICKY (14550000 in chips)
-Seat 2: GO POPS GO (15400000 in chips)
-GO POPS GO: posts the ante 500000
-RICKY: posts small blind 250000
-GO POPS GO: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to RICKY [Tc 3d]
-Dealt to GO POPS GO [Qd 2s]
-RICKY: raises 1200000 to 1200000
-GO POPS GO: folds
-*** SUMMARY ***
-Seat 1: RICKY showed [Tc 3d]
-Seat 2: GO POPS GO showed [Qd 2s]
 
 PokerStars Hand #tRmT5px1YJk-0099: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 12793s
 Table 'tch' 9-max Seat #1 is the button
@@ -3502,33 +3386,6 @@ GO POPS GO: folds
 Board [Tc Jc 7d]
 Seat 1: RICKY showed [4d 2d]
 Seat 2: GO POPS GO showed [8d 3d]
-
-PokerStars Hand #tRmT5px1YJk-0108: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 13326s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: GO POPS GO (7550000 in chips)
-Seat 2: RICKY (22400000 in chips)
-RICKY: posts the ante 500000
-GO POPS GO: posts small blind 250000
-RICKY: posts big blind 500000
-*** HOLE CARDS ***
-Dealt to GO POPS GO [6c 4c]
-Dealt to RICKY [Jd Td]
-GO POPS GO: calls 250000
-RICKY: raises 1200000 to 1200000
-GO POPS GO: calls 700000
-*** FLOP *** [Ks 9c Kh]
-RICKY: checks
-GO POPS GO: checks
-*** TURN *** [Ks 9c Kh] [4h]
-RICKY: checks
-GO POPS GO: checks
-*** RIVER *** [Ks 9c Kh 4h] [Ac]
-RICKY: bets 1000000
-RICKY: raises 2000000 to 2000000
-*** SUMMARY ***
-Board [Ks 9c Kh 4h Ac]
-Seat 1: GO POPS GO showed [6c 4c]
-Seat 2: RICKY showed [Jd Td]
 
 PokerStars Hand #tRmT5px1YJk-0109: Tournament #1, $250,000GTD Trailblazer Signature Final Table | TCH LIVE Dallas - Level I (250000/500000) - video 13405s
 Table 'tch' 9-max Seat #1 is the button

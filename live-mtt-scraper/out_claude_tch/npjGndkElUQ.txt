@@ -3072,53 +3072,6 @@ Seat 7: RICHARD showed [Ac Qd]
 Seat 8: RONNIE showed [Ad 7c]
 Seat 9: DUSTI showed [Kc 8h]
 
-PokerStars Hand #npjGndkElUQ-0065: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10685s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: MEHDI (92000 in chips)
-Seat 2: LIL GUPPY (51100 in chips)
-Seat 3: OMAR (115500 in chips)
-Seat 4: MIKE (33000 in chips)
-Seat 5: JOON (160500 in chips)
-Seat 6: RICHARD (25500 in chips)
-Seat 7: RONNIE (18000 in chips)
-Seat 8: DUSTI (73000 in chips)
-Seat 9: TANNER (26900 in chips)
-TANNER: posts the ante 2000
-DUSTI: posts small blind 1000
-TANNER: posts big blind 2000
-*** HOLE CARDS ***
-Dealt to MEHDI [Qs 9c]
-Dealt to LIL GUPPY [8c 4h]
-Dealt to OMAR [Td 6s]
-Dealt to MIKE [Ts 7c]
-Dealt to RICHARD [Qh 6d]
-Dealt to RONNIE [As Ad]
-Dealt to DUSTI [9s 5d]
-Dealt to TANNER [9d 7d]
-MEHDI: folds
-LIL GUPPY: folds
-OMAR: folds
-MIKE: folds
-JOON: folds
-RICHARD: raises 25500 to 25500 and is all-in
-RONNIE: calls 18000 and is all-in
-DUSTI: folds
-TANNER: calls 22900 and is all-in
-*** FLOP *** [Kd Tc Jd]
-*** TURN *** [Kd Tc Jd] [7s]
-*** RIVER *** [Kd Tc Jd 7s] [2h]
-*** SUMMARY ***
-Board [Kd Tc Jd 7s 2h]
-Seat 1: MEHDI showed [Qs 9c]
-Seat 2: LIL GUPPY showed [8c 4h]
-Seat 3: OMAR showed [Td 6s]
-Seat 4: MIKE showed [Ts 7c]
-Seat 5: JOON
-Seat 6: RICHARD showed [Qh 6d]
-Seat 7: RONNIE showed [As Ad]
-Seat 8: DUSTI showed [9s 5d]
-Seat 9: TANNER showed [9d 7d]
-
 PokerStars Hand #npjGndkElUQ-0066: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10869s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: LIL GUPPY (51100 in chips)

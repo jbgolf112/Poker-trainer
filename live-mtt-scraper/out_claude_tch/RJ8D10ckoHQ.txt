@@ -2009,27 +2009,6 @@ Seat 1: AUGGY showed [9h 5d]
 Seat 2: MICHAEL M showed [Jc 4d]
 Seat 3: CAMERON M showed [7h 4h]
 
-PokerStars Hand #RJ8D10ckoHQ-0071: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 7996s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: MICHAEL M (1450000 in chips)
-Seat 2: CAMERON M (4775000 in chips)
-Seat 3: AUGGY (2350000 in chips)
-AUGGY: posts the ante 100000
-CAMERON M: posts small blind 50000
-AUGGY: posts big blind 100000
-*** HOLE CARDS ***
-Dealt to MICHAEL M [Jc 9s]
-Dealt to CAMERON M [Ad Tc]
-Dealt to AUGGY [4h 4d]
-MICHAEL M: folds
-CAMERON M: raises 350000 to 350000
-AUGGY: raises 2250000 to 2250000 and is all-in
-CAMERON M: calls 1900000
-*** SUMMARY ***
-Seat 1: MICHAEL M showed [Jc 9s]
-Seat 2: CAMERON M showed [Ad Tc]
-Seat 3: AUGGY showed [4h 4d]
-
 PokerStars Hand #RJ8D10ckoHQ-0072: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (50000/100000) - video 8161s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CAMERON M (4425000 in chips)
@@ -2094,31 +2073,6 @@ AUGGY: folds
 Seat 1: MICHAEL M showed [Ac 5h]
 Seat 2: CAMERON M
 Seat 3: AUGGY showed [Th 4d]
-
-PokerStars Hand #RJ8D10ckoHQ-0075: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/125000) - video 8670s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: AUGGY (1725000 in chips)
-Seat 2: MICHAEL M (2850000 in chips)
-Seat 3: CAMERON M (4225000 in chips)
-CAMERON M: posts the ante 125000
-MICHAEL M: posts small blind 75000
-CAMERON M: posts big blind 125000
-*** HOLE CARDS ***
-Dealt to AUGGY [Ah 3h]
-Dealt to MICHAEL M [6d 3d]
-Dealt to CAMERON M [Ad 3c]
-AUGGY: raises 300000 to 300000
-MICHAEL M: folds
-CAMERON M: raises 4100000 to 4100000 and is all-in
-AUGGY: calls 1425000 and is all-in
-*** FLOP *** [Jh 6s 2c]
-*** TURN *** [Jh 6s 2c] [Tc]
-*** RIVER *** [Jh 6s 2c Tc] [9d]
-*** SUMMARY ***
-Board [Jh 6s 2c Tc 9d]
-Seat 1: AUGGY showed [Ah 3h]
-Seat 2: MICHAEL M showed [6d 3d]
-Seat 3: CAMERON M showed [Ad 3c]
 
 PokerStars Hand #RJ8D10ckoHQ-0076: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/125000) - video 8830s
 Table 'tch' 9-max Seat #1 is the button
@@ -2569,34 +2523,6 @@ CAMERON M: folds
 Board [6c 6s 8s 4c 4s]
 Seat 1: CAMERON M showed [Ts 7h]
 Seat 2: AUGGY showed [6h 2d]
-
-PokerStars Hand #RJ8D10ckoHQ-0096: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 10934s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: AUGGY (5325000 in chips)
-Seat 2: CAMERON M (3475000 in chips)
-CAMERON M: posts the ante 150000
-AUGGY: posts small blind 75000
-CAMERON M: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to AUGGY [Ad Ac]
-Dealt to CAMERON M [Td 5c]
-AUGGY: calls 75000
-CAMERON M: checks
-*** FLOP *** [Jc Kh Qh]
-CAMERON M: checks
-AUGGY: bets 175000
-CAMERON M: raises 425000 to 425000
-AUGGY: raises 975000 to 975000
-CAMERON M: calls 550000
-*** TURN *** [Jc Kh Qh] [7s]
-CAMERON M: checks
-AUGGY: bets 4200000 and is all-in
-CAMERON M: calls 2200000 and is all-in
-*** RIVER *** [Jc Kh Qh 7s] [Kc]
-*** SUMMARY ***
-Board [Jc Kh Qh 7s Kc]
-Seat 1: AUGGY showed [Ad Ac]
-Seat 2: CAMERON M showed [Td 5c]
 
 PokerStars Hand #RJ8D10ckoHQ-0097: Tournament #1, $100,000GTD Showdown at the Capitol | TCH Social Austin - Level I (75000/150000) - video 11208s
 Table 'tch' 9-max Seat #1 is the button

@@ -449,26 +449,6 @@ Seat 1: OMG showed [Qs 4d]
 Seat 2: BEECH showed [Kd 6c]
 Seat 3: MCCALL showed [Jd 6h]
 
-PokerStars Hand #o4BZ18J7KA8-0019: Tournament #1, NLH High Roller | Trailblazer Poker Tour | TCH Dallas - Level I (6000/12000) - video 2044s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: BEECH (385000 in chips)
-Seat 2: MCCALL (112000 in chips)
-Seat 3: OMG (1100000 in chips)
-OMG: posts the ante 12000
-MCCALL: posts small blind 6000
-OMG: posts big blind 12000
-*** HOLE CARDS ***
-Dealt to BEECH [Jd 6d]
-Dealt to MCCALL [Jh 7d]
-Dealt to OMG [Qd 9h]
-BEECH: folds
-MCCALL: raises 112000 to 112000 and is all-in
-OMG: calls 100000
-*** SUMMARY ***
-Seat 1: BEECH showed [Jd 6d]
-Seat 2: MCCALL showed [Jh 7d]
-Seat 3: OMG showed [Qd 9h]
-
 PokerStars Hand #o4BZ18J7KA8-0020: Tournament #1, NLH High Roller | Trailblazer Poker Tour | TCH Dallas - Level I (6000/12000) - video 2114s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: MCCALL (137000 in chips)
@@ -1109,23 +1089,6 @@ Board [7d 2d Kc 9c]
 Seat 1: MCCALL showed [6h 3h]
 Seat 2: OMG showed [5d 3d]
 
-PokerStars Hand #o4BZ18J7KA8-0048: Tournament #1, NLH High Roller | Trailblazer Poker Tour | TCH Dallas - Level I (10000/15000) - video 4624s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: OMG (295000 in chips)
-Seat 2: MCCALL (1310000 in chips)
-MCCALL: posts the ante 15000
-OMG: posts small blind 10000
-MCCALL: posts big blind 15000
-*** HOLE CARDS ***
-Dealt to OMG [Kd Tc]
-Dealt to MCCALL [Ad 7d]
-OMG: calls 5000
-MCCALL: raises 295000 to 295000 and is all-in
-OMG: folds
-*** SUMMARY ***
-Seat 1: OMG showed [Kd Tc]
-Seat 2: MCCALL showed [Ad 7d]
-
 PokerStars Hand #o4BZ18J7KA8-0049: Tournament #1, NLH High Roller | Trailblazer Poker Tour | TCH Dallas - Level I (10000/15000) - video 4708s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: OMG (290000 in chips)
@@ -1281,27 +1244,6 @@ OMG: folds
 *** SUMMARY ***
 Seat 1: OMG showed [7h 2d]
 Seat 2: MCCALL showed [Ad Jd]
-
-PokerStars Hand #o4BZ18J7KA8-0057: Tournament #1, NLH High Roller | Trailblazer Poker Tour | TCH Dallas - Level I (10000/15000) - video 5302s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: MCCALL (1400000 in chips)
-Seat 2: OMG (200000 in chips)
-OMG: posts the ante 15000
-MCCALL: posts small blind 10000
-OMG: posts big blind 15000
-*** HOLE CARDS ***
-Dealt to MCCALL [9s 4h]
-Dealt to OMG [Jh 4c]
-MCCALL: calls 5000
-OMG: checks
-*** FLOP *** [Qh Kc 7h]
-OMG: checks
-MCCALL: bets 25000
-OMG: folds
-*** SUMMARY ***
-Board [Qh Kc 7h]
-Seat 1: MCCALL showed [9s 4h]
-Seat 2: OMG showed [Jh 4c]
 
 PokerStars Hand #o4BZ18J7KA8-0058: Tournament #1, NLH High Roller | Trailblazer Poker Tour | TCH Dallas - Level I (10000/15000) - video 5375s
 Table 'tch' 9-max Seat #1 is the button

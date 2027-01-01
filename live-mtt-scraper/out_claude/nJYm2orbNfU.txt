@@ -178,47 +178,6 @@ Seat 4: AUSMUS showed [9s 4h]
 Seat 5: KHAVIN showed [Ks 7c]
 Seat 6: LICHTENBERGER showed [Td 9c]
 
-PokerStars Hand #nJYm2orbNfU-0006: Tournament #1, Poker Masters 2026 | Event #3 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 809s
-Table 'pokergo' 9-max Seat #4 is the button
-Seat 1: SALIBA (440000 in chips)
-Seat 2: KRPAN (50000 in chips)
-Seat 3: AUSMUS (438000 in chips)
-Seat 4: KHAVIN (168000 in chips)
-Seat 5: LICHTENBERGER (90000 in chips)
-Seat 6: RHEEM (375000 in chips)
-RHEEM: posts the ante 10000
-LICHTENBERGER: posts small blind 5000
-RHEEM: posts big blind 10000
-*** HOLE CARDS ***
-Dealt to SALIBA [As Jc]
-Dealt to KRPAN [Ks Kd]
-Dealt to AUSMUS [Js Ts]
-Dealt to KHAVIN [7c 4s]
-Dealt to LICHTENBERGER [8h 4h]
-Dealt to RHEEM [3c 2s]
-SALIBA: raises 22000 to 22000
-KRPAN: folds
-AUSMUS: raises 50000 to 50000
-SALIBA: calls 28000
-KHAVIN: folds
-LICHTENBERGER: folds
-RHEEM: folds
-*** FLOP *** [9h Jh 6h]
-SALIBA: checks
-AUSMUS: checks
-*** TURN *** [9h Jh 6h] [Qd]
-SALIBA: checks
-AUSMUS: checks
-*** RIVER *** [9h Jh 6h Qd] [Qc]
-*** SUMMARY ***
-Board [9h Jh 6h Qd Qc]
-Seat 1: SALIBA showed [As Jc]
-Seat 2: KRPAN showed [Ks Kd]
-Seat 3: AUSMUS showed [Js Ts]
-Seat 4: KHAVIN showed [7c 4s]
-Seat 5: LICHTENBERGER showed [8h 4h]
-Seat 6: RHEEM showed [3c 2s]
-
 PokerStars Hand #nJYm2orbNfU-0007: Tournament #1, Poker Masters 2026 | Event #3 $10K No-Limit Hold'em - Day 1 - Level I (5000/10000) - video 922s
 Table 'pokergo' 9-max Seat #4 is the button
 Seat 1: KRPAN (125000 in chips)
@@ -1708,54 +1667,6 @@ Seat 4: SEWARD showed [Qd 6s]
 Seat 5: WILSON showed [Jc 8s]
 Seat 6: MULLALY showed [8h 6c]
 Seat 7: RABINOWITZ showed [Kh 5c]
-
-PokerStars Hand #nJYm2orbNfU-0048: Tournament #1, Poker Masters 2026 | Event #3 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 8242s
-Table 'pokergo' 9-max Seat #5 is the button
-Seat 1: MATEOS (580000 in chips)
-Seat 2: GHEBA (530000 in chips)
-Seat 3: SEWARD (390000 in chips)
-Seat 4: WILSON (230000 in chips)
-Seat 5: MULLALY (1150000 in chips)
-Seat 6: RABINOWITZ (75000 in chips)
-Seat 7: ROSSITTO (1620000 in chips)
-ROSSITTO: posts the ante 20000
-RABINOWITZ: posts small blind 10000
-ROSSITTO: posts big blind 20000
-*** HOLE CARDS ***
-Dealt to MATEOS [Js 6h]
-Dealt to GHEBA [Qh Qc]
-Dealt to SEWARD [Kh 5h]
-Dealt to WILSON [Qs 5d]
-Dealt to MULLALY [Ah 9s]
-Dealt to RABINOWITZ [Jh 2d]
-Dealt to ROSSITTO [5c 2c]
-MATEOS: folds
-GHEBA: raises 50000 to 50000
-SEWARD: folds
-WILSON: folds
-MULLALY: folds
-RABINOWITZ: folds
-ROSSITTO: calls 30000
-*** FLOP *** [4d 8d Qd]
-ROSSITTO: checks
-GHEBA: bets 40000
-ROSSITTO: raises 100000 to 100000
-GHEBA: calls 60000
-*** TURN *** [4d 8d Qd] [8s]
-ROSSITTO: checks
-GHEBA: checks
-*** RIVER *** [4d 8d Qd 8s] [7d]
-ROSSITTO: bets 85000
-ROSSITTO: raises 460000 to 460000
-*** SUMMARY ***
-Board [4d 8d Qd 8s 7d]
-Seat 1: MATEOS showed [Js 6h]
-Seat 2: GHEBA showed [Qh Qc]
-Seat 3: SEWARD showed [Kh 5h]
-Seat 4: WILSON showed [Qs 5d]
-Seat 5: MULLALY showed [Ah 9s]
-Seat 6: RABINOWITZ showed [Jh 2d]
-Seat 7: ROSSITTO showed [5c 2c]
 
 PokerStars Hand #nJYm2orbNfU-0049: Tournament #1, Poker Masters 2026 | Event #3 $10K No-Limit Hold'em - Day 1 - Level I (10000/20000) - video 8535s
 Table 'pokergo' 9-max Seat #5 is the button
@@ -3528,37 +3439,6 @@ Seat 4: WEISSMAN showed [Kh Td]
 Seat 5: ROSSITTO showed [Kc 3d]
 Seat 6: GHEBA showed [Qs 9c]
 Seat 7: WILSON showed [8h 7h]
-
-PokerStars Hand #nJYm2orbNfU-0101: Tournament #1, Poker Masters 2026 | Event #3 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 16898s
-Table 'pokergo' 9-max Seat #5 is the button
-Seat 1: LINDE (1760000 in chips)
-Seat 2: AUSMUS (2000000 in chips)
-Seat 3: WEISSMAN (1825000 in chips)
-Seat 4: ROSSITTO (480000 in chips)
-Seat 5: GHEBA (610000 in chips)
-Seat 6: WILSON (1470000 in chips)
-Seat 7: SHORR (1605000 in chips)
-SHORR: posts the ante 40000
-WILSON: posts small blind 20000
-SHORR: posts big blind 40000
-*** HOLE CARDS ***
-Dealt to LINDE [9c 8h]
-Dealt to AUSMUS [Ac 4s]
-Dealt to WEISSMAN [9d 7d]
-Dealt to ROSSITTO [Tc 8c]
-Dealt to GHEBA [Kh Kc]
-LINDE: folds
-AUSMUS: folds
-WEISSMAN: raises 80000 to 80000
-ROSSITTO: folds
-*** SUMMARY ***
-Seat 1: LINDE showed [9c 8h]
-Seat 2: AUSMUS showed [Ac 4s]
-Seat 3: WEISSMAN showed [9d 7d]
-Seat 4: ROSSITTO showed [Tc 8c]
-Seat 5: GHEBA showed [Kh Kc]
-Seat 6: WILSON
-Seat 7: SHORR
 
 PokerStars Hand #nJYm2orbNfU-0102: Tournament #1, Poker Masters 2026 | Event #3 $10K No-Limit Hold'em - Day 1 - Level I (20000/40000) - video 17119s
 Table 'pokergo' 9-max Seat #5 is the button

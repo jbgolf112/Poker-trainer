@@ -42,51 +42,6 @@ Seat 7: BRICKMAN showed [Th 6d]
 Seat 8: SASHA showed [Kc 5d]
 Seat 9: CONNOR showed [Tc 3c]
 
-PokerStars Hand #WheozXB7qVk-0002: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (100000/200000) - video 252s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: LUCAS (4175000 in chips)
-Seat 2: BJ (4800000 in chips)
-Seat 3: ARNAV (11950000 in chips)
-Seat 4: JASON (3875000 in chips)
-Seat 5: BRICKMAN (22775000 in chips)
-Seat 6: SASHA (4800000 in chips)
-Seat 7: CONNOR (5000000 in chips)
-Seat 8: BRINKLEY (6025000 in chips)
-Seat 9: STAATS (4750000 in chips)
-STAATS: posts the ante 200000
-BRINKLEY: posts small blind 100000
-STAATS: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to LUCAS [8s 7s]
-Dealt to BJ [Jc 2d]
-Dealt to ARNAV [9s 9c]
-Dealt to JASON [7c 2h]
-Dealt to BRICKMAN [4c 3h]
-Dealt to SASHA [Qc 9h]
-Dealt to CONNOR [Ks Kc]
-Dealt to BRINKLEY [As Jd]
-Dealt to STAATS [Jh 5c]
-LUCAS: folds
-BJ: folds
-ARNAV: raises 425000 to 425000
-JASON: folds
-BRICKMAN: folds
-SASHA: folds
-CONNOR: raises 1200000 to 1200000
-BRINKLEY: folds
-STAATS: folds
-ARNAV: raises 1625000 to 1625000
-*** SUMMARY ***
-Seat 1: LUCAS showed [8s 7s]
-Seat 2: BJ showed [Jc 2d]
-Seat 3: ARNAV showed [9s 9c]
-Seat 4: JASON showed [7c 2h]
-Seat 5: BRICKMAN showed [4c 3h]
-Seat 6: SASHA showed [Qc 9h]
-Seat 7: CONNOR showed [Ks Kc]
-Seat 8: BRINKLEY showed [As Jd]
-Seat 9: STAATS showed [Jh 5c]
-
 PokerStars Hand #WheozXB7qVk-0003: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (100000/200000) - video 364s
 Table 'tch' 9-max Seat #7 is the button
 Seat 1: BJ (4800000 in chips)
@@ -1246,56 +1201,6 @@ Seat 5: STAATS showed [Kc Qh]
 Seat 6: LUCAS showed [As 3h]
 Seat 7: BJ showed [Kd Jc]
 Seat 8: ARNAV showed [4d 3s]
-
-PokerStars Hand #WheozXB7qVk-0029: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (150000/300000) - video 5190s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: SASHA (8075000 in chips)
-Seat 2: CONNOR (15400000 in chips)
-Seat 3: BRINKLEY (12750000 in chips)
-Seat 4: STAATS (10075000 in chips)
-Seat 5: LUCAS (3950000 in chips)
-Seat 6: BJ (3150000 in chips)
-Seat 7: ARNAV (4525000 in chips)
-Seat 8: BRICKMAN (10225000 in chips)
-BRICKMAN: posts the ante 300000
-ARNAV: posts small blind 150000
-BRICKMAN: posts big blind 300000
-*** HOLE CARDS ***
-Dealt to SASHA [Qd Th]
-Dealt to CONNOR [9h 8h]
-Dealt to BRINKLEY [Ad Qs]
-Dealt to STAATS [5c 2s]
-Dealt to LUCAS [9d 4c]
-Dealt to ARNAV [Qc 9c]
-Dealt to BRICKMAN [Tc 4h]
-SASHA: folds
-CONNOR: folds
-BRINKLEY: raises 600000 to 600000
-STAATS: folds
-LUCAS: folds
-BJ: folds
-ARNAV: calls 450000
-BRICKMAN: folds
-*** FLOP *** [Jh 8d Js]
-ARNAV: checks
-BRINKLEY: bets 600000
-ARNAV: calls 600000
-*** TURN *** [Jh 8d Js] [Jc]
-ARNAV: checks
-BRINKLEY: checks
-*** RIVER *** [Jh 8d Js Jc] [Kh]
-ARNAV: checks
-BRINKLEY: checks
-*** SUMMARY ***
-Board [Jh 8d Js Jc Kh]
-Seat 1: SASHA showed [Qd Th]
-Seat 2: CONNOR showed [9h 8h]
-Seat 3: BRINKLEY showed [Ad Qs]
-Seat 4: STAATS showed [5c 2s]
-Seat 5: LUCAS showed [9d 4c]
-Seat 6: BJ
-Seat 7: ARNAV showed [Qc 9c]
-Seat 8: BRICKMAN showed [Tc 4h]
 
 PokerStars Hand #WheozXB7qVk-0030: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (200000/400000) - video 6248s
 Table 'tch' 9-max Seat #6 is the button
@@ -2592,35 +2497,6 @@ Seat 3: BJ showed [As 6c]
 Seat 4: BRICKMAN showed [Qh 4h]
 Seat 5: CONNOR showed [Jd 8d]
 
-PokerStars Hand #WheozXB7qVk-0066: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (300000/600000) - video 11313s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: STAATS (6300000 in chips)
-Seat 2: BJ (10200000 in chips)
-Seat 3: BRICKMAN (35200000 in chips)
-Seat 4: CONNOR (11700000 in chips)
-Seat 5: BRINKLEY (4700000 in chips)
-BRINKLEY: posts the ante 600000
-CONNOR: posts small blind 300000
-BRINKLEY: posts big blind 600000
-*** HOLE CARDS ***
-Dealt to STAATS [3s 2d]
-Dealt to BJ [Jh Tc]
-Dealt to BRICKMAN [Ac 6d]
-Dealt to CONNOR [Ad Kd]
-Dealt to BRINKLEY [4s 4c]
-STAATS: folds
-BJ: folds
-BRICKMAN: raises 1200000 to 1200000
-CONNOR: raises 4100000 to 4100000
-BRINKLEY: folds
-BRICKMAN: raises 5000000 to 5000000
-*** SUMMARY ***
-Seat 1: STAATS showed [3s 2d]
-Seat 2: BJ showed [Jh Tc]
-Seat 3: BRICKMAN showed [Ac 6d]
-Seat 4: CONNOR showed [Ad Kd]
-Seat 5: BRINKLEY showed [4s 4c]
-
 PokerStars Hand #WheozXB7qVk-0067: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (300000/600000) - video 11421s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: BJ (10200000 in chips)
@@ -2750,33 +2626,6 @@ Seat 2: STAATS showed [9h 5h]
 Seat 3: BJ
 Seat 4: BRICKMAN showed [Qd 2h]
 Seat 5: CONNOR showed [Td 5s]
-
-PokerStars Hand #WheozXB7qVk-0071: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (300000/600000) - video 11824s
-Table 'tch' 9-max Seat #3 is the button
-Seat 1: STAATS (4800000 in chips)
-Seat 2: BJ (10100000 in chips)
-Seat 3: BRICKMAN (34100000 in chips)
-Seat 4: CONNOR (14400000 in chips)
-Seat 5: BRINKLEY (4700000 in chips)
-BRINKLEY: posts the ante 600000
-CONNOR: posts small blind 300000
-BRINKLEY: posts big blind 600000
-*** HOLE CARDS ***
-Dealt to STAATS [8s 8h]
-Dealt to BJ [6d 2c]
-Dealt to BRICKMAN [5c 4h]
-Dealt to CONNOR [Jc Td]
-STAATS: folds
-BJ: raises 4800000 to 4800000
-BRICKMAN: folds
-CONNOR: folds
-BRINKLEY: folds
-*** SUMMARY ***
-Seat 1: STAATS showed [8s 8h]
-Seat 2: BJ showed [6d 2c]
-Seat 3: BRICKMAN showed [5c 4h]
-Seat 4: CONNOR showed [Jc Td]
-Seat 5: BRINKLEY
 
 PokerStars Hand #WheozXB7qVk-0072: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (300000/600000) - video 11882s
 Table 'tch' 9-max Seat #3 is the button
@@ -3485,34 +3334,6 @@ BRICKMAN: folds
 *** SUMMARY ***
 Seat 1: BJ showed [As 7d]
 Seat 2: BRICKMAN showed [9d 6c]
-
-PokerStars Hand #WheozXB7qVk-0098: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 15761s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: BRICKMAN (37700000 in chips)
-Seat 2: BJ (30400000 in chips)
-BJ: posts the ante 800000
-BRICKMAN: posts small blind 400000
-BJ: posts big blind 800000
-*** HOLE CARDS ***
-Dealt to BRICKMAN [Qs 3h]
-Dealt to BJ [7s 6d]
-BRICKMAN: raises 2100000 to 2100000
-BJ: calls 1300000
-*** FLOP *** [3d Td 9c]
-BJ: checks
-BRICKMAN: bets 2000000
-BJ: calls 2000000
-*** TURN *** [3d Td 9c] [2s]
-BJ: checks
-BRICKMAN: checks
-*** RIVER *** [3d Td 9c 2s] [Ad]
-BJ: bets 5000000
-BRICKMAN: raises 33600000 to 33600000 and is all-in
-BJ: folds
-*** SUMMARY ***
-Board [3d Td 9c 2s Ad]
-Seat 1: BRICKMAN showed [Qs 3h]
-Seat 2: BJ showed [7s 6d]
 
 PokerStars Hand #WheozXB7qVk-0099: Tournament #1, $750,000GTD Mini Main Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 16046s
 Table 'tch' 9-max Seat #1 is the button

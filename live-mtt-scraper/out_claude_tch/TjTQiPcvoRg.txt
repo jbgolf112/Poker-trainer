@@ -98,46 +98,6 @@ Seat 7: STEVEN showed [Kd 4d]
 Seat 8: YANG showed [Ad 6s]
 Seat 9: MICHAEL showed [Qc 6c]
 
-PokerStars Hand #TjTQiPcvoRg-0003: Tournament #1, $100,000GTD Lone Star Ring Feature Table | WSOPC | TCH Social Austin - Level I (5000/10000) - video 741s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: SULEIMAN (281000 in chips)
-Seat 2: JOSEPH (180000 in chips)
-Seat 3: JUSTIN (334000 in chips)
-Seat 4: STEVEN (95000 in chips)
-Seat 5: YANG (767000 in chips)
-Seat 6: MICHAEL (207000 in chips)
-Seat 7: BRETT (238000 in chips)
-Seat 8: CHYNNA (350000 in chips)
-CHYNNA: posts the ante 10000
-BRETT: posts small blind 5000
-CHYNNA: posts big blind 10000
-*** HOLE CARDS ***
-Dealt to SULEIMAN [Ks 7h]
-Dealt to JOSEPH [Jd 2h]
-Dealt to JUSTIN [5d 3s]
-Dealt to STEVEN [Ad 4c]
-Dealt to YANG [Kc 3c]
-Dealt to MICHAEL [Jc 3d]
-Dealt to BRETT [9s 5c]
-Dealt to CHYNNA [6h 3h]
-SULEIMAN: folds
-JOSEPH: folds
-JUSTIN: folds
-STEVEN: folds
-YANG: raises 22000 to 22000
-MICHAEL: folds
-BRETT: folds
-CHYNNA: folds
-*** SUMMARY ***
-Seat 1: SULEIMAN showed [Ks 7h]
-Seat 2: JOSEPH showed [Jd 2h]
-Seat 3: JUSTIN showed [5d 3s]
-Seat 4: STEVEN showed [Ad 4c]
-Seat 5: YANG showed [Kc 3c]
-Seat 6: MICHAEL showed [Jc 3d]
-Seat 7: BRETT showed [9s 5c]
-Seat 8: CHYNNA showed [6h 3h]
-
 PokerStars Hand #TjTQiPcvoRg-0004: Tournament #1, $100,000GTD Lone Star Ring Feature Table | WSOPC | TCH Social Austin - Level I (5000/10000) - video 829s
 Table 'tch' 9-max Seat #6 is the button
 Seat 1: JOSEPH (180000 in chips)
@@ -542,50 +502,6 @@ Seat 3: STEVEN showed [Kc Qd]
 Seat 4: YANG showed [7c 3h]
 Seat 5: MICHAEL showed [Qc 2d]
 Seat 6: BRETT showed [8d 7d]
-
-PokerStars Hand #TjTQiPcvoRg-0014: Tournament #1, $100,000GTD Lone Star Ring Feature Table | WSOPC | TCH Social Austin - Level I (6000/12000) - video 2780s
-Table 'tch' 9-max Seat #7 is the button
-Seat 1: JOSEPH (215000 in chips)
-Seat 2: JOEL (325000 in chips)
-Seat 3: SCOTT (103000 in chips)
-Seat 4: STEVEN (250000 in chips)
-Seat 5: YANG (1458000 in chips)
-Seat 6: MICHAEL (181000 in chips)
-Seat 7: BRETT (220000 in chips)
-Seat 8: CHYNNA (204000 in chips)
-Seat 9: LIU (127000 in chips)
-LIU: posts the ante 12000
-CHYNNA: posts small blind 6000
-LIU: posts big blind 12000
-*** HOLE CARDS ***
-Dealt to JOSEPH [6s 6c]
-Dealt to JOEL [7h 2s]
-Dealt to SCOTT [Ks 3s]
-Dealt to STEVEN [Ad Jd]
-Dealt to YANG [Kc 8h]
-Dealt to MICHAEL [Kh 3c]
-Dealt to BRETT [Tc 8s]
-Dealt to CHYNNA [Jh 6h]
-Dealt to LIU [Jc 3h]
-JOSEPH: raises 215000 to 215000 and is all-in
-JOEL: folds
-SCOTT: folds
-STEVEN: folds
-YANG: folds
-MICHAEL: folds
-BRETT: folds
-CHYNNA: folds
-LIU: folds
-*** SUMMARY ***
-Seat 1: JOSEPH showed [6s 6c]
-Seat 2: JOEL showed [7h 2s]
-Seat 3: SCOTT showed [Ks 3s]
-Seat 4: STEVEN showed [Ad Jd]
-Seat 5: YANG showed [Kc 8h]
-Seat 6: MICHAEL showed [Kh 3c]
-Seat 7: BRETT showed [Tc 8s]
-Seat 8: CHYNNA showed [Jh 6h]
-Seat 9: LIU showed [Jc 3h]
 
 PokerStars Hand #TjTQiPcvoRg-0015: Tournament #1, $100,000GTD Lone Star Ring Feature Table | WSOPC | TCH Social Austin - Level I (6000/12000) - video 2869s
 Table 'tch' 9-max Seat #7 is the button

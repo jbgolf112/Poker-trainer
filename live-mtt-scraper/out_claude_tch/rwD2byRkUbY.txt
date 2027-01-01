@@ -949,31 +949,6 @@ Seat 1: DUSTI showed [7c 4h]
 Seat 2: RICHARD P showed [Ks 7h]
 Seat 3: DANIEL M showed [Ts 4c]
 
-PokerStars Hand #rwD2byRkUbY-0025: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3386s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: RICHARD P (910000 in chips)
-Seat 2: DANIEL M (2175000 in chips)
-Seat 3: DUSTI (9595000 in chips)
-DUSTI: posts the ante 80000
-DANIEL M: posts small blind 40000
-DUSTI: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to RICHARD P [Qs 9c]
-Dealt to DANIEL M [5c 3d]
-Dealt to DUSTI [As 9d]
-RICHARD P: raises 175000 to 175000
-DANIEL M: folds
-DUSTI: raises 910000 to 910000 and is all-in
-RICHARD P: calls 735000 and is all-in
-*** FLOP *** [3s 2s 5h]
-*** TURN *** [3s 2s 5h] [Ac]
-*** RIVER *** [3s 2s 5h Ac] [4d]
-*** SUMMARY ***
-Board [3s 2s 5h Ac 4d]
-Seat 1: RICHARD P showed [Qs 9c]
-Seat 2: DANIEL M showed [5c 3d]
-Seat 3: DUSTI showed [As 9d]
-
 PokerStars Hand #rwD2byRkUbY-0026: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3534s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DANIEL M (2135000 in chips)

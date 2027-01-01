@@ -631,41 +631,6 @@ Seat 6: KAVI showed [9s 5d]
 Seat 7: JAMES showed [Ks Js]
 Seat 8: ERIKA showed [9c 2c]
 
-PokerStars Hand #_FYlawHhaXo-0015: Tournament #1, $200,000GTD Valuetown Final Table | TCH Houston - Level I (75000/150000) - video 2112s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: DAN S (3475000 in chips)
-Seat 2: DAVID (8100000 in chips)
-Seat 3: GOKU (6250000 in chips)
-Seat 4: KAVI (2625000 in chips)
-Seat 5: JAMES (1475000 in chips)
-Seat 6: ERIKA (2525000 in chips)
-Seat 7: NICK P (10675000 in chips)
-NICK P: posts the ante 150000
-ERIKA: posts small blind 75000
-NICK P: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to DAN S [Qc 9d]
-Dealt to GOKU [Ah 3d]
-Dealt to KAVI [Qd Jd]
-Dealt to JAMES [Ad 7d]
-Dealt to ERIKA [9s 3h]
-Dealt to NICK P [7h 4c]
-DAN S: folds
-DAVID: folds
-GOKU: folds
-KAVI: raises 600000 to 600000
-JAMES: folds
-ERIKA: folds
-NICK P: folds
-*** SUMMARY ***
-Seat 1: DAN S showed [Qc 9d]
-Seat 2: DAVID
-Seat 3: GOKU showed [Ah 3d]
-Seat 4: KAVI showed [Qd Jd]
-Seat 5: JAMES showed [Ad 7d]
-Seat 6: ERIKA showed [9s 3h]
-Seat 7: NICK P showed [7h 4c]
-
 PokerStars Hand #_FYlawHhaXo-0016: Tournament #1, $200,000GTD Valuetown Final Table | TCH Houston - Level I (75000/150000) - video 2202s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: DAVID (8100000 in chips)
@@ -749,52 +714,6 @@ Seat 4: NICK P showed [Th 6h]
 Seat 5: DAN S showed [As Tc]
 Seat 6: DAVID showed [Ks 3d]
 Seat 7: GOKU showed [5s 2d]
-
-PokerStars Hand #_FYlawHhaXo-0018: Tournament #1, $200,000GTD Valuetown Final Table | TCH Houston - Level I (100000/200000) - video 2616s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: ERIKA (2150000 in chips)
-Seat 2: NICK P (11475000 in chips)
-Seat 3: DAN S (3600000 in chips)
-Seat 4: DAVID (8175000 in chips)
-Seat 5: GOKU (5850000 in chips)
-Seat 6: KAVI (2975000 in chips)
-Seat 7: JAMES (1400000 in chips)
-JAMES: posts the ante 200000
-KAVI: posts small blind 100000
-JAMES: posts big blind 200000
-*** HOLE CARDS ***
-Dealt to ERIKA [8h 7s]
-Dealt to NICK P [9h 2d]
-Dealt to DAN S [9c 5s]
-Dealt to DAVID [Jd 6c]
-Dealt to GOKU [7h 2h]
-Dealt to KAVI [Td 7d]
-Dealt to JAMES [Ad 4h]
-ERIKA: folds
-NICK P: folds
-DAN S: folds
-DAVID: folds
-GOKU: folds
-KAVI: calls 100000
-JAMES: checks
-*** FLOP *** [8c 3d 5c]
-KAVI: checks
-JAMES: checks
-*** TURN *** [8c 3d 5c] [Js]
-KAVI: checks
-JAMES: checks
-*** RIVER *** [8c 3d 5c Js] [4d]
-KAVI: checks
-JAMES: checks
-*** SUMMARY ***
-Board [8c 3d 5c Js 4d]
-Seat 1: ERIKA showed [8h 7s]
-Seat 2: NICK P showed [9h 2d]
-Seat 3: DAN S showed [9c 5s]
-Seat 4: DAVID showed [Jd 6c]
-Seat 5: GOKU showed [7h 2h]
-Seat 6: KAVI showed [Td 7d]
-Seat 7: JAMES showed [Ad 4h]
 
 PokerStars Hand #_FYlawHhaXo-0019: Tournament #1, $200,000GTD Valuetown Final Table | TCH Houston - Level I (100000/200000) - video 2807s
 Table 'tch' 9-max Seat #5 is the button

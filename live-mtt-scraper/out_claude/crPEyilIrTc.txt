@@ -2034,45 +2034,6 @@ Seat 3: GREGG showed [Qd 8d]
 Seat 4: LASKOWITZ showed [Jd 3c]
 Seat 5: BERK showed [Jh 6d]
 
-PokerStars Hand #crPEyilIrTc-0056: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9389s
-Table 'pokergo' 9-max Seat #3 is the button
-Seat 1: WILSON (465000 in chips)
-Seat 2: GREGG (1205000 in chips)
-Seat 3: LASKOWITZ (470000 in chips)
-Seat 4: BERK (245000 in chips)
-Seat 5: LICHTENBERGER (915000 in chips)
-LICHTENBERGER: posts the ante 20000
-BERK: posts small blind 10000
-LICHTENBERGER: posts big blind 20000
-*** HOLE CARDS ***
-Dealt to WILSON [Jc 4s]
-Dealt to GREGG [Ah 5c]
-Dealt to LASKOWITZ [8d 6d]
-Dealt to BERK [Tc 3h]
-Dealt to LICHTENBERGER [Ac 5d]
-WILSON: folds
-GREGG: raises 40000 to 40000
-LASKOWITZ: folds
-BERK: folds
-LICHTENBERGER: calls 20000
-*** FLOP *** [Ks As 7h]
-LICHTENBERGER: checks
-GREGG: bets 55000
-LICHTENBERGER: calls 55000
-*** TURN *** [Ks As 7h] [7s]
-LICHTENBERGER: checks
-GREGG: checks
-*** RIVER *** [Ks As 7h 7s] [Kc]
-LICHTENBERGER: checks
-GREGG: checks
-*** SUMMARY ***
-Board [Ks As 7h 7s Kc]
-Seat 1: WILSON showed [Jc 4s]
-Seat 2: GREGG showed [Ah 5c]
-Seat 3: LASKOWITZ showed [8d 6d]
-Seat 4: BERK showed [Tc 3h]
-Seat 5: LICHTENBERGER showed [Ac 5d]
-
 PokerStars Hand #crPEyilIrTc-0057: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (10000/20000) - video 9587s
 Table 'pokergo' 9-max Seat #3 is the button
 Seat 1: GREGG (1220000 in chips)
@@ -3223,50 +3184,6 @@ Seat 4: WEISSMAN showed [As 9h]
 Seat 5: GREGG showed [Ah 6s]
 Seat 6: LIVSCHITZ showed [Kc 7d]
 Seat 7: WINTER showed [6d 2d]
-
-PokerStars Hand #crPEyilIrTc-0093: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15170s
-Table 'pokergo' 9-max Seat #5 is the button
-Seat 1: WILSON (925000 in chips)
-Seat 2: LASKOWITZ (1025000 in chips)
-Seat 3: WEISSMAN (1510000 in chips)
-Seat 4: GREGG (990000 in chips)
-Seat 5: LIVSCHITZ (1395000 in chips)
-Seat 6: WINTER (1435000 in chips)
-Seat 7: VAYSMAN (725000 in chips)
-VAYSMAN: posts the ante 30000
-WINTER: posts small blind 15000
-VAYSMAN: posts big blind 30000
-*** HOLE CARDS ***
-Dealt to WILSON [9d 5h]
-Dealt to LASKOWITZ [Ac 7h]
-Dealt to WEISSMAN [Qh Qd]
-Dealt to GREGG [7c 3d]
-Dealt to LIVSCHITZ [Ts 2s]
-Dealt to WINTER [9s 9c]
-Dealt to VAYSMAN [As Ks]
-WILSON: folds
-LASKOWITZ: folds
-WEISSMAN: raises 65000 to 65000
-GREGG: folds
-LIVSCHITZ: folds
-WINTER: calls 50000
-VAYSMAN: raises 190000 to 190000
-WEISSMAN: raises 1435000 to 1435000
-WINTER: calls 1370000 and is all-in
-VAYSMAN: calls 505000 and is all-in
-*** FLOP *** [5d 4h 4d]
-WEISSMAN: checks
-*** TURN *** [5d 4h 4d] [Kc]
-WEISSMAN: checks
-*** SUMMARY ***
-Board [5d 4h 4d Kc]
-Seat 1: WILSON showed [9d 5h]
-Seat 2: LASKOWITZ showed [Ac 7h]
-Seat 3: WEISSMAN showed [Qh Qd]
-Seat 4: GREGG showed [7c 3d]
-Seat 5: LIVSCHITZ showed [Ts 2s]
-Seat 6: WINTER showed [9s 9c]
-Seat 7: VAYSMAN showed [As Ks]
 
 PokerStars Hand #crPEyilIrTc-0094: Tournament #1, Poker Masters 2026 | Event #6 - Day 1 with Andrew Lichtenberger & Tony Gregg - FINAL 10 - Level I (15000/30000) - video 15438s
 Table 'pokergo' 9-max Seat #5 is the button

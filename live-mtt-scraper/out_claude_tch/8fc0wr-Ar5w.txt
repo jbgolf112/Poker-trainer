@@ -589,50 +589,6 @@ Seat 5: TIN N showed [Qh 8c]
 Seat 6: VAS showed [6s 4c]
 Seat 7: DREADZOE showed [Qc 2s]
 
-PokerStars Hand #8fc0wr-Ar5w-0015: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3657s
-Table 'tch' 9-max Seat #5 is the button
-Seat 1: CRAIG S (1260000 in chips)
-Seat 2: STRTGY (3220000 in chips)
-Seat 3: JESSE J (830000 in chips)
-Seat 4: TIN N (1985000 in chips)
-Seat 5: VAS (2330000 in chips)
-Seat 6: DREADZOE (870000 in chips)
-Seat 7: ABRAHAM A (1920000 in chips)
-ABRAHAM A: posts the ante 80000
-DREADZOE: posts small blind 40000
-ABRAHAM A: posts big blind 80000
-*** HOLE CARDS ***
-Dealt to CRAIG S [Jc 2s]
-Dealt to STRTGY [8h 6h]
-Dealt to TIN N [Ah 3h]
-Dealt to VAS [Qd 9c]
-Dealt to DREADZOE [9h 9d]
-Dealt to ABRAHAM A [As Ad]
-CRAIG S: folds
-STRTGY: folds
-JESSE J: folds
-TIN N: raises 200000 to 200000
-VAS: folds
-DREADZOE: raises 870000 to 870000 and is all-in
-ABRAHAM A: calls 790000
-ABRAHAM A: calls 20000
-TIN N: folds
-*** FLOP *** [9s Kd 2h]
-ABRAHAM A: checks
-*** TURN *** [9s Kd 2h] [4s]
-ABRAHAM A: checks
-*** RIVER *** [9s Kd 2h 4s] [Js]
-ABRAHAM A: checks
-*** SUMMARY ***
-Board [9s Kd 2h 4s Js]
-Seat 1: CRAIG S showed [Jc 2s]
-Seat 2: STRTGY showed [8h 6h]
-Seat 3: JESSE J
-Seat 4: TIN N showed [Ah 3h]
-Seat 5: VAS showed [Qd 9c]
-Seat 6: DREADZOE showed [9h 9d]
-Seat 7: ABRAHAM A showed [As Ad]
-
 PokerStars Hand #8fc0wr-Ar5w-0016: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3869s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: STRTGY (3220000 in chips)
