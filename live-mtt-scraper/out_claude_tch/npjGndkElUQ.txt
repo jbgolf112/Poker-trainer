@@ -1,0 +1,4215 @@
+PokerStars Hand #npjGndkElUQ-0001: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (300/600) - video 65s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MIKE (29900 in chips)
+Seat 2: KEITH (61700 in chips)
+Seat 3: FAWCETT (8400 in chips)
+Seat 4: DANIEL (33300 in chips)
+Seat 5: DUSTI (58000 in chips)
+Seat 6: TANNER (40900 in chips)
+Seat 7: FIROVA (17700 in chips)
+Seat 8: LIL GUPPY (43900 in chips)
+Seat 9: TREY (36200 in chips)
+TREY: posts the ante 600
+LIL GUPPY: posts small blind 300
+TREY: posts big blind 600
+*** HOLE CARDS ***
+Dealt to MIKE [6h 5c]
+Dealt to KEITH [Ah 6s]
+Dealt to FAWCETT [4s 3s]
+Dealt to DANIEL [Ts 5s]
+Dealt to DUSTI [Jc 6d]
+Dealt to TANNER [8h 5d]
+Dealt to FIROVA [7d 7c]
+Dealt to LIL GUPPY [Js 3d]
+Dealt to TREY [9h 2c]
+MIKE: folds
+KEITH: folds
+FAWCETT: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: raises 1300 to 1300
+LIL GUPPY: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: MIKE showed [6h 5c]
+Seat 2: KEITH showed [Ah 6s]
+Seat 3: FAWCETT showed [4s 3s]
+Seat 4: DANIEL showed [Ts 5s]
+Seat 5: DUSTI showed [Jc 6d]
+Seat 6: TANNER showed [8h 5d]
+Seat 7: FIROVA showed [7d 7c]
+Seat 8: LIL GUPPY showed [Js 3d]
+Seat 9: TREY showed [9h 2c]
+
+PokerStars Hand #npjGndkElUQ-0002: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 203s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: KEITH (61700 in chips)
+Seat 2: FAWCETT (8400 in chips)
+Seat 3: DANIEL (33300 in chips)
+Seat 4: DUSTI (58000 in chips)
+Seat 5: TANNER (40900 in chips)
+Seat 6: FIROVA (19200 in chips)
+Seat 7: LIL GUPPY (43600 in chips)
+Seat 8: TREY (35000 in chips)
+Seat 9: MIKE (29900 in chips)
+MIKE: posts the ante 800
+TREY: posts small blind 400
+MIKE: posts big blind 800
+*** HOLE CARDS ***
+Dealt to KEITH [As 5c]
+Dealt to DANIEL [9s 4d]
+Dealt to DUSTI [4s 4c]
+Dealt to TANNER [Ks Js]
+Dealt to FIROVA [Qs 2d]
+Dealt to LIL GUPPY [Kc 3d]
+Dealt to TREY [Ts 9d]
+Dealt to MIKE [8d 7c]
+KEITH: folds
+FAWCETT: folds
+DANIEL: folds
+DUSTI: raises 2000 to 2000
+TANNER: calls 2000
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+*** FLOP *** [Ac 6s Th]
+DUSTI: bets 2200
+TANNER: folds
+*** SUMMARY ***
+Board [Ac 6s Th]
+Seat 1: KEITH showed [As 5c]
+Seat 2: FAWCETT
+Seat 3: DANIEL showed [9s 4d]
+Seat 4: DUSTI showed [4s 4c]
+Seat 5: TANNER showed [Ks Js]
+Seat 6: FIROVA showed [Qs 2d]
+Seat 7: LIL GUPPY showed [Kc 3d]
+Seat 8: TREY showed [Ts 9d]
+Seat 9: MIKE showed [8d 7c]
+
+PokerStars Hand #npjGndkElUQ-0003: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 325s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: FAWCETT (8400 in chips)
+Seat 2: DANIEL (33300 in chips)
+Seat 3: DUSTI (62000 in chips)
+Seat 4: TANNER (38900 in chips)
+Seat 5: FIROVA (19200 in chips)
+Seat 6: LIL GUPPY (43600 in chips)
+Seat 7: TREY (34600 in chips)
+Seat 8: MIKE (28300 in chips)
+Seat 9: KEITH (61700 in chips)
+KEITH: posts the ante 800
+MIKE: posts small blind 400
+KEITH: posts big blind 800
+*** HOLE CARDS ***
+Dealt to FAWCETT [Qd Ts]
+Dealt to DANIEL [Td 9s]
+Dealt to DUSTI [7d 6c]
+Dealt to TANNER [Qh 2h]
+Dealt to FIROVA [As 8h]
+Dealt to LIL GUPPY [Qc 3c]
+Dealt to TREY [Ah 7h]
+Dealt to MIKE [5c 2c]
+Dealt to KEITH [9h 5h]
+FAWCETT: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: raises 1700 to 1700
+LIL GUPPY: folds
+TREY: calls 1700
+MIKE: folds
+KEITH: calls 900
+*** FLOP *** [5d 7c 6d]
+KEITH: checks
+FIROVA: checks
+TREY: bets 3000
+KEITH: folds
+FIROVA: calls 3000
+*** TURN *** [5d 7c 6d] [Jh]
+FIROVA: checks
+TREY: bets 20000
+FIROVA: folds
+*** SUMMARY ***
+Board [5d 7c 6d Jh]
+Seat 1: FAWCETT showed [Qd Ts]
+Seat 2: DANIEL showed [Td 9s]
+Seat 3: DUSTI showed [7d 6c]
+Seat 4: TANNER showed [Qh 2h]
+Seat 5: FIROVA showed [As 8h]
+Seat 6: LIL GUPPY showed [Qc 3c]
+Seat 7: TREY showed [Ah 7h]
+Seat 8: MIKE showed [5c 2c]
+Seat 9: KEITH showed [9h 5h]
+
+PokerStars Hand #npjGndkElUQ-0004: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 532s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DANIEL (33300 in chips)
+Seat 2: DUSTI (62000 in chips)
+Seat 3: TANNER (38900 in chips)
+Seat 4: FIROVA (14500 in chips)
+Seat 5: LIL GUPPY (43600 in chips)
+Seat 6: TREY (42200 in chips)
+Seat 7: MIKE (27900 in chips)
+Seat 8: KEITH (59200 in chips)
+Seat 9: FAWCETT (8400 in chips)
+FAWCETT: posts the ante 800
+KEITH: posts small blind 400
+FAWCETT: posts big blind 800
+*** HOLE CARDS ***
+Dealt to DANIEL [Kd 3d]
+Dealt to DUSTI [Qd 6h]
+Dealt to TANNER [Jh 6c]
+Dealt to FIROVA [4d 2s]
+Dealt to LIL GUPPY [Kh 3c]
+Dealt to TREY [As 7h]
+Dealt to MIKE [9d 6s]
+Dealt to FAWCETT [8d 6d]
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: raises 1800 to 1800
+MIKE: folds
+KEITH: folds
+FAWCETT: calls 1000
+*** FLOP *** [9h Qc Qh]
+FAWCETT: checks
+TREY: bets 2000
+FAWCETT: folds
+*** SUMMARY ***
+Board [9h Qc Qh]
+Seat 1: DANIEL showed [Kd 3d]
+Seat 2: DUSTI showed [Qd 6h]
+Seat 3: TANNER showed [Jh 6c]
+Seat 4: FIROVA showed [4d 2s]
+Seat 5: LIL GUPPY showed [Kh 3c]
+Seat 6: TREY showed [As 7h]
+Seat 7: MIKE showed [9d 6s]
+Seat 8: KEITH
+Seat 9: FAWCETT showed [8d 6d]
+
+PokerStars Hand #npjGndkElUQ-0005: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 623s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DUSTI (62000 in chips)
+Seat 2: TANNER (38900 in chips)
+Seat 3: FIROVA (14500 in chips)
+Seat 4: LIL GUPPY (43600 in chips)
+Seat 5: TREY (45200 in chips)
+Seat 6: MIKE (27900 in chips)
+Seat 7: KEITH (58800 in chips)
+Seat 8: FAWCETT (5800 in chips)
+Seat 9: DANIEL (33300 in chips)
+DANIEL: posts the ante 800
+FAWCETT: posts small blind 400
+DANIEL: posts big blind 800
+*** HOLE CARDS ***
+Dealt to DUSTI [Kh 5s]
+Dealt to TANNER [Kd 3d]
+Dealt to LIL GUPPY [7h 6d]
+Dealt to TREY [Qd Qc]
+Dealt to MIKE [Ah 2h]
+Dealt to KEITH [As 9s]
+Dealt to DANIEL [Ts 9d]
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: raises 1800 to 1800
+MIKE: folds
+KEITH: calls 1800
+FAWCETT: folds
+DANIEL: folds
+*** FLOP *** [9c 6h 2d]
+TREY: checks
+KEITH: bets 1900
+TREY: raises 6300 to 6300
+KEITH: calls 4400
+*** TURN *** [9c 6h 2d] [4d]
+TREY: bets 16000
+KEITH: calls 16000
+*** RIVER *** [9c 6h 2d 4d] [Qh]
+TREY: bets 21000 and is all-in
+KEITH: calls 21000
+*** SUMMARY ***
+Board [9c 6h 2d 4d Qh]
+Seat 1: DUSTI showed [Kh 5s]
+Seat 2: TANNER showed [Kd 3d]
+Seat 3: FIROVA
+Seat 4: LIL GUPPY showed [7h 6d]
+Seat 5: TREY showed [Qd Qc]
+Seat 6: MIKE showed [Ah 2h]
+Seat 7: KEITH showed [As 9s]
+Seat 8: FAWCETT
+Seat 9: DANIEL showed [Ts 9d]
+
+PokerStars Hand #npjGndkElUQ-0006: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 930s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TANNER (38900 in chips)
+Seat 2: FIROVA (14500 in chips)
+Seat 3: LIL GUPPY (43600 in chips)
+Seat 4: TREY (92300 in chips)
+Seat 5: MIKE (27900 in chips)
+Seat 6: KEITH (13700 in chips)
+Seat 7: FAWCETT (5400 in chips)
+Seat 8: DANIEL (31700 in chips)
+Seat 9: DUSTI (62000 in chips)
+DUSTI: posts the ante 800
+DANIEL: posts small blind 400
+DUSTI: posts big blind 800
+*** HOLE CARDS ***
+Dealt to TANNER [Th 3d]
+Dealt to TREY [Jh 6h]
+Dealt to MIKE [As Kh]
+Dealt to KEITH [8c 6d]
+Dealt to DANIEL [Td 4c]
+Dealt to DUSTI [9d 2c]
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: raises 1800 to 1800
+MIKE: raises 6800 to 6800
+KEITH: folds
+FAWCETT: folds
+DANIEL: folds
+DUSTI: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: TANNER showed [Th 3d]
+Seat 2: FIROVA
+Seat 3: LIL GUPPY
+Seat 4: TREY showed [Jh 6h]
+Seat 5: MIKE showed [As Kh]
+Seat 6: KEITH showed [8c 6d]
+Seat 7: FAWCETT
+Seat 8: DANIEL showed [Td 4c]
+Seat 9: DUSTI showed [9d 2c]
+
+PokerStars Hand #npjGndkElUQ-0007: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 1019s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: FIROVA (14500 in chips)
+Seat 2: LIL GUPPY (43600 in chips)
+Seat 3: TREY (90500 in chips)
+Seat 4: MIKE (31700 in chips)
+Seat 5: KEITH (13700 in chips)
+Seat 6: FAWCETT (5400 in chips)
+Seat 7: DANIEL (31300 in chips)
+Seat 8: DUSTI (60400 in chips)
+Seat 9: TANNER (38900 in chips)
+TANNER: posts the ante 800
+DUSTI: posts small blind 400
+TANNER: posts big blind 800
+*** HOLE CARDS ***
+Dealt to FIROVA [Ad Ts]
+Dealt to LIL GUPPY [Qc Tc]
+Dealt to TREY [Jd 6c]
+Dealt to MIKE [Js 7c]
+Dealt to KEITH [As 9h]
+Dealt to DANIEL [Kh 4h]
+Dealt to DUSTI [9s 2h]
+Dealt to TANNER [6d 3d]
+FIROVA: raises 1800 to 1800
+LIL GUPPY: calls 1800
+TREY: folds
+MIKE: folds
+KEITH: folds
+FAWCETT: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: calls 1000
+*** FLOP *** [Ah 7h Jh]
+TANNER: checks
+FIROVA: bets 2500
+LIL GUPPY: folds
+TANNER: folds
+*** SUMMARY ***
+Board [Ah 7h Jh]
+Seat 1: FIROVA showed [Ad Ts]
+Seat 2: LIL GUPPY showed [Qc Tc]
+Seat 3: TREY showed [Jd 6c]
+Seat 4: MIKE showed [Js 7c]
+Seat 5: KEITH showed [As 9h]
+Seat 6: FAWCETT
+Seat 7: DANIEL showed [Kh 4h]
+Seat 8: DUSTI showed [9s 2h]
+Seat 9: TANNER showed [6d 3d]
+
+PokerStars Hand #npjGndkElUQ-0008: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 1155s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: LIL GUPPY (41800 in chips)
+Seat 2: TREY (90500 in chips)
+Seat 3: MIKE (31700 in chips)
+Seat 4: KEITH (13700 in chips)
+Seat 5: FAWCETT (5400 in chips)
+Seat 6: DANIEL (31300 in chips)
+Seat 7: DUSTI (60000 in chips)
+Seat 8: TANNER (36300 in chips)
+Seat 9: FIROVA (19300 in chips)
+FIROVA: posts the ante 800
+TANNER: posts small blind 400
+FIROVA: posts big blind 800
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [Qd 7h]
+Dealt to TREY [6d 5d]
+Dealt to MIKE [Ah 4d]
+Dealt to KEITH [Jh 3s]
+Dealt to DANIEL [Qh Js]
+Dealt to DUSTI [3h 3d]
+Dealt to TANNER [Kd 9c]
+Dealt to FIROVA [Kc Tc]
+LIL GUPPY: folds
+TREY: raises 1800 to 1800
+MIKE: folds
+KEITH: folds
+FAWCETT: folds
+DANIEL: folds
+DUSTI: raises 5300 to 5300
+TANNER: folds
+FIROVA: folds
+TREY: calls 3500
+*** FLOP *** [9s 6c 2c]
+TREY: checks
+DUSTI: bets 5300
+TREY: calls 5300
+*** TURN *** [9s 6c 2c] [Kh]
+TREY: checks
+DUSTI: bets 13500
+TREY: folds
+*** SUMMARY ***
+Board [9s 6c 2c Kh]
+Seat 1: LIL GUPPY showed [Qd 7h]
+Seat 2: TREY showed [6d 5d]
+Seat 3: MIKE showed [Ah 4d]
+Seat 4: KEITH showed [Jh 3s]
+Seat 5: FAWCETT
+Seat 6: DANIEL showed [Qh Js]
+Seat 7: DUSTI showed [3h 3d]
+Seat 8: TANNER showed [Kd 9c]
+Seat 9: FIROVA showed [Kc Tc]
+
+PokerStars Hand #npjGndkElUQ-0009: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 1326s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TREY (79900 in chips)
+Seat 2: MIKE (31700 in chips)
+Seat 3: KEITH (13700 in chips)
+Seat 4: FAWCETT (5400 in chips)
+Seat 5: DANIEL (31300 in chips)
+Seat 6: DUSTI (72600 in chips)
+Seat 7: TANNER (35900 in chips)
+Seat 8: FIROVA (17700 in chips)
+Seat 9: LIL GUPPY (41800 in chips)
+LIL GUPPY: posts the ante 800
+FIROVA: posts small blind 400
+LIL GUPPY: posts big blind 800
+*** HOLE CARDS ***
+Dealt to TREY [Td Tc]
+Dealt to MIKE [Ac 7d]
+Dealt to KEITH [Qh 4s]
+Dealt to FAWCETT [Th 8h]
+Dealt to DANIEL [9h 2s]
+Dealt to DUSTI [Ad 3s]
+Dealt to TANNER [Kc 4h]
+Dealt to FIROVA [7s 6d]
+Dealt to LIL GUPPY [6s 5d]
+TREY: raises 1800 to 1800
+MIKE: folds
+KEITH: folds
+FAWCETT: folds
+DANIEL: folds
+DUSTI: calls 1800
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: calls 1000
+*** FLOP *** [6h 6c 8c]
+LIL GUPPY: checks
+TREY: bets 3500
+DUSTI: folds
+LIL GUPPY: calls 3500
+*** TURN *** [6h 6c 8c] [Jh]
+LIL GUPPY: checks
+TREY: bets 7000
+LIL GUPPY: raises 15000 to 15000
+TREY: folds
+*** SUMMARY ***
+Board [6h 6c 8c Jh]
+Seat 1: TREY showed [Td Tc]
+Seat 2: MIKE showed [Ac 7d]
+Seat 3: KEITH showed [Qh 4s]
+Seat 4: FAWCETT showed [Th 8h]
+Seat 5: DANIEL showed [9h 2s]
+Seat 6: DUSTI showed [Ad 3s]
+Seat 7: TANNER showed [Kc 4h]
+Seat 8: FIROVA showed [7s 6d]
+Seat 9: LIL GUPPY showed [6s 5d]
+
+PokerStars Hand #npjGndkElUQ-0010: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 1515s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MIKE (31700 in chips)
+Seat 2: KEITH (13700 in chips)
+Seat 3: FAWCETT (5400 in chips)
+Seat 4: DANIEL (31300 in chips)
+Seat 5: DUSTI (70800 in chips)
+Seat 6: TANNER (35900 in chips)
+Seat 7: FIROVA (17300 in chips)
+Seat 8: LIL GUPPY (56300 in chips)
+Seat 9: TREY (67600 in chips)
+TREY: posts the ante 800
+LIL GUPPY: posts small blind 400
+TREY: posts big blind 800
+*** HOLE CARDS ***
+Dealt to MIKE [Jd Td]
+Dealt to KEITH [Qh 9c]
+Dealt to FAWCETT [7s 6c]
+Dealt to DANIEL [Kh 7d]
+Dealt to DUSTI [Ad 4d]
+Dealt to TANNER [Ts 5s]
+Dealt to LIL GUPPY [Js 9d]
+Dealt to TREY [4c 3s]
+MIKE: calls 800
+KEITH: folds
+FAWCETT: folds
+DANIEL: folds
+DUSTI: raises 2500 to 2500
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: calls 1700
+*** FLOP *** [4h 8d As]
+MIKE: checks
+DUSTI: bets 3100
+MIKE: folds
+*** SUMMARY ***
+Board [4h 8d As]
+Seat 1: MIKE showed [Jd Td]
+Seat 2: KEITH showed [Qh 9c]
+Seat 3: FAWCETT showed [7s 6c]
+Seat 4: DANIEL showed [Kh 7d]
+Seat 5: DUSTI showed [Ad 4d]
+Seat 6: TANNER showed [Ts 5s]
+Seat 7: FIROVA
+Seat 8: LIL GUPPY showed [Js 9d]
+Seat 9: TREY showed [4c 3s]
+
+PokerStars Hand #npjGndkElUQ-0011: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 1635s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: KEITH (13700 in chips)
+Seat 2: FAWCETT (5400 in chips)
+Seat 3: DANIEL (31300 in chips)
+Seat 4: DUSTI (75300 in chips)
+Seat 5: TANNER (35900 in chips)
+Seat 6: FIROVA (17300 in chips)
+Seat 7: LIL GUPPY (55900 in chips)
+Seat 8: TREY (66000 in chips)
+Seat 9: MIKE (29200 in chips)
+MIKE: posts the ante 800
+TREY: posts small blind 400
+MIKE: posts big blind 800
+*** HOLE CARDS ***
+Dealt to KEITH [Qs 8h]
+Dealt to FAWCETT [Kc 2s]
+Dealt to DANIEL [As Th]
+Dealt to DUSTI [Ah Jd]
+Dealt to TANNER [9s 2d]
+Dealt to FIROVA [7c 5c]
+Dealt to LIL GUPPY [7s 5d]
+Dealt to TREY [5s 4d]
+Dealt to MIKE [5h 3h]
+KEITH: folds
+FAWCETT: folds
+DANIEL: raises 1800 to 1800
+DUSTI: calls 1800
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+*** FLOP *** [2c Ac Jh]
+DANIEL: checks
+DUSTI: bets 2200
+DANIEL: calls 2200
+*** TURN *** [2c Ac Jh] [Ad]
+DANIEL: checks
+DUSTI: bets 4200
+DANIEL: calls 4200
+*** RIVER *** [2c Ac Jh Ad] [4c]
+DANIEL: checks
+DUSTI: bets 15500
+DANIEL: calls 15500
+*** SUMMARY ***
+Board [2c Ac Jh Ad 4c]
+Seat 1: KEITH showed [Qs 8h]
+Seat 2: FAWCETT showed [Kc 2s]
+Seat 3: DANIEL showed [As Th]
+Seat 4: DUSTI showed [Ah Jd]
+Seat 5: TANNER showed [9s 2d]
+Seat 6: FIROVA showed [7c 5c]
+Seat 7: LIL GUPPY showed [7s 5d]
+Seat 8: TREY showed [5s 4d]
+Seat 9: MIKE showed [5h 3h]
+
+PokerStars Hand #npjGndkElUQ-0012: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (400/800) - video 1877s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: FAWCETT (5400 in chips)
+Seat 2: DANIEL (7600 in chips)
+Seat 3: DUSTI (101000 in chips)
+Seat 4: TANNER (35900 in chips)
+Seat 5: FIROVA (17300 in chips)
+Seat 6: LIL GUPPY (55900 in chips)
+Seat 7: TREY (65600 in chips)
+Seat 8: MIKE (27600 in chips)
+Seat 9: KEITH (13700 in chips)
+KEITH: posts the ante 800
+MIKE: posts small blind 400
+KEITH: posts big blind 800
+*** HOLE CARDS ***
+Dealt to FAWCETT [6h 3h]
+Dealt to DANIEL [2d 2c]
+Dealt to DUSTI [Th 9h]
+Dealt to TANNER [9c 8h]
+Dealt to FIROVA [Ac 8s]
+Dealt to LIL GUPPY [Js 2h]
+Dealt to TREY [9s 9d]
+Dealt to MIKE [Qh Tc]
+Dealt to KEITH [Jh 6s]
+FAWCETT: raises 5400 to 5400 and is all-in
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: raises 55000 to 55000
+MIKE: folds
+KEITH: folds
+*** FLOP *** [Kh Qc 4c]
+TREY: checks
+*** TURN *** [Kh Qc 4c] [4s]
+TREY: checks
+*** RIVER *** [Kh Qc 4c 4s] [3d]
+TREY: checks
+*** SUMMARY ***
+Board [Kh Qc 4c 4s 3d]
+Seat 1: FAWCETT showed [6h 3h]
+Seat 2: DANIEL showed [2d 2c]
+Seat 3: DUSTI showed [Th 9h]
+Seat 4: TANNER showed [9c 8h]
+Seat 5: FIROVA showed [Ac 8s]
+Seat 6: LIL GUPPY showed [Js 2h]
+Seat 7: TREY showed [9s 9d]
+Seat 8: MIKE showed [Qh Tc]
+Seat 9: KEITH showed [Jh 6s]
+
+PokerStars Hand #npjGndkElUQ-0013: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2063s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: DUSTI (101000 in chips)
+Seat 2: TANNER (35900 in chips)
+Seat 3: FIROVA (17300 in chips)
+Seat 4: LIL GUPPY (55900 in chips)
+Seat 5: TREY (73000 in chips)
+Seat 6: MIKE (27200 in chips)
+Seat 7: KEITH (12100 in chips)
+Seat 8: DANIEL (7600 in chips)
+DANIEL: posts the ante 1000
+KEITH: posts small blind 500
+DANIEL: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to DUSTI [8c 4h]
+Dealt to FIROVA [Ks 2d]
+Dealt to LIL GUPPY [Td 3s]
+Dealt to TREY [Qh 2c]
+Dealt to MIKE [Js 9h]
+Dealt to KEITH [8h 4s]
+Dealt to DANIEL [9s 5c]
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: calls 1000
+KEITH: calls 500
+DANIEL: checks
+*** FLOP *** [7h Jd 3d]
+KEITH: checks
+DANIEL: checks
+MIKE: bets 3300
+KEITH: folds
+DANIEL: folds
+*** SUMMARY ***
+Board [7h Jd 3d]
+Seat 1: DUSTI showed [8c 4h]
+Seat 2: TANNER
+Seat 3: FIROVA showed [Ks 2d]
+Seat 4: LIL GUPPY showed [Td 3s]
+Seat 5: TREY showed [Qh 2c]
+Seat 6: MIKE showed [Js 9h]
+Seat 7: KEITH showed [8h 4s]
+Seat 8: DANIEL showed [9s 5c]
+
+PokerStars Hand #npjGndkElUQ-0014: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2142s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TANNER (35900 in chips)
+Seat 2: FIROVA (17300 in chips)
+Seat 3: LIL GUPPY (55900 in chips)
+Seat 4: TREY (73000 in chips)
+Seat 5: MIKE (30200 in chips)
+Seat 6: KEITH (11100 in chips)
+Seat 7: DANIEL (5600 in chips)
+Seat 8: DUSTI (101000 in chips)
+DUSTI: posts the ante 1000
+DANIEL: posts small blind 500
+DUSTI: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to TANNER [Qh 2c]
+Dealt to FIROVA [Qc Td]
+Dealt to LIL GUPPY [Kc Jh]
+Dealt to MIKE [Jc 9h]
+Dealt to KEITH [9c 2d]
+Dealt to DANIEL [As Jd]
+Dealt to DUSTI [Ah 2h]
+TANNER: folds
+FIROVA: raises 2100 to 2100
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+KEITH: folds
+DANIEL: raises 5600 to 5600 and is all-in
+DUSTI: folds
+FIROVA: calls 3500
+*** FLOP *** [3d 7s Kh]
+FIROVA: checks
+*** TURN *** [3d 7s Kh] [Qs]
+FIROVA: checks
+*** RIVER *** [3d 7s Kh Qs] [Tc]
+FIROVA: checks
+*** SUMMARY ***
+Board [3d 7s Kh Qs Tc]
+Seat 1: TANNER showed [Qh 2c]
+Seat 2: FIROVA showed [Qc Td]
+Seat 3: LIL GUPPY showed [Kc Jh]
+Seat 4: TREY
+Seat 5: MIKE showed [Jc 9h]
+Seat 6: KEITH showed [9c 2d]
+Seat 7: DANIEL showed [As Jd]
+Seat 8: DUSTI showed [Ah 2h]
+
+PokerStars Hand #npjGndkElUQ-0015: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2278s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: FIROVA (11700 in chips)
+Seat 2: LIL GUPPY (55900 in chips)
+Seat 3: TREY (73000 in chips)
+Seat 4: MIKE (30200 in chips)
+Seat 5: KEITH (11100 in chips)
+Seat 6: DANIEL (13200 in chips)
+Seat 7: DUSTI (99000 in chips)
+Seat 8: TANNER (35900 in chips)
+TANNER: posts the ante 1000
+DUSTI: posts small blind 500
+TANNER: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to FIROVA [Kc 4h]
+Dealt to LIL GUPPY [Ts 9s]
+Dealt to TREY [Qs 8s]
+Dealt to MIKE [Td Tc]
+Dealt to KEITH [6c 3h]
+Dealt to DANIEL [Ks 9h]
+Dealt to DUSTI [Qc 5d]
+Dealt to TANNER [8d 3c]
+FIROVA: folds
+LIL GUPPY: folds
+TREY: raises 2000 to 2000
+MIKE: raises 7000 to 7000
+KEITH: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: FIROVA showed [Kc 4h]
+Seat 2: LIL GUPPY showed [Ts 9s]
+Seat 3: TREY showed [Qs 8s]
+Seat 4: MIKE showed [Td Tc]
+Seat 5: KEITH showed [6c 3h]
+Seat 6: DANIEL showed [Ks 9h]
+Seat 7: DUSTI showed [Qc 5d]
+Seat 8: TANNER showed [8d 3c]
+
+PokerStars Hand #npjGndkElUQ-0016: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2357s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: LIL GUPPY (55900 in chips)
+Seat 2: TREY (71000 in chips)
+Seat 3: MIKE (34700 in chips)
+Seat 4: KEITH (11100 in chips)
+Seat 5: DANIEL (13200 in chips)
+Seat 6: DUSTI (98500 in chips)
+Seat 7: TANNER (33900 in chips)
+Seat 8: FIROVA (11700 in chips)
+FIROVA: posts the ante 1000
+TANNER: posts small blind 500
+FIROVA: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [9d 4c]
+Dealt to MIKE [Qh Jd]
+Dealt to KEITH [Ks 6s]
+Dealt to DANIEL [Jh 6h]
+Dealt to DUSTI [Ah 2h]
+Dealt to TANNER [Kh Js]
+Dealt to FIROVA [Ts 8d]
+LIL GUPPY: folds
+TREY: folds
+MIKE: raises 3000 to 3000
+KEITH: folds
+DANIEL: folds
+DUSTI: calls 3000
+TANNER: raises 33900 to 33900 and is all-in
+FIROVA: folds
+MIKE: folds
+DUSTI: folds
+*** SUMMARY ***
+Seat 1: LIL GUPPY showed [9d 4c]
+Seat 2: TREY
+Seat 3: MIKE showed [Qh Jd]
+Seat 4: KEITH showed [Ks 6s]
+Seat 5: DANIEL showed [Jh 6h]
+Seat 6: DUSTI showed [Ah 2h]
+Seat 7: TANNER showed [Kh Js]
+Seat 8: FIROVA showed [Ts 8d]
+
+PokerStars Hand #npjGndkElUQ-0017: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2508s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TREY (71000 in chips)
+Seat 2: MIKE (31700 in chips)
+Seat 3: KEITH (11100 in chips)
+Seat 4: RICHARD (30000 in chips)
+Seat 5: DANIEL (13200 in chips)
+Seat 6: DUSTI (95500 in chips)
+Seat 7: TANNER (41900 in chips)
+Seat 8: FIROVA (9700 in chips)
+Seat 9: LIL GUPPY (55900 in chips)
+LIL GUPPY: posts the ante 1000
+FIROVA: posts small blind 500
+LIL GUPPY: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to TREY [Kc 9h]
+Dealt to MIKE [Qs Qc]
+Dealt to KEITH [8s 7d]
+Dealt to RICHARD [6h 5h]
+Dealt to DANIEL [Jc 3h]
+Dealt to DUSTI [Jh 4d]
+Dealt to TANNER [Ac 6c]
+Dealt to FIROVA [9s 3d]
+Dealt to LIL GUPPY [Jd 7c]
+TREY: folds
+MIKE: raises 3300 to 3300
+KEITH: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+*** SUMMARY ***
+Seat 1: TREY showed [Kc 9h]
+Seat 2: MIKE showed [Qs Qc]
+Seat 3: KEITH showed [8s 7d]
+Seat 4: RICHARD showed [6h 5h]
+Seat 5: DANIEL showed [Jc 3h]
+Seat 6: DUSTI showed [Jh 4d]
+Seat 7: TANNER showed [Ac 6c]
+Seat 8: FIROVA showed [9s 3d]
+Seat 9: LIL GUPPY showed [Jd 7c]
+
+PokerStars Hand #npjGndkElUQ-0018: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2582s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MIKE (34200 in chips)
+Seat 2: KEITH (11100 in chips)
+Seat 3: RICHARD (30000 in chips)
+Seat 4: DANIEL (13200 in chips)
+Seat 5: DUSTI (95500 in chips)
+Seat 6: TANNER (41900 in chips)
+Seat 7: FIROVA (9200 in chips)
+Seat 8: LIL GUPPY (53900 in chips)
+Seat 9: TREY (71000 in chips)
+TREY: posts the ante 1000
+LIL GUPPY: posts small blind 500
+TREY: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to MIKE [Qh Jd]
+Dealt to RICHARD [4c 3c]
+Dealt to DANIEL [7d 3d]
+Dealt to TANNER [Ah Js]
+Dealt to FIROVA [As 5s]
+Dealt to LIL GUPPY [5h 2c]
+Dealt to TREY [8c 7h]
+MIKE: folds
+KEITH: folds
+RICHARD: raises 2200 to 2200
+DANIEL: folds
+DUSTI: folds
+TANNER: raises 6200 to 6200
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+RICHARD: folds
+*** SUMMARY ***
+Seat 1: MIKE showed [Qh Jd]
+Seat 2: KEITH
+Seat 3: RICHARD showed [4c 3c]
+Seat 4: DANIEL showed [7d 3d]
+Seat 5: DUSTI
+Seat 6: TANNER showed [Ah Js]
+Seat 7: FIROVA showed [As 5s]
+Seat 8: LIL GUPPY showed [5h 2c]
+Seat 9: TREY showed [8c 7h]
+
+PokerStars Hand #npjGndkElUQ-0019: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2677s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: KEITH (11100 in chips)
+Seat 2: RICHARD (27800 in chips)
+Seat 3: DANIEL (13200 in chips)
+Seat 4: DUSTI (95500 in chips)
+Seat 5: TANNER (46600 in chips)
+Seat 6: FIROVA (9200 in chips)
+Seat 7: LIL GUPPY (53400 in chips)
+Seat 8: TREY (69000 in chips)
+Seat 9: MIKE (34200 in chips)
+MIKE: posts the ante 1000
+TREY: posts small blind 500
+MIKE: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to KEITH [Kd 9c]
+Dealt to DANIEL [Jh 2d]
+Dealt to DUSTI [8c 4c]
+Dealt to TANNER [Jc 7h]
+Dealt to FIROVA [5s 3h]
+Dealt to LIL GUPPY [Ah 6c]
+Dealt to TREY [Qs 3c]
+Dealt to MIKE [Jd 4d]
+KEITH: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: raises 2200 to 2200
+TREY: folds
+MIKE: folds
+*** SUMMARY ***
+Seat 1: KEITH showed [Kd 9c]
+Seat 2: RICHARD
+Seat 3: DANIEL showed [Jh 2d]
+Seat 4: DUSTI showed [8c 4c]
+Seat 5: TANNER showed [Jc 7h]
+Seat 6: FIROVA showed [5s 3h]
+Seat 7: LIL GUPPY showed [Ah 6c]
+Seat 8: TREY showed [Qs 3c]
+Seat 9: MIKE showed [Jd 4d]
+
+PokerStars Hand #npjGndkElUQ-0020: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 2738s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RICHARD (27800 in chips)
+Seat 2: DANIEL (13200 in chips)
+Seat 3: DUSTI (95500 in chips)
+Seat 4: TANNER (46600 in chips)
+Seat 5: FIROVA (9200 in chips)
+Seat 6: LIL GUPPY (55900 in chips)
+Seat 7: TREY (68500 in chips)
+Seat 8: MIKE (32200 in chips)
+Seat 9: KEITH (11100 in chips)
+KEITH: posts the ante 1000
+MIKE: posts small blind 500
+KEITH: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to RICHARD [Th 8d]
+Dealt to DANIEL [8h 7d]
+Dealt to DUSTI [Ac Td]
+Dealt to TANNER [7s 4d]
+Dealt to LIL GUPPY [Js 5s]
+Dealt to TREY [Kd 2h]
+Dealt to MIKE [3s 2d]
+Dealt to KEITH [Jd Tc]
+RICHARD: folds
+DANIEL: folds
+DUSTI: raises 2500 to 2500
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+KEITH: calls 1500
+*** FLOP *** [Ks Qd 5d]
+KEITH: checks
+DUSTI: bets 2200
+KEITH: raises 7600 to 7600 and is all-in
+DUSTI: calls 5400
+*** TURN *** [Ks Qd 5d] [3h]
+DUSTI: checks
+*** RIVER *** [Ks Qd 5d 3h] [4h]
+DUSTI: checks
+*** SUMMARY ***
+Board [Ks Qd 5d 3h 4h]
+Seat 1: RICHARD showed [Th 8d]
+Seat 2: DANIEL showed [8h 7d]
+Seat 3: DUSTI showed [Ac Td]
+Seat 4: TANNER showed [7s 4d]
+Seat 5: FIROVA
+Seat 6: LIL GUPPY showed [Js 5s]
+Seat 7: TREY showed [Kd 2h]
+Seat 8: MIKE showed [3s 2d]
+Seat 9: KEITH showed [Jd Tc]
+
+PokerStars Hand #npjGndkElUQ-0021: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 3002s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: DUSTI (107100 in chips)
+Seat 2: TANNER (46600 in chips)
+Seat 3: FIROVA (9200 in chips)
+Seat 4: LIL GUPPY (42700 in chips)
+Seat 5: TREY (68500 in chips)
+Seat 6: MIKE (31700 in chips)
+Seat 7: RICHARD (25800 in chips)
+Seat 8: DANIEL (28400 in chips)
+DANIEL: posts the ante 1000
+RICHARD: posts small blind 500
+DANIEL: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to DUSTI [Ac 7s]
+Dealt to TANNER [7c 4s]
+Dealt to FIROVA [Kh 5c]
+Dealt to LIL GUPPY [Ks Ts]
+Dealt to TREY [8h 5s]
+Dealt to MIKE [Jc 2d]
+Dealt to RICHARD [Qh 9c]
+Dealt to DANIEL [Qc 2c]
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: raises 2200 to 2200
+TREY: folds
+MIKE: folds
+RICHARD: folds
+DANIEL: calls 1200
+*** FLOP *** [6h 9s Qs]
+DANIEL: checks
+LIL GUPPY: bets 3000
+DANIEL: calls 3000
+*** TURN *** [6h 9s Qs] [Kc]
+DANIEL: checks
+LIL GUPPY: bets 5000
+DANIEL: folds
+*** SUMMARY ***
+Board [6h 9s Qs Kc]
+Seat 1: DUSTI showed [Ac 7s]
+Seat 2: TANNER showed [7c 4s]
+Seat 3: FIROVA showed [Kh 5c]
+Seat 4: LIL GUPPY showed [Ks Ts]
+Seat 5: TREY showed [8h 5s]
+Seat 6: MIKE showed [Jc 2d]
+Seat 7: RICHARD showed [Qh 9c]
+Seat 8: DANIEL showed [Qc 2c]
+
+PokerStars Hand #npjGndkElUQ-0022: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 3136s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TANNER (46600 in chips)
+Seat 2: FIROVA (9200 in chips)
+Seat 3: LIL GUPPY (49400 in chips)
+Seat 4: TREY (68500 in chips)
+Seat 5: MIKE (31700 in chips)
+Seat 6: RICHARD (25300 in chips)
+Seat 7: DANIEL (22200 in chips)
+Seat 8: DUSTI (107100 in chips)
+DUSTI: posts the ante 1000
+DANIEL: posts small blind 500
+DUSTI: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to TANNER [9c 4c]
+Dealt to FIROVA [Ac 5d]
+Dealt to TREY [Tc 8d]
+Dealt to MIKE [6s 3h]
+Dealt to RICHARD [7h 5h]
+Dealt to DANIEL [Ks 2c]
+Dealt to DUSTI [8h 2h]
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+RICHARD: raises 25300 to 25300 and is all-in
+DANIEL: folds
+DUSTI: folds
+*** SUMMARY ***
+Seat 1: TANNER showed [9c 4c]
+Seat 2: FIROVA showed [Ac 5d]
+Seat 3: LIL GUPPY
+Seat 4: TREY showed [Tc 8d]
+Seat 5: MIKE showed [6s 3h]
+Seat 6: RICHARD showed [7h 5h]
+Seat 7: DANIEL showed [Ks 2c]
+Seat 8: DUSTI showed [8h 2h]
+
+PokerStars Hand #npjGndkElUQ-0023: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 3360s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: LIL GUPPY (47200 in chips)
+Seat 2: TREY (68500 in chips)
+Seat 3: MIKE (39800 in chips)
+Seat 4: JOON (27800 in chips)
+Seat 5: RICHARD (27800 in chips)
+Seat 6: DANIEL (21700 in chips)
+Seat 7: DUSTI (104600 in chips)
+Seat 8: TANNER (43400 in chips)
+Seat 9: FIROVA (9200 in chips)
+FIROVA: posts the ante 1000
+TANNER: posts small blind 500
+FIROVA: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [7c 2d]
+Dealt to TREY [4h 4d]
+Dealt to MIKE [6s 3s]
+Dealt to JOON [Ad 9d]
+Dealt to RICHARD [9h 3c]
+Dealt to DANIEL [Kd Jc]
+Dealt to DUSTI [8c 6c]
+Dealt to TANNER [Kc 7s]
+Dealt to FIROVA [Td 8h]
+LIL GUPPY: folds
+TREY: raises 2200 to 2200
+MIKE: folds
+JOON: raises 6300 to 6300
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+TREY: calls 4100
+*** FLOP *** [Ah 7d 6h]
+TREY: checks
+JOON: bets 5000
+TREY: folds
+*** SUMMARY ***
+Board [Ah 7d 6h]
+Seat 1: LIL GUPPY showed [7c 2d]
+Seat 2: TREY showed [4h 4d]
+Seat 3: MIKE showed [6s 3s]
+Seat 4: JOON showed [Ad 9d]
+Seat 5: RICHARD showed [9h 3c]
+Seat 6: DANIEL showed [Kd Jc]
+Seat 7: DUSTI showed [8c 6c]
+Seat 8: TANNER showed [Kc 7s]
+Seat 9: FIROVA showed [Td 8h]
+
+PokerStars Hand #npjGndkElUQ-0024: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 3487s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TREY (62200 in chips)
+Seat 2: MIKE (39800 in chips)
+Seat 3: JOON (36600 in chips)
+Seat 4: RICHARD (27800 in chips)
+Seat 5: DANIEL (21700 in chips)
+Seat 6: DUSTI (104600 in chips)
+Seat 7: TANNER (42900 in chips)
+Seat 8: FIROVA (7200 in chips)
+Seat 9: LIL GUPPY (47200 in chips)
+LIL GUPPY: posts the ante 1000
+FIROVA: posts small blind 500
+LIL GUPPY: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to TREY [Qd 7d]
+Dealt to MIKE [Qh 3d]
+Dealt to JOON [7s 4c]
+Dealt to RICHARD [9h 7c]
+Dealt to DANIEL [Kh 6c]
+Dealt to TANNER [6h 4h]
+Dealt to FIROVA [9s 8c]
+Dealt to LIL GUPPY [Jh 2c]
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: raises 2500 to 2500
+FIROVA: folds
+LIL GUPPY: folds
+*** SUMMARY ***
+Seat 1: TREY showed [Qd 7d]
+Seat 2: MIKE showed [Qh 3d]
+Seat 3: JOON showed [7s 4c]
+Seat 4: RICHARD showed [9h 7c]
+Seat 5: DANIEL showed [Kh 6c]
+Seat 6: DUSTI
+Seat 7: TANNER showed [6h 4h]
+Seat 8: FIROVA showed [9s 8c]
+Seat 9: LIL GUPPY showed [Jh 2c]
+
+PokerStars Hand #npjGndkElUQ-0025: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 3548s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MIKE (39800 in chips)
+Seat 2: JOON (36600 in chips)
+Seat 3: RICHARD (27800 in chips)
+Seat 4: DANIEL (21700 in chips)
+Seat 5: DUSTI (104600 in chips)
+Seat 6: TANNER (45400 in chips)
+Seat 7: FIROVA (6700 in chips)
+Seat 8: LIL GUPPY (45200 in chips)
+Seat 9: TREY (62200 in chips)
+TREY: posts the ante 1000
+LIL GUPPY: posts small blind 500
+TREY: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to MIKE [Js 4h]
+Dealt to JOON [3h 3c]
+Dealt to RICHARD [9s 9h]
+Dealt to DANIEL [Ah Jd]
+Dealt to DUSTI [7c 3d]
+Dealt to TANNER [Qh 2c]
+Dealt to FIROVA [6s 5s]
+Dealt to LIL GUPPY [Ac Th]
+Dealt to TREY [Td Tc]
+MIKE: folds
+JOON: folds
+RICHARD: raises 2200 to 2200
+DANIEL: raises 5100 to 5100
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+RICHARD: raises 27800 to 27800 and is all-in
+DANIEL: folds
+*** SUMMARY ***
+Seat 1: MIKE showed [Js 4h]
+Seat 2: JOON showed [3h 3c]
+Seat 3: RICHARD showed [9s 9h]
+Seat 4: DANIEL showed [Ah Jd]
+Seat 5: DUSTI showed [7c 3d]
+Seat 6: TANNER showed [Qh 2c]
+Seat 7: FIROVA showed [6s 5s]
+Seat 8: LIL GUPPY showed [Ac Th]
+Seat 9: TREY showed [Td Tc]
+
+PokerStars Hand #npjGndkElUQ-0026: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (500/1000) - video 3715s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JOON (36600 in chips)
+Seat 2: RICHARD (35400 in chips)
+Seat 3: DANIEL (16600 in chips)
+Seat 4: DUSTI (104600 in chips)
+Seat 5: TANNER (45400 in chips)
+Seat 6: FIROVA (6700 in chips)
+Seat 7: LIL GUPPY (44700 in chips)
+Seat 8: TREY (60200 in chips)
+Seat 9: MIKE (39800 in chips)
+MIKE: posts the ante 1000
+TREY: posts small blind 500
+MIKE: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to JOON [Ad Jd]
+Dealt to RICHARD [Qc 7s]
+Dealt to DANIEL [Qd 4s]
+Dealt to TANNER [Js Td]
+Dealt to FIROVA [Qs Jc]
+Dealt to LIL GUPPY [9d 8c]
+Dealt to TREY [6c 4c]
+Dealt to MIKE [2d 2c]
+JOON: raises 2200 to 2200
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: calls 1700
+MIKE: calls 1200
+*** FLOP *** [5c 8h 8s]
+TREY: checks
+MIKE: checks
+JOON: bets 2000
+TREY: calls 2000
+MIKE: calls 2000
+*** TURN *** [5c 8h 8s] [Kh]
+TREY: checks
+MIKE: checks
+JOON: bets 4000
+TREY: folds
+MIKE: folds
+*** SUMMARY ***
+Board [5c 8h 8s Kh]
+Seat 1: JOON showed [Ad Jd]
+Seat 2: RICHARD showed [Qc 7s]
+Seat 3: DANIEL showed [Qd 4s]
+Seat 4: DUSTI
+Seat 5: TANNER showed [Js Td]
+Seat 6: FIROVA showed [Qs Jc]
+Seat 7: LIL GUPPY showed [9d 8c]
+Seat 8: TREY showed [6c 4c]
+Seat 9: MIKE showed [2d 2c]
+
+PokerStars Hand #npjGndkElUQ-0027: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 3906s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RICHARD (35400 in chips)
+Seat 2: DANIEL (16600 in chips)
+Seat 3: DUSTI (104600 in chips)
+Seat 4: TANNER (45400 in chips)
+Seat 5: FIROVA (6700 in chips)
+Seat 6: LIL GUPPY (44700 in chips)
+Seat 7: TREY (56000 in chips)
+Seat 8: MIKE (34600 in chips)
+Seat 9: JOON (46000 in chips)
+JOON: posts the ante 1200
+MIKE: posts small blind 600
+JOON: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to RICHARD [Tc 5d]
+Dealt to DUSTI [Qh 8s]
+Dealt to TANNER [8d 2h]
+Dealt to FIROVA [Td 6s]
+Dealt to LIL GUPPY [3d 3c]
+Dealt to TREY [7s 2d]
+Dealt to MIKE [Ks 4h]
+Dealt to JOON [Jh 7h]
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: raises 2500 to 2500
+TREY: folds
+MIKE: folds
+JOON: calls 1300
+*** FLOP *** [6c 5c Th]
+JOON: checks
+LIL GUPPY: bets 2000
+JOON: folds
+*** SUMMARY ***
+Board [6c 5c Th]
+Seat 1: RICHARD showed [Tc 5d]
+Seat 2: DANIEL
+Seat 3: DUSTI showed [Qh 8s]
+Seat 4: TANNER showed [8d 2h]
+Seat 5: FIROVA showed [Td 6s]
+Seat 6: LIL GUPPY showed [3d 3c]
+Seat 7: TREY showed [7s 2d]
+Seat 8: MIKE showed [Ks 4h]
+Seat 9: JOON showed [Jh 7h]
+
+PokerStars Hand #npjGndkElUQ-0028: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 4005s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DANIEL (16600 in chips)
+Seat 2: DUSTI (104600 in chips)
+Seat 3: TANNER (45400 in chips)
+Seat 4: FIROVA (6700 in chips)
+Seat 5: LIL GUPPY (49000 in chips)
+Seat 6: TREY (56000 in chips)
+Seat 7: MIKE (34000 in chips)
+Seat 8: JOON (42300 in chips)
+Seat 9: RICHARD (35400 in chips)
+RICHARD: posts the ante 1200
+JOON: posts small blind 600
+RICHARD: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to DANIEL [Qh 5s]
+Dealt to TANNER [Kd 6c]
+Dealt to FIROVA [9c 5d]
+Dealt to LIL GUPPY [Td 7s]
+Dealt to MIKE [Ts 5h]
+Dealt to JOON [7d 6s]
+Dealt to RICHARD [9h 5c]
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: calls 600
+RICHARD: checks
+*** FLOP *** [2s Js 4d]
+JOON: bets 1500
+RICHARD: folds
+*** SUMMARY ***
+Board [2s Js 4d]
+Seat 1: DANIEL showed [Qh 5s]
+Seat 2: DUSTI
+Seat 3: TANNER showed [Kd 6c]
+Seat 4: FIROVA showed [9c 5d]
+Seat 5: LIL GUPPY showed [Td 7s]
+Seat 6: TREY
+Seat 7: MIKE showed [Ts 5h]
+Seat 8: JOON showed [7d 6s]
+Seat 9: RICHARD showed [9h 5c]
+
+PokerStars Hand #npjGndkElUQ-0029: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 4084s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DUSTI (104600 in chips)
+Seat 2: TANNER (45400 in chips)
+Seat 3: FIROVA (6700 in chips)
+Seat 4: LIL GUPPY (49000 in chips)
+Seat 5: TREY (56000 in chips)
+Seat 6: MIKE (34000 in chips)
+Seat 7: JOON (44700 in chips)
+Seat 8: RICHARD (33000 in chips)
+Seat 9: DANIEL (16600 in chips)
+DANIEL: posts the ante 1200
+RICHARD: posts small blind 600
+DANIEL: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to DUSTI [Ad Qs]
+Dealt to TANNER [8d 5c]
+Dealt to FIROVA [9c 2s]
+Dealt to TREY [9d 4h]
+Dealt to MIKE [8s 8c]
+Dealt to JOON [Kc 5d]
+Dealt to RICHARD [Ah 3c]
+Dealt to DANIEL [Th 3d]
+DUSTI: raises 2700 to 2700
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: calls 2700
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+*** FLOP *** [4c 4s Ts]
+DUSTI: bets 2200
+MIKE: calls 2200
+*** TURN *** [4c 4s Ts] [Ks]
+DUSTI: bets 4200
+MIKE: calls 4200
+*** RIVER *** [4c 4s Ts Ks] [8h]
+DUSTI: checks
+MIKE: bets 13000
+DUSTI: folds
+*** SUMMARY ***
+Board [4c 4s Ts Ks 8h]
+Seat 1: DUSTI showed [Ad Qs]
+Seat 2: TANNER showed [8d 5c]
+Seat 3: FIROVA showed [9c 2s]
+Seat 4: LIL GUPPY
+Seat 5: TREY showed [9d 4h]
+Seat 6: MIKE showed [8s 8c]
+Seat 7: JOON showed [Kc 5d]
+Seat 8: RICHARD showed [Ah 3c]
+Seat 9: DANIEL showed [Th 3d]
+
+PokerStars Hand #npjGndkElUQ-0030: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 4304s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TANNER (45400 in chips)
+Seat 2: FIROVA (6700 in chips)
+Seat 3: LIL GUPPY (49000 in chips)
+Seat 4: TREY (56000 in chips)
+Seat 5: MIKE (46100 in chips)
+Seat 6: JOON (44700 in chips)
+Seat 7: RICHARD (32400 in chips)
+Seat 8: DANIEL (14200 in chips)
+Seat 9: DUSTI (95500 in chips)
+DUSTI: posts the ante 1200
+DANIEL: posts small blind 600
+DUSTI: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to TANNER [4h 3d]
+Dealt to FIROVA [Jc 4d]
+Dealt to TREY [Qc 7c]
+Dealt to MIKE [Th 2h]
+Dealt to JOON [7h 3h]
+Dealt to RICHARD [Ac 6h]
+Dealt to DANIEL [7d 2c]
+Dealt to DUSTI [Js 9h]
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: raises 2500 to 2500
+MIKE: calls 2500
+JOON: folds
+RICHARD: calls 2500
+DANIEL: folds
+DUSTI: calls 1300
+*** FLOP *** [3s Ts 9s]
+DUSTI: checks
+TREY: checks
+MIKE: checks
+RICHARD: checks
+*** TURN *** [3s Ts 9s] [3c]
+DUSTI: bets 2800
+TREY: folds
+MIKE: folds
+RICHARD: folds
+*** SUMMARY ***
+Board [3s Ts 9s 3c]
+Seat 1: TANNER showed [4h 3d]
+Seat 2: FIROVA showed [Jc 4d]
+Seat 3: LIL GUPPY
+Seat 4: TREY showed [Qc 7c]
+Seat 5: MIKE showed [Th 2h]
+Seat 6: JOON showed [7h 3h]
+Seat 7: RICHARD showed [Ac 6h]
+Seat 8: DANIEL showed [7d 2c]
+Seat 9: DUSTI showed [Js 9h]
+
+PokerStars Hand #npjGndkElUQ-0031: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 4436s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: FIROVA (6700 in chips)
+Seat 2: LIL GUPPY (49000 in chips)
+Seat 3: TREY (53500 in chips)
+Seat 4: MIKE (43600 in chips)
+Seat 5: JOON (44700 in chips)
+Seat 6: RICHARD (29900 in chips)
+Seat 7: DANIEL (13600 in chips)
+Seat 8: DUSTI (103600 in chips)
+Seat 9: TANNER (45400 in chips)
+TANNER: posts the ante 1200
+DUSTI: posts small blind 600
+TANNER: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to FIROVA [Kc 3h]
+Dealt to LIL GUPPY [Kh 6c]
+Dealt to TREY [Th 6h]
+Dealt to MIKE [Tc 3s]
+Dealt to JOON [Ah 7c]
+Dealt to RICHARD [7s 6s]
+Dealt to DANIEL [9c 2h]
+Dealt to DUSTI [Ad 9s]
+Dealt to TANNER [Ks Jd]
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: raises 2500 to 2500
+RICHARD: folds
+DANIEL: folds
+DUSTI: calls 1900
+TANNER: calls 1300
+*** FLOP *** [Qh Ts Ac]
+DUSTI: checks
+TANNER: checks
+JOON: bets 3000
+DUSTI: calls 3000
+TANNER: raises 14000 to 14000
+JOON: folds
+DUSTI: raises 101100 to 101100 and is all-in
+TANNER: calls 27700 and is all-in
+*** TURN *** [Qh Ts Ac] [8c]
+*** RIVER *** [Qh Ts Ac 8c] [4s]
+*** SUMMARY ***
+Board [Qh Ts Ac 8c 4s]
+Seat 1: FIROVA showed [Kc 3h]
+Seat 2: LIL GUPPY showed [Kh 6c]
+Seat 3: TREY showed [Th 6h]
+Seat 4: MIKE showed [Tc 3s]
+Seat 5: JOON showed [Ah 7c]
+Seat 6: RICHARD showed [7s 6s]
+Seat 7: DANIEL showed [9c 2h]
+Seat 8: DUSTI showed [Ad 9s]
+Seat 9: TANNER showed [Ks Jd]
+
+PokerStars Hand #npjGndkElUQ-0032: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 4684s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: LIL GUPPY (49000 in chips)
+Seat 2: TREY (53500 in chips)
+Seat 3: MIKE (43600 in chips)
+Seat 4: JOON (39200 in chips)
+Seat 5: RICHARD (29900 in chips)
+Seat 6: DANIEL (13600 in chips)
+Seat 7: DUSTI (59400 in chips)
+Seat 8: TANNER (95100 in chips)
+Seat 9: FIROVA (6700 in chips)
+FIROVA: posts the ante 1200
+TANNER: posts small blind 600
+FIROVA: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [Qd 6s]
+Dealt to TREY [Kh 4s]
+Dealt to MIKE [Ah 9c]
+Dealt to JOON [8s 5d]
+Dealt to RICHARD [Ts 3d]
+Dealt to DANIEL [Ks 3h]
+Dealt to DUSTI [Qh 2c]
+Dealt to TANNER [Tc 7h]
+Dealt to FIROVA [Jc 9d]
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: raises 95100 to 95100 and is all-in
+FIROVA: calls 4300 and is all-in
+*** FLOP *** [Qs As 2h]
+*** TURN *** [Qs As 2h] [Jd]
+*** RIVER *** [Qs As 2h Jd] [Th]
+*** SUMMARY ***
+Board [Qs As 2h Jd Th]
+Seat 1: LIL GUPPY showed [Qd 6s]
+Seat 2: TREY showed [Kh 4s]
+Seat 3: MIKE showed [Ah 9c]
+Seat 4: JOON showed [8s 5d]
+Seat 5: RICHARD showed [Ts 3d]
+Seat 6: DANIEL showed [Ks 3h]
+Seat 7: DUSTI showed [Qh 2c]
+Seat 8: TANNER showed [Tc 7h]
+Seat 9: FIROVA showed [Jc 9d]
+
+PokerStars Hand #npjGndkElUQ-0033: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 4794s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TREY (53500 in chips)
+Seat 2: MIKE (43600 in chips)
+Seat 3: JOON (39200 in chips)
+Seat 4: RICHARD (29900 in chips)
+Seat 5: DANIEL (13600 in chips)
+Seat 6: DUSTI (59400 in chips)
+Seat 7: TANNER (89600 in chips)
+Seat 8: FIROVA (12200 in chips)
+Seat 9: LIL GUPPY (49000 in chips)
+LIL GUPPY: posts the ante 1200
+FIROVA: posts small blind 600
+LIL GUPPY: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to TREY [6s 2h]
+Dealt to MIKE [Tc 5s]
+Dealt to JOON [Qh 8s]
+Dealt to RICHARD [Kd 9h]
+Dealt to DANIEL [As Jd]
+Dealt to DUSTI [Jh 5c]
+Dealt to TANNER [Qc 6c]
+Dealt to FIROVA [6h 3d]
+Dealt to LIL GUPPY [Ac Ts]
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+DANIEL: raises 13600 to 13600 and is all-in
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: calls 12400
+*** FLOP *** [8c 4c Kh]
+LIL GUPPY: checks
+*** TURN *** [8c 4c Kh] [8d]
+LIL GUPPY: checks
+*** RIVER *** [8c 4c Kh 8d] [2d]
+LIL GUPPY: checks
+*** SUMMARY ***
+Board [8c 4c Kh 8d 2d]
+Seat 1: TREY showed [6s 2h]
+Seat 2: MIKE showed [Tc 5s]
+Seat 3: JOON showed [Qh 8s]
+Seat 4: RICHARD showed [Kd 9h]
+Seat 5: DANIEL showed [As Jd]
+Seat 6: DUSTI showed [Jh 5c]
+Seat 7: TANNER showed [Qc 6c]
+Seat 8: FIROVA showed [6h 3d]
+Seat 9: LIL GUPPY showed [Ac Ts]
+
+PokerStars Hand #npjGndkElUQ-0034: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 4900s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MIKE (43600 in chips)
+Seat 2: JOON (39200 in chips)
+Seat 3: RICHARD (29900 in chips)
+Seat 4: DANIEL (29000 in chips)
+Seat 5: DUSTI (59400 in chips)
+Seat 6: TANNER (89600 in chips)
+Seat 7: FIROVA (11600 in chips)
+Seat 8: LIL GUPPY (34200 in chips)
+Seat 9: TREY (53500 in chips)
+TREY: posts the ante 1200
+LIL GUPPY: posts small blind 600
+TREY: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to MIKE [6d 5c]
+Dealt to JOON [Qc 9c]
+Dealt to RICHARD [7h 3s]
+Dealt to DANIEL [Kd 5s]
+Dealt to DUSTI [Ks 4c]
+Dealt to TANNER [Js 2h]
+Dealt to FIROVA [6c 3h]
+Dealt to LIL GUPPY [Ac Jd]
+Dealt to TREY [Kh Qs]
+MIKE: folds
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: raises 2500 to 2500
+TREY: raises 52300 to 52300 and is all-in
+LIL GUPPY: calls 31700 and is all-in
+*** FLOP *** [2s Jc Qd]
+*** TURN *** [2s Jc Qd] [Ah]
+*** RIVER *** [2s Jc Qd Ah] [2d]
+*** SUMMARY ***
+Board [2s Jc Qd Ah 2d]
+Seat 1: MIKE showed [6d 5c]
+Seat 2: JOON showed [Qc 9c]
+Seat 3: RICHARD showed [7h 3s]
+Seat 4: DANIEL showed [Kd 5s]
+Seat 5: DUSTI showed [Ks 4c]
+Seat 6: TANNER showed [Js 2h]
+Seat 7: FIROVA showed [6c 3h]
+Seat 8: LIL GUPPY showed [Ac Jd]
+Seat 9: TREY showed [Kh Qs]
+
+PokerStars Hand #npjGndkElUQ-0035: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 5047s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JOON (39200 in chips)
+Seat 2: RICHARD (29900 in chips)
+Seat 3: DANIEL (29000 in chips)
+Seat 4: DUSTI (59400 in chips)
+Seat 5: TANNER (89600 in chips)
+Seat 6: FIROVA (11600 in chips)
+Seat 7: LIL GUPPY (69600 in chips)
+Seat 8: TREY (18100 in chips)
+Seat 9: MIKE (43600 in chips)
+MIKE: posts the ante 1200
+TREY: posts small blind 600
+MIKE: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to JOON [As Ah]
+Dealt to RICHARD [Kc 3h]
+Dealt to DANIEL [Qh 7c]
+Dealt to DUSTI [Jc 9c]
+Dealt to TANNER [Td Tc]
+Dealt to FIROVA [Qc 8s]
+Dealt to LIL GUPPY [9s 4h]
+Dealt to TREY [9d 2d]
+Dealt to MIKE [Th 6c]
+JOON: raises 2500 to 2500
+RICHARD: folds
+DANIEL: folds
+DUSTI: calls 2500
+TANNER: raises 13000 to 13000
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: raises 39200 to 39200 and is all-in
+DUSTI: folds
+TANNER: calls 26200
+*** FLOP *** [5d 4d Ks]
+TANNER: checks
+*** TURN *** [5d 4d Ks] [5h]
+TANNER: checks
+*** RIVER *** [5d 4d Ks 5h] [5s]
+TANNER: checks
+*** SUMMARY ***
+Board [5d 4d Ks 5h 5s]
+Seat 1: JOON showed [As Ah]
+Seat 2: RICHARD showed [Kc 3h]
+Seat 3: DANIEL showed [Qh 7c]
+Seat 4: DUSTI showed [Jc 9c]
+Seat 5: TANNER showed [Td Tc]
+Seat 6: FIROVA showed [Qc 8s]
+Seat 7: LIL GUPPY showed [9s 4h]
+Seat 8: TREY showed [9d 2d]
+Seat 9: MIKE showed [Th 6c]
+
+PokerStars Hand #npjGndkElUQ-0036: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 5232s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RICHARD (29900 in chips)
+Seat 2: DANIEL (29000 in chips)
+Seat 3: DUSTI (56900 in chips)
+Seat 4: TANNER (50400 in chips)
+Seat 5: FIROVA (11600 in chips)
+Seat 6: LIL GUPPY (69600 in chips)
+Seat 7: TREY (17500 in chips)
+Seat 8: MIKE (41200 in chips)
+Seat 9: JOON (83900 in chips)
+JOON: posts the ante 1200
+MIKE: posts small blind 600
+JOON: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to RICHARD [8d 7s]
+Dealt to DUSTI [Kd 9c]
+Dealt to TANNER [Qd Jh]
+Dealt to FIROVA [Js 3s]
+Dealt to LIL GUPPY [9h 5h]
+Dealt to TREY [Kh Qc]
+Dealt to MIKE [5d 3c]
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: raises 2500 to 2500
+FIROVA: folds
+LIL GUPPY: folds
+TREY: raises 17500 to 17500 and is all-in
+MIKE: folds
+JOON: folds
+TANNER: calls 15000
+*** FLOP *** [Ac 7d 6s]
+TANNER: checks
+*** TURN *** [Ac 7d 6s] [5s]
+TANNER: checks
+*** RIVER *** [Ac 7d 6s 5s] [Qs]
+TANNER: checks
+*** SUMMARY ***
+Board [Ac 7d 6s 5s Qs]
+Seat 1: RICHARD showed [8d 7s]
+Seat 2: DANIEL
+Seat 3: DUSTI showed [Kd 9c]
+Seat 4: TANNER showed [Qd Jh]
+Seat 5: FIROVA showed [Js 3s]
+Seat 6: LIL GUPPY showed [9h 5h]
+Seat 7: TREY showed [Kh Qc]
+Seat 8: MIKE showed [5d 3c]
+Seat 9: JOON
+
+PokerStars Hand #npjGndkElUQ-0037: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 5345s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DANIEL (29000 in chips)
+Seat 2: DUSTI (56900 in chips)
+Seat 3: TANNER (32900 in chips)
+Seat 4: FIROVA (11600 in chips)
+Seat 5: LIL GUPPY (69600 in chips)
+Seat 6: TREY (38000 in chips)
+Seat 7: MIKE (40600 in chips)
+Seat 8: JOON (81500 in chips)
+Seat 9: RICHARD (29900 in chips)
+RICHARD: posts the ante 1200
+JOON: posts small blind 600
+RICHARD: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to DANIEL [5d 2c]
+Dealt to DUSTI [8d 7s]
+Dealt to TANNER [Jd 3s]
+Dealt to FIROVA [Kc Ts]
+Dealt to LIL GUPPY [2s 2d]
+Dealt to MIKE [Kh 6s]
+Dealt to JOON [Ad 7h]
+Dealt to RICHARD [4d 3d]
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: raises 11600 to 11600 and is all-in
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+*** SUMMARY ***
+Seat 1: DANIEL showed [5d 2c]
+Seat 2: DUSTI showed [8d 7s]
+Seat 3: TANNER showed [Jd 3s]
+Seat 4: FIROVA showed [Kc Ts]
+Seat 5: LIL GUPPY showed [2s 2d]
+Seat 6: TREY
+Seat 7: MIKE showed [Kh 6s]
+Seat 8: JOON showed [Ad 7h]
+Seat 9: RICHARD showed [4d 3d]
+
+PokerStars Hand #npjGndkElUQ-0038: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 5405s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DUSTI (56900 in chips)
+Seat 2: TANNER (32900 in chips)
+Seat 3: FIROVA (14600 in chips)
+Seat 4: LIL GUPPY (69600 in chips)
+Seat 5: TREY (38000 in chips)
+Seat 6: MIKE (40600 in chips)
+Seat 7: JOON (80900 in chips)
+Seat 8: RICHARD (27500 in chips)
+Seat 9: DANIEL (29000 in chips)
+DANIEL: posts the ante 1200
+RICHARD: posts small blind 600
+DANIEL: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to DUSTI [As 3d]
+Dealt to TANNER [7c 4h]
+Dealt to FIROVA [Ts Th]
+Dealt to LIL GUPPY [9d 2d]
+Dealt to MIKE [6s 5c]
+Dealt to RICHARD [Ac 6d]
+Dealt to DANIEL [Jc 2c]
+DUSTI: raises 2500 to 2500
+TANNER: folds
+FIROVA: raises 14600 to 14600 and is all-in
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+*** SUMMARY ***
+Seat 1: DUSTI showed [As 3d]
+Seat 2: TANNER showed [7c 4h]
+Seat 3: FIROVA showed [Ts Th]
+Seat 4: LIL GUPPY showed [9d 2d]
+Seat 5: TREY
+Seat 6: MIKE showed [6s 5c]
+Seat 7: JOON
+Seat 8: RICHARD showed [Ac 6d]
+Seat 9: DANIEL showed [Jc 2c]
+
+PokerStars Hand #npjGndkElUQ-0039: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (600/1200) - video 5470s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TANNER (32900 in chips)
+Seat 2: FIROVA (20100 in chips)
+Seat 3: LIL GUPPY (69600 in chips)
+Seat 4: TREY (38000 in chips)
+Seat 5: MIKE (40600 in chips)
+Seat 6: JOON (80900 in chips)
+Seat 7: RICHARD (26900 in chips)
+Seat 8: DANIEL (26600 in chips)
+Seat 9: DUSTI (54400 in chips)
+DUSTI: posts the ante 1200
+DANIEL: posts small blind 600
+DUSTI: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to TANNER [Ts Td]
+Dealt to FIROVA [Kd Jh]
+Dealt to LIL GUPPY [Qc 4s]
+Dealt to TREY [Th 8h]
+Dealt to MIKE [Kh 2c]
+Dealt to JOON [Ac 9d]
+Dealt to RICHARD [Tc 2d]
+Dealt to DANIEL [8d 5c]
+Dealt to DUSTI [Qh 6h]
+TANNER: raises 2500 to 2500
+FIROVA: folds
+LIL GUPPY: folds
+TREY: calls 2500
+MIKE: folds
+JOON: calls 2500
+RICHARD: folds
+DANIEL: folds
+DUSTI: calls 1300
+*** FLOP *** [4h 9c 3s]
+DUSTI: checks
+TANNER: bets 7200
+TREY: folds
+JOON: calls 7200
+DUSTI: folds
+*** TURN *** [4h 9c 3s] [6s]
+TANNER: bets 23200 and is all-in
+JOON: folds
+*** SUMMARY ***
+Board [4h 9c 3s 6s]
+Seat 1: TANNER showed [Ts Td]
+Seat 2: FIROVA showed [Kd Jh]
+Seat 3: LIL GUPPY showed [Qc 4s]
+Seat 4: TREY showed [Th 8h]
+Seat 5: MIKE showed [Kh 2c]
+Seat 6: JOON showed [Ac 9d]
+Seat 7: RICHARD showed [Tc 2d]
+Seat 8: DANIEL showed [8d 5c]
+Seat 9: DUSTI showed [Qh 6h]
+
+PokerStars Hand #npjGndkElUQ-0040: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 7386s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: LIL GUPPY (69600 in chips)
+Seat 2: TREY (35500 in chips)
+Seat 3: MIKE (47100 in chips)
+Seat 4: JOON (71200 in chips)
+Seat 5: RICHARD (26900 in chips)
+Seat 6: DANIEL (26000 in chips)
+Seat 7: DUSTI (47200 in chips)
+Seat 8: TANNER (46400 in chips)
+Seat 9: FIROVA (24100 in chips)
+FIROVA: posts the ante 1500
+TANNER: posts small blind 1000
+FIROVA: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [Js Td]
+Dealt to MIKE [5d 2h]
+Dealt to JOON [9h 9c]
+Dealt to RICHARD [Qh 7h]
+Dealt to DANIEL [As 7d]
+Dealt to DUSTI [Ac 5h]
+Dealt to TANNER [8h 3d]
+Dealt to FIROVA [4d 2s]
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: raises 3500 to 3500
+RICHARD: folds
+DANIEL: folds
+DUSTI: calls 3500
+TANNER: folds
+FIROVA: folds
+*** FLOP *** [6h 3h 6c]
+JOON: bets 3000
+DUSTI: calls 3000
+*** TURN *** [6h 3h 6c] [6s]
+JOON: bets 7000
+DUSTI: calls 7000
+*** RIVER *** [6h 3h 6c 6s] [Jh]
+JOON: bets 12000
+DUSTI: folds
+*** SUMMARY ***
+Board [6h 3h 6c 6s Jh]
+Seat 1: LIL GUPPY showed [Js Td]
+Seat 2: TREY
+Seat 3: MIKE showed [5d 2h]
+Seat 4: JOON showed [9h 9c]
+Seat 5: RICHARD showed [Qh 7h]
+Seat 6: DANIEL showed [As 7d]
+Seat 7: DUSTI showed [Ac 5h]
+Seat 8: TANNER showed [8h 3d]
+Seat 9: FIROVA showed [4d 2s]
+
+PokerStars Hand #npjGndkElUQ-0041: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 7623s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TREY (35500 in chips)
+Seat 2: MIKE (47100 in chips)
+Seat 3: JOON (88700 in chips)
+Seat 4: RICHARD (26900 in chips)
+Seat 5: DANIEL (26000 in chips)
+Seat 6: DUSTI (33700 in chips)
+Seat 7: TANNER (45400 in chips)
+Seat 8: FIROVA (21100 in chips)
+Seat 9: LIL GUPPY (69600 in chips)
+LIL GUPPY: posts the ante 1500
+FIROVA: posts small blind 1000
+LIL GUPPY: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to TREY [9s 6d]
+Dealt to MIKE [8c 6c]
+Dealt to RICHARD [4h 4d]
+Dealt to DANIEL [5h 3d]
+Dealt to DUSTI [Th 6h]
+Dealt to TANNER [Ts 9d]
+Dealt to FIROVA [Qh 7c]
+Dealt to LIL GUPPY [8h 3s]
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: raises 26900 to 26900 and is all-in
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+*** SUMMARY ***
+Seat 1: TREY showed [9s 6d]
+Seat 2: MIKE showed [8c 6c]
+Seat 3: JOON
+Seat 4: RICHARD showed [4h 4d]
+Seat 5: DANIEL showed [5h 3d]
+Seat 6: DUSTI showed [Th 6h]
+Seat 7: TANNER showed [Ts 9d]
+Seat 8: FIROVA showed [Qh 7c]
+Seat 9: LIL GUPPY showed [8h 3s]
+
+PokerStars Hand #npjGndkElUQ-0042: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 7693s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MIKE (47100 in chips)
+Seat 2: JOON (88700 in chips)
+Seat 3: RICHARD (30500 in chips)
+Seat 4: DANIEL (26000 in chips)
+Seat 5: DUSTI (33700 in chips)
+Seat 6: TANNER (45400 in chips)
+Seat 7: FIROVA (20100 in chips)
+Seat 8: LIL GUPPY (66600 in chips)
+Seat 9: TREY (35500 in chips)
+TREY: posts the ante 1500
+LIL GUPPY: posts small blind 1000
+TREY: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to MIKE [Jd 6h]
+Dealt to RICHARD [Kd Qd]
+Dealt to DANIEL [Ad 8s]
+Dealt to TANNER [Th 6d]
+Dealt to FIROVA [9c 4h]
+Dealt to LIL GUPPY [Td 6s]
+Dealt to TREY [Kc Qc]
+MIKE: folds
+JOON: folds
+RICHARD: raises 3500 to 3500
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: calls 2000
+*** FLOP *** [Js 2c 2s]
+TREY: checks
+RICHARD: checks
+*** TURN *** [Js 2c 2s] [Qs]
+TREY: checks
+RICHARD: bets 7000
+TREY: raises 15000 to 15000
+RICHARD: calls 8000
+*** RIVER *** [Js 2c 2s Qs] [5d]
+TREY: bets 15500 and is all-in
+RICHARD: calls 12000 and is all-in
+*** SUMMARY ***
+Board [Js 2c 2s Qs 5d]
+Seat 1: MIKE showed [Jd 6h]
+Seat 2: JOON
+Seat 3: RICHARD showed [Kd Qd]
+Seat 4: DANIEL showed [Ad 8s]
+Seat 5: DUSTI
+Seat 6: TANNER showed [Th 6d]
+Seat 7: FIROVA showed [9c 4h]
+Seat 8: LIL GUPPY showed [Td 6s]
+Seat 9: TREY showed [Kc Qc]
+
+PokerStars Hand #npjGndkElUQ-0043: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 7862s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JOON (88700 in chips)
+Seat 2: RICHARD (31500 in chips)
+Seat 3: DANIEL (26000 in chips)
+Seat 4: DUSTI (33700 in chips)
+Seat 5: TANNER (45400 in chips)
+Seat 6: FIROVA (20100 in chips)
+Seat 7: LIL GUPPY (65600 in chips)
+Seat 8: TREY (35500 in chips)
+Seat 9: MIKE (47100 in chips)
+MIKE: posts the ante 1500
+TREY: posts small blind 1000
+MIKE: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to JOON [Jc 6d]
+Dealt to DANIEL [8s 6s]
+Dealt to TANNER [Ad 7h]
+Dealt to FIROVA [Jh 5c]
+Dealt to LIL GUPPY [Ac 7c]
+Dealt to TREY [8c 3s]
+Dealt to MIKE [Jd 4d]
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: calls 500
+MIKE: checks
+*** FLOP *** [Th Tc 9d]
+TREY: checks
+MIKE: bets 2000
+TREY: calls 2000
+*** TURN *** [Th Tc 9d] [2d]
+TREY: checks
+MIKE: checks
+*** RIVER *** [Th Tc 9d 2d] [Qd]
+TREY: bets 5000
+MIKE: raises 10000 to 10000
+TREY: folds
+*** SUMMARY ***
+Board [Th Tc 9d 2d Qd]
+Seat 1: JOON showed [Jc 6d]
+Seat 2: RICHARD
+Seat 3: DANIEL showed [8s 6s]
+Seat 4: DUSTI
+Seat 5: TANNER showed [Ad 7h]
+Seat 6: FIROVA showed [Jh 5c]
+Seat 7: LIL GUPPY showed [Ac 7c]
+Seat 8: TREY showed [8c 3s]
+Seat 9: MIKE showed [Jd 4d]
+
+PokerStars Hand #npjGndkElUQ-0044: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 7968s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RICHARD (31500 in chips)
+Seat 2: DANIEL (26000 in chips)
+Seat 3: DUSTI (33700 in chips)
+Seat 4: TANNER (45400 in chips)
+Seat 5: FIROVA (20100 in chips)
+Seat 6: LIL GUPPY (65600 in chips)
+Seat 7: TREY (27000 in chips)
+Seat 8: MIKE (55600 in chips)
+Seat 9: JOON (88700 in chips)
+JOON: posts the ante 1500
+MIKE: posts small blind 1000
+JOON: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to RICHARD [Kc 8c]
+Dealt to DANIEL [Tc 9c]
+Dealt to DUSTI [9s 7c]
+Dealt to TANNER [Qh 7h]
+Dealt to FIROVA [9d 4c]
+Dealt to LIL GUPPY [Ad 8h]
+Dealt to MIKE [7d 3h]
+Dealt to JOON [Jd 2c]
+RICHARD: raises 3000 to 3000
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: calls 1500
+*** FLOP *** [Th Ac 8s]
+JOON: checks
+RICHARD: bets 6000
+JOON: folds
+*** SUMMARY ***
+Board [Th Ac 8s]
+Seat 1: RICHARD showed [Kc 8c]
+Seat 2: DANIEL showed [Tc 9c]
+Seat 3: DUSTI showed [9s 7c]
+Seat 4: TANNER showed [Qh 7h]
+Seat 5: FIROVA showed [9d 4c]
+Seat 6: LIL GUPPY showed [Ad 8h]
+Seat 7: TREY
+Seat 8: MIKE showed [7d 3h]
+Seat 9: JOON showed [Jd 2c]
+
+PokerStars Hand #npjGndkElUQ-0045: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8067s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DANIEL (26000 in chips)
+Seat 2: DUSTI (33700 in chips)
+Seat 3: TANNER (45400 in chips)
+Seat 4: FIROVA (20100 in chips)
+Seat 5: LIL GUPPY (65600 in chips)
+Seat 6: TREY (27000 in chips)
+Seat 7: MIKE (54600 in chips)
+Seat 8: JOON (84200 in chips)
+Seat 9: RICHARD (37000 in chips)
+RICHARD: posts the ante 1500
+JOON: posts small blind 1000
+RICHARD: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to DANIEL [Ad 8h]
+Dealt to DUSTI [Jc 9d]
+Dealt to TANNER [Ac Tc]
+Dealt to FIROVA [Th 7h]
+Dealt to TREY [Jh 9s]
+Dealt to MIKE [4c 3d]
+Dealt to JOON [Ah 6c]
+Dealt to RICHARD [Kd Jd]
+DANIEL: folds
+DUSTI: folds
+TANNER: raises 3000 to 3000
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: calls 1500
+*** FLOP *** [Kh 8s 2d]
+RICHARD: bets 6000
+TANNER: folds
+*** SUMMARY ***
+Board [Kh 8s 2d]
+Seat 1: DANIEL showed [Ad 8h]
+Seat 2: DUSTI showed [Jc 9d]
+Seat 3: TANNER showed [Ac Tc]
+Seat 4: FIROVA showed [Th 7h]
+Seat 5: LIL GUPPY
+Seat 6: TREY showed [Jh 9s]
+Seat 7: MIKE showed [4c 3d]
+Seat 8: JOON showed [Ah 6c]
+Seat 9: RICHARD showed [Kd Jd]
+
+PokerStars Hand #npjGndkElUQ-0046: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8164s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DUSTI (33700 in chips)
+Seat 2: TANNER (42400 in chips)
+Seat 3: FIROVA (20100 in chips)
+Seat 4: LIL GUPPY (65600 in chips)
+Seat 5: TREY (27000 in chips)
+Seat 6: MIKE (54600 in chips)
+Seat 7: JOON (83200 in chips)
+Seat 8: RICHARD (41000 in chips)
+Seat 9: DANIEL (26000 in chips)
+DANIEL: posts the ante 1500
+RICHARD: posts small blind 1000
+DANIEL: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to DUSTI [9d 4c]
+Dealt to TANNER [6d 5s]
+Dealt to FIROVA [9h 7c]
+Dealt to LIL GUPPY [Qc 7h]
+Dealt to TREY [Jh 5c]
+Dealt to MIKE [Qh 5d]
+Dealt to JOON [Js Td]
+Dealt to RICHARD [Qd 8d]
+Dealt to DANIEL [Kd 2s]
+DUSTI: folds
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: raises 3500 to 3500
+RICHARD: folds
+DANIEL: folds
+*** SUMMARY ***
+Seat 1: DUSTI showed [9d 4c]
+Seat 2: TANNER showed [6d 5s]
+Seat 3: FIROVA showed [9h 7c]
+Seat 4: LIL GUPPY showed [Qc 7h]
+Seat 5: TREY showed [Jh 5c]
+Seat 6: MIKE showed [Qh 5d]
+Seat 7: JOON showed [Js Td]
+Seat 8: RICHARD showed [Qd 8d]
+Seat 9: DANIEL showed [Kd 2s]
+
+PokerStars Hand #npjGndkElUQ-0047: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8240s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TANNER (42400 in chips)
+Seat 2: FIROVA (20100 in chips)
+Seat 3: LIL GUPPY (65600 in chips)
+Seat 4: TREY (27000 in chips)
+Seat 5: MIKE (54600 in chips)
+Seat 6: JOON (87200 in chips)
+Seat 7: RICHARD (40000 in chips)
+Seat 8: DANIEL (23000 in chips)
+Seat 9: DUSTI (33700 in chips)
+DUSTI: posts the ante 1500
+DANIEL: posts small blind 1000
+DUSTI: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to TANNER [As 2c]
+Dealt to FIROVA [7h 4s]
+Dealt to LIL GUPPY [Qc Td]
+Dealt to TREY [5d 3h]
+Dealt to MIKE [Ah 3c]
+Dealt to JOON [Ks Ts]
+Dealt to RICHARD [Kc 9d]
+Dealt to DUSTI [9h 6s]
+TANNER: folds
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: raises 3500 to 3500
+RICHARD: folds
+DANIEL: folds
+DUSTI: calls 2000
+*** FLOP *** [Kh 6c 2d]
+DUSTI: checks
+JOON: bets 3000
+DUSTI: raises 8500 to 8500
+JOON: calls 5500
+*** TURN *** [Kh 6c 2d] [4c]
+DUSTI: checks
+JOON: bets 75200 and is all-in
+DUSTI: folds
+*** SUMMARY ***
+Board [Kh 6c 2d 4c]
+Seat 1: TANNER showed [As 2c]
+Seat 2: FIROVA showed [7h 4s]
+Seat 3: LIL GUPPY showed [Qc Td]
+Seat 4: TREY showed [5d 3h]
+Seat 5: MIKE showed [Ah 3c]
+Seat 6: JOON showed [Ks Ts]
+Seat 7: RICHARD showed [Kc 9d]
+Seat 8: DANIEL
+Seat 9: DUSTI showed [9h 6s]
+
+PokerStars Hand #npjGndkElUQ-0048: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8435s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: FIROVA (20100 in chips)
+Seat 2: LIL GUPPY (65600 in chips)
+Seat 3: TREY (27000 in chips)
+Seat 4: MIKE (54600 in chips)
+Seat 5: JOON (101500 in chips)
+Seat 6: RICHARD (40000 in chips)
+Seat 7: DANIEL (22000 in chips)
+Seat 8: DUSTI (20200 in chips)
+Seat 9: TANNER (42400 in chips)
+TANNER: posts the ante 1500
+DUSTI: posts small blind 1000
+TANNER: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to FIROVA [Ac 4d]
+Dealt to LIL GUPPY [As 6h]
+Dealt to TREY [Ks 4c]
+Dealt to MIKE [Jc 5s]
+Dealt to JOON [5h 2d]
+Dealt to RICHARD [6c 2h]
+Dealt to DANIEL [Th 8c]
+Dealt to DUSTI [Kh Qd]
+Dealt to TANNER [Ts 5d]
+FIROVA: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: raises 20200 to 20200 and is all-in
+TANNER: folds
+*** SUMMARY ***
+Seat 1: FIROVA showed [Ac 4d]
+Seat 2: LIL GUPPY showed [As 6h]
+Seat 3: TREY showed [Ks 4c]
+Seat 4: MIKE showed [Jc 5s]
+Seat 5: JOON showed [5h 2d]
+Seat 6: RICHARD showed [6c 2h]
+Seat 7: DANIEL showed [Th 8c]
+Seat 8: DUSTI showed [Kh Qd]
+Seat 9: TANNER showed [Ts 5d]
+
+PokerStars Hand #npjGndkElUQ-0049: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8502s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: FIROVA (20100 in chips)
+Seat 2: LIL GUPPY (65600 in chips)
+Seat 3: TREY (27000 in chips)
+Seat 4: MIKE (54600 in chips)
+Seat 5: JOON (101500 in chips)
+Seat 6: RICHARD (40000 in chips)
+Seat 7: DANIEL (22000 in chips)
+Seat 8: DUSTI (23000 in chips)
+Seat 9: TANNER (39400 in chips)
+TANNER: posts the ante 1500
+DUSTI: posts small blind 1000
+TANNER: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to FIROVA [9h 5c]
+Dealt to LIL GUPPY [6s 4d]
+Dealt to TREY [Kd 9d]
+Dealt to MIKE [8c 4c]
+Dealt to JOON [As 8d]
+Dealt to RICHARD [Jd 2s]
+Dealt to DANIEL [Ac 5h]
+Dealt to DUSTI [9c 5d]
+Dealt to TANNER [Ad 6h]
+FIROVA: calls 1500
+LIL GUPPY: folds
+TREY: raises 3000 to 3000
+MIKE: folds
+RICHARD: folds
+TANNER: calls 1500
+JOON: folds
+DANIEL: folds
+DUSTI: folds
+FIROVA: folds
+*** FLOP *** [Qh Jc 6d]
+TANNER: checks
+TREY: bets 3000
+TANNER: calls 3000
+*** TURN *** [Qh Jc 6d] [7s]
+TANNER: checks
+TREY: bets 10000
+TANNER: calls 10000
+*** RIVER *** [Qh Jc 6d 7s] [3c]
+TANNER: checks
+TREY: checks
+*** SUMMARY ***
+Board [Qh Jc 6d 7s 3c]
+Seat 1: FIROVA showed [9h 5c]
+Seat 2: LIL GUPPY showed [6s 4d]
+Seat 3: TREY showed [Kd 9d]
+Seat 4: MIKE showed [8c 4c]
+Seat 5: JOON showed [As 8d]
+Seat 6: RICHARD showed [Jd 2s]
+Seat 7: DANIEL showed [Ac 5h]
+Seat 8: DUSTI showed [9c 5d]
+Seat 9: TANNER showed [Ad 6h]
+
+PokerStars Hand #npjGndkElUQ-0050: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8707s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TREY (11000 in chips)
+Seat 2: MIKE (54600 in chips)
+Seat 3: JOON (101500 in chips)
+Seat 4: RICHARD (40000 in chips)
+Seat 5: DANIEL (22000 in chips)
+Seat 6: DUSTI (22000 in chips)
+Seat 7: TANNER (57900 in chips)
+Seat 8: FIROVA (18600 in chips)
+Seat 9: LIL GUPPY (65600 in chips)
+LIL GUPPY: posts the ante 1500
+FIROVA: posts small blind 1000
+LIL GUPPY: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to TREY [8c 2c]
+Dealt to MIKE [4c 3c]
+Dealt to JOON [Js Jh]
+Dealt to RICHARD [Ah Tc]
+Dealt to DANIEL [Qd 2d]
+Dealt to TANNER [Th 6h]
+Dealt to FIROVA [9h 9c]
+Dealt to LIL GUPPY [Kc 9s]
+TREY: folds
+MIKE: folds
+JOON: raises 3500 to 3500
+RICHARD: calls 3500
+DANIEL: folds
+DUSTI: folds
+TANNER: folds
+FIROVA: raises 18600 to 18600 and is all-in
+LIL GUPPY: folds
+JOON: raises 101500 to 101500 and is all-in
+RICHARD: folds
+*** FLOP *** [5c Ks 8s]
+*** TURN *** [5c Ks 8s] [5s]
+*** RIVER *** [5c Ks 8s 5s] [6d]
+*** SUMMARY ***
+Board [5c Ks 8s 5s 6d]
+Seat 1: TREY showed [8c 2c]
+Seat 2: MIKE showed [4c 3c]
+Seat 3: JOON showed [Js Jh]
+Seat 4: RICHARD showed [Ah Tc]
+Seat 5: DANIEL showed [Qd 2d]
+Seat 6: DUSTI
+Seat 7: TANNER showed [Th 6h]
+Seat 8: FIROVA showed [9h 9c]
+Seat 9: LIL GUPPY showed [Kc 9s]
+
+PokerStars Hand #npjGndkElUQ-0051: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8901s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MIKE (54600 in chips)
+Seat 2: JOON (126000 in chips)
+Seat 3: RICHARD (36500 in chips)
+Seat 4: DANIEL (22000 in chips)
+Seat 5: DUSTI (22000 in chips)
+Seat 6: TANNER (57900 in chips)
+Seat 7: LIL GUPPY (62600 in chips)
+Seat 8: TREY (11000 in chips)
+TREY: posts the ante 1500
+LIL GUPPY: posts small blind 1000
+TREY: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to MIKE [Qd 3h]
+Dealt to JOON [Kd 7h]
+Dealt to DANIEL [Qh 5h]
+Dealt to DUSTI [4s 4h]
+Dealt to TANNER [As 3d]
+Dealt to LIL GUPPY [9c 7c]
+Dealt to TREY [6d 2s]
+MIKE: folds
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: raises 22000 to 22000 and is all-in
+TANNER: folds
+LIL GUPPY: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: MIKE showed [Qd 3h]
+Seat 2: JOON showed [Kd 7h]
+Seat 3: RICHARD
+Seat 4: DANIEL showed [Qh 5h]
+Seat 5: DUSTI showed [4s 4h]
+Seat 6: TANNER showed [As 3d]
+Seat 7: LIL GUPPY showed [9c 7c]
+Seat 8: TREY showed [6d 2s]
+
+PokerStars Hand #npjGndkElUQ-0052: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 8968s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOON (126000 in chips)
+Seat 2: RICHARD (36500 in chips)
+Seat 3: DANIEL (22000 in chips)
+Seat 4: DUSTI (26000 in chips)
+Seat 5: TANNER (57900 in chips)
+Seat 6: LIL GUPPY (61600 in chips)
+Seat 7: TREY (8000 in chips)
+Seat 8: MIKE (54600 in chips)
+MIKE: posts the ante 1500
+TREY: posts small blind 1000
+MIKE: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to JOON [8s 6d]
+Dealt to RICHARD [Kc 3h]
+Dealt to DANIEL [Js 7h]
+Dealt to DUSTI [Qs Qd]
+Dealt to TANNER [Kd 4h]
+Dealt to LIL GUPPY [Qh 9d]
+Dealt to TREY [8d 5c]
+Dealt to MIKE [Jh Ts]
+JOON: folds
+RICHARD: folds
+DANIEL: folds
+DUSTI: raises 3500 to 3500
+TANNER: folds
+LIL GUPPY: folds
+TREY: folds
+MIKE: calls 2000
+*** FLOP *** [Ks Th 3c]
+MIKE: bets 3500
+DUSTI: calls 3500
+*** TURN *** [Ks Th 3c] [5s]
+MIKE: bets 21000
+DUSTI: folds
+*** SUMMARY ***
+Board [Ks Th 3c 5s]
+Seat 1: JOON showed [8s 6d]
+Seat 2: RICHARD showed [Kc 3h]
+Seat 3: DANIEL showed [Js 7h]
+Seat 4: DUSTI showed [Qs Qd]
+Seat 5: TANNER showed [Kd 4h]
+Seat 6: LIL GUPPY showed [Qh 9d]
+Seat 7: TREY showed [8d 5c]
+Seat 8: MIKE showed [Jh Ts]
+
+PokerStars Hand #npjGndkElUQ-0053: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/1500) - video 9105s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RICHARD (36500 in chips)
+Seat 2: DANIEL (22000 in chips)
+Seat 3: DUSTI (19000 in chips)
+Seat 4: TANNER (57900 in chips)
+Seat 5: LIL GUPPY (61600 in chips)
+Seat 6: TREY (7000 in chips)
+Seat 7: MIKE (62600 in chips)
+Seat 8: JOON (126000 in chips)
+JOON: posts the ante 1500
+MIKE: posts small blind 1000
+JOON: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to RICHARD [4c 3d]
+Dealt to DANIEL [Ad 7h]
+Dealt to DUSTI [As 4s]
+Dealt to TANNER [8h 8c]
+Dealt to LIL GUPPY [Jh 9c]
+Dealt to TREY [Ks Qh]
+Dealt to MIKE [7s 2d]
+RICHARD: folds
+DANIEL: folds
+DUSTI: raises 3500 to 3500
+TANNER: calls 3500
+TREY: raises 7000 to 7000 and is all-in
+DUSTI: calls 3500
+TANNER: calls 3500
+LIL GUPPY: folds
+MIKE: folds
+JOON: folds
+DUSTI: raises 19000 to 19000 and is all-in
+TANNER: calls 12000
+TANNER: raises 19500 to 19500
+*** FLOP *** [9s 2c Qs]
+TANNER: checks
+*** TURN *** [9s 2c Qs] [3s]
+TANNER: checks
+*** RIVER *** [9s 2c Qs 3s] [6s]
+TANNER: checks
+*** SUMMARY ***
+Board [9s 2c Qs 3s 6s]
+Seat 1: RICHARD showed [4c 3d]
+Seat 2: DANIEL showed [Ad 7h]
+Seat 3: DUSTI showed [As 4s]
+Seat 4: TANNER showed [8h 8c]
+Seat 5: LIL GUPPY showed [Jh 9c]
+Seat 6: TREY showed [Ks Qh]
+Seat 7: MIKE showed [7s 2d]
+Seat 8: JOON
+
+PokerStars Hand #npjGndkElUQ-0054: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 9289s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: DANIEL (22000 in chips)
+Seat 2: DUSTI (49500 in chips)
+Seat 3: TANNER (38900 in chips)
+Seat 4: LIL GUPPY (61600 in chips)
+Seat 5: MIKE (61600 in chips)
+Seat 6: JOON (123000 in chips)
+Seat 7: RICHARD (36500 in chips)
+RICHARD: posts the ante 2000
+JOON: posts small blind 1000
+RICHARD: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to DANIEL [Ac Kd]
+Dealt to DUSTI [Js 9h]
+Dealt to TANNER [Qs Tc]
+Dealt to MIKE [As 2c]
+Dealt to JOON [Td 7c]
+Dealt to RICHARD [Ah 6c]
+DANIEL: raises 22000 to 22000 and is all-in
+DUSTI: folds
+TANNER: folds
+LIL GUPPY: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+*** SUMMARY ***
+Seat 1: DANIEL showed [Ac Kd]
+Seat 2: DUSTI showed [Js 9h]
+Seat 3: TANNER showed [Qs Tc]
+Seat 4: LIL GUPPY
+Seat 5: MIKE showed [As 2c]
+Seat 6: JOON showed [Td 7c]
+Seat 7: RICHARD showed [Ah 6c]
+
+PokerStars Hand #npjGndkElUQ-0055: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 9355s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: DUSTI (49500 in chips)
+Seat 2: TANNER (38900 in chips)
+Seat 3: LIL GUPPY (61600 in chips)
+Seat 4: MIKE (61600 in chips)
+Seat 5: JOON (122000 in chips)
+Seat 6: RICHARD (32500 in chips)
+Seat 7: DANIEL (27000 in chips)
+DANIEL: posts the ante 2000
+RICHARD: posts small blind 1000
+DANIEL: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to DUSTI [7c 5d]
+Dealt to TANNER [Tc 2h]
+Dealt to LIL GUPPY [Qd 9c]
+Dealt to MIKE [Jh Th]
+Dealt to JOON [Kc Qs]
+Dealt to RICHARD [6c 3s]
+Dealt to DANIEL [7d 4s]
+DUSTI: folds
+TANNER: folds
+LIL GUPPY: folds
+MIKE: raises 5000 to 5000
+JOON: calls 5000
+RICHARD: folds
+DANIEL: folds
+*** FLOP *** [4c 4h 9d]
+MIKE: checks
+JOON: checks
+*** TURN *** [4c 4h 9d] [Qc]
+MIKE: bets 5000
+JOON: calls 5000
+JOON: raises 13500 to 13500
+MIKE: calls 8500
+*** RIVER *** [4c 4h 9d Qc] [Ts]
+MIKE: bets 10000
+JOON: calls 10000
+*** SUMMARY ***
+Board [4c 4h 9d Qc Ts]
+Seat 1: DUSTI showed [7c 5d]
+Seat 2: TANNER showed [Tc 2h]
+Seat 3: LIL GUPPY showed [Qd 9c]
+Seat 4: MIKE showed [Jh Th]
+Seat 5: JOON showed [Kc Qs]
+Seat 6: RICHARD showed [6c 3s]
+Seat 7: DANIEL showed [7d 4s]
+
+PokerStars Hand #npjGndkElUQ-0056: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 9749s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MEHDI (67500 in chips)
+Seat 2: LIL GUPPY (56100 in chips)
+Seat 3: OMAR (107000 in chips)
+Seat 4: MIKE (33100 in chips)
+Seat 5: JOON (188000 in chips)
+Seat 6: RICHARD (31500 in chips)
+Seat 7: DUSTI (45500 in chips)
+Seat 8: TANNER (38900 in chips)
+TANNER: posts the ante 2000
+DUSTI: posts small blind 1000
+TANNER: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to MEHDI [Ac 5d]
+Dealt to LIL GUPPY [Kh Tc]
+Dealt to OMAR [Qs Th]
+Dealt to MIKE [Ks 8s]
+Dealt to JOON [Ad 3d]
+Dealt to RICHARD [Jh 9c]
+Dealt to DUSTI [Kc Jc]
+Dealt to TANNER [7d 4h]
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: raises 4000 to 4000
+MIKE: folds
+JOON: calls 4000
+RICHARD: folds
+DUSTI: calls 3000
+TANNER: calls 2000
+*** FLOP *** [8d 7h Jd]
+DUSTI: checks
+TANNER: checks
+OMAR: checks
+JOON: bets 7500
+DUSTI: raises 41500 to 41500 and is all-in
+TANNER: folds
+OMAR: folds
+JOON: folds
+*** SUMMARY ***
+Board [8d 7h Jd]
+Seat 1: MEHDI showed [Ac 5d]
+Seat 2: LIL GUPPY showed [Kh Tc]
+Seat 3: OMAR showed [Qs Th]
+Seat 4: MIKE showed [Ks 8s]
+Seat 5: JOON showed [Ad 3d]
+Seat 6: RICHARD showed [Jh 9c]
+Seat 7: DUSTI showed [Kc Jc]
+Seat 8: TANNER showed [7d 4h]
+
+PokerStars Hand #npjGndkElUQ-0057: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 9923s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: LIL GUPPY (56100 in chips)
+Seat 2: OMAR (103000 in chips)
+Seat 3: MIKE (33100 in chips)
+Seat 4: JOON (176500 in chips)
+Seat 5: RICHARD (31500 in chips)
+Seat 6: RONNIE (28000 in chips)
+Seat 7: DUSTI (67000 in chips)
+Seat 8: TANNER (32900 in chips)
+Seat 9: MEHDI (67500 in chips)
+MEHDI: posts the ante 2000
+TANNER: posts small blind 1000
+MEHDI: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [Ah 6d]
+Dealt to OMAR [8c 3c]
+Dealt to MIKE [Ts 2d]
+Dealt to RONNIE [Ac 2c]
+Dealt to DUSTI [Ks 9s]
+Dealt to TANNER [Jh 9c]
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: folds
+RICHARD: folds
+RONNIE: raises 5000 to 5000
+DUSTI: raises 13500 to 13500
+TANNER: folds
+MEHDI: folds
+RONNIE: folds
+*** SUMMARY ***
+Seat 1: LIL GUPPY showed [Ah 6d]
+Seat 2: OMAR showed [8c 3c]
+Seat 3: MIKE showed [Ts 2d]
+Seat 4: JOON
+Seat 5: RICHARD
+Seat 6: RONNIE showed [Ac 2c]
+Seat 7: DUSTI showed [Ks 9s]
+Seat 8: TANNER showed [Jh 9c]
+Seat 9: MEHDI
+
+PokerStars Hand #npjGndkElUQ-0058: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10016s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: OMAR (103000 in chips)
+Seat 2: MIKE (33100 in chips)
+Seat 3: JOON (176500 in chips)
+Seat 4: RICHARD (31500 in chips)
+Seat 5: RONNIE (23000 in chips)
+Seat 6: DUSTI (77000 in chips)
+Seat 7: TANNER (31900 in chips)
+Seat 8: MEHDI (63500 in chips)
+Seat 9: LIL GUPPY (56100 in chips)
+LIL GUPPY: posts the ante 2000
+MEHDI: posts small blind 1000
+LIL GUPPY: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to OMAR [Kc Tc]
+Dealt to MIKE [5h 4d]
+Dealt to JOON [Jd 4h]
+Dealt to RICHARD [3h 3d]
+Dealt to RONNIE [Ts 6h]
+Dealt to DUSTI [7d 6s]
+Dealt to TANNER [Jc 2s]
+Dealt to MEHDI [9d 8d]
+Dealt to LIL GUPPY [Jh 7c]
+OMAR: raises 6000 to 6000
+MIKE: folds
+JOON: folds
+RICHARD: calls 6000
+RONNIE: folds
+DUSTI: folds
+TANNER: folds
+MEHDI: folds
+LIL GUPPY: folds
+*** FLOP *** [2c Qh 4s]
+OMAR: bets 10000
+RICHARD: folds
+*** SUMMARY ***
+Board [2c Qh 4s]
+Seat 1: OMAR showed [Kc Tc]
+Seat 2: MIKE showed [5h 4d]
+Seat 3: JOON showed [Jd 4h]
+Seat 4: RICHARD showed [3h 3d]
+Seat 5: RONNIE showed [Ts 6h]
+Seat 6: DUSTI showed [7d 6s]
+Seat 7: TANNER showed [Jc 2s]
+Seat 8: MEHDI showed [9d 8d]
+Seat 9: LIL GUPPY showed [Jh 7c]
+
+PokerStars Hand #npjGndkElUQ-0059: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10110s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MIKE (33100 in chips)
+Seat 2: JOON (176500 in chips)
+Seat 3: RICHARD (25500 in chips)
+Seat 4: RONNIE (23000 in chips)
+Seat 5: DUSTI (77000 in chips)
+Seat 6: TANNER (31900 in chips)
+Seat 7: MEHDI (62500 in chips)
+Seat 8: LIL GUPPY (52100 in chips)
+Seat 9: OMAR (114000 in chips)
+OMAR: posts the ante 2000
+LIL GUPPY: posts small blind 1000
+OMAR: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to MIKE [Ts 3s]
+Dealt to JOON [Ad Qs]
+Dealt to RICHARD [Qh 5h]
+Dealt to RONNIE [4d 2c]
+Dealt to TANNER [9s 8h]
+Dealt to MEHDI [3h 3d]
+Dealt to LIL GUPPY [Jc 6h]
+Dealt to OMAR [7c 4s]
+MIKE: folds
+JOON: raises 5000 to 5000
+RICHARD: folds
+RONNIE: folds
+DUSTI: folds
+TANNER: folds
+MEHDI: calls 5000
+LIL GUPPY: folds
+OMAR: calls 3000
+*** FLOP *** [Tc 8s 9c]
+OMAR: checks
+JOON: checks
+MEHDI: bets 6500
+OMAR: calls 6500
+JOON: folds
+*** TURN *** [Tc 8s 9c] [3c]
+OMAR: checks
+MEHDI: bets 16000
+OMAR: folds
+*** SUMMARY ***
+Board [Tc 8s 9c 3c]
+Seat 1: MIKE showed [Ts 3s]
+Seat 2: JOON showed [Ad Qs]
+Seat 3: RICHARD showed [Qh 5h]
+Seat 4: RONNIE showed [4d 2c]
+Seat 5: DUSTI
+Seat 6: TANNER showed [9s 8h]
+Seat 7: MEHDI showed [3h 3d]
+Seat 8: LIL GUPPY showed [Jc 6h]
+Seat 9: OMAR showed [7c 4s]
+
+PokerStars Hand #npjGndkElUQ-0060: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10288s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JOON (171500 in chips)
+Seat 2: RICHARD (25500 in chips)
+Seat 3: RONNIE (23000 in chips)
+Seat 4: DUSTI (77000 in chips)
+Seat 5: TANNER (31900 in chips)
+Seat 6: MEHDI (82000 in chips)
+Seat 7: LIL GUPPY (51100 in chips)
+Seat 8: OMAR (100500 in chips)
+Seat 9: MIKE (33100 in chips)
+MIKE: posts the ante 2000
+OMAR: posts small blind 1000
+MIKE: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to JOON [7h 2h]
+Dealt to RONNIE [Th 7s]
+Dealt to DUSTI [Ks 3h]
+Dealt to TANNER [6s 6c]
+Dealt to MEHDI [Ad Kc]
+Dealt to LIL GUPPY [As 6d]
+Dealt to MIKE [Ts 7d]
+JOON: folds
+RICHARD: folds
+RONNIE: folds
+DUSTI: folds
+TANNER: raises 5000 to 5000
+MEHDI: raises 16000 to 16000
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+TANNER: folds
+*** SUMMARY ***
+Seat 1: JOON showed [7h 2h]
+Seat 2: RICHARD
+Seat 3: RONNIE showed [Th 7s]
+Seat 4: DUSTI showed [Ks 3h]
+Seat 5: TANNER showed [6s 6c]
+Seat 6: MEHDI showed [Ad Kc]
+Seat 7: LIL GUPPY showed [As 6d]
+Seat 8: OMAR
+Seat 9: MIKE showed [Ts 7d]
+
+PokerStars Hand #npjGndkElUQ-0061: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10367s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RICHARD (25500 in chips)
+Seat 2: RONNIE (23000 in chips)
+Seat 3: DUSTI (77000 in chips)
+Seat 4: TANNER (26900 in chips)
+Seat 5: MEHDI (92000 in chips)
+Seat 6: LIL GUPPY (51100 in chips)
+Seat 7: OMAR (99500 in chips)
+Seat 8: MIKE (29100 in chips)
+Seat 9: JOON (171500 in chips)
+JOON: posts the ante 2000
+MIKE: posts small blind 1000
+JOON: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to RICHARD [9c 2c]
+Dealt to RONNIE [6h 4c]
+Dealt to DUSTI [Jh 2s]
+Dealt to TANNER [Td 7s]
+Dealt to MEHDI [3h 2d]
+Dealt to LIL GUPPY [Qc 3d]
+Dealt to OMAR [8c 5c]
+Dealt to MIKE [Tc 3c]
+Dealt to JOON [Qs Ts]
+RICHARD: folds
+RONNIE: folds
+DUSTI: folds
+TANNER: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: raises 8000 to 8000
+MIKE: folds
+JOON: calls 6000
+*** FLOP *** [Ks 5d Kc]
+JOON: checks
+OMAR: bets 15000
+JOON: folds
+*** SUMMARY ***
+Board [Ks 5d Kc]
+Seat 1: RICHARD showed [9c 2c]
+Seat 2: RONNIE showed [6h 4c]
+Seat 3: DUSTI showed [Jh 2s]
+Seat 4: TANNER showed [Td 7s]
+Seat 5: MEHDI showed [3h 2d]
+Seat 6: LIL GUPPY showed [Qc 3d]
+Seat 7: OMAR showed [8c 5c]
+Seat 8: MIKE showed [Tc 3c]
+Seat 9: JOON showed [Qs Ts]
+
+PokerStars Hand #npjGndkElUQ-0062: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10491s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RONNIE (23000 in chips)
+Seat 2: DUSTI (77000 in chips)
+Seat 3: TANNER (26900 in chips)
+Seat 4: MEHDI (92000 in chips)
+Seat 5: LIL GUPPY (51100 in chips)
+Seat 6: OMAR (110500 in chips)
+Seat 7: MIKE (28100 in chips)
+Seat 8: JOON (161500 in chips)
+Seat 9: RICHARD (25500 in chips)
+RICHARD: posts the ante 2000
+JOON: posts small blind 1000
+RICHARD: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to RONNIE [8h 3d]
+Dealt to TANNER [7c 3s]
+Dealt to MEHDI [Kh 8c]
+Dealt to LIL GUPPY [Ac 2s]
+Dealt to OMAR [5s 2d]
+Dealt to MIKE [6d 6c]
+Dealt to JOON [9d 4h]
+RONNIE: folds
+DUSTI: folds
+TANNER: folds
+LIL GUPPY: folds
+OMAR: folds
+MEHDI: folds
+MIKE: raises 28100 to 28100 and is all-in
+JOON: folds
+RICHARD: folds
+*** SUMMARY ***
+Seat 1: RONNIE showed [8h 3d]
+Seat 2: DUSTI
+Seat 3: TANNER showed [7c 3s]
+Seat 4: MEHDI showed [Kh 8c]
+Seat 5: LIL GUPPY showed [Ac 2s]
+Seat 6: OMAR showed [5s 2d]
+Seat 7: MIKE showed [6d 6c]
+Seat 8: JOON showed [9d 4h]
+Seat 9: RICHARD
+
+PokerStars Hand #npjGndkElUQ-0063: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10556s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: DUSTI (77000 in chips)
+Seat 2: TANNER (26900 in chips)
+Seat 3: MEHDI (92000 in chips)
+Seat 4: LIL GUPPY (51100 in chips)
+Seat 5: OMAR (110500 in chips)
+Seat 6: MIKE (33000 in chips)
+Seat 7: JOON (160500 in chips)
+Seat 8: RICHARD (21500 in chips)
+Seat 9: RONNIE (23000 in chips)
+RONNIE: posts the ante 2000
+RICHARD: posts small blind 1000
+RONNIE: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to DUSTI [Ah 8d]
+Dealt to TANNER [9s 3s]
+Dealt to MEHDI [7c 2s]
+Dealt to LIL GUPPY [Ks Qh]
+Dealt to OMAR [Ts Td]
+Dealt to MIKE [Qs 8h]
+Dealt to RONNIE [Qd 8c]
+DUSTI: folds
+TANNER: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: raises 4000 to 4000
+MIKE: folds
+JOON: folds
+RICHARD: folds
+RONNIE: folds
+*** SUMMARY ***
+Seat 1: DUSTI showed [Ah 8d]
+Seat 2: TANNER showed [9s 3s]
+Seat 3: MEHDI showed [7c 2s]
+Seat 4: LIL GUPPY showed [Ks Qh]
+Seat 5: OMAR showed [Ts Td]
+Seat 6: MIKE showed [Qs 8h]
+Seat 7: JOON
+Seat 8: RICHARD
+Seat 9: RONNIE showed [Qd 8c]
+
+PokerStars Hand #npjGndkElUQ-0064: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10610s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: TANNER (26900 in chips)
+Seat 2: MEHDI (92000 in chips)
+Seat 3: LIL GUPPY (51100 in chips)
+Seat 4: OMAR (115500 in chips)
+Seat 5: MIKE (33000 in chips)
+Seat 6: JOON (160500 in chips)
+Seat 7: RICHARD (20500 in chips)
+Seat 8: RONNIE (19000 in chips)
+Seat 9: DUSTI (77000 in chips)
+DUSTI: posts the ante 2000
+RONNIE: posts small blind 1000
+DUSTI: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to TANNER [Jd 3c]
+Dealt to LIL GUPPY [Qc 5c]
+Dealt to OMAR [Tc 5h]
+Dealt to MIKE [9c 7h]
+Dealt to JOON [4h 3h]
+Dealt to RICHARD [Ac Qd]
+Dealt to RONNIE [Ad 7c]
+Dealt to DUSTI [Kc 8h]
+TANNER: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+RICHARD: raises 20500 to 20500 and is all-in
+JOON: folds
+RONNIE: folds
+DUSTI: folds
+*** SUMMARY ***
+Seat 1: TANNER showed [Jd 3c]
+Seat 2: MEHDI
+Seat 3: LIL GUPPY showed [Qc 5c]
+Seat 4: OMAR showed [Tc 5h]
+Seat 5: MIKE showed [9c 7h]
+Seat 6: JOON showed [4h 3h]
+Seat 7: RICHARD showed [Ac Qd]
+Seat 8: RONNIE showed [Ad 7c]
+Seat 9: DUSTI showed [Kc 8h]
+
+PokerStars Hand #npjGndkElUQ-0065: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10685s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MEHDI (92000 in chips)
+Seat 2: LIL GUPPY (51100 in chips)
+Seat 3: OMAR (115500 in chips)
+Seat 4: MIKE (33000 in chips)
+Seat 5: JOON (160500 in chips)
+Seat 6: RICHARD (25500 in chips)
+Seat 7: RONNIE (18000 in chips)
+Seat 8: DUSTI (73000 in chips)
+Seat 9: TANNER (26900 in chips)
+TANNER: posts the ante 2000
+DUSTI: posts small blind 1000
+TANNER: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to MEHDI [Qs 9c]
+Dealt to LIL GUPPY [8c 4h]
+Dealt to OMAR [Td 6s]
+Dealt to MIKE [Ts 7c]
+Dealt to RICHARD [Qh 6d]
+Dealt to RONNIE [As Ad]
+Dealt to DUSTI [9s 5d]
+Dealt to TANNER [9d 7d]
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: folds
+RICHARD: raises 25500 to 25500 and is all-in
+RONNIE: calls 18000 and is all-in
+DUSTI: folds
+TANNER: calls 22900 and is all-in
+*** FLOP *** [Kd Tc Jd]
+*** TURN *** [Kd Tc Jd] [7s]
+*** RIVER *** [Kd Tc Jd 7s] [2h]
+*** SUMMARY ***
+Board [Kd Tc Jd 7s 2h]
+Seat 1: MEHDI showed [Qs 9c]
+Seat 2: LIL GUPPY showed [8c 4h]
+Seat 3: OMAR showed [Td 6s]
+Seat 4: MIKE showed [Ts 7c]
+Seat 5: JOON
+Seat 6: RICHARD showed [Qh 6d]
+Seat 7: RONNIE showed [As Ad]
+Seat 8: DUSTI showed [9s 5d]
+Seat 9: TANNER showed [9d 7d]
+
+PokerStars Hand #npjGndkElUQ-0066: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1000/2000) - video 10869s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: LIL GUPPY (51100 in chips)
+Seat 2: OMAR (115500 in chips)
+Seat 3: MIKE (33000 in chips)
+Seat 4: JOON (160500 in chips)
+Seat 5: RICHARD (2000 in chips)
+Seat 6: RONNIE (57000 in chips)
+Seat 7: DUSTI (72000 in chips)
+Seat 8: TANNER (13500 in chips)
+Seat 9: MEHDI (92000 in chips)
+MEHDI: posts the ante 2000
+TANNER: posts small blind 1000
+MEHDI: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [Kd Td]
+Dealt to OMAR [Jc 7d]
+Dealt to MIKE [6d 2h]
+Dealt to RICHARD [7c 5c]
+Dealt to RONNIE [Ks Qc]
+Dealt to DUSTI [Qh Jh]
+Dealt to TANNER [Tc 2d]
+Dealt to MEHDI [8d 3c]
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: folds
+RICHARD: calls 2000 and is all-in
+RONNIE: raises 6000 to 6000
+DUSTI: calls 6000
+TANNER: folds
+MEHDI: folds
+*** FLOP *** [8h 5h 7s]
+RONNIE: checks
+DUSTI: bets 5000
+RONNIE: folds
+*** TURN *** [8h 5h 7s] [Js]
+DUSTI: checks
+*** RIVER *** [8h 5h 7s Js] [Kc]
+DUSTI: checks
+*** SUMMARY ***
+Board [8h 5h 7s Js Kc]
+Seat 1: LIL GUPPY showed [Kd Td]
+Seat 2: OMAR showed [Jc 7d]
+Seat 3: MIKE showed [6d 2h]
+Seat 4: JOON
+Seat 5: RICHARD showed [7c 5c]
+Seat 6: RONNIE showed [Ks Qc]
+Seat 7: DUSTI showed [Qh Jh]
+Seat 8: TANNER showed [Tc 2d]
+Seat 9: MEHDI showed [8d 3c]
+
+PokerStars Hand #npjGndkElUQ-0067: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 11101s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: OMAR (115500 in chips)
+Seat 2: MIKE (33000 in chips)
+Seat 3: JOON (160500 in chips)
+Seat 4: RICHARD (11000 in chips)
+Seat 5: RONNIE (51000 in chips)
+Seat 6: DUSTI (74000 in chips)
+Seat 7: TANNER (12500 in chips)
+Seat 8: MEHDI (88000 in chips)
+Seat 9: LIL GUPPY (51100 in chips)
+LIL GUPPY: posts the ante 2500
+MEHDI: posts small blind 1500
+LIL GUPPY: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to OMAR [3h 2h]
+Dealt to MIKE [As 5s]
+Dealt to JOON [Jc Ts]
+Dealt to RICHARD [Ks 6c]
+Dealt to RONNIE [5h 5d]
+Dealt to TANNER [Js 6h]
+Dealt to MEHDI [Kd Th]
+Dealt to LIL GUPPY [Kc 7h]
+OMAR: folds
+MIKE: calls 2500
+JOON: folds
+RICHARD: raises 11000 to 11000 and is all-in
+RONNIE: folds
+DUSTI: folds
+TANNER: folds
+MEHDI: folds
+LIL GUPPY: folds
+MIKE: calls 8500
+*** FLOP *** [8s Qs 4d]
+MIKE: checks
+*** TURN *** [8s Qs 4d] [Kh]
+MIKE: checks
+*** RIVER *** [8s Qs 4d Kh] [6s]
+MIKE: checks
+*** SUMMARY ***
+Board [8s Qs 4d Kh 6s]
+Seat 1: OMAR showed [3h 2h]
+Seat 2: MIKE showed [As 5s]
+Seat 3: JOON showed [Jc Ts]
+Seat 4: RICHARD showed [Ks 6c]
+Seat 5: RONNIE showed [5h 5d]
+Seat 6: DUSTI
+Seat 7: TANNER showed [Js 6h]
+Seat 8: MEHDI showed [Kd Th]
+Seat 9: LIL GUPPY showed [Kc 7h]
+
+PokerStars Hand #npjGndkElUQ-0068: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 11223s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MIKE (50500 in chips)
+Seat 2: JOON (160500 in chips)
+Seat 3: RONNIE (51000 in chips)
+Seat 4: DUSTI (74000 in chips)
+Seat 5: TANNER (12500 in chips)
+Seat 6: MEHDI (86500 in chips)
+Seat 7: LIL GUPPY (46100 in chips)
+Seat 8: OMAR (115500 in chips)
+OMAR: posts the ante 2500
+LIL GUPPY: posts small blind 1500
+OMAR: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to MIKE [8s 5c]
+Dealt to JOON [Ks 6s]
+Dealt to RONNIE [Ah 9d]
+Dealt to TANNER [Kd 4c]
+Dealt to MEHDI [4h 2h]
+Dealt to LIL GUPPY [Js 3c]
+Dealt to OMAR [8h 6c]
+MIKE: folds
+JOON: folds
+RONNIE: raises 5000 to 5000
+DUSTI: folds
+TANNER: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: calls 2500
+*** FLOP *** [Qd 7d Kc]
+OMAR: checks
+RONNIE: bets 4000
+OMAR: folds
+*** SUMMARY ***
+Board [Qd 7d Kc]
+Seat 1: MIKE showed [8s 5c]
+Seat 2: JOON showed [Ks 6s]
+Seat 3: RONNIE showed [Ah 9d]
+Seat 4: DUSTI
+Seat 5: TANNER showed [Kd 4c]
+Seat 6: MEHDI showed [4h 2h]
+Seat 7: LIL GUPPY showed [Js 3c]
+Seat 8: OMAR showed [8h 6c]
+
+PokerStars Hand #npjGndkElUQ-0069: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 11308s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOON (160500 in chips)
+Seat 2: RONNIE (60000 in chips)
+Seat 3: DUSTI (74000 in chips)
+Seat 4: TANNER (12500 in chips)
+Seat 5: MEHDI (86500 in chips)
+Seat 6: LIL GUPPY (44600 in chips)
+Seat 7: OMAR (108000 in chips)
+Seat 8: MIKE (50500 in chips)
+MIKE: posts the ante 2500
+OMAR: posts small blind 1500
+MIKE: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to JOON [Qs 8s]
+Dealt to RONNIE [Kc Tc]
+Dealt to DUSTI [Jc 6c]
+Dealt to TANNER [Ad 4d]
+Dealt to MEHDI [Ks Js]
+Dealt to OMAR [Jh Td]
+Dealt to MIKE [7d 3c]
+JOON: folds
+RONNIE: raises 5000 to 5000
+DUSTI: folds
+TANNER: raises 12500 to 12500 and is all-in
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+RONNIE: calls 7500
+*** FLOP *** [Th 7s Qc]
+RONNIE: checks
+*** TURN *** [Th 7s Qc] [Kd]
+RONNIE: checks
+*** RIVER *** [Th 7s Qc Kd] [Qd]
+RONNIE: checks
+*** SUMMARY ***
+Board [Th 7s Qc Kd Qd]
+Seat 1: JOON showed [Qs 8s]
+Seat 2: RONNIE showed [Kc Tc]
+Seat 3: DUSTI showed [Jc 6c]
+Seat 4: TANNER showed [Ad 4d]
+Seat 5: MEHDI showed [Ks Js]
+Seat 6: LIL GUPPY
+Seat 7: OMAR showed [Jh Td]
+Seat 8: MIKE showed [7d 3c]
+
+PokerStars Hand #npjGndkElUQ-0070: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 11961s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KENNY (33500 in chips)
+Seat 2: MEHDI (160500 in chips)
+Seat 3: LIL GUPPY (33100 in chips)
+Seat 4: OMAR (133500 in chips)
+Seat 5: MIKE (38000 in chips)
+Seat 6: JOON (150000 in chips)
+Seat 7: RONNIE (74000 in chips)
+Seat 8: DUSTI (74000 in chips)
+DUSTI: posts the ante 2500
+RONNIE: posts small blind 1500
+DUSTI: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to KENNY [8h 3d]
+Dealt to MEHDI [Ad 5h]
+Dealt to LIL GUPPY [Ts 2c]
+Dealt to OMAR [Qs 2d]
+Dealt to MIKE [9h 3c]
+Dealt to RONNIE [9s 7d]
+Dealt to DUSTI [Jh 5d]
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: folds
+RONNIE: calls 1000
+DUSTI: checks
+*** FLOP *** [6s 6h 7s]
+RONNIE: bets 2500
+DUSTI: folds
+*** SUMMARY ***
+Board [6s 6h 7s]
+Seat 1: KENNY showed [8h 3d]
+Seat 2: MEHDI showed [Ad 5h]
+Seat 3: LIL GUPPY showed [Ts 2c]
+Seat 4: OMAR showed [Qs 2d]
+Seat 5: MIKE showed [9h 3c]
+Seat 6: JOON
+Seat 7: RONNIE showed [9s 7d]
+Seat 8: DUSTI showed [Jh 5d]
+
+PokerStars Hand #npjGndkElUQ-0071: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 12078s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MEHDI (160500 in chips)
+Seat 2: LIL GUPPY (33100 in chips)
+Seat 3: OMAR (133500 in chips)
+Seat 4: MIKE (38000 in chips)
+Seat 5: JOON (150000 in chips)
+Seat 6: RONNIE (79000 in chips)
+Seat 7: DUSTI (69000 in chips)
+Seat 8: KENNY (33500 in chips)
+KENNY: posts the ante 2500
+DUSTI: posts small blind 1500
+KENNY: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to MEHDI [Td 9c]
+Dealt to LIL GUPPY [9d 6d]
+Dealt to OMAR [7h 3c]
+Dealt to MIKE [8c 6s]
+Dealt to JOON [Qs 4s]
+Dealt to RONNIE [Ks 7c]
+Dealt to DUSTI [Kc 4d]
+Dealt to KENNY [5h 2d]
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: folds
+RONNIE: raises 5500 to 5500
+DUSTI: folds
+KENNY: folds
+*** SUMMARY ***
+Seat 1: MEHDI showed [Td 9c]
+Seat 2: LIL GUPPY showed [9d 6d]
+Seat 3: OMAR showed [7h 3c]
+Seat 4: MIKE showed [8c 6s]
+Seat 5: JOON showed [Qs 4s]
+Seat 6: RONNIE showed [Ks 7c]
+Seat 7: DUSTI showed [Kc 4d]
+Seat 8: KENNY showed [5h 2d]
+
+PokerStars Hand #npjGndkElUQ-0072: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 12139s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: LIL GUPPY (33100 in chips)
+Seat 2: OMAR (133500 in chips)
+Seat 3: MIKE (38000 in chips)
+Seat 4: JOON (150000 in chips)
+Seat 5: RONNIE (85500 in chips)
+Seat 6: DUSTI (67500 in chips)
+Seat 7: KENNY (28500 in chips)
+Seat 8: MEHDI (160500 in chips)
+MEHDI: posts the ante 2500
+KENNY: posts small blind 1500
+MEHDI: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [Ac 2s]
+Dealt to OMAR [Ah 5d]
+Dealt to MIKE [Kh 9d]
+Dealt to JOON [7s 7d]
+Dealt to RONNIE [4s 4c]
+Dealt to DUSTI [As 6s]
+Dealt to KENNY [Jc 6c]
+Dealt to MEHDI [Th 8c]
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: raises 6000 to 6000
+RONNIE: calls 6000
+DUSTI: calls 6000
+KENNY: folds
+MEHDI: folds
+*** FLOP *** [3d Td 5c]
+JOON: bets 8000
+RONNIE: folds
+DUSTI: folds
+*** SUMMARY ***
+Board [3d Td 5c]
+Seat 1: LIL GUPPY showed [Ac 2s]
+Seat 2: OMAR showed [Ah 5d]
+Seat 3: MIKE showed [Kh 9d]
+Seat 4: JOON showed [7s 7d]
+Seat 5: RONNIE showed [4s 4c]
+Seat 6: DUSTI showed [As 6s]
+Seat 7: KENNY showed [Jc 6c]
+Seat 8: MEHDI showed [Th 8c]
+
+PokerStars Hand #npjGndkElUQ-0073: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 12259s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: OMAR (133500 in chips)
+Seat 2: MIKE (38000 in chips)
+Seat 3: JOON (168500 in chips)
+Seat 4: RONNIE (79500 in chips)
+Seat 5: DUSTI (61500 in chips)
+Seat 6: KENNY (27000 in chips)
+Seat 7: MEHDI (155500 in chips)
+Seat 8: LIL GUPPY (33100 in chips)
+LIL GUPPY: posts the ante 2500
+MEHDI: posts small blind 1500
+LIL GUPPY: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to OMAR [7s 5s]
+Dealt to MIKE [Jh 4s]
+Dealt to JOON [Ac 6h]
+Dealt to RONNIE [Qs 6s]
+Dealt to KENNY [Qd Js]
+Dealt to MEHDI [Th Tc]
+Dealt to LIL GUPPY [7c 5d]
+OMAR: folds
+MIKE: folds
+JOON: folds
+RONNIE: folds
+DUSTI: folds
+KENNY: raises 27000 to 27000 and is all-in
+MEHDI: raises 155500 to 155500 and is all-in
+LIL GUPPY: folds
+*** FLOP *** [2s Ks 7d]
+*** TURN *** [2s Ks 7d] [5h]
+*** RIVER *** [2s Ks 7d 5h] [Jd]
+*** SUMMARY ***
+Board [2s Ks 7d 5h Jd]
+Seat 1: OMAR showed [7s 5s]
+Seat 2: MIKE showed [Jh 4s]
+Seat 3: JOON showed [Ac 6h]
+Seat 4: RONNIE showed [Qs 6s]
+Seat 5: DUSTI
+Seat 6: KENNY showed [Qd Js]
+Seat 7: MEHDI showed [Th Tc]
+Seat 8: LIL GUPPY showed [7c 5d]
+
+PokerStars Hand #npjGndkElUQ-0074: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 12390s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MIKE (38000 in chips)
+Seat 2: JOON (168500 in chips)
+Seat 3: RONNIE (79500 in chips)
+Seat 4: DUSTI (61500 in chips)
+Seat 5: KENNY (59000 in chips)
+Seat 6: MEHDI (128500 in chips)
+Seat 7: LIL GUPPY (28100 in chips)
+Seat 8: OMAR (133500 in chips)
+OMAR: posts the ante 2500
+LIL GUPPY: posts small blind 1500
+OMAR: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to MIKE [9h 3s]
+Dealt to JOON [5s 3d]
+Dealt to RONNIE [Qd 2s]
+Dealt to DUSTI [Ks 3h]
+Dealt to KENNY [Kh 7c]
+Dealt to MEHDI [8d 7d]
+Dealt to LIL GUPPY [6h 4c]
+Dealt to OMAR [6c 5c]
+MIKE: folds
+JOON: folds
+RONNIE: folds
+DUSTI: folds
+KENNY: raises 6000 to 6000
+MEHDI: calls 6000
+LIL GUPPY: folds
+OMAR: calls 3500
+*** FLOP *** [Ts 2d 8h]
+OMAR: checks
+KENNY: checks
+MEHDI: bets 6500
+OMAR: folds
+KENNY: folds
+*** SUMMARY ***
+Board [Ts 2d 8h]
+Seat 1: MIKE showed [9h 3s]
+Seat 2: JOON showed [5s 3d]
+Seat 3: RONNIE showed [Qd 2s]
+Seat 4: DUSTI showed [Ks 3h]
+Seat 5: KENNY showed [Kh 7c]
+Seat 6: MEHDI showed [8d 7d]
+Seat 7: LIL GUPPY showed [6h 4c]
+Seat 8: OMAR showed [6c 5c]
+
+PokerStars Hand #npjGndkElUQ-0075: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 12525s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOON (168500 in chips)
+Seat 2: RONNIE (79500 in chips)
+Seat 3: DUSTI (61500 in chips)
+Seat 4: KENNY (53000 in chips)
+Seat 5: MEHDI (144500 in chips)
+Seat 6: LIL GUPPY (26600 in chips)
+Seat 7: OMAR (125000 in chips)
+Seat 8: MIKE (38000 in chips)
+MIKE: posts the ante 2500
+OMAR: posts small blind 1500
+MIKE: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to JOON [4s 3c]
+Dealt to RONNIE [5s 5d]
+Dealt to DUSTI [Tc 9h]
+Dealt to KENNY [7h 2s]
+Dealt to OMAR [Qd 9s]
+Dealt to MIKE [2d 2c]
+JOON: folds
+RONNIE: raises 5500 to 5500
+DUSTI: folds
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: calls 3000
+*** FLOP *** [Jc 4d 7c]
+MIKE: checks
+RONNIE: bets 8000
+MIKE: folds
+*** SUMMARY ***
+Board [Jc 4d 7c]
+Seat 1: JOON showed [4s 3c]
+Seat 2: RONNIE showed [5s 5d]
+Seat 3: DUSTI showed [Tc 9h]
+Seat 4: KENNY showed [7h 2s]
+Seat 5: MEHDI
+Seat 6: LIL GUPPY
+Seat 7: OMAR showed [Qd 9s]
+Seat 8: MIKE showed [2d 2c]
+
+PokerStars Hand #npjGndkElUQ-0076: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 12643s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RONNIE (89000 in chips)
+Seat 2: DUSTI (61500 in chips)
+Seat 3: KENNY (53000 in chips)
+Seat 4: MEHDI (144500 in chips)
+Seat 5: LIL GUPPY (26600 in chips)
+Seat 6: OMAR (123500 in chips)
+Seat 7: MIKE (30000 in chips)
+Seat 8: JOON (168500 in chips)
+JOON: posts the ante 2500
+MIKE: posts small blind 1500
+JOON: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to RONNIE [Ah Jc]
+Dealt to DUSTI [Qs 8h]
+Dealt to KENNY [Ks 7h]
+Dealt to OMAR [Th 2h]
+Dealt to MIKE [Kh 4d]
+Dealt to JOON [8s 5d]
+RONNIE: raises 5500 to 5500
+DUSTI: folds
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: folds
+*** SUMMARY ***
+Seat 1: RONNIE showed [Ah Jc]
+Seat 2: DUSTI showed [Qs 8h]
+Seat 3: KENNY showed [Ks 7h]
+Seat 4: MEHDI
+Seat 5: LIL GUPPY
+Seat 6: OMAR showed [Th 2h]
+Seat 7: MIKE showed [Kh 4d]
+Seat 8: JOON showed [8s 5d]
+
+PokerStars Hand #npjGndkElUQ-0077: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/2500) - video 12708s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: DUSTI (61500 in chips)
+Seat 2: KENNY (53000 in chips)
+Seat 3: MEHDI (144500 in chips)
+Seat 4: LIL GUPPY (26600 in chips)
+Seat 5: OMAR (123500 in chips)
+Seat 6: MIKE (28500 in chips)
+Seat 7: JOON (163500 in chips)
+Seat 8: RONNIE (95500 in chips)
+RONNIE: posts the ante 2500
+JOON: posts small blind 1500
+RONNIE: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to DUSTI [Qs Ts]
+Dealt to KENNY [Jc 7d]
+Dealt to MEHDI [Js Jd]
+Dealt to LIL GUPPY [4d 4c]
+Dealt to OMAR [4h 3c]
+Dealt to MIKE [Qd 8d]
+Dealt to RONNIE [Ac 7c]
+DUSTI: raises 6000 to 6000
+KENNY: folds
+MEHDI: raises 17000 to 17000
+OMAR: folds
+JOON: folds
+LIL GUPPY: folds
+MIKE: folds
+RONNIE: folds
+DUSTI: folds
+*** SUMMARY ***
+Seat 1: DUSTI showed [Qs Ts]
+Seat 2: KENNY showed [Jc 7d]
+Seat 3: MEHDI showed [Js Jd]
+Seat 4: LIL GUPPY showed [4d 4c]
+Seat 5: OMAR showed [4h 3c]
+Seat 6: MIKE showed [Qd 8d]
+Seat 7: JOON
+Seat 8: RONNIE showed [Ac 7c]
+
+PokerStars Hand #npjGndkElUQ-0078: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 12778s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KENNY (53000 in chips)
+Seat 2: MEHDI (157000 in chips)
+Seat 3: LIL GUPPY (26600 in chips)
+Seat 4: OMAR (123500 in chips)
+Seat 5: MIKE (28500 in chips)
+Seat 6: JOON (162000 in chips)
+Seat 7: RONNIE (90500 in chips)
+Seat 8: DUSTI (55500 in chips)
+DUSTI: posts the ante 3000
+RONNIE: posts small blind 1500
+DUSTI: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to KENNY [Qc 2c]
+Dealt to LIL GUPPY [5h 3s]
+Dealt to OMAR [Kc 3c]
+Dealt to MIKE [As 7h]
+Dealt to JOON [Tc 8c]
+Dealt to RONNIE [Jc 3h]
+Dealt to DUSTI [Jd 8d]
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+MIKE: folds
+JOON: raises 6500 to 6500
+RONNIE: folds
+DUSTI: calls 3500
+*** FLOP *** [9d 7c Ac]
+DUSTI: checks
+JOON: bets 6000
+DUSTI: calls 6000
+*** TURN *** [9d 7c Ac] [9s]
+DUSTI: checks
+JOON: bets 18000
+DUSTI: folds
+*** SUMMARY ***
+Board [9d 7c Ac 9s]
+Seat 1: KENNY showed [Qc 2c]
+Seat 2: MEHDI
+Seat 3: LIL GUPPY showed [5h 3s]
+Seat 4: OMAR showed [Kc 3c]
+Seat 5: MIKE showed [As 7h]
+Seat 6: JOON showed [Tc 8c]
+Seat 7: RONNIE showed [Jc 3h]
+Seat 8: DUSTI showed [Jd 8d]
+
+PokerStars Hand #npjGndkElUQ-0079: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13263s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: OMAR (158500 in chips)
+Seat 2: JOON (179000 in chips)
+Seat 3: BURGER KING (92500 in chips)
+Seat 4: RONNIE (89000 in chips)
+Seat 5: DUSTI (60000 in chips)
+Seat 6: KENNY (26000 in chips)
+Seat 7: MEHDI (154000 in chips)
+Seat 8: LIL GUPPY (26600 in chips)
+LIL GUPPY: posts the ante 3000
+MEHDI: posts small blind 1500
+LIL GUPPY: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to OMAR [9d 6s]
+Dealt to JOON [Ad 4c]
+Dealt to BURGER KING [7h 4h]
+Dealt to RONNIE [6d 3c]
+Dealt to DUSTI [Kc 3d]
+Dealt to KENNY [Qc 7d]
+Dealt to MEHDI [Th 2c]
+Dealt to LIL GUPPY [6h 5d]
+OMAR: folds
+JOON: folds
+BURGER KING: folds
+RONNIE: folds
+DUSTI: folds
+KENNY: folds
+MEHDI: raises 8000 to 8000
+LIL GUPPY: calls 5000
+*** FLOP *** [2s 7c Qd]
+MEHDI: bets 7000
+LIL GUPPY: folds
+*** SUMMARY ***
+Board [2s 7c Qd]
+Seat 1: OMAR showed [9d 6s]
+Seat 2: JOON showed [Ad 4c]
+Seat 3: BURGER KING showed [7h 4h]
+Seat 4: RONNIE showed [6d 3c]
+Seat 5: DUSTI showed [Kc 3d]
+Seat 6: KENNY showed [Qc 7d]
+Seat 7: MEHDI showed [Th 2c]
+Seat 8: LIL GUPPY showed [6h 5d]
+
+PokerStars Hand #npjGndkElUQ-0080: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13381s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOON (179000 in chips)
+Seat 2: BURGER KING (92500 in chips)
+Seat 3: RONNIE (89000 in chips)
+Seat 4: DUSTI (60000 in chips)
+Seat 5: KENNY (26000 in chips)
+Seat 6: MEHDI (165000 in chips)
+Seat 7: LIL GUPPY (15600 in chips)
+Seat 8: OMAR (158500 in chips)
+OMAR: posts the ante 3000
+LIL GUPPY: posts small blind 1500
+OMAR: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to JOON [Ad Qd]
+Dealt to BURGER KING [Kd 5s]
+Dealt to RONNIE [Ac 7s]
+Dealt to DUSTI [Tc 6s]
+Dealt to KENNY [8d 6d]
+Dealt to MEHDI [7h 4c]
+Dealt to LIL GUPPY [7d 2d]
+Dealt to OMAR [Qh Js]
+JOON: raises 6500 to 6500
+BURGER KING: folds
+RONNIE: folds
+MEHDI: folds
+DUSTI: folds
+KENNY: folds
+LIL GUPPY: folds
+OMAR: raises 30000 to 30000
+JOON: folds
+*** SUMMARY ***
+Seat 1: JOON showed [Ad Qd]
+Seat 2: BURGER KING showed [Kd 5s]
+Seat 3: RONNIE showed [Ac 7s]
+Seat 4: DUSTI showed [Tc 6s]
+Seat 5: KENNY showed [8d 6d]
+Seat 6: MEHDI showed [7h 4c]
+Seat 7: LIL GUPPY showed [7d 2d]
+Seat 8: OMAR showed [Qh Js]
+
+PokerStars Hand #npjGndkElUQ-0081: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13482s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BURGER KING (92500 in chips)
+Seat 2: RONNIE (89000 in chips)
+Seat 3: DUSTI (60000 in chips)
+Seat 4: KENNY (26000 in chips)
+Seat 5: MEHDI (165000 in chips)
+Seat 6: LIL GUPPY (14100 in chips)
+Seat 7: OMAR (166500 in chips)
+Seat 8: JOON (172500 in chips)
+JOON: posts the ante 3000
+OMAR: posts small blind 1500
+JOON: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to BURGER KING [Qh Qd]
+Dealt to RONNIE [5s 3c]
+Dealt to DUSTI [Js 8c]
+Dealt to KENNY [As 3s]
+Dealt to MEHDI [6d 4c]
+Dealt to LIL GUPPY [Qs Ts]
+Dealt to OMAR [9h 2s]
+Dealt to JOON [6s 5c]
+BURGER KING: raises 6000 to 6000
+RONNIE: folds
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: calls 6000
+DUSTI: folds
+LIL GUPPY: raises 14100 to 14100 and is all-in
+OMAR: folds
+JOON: folds
+BURGER KING: calls 8100
+*** FLOP *** [9d 6c Kh]
+BURGER KING: checks
+*** TURN *** [9d 6c Kh] [3h]
+BURGER KING: checks
+*** RIVER *** [9d 6c Kh 3h] [Jh]
+BURGER KING: checks
+*** SUMMARY ***
+Board [9d 6c Kh 3h Jh]
+Seat 1: BURGER KING showed [Qh Qd]
+Seat 2: RONNIE showed [5s 3c]
+Seat 3: DUSTI showed [Js 8c]
+Seat 4: KENNY showed [As 3s]
+Seat 5: MEHDI showed [6d 4c]
+Seat 6: LIL GUPPY showed [Qs Ts]
+Seat 7: OMAR showed [9h 2s]
+Seat 8: JOON showed [6s 5c]
+
+PokerStars Hand #npjGndkElUQ-0082: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13568s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RONNIE (89000 in chips)
+Seat 2: DUSTI (60000 in chips)
+Seat 3: KENNY (26000 in chips)
+Seat 4: MEHDI (165000 in chips)
+Seat 5: LIL GUPPY (35500 in chips)
+Seat 6: OMAR (165000 in chips)
+Seat 7: JOON (166500 in chips)
+Seat 8: BURGER KING (78400 in chips)
+BURGER KING: posts the ante 3000
+JOON: posts small blind 1500
+BURGER KING: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RONNIE [Qs 5h]
+Dealt to DUSTI [5s 3c]
+Dealt to KENNY [7h 4c]
+Dealt to MEHDI [Td 2h]
+Dealt to LIL GUPPY [Jh Tc]
+Dealt to OMAR [4d 3h]
+Dealt to JOON [Kc Jc]
+Dealt to BURGER KING [Ts Th]
+RONNIE: folds
+DUSTI: folds
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+JOON: raises 7000 to 7000
+BURGER KING: raises 75400 to 75400 and is all-in
+JOON: folds
+*** SUMMARY ***
+Seat 1: RONNIE showed [Qs 5h]
+Seat 2: DUSTI showed [5s 3c]
+Seat 3: KENNY showed [7h 4c]
+Seat 4: MEHDI showed [Td 2h]
+Seat 5: LIL GUPPY showed [Jh Tc]
+Seat 6: OMAR showed [4d 3h]
+Seat 7: JOON showed [Kc Jc]
+Seat 8: BURGER KING showed [Ts Th]
+
+PokerStars Hand #npjGndkElUQ-0083: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13658s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: DUSTI (60000 in chips)
+Seat 2: KENNY (26000 in chips)
+Seat 3: MEHDI (165000 in chips)
+Seat 4: LIL GUPPY (35500 in chips)
+Seat 5: OMAR (165000 in chips)
+Seat 6: JOON (159500 in chips)
+Seat 7: BURGER KING (85000 in chips)
+Seat 8: RONNIE (89000 in chips)
+RONNIE: posts the ante 3000
+BURGER KING: posts small blind 1500
+RONNIE: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to DUSTI [8h 5h]
+Dealt to KENNY [Kc 7s]
+Dealt to MEHDI [Kh 9c]
+Dealt to LIL GUPPY [Js 4h]
+Dealt to OMAR [Tc 3s]
+Dealt to JOON [As Ac]
+Dealt to BURGER KING [Jd 7h]
+Dealt to RONNIE [Jh 5c]
+DUSTI: folds
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+JOON: raises 6500 to 6500
+BURGER KING: folds
+RONNIE: folds
+*** SUMMARY ***
+Seat 1: DUSTI showed [8h 5h]
+Seat 2: KENNY showed [Kc 7s]
+Seat 3: MEHDI showed [Kh 9c]
+Seat 4: LIL GUPPY showed [Js 4h]
+Seat 5: OMAR showed [Tc 3s]
+Seat 6: JOON showed [As Ac]
+Seat 7: BURGER KING showed [Jd 7h]
+Seat 8: RONNIE showed [Jh 5c]
+
+PokerStars Hand #npjGndkElUQ-0084: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13725s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KENNY (26000 in chips)
+Seat 2: MEHDI (165000 in chips)
+Seat 3: LIL GUPPY (35500 in chips)
+Seat 4: OMAR (165000 in chips)
+Seat 5: JOON (167000 in chips)
+Seat 6: BURGER KING (83500 in chips)
+Seat 7: RONNIE (83000 in chips)
+Seat 8: DUSTI (60000 in chips)
+DUSTI: posts the ante 3000
+RONNIE: posts small blind 1500
+DUSTI: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to KENNY [9c 6c]
+Dealt to MEHDI [9h 5s]
+Dealt to LIL GUPPY [8h 2h]
+Dealt to OMAR [5c 3c]
+Dealt to JOON [7d 4c]
+Dealt to BURGER KING [Ts 4s]
+Dealt to RONNIE [Tc 5h]
+Dealt to DUSTI [Kd Jc]
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+JOON: folds
+BURGER KING: folds
+RONNIE: calls 1500
+DUSTI: raises 10000 to 10000
+RONNIE: folds
+*** SUMMARY ***
+Seat 1: KENNY showed [9c 6c]
+Seat 2: MEHDI showed [9h 5s]
+Seat 3: LIL GUPPY showed [8h 2h]
+Seat 4: OMAR showed [5c 3c]
+Seat 5: JOON showed [7d 4c]
+Seat 6: BURGER KING showed [Ts 4s]
+Seat 7: RONNIE showed [Tc 5h]
+Seat 8: DUSTI showed [Kd Jc]
+
+PokerStars Hand #npjGndkElUQ-0085: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13798s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MEHDI (165000 in chips)
+Seat 2: LIL GUPPY (35500 in chips)
+Seat 3: OMAR (165000 in chips)
+Seat 4: JOON (167000 in chips)
+Seat 5: BURGER KING (83500 in chips)
+Seat 6: RONNIE (80000 in chips)
+Seat 7: DUSTI (63000 in chips)
+Seat 8: KENNY (26000 in chips)
+KENNY: posts the ante 3000
+DUSTI: posts small blind 1500
+KENNY: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to MEHDI [Ks 7h]
+Dealt to LIL GUPPY [5h 2s]
+Dealt to OMAR [Ts 9d]
+Dealt to JOON [8c 5c]
+Dealt to BURGER KING [4h 2d]
+Dealt to RONNIE [Kd Qh]
+Dealt to DUSTI [Kh 6h]
+Dealt to KENNY [9h 5d]
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+JOON: folds
+BURGER KING: folds
+RONNIE: raises 8000 to 8000
+DUSTI: folds
+KENNY: folds
+*** SUMMARY ***
+Seat 1: MEHDI showed [Ks 7h]
+Seat 2: LIL GUPPY showed [5h 2s]
+Seat 3: OMAR showed [Ts 9d]
+Seat 4: JOON showed [8c 5c]
+Seat 5: BURGER KING showed [4h 2d]
+Seat 6: RONNIE showed [Kd Qh]
+Seat 7: DUSTI showed [Kh 6h]
+Seat 8: KENNY showed [9h 5d]
+
+PokerStars Hand #npjGndkElUQ-0086: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 13878s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: LIL GUPPY (35500 in chips)
+Seat 2: OMAR (165000 in chips)
+Seat 3: JOON (167000 in chips)
+Seat 4: BURGER KING (83500 in chips)
+Seat 5: RONNIE (87500 in chips)
+Seat 6: DUSTI (61500 in chips)
+Seat 7: KENNY (20000 in chips)
+Seat 8: MEHDI (165000 in chips)
+MEHDI: posts the ante 3000
+KENNY: posts small blind 1500
+MEHDI: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to LIL GUPPY [Th 8s]
+Dealt to JOON [4s 3h]
+Dealt to BURGER KING [9c 5c]
+Dealt to DUSTI [Ks Jd]
+Dealt to KENNY [7d 4d]
+Dealt to MEHDI [Kc 9h]
+LIL GUPPY: folds
+OMAR: folds
+JOON: folds
+BURGER KING: folds
+RONNIE: folds
+DUSTI: raises 8000 to 8000
+KENNY: folds
+MEHDI: calls 5000
+*** FLOP *** [8d 2h 5h]
+MEHDI: bets 7000
+DUSTI: calls 7000
+*** TURN *** [8d 2h 5h] [3c]
+MEHDI: bets 12000
+DUSTI: folds
+*** SUMMARY ***
+Board [8d 2h 5h 3c]
+Seat 1: LIL GUPPY showed [Th 8s]
+Seat 2: OMAR
+Seat 3: JOON showed [4s 3h]
+Seat 4: BURGER KING showed [9c 5c]
+Seat 5: RONNIE
+Seat 6: DUSTI showed [Ks Jd]
+Seat 7: KENNY showed [7d 4d]
+Seat 8: MEHDI showed [Kc 9h]
+
+PokerStars Hand #npjGndkElUQ-0087: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 14014s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: OMAR (165000 in chips)
+Seat 2: JOON (167000 in chips)
+Seat 3: BURGER KING (83500 in chips)
+Seat 4: RONNIE (87500 in chips)
+Seat 5: DUSTI (46500 in chips)
+Seat 6: KENNY (18500 in chips)
+Seat 7: MEHDI (181500 in chips)
+Seat 8: LIL GUPPY (35500 in chips)
+LIL GUPPY: posts the ante 3000
+MEHDI: posts small blind 1500
+LIL GUPPY: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to OMAR [Js 2c]
+Dealt to JOON [Qs Ts]
+Dealt to BURGER KING [9s 3d]
+Dealt to RONNIE [6s 3h]
+Dealt to DUSTI [Tc 5c]
+Dealt to KENNY [Ah 9c]
+Dealt to MEHDI [Kd Qc]
+Dealt to LIL GUPPY [As Jh]
+OMAR: folds
+JOON: folds
+BURGER KING: folds
+RONNIE: folds
+DUSTI: raises 6500 to 6500
+KENNY: calls 6500
+MEHDI: calls 5000
+LIL GUPPY: raises 32500 to 32500 and is all-in
+DUSTI: folds
+KENNY: folds
+MEHDI: folds
+*** SUMMARY ***
+Seat 1: OMAR showed [Js 2c]
+Seat 2: JOON showed [Qs Ts]
+Seat 3: BURGER KING showed [9s 3d]
+Seat 4: RONNIE showed [6s 3h]
+Seat 5: DUSTI showed [Tc 5c]
+Seat 6: KENNY showed [Ah 9c]
+Seat 7: MEHDI showed [Kd Qc]
+Seat 8: LIL GUPPY showed [As Jh]
+
+PokerStars Hand #npjGndkElUQ-0088: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 14183s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOON (167000 in chips)
+Seat 2: BURGER KING (83500 in chips)
+Seat 3: RONNIE (87500 in chips)
+Seat 4: DUSTI (40000 in chips)
+Seat 5: KENNY (12000 in chips)
+Seat 6: MEHDI (175000 in chips)
+Seat 7: LIL GUPPY (55000 in chips)
+Seat 8: OMAR (165000 in chips)
+OMAR: posts the ante 3000
+LIL GUPPY: posts small blind 1500
+OMAR: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to JOON [8d 8c]
+Dealt to RONNIE [Kh 6h]
+Dealt to KENNY [7d 3s]
+Dealt to LIL GUPPY [Qh Jh]
+Dealt to OMAR [7s 2h]
+JOON: raises 6500 to 6500
+BURGER KING: folds
+RONNIE: folds
+DUSTI: folds
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+*** SUMMARY ***
+Seat 1: JOON showed [8d 8c]
+Seat 2: BURGER KING
+Seat 3: RONNIE showed [Kh 6h]
+Seat 4: DUSTI
+Seat 5: KENNY showed [7d 3s]
+Seat 6: MEHDI
+Seat 7: LIL GUPPY showed [Qh Jh]
+Seat 8: OMAR showed [7s 2h]
+
+PokerStars Hand #npjGndkElUQ-0089: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 14252s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BURGER KING (83500 in chips)
+Seat 2: RONNIE (87500 in chips)
+Seat 3: DUSTI (40000 in chips)
+Seat 4: KENNY (12000 in chips)
+Seat 5: MEHDI (175000 in chips)
+Seat 6: LIL GUPPY (53500 in chips)
+Seat 7: OMAR (159000 in chips)
+Seat 8: JOON (174500 in chips)
+JOON: posts the ante 3000
+OMAR: posts small blind 1500
+JOON: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to BURGER KING [Ts 3s]
+Dealt to RONNIE [6s 4s]
+Dealt to DUSTI [Js Jd]
+Dealt to KENNY [4h 2s]
+Dealt to MEHDI [Qc 5c]
+Dealt to LIL GUPPY [6h 2c]
+Dealt to OMAR [Qs 7h]
+Dealt to JOON [7d 3c]
+BURGER KING: folds
+RONNIE: folds
+DUSTI: raises 40000 to 40000 and is all-in
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: folds
+JOON: folds
+*** SUMMARY ***
+Seat 1: BURGER KING showed [Ts 3s]
+Seat 2: RONNIE showed [6s 4s]
+Seat 3: DUSTI showed [Js Jd]
+Seat 4: KENNY showed [4h 2s]
+Seat 5: MEHDI showed [Qc 5c]
+Seat 6: LIL GUPPY showed [6h 2c]
+Seat 7: OMAR showed [Qs 7h]
+Seat 8: JOON showed [7d 3c]
+
+PokerStars Hand #npjGndkElUQ-0090: Tournament #1, $750,000GTD Mini Main Feature Table | WSOPC | TCH Social Austin - Level I (1500/3000) - video 14303s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RONNIE (87500 in chips)
+Seat 2: DUSTI (47500 in chips)
+Seat 3: KENNY (12000 in chips)
+Seat 4: MEHDI (175000 in chips)
+Seat 5: LIL GUPPY (53500 in chips)
+Seat 6: OMAR (157500 in chips)
+Seat 7: JOON (168500 in chips)
+Seat 8: BURGER KING (83500 in chips)
+BURGER KING: posts the ante 3000
+JOON: posts small blind 1500
+BURGER KING: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RONNIE [Kc 9c]
+Dealt to DUSTI [Ac 8h]
+Dealt to KENNY [Kd 5s]
+Dealt to LIL GUPPY [Qd 6d]
+Dealt to OMAR [Jc 2c]
+Dealt to JOON [Qc 4c]
+Dealt to BURGER KING [Qh 3h]
+RONNIE: folds
+DUSTI: folds
+KENNY: folds
+MEHDI: folds
+LIL GUPPY: folds
+OMAR: calls 3000
+JOON: calls 1500
+BURGER KING: checks
+*** FLOP *** [6c 5h Th]
+JOON: checks
+BURGER KING: checks
+OMAR: checks
+*** TURN *** [6c 5h Th] [2h]
+JOON: checks
+BURGER KING: bets 6000
+OMAR: calls 6000
+JOON: folds
+*** RIVER *** [6c 5h Th 2h] [Kh]
+BURGER KING: bets 15000
+OMAR: folds
+*** SUMMARY ***
+Board [6c 5h Th 2h Kh]
+Seat 1: RONNIE showed [Kc 9c]
+Seat 2: DUSTI showed [Ac 8h]
+Seat 3: KENNY showed [Kd 5s]
+Seat 4: MEHDI
+Seat 5: LIL GUPPY showed [Qd 6d]
+Seat 6: OMAR showed [Jc 2c]
+Seat 7: JOON showed [Qc 4c]
+Seat 8: BURGER KING showed [Qh 3h]
+
