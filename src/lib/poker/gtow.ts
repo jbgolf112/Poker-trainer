@@ -1,5 +1,8 @@
 import { comboCount, HANDS_169, HANDS_BY_STRENGTH } from "./hands";
 import { bbVsSbLimp, facing3bet, facingRfi, mdaMeta, rfi, sbVsBb, stackBucket } from "./mda";
+import { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS } from "./stacks";
+
+export { nearestVerifiedStack, stacksForIcm, VERIFIED_STACKS };
 
 export type GtowAction = "fold" | "limp" | "raise" | "call" | "3bet" | "4bet" | "shove";
 
@@ -33,7 +36,84 @@ function spot(
   return { id, label, stackBb, icm, spotType, heroPos, villainPos, weighting, freqs, sizes };
 }
 
+export const PRUNE_THRESHOLD_PCT = 3;
+export const PRUNE_THRESHOLD = 0.03;
+
+function pruneFreqMap<T extends Record<string, number | undefined>>(freqs: T, threshold: number): T {
+  const entries = Object.entries(freqs).filter(([, v]) => (v ?? 0) > 0) as [string, number][];
+  if (!entries.length) return { ...freqs };
+  let best = entries[0][0];
+  let bestVal = entries[0][1];
+  for (const [action, value] of entries) {
+    if (value > bestVal) {
+      best = action;
+      bestVal = value;
+    }
+  }
+  const out = {} as T;
+  let rolled = 0;
+  for (const [action, value] of entries) {
+    if (value < threshold && action !== best) rolled += value;
+    else (out as Record<string, number>)[action] = ((out as Record<string, number>)[action] ?? 0) + value;
+  }
+  (out as Record<string, number>)[best] = ((out as Record<string, number>)[best] ?? 0) + rolled;
+  return out;
+}
+
+export function pruneFreqs<T extends Record<string, number | undefined>>(freqs: T, threshold = PRUNE_THRESHOLD_PCT): T {
+  const pruned = pruneFreqMap(freqs, threshold);
+  const out = { ...pruned };
+  for (const [action, value] of Object.entries(pruned)) {
+    if (typeof value === "number") (out as Record<string, number>)[action] = Math.round(value * 10) / 10;
+  }
+  return out;
+}
+
+export function pruneMix(mix: GtowFreq, threshold = PRUNE_THRESHOLD): GtowFreq {
+  return pruneFreqMap(mix, threshold);
+}
+
+export function pruneRange(range: Record<string, GtowFreq>): Record<string, GtowFreq> {
+  const out: Record<string, GtowFreq> = {};
+  for (const [hand, mix] of Object.entries(range)) out[hand] = pruneMix(mix);
+  return out;
+}
+
+export function playableFreqs(freqs: GtowFreq, prune: boolean): GtowFreq {
+  return prune ? pruneFreqs(freqs) : { ...freqs };
+}
+
 export const GTOW_BENCHMARKS: GtowBenchmark[] = [
+  spot("4-utg-chipev", "4bb ChipEV — UTG Unopened", 4, "chip_ev", "rfi", "UTG", "BB", { fold: 71.8, shove: 28.2 }, "Push/fold"),
+  spot("4-co-chipev", "4bb ChipEV — CO Unopened", 4, "chip_ev", "rfi", "CO", "BB", { fold: 58.8, shove: 41.2 }, "Push/fold"),
+  spot("4-btn-chipev", "4bb ChipEV — BTN Unopened", 4, "chip_ev", "rfi", "BTN", "BB", { fold: 49.8, shove: 50.2 }, "Push/fold"),
+  spot("4-sb-chipev", "4bb ChipEV — SB Unopened", 4, "chip_ev", "sb_bb", "SB", "BB", { fold: 20.2, limp: 0.0, raise: 0.4, shove: 79.4 }, "Raise 2x"),
+  spot("4-bb-btn-chipev", "4bb ChipEV — BB vs BTN All-in", 4, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 52.6, call: 47.4 }, "vs BTN all-in 4bb"),
+  spot("5-utg-chipev", "5bb ChipEV — UTG Unopened", 5, "chip_ev", "rfi", "UTG", "BB", { fold: 74.6, shove: 25.4 }, "Push/fold"),
+  spot("5-co-chipev", "5bb ChipEV — CO Unopened", 5, "chip_ev", "rfi", "CO", "BB", { fold: 60.5, shove: 39.5 }, "Push/fold"),
+  spot("5-btn-chipev", "5bb ChipEV — BTN Unopened", 5, "chip_ev", "rfi", "BTN", "BB", { fold: 52.7, shove: 47.3 }, "Push/fold"),
+  spot("5-sb-chipev", "5bb ChipEV — SB Unopened", 5, "chip_ev", "sb_bb", "SB", "BB", { fold: 23.1, limp: 0.6, raise: 0.3, shove: 76.0 }, "Raise 2x"),
+  spot("5-bb-btn-chipev", "5bb ChipEV — BB vs BTN All-in", 5, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 61.7, call: 38.3 }, "vs BTN all-in 5bb"),
+  spot("6-utg-chipev", "6bb ChipEV — UTG Unopened", 6, "chip_ev", "rfi", "UTG", "BB", { fold: 77.1, shove: 22.9 }, "Push/fold"),
+  spot("6-co-chipev", "6bb ChipEV — CO Unopened", 6, "chip_ev", "rfi", "CO", "BB", { fold: 63.7, shove: 36.3 }, "Push/fold"),
+  spot("6-btn-chipev", "6bb ChipEV — BTN Unopened", 6, "chip_ev", "rfi", "BTN", "BB", { fold: 54.1, shove: 45.9 }, "Push/fold"),
+  spot("6-sb-chipev", "6bb ChipEV — SB Unopened", 6, "chip_ev", "sb_bb", "SB", "BB", { fold: 22.5, limp: 8.6, raise: 0.1, shove: 68.8 }, "Raise 2x"),
+  spot("6-bb-btn-chipev", "6bb ChipEV — BB vs BTN All-in", 6, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 65.8, call: 34.2 }, "vs BTN all-in 6bb"),
+  spot("7-utg-chipev", "7bb ChipEV — UTG Unopened", 7, "chip_ev", "rfi", "UTG", "BB", { fold: 79.3, shove: 20.7 }, "Push/fold"),
+  spot("7-co-chipev", "7bb ChipEV — CO Unopened", 7, "chip_ev", "rfi", "CO", "BB", { fold: 65.5, shove: 34.5 }, "Push/fold"),
+  spot("7-btn-chipev", "7bb ChipEV — BTN Unopened", 7, "chip_ev", "rfi", "BTN", "BB", { fold: 55.8, shove: 44.2 }, "Push/fold"),
+  spot("7-sb-chipev", "7bb ChipEV — SB Unopened", 7, "chip_ev", "sb_bb", "SB", "BB", { fold: 22.3, limp: 13.4, shove: 64.3 }, "Push/fold + limp"),
+  spot("7-bb-btn-chipev", "7bb ChipEV — BB vs BTN All-in", 7, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 68.4, call: 31.6 }, "vs BTN all-in 7bb"),
+  spot("8-utg-chipev", "8bb ChipEV — UTG Unopened", 8, "chip_ev", "rfi", "UTG", "BB", { fold: 80.6, shove: 19.4 }, "Push/fold"),
+  spot("8-co-chipev", "8bb ChipEV — CO Unopened", 8, "chip_ev", "rfi", "CO", "BB", { fold: 66.9, shove: 33.1 }, "Push/fold"),
+  spot("8-btn-chipev", "8bb ChipEV — BTN Unopened", 8, "chip_ev", "rfi", "BTN", "BB", { fold: 58.1, shove: 41.9 }, "Push/fold"),
+  spot("8-sb-chipev", "8bb ChipEV — SB Unopened", 8, "chip_ev", "sb_bb", "SB", "BB", { fold: 22.9, limp: 16.4, shove: 60.6 }, "Push/fold + limp"),
+  spot("8-bb-btn-chipev", "8bb ChipEV — BB vs BTN All-in", 8, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 70.8, call: 29.2 }, "vs BTN all-in 8bb"),
+  spot("9-utg-chipev", "9bb ChipEV — UTG Unopened", 9, "chip_ev", "rfi", "UTG", "BB", { fold: 81.9, raise: 1.8, shove: 16.3 }, "Raise 2x"),
+  spot("9-co-chipev", "9bb ChipEV — CO Unopened", 9, "chip_ev", "rfi", "CO", "BB", { fold: 68.1, shove: 31.9 }, "Push/fold"),
+  spot("9-btn-chipev", "9bb ChipEV — BTN Unopened", 9, "chip_ev", "rfi", "BTN", "BB", { fold: 59.7, shove: 40.3 }, "Push/fold"),
+  spot("9-sb-chipev", "9bb ChipEV — SB Unopened", 9, "chip_ev", "sb_bb", "SB", "BB", { fold: 22.4, limp: 22.9, raise: 0.1, shove: 54.5 }, "Raise 2x"),
+  spot("9-bb-btn-chipev", "9bb ChipEV — BB vs BTN All-in", 9, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 71.5, call: 28.5 }, "vs BTN all-in 9bb"),
   spot("10-utg-chipev", "10bb ChipEV — UTG Unopened", 10, "chip_ev", "rfi", "UTG", "BB", { fold: 83.1, raise: 4.4, shove: 12.5 }, "Raise 2x"),
   spot("10-btn-chipev", "10bb ChipEV — BTN Unopened", 10, "chip_ev", "rfi", "BTN", "BB", { fold: 61.0, raise: 5.6, shove: 33.5 }, "Raise 2x"),
   spot("10-sb-chipev", "10bb ChipEV — SB Unopened", 10, "chip_ev", "sb_bb", "SB", "BB", { fold: 22.5, limp: 26.9, raise: 1.6, shove: 48.9 }, "Raise 2x"),
@@ -70,6 +150,9 @@ export const GTOW_BENCHMARKS: GtowBenchmark[] = [
   spot("100-sb-chipev", "100bb ChipEV — SB Unopened", 100, "chip_ev", "sb_bb", "SB", "BB", { fold: 9.6, limp: 81.4, raise: 9.0, shove: 0.0 }, "Raise 3.5x"),
   spot("100-bb-btn-chipev", "100bb ChipEV — BB vs BTN 2.5x", 100, "chip_ev", "facing_rfi", "BB", "BTN", { fold: 22.8, call: 62.8, "3bet": 14.4, shove: 0.0 }, "3-bet 13.12x"),
   spot("100-co-3bet-chipev", "100bb ChipEV — CO vs BTN 3-Bet", 100, "chip_ev", "facing_3bet", "CO", "BTN", { fold: 51.3, call: 32.2, "4bet": 16.1, shove: 0.4 }, "4-bet 22x"),
+  spot("10-utg-ft", "10bb ICM FT — UTG Unopened", 10, "final_table", "rfi", "UTG", "BB", { fold: 85.5, raise: 7.6, shove: 6.9 }, "Raise 2x · MTTGeneral_ICM8m1000PTFT"),
+  spot("10-btn-ft", "10bb ICM FT — BTN Unopened", 10, "final_table", "rfi", "BTN", "BB", { fold: 50.6, raise: 8.6, shove: 40.8 }, "Raise 2x · MTTGeneral_ICM8m1000PTFT"),
+  spot("10-sb-ft", "10bb ICM FT — SB Unopened", 10, "final_table", "sb_bb", "SB", "BB", { fold: 14.5, limp: 0.0, raise: 8.4, shove: 77.1 }, "Raise 2.25x · MTTGeneral_ICM8m1000PTFT"),
   spot("15-btn-ft", "15bb ICM FT — BTN Unopened", 15, "final_table", "rfi", "BTN", "BB", { fold: 59.8, raise: 15.9, shove: 24.3 }, "Raise 2x"),
   spot("15-sb-ft", "15bb ICM FT — SB Unopened", 15, "final_table", "sb_bb", "SB", "BB", { fold: 20.8, limp: 0.4, raise: 16.1, shove: 62.7 }, "Raise 3x"),
   spot("20-sb-ft", "20bb ICM FT — SB Unopened", 20, "final_table", "sb_bb", "SB", "BB", { fold: 17.7, limp: 27.8, raise: 17.1, shove: 37.3 }, "Raise 3x"),
@@ -229,20 +312,32 @@ export function mdaForBenchmark(benchmark: GtowBenchmark) {
   };
 }
 
-export function benchmarkPayload(benchmark: GtowBenchmark) {
+export function benchmarkPayload(benchmark: GtowBenchmark, prune = true) {
   const range = buildVerifiedRange(benchmark);
+  const playable = prune ? pruneRange(range) : range;
   const eligible = benchmark.weighting === "reach" ? openingReach(benchmark.stackBb, benchmark.heroPos) : undefined;
   const handsParsed = (mdaMeta().counts as { hands_parsed_total?: number }).hands_parsed_total ?? 0;
+  const rawFreqs = benchmark.freqs;
+  const prunedFreqs = pruneFreqs(rawFreqs);
   return {
     id: benchmark.id,
     label: benchmark.label,
+    stackBb: benchmark.stackBb,
+    icm: benchmark.icm,
+    spotType: benchmark.spotType,
+    heroPos: benchmark.heroPos,
+    villainPos: benchmark.villainPos,
     verified: true,
     source: "GTO Wizard Verified",
     weighting: benchmark.weighting,
     sizes: benchmark.sizes ?? "",
-    freqs: benchmark.freqs,
-    matrixFreqs: aggregateRange(range, eligible).pct,
+    prune,
+    freqs: prune ? prunedFreqs : rawFreqs,
+    rawFreqs,
+    prunedFreqs,
+    matrixFreqs: aggregateRange(playable, eligible).pct,
     mda: mdaForBenchmark(benchmark),
     handsParsed,
+    combos: 1326,
   };
 }

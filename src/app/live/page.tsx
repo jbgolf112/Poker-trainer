@@ -1,170 +1,223 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
+import { CardPicker, cardsToHand, type PickedCard } from "@/components/CardPicker";
 import { api } from "@/lib/client";
+import { availableActions } from "@/lib/poker/hands";
+import { VERIFIED_STACKS } from "@/lib/poker/stacks";
 
-const STAGES = ["chip_ev", "bubble", "final_table"];
-const SEATS = ["UTG", "HJ", "CO", "BTN", "SB", "BB"];
-const ARCH = ["Live Rec", "Old Tight Reg", "LAG", "Station"];
-const OPENS = ["Limp", "2.5x", "3x", "4x", "Shove"];
-const MENTAL = ["A-Game", "Tired", "Bored", "Tilted"];
-const RANKS = ["A", "K", "Q", "J", "T", "9", "8", "7", "6", "5", "4", "3", "2"];
+const STAGES = [
+  { id: "chip_ev", label: "ChipEV" },
+  { id: "bubble", label: "Bubble" },
+  { id: "final_table", label: "FT" },
+] as const;
+const SEATS = ["UTG", "UTG+1", "LJ", "HJ", "CO", "BTN", "SB", "BB"];
+const SPOTS = [
+  { id: "rfi", label: "Open / RFI" },
+  { id: "facing_rfi", label: "Facing open" },
+  { id: "facing_3bet", label: "Facing 3-bet" },
+  { id: "sb_bb", label: "SB vs BB" },
+  { id: "bb_iso", label: "BB vs limp" },
+] as const;
+
+function mapAction(spot: string, tap: "fold" | "call" | "raise" | "allin") {
+  if (tap === "allin") return "shove";
+  if (tap === "fold") return spot === "bb_iso" || spot === "cbet" ? "check" : "fold";
+  if (tap === "call") {
+    if (spot === "rfi" || spot === "sb_bb") return "limp";
+    if (spot === "bb_iso") return "check";
+    return "call";
+  }
+  if (spot === "facing_rfi") return "3bet";
+  if (spot === "facing_3bet") return "4bet";
+  if (spot === "bb_iso") return "iso";
+  return "raise";
+}
 
 export default function LivePage() {
-  const [stage, setStage] = useState("chip_ev");
+  const [step, setStep] = useState(1);
+  const [stage, setStage] = useState<(typeof STAGES)[number]["id"]>("chip_ev");
   const [stack, setStack] = useState(25);
   const [heroSeat, setHeroSeat] = useState("BTN");
   const [villainSeat, setVillainSeat] = useState("HJ");
-  const [arch, setArch] = useState("Live Rec");
-  const [open, setOpen] = useState("3x");
-  const [mental, setMental] = useState("A-Game");
-  const [c1, setC1] = useState("A");
-  const [c2, setC2] = useState("J");
-  const [suited, setSuited] = useState(false);
-  const [text, setText] = useState("25bb, tight HJ opens 3x, I'm BTN with AJo, called flop K72r");
-  const [heroAction, setHeroAction] = useState("call");
-  const [result, setResult] = useState<string>("");
+  const [spot, setSpot] = useState<(typeof SPOTS)[number]["id"]>("facing_rfi");
+  const [cards, setCards] = useState<PickedCard[]>([]);
+  const [actionTap, setActionTap] = useState<"fold" | "call" | "raise" | "allin" | "">("");
+  const [result, setResult] = useState("");
   const [why, setWhy] = useState("");
+  const [saving, setSaving] = useState(false);
 
-  const cards = c1 === c2 ? `${c1}${c2}` : `${[c1, c2].sort((a, b) => RANKS.indexOf(a) - RANKS.indexOf(b)).join("")}${c1 === c2 ? "" : suited ? "s" : "o"}`;
+  const hand = cardsToHand(cards);
+  const heroAction = actionTap ? mapAction(spot, actionTap) : "";
+  const legal = useMemo(() => availableActions(spot), [spot]);
 
-  async function parseText() {
-    const d = await api<{ parsed: Record<string, string | number> }>("/api/live", {
-      method: "POST",
-      body: JSON.stringify({ parseOnly: true, text }),
-    });
-    const p = d.parsed;
-    if (p.stackBb) setStack(Number(p.stackBb));
-    if (p.heroSeat) setHeroSeat(String(p.heroSeat));
-    if (p.villainSeat) setVillainSeat(String(p.villainSeat));
-    if (p.villainArch) setVillainArchSafe(String(p.villainArch));
-    if (p.openSize) setOpen(String(p.openSize));
-    if (p.icmStage) setStage(String(p.icmStage));
-    if (p.mentalState) setMental(String(p.mentalState));
-    if (p.heroCards) {
-      const h = String(p.heroCards);
-      setC1(h[0]);
-      setC2(h[1]);
-      setSuited(h.endsWith("s"));
+  async function save() {
+    if (!hand || !heroAction) return;
+    setSaving(true);
+    try {
+      const d = await api<{ live: { why: string; recommended: string; evLossBb: number }; gtoComparison: { gto: string; exploit: string } }>(
+        "/api/live",
+        {
+          method: "POST",
+          body: JSON.stringify({
+            icmStage: stage,
+            stackBb: stack,
+            heroSeat,
+            heroCards: hand,
+            villainSeat,
+            villainArch: "Live Rec",
+            openSize: "2.2x",
+            heroAction,
+            spotType: spot,
+            format: "live",
+            streetLog: `${stack}bb ${stage} ${heroSeat} ${spot} vs ${villainSeat} ${hand} ${heroAction}`,
+          }),
+        },
+      );
+      setWhy(d.live.why);
+      setResult(
+        `Saved. Pool ${d.gtoComparison.exploit} · GTO ${d.gtoComparison.gto} · EV loss ${Number(d.live.evLossBb).toFixed(2)}bb`,
+      );
+    } finally {
+      setSaving(false);
     }
   }
 
-  function setVillainArchSafe(v: string) {
-    setArch(v);
-  }
-
-  async function save() {
-    const d = await api<{ live: { why: string }; gtoComparison: { gto: string; exploit: string } }>("/api/live", {
-      method: "POST",
-      body: JSON.stringify({
-        text,
-        icmStage: stage,
-        stackBb: stack,
-        heroSeat,
-        heroCards: cards,
-        villainSeat,
-        villainArch: arch,
-        openSize: open,
-        mentalState: mental,
-        heroAction,
-        streetLog: text,
-      }),
-    });
-    setWhy(d.live.why);
-    setResult(`Live exploit ${d.gtoComparison.exploit} vs GTO ${d.gtoComparison.gto}. Saved to leak library.`);
-  }
-
   return (
-    <div className="stack">
-      <h1 style={{ margin: 0, fontSize: 22 }}>10-Second Live Hand Logger</h1>
-      <p className="muted">Built for iPhone between live MTT hands. Tap chips or dictate one sentence.</p>
-      <div className="card stack">
-        <div className="tiny">Quick text / dictation</div>
-        <textarea rows={3} value={text} onChange={(e) => setText(e.target.value)} />
-        <button className="btn" onClick={parseText}>
-          Parse text
-        </button>
+    <div className="stack live-logger">
+      <div>
+        <p className="tiny">Hands · 5 taps</p>
+        <h1 style={{ margin: "4px 0 0", fontSize: 26 }}>Live Hand Logger</h1>
+        <p className="muted">Stack, seat, cards, action, save. No typing between deals.</p>
       </div>
-      <div className="card stack">
-        <div className="tiny">Stage</div>
-        <div className="row">
-          {STAGES.map((s) => (
-            <button key={s} className={`chip ${stage === s ? "active" : ""}`} onClick={() => setStage(s)}>
-              {s.replace("_", " ")}
-            </button>
-          ))}
-        </div>
-        <label className="tiny">Effective stack {stack}bb</label>
-        <input type="range" min={8} max={80} value={stack} onChange={(e) => setStack(Number(e.target.value))} />
-        <div className="tiny">Hero seat</div>
-        <div className="row">
-          {SEATS.map((s) => (
-            <button key={s} className={`chip ${heroSeat === s ? "active" : ""}`} onClick={() => setHeroSeat(s)}>
-              {s}
-            </button>
-          ))}
-        </div>
-        <div className="tiny">Hero cards · tap two ranks</div>
-        <div className="row">
-          {RANKS.map((r) => (
-            <button key={`a${r}`} className={`chip ${c1 === r ? "active" : ""}`} onClick={() => setC1(r)}>
-              {r}
-            </button>
-          ))}
-        </div>
-        <div className="row">
-          {RANKS.map((r) => (
-            <button key={`b${r}`} className={`chip ${c2 === r ? "active" : ""}`} onClick={() => setC2(r)}>
-              {r}
-            </button>
-          ))}
-          <button className={`chip ${suited ? "active" : ""}`} onClick={() => setSuited((s) => !s)}>
-            {suited ? "suited" : "offsuit"}
+      <div className="step-pills">
+        {["Stack", "Seat", "Cards", "Action", "Save"].map((label, i) => (
+          <button key={label} className={`chip ${step === i + 1 ? "active" : ""}`} onClick={() => setStep(i + 1)}>
+            {i + 1}. {label}
+          </button>
+        ))}
+      </div>
+
+      {step === 1 && (
+        <div className="card stack">
+          <div className="tiny">1. Stack depth + format</div>
+          <div className="row">
+            {STAGES.map((s) => (
+              <button key={s.id} className={`chip ${stage === s.id ? "active" : ""}`} onClick={() => setStage(s.id)}>
+                {s.label}
+              </button>
+            ))}
+          </div>
+          <div className="row">
+            {VERIFIED_STACKS.map((depth) => (
+              <button key={depth} className={`chip ${stack === depth ? "active" : ""}`} onClick={() => setStack(depth)}>
+                {depth}bb
+              </button>
+            ))}
+          </div>
+          <button className="btn primary" onClick={() => setStep(2)}>
+            Next: seat & spot
           </button>
         </div>
-        <div className="tiny">Now: {cards}</div>
-        <div className="tiny">Villain seat</div>
-        <div className="row">
-          {SEATS.map((s) => (
-            <button key={s} className={`chip ${villainSeat === s ? "active" : ""}`} onClick={() => setVillainSeat(s)}>
-              {s}
-            </button>
-          ))}
+      )}
+
+      {step === 2 && (
+        <div className="card stack">
+          <div className="tiny">2. Hero position & spot</div>
+          <div className="row">
+            {SEATS.map((s) => (
+              <button key={s} className={`chip ${heroSeat === s ? "active" : ""}`} onClick={() => setHeroSeat(s)}>
+                {s}
+              </button>
+            ))}
+          </div>
+          <div className="row">
+            {SPOTS.map((s) => (
+              <button key={s.id} className={`chip ${spot === s.id ? "active" : ""}`} onClick={() => setSpot(s.id)}>
+                {s.label}
+              </button>
+            ))}
+          </div>
+          <div className="tiny">Villain</div>
+          <div className="row">
+            {SEATS.map((s) => (
+              <button key={s} className={`chip ${villainSeat === s ? "active" : ""}`} onClick={() => setVillainSeat(s)}>
+                {s}
+              </button>
+            ))}
+          </div>
+          <button className="btn primary" onClick={() => setStep(3)}>
+            Next: hole cards
+          </button>
         </div>
-        <div className="row">
-          {ARCH.map((s) => (
-            <button key={s} className={`chip ${arch === s ? "active" : ""}`} onClick={() => setArch(s)}>
-              {s}
-            </button>
-          ))}
+      )}
+
+      {step === 3 && (
+        <div className="card stack">
+          <div className="tiny">3. Tap 2 hole cards</div>
+          <CardPicker selected={cards} onChange={setCards} />
+          <p className="tiny">{hand ? `Hero ${hand}` : "Pick two cards"}</p>
+          <button className="btn primary" disabled={cards.length < 2} onClick={() => setStep(4)}>
+            Next: action
+          </button>
         </div>
-        <div className="row">
-          {OPENS.map((s) => (
-            <button key={s} className={`chip ${open === s ? "active" : ""}`} onClick={() => setOpen(s)}>
-              {s}
-            </button>
-          ))}
+      )}
+
+      {step === 4 && (
+        <div className="card stack">
+          <div className="tiny">4. Action taken · {hand}</div>
+          <div className="action-dock">
+            {(
+              [
+                ["fold", "FOLD"],
+                ["call", "CALL"],
+                ["raise", "RAISE"],
+                ["allin", "ALL-IN"],
+              ] as const
+            ).map(([id, label]) => (
+              <button
+                key={id}
+                className={id === "fold" ? "act-fold" : id === "call" ? "act-call" : id === "raise" ? "act-raise" : "act-shove"}
+                onClick={() => {
+                  setActionTap(id);
+                  setStep(5);
+                }}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+          <p className="tiny">Maps to {legal.join(" / ")} for this spot.</p>
         </div>
-        <div className="row">
-          {["fold", "call", "3bet", "raise"].map((s) => (
-            <button key={s} className={`chip ${heroAction === s ? "active" : ""}`} onClick={() => setHeroAction(s)}>
-              Hero {s}
+      )}
+
+      {step === 5 && (
+        <div className="card stack">
+          <div className="tiny">5. Save & grade</div>
+          <p>
+            {stack}bb {stage.replace("_", " ")} · {heroSeat} {spot.replace("_", " ")} vs {villainSeat} · {hand} · {actionTap || "—"}
+          </p>
+          <button className="btn primary" disabled={!hand || !heroAction || saving} onClick={save}>
+            {saving ? "Saving…" : "Save & Grade"}
+          </button>
+          {result && <div className="banner">{result}</div>}
+          {why && <div className="why">{why}</div>}
+          {result && (
+            <button
+              className="btn"
+              onClick={() => {
+                setCards([]);
+                setActionTap("");
+                setResult("");
+                setWhy("");
+                setStep(3);
+              }}
+            >
+              Log next hand
             </button>
-          ))}
+          )}
         </div>
-        <div className="row">
-          {MENTAL.map((s) => (
-            <button key={s} className={`chip ${mental === s ? "active" : ""}`} onClick={() => setMental(s)}>
-              {s}
-            </button>
-          ))}
-        </div>
-        <button className="btn primary" onClick={save}>
-          Score & save
-        </button>
-        {result && <div className="banner">{result}</div>}
-        {why && <div className="why">{why}</div>}
-      </div>
+      )}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 import { requireViewer, json } from "@/lib/auth";
+import { resolveOwnedPlayerId } from "@/lib/access";
 import { sql } from "@/lib/db";
-import { getActivePlayerId } from "@/lib/session";
 
 export const runtime = "nodejs";
 
@@ -8,7 +8,8 @@ export async function GET(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
   const url = new URL(request.url);
-  const playerId = url.searchParams.get("player") || (await getActivePlayerId());
+  const playerId = await resolveOwnedPlayerId(identity, url.searchParams.get("player"));
+  if (playerId instanceof Response) return playerId;
   const hands = await sql<{
     id: string;
     spot_type: string;
@@ -54,6 +55,22 @@ export async function GET(request: Request) {
     "select id, spot_key, box, due_at, mistakes, attempts, last_result from leitner_cards where player_id = $1 order by box asc, due_at asc",
     [playerId],
   );
+  const attempts = await sql<{ correct: boolean; ev_loss_bb: number }>(
+    "select correct, ev_loss_bb from drill_attempts where player_id = $1",
+    [playerId],
+  );
+  const grades = { best: 0, correct: 0, inaccuracy: 0, wrong: 0, blunder: 0 };
+  for (const row of attempts) {
+    const loss = Number(row.ev_loss_bb || 0);
+    if (row.correct && loss <= 0) grades.best += 1;
+    else if (row.correct) grades.correct += 1;
+    else if (loss < 0.35) grades.inaccuracy += 1;
+    else if (loss < 1.2) grades.wrong += 1;
+    else grades.blunder += 1;
+  }
+  const moves = attempts.length;
+  const mistakes = attempts.filter((row) => !row.correct).length;
+  const score = moves ? Math.round(((moves - mistakes) / moves) * 100) : 0;
 
   return json({
     playerId,
@@ -71,5 +88,13 @@ export async function GET(request: Request) {
     byMental: rank((h) => h.mental_state),
     byIcm: rank((h) => h.icm_stage),
     leitner,
+    session: {
+      hands: source.length,
+      moves,
+      mistakes,
+      score,
+      grades,
+      evLostBb: Number(attempts.reduce((sum, row) => sum + Number(row.ev_loss_bb || 0), 0).toFixed(2)),
+    },
   });
 }

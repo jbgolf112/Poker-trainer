@@ -1,9 +1,12 @@
 import { requireViewer, json } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { getActivePlayerId } from "@/lib/session";
+import { enforceWriteLimit, resolveOwnedPlayerId } from "@/lib/access";
 import { defaultConfig, gradeDecision, randomSpot, type IcmStage, type SpotSpec } from "@/lib/poker/engine";
 import { GTOW_BENCHMARKS } from "@/lib/poker/gtow";
 import { parseHand } from "@/lib/poker/hands";
+import { postflopQueue } from "@/lib/poker/postflop";
+import { multistreetQueue } from "@/lib/poker/multistreet";
+import { tableMeta, type TableKind } from "@/lib/poker/table";
 
 export const runtime = "nodejs";
 
@@ -11,9 +14,13 @@ export async function GET(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
   const url = new URL(request.url);
-  const playerId = url.searchParams.get("player") || (await getActivePlayerId());
-  const format = (url.searchParams.get("format") as "online" | "live") || "online";
+  const playerId = await resolveOwnedPlayerId(identity, url.searchParams.get("player"));
+  if (playerId instanceof Response) return playerId;
+  const table = tableMeta((url.searchParams.get("table") as TableKind) || "online_pool");
+  const format = ((url.searchParams.get("format") as "online" | "live") || table.format) as "online" | "live";
   const icm = (url.searchParams.get("icm") as IcmStage) || "chip_ev";
+  const stackParam = url.searchParams.get("stack");
+  const stackBb = stackParam ? Number(stackParam) : null;
   const leaks = await sql<{ spot_type: string; ev: number }>(
     `select spot_type, sum(ev_loss_bb) as ev from hands where player_id = $1 group by spot_type order by ev desc`,
     [playerId],
@@ -23,7 +30,7 @@ export async function GET(request: Request) {
     [playerId],
   );
   const benchIcm = icm === "final_table" || icm === "uneven_ft" ? "final_table" : icm === "bubble" ? "bubble" : "chip_ev";
-  const spots: SpotSpec[] = GTOW_BENCHMARKS.filter((b) => b.icm === benchIcm).map(
+  const spots: SpotSpec[] = GTOW_BENCHMARKS.filter((b) => b.icm === benchIcm && (stackBb == null || Math.abs(b.stackBb - stackBb) < 0.6)).map(
     (b) => ({
       spotType: b.spotType,
       heroPos: b.heroPos,
@@ -32,24 +39,36 @@ export async function GET(request: Request) {
       stackBb: b.stackBb,
       format,
       icmStage: b.icm === "final_table" ? "final_table" : b.icm === "bubble" ? "bubble" : icm,
+      opener: b.spotType === "facing_3bet" ? b.heroPos : undefined,
+      heroPrior: b.spotType === "facing_3bet" ? "open" : "none",
     }),
   );
-  for (const card of due) {
-    const [spotType, heroPos, stack, fmt] = card.spot_key.split("|");
-    spots.push({
-      spotType: (spotType as SpotSpec["spotType"]) || "rfi",
-      heroPos: heroPos || "BTN",
-      villainPos: heroPos === "BB" ? "BTN" : "CO",
-      heroHand: "AJo",
-      stackBb: Number(stack) || 28,
-      format: (fmt as "online" | "live") || format,
-      icmStage: icm,
-    });
+  if (stackBb != null && Math.abs(stackBb - 30) < 0.6) {
+    spots.unshift(...(postflopQueue(format, icm) as SpotSpec[]));
   }
-  while (spots.length < 6) spots.push(randomSpot(format, icm));
-  if (leaks[0]?.spot_type) {
-    const leakSpot = { ...randomSpot(format, icm), spotType: leaks[0].spot_type as SpotSpec["spotType"] };
-    spots.splice(Math.min(spots.length, GTOW_BENCHMARKS.length), 0, leakSpot);
+  if (stackBb != null) {
+    spots.unshift(...(multistreetQueue(format, icm, stackBb) as SpotSpec[]));
+  }
+  if (stackBb == null) {
+    for (const card of due) {
+      const [spotType, heroPos, stack, fmt] = card.spot_key.split("|");
+      spots.push({
+        spotType: (spotType as SpotSpec["spotType"]) || "rfi",
+        heroPos: heroPos || "BTN",
+        villainPos: heroPos === "BB" ? "BTN" : "CO",
+        heroHand: "AJo",
+        stackBb: Number(stack) || 28,
+        format: (fmt as "online" | "live") || format,
+        icmStage: icm,
+        opener: spotType === "facing_3bet" ? heroPos || "CO" : undefined,
+        heroPrior: spotType === "facing_3bet" ? "open" : "none",
+      });
+    }
+    while (spots.length < 6) spots.push(randomSpot(format, icm));
+    if (leaks[0]?.spot_type) {
+      const leakSpot = { ...randomSpot(format, icm), spotType: leaks[0].spot_type as SpotSpec["spotType"] };
+      spots.splice(Math.min(spots.length, GTOW_BENCHMARKS.length), 0, leakSpot);
+    }
   }
   return json({ playerId, queue: spots, due, leaks });
 }
@@ -63,11 +82,21 @@ export async function POST(request: Request) {
     heroAction: string;
     mentalState?: string;
     config?: ReturnType<typeof defaultConfig>;
+    view?: "gto" | "exploit" | "icm" | "diff";
+    rngRoll?: number | null;
+    table?: TableKind;
   };
-  const playerId = body.playerId || (await getActivePlayerId());
+  const limited = await enforceWriteLimit(request, "drills");
+  if (limited) return limited;
+  const playerId = await resolveOwnedPlayerId(identity, body.playerId);
+  if (playerId instanceof Response) return playerId;
   const hand = parseHand(body.spot.heroHand) || body.spot.heroHand;
-  const cfg = body.config ?? defaultConfig(body.spot.format, body.spot.stackBb, body.spot.icmStage);
-  const grade = gradeDecision({ ...body.spot, heroHand: hand }, body.heroAction, cfg);
+  const table = tableMeta(body.table ?? (body.spot.format === "live" ? "live_rec" : body.view === "gto" ? "gto" : "online_pool"));
+  const cfg = body.config ?? defaultConfig(table.format, body.spot.stackBb, body.spot.icmStage);
+  const grade = gradeDecision({ ...body.spot, heroHand: hand, format: table.format }, body.heroAction, cfg, {
+    view: body.view ?? table.view,
+    rngRoll: body.rngRoll,
+  });
   const id = `att-${Date.now()}-${Math.random().toString(16).slice(2)}`;
   await sql(
     `insert into drill_attempts (id, player_id, spot_key, hero_action, correct, ev_loss_bb, format, mental_state)

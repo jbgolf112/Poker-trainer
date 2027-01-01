@@ -10,6 +10,7 @@ export type MdaCell = {
 type Json = Record<string, unknown>;
 
 let cache: Json | null = null;
+let postflopCache: Json | null = null;
 
 export function loadMda(): Json {
   if (cache) return cache;
@@ -18,15 +19,67 @@ export function loadMda(): Json {
   return cache;
 }
 
+function loadPostflopMda(): Json {
+  if (postflopCache) return postflopCache;
+  const file = path.join(process.cwd(), "data", "multistreet-mda-stats.json");
+  postflopCache = JSON.parse(readFileSync(file, "utf8")) as Json;
+  return postflopCache;
+}
+
 export function mdaMeta() {
   const d = loadMda();
+  const expanded = loadPostflopMda();
+  const dataset = expanded.dataset as Json;
   return {
-    schema_version: d.schema_version,
-    generated_at: d.generated_at,
-    source: d.source,
-    counts: d.counts,
-    definitions: d.definitions,
+    schema_version: expanded.schema_version ?? d.schema_version,
+    generated_at: expanded.generated_at ?? d.generated_at,
+    source: expanded.sources ?? d.source,
+    counts: {
+      hands_seen_total: dataset.hands_seen_total,
+      hands_parsed_total: dataset.hands_parsed_total,
+      tournaments_total: dataset.tournaments_total,
+      rooms: dataset.rooms,
+    },
+    definitions: expanded.definitions ?? d.definitions,
   };
+}
+
+const STREET_FOR_STAT: Record<string, string> = {
+  flop_cbet: "flop",
+  fold_to_flop_cbet: "flop",
+  flop_check_raise: "flop",
+  turn_barrel: "turn",
+  fold_to_turn_barrel: "turn",
+  turn_delayed_cbet: "turn",
+  fold_to_turn_delayed_cbet: "turn",
+  river_triple_barrel: "river",
+  fold_to_river_triple_barrel: "river",
+};
+
+function postflopSlice(room: string, stakes: string): Json | null {
+  const pool = loadPostflopMda().pool_postflop as Json;
+  if (room !== "all" && stakes !== "all") {
+    const byRoom = (pool.by_room_and_stakes_tier as Json)[room] as Json | undefined;
+    const cell = byRoom?.[stakes] as Json | undefined;
+    if (cell) return cell;
+  }
+  if (room !== "all") return ((pool.by_room as Json)[room] as Json | undefined) ?? null;
+  if (stakes !== "all") return ((pool.by_stakes_tier as Json)[stakes] as Json | undefined) ?? null;
+  return pool.overall as Json;
+}
+
+function lookupExpandedPostflop(keys: string[], opts: { room?: string; stakes?: string }): MdaCell | null {
+  const [pot, stat, stack, ...rest] = keys;
+  const street = STREET_FOR_STAT[stat];
+  if (!pot || !stat || !stack || !street) return null;
+  const root = postflopSlice(opts.room ?? "all", opts.stakes ?? "all");
+  if (!root) return null;
+  let node: unknown = root;
+  for (const key of [pot, street, stat, "by_stack", stack, ...rest]) {
+    if (!node || typeof node !== "object") return null;
+    node = (node as Json)[key];
+  }
+  return asCell(node);
 }
 
 function sliceObj(room: string, stakes: string): Json {
@@ -78,7 +131,7 @@ export function lookup(
   let node: unknown = root;
   const pathKeys = stat === "postflop_heads_up" ? keys : [stat, ...keys];
   if (stat === "postflop_heads_up") {
-    node = (root as Json).postflop_heads_up;
+    return lookupExpandedPostflop(keys, opts);
   }
   for (const k of pathKeys) {
     if (!node || typeof node !== "object") return null;
@@ -233,8 +286,8 @@ export function onlineLocks(stackBb: number, room = "all", stakes = "all"): Pool
     sbLimp: sb?.pct.limp ?? 34.38,
     bbIso: iso?.pct.iso_raise ?? 25.36,
     openSize: 2.1,
-    ipCbet: cbet?.pct.cbet ?? 78.02,
-    foldToCbet: foldC?.pct.fold ?? 46.79,
+    ipCbet: cbet?.pct.cbet ?? 77.34,
+    foldToCbet: foldC?.pct.fold ?? 46.9,
     icmPressure: 1,
     bbFoldVsBtn: bbBtn?.pct.fold ?? 40.35,
     threeBet: btn?.pct["3bet"] ?? 6.31,
@@ -242,8 +295,8 @@ export function onlineLocks(stackBb: number, room = "all", stakes = "all"): Pool
     nFourBet: f3?.n ?? 607682,
     nSbLimp: sb?.n ?? 539283,
     nBbIso: iso?.n ?? 185383,
-    nIpCbet: cbet?.n ?? 582311,
-    nFoldToCbet: foldC?.n ?? 454222,
+    nIpCbet: cbet?.n ?? 837331,
+    nFoldToCbet: foldC?.n ?? 647277,
     nBbFold: bbBtn?.n ?? 258217,
     source: "mda",
   };

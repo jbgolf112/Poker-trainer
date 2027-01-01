@@ -19,7 +19,10 @@ import {
   stackBucket,
   type PoolLocks,
 } from "./mda";
-import { buildVerifiedRange, matchBenchmark, type GtowFreq } from "./gtow";
+import { buildVerifiedRange, matchBenchmark, pruneMix, type GtowFreq } from "./gtow";
+import { freqsForBoard, mixFromFreqs, parseCard, postflopNode, primaryAction, type Card } from "./postflop";
+import { exampleMixFor, multistreetNode, pruneMultiFreqs } from "./multistreet";
+import { poolCite } from "./multistreetPool";
 
 export type Format = "online" | "live";
 export type IcmStage = "chip_ev" | "early" | "mid" | "bubble" | "final_table" | "uneven_ft";
@@ -31,7 +34,45 @@ export type SpotType =
   | "bb_iso"
   | "cbet"
   | "vs_cbet";
-export type Action = "fold" | "check" | "call" | "limp" | "raise" | "3bet" | "4bet" | "shove" | "cbet" | "iso";
+export type Action =
+  | "fold"
+  | "check"
+  | "call"
+  | "limp"
+  | "raise"
+  | "3bet"
+  | "4bet"
+  | "shove"
+  | "cbet"
+  | "iso"
+  | "bet_1.4"
+  | "bet_2.2"
+  | "bet_3.4"
+  | "bet_3.7"
+  | "bet_5.4"
+  | "bet_6.4"
+  | "bet_9"
+  | "bet_13.5"
+  | "raise_3.5"
+  | "raise_5.6"
+  | "raise_8.5"
+  | "raise_13.6"
+  | "bet_3"
+  | "bet_8.9"
+  | "bet_1.5"
+  | "bet_6.6"
+  | "bet_1.8"
+  | "bet_1.9"
+  | "bet_10.8"
+  | "bet_6.2"
+  | "bet_1.1"
+  | "bet_5.1"
+  | "raise_8.3"
+  | "raise_5"
+  | "raise_8.7"
+  | "raise_3.8"
+  | "raise_23.3"
+  | "raise_4";
 export type ViewMode = "gto" | "icm" | "exploit" | "diff";
 
 export type Mix = Partial<Record<Action, number>>;
@@ -39,6 +80,8 @@ export type Mix = Partial<Record<Action, number>>;
 export type StrategyCell = {
   hand: string;
   mix: Mix;
+  gtoMix?: Mix;
+  icmMix?: Mix;
   primary: Action;
   gto: Action;
   icm: Action;
@@ -72,6 +115,7 @@ export type NodeLockConfig = {
   locks: PoolLocks;
   archetypes: Record<string, Archetype>;
   killList: KillList;
+  pruneBelow3?: boolean;
   room?: string;
   stakes?: string;
 };
@@ -86,6 +130,15 @@ export type SpotSpec = {
   icmStage: IcmStage;
   potBb?: number;
   openSize?: number;
+  nodeId?: string;
+  opener?: string;
+  line?: "3bp" | "srp" | "limp";
+  heroPrior?: "none" | "open" | "call" | "3bet" | "4bet" | "limp";
+  street?: "preflop" | "flop" | "turn" | "river";
+  board?: string[];
+  texture?: string;
+  heroCardsExact?: string[];
+  villainCardsExact?: string[];
 };
 
 export const DEFAULT_KILL: KillList = {
@@ -130,12 +183,17 @@ function mixFromVerified(freq: GtowFreq | undefined): Mix {
   return mix;
 }
 
+function pruneOn(cfg: NodeLockConfig) {
+  return cfg.pruneBelow3 !== false;
+}
+
 function verifiedFor(spot: SpotSpec, mode: "gto" | "icm" | "exploit", cfg: NodeLockConfig) {
   if (mode === "exploit") return null;
   const icmStage = mode === "gto" ? "chip_ev" : cfg.icmStage;
   const benchmark = matchBenchmark({ ...spot, icmStage });
   if (!benchmark) return null;
-  return buildVerifiedRange(benchmark)[spot.heroHand] ?? { fold: 1 };
+  const mix = buildVerifiedRange(benchmark)[spot.heroHand] ?? { fold: 1 };
+  return pruneOn(cfg) ? pruneMix(mix) : mix;
 }
 
 function primaryOf(mix: Mix): Action {
@@ -238,6 +296,7 @@ export function defaultConfig(format: Format, stackBb: number, icmStage: IcmStag
     locks,
     archetypes,
     killList: { ...DEFAULT_KILL, includeLiveTrees: format === "live" },
+    pruneBelow3: true,
     room,
     stakes,
   };
@@ -251,7 +310,7 @@ function openFreq(pos: string, stackBb: number, format: Format, exploit: boolean
   if (exploit) {
     if (format === "online") {
       if (pos === "BTN" || pos === "CO" || pos === "SB") f += Math.max(0, (locks.bbFoldVsBtn - 38) / 200);
-      if (pos === "BTN") f += 0.04;
+      if (pos === "BTN") f += 0.06;
     } else {
       if (locks.openSize >= 3) f -= 0.03;
       if (pos === "BTN") f += 0.02;
@@ -285,7 +344,12 @@ function gtoActionFor(
     const shoveBand = spot.stackBb <= 14;
     const inRange = openSet.has(hand) || s > 1 - freq;
     if (spot.spotType === "sb_bb" && mode === "exploit" && cfg.format === "online" && locks.sbLimp > 30) {
-      // Pool limps too much; solver-like raise-or-fold still preferred, but iso value rises later.
+      if (s > 0.36 && s < 0.64 && cat !== "pairs") {
+        ev.limp = 0.09;
+        ev.raise = 0.03;
+        ev.fold = 0;
+        return { mix: simplify({ limp: 0.7, raise: 0.12, fold: 0.18 }, cfg.killList.simplifyMixed), ev };
+      }
     }
     if (spot.spotType === "sb_bb" && mode === "gto" && spot.stackBb >= 18 && spot.stackBb <= 40 && s > 0.42 && s < 0.58 && cat !== "pairs") {
       return { mix: simplify({ limp: 0.55, raise: 0.25, fold: 0.2 }, cfg.killList.simplifyMixed && mode !== "gto"), ev: { limp: 0.04, raise: 0.03, fold: 0 } };
@@ -341,6 +405,11 @@ function gtoActionFor(
         threeBet += Math.max(0, (locks.foldTo3bet - 40) / 180);
         threeBet += Math.max(0, (4 - locks.fourBetNonAi) / 80);
         if (spot.heroPos === "BB") call += 0.04;
+        if (spot.heroPos === "BB" && spot.villainPos === "BTN") {
+          threeBet = Math.max(0.04, threeBet - 0.03);
+          call += 0.05;
+        }
+        if (spot.heroPos === "BTN") threeBet += 0.04;
       } else {
         threeBet = Math.max(0.035, threeBet - 0.03);
         call += 0.02;
@@ -437,11 +506,59 @@ function gtoActionFor(
     if (continueSet.has(hand)) return { mix: { call: 1 }, ev: { call: 0.05, raise: -0.04, fold: 0 } };
   }
   if (s > 0.78) return { mix: { raise: 1 }, ev: { raise: 0.3, call: 0.18, fold: 0 } };
-  if (continueSet.has(hand) || s > 0.5) return { mix: { call: 1 }, ev: { call: 0.08, fold: 0 } };
+  if (mode === "exploit" && cfg.format === "online" && locks.ipCbet >= 75 && s > 0.52 && s < 0.74) {
+    return { mix: { raise: 0.55, call: 0.45 }, ev: { raise: 0.16, call: 0.1, fold: 0 } };
+  }
+  if (continueSet.has(hand) || s > 0.46) return { mix: { call: 1 }, ev: { call: 0.08, fold: 0 } };
   return { mix: { fold: 1 }, ev: { fold: 0, call: -0.1 } };
 }
 
+function postflopBoard(spot: Omit<SpotSpec, "heroHand">): Card[] {
+  return (spot.board ?? []).map(parseCard).filter((c): c is Card => Boolean(c));
+}
+
+function postflopMix(spot: Omit<SpotSpec, "heroHand"> & { heroCardsExact?: string[] }, cfg: NodeLockConfig) {
+  const multi = multistreetNode(spot.nodeId);
+  if (multi) {
+    const example = exampleMixFor(multi, spot.heroCardsExact);
+    const raw = example ?? multi.freqs;
+    const freqs = pruneOn(cfg) ? pruneMultiFreqs(raw) : { ...raw };
+    const mix = mixFromFreqs(freqs) as Mix;
+    const primary = primaryAction(freqs) as Action;
+    return {
+      node: { id: multi.id, label: multi.label, overall: multi.freqs },
+      picked: { bucket: example ? "Per-combo example" : "Range-level", freqs, raw },
+      mix,
+      primary,
+      multi,
+      example: Boolean(example),
+    };
+  }
+  const node = postflopNode(spot.nodeId);
+  if (!node) return null;
+  const board = postflopBoard(spot);
+  const picked = board.length === 3 ? freqsForBoard(node, board, pruneOn(cfg)) : { bucket: "Overall" as const, freqs: node.overall, raw: node.overall };
+  const mix = mixFromFreqs(picked.freqs) as Mix;
+  const primary = primaryAction(picked.freqs) as Action;
+  return { node, picked, mix, primary, multi: null, example: false };
+}
+
 export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfig) {
+  const post = postflopMix(spot, cfg);
+  if (post) {
+    return HANDS_169.map((hand) => ({
+      hand,
+      mix: post.mix,
+      gtoMix: post.mix,
+      icmMix: post.mix,
+      primary: post.primary,
+      gto: post.primary,
+      icm: post.primary,
+      exploit: post.primary,
+      shifted: false,
+      ev: {} as Partial<Record<Action, number>>,
+    }));
+  }
   const cells: StrategyCell[] = HANDS_169.map((hand) => {
     const spec = { ...spot, heroHand: hand };
     const gtoVerified = verifiedFor(spec, "gto", cfg);
@@ -455,6 +572,8 @@ export function buildMatrix(spot: Omit<SpotSpec, "heroHand">, cfg: NodeLockConfi
     return {
       hand,
       mix: exploit.mix,
+      gtoMix: gto.mix,
+      icmMix: icm.mix,
       primary: eP,
       gto: gP,
       icm: iP,
@@ -470,7 +589,8 @@ export function strategyForView(cells: StrategyCell[], view: ViewMode, baseline:
   return cells.map((c) => {
     const primary = view === "gto" ? c.gto : view === "icm" ? c.icm : c.exploit;
     const base = baseline === "icm" ? c.icm : c.gto;
-    return { ...c, primary, shifted: view === "diff" && c.exploit !== base };
+    const mix = view === "gto" ? c.gtoMix ?? c.mix : c.mix;
+    return { ...c, mix, primary, shifted: view === "diff" && c.exploit !== base };
   });
 }
 
@@ -505,7 +625,7 @@ function citeOnline(cfg: NodeLockConfig, spot: SpotSpec): string {
       return `Online SRP ${postStack} IP c-bet ${cbet.pct.cbet.toFixed(1)}% (n=${cbet.n.toLocaleString()}); OOP defenders fold ${fold.pct.fold.toFixed(1)}% (n=${fold.n.toLocaleString()}).`;
     }
   }
-  return "Online exploit uses the full-year 2026 6,800,807-hand MDA baseline.";
+  return "Online pool habit uses the 10,288,800-hand, 12-room 2026 MDA baseline.";
 }
 
 export function coachWhy(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig, cell: StrategyCell): string {
@@ -534,27 +654,95 @@ export function coachWhy(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig
   return `${spot.heroHand} should ${rec} here (GTO baseline ${gto}). You chose ${heroAction}. ${liveNote}`;
 }
 
-export function gradeDecision(spot: SpotSpec, heroAction: string, cfg: NodeLockConfig) {
+export function gradeDecision(
+  spot: SpotSpec,
+  heroAction: string,
+  cfg: NodeLockConfig,
+  opts?: { view?: ViewMode; rngRoll?: number | null },
+) {
+  const post = postflopMix(spot, cfg);
+  if (post) {
+    const mix = post.mix;
+    const recBase = post.primary;
+    const rolled =
+      opts?.rngRoll != null && Number.isFinite(opts.rngRoll) ? actionFromRollSafe(mix, Number(opts.rngRoll)) : null;
+    const rec = (rolled as Action | null) ?? recBase;
+    const mixed = Object.values(mix).filter((v) => (v ?? 0) > 0).length > 1;
+    const correct = rolled ? heroAction === rec : heroAction === recBase || (mix[heroAction as Action] ?? 0) >= 0.35;
+    const freqLine = Object.entries(post.picked.freqs)
+      .filter(([, v]) => Number(v) > 0)
+      .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+      .join(" · ");
+    const why = post.multi
+      ? `GTO Wizard Study · ${post.node.label} · ${post.example ? "per-combo Summary tab mix for this exact hand" : "range-level baseline, not a per-hand solver mix"}: ${freqLine}.${
+          post.multi.ev != null ? ` Node EV ${post.multi.ev}.` : ""
+        } ${poolCite(post.multi.id)}${rolled ? ` RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} node to ${rec}.` : ""}`
+      : `GTO Wizard 1,755-flop LAG-IP report · ${post.node.label} · ${spot.texture ?? post.picked.bucket}: ${freqLine}. These are range-weighted texture frequencies, not combo-level mixes.${
+          rolled ? ` RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} node to ${rec}.` : ""
+        }`;
+    return {
+      correct,
+      recommended: rec,
+      gto: recBase,
+      icm: recBase,
+      exploit: recBase,
+      evLossBb: correct ? 0 : 0.4,
+      why,
+      mix,
+      shifted: false,
+      rngRoll: opts?.rngRoll ?? null,
+      rngAction: rolled,
+      matrix: buildMatrix(spot, cfg),
+    };
+  }
   const matrix = buildMatrix(spot, cfg);
   const cell = matrix.find((c) => c.hand === spot.heroHand) ?? matrix[0];
-  const rec = cell.exploit;
+  const view = opts?.view ?? "exploit";
+  const gtoMix = (verifiedFor(spot, "gto", cfg) ?? cell.mix) as Mix;
+  const mix = view === "gto" ? gtoMix : cell.mix;
+  const recBase = view === "gto" ? cell.gto : cell.exploit;
+  const rolled =
+    opts?.rngRoll != null && Number.isFinite(opts.rngRoll) ? actionFromRollSafe(mix, Number(opts.rngRoll)) : null;
+  const rec = (rolled as Action | null) ?? recBase;
   const gto = cell.gto;
-  const evRec = cell.ev[rec] ?? 0.1;
+  const evRec = cell.ev[rec] ?? cell.ev[recBase] ?? 0.1;
   const evHero = cell.ev[heroAction as Action] ?? (heroAction === rec ? evRec : evRec - 0.18);
   const evLoss = Math.max(0, evRec - evHero);
-  const correct = heroAction === rec || (cell.mix[heroAction as Action] ?? 0) >= 0.35;
+  const mixed = Object.values(mix).filter((v) => (v ?? 0) > 0).length > 1;
+  const correct = rolled
+    ? heroAction === rec
+    : heroAction === recBase || (mix[heroAction as Action] ?? 0) >= 0.35;
+  const why = rolled
+    ? `${coachWhy(spot, heroAction, cfg, { ...cell, exploit: recBase })} RNG ${opts?.rngRoll} maps this ${mixed ? "mixed" : "pure"} hand to ${rec}.`
+    : coachWhy(spot, heroAction, cfg, view === "gto" ? { ...cell, exploit: cell.gto } : cell);
   return {
     correct,
     recommended: rec,
     gto,
     icm: cell.icm,
-    exploit: rec,
+    exploit: cell.exploit,
     evLossBb: Number(evLoss.toFixed(3)),
-    why: coachWhy(spot, heroAction, cfg, cell),
-    mix: cell.mix,
-    shifted: rec !== gto,
+    why,
+    mix,
+    shifted: cell.exploit !== gto,
+    rngRoll: opts?.rngRoll ?? null,
+    rngAction: rolled,
     matrix,
   };
+}
+
+function actionFromRollSafe(mix: Mix | Record<string, number | undefined>, roll: number): string {
+  const entries = Object.entries(mix).filter(([, v]) => (v ?? 0) > 0) as [string, number][];
+  if (!entries.length) return "fold";
+  const normalized = entries.map(([action, value]) => [action, value > 1 ? value / 100 : value] as [string, number]);
+  const sum = normalized.reduce((a, [, v]) => a + v, 0) || 1;
+  const clamped = Math.max(0, Math.min(100, roll));
+  let cursor = 0;
+  for (const [action, value] of normalized) {
+    cursor += (value / sum) * 100;
+    if (clamped < cursor) return action;
+  }
+  return normalized[normalized.length - 1][0];
 }
 
 export function gradePaintedRange(
@@ -596,11 +784,35 @@ export { availableActions } from "./hands";
 export function randomSpot(format: Format, icmStage: IcmStage): SpotSpec {
   const spots: SpotType[] = ["rfi", "facing_rfi", "facing_3bet", "sb_bb", "bb_iso", "cbet", "vs_cbet"];
   const spotType = spots[Math.floor(Math.random() * spots.length)];
-  const stacks = [10, 14, 20, 22, 30, 40, 45, 60];
+  const stacks = [4, 5, 6, 7, 8, 9, 10, 14, 20, 22, 30, 40, 45, 60, 80, 100];
   const stackBb = stacks[Math.floor(Math.random() * stacks.length)];
   const hands = HANDS_169;
   const heroHand = hands[Math.floor(Math.random() * hands.length)];
-  const heroPos = spotType === "sb_bb" ? "SB" : spotType === "bb_iso" ? "BB" : ["UTG", "HJ", "CO", "BTN", "SB", "BB"][Math.floor(Math.random() * 6)];
-  const villainPos = heroPos === "BB" ? "BTN" : "CO";
-  return { spotType, heroPos, villainPos, heroHand, stackBb, format, icmStage, openSize: format === "live" ? 3 : 2.2 };
+  const heroPos =
+    spotType === "sb_bb"
+      ? "SB"
+      : spotType === "bb_iso"
+        ? "BB"
+        : spotType === "cbet"
+          ? "BTN"
+          : spotType === "vs_cbet"
+            ? "BB"
+            : ["UTG", "HJ", "CO", "BTN", "SB", "BB"][Math.floor(Math.random() * 6)];
+  const villainPos = heroPos === "BB" ? "BTN" : spotType === "cbet" ? "BB" : "CO";
+  const nodeId = spotType === "cbet" ? "srp_btn_cbet" : spotType === "vs_cbet" ? "srp_bb_vs_cbet" : undefined;
+  return {
+    spotType,
+    heroPos,
+    villainPos,
+    heroHand,
+    stackBb: nodeId ? 30 : stackBb,
+    format,
+    icmStage: nodeId ? "chip_ev" : icmStage,
+    openSize: format === "live" ? 3 : 2.2,
+    nodeId,
+    street: nodeId ? "flop" : "preflop",
+    opener: spotType === "facing_3bet" ? heroPos : spotType === "vs_cbet" ? "BTN" : undefined,
+    heroPrior: spotType === "facing_3bet" ? "open" : spotType === "cbet" ? "open" : spotType === "vs_cbet" ? "call" : "none",
+    line: nodeId ? "srp" : undefined,
+  };
 }

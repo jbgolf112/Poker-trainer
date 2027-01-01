@@ -15,14 +15,14 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "MTT Exploit Trainer",
-  description: "Exploitative NLH MTT trainer for Live and Online pools, built on the full-year 2026 6,800,807-hand MDA.",
+  description: "Exploitative NLH MTT trainer for Live and Online pools, built on the full-year 2026 10,288,800-hand MDA.",
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#07090d",
+  themeColor: "#121315",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

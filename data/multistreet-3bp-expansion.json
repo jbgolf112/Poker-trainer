@@ -1,0 +1,998 @@
+{
+  "source": "GTO Wizard Study (MTT General 8-max ChipEV, symmetric stacks, 0.125bb ante, 0 Power Credits spent)",
+  "created": "2026-12-27",
+  "spots": [
+    {
+      "id": "3bp-co-btn-40bb-as8d3c",
+      "title": "CO vs BTN 40bb 3-Bet Pot",
+      "potType": "3-Bet",
+      "effectiveStackBb": 40,
+      "oopPos": "CO",
+      "ipPos": "BTN",
+      "preflop": {
+        "openBb": 2.0,
+        "threeBetBb": 6.5,
+        "flopPotBb": 15.5,
+        "effectiveBehindBb": 33.5
+      },
+      "board": [
+        "As",
+        "8d",
+        "3c",
+        "Jh",
+        "4s"
+      ],
+      "mainLine": "CO checks, BTN bets 3.1bb, CO calls -> Turn Jh: CO checks, BTN bets 10.3bb, CO calls -> River 4s",
+      "streets": {
+        "flop": {
+          "cards": [
+            "As",
+            "8d",
+            "3c"
+          ],
+          "potBb": 15.5,
+          "behindBb": 33.5,
+          "oopEquityPct": 39.2,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 99.9
+            },
+            {
+              "action": "Bet 3.1bb (20%)",
+              "freqPct": 0.1
+            }
+          ],
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "Bet 3.1bb (20%)",
+                "freqPct": 79.1
+              },
+              {
+                "action": "Check",
+                "freqPct": 20.9
+              }
+            ],
+            "byCategory": {
+              "topPair": {
+                "betPct": 86.6
+              },
+              "twoPair": {
+                "betPct": 77.5
+              },
+              "secondPair": {
+                "betPct": 68.7
+              },
+              "set": {
+                "betPct": 69.1
+              },
+              "noMadeHand": {
+                "betPct": 86.7
+              },
+              "kingHigh": {
+                "betPct": 78.6
+              }
+            }
+          },
+          "oopVsBet": {
+            "summary": [
+              {
+                "action": "Raise 9.2bb",
+                "freqPct": 32.2
+              },
+              {
+                "action": "Call",
+                "freqPct": 21.1
+              },
+              {
+                "action": "Fold",
+                "freqPct": 46.6
+              }
+            ],
+            "byCategory": {
+              "topPair": {
+                "raisePct": 70.9,
+                "callPct": 29.1
+              },
+              "secondPair": {
+                "raisePct": 36.5,
+                "callPct": 63.5
+              },
+              "thirdPair": {
+                "foldPct": 23.7
+              },
+              "kingHigh": {
+                "foldPct": 89.6
+              },
+              "gutshot": {
+                "raisePct": 84.7
+              }
+            }
+          }
+        },
+        "turn": {
+          "card": "Jh",
+          "potBb": 21.7,
+          "behindBb": 30.4,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 100.0
+            }
+          ],
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "Bet 10.3bb (47%)",
+                "freqPct": 60.4
+              },
+              {
+                "action": "Check",
+                "freqPct": 39.6
+              }
+            ],
+            "byCategory": {
+              "twoPair": {
+                "betPct": 90.9
+              },
+              "topPair": {
+                "betPct": 86.8
+              },
+              "set": {
+                "betPct": 14.1
+              },
+              "secondPair": {
+                "betPct": 30.0
+              },
+              "thirdPair": {
+                "betPct": 6.4
+              },
+              "kingHigh": {
+                "betPct": 76.8
+              },
+              "noMadeHand": {
+                "betPct": 75.3
+              },
+              "oesd": {
+                "betPct": 71.6
+              },
+              "gutshot": {
+                "betPct": 80.1
+              }
+            }
+          },
+          "oopVsBet": {
+            "summary": [
+              {
+                "action": "Call",
+                "freqPct": 49.2
+              },
+              {
+                "action": "Fold",
+                "freqPct": 42.3
+              },
+              {
+                "action": "All-in 30.4bb",
+                "freqPct": 8.5
+              }
+            ],
+            "byCategory": {
+              "topPair": {
+                "callPct": 83.9
+              },
+              "twoPair": {
+                "callPct": 62.8
+              },
+              "thirdPair": {
+                "foldPct": 45.8
+              },
+              "fourthPair": {
+                "foldPct": 100.0
+              },
+              "oesd": {
+                "allInPct": 73.6
+              }
+            }
+          }
+        },
+        "river": {
+          "card": "4s",
+          "potBb": 42.3,
+          "behindBb": 20.1,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 100.0
+            }
+          ],
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "All-in 20.1bb (48%)",
+                "freqPct": 72.0
+              },
+              {
+                "action": "Check",
+                "freqPct": 28.0
+              }
+            ],
+            "byCategory": {
+              "set": {
+                "allInPct": 100.0
+              },
+              "twoPair": {
+                "allInPct": 100.0
+              },
+              "topPair": {
+                "allInPct": 98.2
+              },
+              "secondPair": {
+                "allInPct": 0.0
+              },
+              "kingHigh": {
+                "allInPct": 63.8
+              },
+              "noMadeHand": {
+                "allInPct": 49.4
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "3bp-btn-bb-30bb-jc9d6c",
+      "title": "BTN vs BB 30bb 3-Bet Pot",
+      "potType": "3-Bet",
+      "effectiveStackBb": 30,
+      "oopPos": "BB",
+      "ipPos": "BTN",
+      "preflop": {
+        "openBb": 2.0,
+        "threeBetBb": 7.5,
+        "flopPotBb": 16.5,
+        "effectiveBehindBb": 22.5
+      },
+      "board": [
+        "Jc",
+        "9d",
+        "6c",
+        "2h",
+        "Kd"
+      ],
+      "mainLine": "BB checks, BTN bets 3.3bb, BB calls -> Turn 2h: BB checks, BTN bets 7.3bb, BB calls -> River Kd",
+      "streets": {
+        "flop": {
+          "cards": [
+            "Jc",
+            "9d",
+            "6c"
+          ],
+          "potBb": 16.5,
+          "behindBb": 22.5,
+          "oopEquityPct": 46.9,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 80.1
+            },
+            {
+              "action": "All-in 22.5bb (136%)",
+              "freqPct": 19.9
+            }
+          ],
+          "oopFirstByCategory": {
+            "topPair": {
+              "allInPct": 85.3
+            },
+            "overpair": {
+              "allInPct": 23.2
+            },
+            "gutshot": {
+              "allInPct": 38.1
+            },
+            "kingHigh": {
+              "allInPct": 28.5
+            }
+          },
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "Bet 3.3bb (20%)",
+                "freqPct": 56.0
+              },
+              {
+                "action": "Check",
+                "freqPct": 44.0
+              }
+            ],
+            "byCategory": {
+              "topPair": {
+                "betPct": 92.8
+              },
+              "overpair": {
+                "betPct": 80.6
+              },
+              "secondPair": {
+                "betPct": 44.9
+              },
+              "flushDraw": {
+                "betPct": 41.6
+              },
+              "oesd": {
+                "betPct": 50.7
+              },
+              "aceHigh": {
+                "betPct": 48.3
+              }
+            }
+          },
+          "oopVsBet": {
+            "summary": [
+              {
+                "action": "Call",
+                "freqPct": 51.7
+              },
+              {
+                "action": "Fold",
+                "freqPct": 26.5
+              },
+              {
+                "action": "Raise 7.8bb",
+                "freqPct": 21.8
+              }
+            ],
+            "byCategory": {
+              "overpair": {
+                "raisePct": 80.8
+              },
+              "set": {
+                "callPct": 98.3
+              },
+              "comboDraw": {
+                "raisePct": 99.0
+              },
+              "nutFlushDraw": {
+                "callPct": 93.2
+              },
+              "aceHigh": {
+                "foldPct": 28.3
+              }
+            }
+          }
+        },
+        "turn": {
+          "card": "2h",
+          "potBb": 23.1,
+          "behindBb": 19.2,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 100.0
+            }
+          ],
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "Bet 7.3bb (32%)",
+                "freqPct": 71.7
+              },
+              {
+                "action": "Check",
+                "freqPct": 28.3
+              }
+            ],
+            "byCategory": {
+              "topPair": {
+                "betPct": 100.0
+              },
+              "twoPair": {
+                "betPct": 99.5
+              },
+              "overpair": {
+                "betPct": 82.0
+              },
+              "secondPair": {
+                "betPct": 81.8
+              },
+              "thirdPair": {
+                "betPct": 38.5
+              },
+              "aceHigh": {
+                "betPct": 48.2
+              },
+              "nutFlushDraw": {
+                "betPct": 36.3
+              },
+              "noMadeHand": {
+                "betPct": 52.6
+              }
+            }
+          },
+          "oopVsBet": {
+            "summary": [
+              {
+                "action": "Call",
+                "freqPct": 65.6
+              },
+              {
+                "action": "Fold",
+                "freqPct": 23.6
+              },
+              {
+                "action": "All-in 19.2bb",
+                "freqPct": 10.8
+              }
+            ],
+            "byCategory": {
+              "set": {
+                "callPct": 98.6
+              },
+              "overpair": {
+                "callPct": 94.2
+              },
+              "thirdPair": {
+                "callPct": 96.6
+              },
+              "gutshot": {
+                "foldPct": 98.8
+              }
+            }
+          }
+        },
+        "river": {
+          "card": "Kd",
+          "potBb": 37.7,
+          "behindBb": 11.9,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 53.5
+            },
+            {
+              "action": "All-in 11.9bb (32%)",
+              "freqPct": 46.5
+            }
+          ],
+          "oopFirstByCategory": {
+            "overpair": {
+              "allInPct": 99.5
+            },
+            "topPair": {
+              "allInPct": 87.7
+            },
+            "aceHigh": {
+              "allInPct": 36.3
+            },
+            "noMadeHand": {
+              "allInPct": 75.0
+            }
+          },
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "All-in 11.9bb (32%)",
+                "freqPct": 73.6
+              },
+              {
+                "action": "Check",
+                "freqPct": 26.4
+              }
+            ],
+            "byCategory": {
+              "straight": {
+                "allInPct": 100.0
+              },
+              "set": {
+                "allInPct": 100.0
+              },
+              "twoPair": {
+                "allInPct": 100.0
+              },
+              "topPair": {
+                "allInPct": 86.0
+              },
+              "secondPair": {
+                "allInPct": 80.1
+              },
+              "thirdPair": {
+                "allInPct": 0.0
+              },
+              "aceHigh": {
+                "allInPct": 89.5
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "3bp-hj-btn-50bb-kdqh7s",
+      "title": "HJ vs BTN 50bb 3-Bet Pot",
+      "potType": "3-Bet",
+      "effectiveStackBb": 50,
+      "oopPos": "HJ",
+      "ipPos": "BTN",
+      "preflop": {
+        "openBb": 2.0,
+        "threeBetBb": 6.5,
+        "flopPotBb": 15.5,
+        "effectiveBehindBb": 43.5
+      },
+      "board": [
+        "Kd",
+        "Qh",
+        "7s",
+        "4c",
+        "9d"
+      ],
+      "mainLine": "HJ checks, BTN bets 3.1bb, HJ calls -> Turn 4c: HJ checks, BTN bets 12.7bb, HJ calls -> River 9d",
+      "streets": {
+        "flop": {
+          "cards": [
+            "Kd",
+            "Qh",
+            "7s"
+          ],
+          "potBb": 15.5,
+          "behindBb": 43.5,
+          "oopEquityPct": 38.8,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 100.0
+            }
+          ],
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "Bet 3.1bb (20%)",
+                "freqPct": 100.0
+              }
+            ]
+          },
+          "oopVsBet": {
+            "summary": [
+              {
+                "action": "Call",
+                "freqPct": 44.2
+              },
+              {
+                "action": "Fold",
+                "freqPct": 42.9
+              },
+              {
+                "action": "Raise 10.5bb",
+                "freqPct": 12.9
+              }
+            ],
+            "byCategory": {
+              "set": {
+                "raisePct": 100.0
+              },
+              "twoPair": {
+                "raisePct": 49.4,
+                "callPct": 50.6
+              },
+              "topPair": {
+                "raisePct": 27.2,
+                "callPct": 72.8
+              },
+              "secondPair": {
+                "callPct": 99.9
+              },
+              "underpair": {
+                "foldPct": 86.1
+              },
+              "aceHigh": {
+                "foldPct": 53.9
+              },
+              "gutshotOrOesd": {
+                "callPct": 76.0
+              }
+            }
+          }
+        },
+        "turn": {
+          "card": "4c",
+          "potBb": 21.7,
+          "behindBb": 40.4,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 100.0
+            }
+          ],
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "Bet 12.7bb (59%)",
+                "freqPct": 66.1
+              },
+              {
+                "action": "Check",
+                "freqPct": 33.9
+              }
+            ],
+            "byCategory": {
+              "twoPair": {
+                "betPct": 100.0
+              },
+              "overpair": {
+                "betPct": 99.8
+              },
+              "topPair": {
+                "betPct": 90.4
+              },
+              "set": {
+                "betPct": 63.3
+              },
+              "secondPair": {
+                "betPct": 56.5
+              },
+              "thirdPair": {
+                "betPct": 11.8
+              },
+              "aceHigh": {
+                "betPct": 76.9
+              },
+              "gutshot": {
+                "betPct": 76.0
+              },
+              "oesd": {
+                "betPct": 45.0
+              }
+            }
+          },
+          "oopVsBet": {
+            "summary": [
+              {
+                "action": "Call",
+                "freqPct": 56.4
+              },
+              {
+                "action": "Fold",
+                "freqPct": 39.4
+              },
+              {
+                "action": "All-in 40.4bb",
+                "freqPct": 4.1
+              }
+            ],
+            "byCategory": {
+              "twoPair": {
+                "callPct": 100.0
+              },
+              "secondPair": {
+                "callPct": 100.0
+              },
+              "topPair": {
+                "callPct": 73.4
+              },
+              "thirdPair": {
+                "foldPct": 56.2
+              },
+              "fourthPair": {
+                "foldPct": 100.0
+              },
+              "underpair": {
+                "foldPct": 100.0
+              },
+              "gutshot": {
+                "foldPct": 89.0
+              }
+            }
+          }
+        },
+        "river": {
+          "card": "9d",
+          "potBb": 47.1,
+          "behindBb": 27.7,
+          "oopFirst": [
+            {
+              "action": "Check",
+              "freqPct": 100.0
+            }
+          ],
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "All-in 27.7bb (59%)",
+                "freqPct": 67.1
+              },
+              {
+                "action": "Check",
+                "freqPct": 32.9
+              }
+            ],
+            "byCategory": {
+              "straight": {
+                "allInPct": 100.0
+              },
+              "set": {
+                "allInPct": 100.0
+              },
+              "twoPair": {
+                "allInPct": 100.0
+              },
+              "overpair": {
+                "allInPct": 100.0
+              },
+              "topPair": {
+                "allInPct": 86.0
+              },
+              "secondPair": {
+                "allInPct": 0.0
+              },
+              "thirdPair": {
+                "allInPct": 0.0
+              },
+              "aceHigh": {
+                "allInPct": 73.3
+              },
+              "noMadeHand": {
+                "allInPct": 99.9
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "3bp-co-sb-25bb-9h6d4c",
+      "title": "CO vs SB 25bb 3-Bet Pot",
+      "potType": "3-Bet",
+      "effectiveStackBb": 25,
+      "oopPos": "SB",
+      "ipPos": "CO",
+      "preflop": {
+        "openBb": 2.0,
+        "threeBetBb": 6.0,
+        "flopPotBb": 14.0,
+        "effectiveBehindBb": 19.0
+      },
+      "board": [
+        "9h",
+        "6d",
+        "4c",
+        "As",
+        "2d"
+      ],
+      "mainLine": "SB bets 2.8bb, CO calls -> Turn As: SB bets 6.2bb, CO calls -> River 2d",
+      "streets": {
+        "flop": {
+          "cards": [
+            "9h",
+            "6d",
+            "4c"
+          ],
+          "potBb": 14.0,
+          "behindBb": 19.0,
+          "oopEquityPct": 53.4,
+          "oopFirst": [
+            {
+              "action": "Bet 2.8bb (20%)",
+              "freqPct": 72.8
+            },
+            {
+              "action": "Check",
+              "freqPct": 27.2
+            }
+          ],
+          "oopFirstByCategory": {
+            "set": {
+              "betPct": 92.2
+            },
+            "overpair": {
+              "betPct": 81.6
+            },
+            "secondPair": {
+              "betPct": 79.3
+            },
+            "topPair": {
+              "betPct": 74.0
+            },
+            "thirdPair": {
+              "betPct": 64.2
+            },
+            "aceHigh": {
+              "betPct": 68.5
+            },
+            "noMadeHand": {
+              "betPct": 67.9
+            }
+          },
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "Bet 2.8bb (20%)",
+                "freqPct": 55.1
+              },
+              {
+                "action": "Check",
+                "freqPct": 44.9
+              }
+            ]
+          },
+          "ipVsBet": {
+            "summary": [
+              {
+                "action": "Call",
+                "freqPct": 96.1
+              },
+              {
+                "action": "Fold",
+                "freqPct": 2.2
+              },
+              {
+                "action": "All-in 19bb",
+                "freqPct": 1.7
+              }
+            ],
+            "byCategory": {
+              "set": {
+                "callPct": 100.0
+              },
+              "overpair": {
+                "callPct": 100.0
+              },
+              "topPair": {
+                "callPct": 100.0
+              },
+              "aceHigh": {
+                "callPct": 100.0
+              },
+              "secondPair": {
+                "callPct": 90.7
+              },
+              "thirdPair": {
+                "callPct": 92.0
+              },
+              "kingHigh": {
+                "foldPct": 7.8
+              }
+            }
+          }
+        },
+        "turn": {
+          "card": "As",
+          "potBb": 19.6,
+          "behindBb": 16.2,
+          "oopFirst": [
+            {
+              "action": "Bet 6.2bb (32%)",
+              "freqPct": 81.4
+            },
+            {
+              "action": "Check",
+              "freqPct": 18.6
+            }
+          ],
+          "oopFirstByCategory": {
+            "topPair": {
+              "betPct": 96.8
+            },
+            "set": {
+              "betPct": 66.3
+            },
+            "twoPair": {
+              "betPct": 45.7
+            },
+            "secondPair": {
+              "betPct": 69.5
+            },
+            "kingHigh": {
+              "betPct": 78.1
+            },
+            "noMadeHand": {
+              "betPct": 94.8
+            }
+          },
+          "ipVsBet": {
+            "summary": [
+              {
+                "action": "Call",
+                "freqPct": 57.2
+              },
+              {
+                "action": "Fold",
+                "freqPct": 42.8
+              }
+            ],
+            "byCategory": {
+              "set": {
+                "callPct": 100.0
+              },
+              "twoPair": {
+                "callPct": 100.0
+              },
+              "topPair": {
+                "callPct": 100.0
+              },
+              "secondPair": {
+                "callPct": 86.2
+              },
+              "thirdPair": {
+                "callPct": 47.4
+              },
+              "kingHigh": {
+                "foldPct": 100.0
+              },
+              "oesd": {
+                "callPct": 100.0
+              }
+            }
+          }
+        },
+        "river": {
+          "card": "2d",
+          "potBb": 32.0,
+          "behindBb": 10.0,
+          "oopFirst": [
+            {
+              "action": "All-in 10bb (31%)",
+              "freqPct": 56.9
+            },
+            {
+              "action": "Check",
+              "freqPct": 43.1
+            }
+          ],
+          "oopFirstByCategory": {
+            "twoPair": {
+              "allInPct": 93.3
+            },
+            "set": {
+              "allInPct": 83.4
+            },
+            "topPair": {
+              "allInPct": 78.7
+            },
+            "secondPair": {
+              "allInPct": 28.4
+            },
+            "kingHigh": {
+              "allInPct": 70.3
+            },
+            "noMadeHand": {
+              "allInPct": 24.4
+            }
+          },
+          "ipVsCheck": {
+            "summary": [
+              {
+                "action": "All-in 10bb (31%)",
+                "freqPct": 75.4
+              },
+              {
+                "action": "Check",
+                "freqPct": 24.6
+              }
+            ],
+            "byCategory": {
+              "set": {
+                "allInPct": 100.0
+              },
+              "twoPair": {
+                "allInPct": 100.0
+              },
+              "topPair": {
+                "allInPct": 100.0
+              },
+              "secondPair": {
+                "allInPct": 30.3
+              },
+              "thirdPair": {
+                "allInPct": 68.4
+              },
+              "noMadeHand": {
+                "allInPct": 100.0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

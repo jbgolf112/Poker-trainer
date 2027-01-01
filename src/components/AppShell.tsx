@@ -7,37 +7,30 @@ import { api } from "@/lib/client";
 
 type Player = { id: string; name: string };
 
-const NAV = [
-  { href: "/", label: "Home" },
-  { href: "/drills", label: "Train" },
-  { href: "/workshop", label: "Lab" },
-  { href: "/live", label: "Live" },
-  { href: "/mda", label: "Pool" },
+const TABS = [
+  { href: "/", label: "Practice", match: ["/", "/drills", "/mistakes"] },
+  { href: "/spots", label: "Study", match: ["/spots", "/workshop"] },
+  { href: "/exploits", label: "Live vs Online", match: ["/exploits", "/mda"] },
+  { href: "/live", label: "Log Hand", match: ["/live", "/hands", "/library", "/upload"] },
 ];
 
-const MORE = [
-  { href: "/library", label: "Library" },
-  { href: "/upload", label: "Upload" },
-];
+function shortName(name: string) {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length === 1) return parts[0];
+  return `${parts[0]} ${parts[parts.length - 1][0]}`;
+}
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const [players, setPlayers] = useState<Player[]>([]);
-  const [active, setActive] = useState("jesse-burrell");
-  const [viewer, setViewer] = useState("");
-  const [hands, setHands] = useState(6800807);
+  const [active, setActive] = useState("");
+  const drill = path === "/drills" || path === "/";
 
   useEffect(() => {
-    api<{ players: Player[]; activePlayerId: string; viewer: { name: string } }>("/api/session")
+    api<{ players: Player[]; activePlayerId: string }>("/api/session")
       .then((d) => {
         setPlayers(d.players);
         setActive(d.activePlayerId);
-        setViewer(d.viewer?.name || "");
-      })
-      .catch(() => undefined);
-    api<{ handsParsed?: number }>("/api/ready")
-      .then((d) => {
-        if (d.handsParsed) setHands(d.handsParsed);
       })
       .catch(() => undefined);
   }, []);
@@ -49,40 +42,37 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${drill ? "drill-shell" : ""}`}>
       <header className="topbar">
-        <div className="brand">
-          <strong>MTT EXPLOIT</strong>
-          <span>Live + Online · {hands.toLocaleString()}-hand MDA {viewer ? `· ${viewer}` : ""}</span>
-        </div>
+        <Link href="/" className="brand">
+          <span className="brand-mark">W</span>
+          <strong>MTT Trainer</strong>
+        </Link>
+        <nav className="top-tabs">
+          {TABS.map((tab) => (
+            <Link key={tab.href} href={tab.href} className={tab.match.includes(path) ? "active" : ""}>
+              {tab.label}
+            </Link>
+          ))}
+        </nav>
         <div className="player-switch">
-          {players.map((p) => {
-            const first = p.name.split(" ")[0];
-            const collision = players.filter((x) => x.name.split(" ")[0] === first).length > 1;
-            const label = collision ? p.name.split(" ").slice(-1)[0] : first;
-            return (
-              <button key={p.id} className={p.id === active ? "active" : ""} onClick={() => switchPlayer(p.id)}>
-                {label}
-              </button>
-            );
-          })}
+          {players.map((p) => (
+            <button key={p.id} className={p.id === active ? "active" : ""} onClick={() => switchPlayer(p.id)}>
+              {shortName(p.name)}
+            </button>
+          ))}
         </div>
       </header>
-      <nav className="side-nav">
-        {[...NAV, ...MORE].map((n) => (
-          <Link key={n.href} href={n.href} className={path === n.href ? "active" : ""}>
-            {n.label}
-          </Link>
-        ))}
-      </nav>
       <main className="main">{children}</main>
-      <nav className="bottom-nav">
-        {NAV.map((n) => (
-          <Link key={n.href} href={n.href} className={path === n.href ? "active" : ""}>
-            {n.label}
-          </Link>
-        ))}
-      </nav>
+      {!drill && (
+        <nav className="bottom-nav">
+          {TABS.map((tab) => (
+            <Link key={tab.href} href={tab.href} className={tab.match.includes(path) ? "active" : ""}>
+              {tab.label}
+            </Link>
+          ))}
+        </nav>
+      )}
     </div>
   );
 }

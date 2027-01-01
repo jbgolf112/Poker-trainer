@@ -2,7 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { HandMatrix, type MatrixCell } from "@/components/HandMatrix";
+import { PruneToggle, StackDepthBar } from "@/components/StackDepthBar";
 import { api } from "@/lib/client";
+import { nearestVerifiedStack, VERIFIED_STACKS } from "@/lib/poker/stacks";
 import type { Archetype, KillList, NodeLockConfig } from "@/lib/poker/engine";
 
 const ARCH: Archetype[] = ["gto", "online_mda", "live_rec", "nit", "station", "icm_blind", "over_3bettor", "fit_or_fold"];
@@ -15,6 +17,8 @@ export default function WorkshopPage() {
   const [presets, setPresets] = useState<Array<{ id: string; name: string; config: NodeLockConfig }>>([]);
   const [name, setName] = useState("Kertland Live Final Table");
   const [msg, setMsg] = useState("");
+  const [showRaw, setShowRaw] = useState(false);
+  const [spotFreqs, setSpotFreqs] = useState<{ raw: Record<string, number>; pruned: Record<string, number>; label: string } | null>(null);
 
   async function boot() {
     const p = await api<{ presets: Array<{ id: string; name: string; config: NodeLockConfig }> }>("/api/presets");
@@ -45,28 +49,39 @@ export default function WorkshopPage() {
       }
     }
     if (cfg) {
-      setConfig(cfg);
-      await recalc(cfg);
+      const next = { ...cfg, pruneBelow3: cfg.pruneBelow3 !== false };
+      setConfig(next);
+      await recalc(next);
     }
   }
 
   async function recalc(cfg: NodeLockConfig) {
-    const d = await api<{ matrix: MatrixCell[] }>("/api/strategy", {
+    const snapped = nearestVerifiedStack(cfg.stackBb, [...VERIFIED_STACKS]);
+    const d = await api<{
+      matrix: MatrixCell[];
+      benchmark: { label: string; rawFreqs: Record<string, number>; prunedFreqs: Record<string, number> } | null;
+    }>("/api/strategy", {
       method: "POST",
       body: JSON.stringify({
         spot: {
           spotType: "facing_rfi",
           heroPos: "BB",
           villainPos: "BTN",
-          stackBb: cfg.stackBb,
+          stackBb: snapped,
           format: cfg.format,
           icmStage: cfg.icmStage,
         },
-        config: cfg,
+        config: { ...cfg, stackBb: snapped, pruneBelow3: cfg.pruneBelow3 !== false },
         view: "diff",
+        pruneBelow3: cfg.pruneBelow3 !== false,
       }),
     });
     setMatrix(d.matrix);
+    setSpotFreqs(
+      d.benchmark
+        ? { label: d.benchmark.label, raw: d.benchmark.rawFreqs, pruned: d.benchmark.prunedFreqs }
+        : null,
+    );
   }
 
   useEffect(() => {
@@ -110,6 +125,42 @@ export default function WorkshopPage() {
       <h1 style={{ margin: 0, fontSize: 22 }}>Node-Lock & Spot-Pruner Workshop</h1>
       <p className="muted">Lock pool frequencies, prune unrealistic solver lines, and save named presets. Jesse Kertland’s live final table is one of the built-in presets.</p>
       {msg && <div className="banner">{msg}</div>}
+      <StackDepthBar
+        stackBb={config.stackBb}
+        available={[...VERIFIED_STACKS]}
+        onChange={(stackBb) => {
+          const next = { ...config, stackBb };
+          setConfig(next);
+          recalc(next).catch(() => undefined);
+        }}
+      />
+      <PruneToggle
+        prune={config.pruneBelow3 !== false}
+        onChange={(pruneBelow3) => {
+          const next = { ...config, pruneBelow3 };
+          setConfig(next);
+          recalc(next).catch(() => undefined);
+        }}
+        showRaw={showRaw}
+        onShowRaw={setShowRaw}
+      />
+      {spotFreqs && (
+        <div className="card">
+          <h3>{spotFreqs.label}</h3>
+          <p>
+            {Object.entries(showRaw || config.pruneBelow3 === false ? spotFreqs.raw : spotFreqs.pruned)
+              .filter(([, pct]) => Number(pct) > 0)
+              .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+              .join(" · ")}
+          </p>
+          <p className="tiny">
+            Raw GTO:{" "}
+            {Object.entries(spotFreqs.raw)
+              .map(([action, pct]) => `${action} ${Number(pct).toFixed(1)}%`)
+              .join(" · ")}
+          </p>
+        </div>
+      )}
       <div className="row">
         {presets.map((p) => (
           <button
