@@ -1,0 +1,5681 @@
+PokerStars Hand #VX6QW1pHCTc-0001: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 0s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: SHAW (5195000 in chips)
+Seat 2: SIMS (4900000 in chips)
+Seat 3: VO (2515000 in chips)
+Seat 4: ANDERSON (6295000 in chips)
+Seat 5: KUMAR (5570000 in chips)
+Seat 6: DOAN (2280000 in chips)
+Seat 7: THOMAS (2420000 in chips)
+Seat 8: MZAREULOV (4850000 in chips)
+Seat 9: PHAM (4585000 in chips)
+PHAM: posts the ante 100000
+MZAREULOV: posts small blind 50000
+PHAM: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SHAW [4h 4d]
+Dealt to SIMS [9s 4s]
+Dealt to VO [4c 2h]
+Dealt to ANDERSON [8c 7h]
+Dealt to KUMAR [Ks 5c]
+Dealt to DOAN [Jh 9c]
+Dealt to THOMAS [Ad 8d]
+Dealt to MZAREULOV [Td Tc]
+Dealt to PHAM [6c 3s]
+SHAW: raises 200000 to 200000
+SIMS: folds
+VO: folds
+ANDERSON: folds
+KUMAR: folds
+DOAN: folds
+THOMAS: calls 200000
+MZAREULOV: raises 1000000 to 1000000
+PHAM: folds
+SHAW: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: SHAW showed [4h 4d]
+Seat 2: SIMS showed [9s 4s]
+Seat 3: VO showed [4c 2h]
+Seat 4: ANDERSON showed [8c 7h]
+Seat 5: KUMAR showed [Ks 5c]
+Seat 6: DOAN showed [Jh 9c]
+Seat 7: THOMAS showed [Ad 8d]
+Seat 8: MZAREULOV showed [Td Tc]
+Seat 9: PHAM showed [6c 3s]
+
+PokerStars Hand #VX6QW1pHCTc-0002: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 162s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: SIMS (4900000 in chips)
+Seat 2: VO (2515000 in chips)
+Seat 3: ANDERSON (6295000 in chips)
+Seat 4: KUMAR (5570000 in chips)
+Seat 5: DOAN (2280000 in chips)
+Seat 6: THOMAS (2220000 in chips)
+Seat 7: MZAREULOV (5450000 in chips)
+Seat 8: PHAM (4385000 in chips)
+Seat 9: SHAW (4995000 in chips)
+SHAW: posts the ante 100000
+PHAM: posts small blind 50000
+SHAW: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SIMS [Ah Th]
+Dealt to DOAN [9h 8d]
+Dealt to THOMAS [Ac 9c]
+Dealt to MZAREULOV [Jc 9s]
+Dealt to PHAM [Jd 7s]
+Dealt to SHAW [7d 2d]
+SIMS: raises 210000 to 210000
+VO: folds
+ANDERSON: folds
+KUMAR: folds
+DOAN: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: calls 110000
+*** FLOP *** [5h 6c 2h]
+SHAW: checks
+SIMS: checks
+*** TURN *** [5h 6c 2h] [7c]
+SHAW: bets 275000
+SIMS: calls 275000
+*** RIVER *** [5h 6c 2h 7c] [2c]
+SHAW: bets 1600000
+SIMS: folds
+*** SUMMARY ***
+Board [5h 6c 2h 7c 2c]
+Seat 1: SIMS showed [Ah Th]
+Seat 2: VO
+Seat 3: ANDERSON
+Seat 4: KUMAR
+Seat 5: DOAN showed [9h 8d]
+Seat 6: THOMAS showed [Ac 9c]
+Seat 7: MZAREULOV showed [Jc 9s]
+Seat 8: PHAM showed [Jd 7s]
+Seat 9: SHAW showed [7d 2d]
+
+PokerStars Hand #VX6QW1pHCTc-0003: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 412s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: VO (2515000 in chips)
+Seat 2: ANDERSON (6295000 in chips)
+Seat 3: KUMAR (5570000 in chips)
+Seat 4: DOAN (2280000 in chips)
+Seat 5: THOMAS (2220000 in chips)
+Seat 6: MZAREULOV (5450000 in chips)
+Seat 7: PHAM (4335000 in chips)
+Seat 8: SHAW (5530000 in chips)
+Seat 9: SIMS (4415000 in chips)
+SIMS: posts the ante 100000
+SHAW: posts small blind 50000
+SIMS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to VO [Qd 2c]
+Dealt to ANDERSON [Kd Jd]
+Dealt to KUMAR [6s 2d]
+Dealt to DOAN [Ad 4c]
+Dealt to THOMAS [As 5h]
+Dealt to MZAREULOV [9h 8h]
+Dealt to PHAM [Ac 8d]
+Dealt to SHAW [Kc 7s]
+Dealt to SIMS [Ah 6c]
+VO: folds
+ANDERSON: raises 200000 to 200000
+KUMAR: folds
+DOAN: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: calls 100000
+*** FLOP *** [8c 3s Kh]
+SIMS: checks
+ANDERSON: checks
+*** TURN *** [8c 3s Kh] [4d]
+SIMS: checks
+ANDERSON: bets 250000
+SIMS: folds
+*** SUMMARY ***
+Board [8c 3s Kh 4d]
+Seat 1: VO showed [Qd 2c]
+Seat 2: ANDERSON showed [Kd Jd]
+Seat 3: KUMAR showed [6s 2d]
+Seat 4: DOAN showed [Ad 4c]
+Seat 5: THOMAS showed [As 5h]
+Seat 6: MZAREULOV showed [9h 8h]
+Seat 7: PHAM showed [Ac 8d]
+Seat 8: SHAW showed [Kc 7s]
+Seat 9: SIMS showed [Ah 6c]
+
+PokerStars Hand #VX6QW1pHCTc-0004: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 552s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: ANDERSON (6645000 in chips)
+Seat 2: KUMAR (5570000 in chips)
+Seat 3: DOAN (2280000 in chips)
+Seat 4: THOMAS (2220000 in chips)
+Seat 5: MZAREULOV (5450000 in chips)
+Seat 6: PHAM (4335000 in chips)
+Seat 7: SHAW (5480000 in chips)
+Seat 8: SIMS (4115000 in chips)
+Seat 9: VO (2515000 in chips)
+VO: posts the ante 100000
+SIMS: posts small blind 50000
+VO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KUMAR [Ad Kc]
+Dealt to DOAN [Kh 8h]
+Dealt to SHAW [5c 3d]
+Dealt to SIMS [9h 8s]
+Dealt to VO [7d 3h]
+ANDERSON: folds
+KUMAR: raises 200000 to 200000
+DOAN: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+VO: folds
+*** SUMMARY ***
+Seat 1: ANDERSON
+Seat 2: KUMAR showed [Ad Kc]
+Seat 3: DOAN showed [Kh 8h]
+Seat 4: THOMAS
+Seat 5: MZAREULOV
+Seat 6: PHAM
+Seat 7: SHAW showed [5c 3d]
+Seat 8: SIMS showed [9h 8s]
+Seat 9: VO showed [7d 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0005: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 635s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: KUMAR (5820000 in chips)
+Seat 2: DOAN (2280000 in chips)
+Seat 3: THOMAS (2220000 in chips)
+Seat 4: MZAREULOV (5450000 in chips)
+Seat 5: PHAM (4335000 in chips)
+Seat 6: SHAW (5480000 in chips)
+Seat 7: SIMS (4065000 in chips)
+Seat 8: VO (2315000 in chips)
+Seat 9: ANDERSON (6645000 in chips)
+ANDERSON: posts the ante 100000
+VO: posts small blind 50000
+ANDERSON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KUMAR [Ac 8h]
+Dealt to DOAN [7s 4s]
+Dealt to THOMAS [Kh 7h]
+Dealt to MZAREULOV [Th 5h]
+Dealt to PHAM [Qs Jc]
+Dealt to SHAW [9c 4c]
+Dealt to SIMS [8s 5d]
+Dealt to VO [6c 4d]
+Dealt to ANDERSON [Ks Td]
+KUMAR: folds
+DOAN: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 210000 to 210000
+SHAW: folds
+SIMS: folds
+VO: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [Ac 8h]
+Seat 2: DOAN showed [7s 4s]
+Seat 3: THOMAS showed [Kh 7h]
+Seat 4: MZAREULOV showed [Th 5h]
+Seat 5: PHAM showed [Qs Jc]
+Seat 6: SHAW showed [9c 4c]
+Seat 7: SIMS showed [8s 5d]
+Seat 8: VO showed [6c 4d]
+Seat 9: ANDERSON showed [Ks Td]
+
+PokerStars Hand #VX6QW1pHCTc-0006: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 734s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: DOAN (2280000 in chips)
+Seat 2: THOMAS (2220000 in chips)
+Seat 3: MZAREULOV (5450000 in chips)
+Seat 4: PHAM (4585000 in chips)
+Seat 5: SHAW (5480000 in chips)
+Seat 6: SIMS (4065000 in chips)
+Seat 7: VO (2265000 in chips)
+Seat 8: ANDERSON (6445000 in chips)
+Seat 9: KUMAR (5820000 in chips)
+KUMAR: posts the ante 100000
+ANDERSON: posts small blind 50000
+KUMAR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DOAN [8c 7h]
+Dealt to THOMAS [4c 3d]
+Dealt to MZAREULOV [Th 2h]
+Dealt to SIMS [Kc 8h]
+Dealt to VO [Kh Qh]
+Dealt to ANDERSON [4h 3c]
+Dealt to KUMAR [Ah 9h]
+DOAN: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: raises 210000 to 210000
+VO: calls 210000
+ANDERSON: folds
+KUMAR: calls 110000
+*** FLOP *** [Jh 3h 5s]
+KUMAR: checks
+SIMS: checks
+VO: bets 225000
+KUMAR: raises 1500000 to 1500000
+SIMS: folds
+VO: calls 1275000
+*** TURN *** [Jh 3h 5s] [3s]
+KUMAR: bets 555000
+VO: folds
+*** SUMMARY ***
+Board [Jh 3h 5s 3s]
+Seat 1: DOAN showed [8c 7h]
+Seat 2: THOMAS showed [4c 3d]
+Seat 3: MZAREULOV showed [Th 2h]
+Seat 4: PHAM
+Seat 5: SHAW
+Seat 6: SIMS showed [Kc 8h]
+Seat 7: VO showed [Kh Qh]
+Seat 8: ANDERSON showed [4h 3c]
+Seat 9: KUMAR showed [Ah 9h]
+
+PokerStars Hand #VX6QW1pHCTc-0007: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 1062s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: THOMAS (2220000 in chips)
+Seat 2: MZAREULOV (5450000 in chips)
+Seat 3: PHAM (4585000 in chips)
+Seat 4: SHAW (5480000 in chips)
+Seat 5: SIMS (3855000 in chips)
+Seat 6: VO (555000 in chips)
+Seat 7: ANDERSON (6395000 in chips)
+Seat 8: KUMAR (7790000 in chips)
+Seat 9: DOAN (2280000 in chips)
+DOAN: posts the ante 100000
+KUMAR: posts small blind 50000
+DOAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to THOMAS [9c 3c]
+Dealt to MZAREULOV [7h 6c]
+Dealt to PHAM [6d 3d]
+Dealt to SIMS [Jh 8h]
+Dealt to VO [Jd 8c]
+Dealt to ANDERSON [Js 3s]
+Dealt to KUMAR [Jc Td]
+Dealt to DOAN [Ad 4d]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+VO: folds
+ANDERSON: folds
+KUMAR: calls 50000
+DOAN: checks
+*** FLOP *** [7c Qh 5c]
+KUMAR: checks
+DOAN: checks
+*** TURN *** [7c Qh 5c] [Tc]
+KUMAR: checks
+DOAN: checks
+*** RIVER *** [7c Qh 5c Tc] [8s]
+KUMAR: checks
+DOAN: checks
+*** SUMMARY ***
+Board [7c Qh 5c Tc 8s]
+Seat 1: THOMAS showed [9c 3c]
+Seat 2: MZAREULOV showed [7h 6c]
+Seat 3: PHAM showed [6d 3d]
+Seat 4: SHAW
+Seat 5: SIMS showed [Jh 8h]
+Seat 6: VO showed [Jd 8c]
+Seat 7: ANDERSON showed [Js 3s]
+Seat 8: KUMAR showed [Jc Td]
+Seat 9: DOAN showed [Ad 4d]
+
+PokerStars Hand #VX6QW1pHCTc-0008: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 1210s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: MZAREULOV (5450000 in chips)
+Seat 2: PHAM (4585000 in chips)
+Seat 3: SHAW (5480000 in chips)
+Seat 4: 3SIMS (3855000 in chips)
+Seat 5: VO (555000 in chips)
+Seat 6: ANDERSON (6395000 in chips)
+Seat 7: KUMAR (7990000 in chips)
+Seat 8: DOAN (2080000 in chips)
+Seat 9: THOMAS (2220000 in chips)
+THOMAS: posts the ante 100000
+DOAN: posts small blind 50000
+THOMAS: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Js 6d]
+Dealt to PHAM [Kd 3s]
+Dealt to SHAW [Ac Qh]
+Dealt to VO [Qc Jh]
+Dealt to ANDERSON [9d 7c]
+Dealt to KUMAR [4h 2c]
+Dealt to DOAN [4d 3c]
+Dealt to THOMAS [Kc Jd]
+MZAREULOV: folds
+PHAM: folds
+SHAW: raises 225000 to 225000
+3SIMS: folds
+VO: folds
+ANDERSON: folds
+KUMAR: folds
+DOAN: folds
+THOMAS: calls 125000
+*** FLOP *** [Tc 2d 9h]
+THOMAS: checks
+SHAW: checks
+*** TURN *** [Tc 2d 9h] [6c]
+THOMAS: checks
+SHAW: checks
+*** RIVER *** [Tc 2d 9h 6c] [4s]
+THOMAS: bets 200000
+SHAW: calls 200000
+*** SUMMARY ***
+Board [Tc 2d 9h 6c 4s]
+Seat 1: MZAREULOV showed [Js 6d]
+Seat 2: PHAM showed [Kd 3s]
+Seat 3: SHAW showed [Ac Qh]
+Seat 4: 3SIMS
+Seat 5: VO showed [Qc Jh]
+Seat 6: ANDERSON showed [9d 7c]
+Seat 7: KUMAR showed [4h 2c]
+Seat 8: DOAN showed [4d 3c]
+Seat 9: THOMAS showed [Kc Jd]
+
+PokerStars Hand #VX6QW1pHCTc-0009: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 1374s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: PHAM (4585000 in chips)
+Seat 2: SHAW (5255000 in chips)
+Seat 3: SIMS (3855000 in chips)
+Seat 4: VO (555000 in chips)
+Seat 5: ANDERSON (6395000 in chips)
+Seat 6: KUMAR (7990000 in chips)
+Seat 7: DOAN (2030000 in chips)
+Seat 8: THOMAS (2495000 in chips)
+Seat 9: MZAREULOV (5450000 in chips)
+MZAREULOV: posts the ante 100000
+THOMAS: posts small blind 50000
+MZAREULOV: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PHAM [Ks 8h]
+Dealt to SHAW [Jc Ts]
+Dealt to SIMS [6c 5d]
+Dealt to VO [5s 3c]
+Dealt to ANDERSON [Jh 9d]
+Dealt to KUMAR [Ac 7s]
+Dealt to DOAN [Qd 5c]
+Dealt to THOMAS [Kc 5h]
+Dealt to MZAREULOV [Ah 9c]
+PHAM: folds
+SHAW: folds
+SIMS: folds
+VO: folds
+ANDERSON: folds
+KUMAR: raises 200000 to 200000
+DOAN: folds
+THOMAS: folds
+MZAREULOV: calls 100000
+*** FLOP *** [4d 3h Qs]
+MZAREULOV: checks
+KUMAR: checks
+*** TURN *** [4d 3h Qs] [As]
+MZAREULOV: checks
+KUMAR: checks
+*** RIVER *** [4d 3h Qs As] [6d]
+MZAREULOV: bets 400000
+KUMAR: calls 400000
+*** SUMMARY ***
+Board [4d 3h Qs As 6d]
+Seat 1: PHAM showed [Ks 8h]
+Seat 2: SHAW showed [Jc Ts]
+Seat 3: SIMS showed [6c 5d]
+Seat 4: VO showed [5s 3c]
+Seat 5: ANDERSON showed [Jh 9d]
+Seat 6: KUMAR showed [Ac 7s]
+Seat 7: DOAN showed [Qd 5c]
+Seat 8: THOMAS showed [Kc 5h]
+Seat 9: MZAREULOV showed [Ah 9c]
+
+PokerStars Hand #VX6QW1pHCTc-0010: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (50000/100000) - video 1547s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: SHAW (5255000 in chips)
+Seat 2: SIMS (3855000 in chips)
+Seat 3: VO (555000 in chips)
+Seat 4: ANDERSON (6395000 in chips)
+Seat 5: KUMAR (7390000 in chips)
+Seat 6: DOAN (2030000 in chips)
+Seat 7: THOMAS (2445000 in chips)
+Seat 8: MZAREULOV (6100000 in chips)
+Seat 9: PHAM (4585000 in chips)
+PHAM: posts the ante 100000
+MZAREULOV: posts small blind 50000
+PHAM: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SIMS [9c 3d]
+Dealt to VO [Kd 5d]
+Dealt to ANDERSON [9h 6s]
+Dealt to KUMAR [Qd 3h]
+Dealt to DOAN [Ac Th]
+Dealt to THOMAS [Qs 8h]
+Dealt to MZAREULOV [Td 8c]
+Dealt to PHAM [Jh 7s]
+SHAW: folds
+SIMS: folds
+VO: folds
+ANDERSON: folds
+KUMAR: folds
+DOAN: raises 200000 to 200000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: calls 100000
+*** FLOP *** [Qh 9s 7c]
+PHAM: checks
+DOAN: checks
+*** TURN *** [Qh 9s 7c] [9d]
+PHAM: bets 175000
+DOAN: folds
+*** SUMMARY ***
+Board [Qh 9s 7c 9d]
+Seat 1: SHAW
+Seat 2: SIMS showed [9c 3d]
+Seat 3: VO showed [Kd 5d]
+Seat 4: ANDERSON showed [9h 6s]
+Seat 5: KUMAR showed [Qd 3h]
+Seat 6: DOAN showed [Ac Th]
+Seat 7: THOMAS showed [Qs 8h]
+Seat 8: MZAREULOV showed [Td 8c]
+Seat 9: PHAM showed [Jh 7s]
+
+PokerStars Hand #VX6QW1pHCTc-0011: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 1738s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: SIMS (3855000 in chips)
+Seat 2: VO (555000 in chips)
+Seat 3: ANDERSON (6395000 in chips)
+Seat 4: KUMAR (7390000 in chips)
+Seat 5: DOAN (1830000 in chips)
+Seat 6: THOMAS (2445000 in chips)
+Seat 7: MZAREULOV (6050000 in chips)
+Seat 8: PHAM (4835000 in chips)
+Seat 9: SHAW (5255000 in chips)
+SHAW: posts the ante 120000
+PHAM: posts small blind 60000
+SHAW: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to SIMS [Ah 9h]
+Dealt to VO [Ad Th]
+Dealt to ANDERSON [Tc 5s]
+Dealt to KUMAR [Kc 3s]
+Dealt to DOAN [7d 4d]
+Dealt to MZAREULOV [Kd Qc]
+Dealt to PHAM [Ac Jh]
+Dealt to SHAW [5c 3d]
+SIMS: folds
+VO: raises 555000 to 555000 and is all-in
+ANDERSON: folds
+KUMAR: folds
+DOAN: folds
+THOMAS: folds
+MZAREULOV: raises 1000000 to 1000000
+PHAM: folds
+SHAW: folds
+*** FLOP *** [7s 8d 3c]
+*** TURN *** [7s 8d 3c] [Kh]
+*** RIVER *** [7s 8d 3c Kh] [7c]
+*** SUMMARY ***
+Board [7s 8d 3c Kh 7c]
+Seat 1: SIMS showed [Ah 9h]
+Seat 2: VO showed [Ad Th]
+Seat 3: ANDERSON showed [Tc 5s]
+Seat 4: KUMAR showed [Kc 3s]
+Seat 5: DOAN showed [7d 4d]
+Seat 6: THOMAS
+Seat 7: MZAREULOV showed [Kd Qc]
+Seat 8: PHAM showed [Ac Jh]
+Seat 9: SHAW showed [5c 3d]
+
+PokerStars Hand #VX6QW1pHCTc-0012: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 1922s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: ANDERSON (6395000 in chips)
+Seat 2: KUMAR (7390000 in chips)
+Seat 3: DOAN (1830000 in chips)
+Seat 4: THOMAS (2445000 in chips)
+Seat 5: MZAREULOV (6905000 in chips)
+Seat 6: PHAM (4775000 in chips)
+Seat 7: SHAW (5015000 in chips)
+Seat 8: SIMS (3855000 in chips)
+SIMS: posts the ante 120000
+SHAW: posts small blind 60000
+SIMS: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to KUMAR [Ac 2d]
+Dealt to DOAN [6h 4h]
+Dealt to THOMAS [8c 3d]
+Dealt to MZAREULOV [Jh 6d]
+Dealt to SHAW [9h 6s]
+Dealt to SIMS [Ah 5c]
+ANDERSON: folds
+KUMAR: folds
+DOAN: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: calls 60000
+SIMS: raises 360000 to 360000
+SHAW: folds
+*** SUMMARY ***
+Seat 1: ANDERSON
+Seat 2: KUMAR showed [Ac 2d]
+Seat 3: DOAN showed [6h 4h]
+Seat 4: THOMAS showed [8c 3d]
+Seat 5: MZAREULOV showed [Jh 6d]
+Seat 6: PHAM
+Seat 7: SHAW showed [9h 6s]
+Seat 8: SIMS showed [Ah 5c]
+
+PokerStars Hand #VX6QW1pHCTc-0013: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 2046s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: KUMAR (7390000 in chips)
+Seat 2: DOAN (1830000 in chips)
+Seat 3: THOMAS (2445000 in chips)
+Seat 4: MZAREULOV (6905000 in chips)
+Seat 5: PHAM (4775000 in chips)
+Seat 6: SHAW (4895000 in chips)
+Seat 7: SIMS (3975000 in chips)
+Seat 8: ANDERSON (6395000 in chips)
+ANDERSON: posts the ante 120000
+SIMS: posts small blind 60000
+ANDERSON: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to KUMAR [As Td]
+Dealt to DOAN [Qd 4s]
+Dealt to THOMAS [9d 3c]
+Dealt to MZAREULOV [7d 6c]
+Dealt to PHAM [3s 3h]
+Dealt to SHAW [Qh 5h]
+Dealt to SIMS [Tc 9c]
+Dealt to ANDERSON [8d 6s]
+KUMAR: folds
+DOAN: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 255000 to 255000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [As Td]
+Seat 2: DOAN showed [Qd 4s]
+Seat 3: THOMAS showed [9d 3c]
+Seat 4: MZAREULOV showed [7d 6c]
+Seat 5: PHAM showed [3s 3h]
+Seat 6: SHAW showed [Qh 5h]
+Seat 7: SIMS showed [Tc 9c]
+Seat 8: ANDERSON showed [8d 6s]
+
+PokerStars Hand #VX6QW1pHCTc-0014: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 2144s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: DOAN (1830000 in chips)
+Seat 2: THOMAS (2445000 in chips)
+Seat 3: MZAREULOV (6905000 in chips)
+Seat 4: PHAM (5075000 in chips)
+Seat 5: SHAW (4895000 in chips)
+Seat 6: SIMS (3915000 in chips)
+Seat 7: ANDERSON (6155000 in chips)
+Seat 8: KUMAR (7390000 in chips)
+KUMAR: posts the ante 120000
+ANDERSON: posts small blind 60000
+KUMAR: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DOAN [Ac Kc]
+Dealt to THOMAS [Kh 6h]
+Dealt to PHAM [Jc 8d]
+Dealt to SHAW [9d 2d]
+Dealt to SIMS [Ah Ks]
+Dealt to ANDERSON [6c 3h]
+Dealt to KUMAR [Qs Qc]
+DOAN: raises 240000 to 240000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: raises 700000 to 700000
+ANDERSON: folds
+KUMAR: raises 3915000 to 3915000
+DOAN: calls 1590000 and is all-in
+SIMS: folds
+*** FLOP *** [7s Jh Jd]
+*** TURN *** [7s Jh Jd] [Tc]
+*** RIVER *** [7s Jh Jd Tc] [6d]
+*** SUMMARY ***
+Board [7s Jh Jd Tc 6d]
+Seat 1: DOAN showed [Ac Kc]
+Seat 2: THOMAS showed [Kh 6h]
+Seat 3: MZAREULOV
+Seat 4: PHAM showed [Jc 8d]
+Seat 5: SHAW showed [9d 2d]
+Seat 6: SIMS showed [Ah Ks]
+Seat 7: ANDERSON showed [6c 3h]
+Seat 8: KUMAR showed [Qs Qc]
+
+PokerStars Hand #VX6QW1pHCTc-0015: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 2381s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: MZAREULOV (6905000 in chips)
+Seat 2: PHAM (5075000 in chips)
+Seat 3: SHAW (4895000 in chips)
+Seat 4: SIMS (3215000 in chips)
+Seat 5: ANDERSON (6095000 in chips)
+Seat 6: KUMAR (9980000 in chips)
+Seat 7: THOMAS (2445000 in chips)
+THOMAS: posts the ante 120000
+KUMAR: posts small blind 60000
+THOMAS: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to SHAW [7h 3h]
+Dealt to SIMS [Ks Tc]
+Dealt to ANDERSON [8c 6d]
+Dealt to KUMAR [Qh 6c]
+Dealt to THOMAS [9h 8h]
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: raises 240000 to 240000
+ANDERSON: folds
+KUMAR: folds
+THOMAS: calls 120000
+*** FLOP *** [Qd 3d 5c]
+THOMAS: checks
+SIMS: bets 175000
+THOMAS: folds
+*** SUMMARY ***
+Board [Qd 3d 5c]
+Seat 1: MZAREULOV
+Seat 2: PHAM
+Seat 3: SHAW showed [7h 3h]
+Seat 4: SIMS showed [Ks Tc]
+Seat 5: ANDERSON showed [8c 6d]
+Seat 6: KUMAR showed [Qh 6c]
+Seat 7: THOMAS showed [9h 8h]
+
+PokerStars Hand #VX6QW1pHCTc-0016: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 2531s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: PHAM (5075000 in chips)
+Seat 2: SHAW (4895000 in chips)
+Seat 3: SIMS (3635000 in chips)
+Seat 4: ANDERSON (6095000 in chips)
+Seat 5: KUMAR (9920000 in chips)
+Seat 6: THOMAS (2085000 in chips)
+Seat 7: MZAREULOV (6905000 in chips)
+MZAREULOV: posts the ante 120000
+THOMAS: posts small blind 60000
+MZAREULOV: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PHAM [9s 3d]
+Dealt to SHAW [4h 2c]
+Dealt to SIMS [Kc 7s]
+Dealt to ANDERSON [Kd Js]
+Dealt to KUMAR [Qd Th]
+Dealt to THOMAS [7d 6c]
+Dealt to MZAREULOV [Ah 5c]
+PHAM: folds
+SHAW: folds
+SIMS: folds
+ANDERSON: raises 240000 to 240000
+KUMAR: calls 240000
+THOMAS: folds
+MZAREULOV: calls 120000
+*** FLOP *** [Jc Qc 7c]
+MZAREULOV: checks
+ANDERSON: bets 150000
+KUMAR: raises 500000 to 500000
+MZAREULOV: folds
+ANDERSON: folds
+*** SUMMARY ***
+Board [Jc Qc 7c]
+Seat 1: PHAM showed [9s 3d]
+Seat 2: SHAW showed [4h 2c]
+Seat 3: SIMS showed [Kc 7s]
+Seat 4: ANDERSON showed [Kd Js]
+Seat 5: KUMAR showed [Qd Th]
+Seat 6: THOMAS showed [7d 6c]
+Seat 7: MZAREULOV showed [Ah 5c]
+
+PokerStars Hand #VX6QW1pHCTc-0018: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 2950s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SIMS (3635000 in chips)
+Seat 2: ANDERSON (5705000 in chips)
+Seat 3: KUMAR (10730000 in chips)
+Seat 4: THOMAS (2025000 in chips)
+Seat 5: MZAREULOV (6305000 in chips)
+Seat 6: PHAM (5315000 in chips)
+Seat 7: SHAW (4895000 in chips)
+SHAW: posts the ante 120000
+PHAM: posts small blind 60000
+SHAW: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to ANDERSON [As 4s]
+Dealt to KUMAR [4d 4c]
+Dealt to THOMAS [Ad 5d]
+Dealt to MZAREULOV [9d 8d]
+Dealt to SHAW [7c 3c]
+SIMS: folds
+ANDERSON: raises 240000 to 240000
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: calls 240000
+PHAM: folds
+SHAW: calls 120000
+*** FLOP *** [3h Qd Ah]
+SHAW: checks
+ANDERSON: bets 250000
+MZAREULOV: folds
+SHAW: folds
+*** SUMMARY ***
+Board [3h Qd Ah]
+Seat 1: SIMS
+Seat 2: ANDERSON showed [As 4s]
+Seat 3: KUMAR showed [4d 4c]
+Seat 4: THOMAS showed [Ad 5d]
+Seat 5: MZAREULOV showed [9d 8d]
+Seat 6: PHAM
+Seat 7: SHAW showed [7c 3c]
+
+PokerStars Hand #VX6QW1pHCTc-0019: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 3132s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: ANDERSON (6365000 in chips)
+Seat 2: KUMAR (10730000 in chips)
+Seat 3: THOMAS (2025000 in chips)
+Seat 4: MZAREULOV (6065000 in chips)
+Seat 5: PHAM (5255000 in chips)
+Seat 6: SHAW (4535000 in chips)
+Seat 7: SIMS (3635000 in chips)
+SIMS: posts the ante 120000
+SHAW: posts small blind 60000
+SIMS: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Th 8d]
+Dealt to KUMAR [7h 4d]
+Dealt to THOMAS [4h 2h]
+Dealt to PHAM [Ad 8h]
+Dealt to SHAW [Qh Jh]
+Dealt to SIMS [Qd Jd]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 255000 to 255000
+SHAW: calls 195000
+SIMS: calls 135000
+*** FLOP *** [5s Ks 7c]
+SHAW: checks
+SIMS: checks
+PHAM: bets 475000
+SHAW: folds
+SIMS: folds
+*** SUMMARY ***
+Board [5s Ks 7c]
+Seat 1: ANDERSON showed [Th 8d]
+Seat 2: KUMAR showed [7h 4d]
+Seat 3: THOMAS showed [4h 2h]
+Seat 4: MZAREULOV
+Seat 5: PHAM showed [Ad 8h]
+Seat 6: SHAW showed [Qh Jh]
+Seat 7: SIMS showed [Qd Jd]
+
+PokerStars Hand #VX6QW1pHCTc-0020: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 3308s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: KUMAR (10730000 in chips)
+Seat 2: THOMAS (2025000 in chips)
+Seat 3: MZAREULOV (6065000 in chips)
+Seat 4: PHAM (5885000 in chips)
+Seat 5: SHAW (4280000 in chips)
+Seat 6: SIMS (3260000 in chips)
+Seat 7: ANDERSON (6365000 in chips)
+ANDERSON: posts the ante 120000
+SIMS: posts small blind 60000
+ANDERSON: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to KUMAR [9d 6s]
+Dealt to THOMAS [8s 5c]
+Dealt to MZAREULOV [Ac 5s]
+Dealt to SHAW [Qc 4s]
+Dealt to SIMS [Kd Jd]
+Dealt to ANDERSON [7c 5d]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 250000 to 250000
+PHAM: folds
+SHAW: folds
+SIMS: calls 190000
+ANDERSON: folds
+*** FLOP *** [9c Qd 9h]
+SIMS: checks
+MZAREULOV: bets 200000
+SIMS: calls 200000
+*** TURN *** [9c Qd 9h] [Tc]
+SIMS: checks
+MZAREULOV: checks
+*** RIVER *** [9c Qd 9h Tc] [3d]
+SIMS: bets 1135000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [9c Qd 9h Tc 3d]
+Seat 1: KUMAR showed [9d 6s]
+Seat 2: THOMAS showed [8s 5c]
+Seat 3: MZAREULOV showed [Ac 5s]
+Seat 4: PHAM
+Seat 5: SHAW showed [Qc 4s]
+Seat 6: SIMS showed [Kd Jd]
+Seat 7: ANDERSON showed [7c 5d]
+
+PokerStars Hand #VX6QW1pHCTc-0021: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 3546s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: THOMAS (2025000 in chips)
+Seat 2: MZAREULOV (5615000 in chips)
+Seat 3: PHAM (5885000 in chips)
+Seat 4: SHAW (4280000 in chips)
+Seat 5: SIMS (3950000 in chips)
+Seat 6: ANDERSON (6125000 in chips)
+Seat 7: KUMAR (10730000 in chips)
+KUMAR: posts the ante 120000
+ANDERSON: posts small blind 60000
+KUMAR: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to THOMAS [Ac Qs]
+Dealt to SHAW [Ks Jc]
+Dealt to SIMS [5c 3d]
+Dealt to ANDERSON [Js Jd]
+Dealt to KUMAR [Qd 2d]
+THOMAS: raises 250000 to 250000
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+ANDERSON: raises 850000 to 850000
+KUMAR: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [Ac Qs]
+Seat 2: MZAREULOV
+Seat 3: PHAM
+Seat 4: SHAW showed [Ks Jc]
+Seat 5: SIMS showed [5c 3d]
+Seat 6: ANDERSON showed [Js Jd]
+Seat 7: KUMAR showed [Qd 2d]
+
+PokerStars Hand #VX6QW1pHCTc-0022: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 3741s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: MZAREULOV (5615000 in chips)
+Seat 2: PHAM (5885000 in chips)
+Seat 3: SHAW (4280000 in chips)
+Seat 4: SIMS (3950000 in chips)
+Seat 5: ANDERSON (6615000 in chips)
+Seat 6: KUMAR (10490000 in chips)
+Seat 7: THOMAS (1775000 in chips)
+THOMAS: posts the ante 120000
+KUMAR: posts small blind 60000
+THOMAS: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qs 5d]
+Dealt to PHAM [Th 8s]
+Dealt to SHAW [Td 8d]
+Dealt to SIMS [9d 4h]
+Dealt to ANDERSON [9s 5h]
+Dealt to KUMAR [6d 5c]
+Dealt to THOMAS [Jh 9h]
+MZAREULOV: folds
+PHAM: folds
+SHAW: raises 250000 to 250000
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: calls 130000
+*** FLOP *** [7s 2h 6h]
+THOMAS: checks
+SHAW: checks
+*** TURN *** [7s 2h 6h] [4s]
+THOMAS: checks
+SHAW: checks
+*** RIVER *** [7s 2h 6h 4s] [Kh]
+THOMAS: bets 200000
+SHAW: folds
+*** SUMMARY ***
+Board [7s 2h 6h 4s Kh]
+Seat 1: MZAREULOV showed [Qs 5d]
+Seat 2: PHAM showed [Th 8s]
+Seat 3: SHAW showed [Td 8d]
+Seat 4: SIMS showed [9d 4h]
+Seat 5: ANDERSON showed [9s 5h]
+Seat 6: KUMAR showed [6d 5c]
+Seat 7: THOMAS showed [Jh 9h]
+
+PokerStars Hand #VX6QW1pHCTc-0023: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 3951s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: PHAM (5885000 in chips)
+Seat 2: SHAW (4030000 in chips)
+Seat 3: SIMS (3950000 in chips)
+Seat 4: ANDERSON (6615000 in chips)
+Seat 5: KUMAR (10430000 in chips)
+Seat 6: THOMAS (2085000 in chips)
+Seat 7: MZAREULOV (5615000 in chips)
+MZAREULOV: posts the ante 120000
+THOMAS: posts small blind 60000
+MZAREULOV: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PHAM [Ad 7c]
+Dealt to SHAW [8h 6h]
+Dealt to SIMS [Jc 6c]
+Dealt to ANDERSON [Tc 4h]
+Dealt to KUMAR [Ks Jd]
+Dealt to THOMAS [6d 5c]
+Dealt to MZAREULOV [8d 2c]
+PHAM: folds
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: raises 240000 to 240000
+THOMAS: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [Ad 7c]
+Seat 2: SHAW showed [8h 6h]
+Seat 3: SIMS showed [Jc 6c]
+Seat 4: ANDERSON showed [Tc 4h]
+Seat 5: KUMAR showed [Ks Jd]
+Seat 6: THOMAS showed [6d 5c]
+Seat 7: MZAREULOV showed [8d 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0024: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 4046s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SHAW (4030000 in chips)
+Seat 2: SIMS (3950000 in chips)
+Seat 3: ANDERSON (6615000 in chips)
+Seat 4: KUMAR (10730000 in chips)
+Seat 5: THOMAS (2025000 in chips)
+Seat 6: MZAREULOV (5375000 in chips)
+Seat 7: PHAM (5885000 in chips)
+PHAM: posts the ante 120000
+MZAREULOV: posts small blind 60000
+PHAM: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to SHAW [Ac 2c]
+Dealt to SIMS [Js 8d]
+Dealt to ANDERSON [5d 5c]
+Dealt to KUMAR [Qc 2h]
+Dealt to THOMAS [Qs 7c]
+Dealt to MZAREULOV [Ad 5s]
+Dealt to PHAM [Jh Td]
+SHAW: raises 250000 to 250000
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: calls 130000
+*** FLOP *** [Jd 8h Ks]
+PHAM: checks
+SHAW: bets 225000
+PHAM: calls 225000
+*** TURN *** [Jd 8h Ks] [Kc]
+PHAM: checks
+SHAW: checks
+*** RIVER *** [Jd 8h Ks Kc] [5h]
+PHAM: bets 675000
+SHAW: calls 675000
+*** SUMMARY ***
+Board [Jd 8h Ks Kc 5h]
+Seat 1: SHAW showed [Ac 2c]
+Seat 2: SIMS showed [Js 8d]
+Seat 3: ANDERSON showed [5d 5c]
+Seat 4: KUMAR showed [Qc 2h]
+Seat 5: THOMAS showed [Qs 7c]
+Seat 6: MZAREULOV showed [Ad 5s]
+Seat 7: PHAM showed [Jh Td]
+
+PokerStars Hand #VX6QW1pHCTc-0025: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 4372s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SIMS (3950000 in chips)
+Seat 2: ANDERSON (6615000 in chips)
+Seat 3: KUMAR (10730000 in chips)
+Seat 4: THOMAS (2025000 in chips)
+Seat 5: MZAREULOV (5315000 in chips)
+Seat 6: PHAM (7095000 in chips)
+Seat 7: SHAW (2880000 in chips)
+SHAW: posts the ante 120000
+PHAM: posts small blind 60000
+SHAW: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to SIMS [Qs 5h]
+Dealt to ANDERSON [4d 2c]
+Dealt to KUMAR [9c 5c]
+Dealt to THOMAS [Ah Qd]
+Dealt to MZAREULOV [7h 6d]
+Dealt to SHAW [Ks 8d]
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: raises 275000 to 275000
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Qs 5h]
+Seat 2: ANDERSON showed [4d 2c]
+Seat 3: KUMAR showed [9c 5c]
+Seat 4: THOMAS showed [Ah Qd]
+Seat 5: MZAREULOV showed [7h 6d]
+Seat 6: PHAM
+Seat 7: SHAW showed [Ks 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0026: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 4474s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: ANDERSON (6615000 in chips)
+Seat 2: KUMAR (10730000 in chips)
+Seat 3: THOMAS (2325000 in chips)
+Seat 4: MZAREULOV (5315000 in chips)
+Seat 5: PHAM (7035000 in chips)
+Seat 6: SHAW (2640000 in chips)
+Seat 7: SIMS (3950000 in chips)
+SIMS: posts the ante 120000
+SHAW: posts small blind 60000
+SIMS: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to ANDERSON [9s 2c]
+Dealt to KUMAR [Qd 4h]
+Dealt to THOMAS [Ts 7c]
+Dealt to MZAREULOV [Ac 5d]
+Dealt to PHAM [4s 2d]
+Dealt to SHAW [9d 7d]
+Dealt to SIMS [Qh Jc]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 250000 to 250000
+PHAM: folds
+SHAW: folds
+SIMS: calls 130000
+*** FLOP *** [4c 4d 8s]
+SIMS: checks
+MZAREULOV: checks
+*** TURN *** [4c 4d 8s] [Tc]
+SIMS: checks
+MZAREULOV: bets 225000
+SIMS: raises 600000 to 600000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [4c 4d 8s Tc]
+Seat 1: ANDERSON showed [9s 2c]
+Seat 2: KUMAR showed [Qd 4h]
+Seat 3: THOMAS showed [Ts 7c]
+Seat 4: MZAREULOV showed [Ac 5d]
+Seat 5: PHAM showed [4s 2d]
+Seat 6: SHAW showed [9d 7d]
+Seat 7: SIMS showed [Qh Jc]
+
+PokerStars Hand #VX6QW1pHCTc-0027: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 4698s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: KUMAR (10730000 in chips)
+Seat 2: THOMAS (2325000 in chips)
+Seat 3: MZAREULOV (4840000 in chips)
+Seat 4: PHAM (7035000 in chips)
+Seat 5: SHAW (2580000 in chips)
+Seat 6: SIMS (4485000 in chips)
+Seat 7: ANDERSON (6615000 in chips)
+ANDERSON: posts the ante 120000
+SIMS: posts small blind 60000
+ANDERSON: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to KUMAR [Jh Jc]
+Dealt to THOMAS [9s 6c]
+Dealt to MZAREULOV [Kh Qd]
+Dealt to PHAM [6d 3s]
+Dealt to SHAW [Js 8c]
+Dealt to SIMS [7h 7c]
+Dealt to ANDERSON [9h 6s]
+KUMAR: raises 240000 to 240000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: calls 180000
+ANDERSON: folds
+*** FLOP *** [Tc 8s 5c]
+SIMS: checks
+KUMAR: checks
+*** TURN *** [Tc 8s 5c] [4c]
+SIMS: checks
+KUMAR: bets 250000
+SIMS: calls 250000
+*** RIVER *** [Tc 8s 5c 4c] [3c]
+SIMS: checks
+KUMAR: checks
+*** SUMMARY ***
+Board [Tc 8s 5c 4c 3c]
+Seat 1: KUMAR showed [Jh Jc]
+Seat 2: THOMAS showed [9s 6c]
+Seat 3: MZAREULOV showed [Kh Qd]
+Seat 4: PHAM showed [6d 3s]
+Seat 5: SHAW showed [Js 8c]
+Seat 6: SIMS showed [7h 7c]
+Seat 7: ANDERSON showed [9h 6s]
+
+PokerStars Hand #VX6QW1pHCTc-0028: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (60000/120000) - video 5003s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: THOMAS (2325000 in chips)
+Seat 2: MZAREULOV (4840000 in chips)
+Seat 3: PHAM (7035000 in chips)
+Seat 4: SHAW (2580000 in chips)
+Seat 5: SIMS (3995000 in chips)
+Seat 6: ANDERSON (6375000 in chips)
+Seat 7: KUMAR (11460000 in chips)
+KUMAR: posts the ante 120000
+ANDERSON: posts small blind 60000
+KUMAR: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to SHAW [Kd 7c]
+Dealt to SIMS [Qc 6s]
+Dealt to ANDERSON [6c 4c]
+Dealt to KUMAR [Kc Tc]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+ANDERSON: calls 60000
+KUMAR: checks
+*** FLOP *** [Qs 4s Jh]
+ANDERSON: bets 150000
+KUMAR: calls 150000
+*** TURN *** [Qs 4s Jh] [3c]
+ANDERSON: checks
+KUMAR: checks
+*** RIVER *** [Qs 4s Jh 3c] [9s]
+ANDERSON: checks
+KUMAR: bets 225000
+ANDERSON: folds
+*** SUMMARY ***
+Board [Qs 4s Jh 3c 9s]
+Seat 1: THOMAS
+Seat 2: MZAREULOV
+Seat 3: PHAM
+Seat 4: SHAW showed [Kd 7c]
+Seat 5: SIMS showed [Qc 6s]
+Seat 6: ANDERSON showed [6c 4c]
+Seat 7: KUMAR showed [Kc Tc]
+
+PokerStars Hand #VX6QW1pHCTc-0030: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 5342s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: PHAM (7025000 in chips)
+Seat 2: SHAW (2575000 in chips)
+Seat 3: SIMS (4075000 in chips)
+Seat 4: ANDERSON (6100000 in chips)
+Seat 5: KUMAR (11200000 in chips)
+Seat 6: THOMAS (2825000 in chips)
+Seat 7: MZAREULOV (4850000 in chips)
+MZAREULOV: posts the ante 150000
+THOMAS: posts small blind 75000
+MZAREULOV: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHAM [3s 3h]
+Dealt to SHAW [8h 6s]
+Dealt to SIMS [8c 2h]
+Dealt to KUMAR [Kh 3c]
+Dealt to THOMAS [Ah 3d]
+Dealt to MZAREULOV [7h 4h]
+PHAM: raises 350000 to 350000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: calls 200000
+*** FLOP *** [Ac 6h 9d]
+MZAREULOV: checks
+PHAM: bets 475000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [Ac 6h 9d]
+Seat 1: PHAM showed [3s 3h]
+Seat 2: SHAW showed [8h 6s]
+Seat 3: SIMS showed [8c 2h]
+Seat 4: ANDERSON
+Seat 5: KUMAR showed [Kh 3c]
+Seat 6: THOMAS showed [Ah 3d]
+Seat 7: MZAREULOV showed [7h 4h]
+
+PokerStars Hand #VX6QW1pHCTc-0031: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 5493s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SHAW (2575000 in chips)
+Seat 2: SIMS (4075000 in chips)
+Seat 3: ANDERSON (6100000 in chips)
+Seat 4: KUMAR (11200000 in chips)
+Seat 5: THOMAS (2750000 in chips)
+Seat 6: MZAREULOV (4350000 in chips)
+Seat 7: PHAM (7600000 in chips)
+PHAM: posts the ante 150000
+MZAREULOV: posts small blind 75000
+PHAM: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SHAW [Qd 9s]
+Dealt to SIMS [5h 3h]
+Dealt to ANDERSON [8s 4c]
+Dealt to KUMAR [Ts 4h]
+Dealt to THOMAS [Ac Jd]
+Dealt to MZAREULOV [Th 7s]
+Dealt to PHAM [Qc 7d]
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: raises 350000 to 350000
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: SHAW showed [Qd 9s]
+Seat 2: SIMS showed [5h 3h]
+Seat 3: ANDERSON showed [8s 4c]
+Seat 4: KUMAR showed [Ts 4h]
+Seat 5: THOMAS showed [Ac Jd]
+Seat 6: MZAREULOV showed [Th 7s]
+Seat 7: PHAM showed [Qc 7d]
+
+PokerStars Hand #VX6QW1pHCTc-0032: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 5587s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SIMS (4075000 in chips)
+Seat 2: ANDERSON (6100000 in chips)
+Seat 3: KUMAR (11200000 in chips)
+Seat 4: THOMAS (3125000 in chips)
+Seat 5: MZAREULOV (4275000 in chips)
+Seat 6: PHAM (7300000 in chips)
+Seat 7: SHAW (2575000 in chips)
+SHAW: posts the ante 150000
+PHAM: posts small blind 75000
+SHAW: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SIMS [Kd 2d]
+Dealt to ANDERSON [6c 2h]
+Dealt to KUMAR [Kh Th]
+Dealt to THOMAS [5d 3h]
+Dealt to MZAREULOV [Ad 7c]
+Dealt to SHAW [9s 2c]
+SIMS: folds
+ANDERSON: folds
+KUMAR: raises 375000 to 375000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Kd 2d]
+Seat 2: ANDERSON showed [6c 2h]
+Seat 3: KUMAR showed [Kh Th]
+Seat 4: THOMAS showed [5d 3h]
+Seat 5: MZAREULOV showed [Ad 7c]
+Seat 6: PHAM
+Seat 7: SHAW showed [9s 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0033: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 5672s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: ANDERSON (6100000 in chips)
+Seat 2: KUMAR (11575000 in chips)
+Seat 3: THOMAS (3125000 in chips)
+Seat 4: MZAREULOV (4275000 in chips)
+Seat 5: PHAM (7225000 in chips)
+Seat 6: SHAW (2275000 in chips)
+Seat 7: SIMS (4075000 in chips)
+SIMS: posts the ante 150000
+SHAW: posts small blind 75000
+SIMS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Js 5h]
+Dealt to THOMAS [Kc 8s]
+Dealt to MZAREULOV [Ah Ts]
+Dealt to PHAM [Qd 9s]
+Dealt to SHAW [9c 4d]
+Dealt to SIMS [7s 3h]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 325000 to 325000
+PHAM: raises 900000 to 900000
+SHAW: folds
+SIMS: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Js 5h]
+Seat 2: KUMAR
+Seat 3: THOMAS showed [Kc 8s]
+Seat 4: MZAREULOV showed [Ah Ts]
+Seat 5: PHAM showed [Qd 9s]
+Seat 6: SHAW showed [9c 4d]
+Seat 7: SIMS showed [7s 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0034: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 5808s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: KUMAR (11575000 in chips)
+Seat 2: THOMAS (3125000 in chips)
+Seat 3: MZAREULOV (3950000 in chips)
+Seat 4: PHAM (7925000 in chips)
+Seat 5: SHAW (2200000 in chips)
+Seat 6: SIMS (3775000 in chips)
+Seat 7: ANDERSON (6100000 in chips)
+ANDERSON: posts the ante 150000
+SIMS: posts small blind 75000
+ANDERSON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to THOMAS [2s 2c]
+Dealt to MZAREULOV [5c 2h]
+Dealt to PHAM [7s 3h]
+Dealt to SHAW [8h 6h]
+Dealt to SIMS [Kc Jd]
+Dealt to ANDERSON [Qs Qh]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: raises 450000 to 450000
+ANDERSON: raises 3775000 to 3775000
+SIMS: folds
+*** SUMMARY ***
+Seat 1: KUMAR
+Seat 2: THOMAS showed [2s 2c]
+Seat 3: MZAREULOV showed [5c 2h]
+Seat 4: PHAM showed [7s 3h]
+Seat 5: SHAW showed [8h 6h]
+Seat 6: SIMS showed [Kc Jd]
+Seat 7: ANDERSON showed [Qs Qh]
+
+PokerStars Hand #VX6QW1pHCTc-0035: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 5951s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: THOMAS (3125000 in chips)
+Seat 2: MZAREULOV (3950000 in chips)
+Seat 3: PHAM (7925000 in chips)
+Seat 4: SHAW (2200000 in chips)
+Seat 5: SIMS (3325000 in chips)
+Seat 6: ANDERSON (6550000 in chips)
+Seat 7: KUMAR (11575000 in chips)
+KUMAR: posts the ante 150000
+ANDERSON: posts small blind 75000
+KUMAR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to THOMAS [As 3d]
+Dealt to MZAREULOV [Ac 3h]
+Dealt to PHAM [Kh Jd]
+Dealt to SHAW [Jh 8s]
+Dealt to SIMS [6s 3c]
+Dealt to ANDERSON [Th 4h]
+Dealt to KUMAR [Td 8d]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 350000 to 350000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: calls 200000
+*** FLOP *** [2h Qh 4c]
+KUMAR: checks
+PHAM: bets 200000
+KUMAR: folds
+*** SUMMARY ***
+Board [2h Qh 4c]
+Seat 1: THOMAS showed [As 3d]
+Seat 2: MZAREULOV showed [Ac 3h]
+Seat 3: PHAM showed [Kh Jd]
+Seat 4: SHAW showed [Jh 8s]
+Seat 5: SIMS showed [6s 3c]
+Seat 6: ANDERSON showed [Th 4h]
+Seat 7: KUMAR showed [Td 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0036: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 6071s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: MZAREULOV (3950000 in chips)
+Seat 2: PHAM (8500000 in chips)
+Seat 3: SHAW (2200000 in chips)
+Seat 4: SIMS (3325000 in chips)
+Seat 5: ANDERSON (6475000 in chips)
+Seat 6: KUMAR (11075000 in chips)
+Seat 7: THOMAS (3125000 in chips)
+THOMAS: posts the ante 150000
+KUMAR: posts small blind 75000
+THOMAS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [9c 4s]
+Dealt to PHAM [9d 7h]
+Dealt to SHAW [As 7d]
+Dealt to SIMS [Ah Js]
+Dealt to ANDERSON [8s 3s]
+Dealt to KUMAR [Qd 6d]
+Dealt to THOMAS [Kd 3h]
+MZAREULOV: folds
+PHAM: folds
+SHAW: raises 350000 to 350000
+SIMS: raises 3325000 to 3325000 and is all-in
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+SHAW: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [9c 4s]
+Seat 2: PHAM showed [9d 7h]
+Seat 3: SHAW showed [As 7d]
+Seat 4: SIMS showed [Ah Js]
+Seat 5: ANDERSON showed [8s 3s]
+Seat 6: KUMAR showed [Qd 6d]
+Seat 7: THOMAS showed [Kd 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0037: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 6177s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: PHAM (8500000 in chips)
+Seat 2: SHAW (1850000 in chips)
+Seat 3: SIMS (4050000 in chips)
+Seat 4: ANDERSON (6475000 in chips)
+Seat 5: KUMAR (11000000 in chips)
+Seat 6: THOMAS (2825000 in chips)
+Seat 7: MZAREULOV (3950000 in chips)
+MZAREULOV: posts the ante 150000
+THOMAS: posts small blind 75000
+MZAREULOV: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHAM [Js 5s]
+Dealt to SHAW [Ac Qd]
+Dealt to SIMS [Th 2c]
+Dealt to ANDERSON [Ks Kc]
+Dealt to KUMAR [Tc 4d]
+Dealt to THOMAS [8h 3s]
+Dealt to MZAREULOV [Ah Qs]
+PHAM: folds
+SHAW: raises 1850000 to 1850000 and is all-in
+SIMS: folds
+ANDERSON: calls 1850000
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 3800000 to 3800000 and is all-in
+ANDERSON: calls 1950000
+*** FLOP *** [Qc 4c Jd]
+*** TURN *** [Qc 4c Jd] [Ad]
+*** RIVER *** [Qc 4c Jd Ad] [6c]
+*** SUMMARY ***
+Board [Qc 4c Jd Ad 6c]
+Seat 1: PHAM showed [Js 5s]
+Seat 2: SHAW showed [Ac Qd]
+Seat 3: SIMS showed [Th 2c]
+Seat 4: ANDERSON showed [Ks Kc]
+Seat 5: KUMAR showed [Tc 4d]
+Seat 6: THOMAS showed [8h 3s]
+Seat 7: MZAREULOV showed [Ah Qs]
+
+PokerStars Hand #VX6QW1pHCTc-0038: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 6477s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SHAW (2885000 in chips)
+Seat 2: SIMS (4050000 in chips)
+Seat 3: ANDERSON (2675000 in chips)
+Seat 4: KUMAR (11000000 in chips)
+Seat 5: THOMAS (2750000 in chips)
+Seat 6: MZAREULOV (6790000 in chips)
+Seat 7: PHAM (8500000 in chips)
+PHAM: posts the ante 150000
+MZAREULOV: posts small blind 75000
+PHAM: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SHAW [6d 5d]
+Dealt to SIMS [9s 6c]
+Dealt to ANDERSON [4s 4h]
+Dealt to KUMAR [Kd Qd]
+Dealt to THOMAS [Ac Th]
+Dealt to MZAREULOV [Tc 2s]
+Dealt to PHAM [Jh 3c]
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: raises 425000 to 425000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: SHAW showed [6d 5d]
+Seat 2: SIMS showed [9s 6c]
+Seat 3: ANDERSON showed [4s 4h]
+Seat 4: KUMAR showed [Kd Qd]
+Seat 5: THOMAS showed [Ac Th]
+Seat 6: MZAREULOV showed [Tc 2s]
+Seat 7: PHAM showed [Jh 3c]
+
+PokerStars Hand #VX6QW1pHCTc-0039: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 6651s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SIMS (4050000 in chips)
+Seat 2: ANDERSON (2675000 in chips)
+Seat 3: KUMAR (11375000 in chips)
+Seat 4: THOMAS (2750000 in chips)
+Seat 5: MZAREULOV (6715000 in chips)
+Seat 6: PHAM (8200000 in chips)
+Seat 7: SHAW (2885000 in chips)
+SHAW: posts the ante 150000
+PHAM: posts small blind 75000
+SHAW: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SIMS [Td 8d]
+Dealt to ANDERSON [Ks Kh]
+Dealt to KUMAR [Qd 6s]
+Dealt to THOMAS [Tc 4h]
+Dealt to MZAREULOV [Ts 8s]
+Dealt to PHAM [Jd 7h]
+Dealt to SHAW [Kc 9s]
+SIMS: folds
+ANDERSON: raises 350000 to 350000
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Td 8d]
+Seat 2: ANDERSON showed [Ks Kh]
+Seat 3: KUMAR showed [Qd 6s]
+Seat 4: THOMAS showed [Tc 4h]
+Seat 5: MZAREULOV showed [Ts 8s]
+Seat 6: PHAM showed [Jd 7h]
+Seat 7: SHAW showed [Kc 9s]
+
+PokerStars Hand #VX6QW1pHCTc-0040: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 6742s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: ANDERSON (3050000 in chips)
+Seat 2: KUMAR (11375000 in chips)
+Seat 3: THOMAS (2750000 in chips)
+Seat 4: MZAREULOV (6715000 in chips)
+Seat 5: PHAM (8125000 in chips)
+Seat 6: SHAW (2585000 in chips)
+Seat 7: SIMS (4050000 in chips)
+SIMS: posts the ante 150000
+SHAW: posts small blind 75000
+SIMS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Jh 6d]
+Dealt to KUMAR [Ad Jd]
+Dealt to THOMAS [Kc 3d]
+Dealt to MZAREULOV [8h 6c]
+Dealt to PHAM [Ts 7d]
+Dealt to SIMS [Ac 7c]
+ANDERSON: folds
+KUMAR: raises 450000 to 450000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: calls 300000
+*** FLOP *** [9d Qd 3s]
+SIMS: checks
+KUMAR: checks
+*** TURN *** [9d Qd 3s] [Jc]
+SIMS: checks
+KUMAR: bets 3450000
+SIMS: folds
+*** SUMMARY ***
+Board [9d Qd 3s Jc]
+Seat 1: ANDERSON showed [Jh 6d]
+Seat 2: KUMAR showed [Ad Jd]
+Seat 3: THOMAS showed [Kc 3d]
+Seat 4: MZAREULOV showed [8h 6c]
+Seat 5: PHAM showed [Ts 7d]
+Seat 6: SHAW
+Seat 7: SIMS showed [Ac 7c]
+
+PokerStars Hand #VX6QW1pHCTc-0041: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 6882s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: KUMAR (12050000 in chips)
+Seat 2: THOMAS (2750000 in chips)
+Seat 3: MZAREULOV (6715000 in chips)
+Seat 4: PHAM (8125000 in chips)
+Seat 5: SHAW (2510000 in chips)
+Seat 6: SIMS (3450000 in chips)
+Seat 7: ANDERSON (3050000 in chips)
+ANDERSON: posts the ante 150000
+SIMS: posts small blind 75000
+ANDERSON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to KUMAR [Ac Qh]
+Dealt to THOMAS [8s 8d]
+Dealt to MZAREULOV [Kc Qs]
+Dealt to SHAW [9c 7c]
+Dealt to SIMS [5h 4c]
+Dealt to ANDERSON [Kh Ts]
+KUMAR: raises 450000 to 450000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+ANDERSON: calls 300000
+*** FLOP *** [4h 6s As]
+ANDERSON: checks
+KUMAR: bets 150000
+ANDERSON: folds
+*** SUMMARY ***
+Board [4h 6s As]
+Seat 1: KUMAR showed [Ac Qh]
+Seat 2: THOMAS showed [8s 8d]
+Seat 3: MZAREULOV showed [Kc Qs]
+Seat 4: PHAM
+Seat 5: SHAW showed [9c 7c]
+Seat 6: SIMS showed [5h 4c]
+Seat 7: ANDERSON showed [Kh Ts]
+
+PokerStars Hand #VX6QW1pHCTc-0042: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 7041s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: THOMAS (2750000 in chips)
+Seat 2: MZAREULOV (6715000 in chips)
+Seat 3: PHAM (8125000 in chips)
+Seat 4: SHAW (2510000 in chips)
+Seat 5: SIMS (3375000 in chips)
+Seat 6: ANDERSON (2450000 in chips)
+Seat 7: KUMAR (12725000 in chips)
+KUMAR: posts the ante 150000
+ANDERSON: posts small blind 75000
+KUMAR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to THOMAS [Ts 4d]
+Dealt to MZAREULOV [Kc 4c]
+Dealt to PHAM [Qh 9c]
+Dealt to SHAW [Ah 4s]
+Dealt to SIMS [9h 5d]
+Dealt to ANDERSON [Kh Jd]
+Dealt to KUMAR [Qc 6d]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: raises 325000 to 325000
+SIMS: folds
+ANDERSON: raises 2450000 to 2450000 and is all-in
+KUMAR: folds
+SHAW: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [Ts 4d]
+Seat 2: MZAREULOV showed [Kc 4c]
+Seat 3: PHAM showed [Qh 9c]
+Seat 4: SHAW showed [Ah 4s]
+Seat 5: SIMS showed [9h 5d]
+Seat 6: ANDERSON showed [Kh Jd]
+Seat 7: KUMAR showed [Qc 6d]
+
+PokerStars Hand #VX6QW1pHCTc-0043: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 7146s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: MZAREULOV (6715000 in chips)
+Seat 2: PHAM (8125000 in chips)
+Seat 3: SHAW (2185000 in chips)
+Seat 4: SIMS (3375000 in chips)
+Seat 5: ANDERSON (3075000 in chips)
+Seat 6: KUMAR (12425000 in chips)
+Seat 7: THOMAS (2750000 in chips)
+THOMAS: posts the ante 150000
+KUMAR: posts small blind 75000
+THOMAS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SHAW [7c 4s]
+Dealt to SIMS [Ks 9d]
+Dealt to ANDERSON [7h 2h]
+Dealt to KUMAR [6h 5d]
+Dealt to THOMAS [Ad 8c]
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: raises 300000 to 300000
+ANDERSON: folds
+KUMAR: folds
+THOMAS: calls 150000
+*** FLOP *** [7d 4h 8d]
+THOMAS: checks
+SIMS: checks
+*** TURN *** [7d 4h 8d] [9s]
+THOMAS: checks
+SIMS: bets 450000
+THOMAS: calls 450000
+*** RIVER *** [7d 4h 8d 9s] [Jc]
+THOMAS: checks
+SIMS: checks
+*** SUMMARY ***
+Board [7d 4h 8d 9s Jc]
+Seat 1: MZAREULOV
+Seat 2: PHAM
+Seat 3: SHAW showed [7c 4s]
+Seat 4: SIMS showed [Ks 9d]
+Seat 5: ANDERSON showed [7h 2h]
+Seat 6: KUMAR showed [6h 5d]
+Seat 7: THOMAS showed [Ad 8c]
+
+PokerStars Hand #VX6QW1pHCTc-0044: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 7390s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: PHAM (8125000 in chips)
+Seat 2: SHAW (2185000 in chips)
+Seat 3: SIMS (4350000 in chips)
+Seat 4: ANDERSON (3075000 in chips)
+Seat 5: KUMAR (12350000 in chips)
+Seat 6: THOMAS (1850000 in chips)
+Seat 7: MZAREULOV (6715000 in chips)
+MZAREULOV: posts the ante 150000
+THOMAS: posts small blind 75000
+MZAREULOV: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHAM [Js Jd]
+Dealt to ANDERSON [Qd Ts]
+Dealt to KUMAR [2d 2c]
+Dealt to THOMAS [Ah 5d]
+Dealt to MZAREULOV [5h 5c]
+PHAM: raises 350000 to 350000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: calls 200000
+*** FLOP *** [Qc 7s Jh]
+MZAREULOV: checks
+PHAM: bets 300000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [Qc 7s Jh]
+Seat 1: PHAM showed [Js Jd]
+Seat 2: SHAW
+Seat 3: SIMS
+Seat 4: ANDERSON showed [Qd Ts]
+Seat 5: KUMAR showed [2d 2c]
+Seat 6: THOMAS showed [Ah 5d]
+Seat 7: MZAREULOV showed [5h 5c]
+
+PokerStars Hand #VX6QW1pHCTc-0045: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 7557s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SHAW (2185000 in chips)
+Seat 2: SIMS (4350000 in chips)
+Seat 3: ANDERSON (3075000 in chips)
+Seat 4: KUMAR (12350000 in chips)
+Seat 5: THOMAS (1775000 in chips)
+Seat 6: MZAREULOV (6215000 in chips)
+Seat 7: PHAM (8700000 in chips)
+PHAM: posts the ante 150000
+MZAREULOV: posts small blind 75000
+PHAM: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SHAW [Jh 7d]
+Dealt to SIMS [8h 4c]
+Dealt to ANDERSON [Qh 9s]
+Dealt to KUMAR [4h 4d]
+Dealt to THOMAS [Ac Kh]
+Dealt to MZAREULOV [9d 5d]
+Dealt to PHAM [Tc 6c]
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: raises 575000 to 575000
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: SHAW showed [Jh 7d]
+Seat 2: SIMS showed [8h 4c]
+Seat 3: ANDERSON showed [Qh 9s]
+Seat 4: KUMAR showed [4h 4d]
+Seat 5: THOMAS showed [Ac Kh]
+Seat 6: MZAREULOV showed [9d 5d]
+Seat 7: PHAM showed [Tc 6c]
+
+PokerStars Hand #VX6QW1pHCTc-0046: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 7698s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SIMS (4350000 in chips)
+Seat 2: ANDERSON (3075000 in chips)
+Seat 3: KUMAR (12350000 in chips)
+Seat 4: THOMAS (2150000 in chips)
+Seat 5: MZAREULOV (6140000 in chips)
+Seat 6: PHAM (8400000 in chips)
+Seat 7: SHAW (2185000 in chips)
+SHAW: posts the ante 150000
+PHAM: posts small blind 75000
+SHAW: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ANDERSON [2h 2c]
+Dealt to KUMAR [Ac 6d]
+Dealt to THOMAS [Ah 4s]
+Dealt to MZAREULOV [Kd 2s]
+Dealt to PHAM [Tc 5h]
+Dealt to SHAW [9s 5d]
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: calls 75000
+SHAW: checks
+*** FLOP *** [7h Qd 4c]
+PHAM: checks
+SHAW: checks
+*** TURN *** [7h Qd 4c] [3c]
+PHAM: checks
+SHAW: checks
+*** RIVER *** [7h Qd 4c 3c] [8s]
+PHAM: checks
+SHAW: checks
+*** SUMMARY ***
+Board [7h Qd 4c 3c 8s]
+Seat 1: SIMS
+Seat 2: ANDERSON showed [2h 2c]
+Seat 3: KUMAR showed [Ac 6d]
+Seat 4: THOMAS showed [Ah 4s]
+Seat 5: MZAREULOV showed [Kd 2s]
+Seat 6: PHAM showed [Tc 5h]
+Seat 7: SHAW showed [9s 5d]
+
+PokerStars Hand #VX6QW1pHCTc-0047: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 7859s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: ANDERSON (3075000 in chips)
+Seat 2: KUMAR (12350000 in chips)
+Seat 3: THOMAS (2150000 in chips)
+Seat 4: MZAREULOV (6140000 in chips)
+Seat 5: PHAM (8700000 in chips)
+Seat 6: SHAW (1885000 in chips)
+Seat 7: SIMS (4350000 in chips)
+SIMS: posts the ante 150000
+SHAW: posts small blind 75000
+SIMS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ad 8s]
+Dealt to THOMAS [Qs 2h]
+Dealt to MZAREULOV [Ah Js]
+Dealt to PHAM [6h 5d]
+Dealt to SHAW [Qh 5c]
+Dealt to SIMS [Td 6d]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 325000 to 325000
+PHAM: folds
+SHAW: folds
+SIMS: calls 175000
+*** FLOP *** [Th As 7h]
+SIMS: checks
+MZAREULOV: bets 250000
+SIMS: calls 250000
+*** TURN *** [Th As 7h] [9c]
+SIMS: checks
+MZAREULOV: bets 600000
+SIMS: calls 600000
+*** RIVER *** [Th As 7h 9c] [Kh]
+SIMS: checks
+MZAREULOV: checks
+*** SUMMARY ***
+Board [Th As 7h 9c Kh]
+Seat 1: ANDERSON showed [Ad 8s]
+Seat 2: KUMAR
+Seat 3: THOMAS showed [Qs 2h]
+Seat 4: MZAREULOV showed [Ah Js]
+Seat 5: PHAM showed [6h 5d]
+Seat 6: SHAW showed [Qh 5c]
+Seat 7: SIMS showed [Td 6d]
+
+PokerStars Hand #VX6QW1pHCTc-0048: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8106s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: KUMAR (12350000 in chips)
+Seat 2: THOMAS (2150000 in chips)
+Seat 3: MZAREULOV (7540000 in chips)
+Seat 4: PHAM (8700000 in chips)
+Seat 5: SHAW (1810000 in chips)
+Seat 6: SIMS (3025000 in chips)
+Seat 7: ANDERSON (3075000 in chips)
+ANDERSON: posts the ante 150000
+SIMS: posts small blind 75000
+ANDERSON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to KUMAR [Jc 8h]
+Dealt to THOMAS [9h 6d]
+Dealt to MZAREULOV [Jd 9c]
+Dealt to PHAM [Ac 8d]
+Dealt to SHAW [Kc 6c]
+Dealt to SIMS [3c 2c]
+Dealt to ANDERSON [4c 2h]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 350000 to 350000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [Jc 8h]
+Seat 2: THOMAS showed [9h 6d]
+Seat 3: MZAREULOV showed [Jd 9c]
+Seat 4: PHAM showed [Ac 8d]
+Seat 5: SHAW showed [Kc 6c]
+Seat 6: SIMS showed [3c 2c]
+Seat 7: ANDERSON showed [4c 2h]
+
+PokerStars Hand #VX6QW1pHCTc-0049: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8221s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: THOMAS (2150000 in chips)
+Seat 2: MZAREULOV (7540000 in chips)
+Seat 3: PHAM (9075000 in chips)
+Seat 4: SHAW (1810000 in chips)
+Seat 5: SIMS (2950000 in chips)
+Seat 6: ANDERSON (2775000 in chips)
+Seat 7: KUMAR (12350000 in chips)
+KUMAR: posts the ante 150000
+ANDERSON: posts small blind 75000
+KUMAR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to THOMAS [As 5c]
+Dealt to MZAREULOV [Qc 3d]
+Dealt to PHAM [9h 5h]
+Dealt to SHAW [Qh 7h]
+Dealt to SIMS [9s 4d]
+Dealt to ANDERSON [Kh Jd]
+Dealt to KUMAR [9d 2c]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+ANDERSON: raises 2775000 to 2775000 and is all-in
+KUMAR: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [As 5c]
+Seat 2: MZAREULOV showed [Qc 3d]
+Seat 3: PHAM showed [9h 5h]
+Seat 4: SHAW showed [Qh 7h]
+Seat 5: SIMS showed [9s 4d]
+Seat 6: ANDERSON showed [Kh Jd]
+Seat 7: KUMAR showed [9d 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0050: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8322s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: MZAREULOV (7540000 in chips)
+Seat 2: PHAM (9075000 in chips)
+Seat 3: SHAW (1810000 in chips)
+Seat 4: SIMS (2950000 in chips)
+Seat 5: ANDERSON (3075000 in chips)
+Seat 6: KUMAR (12050000 in chips)
+Seat 7: THOMAS (2150000 in chips)
+THOMAS: posts the ante 150000
+KUMAR: posts small blind 75000
+THOMAS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [5h 4s]
+Dealt to PHAM [7s 7h]
+Dealt to SHAW [Ks 7d]
+Dealt to SIMS [Qc 2h]
+Dealt to ANDERSON [Qh Js]
+Dealt to KUMAR [7c 4c]
+Dealt to THOMAS [9h 6h]
+MZAREULOV: folds
+PHAM: raises 350000 to 350000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [5h 4s]
+Seat 2: PHAM showed [7s 7h]
+Seat 3: SHAW showed [Ks 7d]
+Seat 4: SIMS showed [Qc 2h]
+Seat 5: ANDERSON showed [Qh Js]
+Seat 6: KUMAR showed [7c 4c]
+Seat 7: THOMAS showed [9h 6h]
+
+PokerStars Hand #VX6QW1pHCTc-0051: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8436s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: PHAM (9450000 in chips)
+Seat 2: SHAW (1810000 in chips)
+Seat 3: SIMS (2950000 in chips)
+Seat 4: ANDERSON (3075000 in chips)
+Seat 5: KUMAR (11975000 in chips)
+Seat 6: THOMAS (1850000 in chips)
+Seat 7: MZAREULOV (7540000 in chips)
+MZAREULOV: posts the ante 150000
+THOMAS: posts small blind 75000
+MZAREULOV: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHAM [As 8s]
+Dealt to SHAW [Tc 4c]
+Dealt to SIMS [Qd 9h]
+Dealt to ANDERSON [8h 7c]
+Dealt to KUMAR [Js 3c]
+Dealt to THOMAS [Qc Jc]
+Dealt to MZAREULOV [Kd 5c]
+PHAM: raises 350000 to 350000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: raises 1850000 to 1850000 and is all-in
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [As 8s]
+Seat 2: SHAW showed [Tc 4c]
+Seat 3: SIMS showed [Qd 9h]
+Seat 4: ANDERSON showed [8h 7c]
+Seat 5: KUMAR showed [Js 3c]
+Seat 6: THOMAS showed [Qc Jc]
+Seat 7: MZAREULOV showed [Kd 5c]
+
+PokerStars Hand #VX6QW1pHCTc-0052: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8613s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SHAW (1810000 in chips)
+Seat 2: SIMS (2950000 in chips)
+Seat 3: ANDERSON (3075000 in chips)
+Seat 4: KUMAR (11975000 in chips)
+Seat 5: THOMAS (2500000 in chips)
+Seat 6: MZAREULOV (7240000 in chips)
+Seat 7: PHAM (9100000 in chips)
+PHAM: posts the ante 150000
+MZAREULOV: posts small blind 75000
+PHAM: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Jh Td]
+Dealt to KUMAR [Qd 4d]
+Dealt to THOMAS [Kd 6c]
+Dealt to MZAREULOV [9h 6s]
+Dealt to PHAM [Qc 8d]
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: SHAW
+Seat 2: SIMS
+Seat 3: ANDERSON showed [Jh Td]
+Seat 4: KUMAR showed [Qd 4d]
+Seat 5: THOMAS showed [Kd 6c]
+Seat 6: MZAREULOV showed [9h 6s]
+Seat 7: PHAM showed [Qc 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0053: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8686s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: SIMS (2950000 in chips)
+Seat 2: ANDERSON (3075000 in chips)
+Seat 3: KUMAR (11975000 in chips)
+Seat 4: THOMAS (2500000 in chips)
+Seat 5: MZAREULOV (7165000 in chips)
+Seat 6: PHAM (9175000 in chips)
+Seat 7: SHAW (1810000 in chips)
+SHAW: posts the ante 150000
+PHAM: posts small blind 75000
+SHAW: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SIMS [As 7d]
+Dealt to ANDERSON [Js 3c]
+Dealt to KUMAR [Kd 9d]
+Dealt to THOMAS [Kc 6d]
+Dealt to MZAREULOV [Ts 7h]
+Dealt to SHAW [Td 5c]
+SIMS: folds
+ANDERSON: folds
+KUMAR: raises 450000 to 450000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [As 7d]
+Seat 2: ANDERSON showed [Js 3c]
+Seat 3: KUMAR showed [Kd 9d]
+Seat 4: THOMAS showed [Kc 6d]
+Seat 5: MZAREULOV showed [Ts 7h]
+Seat 6: PHAM
+Seat 7: SHAW showed [Td 5c]
+
+PokerStars Hand #VX6QW1pHCTc-0054: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8776s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: ANDERSON (3075000 in chips)
+Seat 2: KUMAR (12350000 in chips)
+Seat 3: THOMAS (2500000 in chips)
+Seat 4: MZAREULOV (7165000 in chips)
+Seat 5: PHAM (9100000 in chips)
+Seat 6: SHAW (1510000 in chips)
+Seat 7: SIMS (2950000 in chips)
+SIMS: posts the ante 150000
+SHAW: posts small blind 75000
+SIMS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Qs Qd]
+Dealt to KUMAR [4c 2d]
+Dealt to THOMAS [Ad 4h]
+Dealt to MZAREULOV [Ks 9h]
+Dealt to PHAM [As 6h]
+Dealt to SIMS [Kc 3h]
+ANDERSON: raises 350000 to 350000
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Qs Qd]
+Seat 2: KUMAR showed [4c 2d]
+Seat 3: THOMAS showed [Ad 4h]
+Seat 4: MZAREULOV showed [Ks 9h]
+Seat 5: PHAM showed [As 6h]
+Seat 6: SHAW
+Seat 7: SIMS showed [Kc 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0055: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8863s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: KUMAR (12350000 in chips)
+Seat 2: THOMAS (2500000 in chips)
+Seat 3: MZAREULOV (7165000 in chips)
+Seat 4: PHAM (9100000 in chips)
+Seat 5: SHAW (1435000 in chips)
+Seat 6: SIMS (2650000 in chips)
+Seat 7: ANDERSON (3450000 in chips)
+ANDERSON: posts the ante 150000
+SIMS: posts small blind 75000
+ANDERSON: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to THOMAS [Qh 7s]
+Dealt to MZAREULOV [Jc 9h]
+Dealt to PHAM [Ks Jh]
+Dealt to SIMS [Qc 2s]
+Dealt to ANDERSON [6h 3c]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 350000 to 350000
+SHAW: folds
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: KUMAR
+Seat 2: THOMAS showed [Qh 7s]
+Seat 3: MZAREULOV showed [Jc 9h]
+Seat 4: PHAM showed [Ks Jh]
+Seat 5: SHAW
+Seat 6: SIMS showed [Qc 2s]
+Seat 7: ANDERSON showed [6h 3c]
+
+PokerStars Hand #VX6QW1pHCTc-0056: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (75000/150000) - video 8944s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: THOMAS (2500000 in chips)
+Seat 2: MZAREULOV (7165000 in chips)
+Seat 3: PHAM (9475000 in chips)
+Seat 4: SHAW (1435000 in chips)
+Seat 5: SIMS (2575000 in chips)
+Seat 6: ANDERSON (3150000 in chips)
+Seat 7: KUMAR (12350000 in chips)
+KUMAR: posts the ante 150000
+ANDERSON: posts small blind 75000
+KUMAR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to THOMAS [Qd 3h]
+Dealt to MZAREULOV [Ts 8h]
+Dealt to PHAM [Qc 3d]
+Dealt to SHAW [8s 2c]
+Dealt to SIMS [Th 8d]
+Dealt to ANDERSON [Ac 5h]
+Dealt to KUMAR [9h 7h]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SHAW: folds
+SIMS: folds
+ANDERSON: calls 75000
+KUMAR: checks
+*** FLOP *** [5s 2s Tc]
+ANDERSON: bets 225000
+KUMAR: folds
+*** SUMMARY ***
+Board [5s 2s Tc]
+Seat 1: THOMAS showed [Qd 3h]
+Seat 2: MZAREULOV showed [Ts 8h]
+Seat 3: PHAM showed [Qc 3d]
+Seat 4: SHAW showed [8s 2c]
+Seat 5: SIMS showed [Th 8d]
+Seat 6: ANDERSON showed [Ac 5h]
+Seat 7: KUMAR showed [9h 7h]
+
+PokerStars Hand #VX6QW1pHCTc-0057: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 9073s
+Table 'champions_club' 9-max Seat #5 is the button
+Seat 1: MZAREULOV (7165000 in chips)
+Seat 2: PHAM (9475000 in chips)
+Seat 3: SHAW (1435000 in chips)
+Seat 4: SIMS (2575000 in chips)
+Seat 5: ANDERSON (3450000 in chips)
+Seat 6: KUMAR (12050000 in chips)
+Seat 7: THOMAS (2500000 in chips)
+THOMAS: posts the ante 200000
+KUMAR: posts small blind 100000
+THOMAS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qh 3s]
+Dealt to PHAM [6h 2d]
+Dealt to SHAW [Kh Th]
+Dealt to SIMS [8d 5c]
+Dealt to ANDERSON [6c 5s]
+Dealt to KUMAR [4h 3d]
+Dealt to THOMAS [Ad Ks]
+MZAREULOV: folds
+PHAM: folds
+SHAW: raises 1435000 to 1435000 and is all-in
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: calls 1235000
+*** FLOP *** [Qc 7s 9h]
+*** TURN *** [Qc 7s 9h] [7c]
+*** RIVER *** [Qc 7s 9h 7c] [2h]
+*** SUMMARY ***
+Board [Qc 7s 9h 7c 2h]
+Seat 1: MZAREULOV showed [Qh 3s]
+Seat 2: PHAM showed [6h 2d]
+Seat 3: SHAW showed [Kh Th]
+Seat 4: SIMS showed [8d 5c]
+Seat 5: ANDERSON showed [6c 5s]
+Seat 6: KUMAR showed [4h 3d]
+Seat 7: THOMAS showed [Ad Ks]
+
+PokerStars Hand #VX6QW1pHCTc-0058: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 9190s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: PHAM (9475000 in chips)
+Seat 2: SIMS (2575000 in chips)
+Seat 3: ANDERSON (3450000 in chips)
+Seat 4: KUMAR (11950000 in chips)
+Seat 5: THOMAS (4035000 in chips)
+Seat 6: MZAREULOV (7165000 in chips)
+MZAREULOV: posts the ante 200000
+THOMAS: posts small blind 100000
+MZAREULOV: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHAM [8h 3h]
+Dealt to SIMS [Qh 9h]
+Dealt to ANDERSON [7s 2d]
+Dealt to KUMAR [Jd 4c]
+Dealt to THOMAS [8c 7c]
+Dealt to MZAREULOV [Ts 2h]
+PHAM: folds
+SIMS: raises 2575000 to 2575000 and is all-in
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [8h 3h]
+Seat 2: SIMS showed [Qh 9h]
+Seat 3: ANDERSON showed [7s 2d]
+Seat 4: KUMAR showed [Jd 4c]
+Seat 5: THOMAS showed [8c 7c]
+Seat 6: MZAREULOV showed [Ts 2h]
+
+PokerStars Hand #VX6QW1pHCTc-0059: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 9276s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: SIMS (3075000 in chips)
+Seat 2: ANDERSON (3450000 in chips)
+Seat 3: KUMAR (11950000 in chips)
+Seat 4: THOMAS (3935000 in chips)
+Seat 5: MZAREULOV (6765000 in chips)
+Seat 6: PHAM (9475000 in chips)
+PHAM: posts the ante 200000
+MZAREULOV: posts small blind 100000
+PHAM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SIMS [3h 2h]
+Dealt to ANDERSON [Ad 3s]
+Dealt to KUMAR [Qh Tc]
+Dealt to THOMAS [Ts 4s]
+Dealt to MZAREULOV [8c 5d]
+Dealt to PHAM [Jc 2c]
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: calls 100000
+PHAM: raises 650000 to 650000
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [3h 2h]
+Seat 2: ANDERSON showed [Ad 3s]
+Seat 3: KUMAR showed [Qh Tc]
+Seat 4: THOMAS showed [Ts 4s]
+Seat 5: MZAREULOV showed [8c 5d]
+Seat 6: PHAM showed [Jc 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0060: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 9403s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: ANDERSON (3450000 in chips)
+Seat 2: KUMAR (11950000 in chips)
+Seat 3: THOMAS (3935000 in chips)
+Seat 4: MZAREULOV (6565000 in chips)
+Seat 5: PHAM (9675000 in chips)
+Seat 6: SIMS (3075000 in chips)
+SIMS: posts the ante 200000
+PHAM: posts small blind 100000
+SIMS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Td 3h]
+Dealt to KUMAR [5h 3c]
+Dealt to THOMAS [Qc 6s]
+Dealt to MZAREULOV [Ac 7c]
+Dealt to PHAM [Th 2h]
+Dealt to SIMS [Jh 2c]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 450000 to 450000
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Td 3h]
+Seat 2: KUMAR showed [5h 3c]
+Seat 3: THOMAS showed [Qc 6s]
+Seat 4: MZAREULOV showed [Ac 7c]
+Seat 5: PHAM showed [Th 2h]
+Seat 6: SIMS showed [Jh 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0061: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 9486s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: KUMAR (11950000 in chips)
+Seat 2: THOMAS (3935000 in chips)
+Seat 3: MZAREULOV (7065000 in chips)
+Seat 4: PHAM (9575000 in chips)
+Seat 5: SIMS (2675000 in chips)
+Seat 6: ANDERSON (3450000 in chips)
+ANDERSON: posts the ante 200000
+SIMS: posts small blind 100000
+ANDERSON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KUMAR [6h 6c]
+Dealt to THOMAS [Qs 8d]
+Dealt to MZAREULOV [As 3s]
+Dealt to PHAM [3c 2d]
+Dealt to SIMS [9s 9d]
+Dealt to ANDERSON [Kc 7c]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 450000 to 450000
+PHAM: folds
+SIMS: raises 2675000 to 2675000 and is all-in
+ANDERSON: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [6h 6c]
+Seat 2: THOMAS showed [Qs 8d]
+Seat 3: MZAREULOV showed [As 3s]
+Seat 4: PHAM showed [3c 2d]
+Seat 5: SIMS showed [9s 9d]
+Seat 6: ANDERSON showed [Kc 7c]
+
+PokerStars Hand #VX6QW1pHCTc-0062: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 9633s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: THOMAS (3935000 in chips)
+Seat 2: MZAREULOV (6615000 in chips)
+Seat 3: PHAM (9575000 in chips)
+Seat 4: SIMS (3525000 in chips)
+Seat 5: ANDERSON (3050000 in chips)
+Seat 6: KUMAR (11950000 in chips)
+KUMAR: posts the ante 200000
+ANDERSON: posts small blind 100000
+KUMAR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to THOMAS [Kh 2c]
+Dealt to PHAM [Jh 6h]
+Dealt to SIMS [Qc Jc]
+Dealt to ANDERSON [9c 5s]
+Dealt to KUMAR [Ac Kd]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: raises 400000 to 400000
+ANDERSON: folds
+KUMAR: calls 200000
+*** FLOP *** [Qd 4c Kc]
+KUMAR: checks
+SIMS: bets 300000
+KUMAR: calls 300000
+*** TURN *** [Qd 4c Kc] [7c]
+KUMAR: checks
+SIMS: bets 650000
+KUMAR: raises 2825000 to 2825000
+SIMS: calls 2175000 and is all-in
+*** RIVER *** [Qd 4c Kc 7c] [Td]
+*** SUMMARY ***
+Board [Qd 4c Kc 7c Td]
+Seat 1: THOMAS showed [Kh 2c]
+Seat 2: MZAREULOV
+Seat 3: PHAM showed [Jh 6h]
+Seat 4: SIMS showed [Qc Jc]
+Seat 5: ANDERSON showed [9c 5s]
+Seat 6: KUMAR showed [Ac Kd]
+
+PokerStars Hand #VX6QW1pHCTc-0063: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 9846s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: MZAREULOV (6615000 in chips)
+Seat 2: PHAM (9575000 in chips)
+Seat 3: SIMS (7350000 in chips)
+Seat 4: ANDERSON (2950000 in chips)
+Seat 5: KUMAR (8225000 in chips)
+Seat 6: THOMAS (3935000 in chips)
+THOMAS: posts the ante 200000
+KUMAR: posts small blind 100000
+THOMAS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qc 6d]
+Dealt to PHAM [Ac 7d]
+Dealt to SIMS [Th 5d]
+Dealt to ANDERSON [Kc Tc]
+Dealt to KUMAR [Qd 6c]
+Dealt to THOMAS [9h 8s]
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: raises 450000 to 450000
+KUMAR: folds
+THOMAS: raises 1075000 to 1075000
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [Qc 6d]
+Seat 2: PHAM showed [Ac 7d]
+Seat 3: SIMS showed [Th 5d]
+Seat 4: ANDERSON showed [Kc Tc]
+Seat 5: KUMAR showed [Qd 6c]
+Seat 6: THOMAS showed [9h 8s]
+
+PokerStars Hand #VX6QW1pHCTc-0064: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10023s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: PHAM (9575000 in chips)
+Seat 2: SIMS (7350000 in chips)
+Seat 3: ANDERSON (2500000 in chips)
+Seat 4: KUMAR (8125000 in chips)
+Seat 5: THOMAS (4485000 in chips)
+Seat 6: MZAREULOV (6615000 in chips)
+MZAREULOV: posts the ante 200000
+THOMAS: posts small blind 100000
+MZAREULOV: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHAM [Ad 4d]
+Dealt to KUMAR [Qs 3d]
+Dealt to THOMAS [9c 8d]
+Dealt to MZAREULOV [Ac Th]
+PHAM: raises 450000 to 450000
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: calls 250000
+*** FLOP *** [Td Jc 8h]
+MZAREULOV: checks
+PHAM: bets 275000
+MZAREULOV: calls 275000
+*** TURN *** [Td Jc 8h] [2s]
+MZAREULOV: checks
+PHAM: checks
+*** RIVER *** [Td Jc 8h 2s] [5s]
+MZAREULOV: bets 600000
+PHAM: folds
+*** SUMMARY ***
+Board [Td Jc 8h 2s 5s]
+Seat 1: PHAM showed [Ad 4d]
+Seat 2: SIMS
+Seat 3: ANDERSON
+Seat 4: KUMAR showed [Qs 3d]
+Seat 5: THOMAS showed [9c 8d]
+Seat 6: MZAREULOV showed [Ac Th]
+
+PokerStars Hand #VX6QW1pHCTc-0065: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10295s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: SIMS (7350000 in chips)
+Seat 2: ANDERSON (2500000 in chips)
+Seat 3: KUMAR (8125000 in chips)
+Seat 4: THOMAS (4385000 in chips)
+Seat 5: MZAREULOV (7440000 in chips)
+Seat 6: PHAM (8850000 in chips)
+PHAM: posts the ante 200000
+MZAREULOV: posts small blind 100000
+PHAM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Qh 3s]
+Dealt to KUMAR [7h 6d]
+Dealt to THOMAS [Kc Qd]
+Dealt to MZAREULOV [5c 4c]
+Dealt to PHAM [5h 3h]
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: calls 200000
+MZAREULOV: calls 100000
+PHAM: raises 975000 to 975000
+THOMAS: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: SIMS
+Seat 2: ANDERSON showed [Qh 3s]
+Seat 3: KUMAR showed [7h 6d]
+Seat 4: THOMAS showed [Kc Qd]
+Seat 5: MZAREULOV showed [5c 4c]
+Seat 6: PHAM showed [5h 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0066: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10535s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: ANDERSON (2500000 in chips)
+Seat 2: KUMAR (8125000 in chips)
+Seat 3: THOMAS (4185000 in chips)
+Seat 4: MZAREULOV (7240000 in chips)
+Seat 5: PHAM (9250000 in chips)
+Seat 6: SIMS (7350000 in chips)
+SIMS: posts the ante 200000
+PHAM: posts small blind 100000
+SIMS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KUMAR [Ad Td]
+Dealt to THOMAS [Kh Js]
+Dealt to MZAREULOV [Jh 3c]
+Dealt to PHAM [Kc 4d]
+Dealt to SIMS [Qh 4c]
+ANDERSON: folds
+KUMAR: raises 600000 to 600000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON
+Seat 2: KUMAR showed [Ad Td]
+Seat 3: THOMAS showed [Kh Js]
+Seat 4: MZAREULOV showed [Jh 3c]
+Seat 5: PHAM showed [Kc 4d]
+Seat 6: SIMS showed [Qh 4c]
+
+PokerStars Hand #VX6QW1pHCTc-0067: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10595s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: KUMAR (8625000 in chips)
+Seat 2: THOMAS (4185000 in chips)
+Seat 3: MZAREULOV (7240000 in chips)
+Seat 4: PHAM (9150000 in chips)
+Seat 5: SIMS (6950000 in chips)
+Seat 6: ANDERSON (2500000 in chips)
+ANDERSON: posts the ante 200000
+SIMS: posts small blind 100000
+ANDERSON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KUMAR [Qh 2c]
+Dealt to THOMAS [Ac 7s]
+Dealt to PHAM [9h 4d]
+Dealt to SIMS [9c 6c]
+Dealt to ANDERSON [Ks Jd]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: calls 100000
+ANDERSON: raises 2300000 to 2300000 and is all-in
+SIMS: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [Qh 2c]
+Seat 2: THOMAS showed [Ac 7s]
+Seat 3: MZAREULOV
+Seat 4: PHAM showed [9h 4d]
+Seat 5: SIMS showed [9c 6c]
+Seat 6: ANDERSON showed [Ks Jd]
+
+PokerStars Hand #VX6QW1pHCTc-0068: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10674s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: THOMAS (4185000 in chips)
+Seat 2: MZAREULOV (7240000 in chips)
+Seat 3: PHAM (9150000 in chips)
+Seat 4: SIMS (6750000 in chips)
+Seat 5: ANDERSON (2700000 in chips)
+Seat 6: KUMAR (8625000 in chips)
+KUMAR: posts the ante 200000
+ANDERSON: posts small blind 100000
+KUMAR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to THOMAS [8d 6c]
+Dealt to MZAREULOV [Qd 6d]
+Dealt to PHAM [Jc 5h]
+Dealt to SIMS [Ad 9h]
+Dealt to ANDERSON [9c 7s]
+Dealt to KUMAR [Qh Th]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: raises 400000 to 400000
+ANDERSON: folds
+KUMAR: calls 200000
+*** FLOP *** [Ks Kd 2s]
+KUMAR: checks
+SIMS: bets 300000
+KUMAR: calls 300000
+*** TURN *** [Ks Kd 2s] [5s]
+KUMAR: checks
+SIMS: checks
+*** RIVER *** [Ks Kd 2s 5s] [6h]
+KUMAR: bets 2500000
+SIMS: folds
+*** SUMMARY ***
+Board [Ks Kd 2s 5s 6h]
+Seat 1: THOMAS showed [8d 6c]
+Seat 2: MZAREULOV showed [Qd 6d]
+Seat 3: PHAM showed [Jc 5h]
+Seat 4: SIMS showed [Ad 9h]
+Seat 5: ANDERSON showed [9c 7s]
+Seat 6: KUMAR showed [Qh Th]
+
+PokerStars Hand #VX6QW1pHCTc-0069: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10851s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: MZAREULOV (7240000 in chips)
+Seat 2: PHAM (9150000 in chips)
+Seat 3: SIMS (6050000 in chips)
+Seat 4: ANDERSON (2600000 in chips)
+Seat 5: KUMAR (9425000 in chips)
+Seat 6: THOMAS (4185000 in chips)
+THOMAS: posts the ante 200000
+KUMAR: posts small blind 100000
+THOMAS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Kd 9d]
+Dealt to ANDERSON [Ad 8c]
+Dealt to KUMAR [Jd 7d]
+Dealt to THOMAS [5c 4h]
+MZAREULOV: raises 450000 to 450000
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [Kd 9d]
+Seat 2: PHAM
+Seat 3: SIMS
+Seat 4: ANDERSON showed [Ad 8c]
+Seat 5: KUMAR showed [Jd 7d]
+Seat 6: THOMAS showed [5c 4h]
+
+PokerStars Hand #VX6QW1pHCTc-0070: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10936s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: PHAM (9150000 in chips)
+Seat 2: SIMS (6050000 in chips)
+Seat 3: ANDERSON (2600000 in chips)
+Seat 4: KUMAR (9325000 in chips)
+Seat 5: THOMAS (3785000 in chips)
+Seat 6: MZAREULOV (7740000 in chips)
+MZAREULOV: posts the ante 200000
+THOMAS: posts small blind 100000
+MZAREULOV: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHAM [Js 4c]
+Dealt to SIMS [5s 3h]
+Dealt to ANDERSON [6c 2c]
+Dealt to KUMAR [9d 2s]
+Dealt to THOMAS [8s 3c]
+Dealt to MZAREULOV [Ah 5h]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [Js 4c]
+Seat 2: SIMS showed [5s 3h]
+Seat 3: ANDERSON showed [6c 2c]
+Seat 4: KUMAR showed [9d 2s]
+Seat 5: THOMAS showed [8s 3c]
+Seat 6: MZAREULOV showed [Ah 5h]
+
+PokerStars Hand #VX6QW1pHCTc-0071: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 10997s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: SIMS (6050000 in chips)
+Seat 2: ANDERSON (2600000 in chips)
+Seat 3: KUMAR (9325000 in chips)
+Seat 4: THOMAS (3685000 in chips)
+Seat 5: MZAREULOV (7840000 in chips)
+Seat 6: PHAM (9150000 in chips)
+PHAM: posts the ante 200000
+MZAREULOV: posts small blind 100000
+PHAM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SIMS [Ac Kh]
+Dealt to ANDERSON [7s 7d]
+Dealt to THOMAS [9h 7c]
+Dealt to MZAREULOV [Kc Td]
+Dealt to PHAM [Qh 4s]
+SIMS: raises 400000 to 400000
+ANDERSON: calls 400000
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: calls 200000
+*** FLOP *** [2s Jh 9s]
+PHAM: checks
+SIMS: checks
+ANDERSON: checks
+*** TURN *** [2s Jh 9s] [5c]
+PHAM: checks
+SIMS: checks
+ANDERSON: checks
+*** RIVER *** [2s Jh 9s 5c] [4d]
+PHAM: checks
+SIMS: checks
+ANDERSON: checks
+*** SUMMARY ***
+Board [2s Jh 9s 5c 4d]
+Seat 1: SIMS showed [Ac Kh]
+Seat 2: ANDERSON showed [7s 7d]
+Seat 3: KUMAR
+Seat 4: THOMAS showed [9h 7c]
+Seat 5: MZAREULOV showed [Kc Td]
+Seat 6: PHAM showed [Qh 4s]
+
+PokerStars Hand #VX6QW1pHCTc-0072: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11227s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: ANDERSON (3700000 in chips)
+Seat 2: KUMAR (9325000 in chips)
+Seat 3: THOMAS (3685000 in chips)
+Seat 4: MZAREULOV (7740000 in chips)
+Seat 5: PHAM (8550000 in chips)
+Seat 6: SIMS (5650000 in chips)
+SIMS: posts the ante 200000
+PHAM: posts small blind 100000
+SIMS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Jd 8d]
+Dealt to KUMAR [9c 7c]
+Dealt to THOMAS [Qd Js]
+Dealt to MZAREULOV [Qh 7d]
+Dealt to PHAM [Ad 6c]
+Dealt to SIMS [7h 3s]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: raises 450000 to 450000
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Jd 8d]
+Seat 2: KUMAR showed [9c 7c]
+Seat 3: THOMAS showed [Qd Js]
+Seat 4: MZAREULOV showed [Qh 7d]
+Seat 5: PHAM showed [Ad 6c]
+Seat 6: SIMS showed [7h 3s]
+
+PokerStars Hand #VX6QW1pHCTc-0073: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11312s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: KUMAR (9325000 in chips)
+Seat 2: THOMAS (4185000 in chips)
+Seat 3: MZAREULOV (7740000 in chips)
+Seat 4: PHAM (8450000 in chips)
+Seat 5: SIMS (5250000 in chips)
+Seat 6: ANDERSON (3700000 in chips)
+ANDERSON: posts the ante 200000
+SIMS: posts small blind 100000
+ANDERSON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KUMAR [Ts 9h]
+Dealt to THOMAS [Ad Qs]
+Dealt to MZAREULOV [8d 2d]
+Dealt to PHAM [9d 8s]
+Dealt to SIMS [Qc 7h]
+Dealt to ANDERSON [6c 3s]
+KUMAR: folds
+THOMAS: raises 450000 to 450000
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [Ts 9h]
+Seat 2: THOMAS showed [Ad Qs]
+Seat 3: MZAREULOV showed [8d 2d]
+Seat 4: PHAM showed [9d 8s]
+Seat 5: SIMS showed [Qc 7h]
+Seat 6: ANDERSON showed [6c 3s]
+
+PokerStars Hand #VX6QW1pHCTc-0074: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11398s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: THOMAS (4685000 in chips)
+Seat 2: MZAREULOV (7740000 in chips)
+Seat 3: PHAM (8450000 in chips)
+Seat 4: SIMS (5150000 in chips)
+Seat 5: ANDERSON (3300000 in chips)
+Seat 6: KUMAR (9325000 in chips)
+KUMAR: posts the ante 200000
+ANDERSON: posts small blind 100000
+KUMAR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to THOMAS [8d 5s]
+Dealt to MZAREULOV [9c 6c]
+Dealt to PHAM [Ks 9s]
+Dealt to SIMS [3s 2h]
+Dealt to ANDERSON [Kh 8s]
+Dealt to KUMAR [Qc 4s]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 450000 to 450000
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [8d 5s]
+Seat 2: MZAREULOV showed [9c 6c]
+Seat 3: PHAM showed [Ks 9s]
+Seat 4: SIMS showed [3s 2h]
+Seat 5: ANDERSON showed [Kh 8s]
+Seat 6: KUMAR showed [Qc 4s]
+
+PokerStars Hand #VX6QW1pHCTc-0075: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11480s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: MZAREULOV (7740000 in chips)
+Seat 2: PHAM (8950000 in chips)
+Seat 3: SIMS (5150000 in chips)
+Seat 4: ANDERSON (3200000 in chips)
+Seat 5: KUMAR (8925000 in chips)
+Seat 6: THOMAS (4685000 in chips)
+THOMAS: posts the ante 200000
+KUMAR: posts small blind 100000
+THOMAS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Jc 6h]
+Dealt to PHAM [Qd 7h]
+Dealt to SIMS [7d 6c]
+Dealt to ANDERSON [Qc Jh]
+Dealt to KUMAR [Ad 5s]
+Dealt to THOMAS [9c 4c]
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: raises 450000 to 450000
+KUMAR: raises 4485000 to 4485000
+THOMAS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [Jc 6h]
+Seat 2: PHAM showed [Qd 7h]
+Seat 3: SIMS showed [7d 6c]
+Seat 4: ANDERSON showed [Qc Jh]
+Seat 5: KUMAR showed [Ad 5s]
+Seat 6: THOMAS showed [9c 4c]
+
+PokerStars Hand #VX6QW1pHCTc-0076: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11560s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: PHAM (8950000 in chips)
+Seat 2: SIMS (5150000 in chips)
+Seat 3: ANDERSON (2750000 in chips)
+Seat 4: KUMAR (9775000 in chips)
+Seat 5: THOMAS (4285000 in chips)
+Seat 6: MZAREULOV (7740000 in chips)
+MZAREULOV: posts the ante 200000
+THOMAS: posts small blind 100000
+MZAREULOV: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHAM [7c 5d]
+Dealt to SIMS [6s 2s]
+Dealt to ANDERSON [6h 2c]
+Dealt to KUMAR [Jd 4d]
+Dealt to THOMAS [Kd 4c]
+Dealt to MZAREULOV [Qc 2d]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: raises 400000 to 400000
+THOMAS: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [7c 5d]
+Seat 2: SIMS showed [6s 2s]
+Seat 3: ANDERSON showed [6h 2c]
+Seat 4: KUMAR showed [Jd 4d]
+Seat 5: THOMAS showed [Kd 4c]
+Seat 6: MZAREULOV showed [Qc 2d]
+
+PokerStars Hand #VX6QW1pHCTc-0077: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11642s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: SIMS (5150000 in chips)
+Seat 2: ANDERSON (2750000 in chips)
+Seat 3: KUMAR (10275000 in chips)
+Seat 4: THOMAS (4185000 in chips)
+Seat 5: MZAREULOV (7340000 in chips)
+Seat 6: PHAM (8950000 in chips)
+PHAM: posts the ante 200000
+MZAREULOV: posts small blind 100000
+PHAM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SIMS [Qd 6h]
+Dealt to KUMAR [Td 6s]
+Dealt to THOMAS [Ad Th]
+Dealt to MZAREULOV [7d 4h]
+Dealt to PHAM [9s 5h]
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: raises 400000 to 400000
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Qd 6h]
+Seat 2: ANDERSON
+Seat 3: KUMAR showed [Td 6s]
+Seat 4: THOMAS showed [Ad Th]
+Seat 5: MZAREULOV showed [7d 4h]
+Seat 6: PHAM showed [9s 5h]
+
+PokerStars Hand #VX6QW1pHCTc-0078: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11728s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: ANDERSON (2750000 in chips)
+Seat 2: KUMAR (10275000 in chips)
+Seat 3: THOMAS (4685000 in chips)
+Seat 4: MZAREULOV (7240000 in chips)
+Seat 5: PHAM (8550000 in chips)
+Seat 6: SIMS (5150000 in chips)
+SIMS: posts the ante 200000
+PHAM: posts small blind 100000
+SIMS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ANDERSON [5d 3d]
+Dealt to KUMAR [Kh Jh]
+Dealt to THOMAS [5h 2c]
+Dealt to MZAREULOV [7d 6d]
+Dealt to SIMS [Qs 9c]
+ANDERSON: folds
+KUMAR: raises 600000 to 600000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [5d 3d]
+Seat 2: KUMAR showed [Kh Jh]
+Seat 3: THOMAS showed [5h 2c]
+Seat 4: MZAREULOV showed [7d 6d]
+Seat 5: PHAM
+Seat 6: SIMS showed [Qs 9c]
+
+PokerStars Hand #VX6QW1pHCTc-0079: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11798s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: KUMAR (10775000 in chips)
+Seat 2: THOMAS (4685000 in chips)
+Seat 3: MZAREULOV (7240000 in chips)
+Seat 4: PHAM (8450000 in chips)
+Seat 5: SIMS (4750000 in chips)
+Seat 6: ANDERSON (2750000 in chips)
+ANDERSON: posts the ante 200000
+SIMS: posts small blind 100000
+ANDERSON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to KUMAR [Jc Td]
+Dealt to THOMAS [9h 5c]
+Dealt to MZAREULOV [6d 3d]
+Dealt to PHAM [8h 5d]
+Dealt to SIMS [Js 2d]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [Jc Td]
+Seat 2: THOMAS showed [9h 5c]
+Seat 3: MZAREULOV showed [6d 3d]
+Seat 4: PHAM showed [8h 5d]
+Seat 5: SIMS showed [Js 2d]
+Seat 6: ANDERSON
+
+PokerStars Hand #VX6QW1pHCTc-0080: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11860s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: THOMAS (4685000 in chips)
+Seat 2: MZAREULOV (7240000 in chips)
+Seat 3: PHAM (8450000 in chips)
+Seat 4: SIMS (4650000 in chips)
+Seat 5: ANDERSON (2850000 in chips)
+Seat 6: KUMAR (10775000 in chips)
+KUMAR: posts the ante 200000
+ANDERSON: posts small blind 100000
+KUMAR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to THOMAS [Jc 4c]
+Dealt to MZAREULOV [Qh Qc]
+Dealt to PHAM [Qd 3h]
+Dealt to SIMS [7h 5d]
+Dealt to ANDERSON [Td 9c]
+Dealt to KUMAR [7s 5c]
+THOMAS: folds
+MZAREULOV: raises 450000 to 450000
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [Jc 4c]
+Seat 2: MZAREULOV showed [Qh Qc]
+Seat 3: PHAM showed [Qd 3h]
+Seat 4: SIMS showed [7h 5d]
+Seat 5: ANDERSON showed [Td 9c]
+Seat 6: KUMAR showed [7s 5c]
+
+PokerStars Hand #VX6QW1pHCTc-0081: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 11956s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: MZAREULOV (7740000 in chips)
+Seat 2: PHAM (8450000 in chips)
+Seat 3: SIMS (4650000 in chips)
+Seat 4: ANDERSON (2750000 in chips)
+Seat 5: KUMAR (10375000 in chips)
+Seat 6: THOMAS (4685000 in chips)
+THOMAS: posts the ante 200000
+KUMAR: posts small blind 100000
+THOMAS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qh 2h]
+Dealt to PHAM [Th 3c]
+Dealt to SIMS [Qd 2d]
+Dealt to ANDERSON [Ac 7h]
+Dealt to KUMAR [Js 4c]
+Dealt to THOMAS [Td 8s]
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: calls 100000
+THOMAS: checks
+*** FLOP *** [Kc As 9s]
+KUMAR: checks
+THOMAS: checks
+*** TURN *** [Kc As 9s] [5s]
+KUMAR: checks
+THOMAS: checks
+*** RIVER *** [Kc As 9s 5s] [7d]
+KUMAR: checks
+THOMAS: checks
+*** SUMMARY ***
+Board [Kc As 9s 5s 7d]
+Seat 1: MZAREULOV showed [Qh 2h]
+Seat 2: PHAM showed [Th 3c]
+Seat 3: SIMS showed [Qd 2d]
+Seat 4: ANDERSON showed [Ac 7h]
+Seat 5: KUMAR showed [Js 4c]
+Seat 6: THOMAS showed [Td 8s]
+
+PokerStars Hand #VX6QW1pHCTc-0082: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 12084s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: PHAM (8450000 in chips)
+Seat 2: SIMS (4650000 in chips)
+Seat 3: ANDERSON (2750000 in chips)
+Seat 4: KUMAR (10775000 in chips)
+Seat 5: THOMAS (4285000 in chips)
+Seat 6: MZAREULOV (7740000 in chips)
+MZAREULOV: posts the ante 200000
+THOMAS: posts small blind 100000
+MZAREULOV: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHAM [Kc 3c]
+Dealt to ANDERSON [9d 8d]
+Dealt to KUMAR [7d 6s]
+Dealt to THOMAS [Kd 9s]
+Dealt to MZAREULOV [Qd 4s]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: calls 100000
+MZAREULOV: checks
+*** FLOP *** [7h Js Ad]
+THOMAS: checks
+MZAREULOV: checks
+*** TURN *** [7h Js Ad] [As]
+THOMAS: bets 200000
+MZAREULOV: calls 200000
+*** RIVER *** [7h Js Ad As] [6h]
+THOMAS: checks
+MZAREULOV: checks
+*** SUMMARY ***
+Board [7h Js Ad As 6h]
+Seat 1: PHAM showed [Kc 3c]
+Seat 2: SIMS
+Seat 3: ANDERSON showed [9d 8d]
+Seat 4: KUMAR showed [7d 6s]
+Seat 5: THOMAS showed [Kd 9s]
+Seat 6: MZAREULOV showed [Qd 4s]
+
+PokerStars Hand #VX6QW1pHCTc-0083: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 12271s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: SIMS (4650000 in chips)
+Seat 2: ANDERSON (2750000 in chips)
+Seat 3: KUMAR (10775000 in chips)
+Seat 4: THOMAS (4885000 in chips)
+Seat 5: MZAREULOV (7140000 in chips)
+Seat 6: PHAM (8450000 in chips)
+PHAM: posts the ante 200000
+MZAREULOV: posts small blind 100000
+PHAM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SIMS [Qh 7s]
+Dealt to ANDERSON [8h 4d]
+Dealt to KUMAR [Ad 2d]
+Dealt to THOMAS [7d 4s]
+Dealt to MZAREULOV [Ah Kc]
+Dealt to PHAM [Ac Ts]
+SIMS: folds
+ANDERSON: folds
+KUMAR: raises 600000 to 600000
+THOMAS: folds
+MZAREULOV: raises 2000000 to 2000000
+PHAM: folds
+KUMAR: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Qh 7s]
+Seat 2: ANDERSON showed [8h 4d]
+Seat 3: KUMAR showed [Ad 2d]
+Seat 4: THOMAS showed [7d 4s]
+Seat 5: MZAREULOV showed [Ah Kc]
+Seat 6: PHAM showed [Ac Ts]
+
+PokerStars Hand #VX6QW1pHCTc-0084: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (100000/200000) - video 12472s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: ANDERSON (2750000 in chips)
+Seat 2: KUMAR (10175000 in chips)
+Seat 3: THOMAS (4885000 in chips)
+Seat 4: MZAREULOV (8140000 in chips)
+Seat 5: PHAM (8050000 in chips)
+Seat 6: SIMS (4650000 in chips)
+SIMS: posts the ante 200000
+PHAM: posts small blind 100000
+SIMS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to THOMAS [Ad 5h]
+Dealt to MZAREULOV [As 9h]
+Dealt to SIMS [7c 6s]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: raises 450000 to 450000
+PHAM: folds
+SIMS: calls 250000
+*** FLOP *** [4c 4d Kh]
+SIMS: checks
+MZAREULOV: bets 300000
+SIMS: folds
+*** SUMMARY ***
+Board [4c 4d Kh]
+Seat 1: ANDERSON
+Seat 2: KUMAR
+Seat 3: THOMAS showed [Ad 5h]
+Seat 4: MZAREULOV showed [As 9h]
+Seat 5: PHAM
+Seat 6: SIMS showed [7c 6s]
+
+PokerStars Hand #VX6QW1pHCTc-0085: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 12611s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: KUMAR (10175000 in chips)
+Seat 2: THOMAS (4885000 in chips)
+Seat 3: MZAREULOV (8890000 in chips)
+Seat 4: PHAM (7950000 in chips)
+Seat 5: SIMS (4000000 in chips)
+Seat 6: ANDERSON (2750000 in chips)
+ANDERSON: posts the ante 250000
+SIMS: posts small blind 125000
+ANDERSON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to THOMAS [6c 5d]
+Dealt to MZAREULOV [Kh Td]
+Dealt to PHAM [Th 7c]
+Dealt to SIMS [4h 2c]
+Dealt to ANDERSON [Qs Qh]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: KUMAR
+Seat 2: THOMAS showed [6c 5d]
+Seat 3: MZAREULOV showed [Kh Td]
+Seat 4: PHAM showed [Th 7c]
+Seat 5: SIMS showed [4h 2c]
+Seat 6: ANDERSON showed [Qs Qh]
+
+PokerStars Hand #VX6QW1pHCTc-0086: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 12682s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: THOMAS (4885000 in chips)
+Seat 2: MZAREULOV (8890000 in chips)
+Seat 3: PHAM (7950000 in chips)
+Seat 4: SIMS (3875000 in chips)
+Seat 5: ANDERSON (2875000 in chips)
+Seat 6: KUMAR (10175000 in chips)
+KUMAR: posts the ante 250000
+ANDERSON: posts small blind 125000
+KUMAR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to THOMAS [Ks 8h]
+Dealt to MZAREULOV [Jh 7s]
+Dealt to PHAM [Kd 3s]
+Dealt to SIMS [8d 2s]
+Dealt to ANDERSON [8c 6h]
+Dealt to KUMAR [6s 3d]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: calls 125000
+KUMAR: checks
+*** FLOP *** [Ts 6c Jd]
+ANDERSON: bets 300000
+KUMAR: folds
+*** SUMMARY ***
+Board [Ts 6c Jd]
+Seat 1: THOMAS showed [Ks 8h]
+Seat 2: MZAREULOV showed [Jh 7s]
+Seat 3: PHAM showed [Kd 3s]
+Seat 4: SIMS showed [8d 2s]
+Seat 5: ANDERSON showed [8c 6h]
+Seat 6: KUMAR showed [6s 3d]
+
+PokerStars Hand #VX6QW1pHCTc-0087: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 12793s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: MZAREULOV (8890000 in chips)
+Seat 2: PHAM (7950000 in chips)
+Seat 3: SIMS (3875000 in chips)
+Seat 4: ANDERSON (3375000 in chips)
+Seat 5: KUMAR (9675000 in chips)
+Seat 6: THOMAS (4885000 in chips)
+THOMAS: posts the ante 250000
+KUMAR: posts small blind 125000
+THOMAS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Jd 4h]
+Dealt to SIMS [Qd 9h]
+Dealt to ANDERSON [Jc Td]
+Dealt to KUMAR [8h 6d]
+Dealt to THOMAS [Ks 4d]
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+KUMAR: calls 125000
+THOMAS: checks
+*** FLOP *** [5h Kd Qs]
+KUMAR: checks
+THOMAS: bets 300000
+KUMAR: folds
+*** SUMMARY ***
+Board [5h Kd Qs]
+Seat 1: MZAREULOV showed [Jd 4h]
+Seat 2: PHAM
+Seat 3: SIMS showed [Qd 9h]
+Seat 4: ANDERSON showed [Jc Td]
+Seat 5: KUMAR showed [8h 6d]
+Seat 6: THOMAS showed [Ks 4d]
+
+PokerStars Hand #VX6QW1pHCTc-0088: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 12907s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: PHAM (7950000 in chips)
+Seat 2: SIMS (3875000 in chips)
+Seat 3: ANDERSON (3375000 in chips)
+Seat 4: KUMAR (9425000 in chips)
+Seat 5: THOMAS (5135000 in chips)
+Seat 6: MZAREULOV (8890000 in chips)
+MZAREULOV: posts the ante 250000
+THOMAS: posts small blind 125000
+MZAREULOV: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHAM [As Ah]
+Dealt to SIMS [8c 4d]
+Dealt to ANDERSON [8d 6d]
+Dealt to KUMAR [Td 3h]
+Dealt to THOMAS [Ad Jc]
+Dealt to MZAREULOV [Qd Ts]
+PHAM: raises 525000 to 525000
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: calls 275000
+*** FLOP *** [4c 2c 7s]
+MZAREULOV: checks
+PHAM: bets 400000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [4c 2c 7s]
+Seat 1: PHAM showed [As Ah]
+Seat 2: SIMS showed [8c 4d]
+Seat 3: ANDERSON showed [8d 6d]
+Seat 4: KUMAR showed [Td 3h]
+Seat 5: THOMAS showed [Ad Jc]
+Seat 6: MZAREULOV showed [Qd Ts]
+
+PokerStars Hand #VX6QW1pHCTc-0089: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13088s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: SIMS (3875000 in chips)
+Seat 2: ANDERSON (3375000 in chips)
+Seat 3: KUMAR (9425000 in chips)
+Seat 4: THOMAS (5010000 in chips)
+Seat 5: MZAREULOV (8115000 in chips)
+Seat 6: PHAM (8850000 in chips)
+PHAM: posts the ante 250000
+MZAREULOV: posts small blind 125000
+PHAM: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMS [Jc 8c]
+Dealt to ANDERSON [6h 5d]
+Dealt to KUMAR [7s 4d]
+Dealt to THOMAS [8s 5h]
+Dealt to MZAREULOV [Ad Jd]
+Dealt to PHAM [Jh 4c]
+SIMS: folds
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: calls 125000
+PHAM: checks
+*** FLOP *** [2h As 7c]
+MZAREULOV: bets 250000
+PHAM: calls 250000
+*** TURN *** [2h As 7c] [3s]
+MZAREULOV: checks
+PHAM: checks
+*** RIVER *** [2h As 7c 3s] [4s]
+MZAREULOV: checks
+PHAM: checks
+*** SUMMARY ***
+Board [2h As 7c 3s 4s]
+Seat 1: SIMS showed [Jc 8c]
+Seat 2: ANDERSON showed [6h 5d]
+Seat 3: KUMAR showed [7s 4d]
+Seat 4: THOMAS showed [8s 5h]
+Seat 5: MZAREULOV showed [Ad Jd]
+Seat 6: PHAM showed [Jh 4c]
+
+PokerStars Hand #VX6QW1pHCTc-0090: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13281s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: ANDERSON (3375000 in chips)
+Seat 2: KUMAR (9425000 in chips)
+Seat 3: THOMAS (5010000 in chips)
+Seat 4: MZAREULOV (8865000 in chips)
+Seat 5: PHAM (8100000 in chips)
+Seat 6: SIMS (3875000 in chips)
+SIMS: posts the ante 250000
+PHAM: posts small blind 125000
+SIMS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ah 4s]
+Dealt to KUMAR [8c 6d]
+Dealt to THOMAS [Qc 2c]
+Dealt to MZAREULOV [5h 4h]
+Dealt to PHAM [Kh Qd]
+Dealt to SIMS [Jc 8d]
+ANDERSON: folds
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 3625000 to 3625000
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Ah 4s]
+Seat 2: KUMAR showed [8c 6d]
+Seat 3: THOMAS showed [Qc 2c]
+Seat 4: MZAREULOV showed [5h 4h]
+Seat 5: PHAM showed [Kh Qd]
+Seat 6: SIMS showed [Jc 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0091: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13360s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: KUMAR (9425000 in chips)
+Seat 2: THOMAS (5010000 in chips)
+Seat 3: MZAREULOV (8865000 in chips)
+Seat 4: PHAM (8600000 in chips)
+Seat 5: SIMS (3375000 in chips)
+Seat 6: ANDERSON (3375000 in chips)
+ANDERSON: posts the ante 250000
+SIMS: posts small blind 125000
+ANDERSON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to KUMAR [7h 2h]
+Dealt to THOMAS [Ks 8c]
+Dealt to MZAREULOV [Qc 4s]
+Dealt to PHAM [Ts 7c]
+Dealt to SIMS [Jd 4c]
+Dealt to ANDERSON [4h 2c]
+KUMAR: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: KUMAR showed [7h 2h]
+Seat 2: THOMAS showed [Ks 8c]
+Seat 3: MZAREULOV showed [Qc 4s]
+Seat 4: PHAM showed [Ts 7c]
+Seat 5: SIMS showed [Jd 4c]
+Seat 6: ANDERSON showed [4h 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0092: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13435s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: THOMAS (5010000 in chips)
+Seat 2: MZAREULOV (8865000 in chips)
+Seat 3: PHAM (8600000 in chips)
+Seat 4: SIMS (3250000 in chips)
+Seat 5: ANDERSON (3500000 in chips)
+Seat 6: KUMAR (9425000 in chips)
+KUMAR: posts the ante 250000
+ANDERSON: posts small blind 125000
+KUMAR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to THOMAS [Qh Js]
+Dealt to MZAREULOV [5s 2s]
+Dealt to PHAM [Kc 6s]
+Dealt to SIMS [8h 6h]
+Dealt to ANDERSON [Ks Kh]
+Dealt to KUMAR [Jc 8d]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: raises 700000 to 700000
+KUMAR: raises 3500000 to 3500000
+ANDERSON: calls 2800000 and is all-in
+*** FLOP *** [4s 6c 5h]
+*** TURN *** [4s 6c 5h] [5c]
+*** RIVER *** [4s 6c 5h 5c] [Ad]
+*** SUMMARY ***
+Board [4s 6c 5h 5c Ad]
+Seat 1: THOMAS showed [Qh Js]
+Seat 2: MZAREULOV showed [5s 2s]
+Seat 3: PHAM showed [Kc 6s]
+Seat 4: SIMS showed [8h 6h]
+Seat 5: ANDERSON showed [Ks Kh]
+Seat 6: KUMAR showed [Jc 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0093: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13595s
+Table 'champions_club' 9-max Seat #4 is the button
+Seat 1: MZAREULOV (8865000 in chips)
+Seat 2: PHAM (8600000 in chips)
+Seat 3: SIMS (3250000 in chips)
+Seat 4: ANDERSON (7250000 in chips)
+Seat 5: KUMAR (5675000 in chips)
+Seat 6: THOMAS (5010000 in chips)
+THOMAS: posts the ante 250000
+KUMAR: posts small blind 125000
+THOMAS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [3d 2h]
+Dealt to PHAM [7c 5s]
+Dealt to SIMS [Ks 4c]
+Dealt to ANDERSON [Ac Kd]
+Dealt to KUMAR [Kc Qc]
+Dealt to THOMAS [Ah 9h]
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: raises 600000 to 600000
+KUMAR: raises 5675000 to 5675000 and is all-in
+THOMAS: folds
+ANDERSON: calls 5075000
+*** FLOP *** [Jc 3h 5c]
+*** TURN *** [Jc 3h 5c] [4d]
+*** RIVER *** [Jc 3h 5c 4d] [4h]
+*** SUMMARY ***
+Board [Jc 3h 5c 4d 4h]
+Seat 1: MZAREULOV showed [3d 2h]
+Seat 2: PHAM showed [7c 5s]
+Seat 3: SIMS showed [Ks 4c]
+Seat 4: ANDERSON showed [Ac Kd]
+Seat 5: KUMAR showed [Kc Qc]
+Seat 6: THOMAS showed [Ah 9h]
+
+PokerStars Hand #VX6QW1pHCTc-0094: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13755s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: PHAM (8600000 in chips)
+Seat 2: SIMS (3250000 in chips)
+Seat 3: ANDERSON (13425000 in chips)
+Seat 4: THOMAS (4510000 in chips)
+Seat 5: MZAREULOV (8865000 in chips)
+MZAREULOV: posts the ante 250000
+THOMAS: posts small blind 125000
+MZAREULOV: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHAM [5d 4d]
+Dealt to SIMS [9c 7s]
+Dealt to ANDERSON [Qc 7d]
+Dealt to THOMAS [Ad 4c]
+Dealt to MZAREULOV [Ah Kd]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+THOMAS: calls 125000
+MZAREULOV: raises 775000 to 775000
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [5d 4d]
+Seat 2: SIMS showed [9c 7s]
+Seat 3: ANDERSON showed [Qc 7d]
+Seat 4: THOMAS showed [Ad 4c]
+Seat 5: MZAREULOV showed [Ah Kd]
+
+PokerStars Hand #VX6QW1pHCTc-0095: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13854s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: SIMS (3250000 in chips)
+Seat 2: ANDERSON (13425000 in chips)
+Seat 3: THOMAS (4260000 in chips)
+Seat 4: MZAREULOV (9115000 in chips)
+Seat 5: PHAM (8600000 in chips)
+PHAM: posts the ante 250000
+MZAREULOV: posts small blind 125000
+PHAM: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMS [4s 4c]
+Dealt to ANDERSON [Qd 6h]
+Dealt to THOMAS [Tc 5d]
+Dealt to MZAREULOV [Th 6c]
+Dealt to PHAM [Jd 8d]
+SIMS: raises 3250000 to 3250000 and is all-in
+ANDERSON: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [4s 4c]
+Seat 2: ANDERSON showed [Qd 6h]
+Seat 3: THOMAS showed [Tc 5d]
+Seat 4: MZAREULOV showed [Th 6c]
+Seat 5: PHAM showed [Jd 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0096: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13914s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: ANDERSON (13425000 in chips)
+Seat 2: THOMAS (4260000 in chips)
+Seat 3: MZAREULOV (8990000 in chips)
+Seat 4: PHAM (8100000 in chips)
+Seat 5: SIMS (3875000 in chips)
+SIMS: posts the ante 250000
+PHAM: posts small blind 125000
+SIMS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Qs 7d]
+Dealt to THOMAS [Td 2c]
+Dealt to MZAREULOV [Ks 9c]
+Dealt to PHAM [9h 5c]
+Dealt to SIMS [Jd 2s]
+ANDERSON: folds
+THOMAS: folds
+MZAREULOV: raises 550000 to 550000
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Qs 7d]
+Seat 2: THOMAS showed [Td 2c]
+Seat 3: MZAREULOV showed [Ks 9c]
+Seat 4: PHAM showed [9h 5c]
+Seat 5: SIMS showed [Jd 2s]
+
+PokerStars Hand #VX6QW1pHCTc-0097: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 13988s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: THOMAS (4260000 in chips)
+Seat 2: MZAREULOV (9615000 in chips)
+Seat 3: PHAM (7975000 in chips)
+Seat 4: SIMS (3375000 in chips)
+Seat 5: ANDERSON (13425000 in chips)
+ANDERSON: posts the ante 250000
+SIMS: posts small blind 125000
+ANDERSON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to THOMAS [6h 5d]
+Dealt to MZAREULOV [9h 6d]
+Dealt to PHAM [7s 7c]
+Dealt to SIMS [Kd Tc]
+Dealt to ANDERSON [9c 2s]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 550000 to 550000
+SIMS: raises 3375000 to 3375000 and is all-in
+ANDERSON: folds
+PHAM: calls 2825000
+*** FLOP *** [4d 2h Kh]
+*** TURN *** [4d 2h Kh] [Jh]
+*** RIVER *** [4d 2h Kh Jh] [Th]
+*** SUMMARY ***
+Board [4d 2h Kh Jh Th]
+Seat 1: THOMAS showed [6h 5d]
+Seat 2: MZAREULOV showed [9h 6d]
+Seat 3: PHAM showed [7s 7c]
+Seat 4: SIMS showed [Kd Tc]
+Seat 5: ANDERSON showed [9c 2s]
+
+PokerStars Hand #VX6QW1pHCTc-0098: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14115s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: MZAREULOV (9615000 in chips)
+Seat 2: PHAM (4600000 in chips)
+Seat 3: SIMS (7250000 in chips)
+Seat 4: ANDERSON (12925000 in chips)
+Seat 5: THOMAS (4260000 in chips)
+THOMAS: posts the ante 250000
+ANDERSON: posts small blind 125000
+THOMAS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [7h 2d]
+Dealt to SIMS [Jc 6c]
+Dealt to ANDERSON [As Tc]
+Dealt to THOMAS [9d 7d]
+MZAREULOV: folds
+PHAM: folds
+SIMS: raises 500000 to 500000
+ANDERSON: raises 2000000 to 2000000
+THOMAS: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [7h 2d]
+Seat 2: PHAM
+Seat 3: SIMS showed [Jc 6c]
+Seat 4: ANDERSON showed [As Tc]
+Seat 5: THOMAS showed [9d 7d]
+
+PokerStars Hand #VX6QW1pHCTc-0099: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14217s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: PHAM (4600000 in chips)
+Seat 2: SIMS (6750000 in chips)
+Seat 3: ANDERSON (13925000 in chips)
+Seat 4: THOMAS (3760000 in chips)
+Seat 5: MZAREULOV (9615000 in chips)
+MZAREULOV: posts the ante 250000
+THOMAS: posts small blind 125000
+MZAREULOV: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHAM [Ts 4h]
+Dealt to SIMS [Qs 7h]
+Dealt to ANDERSON [8c 2h]
+Dealt to THOMAS [As Kd]
+Dealt to MZAREULOV [Jd 4c]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+THOMAS: raises 650000 to 650000
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [Ts 4h]
+Seat 2: SIMS showed [Qs 7h]
+Seat 3: ANDERSON showed [8c 2h]
+Seat 4: THOMAS showed [As Kd]
+Seat 5: MZAREULOV showed [Jd 4c]
+
+PokerStars Hand #VX6QW1pHCTc-0100: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14318s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: SIMS (6750000 in chips)
+Seat 2: ANDERSON (13925000 in chips)
+Seat 3: THOMAS (4260000 in chips)
+Seat 4: MZAREULOV (9115000 in chips)
+Seat 5: PHAM (4600000 in chips)
+PHAM: posts the ante 250000
+MZAREULOV: posts small blind 125000
+PHAM: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMS [Qd 2h]
+Dealt to ANDERSON [8d 5s]
+Dealt to THOMAS [Kh Js]
+Dealt to MZAREULOV [Tc 4h]
+Dealt to PHAM [9c 7c]
+SIMS: folds
+ANDERSON: folds
+THOMAS: calls 250000
+MZAREULOV: folds
+PHAM: checks
+*** FLOP *** [8h 3h 4s]
+PHAM: checks
+THOMAS: checks
+*** TURN *** [8h 3h 4s] [7s]
+PHAM: bets 250000
+THOMAS: folds
+*** SUMMARY ***
+Board [8h 3h 4s 7s]
+Seat 1: SIMS showed [Qd 2h]
+Seat 2: ANDERSON showed [8d 5s]
+Seat 3: THOMAS showed [Kh Js]
+Seat 4: MZAREULOV showed [Tc 4h]
+Seat 5: PHAM showed [9c 7c]
+
+PokerStars Hand #VX6QW1pHCTc-0101: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14428s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: ANDERSON (13925000 in chips)
+Seat 2: THOMAS (4010000 in chips)
+Seat 3: MZAREULOV (8990000 in chips)
+Seat 4: PHAM (4975000 in chips)
+Seat 5: SIMS (6750000 in chips)
+SIMS: posts the ante 250000
+PHAM: posts small blind 125000
+SIMS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ks 9s]
+Dealt to THOMAS [9c 3d]
+Dealt to MZAREULOV [6c 5d]
+Dealt to PHAM [Jd 6h]
+Dealt to SIMS [Jh 2c]
+ANDERSON: raises 550000 to 550000
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Ks 9s]
+Seat 2: THOMAS showed [9c 3d]
+Seat 3: MZAREULOV showed [6c 5d]
+Seat 4: PHAM showed [Jd 6h]
+Seat 5: SIMS showed [Jh 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0102: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14495s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: THOMAS (4010000 in chips)
+Seat 2: MZAREULOV (8990000 in chips)
+Seat 3: PHAM (4850000 in chips)
+Seat 4: SIMS (6250000 in chips)
+Seat 5: ANDERSON (14550000 in chips)
+ANDERSON: posts the ante 250000
+SIMS: posts small blind 125000
+ANDERSON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to THOMAS [8d 5c]
+Dealt to MZAREULOV [Ts 8s]
+Dealt to PHAM [5s 5d]
+Dealt to SIMS [Kc Qs]
+Dealt to ANDERSON [6c 2h]
+THOMAS: folds
+MZAREULOV: raises 550000 to 550000
+PHAM: raises 4850000 to 4850000 and is all-in
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [8d 5c]
+Seat 2: MZAREULOV showed [Ts 8s]
+Seat 3: PHAM showed [5s 5d]
+Seat 4: SIMS showed [Kc Qs]
+Seat 5: ANDERSON showed [6c 2h]
+
+PokerStars Hand #VX6QW1pHCTc-0103: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14591s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: MZAREULOV (8440000 in chips)
+Seat 2: PHAM (6025000 in chips)
+Seat 3: SIMS (6125000 in chips)
+Seat 4: ANDERSON (14050000 in chips)
+Seat 5: THOMAS (4010000 in chips)
+THOMAS: posts the ante 250000
+ANDERSON: posts small blind 125000
+THOMAS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Jc 2d]
+Dealt to PHAM [Ah 3h]
+Dealt to SIMS [Ac 5s]
+Dealt to ANDERSON [7h 4s]
+Dealt to THOMAS [Ks 3d]
+MZAREULOV: folds
+PHAM: raises 550000 to 550000
+SIMS: folds
+ANDERSON: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [Jc 2d]
+Seat 2: PHAM showed [Ah 3h]
+Seat 3: SIMS showed [Ac 5s]
+Seat 4: ANDERSON showed [7h 4s]
+Seat 5: THOMAS showed [Ks 3d]
+
+PokerStars Hand #VX6QW1pHCTc-0104: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14663s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: PHAM (6650000 in chips)
+Seat 2: SIMS (6125000 in chips)
+Seat 3: ANDERSON (13925000 in chips)
+Seat 4: THOMAS (3510000 in chips)
+Seat 5: MZAREULOV (8440000 in chips)
+MZAREULOV: posts the ante 250000
+THOMAS: posts small blind 125000
+MZAREULOV: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHAM [Qd 3s]
+Dealt to ANDERSON [Qs 9s]
+Dealt to THOMAS [Kd Tc]
+Dealt to MZAREULOV [Jc 7d]
+PHAM: folds
+SIMS: folds
+ANDERSON: raises 550000 to 550000
+THOMAS: raises 3510000 to 3510000 and is all-in
+MZAREULOV: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [Qd 3s]
+Seat 2: SIMS
+Seat 3: ANDERSON showed [Qs 9s]
+Seat 4: THOMAS showed [Kd Tc]
+Seat 5: MZAREULOV showed [Jc 7d]
+
+PokerStars Hand #VX6QW1pHCTc-0105: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14762s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: SIMS (6125000 in chips)
+Seat 2: ANDERSON (13375000 in chips)
+Seat 3: THOMAS (4560000 in chips)
+Seat 4: MZAREULOV (7940000 in chips)
+Seat 5: PHAM (6650000 in chips)
+PHAM: posts the ante 250000
+MZAREULOV: posts small blind 125000
+PHAM: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMS [9s 3d]
+Dealt to ANDERSON [Kh 9c]
+Dealt to THOMAS [9d 5s]
+Dealt to MZAREULOV [As Jc]
+Dealt to PHAM [8d 6c]
+SIMS: folds
+ANDERSON: raises 550000 to 550000
+THOMAS: folds
+MZAREULOV: raises 1800000 to 1800000
+PHAM: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [9s 3d]
+Seat 2: ANDERSON showed [Kh 9c]
+Seat 3: THOMAS showed [9d 5s]
+Seat 4: MZAREULOV showed [As Jc]
+Seat 5: PHAM showed [8d 6c]
+
+PokerStars Hand #VX6QW1pHCTc-0106: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 14894s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: ANDERSON (12825000 in chips)
+Seat 2: THOMAS (4560000 in chips)
+Seat 3: MZAREULOV (8990000 in chips)
+Seat 4: PHAM (6150000 in chips)
+Seat 5: SIMS (6125000 in chips)
+SIMS: posts the ante 250000
+PHAM: posts small blind 125000
+SIMS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ac 5h]
+Dealt to THOMAS [Kd Qc]
+Dealt to MZAREULOV [Kh Qs]
+Dealt to PHAM [Td 4c]
+Dealt to SIMS [Kc 2d]
+ANDERSON: folds
+THOMAS: raises 550000 to 550000
+MZAREULOV: raises 1300000 to 1300000
+PHAM: folds
+SIMS: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Ac 5h]
+Seat 2: THOMAS showed [Kd Qc]
+Seat 3: MZAREULOV showed [Kh Qs]
+Seat 4: PHAM showed [Td 4c]
+Seat 5: SIMS showed [Kc 2d]
+
+PokerStars Hand #VX6QW1pHCTc-0107: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 15095s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: THOMAS (4010000 in chips)
+Seat 2: MZAREULOV (10165000 in chips)
+Seat 3: PHAM (6025000 in chips)
+Seat 4: SIMS (5625000 in chips)
+Seat 5: ANDERSON (12825000 in chips)
+ANDERSON: posts the ante 250000
+SIMS: posts small blind 125000
+ANDERSON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to THOMAS [Kc 4c]
+Dealt to MZAREULOV [9d 7h]
+Dealt to PHAM [8c 4s]
+Dealt to SIMS [Ad Jc]
+Dealt to ANDERSON [8s 3h]
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+SIMS: calls 125000
+ANDERSON: checks
+*** FLOP *** [7d 5h 9c]
+SIMS: checks
+ANDERSON: checks
+*** TURN *** [7d 5h 9c] [Js]
+SIMS: checks
+ANDERSON: bets 400000
+SIMS: raises 1050000 to 1050000
+ANDERSON: calls 650000
+*** RIVER *** [7d 5h 9c Js] [Ac]
+SIMS: bets 4325000 and is all-in
+ANDERSON: folds
+*** SUMMARY ***
+Board [7d 5h 9c Js Ac]
+Seat 1: THOMAS showed [Kc 4c]
+Seat 2: MZAREULOV showed [9d 7h]
+Seat 3: PHAM showed [8c 4s]
+Seat 4: SIMS showed [Ad Jc]
+Seat 5: ANDERSON showed [8s 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0108: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 15347s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: MZAREULOV (10165000 in chips)
+Seat 2: PHAM (6025000 in chips)
+Seat 3: SIMS (7175000 in chips)
+Seat 4: ANDERSON (11275000 in chips)
+Seat 5: THOMAS (4010000 in chips)
+THOMAS: posts the ante 250000
+ANDERSON: posts small blind 125000
+THOMAS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qh 2d]
+Dealt to PHAM [Jd 7d]
+Dealt to ANDERSON [Qc 8d]
+Dealt to THOMAS [Ac 4d]
+MZAREULOV: folds
+PHAM: raises 550000 to 550000
+SIMS: folds
+ANDERSON: folds
+THOMAS: calls 300000
+*** FLOP *** [Ks Td 7h]
+THOMAS: checks
+PHAM: bets 350000
+THOMAS: folds
+*** SUMMARY ***
+Board [Ks Td 7h]
+Seat 1: MZAREULOV showed [Qh 2d]
+Seat 2: PHAM showed [Jd 7d]
+Seat 3: SIMS
+Seat 4: ANDERSON showed [Qc 8d]
+Seat 5: THOMAS showed [Ac 4d]
+
+PokerStars Hand #VX6QW1pHCTc-0109: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 15528s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: PHAM (6950000 in chips)
+Seat 2: SIMS (7175000 in chips)
+Seat 3: ANDERSON (11150000 in chips)
+Seat 4: THOMAS (3210000 in chips)
+Seat 5: MZAREULOV (10165000 in chips)
+MZAREULOV: posts the ante 250000
+THOMAS: posts small blind 125000
+MZAREULOV: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHAM [Th 4h]
+Dealt to SIMS [4c 2s]
+Dealt to ANDERSON [9h 7c]
+Dealt to THOMAS [Qc 3h]
+Dealt to MZAREULOV [Td 5d]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [Th 4h]
+Seat 2: SIMS showed [4c 2s]
+Seat 3: ANDERSON showed [9h 7c]
+Seat 4: THOMAS showed [Qc 3h]
+Seat 5: MZAREULOV showed [Td 5d]
+
+PokerStars Hand #VX6QW1pHCTc-0110: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 15598s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: SIMS (7175000 in chips)
+Seat 2: ANDERSON (11150000 in chips)
+Seat 3: THOMAS (3085000 in chips)
+Seat 4: MZAREULOV (10290000 in chips)
+Seat 5: PHAM (6950000 in chips)
+PHAM: posts the ante 250000
+MZAREULOV: posts small blind 125000
+PHAM: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMS [9s 6h]
+Dealt to ANDERSON [8s 3c]
+Dealt to THOMAS [Kh 4h]
+Dealt to MZAREULOV [Qd 7c]
+Dealt to PHAM [Kc 6d]
+SIMS: folds
+ANDERSON: folds
+THOMAS: folds
+MZAREULOV: calls 125000
+PHAM: checks
+*** FLOP *** [5h 7d Ac]
+MZAREULOV: bets 250000
+PHAM: calls 250000
+*** TURN *** [5h 7d Ac] [9c]
+MZAREULOV: checks
+PHAM: checks
+*** RIVER *** [5h 7d Ac 9c] [Js]
+MZAREULOV: checks
+PHAM: checks
+*** SUMMARY ***
+Board [5h 7d Ac 9c Js]
+Seat 1: SIMS showed [9s 6h]
+Seat 2: ANDERSON showed [8s 3c]
+Seat 3: THOMAS showed [Kh 4h]
+Seat 4: MZAREULOV showed [Qd 7c]
+Seat 5: PHAM showed [Kc 6d]
+
+PokerStars Hand #VX6QW1pHCTc-0111: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 15787s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: ANDERSON (11150000 in chips)
+Seat 2: THOMAS (3085000 in chips)
+Seat 3: MZAREULOV (11040000 in chips)
+Seat 4: PHAM (6200000 in chips)
+Seat 5: SIMS (7175000 in chips)
+SIMS: posts the ante 250000
+PHAM: posts small blind 125000
+SIMS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Th 9c]
+Dealt to THOMAS [Ac 7d]
+Dealt to MZAREULOV [Tc 7h]
+Dealt to PHAM [Kd 3d]
+Dealt to SIMS [9d 4d]
+ANDERSON: folds
+THOMAS: raises 3085000 to 3085000 and is all-in
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Th 9c]
+Seat 2: THOMAS showed [Ac 7d]
+Seat 3: MZAREULOV showed [Tc 7h]
+Seat 4: PHAM showed [Kd 3d]
+Seat 5: SIMS showed [9d 4d]
+
+PokerStars Hand #VX6QW1pHCTc-0112: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 15873s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: THOMAS (3710000 in chips)
+Seat 2: MZAREULOV (11040000 in chips)
+Seat 3: PHAM (6075000 in chips)
+Seat 4: SIMS (6675000 in chips)
+Seat 5: ANDERSON (11150000 in chips)
+ANDERSON: posts the ante 250000
+SIMS: posts small blind 125000
+ANDERSON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to THOMAS [Ad Kd]
+Dealt to MZAREULOV [Kh 3c]
+Dealt to PHAM [Jh 6h]
+Dealt to SIMS [Td 2d]
+Dealt to ANDERSON [Ah 3h]
+THOMAS: raises 3710000 to 3710000 and is all-in
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [Ad Kd]
+Seat 2: MZAREULOV showed [Kh 3c]
+Seat 3: PHAM showed [Jh 6h]
+Seat 4: SIMS showed [Td 2d]
+Seat 5: ANDERSON showed [Ah 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0113: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 15987s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: MZAREULOV (11040000 in chips)
+Seat 2: PHAM (6075000 in chips)
+Seat 3: SIMS (6550000 in chips)
+Seat 4: ANDERSON (10650000 in chips)
+Seat 5: THOMAS (4335000 in chips)
+THOMAS: posts the ante 250000
+ANDERSON: posts small blind 125000
+THOMAS: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Js 7h]
+Dealt to PHAM [2s 2h]
+Dealt to SIMS [7d 4s]
+Dealt to ANDERSON [Kd 3c]
+Dealt to THOMAS [Qh 2c]
+MZAREULOV: folds
+PHAM: raises 1300000 to 1300000
+SIMS: folds
+ANDERSON: folds
+THOMAS: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [Js 7h]
+Seat 2: PHAM showed [2s 2h]
+Seat 3: SIMS showed [7d 4s]
+Seat 4: ANDERSON showed [Kd 3c]
+Seat 5: THOMAS showed [Qh 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0114: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (125000/250000) - video 16070s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: PHAM (6700000 in chips)
+Seat 2: SIMS (6550000 in chips)
+Seat 3: ANDERSON (10525000 in chips)
+Seat 4: THOMAS (3835000 in chips)
+Seat 5: MZAREULOV (11040000 in chips)
+MZAREULOV: posts the ante 250000
+THOMAS: posts small blind 125000
+MZAREULOV: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHAM [Qd 7d]
+Dealt to SIMS [Jc 8h]
+Dealt to ANDERSON [4d 2h]
+Dealt to THOMAS [Jh 6h]
+Dealt to MZAREULOV [Ks 9c]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+THOMAS: calls 125000
+MZAREULOV: checks
+*** FLOP *** [Qs Js Tc]
+THOMAS: checks
+MZAREULOV: bets 250000
+THOMAS: calls 250000
+*** TURN *** [Qs Js Tc] [5c]
+THOMAS: checks
+MZAREULOV: bets 800000
+THOMAS: folds
+*** SUMMARY ***
+Board [Qs Js Tc 5c]
+Seat 1: PHAM showed [Qd 7d]
+Seat 2: SIMS showed [Jc 8h]
+Seat 3: ANDERSON showed [4d 2h]
+Seat 4: THOMAS showed [Jh 6h]
+Seat 5: MZAREULOV showed [Ks 9c]
+
+PokerStars Hand #VX6QW1pHCTc-0115: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16279s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: SIMS (6550000 in chips)
+Seat 2: ANDERSON (10525000 in chips)
+Seat 3: THOMAS (3335000 in chips)
+Seat 4: MZAREULOV (11540000 in chips)
+Seat 5: PHAM (6700000 in chips)
+PHAM: posts the ante 300000
+MZAREULOV: posts small blind 150000
+PHAM: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SIMS [Ad Th]
+Dealt to ANDERSON [8c 5h]
+Dealt to THOMAS [Ac 6h]
+Dealt to MZAREULOV [6c 3s]
+Dealt to PHAM [8h 2s]
+SIMS: raises 600000 to 600000
+ANDERSON: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Ad Th]
+Seat 2: ANDERSON showed [8c 5h]
+Seat 3: THOMAS showed [Ac 6h]
+Seat 4: MZAREULOV showed [6c 3s]
+Seat 5: PHAM showed [8h 2s]
+
+PokerStars Hand #VX6QW1pHCTc-0116: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16358s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: ANDERSON (10525000 in chips)
+Seat 2: THOMAS (3335000 in chips)
+Seat 3: MZAREULOV (11390000 in chips)
+Seat 4: PHAM (6100000 in chips)
+Seat 5: SIMS (7300000 in chips)
+SIMS: posts the ante 300000
+PHAM: posts small blind 150000
+SIMS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDERSON [7c 4d]
+Dealt to THOMAS [Jc 9h]
+Dealt to MZAREULOV [7h 6d]
+Dealt to PHAM [Tc 5h]
+Dealt to SIMS [4s 2c]
+ANDERSON: folds
+THOMAS: folds
+MZAREULOV: folds
+PHAM: raises 1100000 to 1100000
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [7c 4d]
+Seat 2: THOMAS showed [Jc 9h]
+Seat 3: MZAREULOV showed [7h 6d]
+Seat 4: PHAM showed [Tc 5h]
+Seat 5: SIMS showed [4s 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0117: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16446s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: THOMAS (3335000 in chips)
+Seat 2: MZAREULOV (11390000 in chips)
+Seat 3: PHAM (6700000 in chips)
+Seat 4: SIMS (6700000 in chips)
+Seat 5: ANDERSON (10525000 in chips)
+ANDERSON: posts the ante 300000
+SIMS: posts small blind 150000
+ANDERSON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to THOMAS [Td 4d]
+Dealt to MZAREULOV [Qs 8s]
+Dealt to PHAM [Ks Qd]
+Dealt to SIMS [9d 7c]
+Dealt to ANDERSON [Kh 5d]
+THOMAS: folds
+MZAREULOV: raises 600000 to 600000
+PHAM: folds
+SIMS: folds
+ANDERSON: calls 300000
+*** FLOP *** [Jd 2s 4h]
+ANDERSON: checks
+MZAREULOV: bets 500000
+ANDERSON: folds
+*** SUMMARY ***
+Board [Jd 2s 4h]
+Seat 1: THOMAS showed [Td 4d]
+Seat 2: MZAREULOV showed [Qs 8s]
+Seat 3: PHAM showed [Ks Qd]
+Seat 4: SIMS showed [9d 7c]
+Seat 5: ANDERSON showed [Kh 5d]
+
+PokerStars Hand #VX6QW1pHCTc-0118: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16605s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: MZAREULOV (12440000 in chips)
+Seat 2: PHAM (6700000 in chips)
+Seat 3: SIMS (6550000 in chips)
+Seat 4: ANDERSON (9625000 in chips)
+Seat 5: THOMAS (3335000 in chips)
+THOMAS: posts the ante 300000
+ANDERSON: posts small blind 150000
+THOMAS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [9h 9c]
+Dealt to PHAM [Kc 7s]
+Dealt to SIMS [Qc 3h]
+Dealt to ANDERSON [7h 6s]
+Dealt to THOMAS [Ad 8d]
+MZAREULOV: raises 600000 to 600000
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+THOMAS: raises 3035000 to 3035000 and is all-in
+MZAREULOV: calls 2435000
+*** FLOP *** [2h 6h 3c]
+*** TURN *** [2h 6h 3c] [Kh]
+*** RIVER *** [2h 6h 3c Kh] [5c]
+*** SUMMARY ***
+Board [2h 6h 3c Kh 5c]
+Seat 1: MZAREULOV showed [9h 9c]
+Seat 2: PHAM showed [Kc 7s]
+Seat 3: SIMS showed [Qc 3h]
+Seat 4: ANDERSON showed [7h 6s]
+Seat 5: THOMAS showed [Ad 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0119: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16760s
+Table 'champions_club' 9-max Seat #3 is the button
+Seat 1: PHAM (6700000 in chips)
+Seat 2: SIMS (6550000 in chips)
+Seat 3: ANDERSON (9475000 in chips)
+Seat 4: MZAREULOV (15925000 in chips)
+MZAREULOV: posts the ante 300000
+MZAREULOV: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PHAM [Qd 2h]
+Dealt to SIMS [9d 8d]
+Dealt to ANDERSON [Qc 2d]
+Dealt to MZAREULOV [Jh 6c]
+PHAM: folds
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [Qd 2h]
+Seat 2: SIMS showed [9d 8d]
+Seat 3: ANDERSON showed [Qc 2d]
+Seat 4: MZAREULOV showed [Jh 6c]
+
+PokerStars Hand #VX6QW1pHCTc-0120: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16812s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: SIMS (6550000 in chips)
+Seat 2: ANDERSON (9475000 in chips)
+Seat 3: MZAREULOV (15925000 in chips)
+Seat 4: PHAM (6700000 in chips)
+PHAM: posts the ante 300000
+MZAREULOV: posts small blind 150000
+PHAM: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SIMS [6d 2s]
+Dealt to ANDERSON [9s 4c]
+Dealt to MZAREULOV [Jd 4h]
+Dealt to PHAM [Jc 3s]
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: raises 1000000 to 1000000
+PHAM: raises 6400000 to 6400000 and is all-in
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [6d 2s]
+Seat 2: ANDERSON showed [9s 4c]
+Seat 3: MZAREULOV showed [Jd 4h]
+Seat 4: PHAM showed [Jc 3s]
+
+PokerStars Hand #VX6QW1pHCTc-0121: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16925s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: ANDERSON (9475000 in chips)
+Seat 2: MZAREULOV (14925000 in chips)
+Seat 3: PHAM (7700000 in chips)
+Seat 4: SIMS (6550000 in chips)
+SIMS: posts the ante 300000
+PHAM: posts small blind 150000
+SIMS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Jc 5h]
+Dealt to MZAREULOV [Jd 7c]
+Dealt to PHAM [Ks 8c]
+Dealt to SIMS [Td 4s]
+ANDERSON: folds
+MZAREULOV: raises 650000 to 650000
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Jc 5h]
+Seat 2: MZAREULOV showed [Jd 7c]
+Seat 3: PHAM showed [Ks 8c]
+Seat 4: SIMS showed [Td 4s]
+
+PokerStars Hand #VX6QW1pHCTc-0122: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 16990s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: MZAREULOV (15675000 in chips)
+Seat 2: PHAM (7550000 in chips)
+Seat 3: SIMS (5950000 in chips)
+Seat 4: ANDERSON (9475000 in chips)
+ANDERSON: posts the ante 300000
+SIMS: posts small blind 150000
+ANDERSON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [8s 7d]
+Dealt to PHAM [Jh 4c]
+Dealt to SIMS [Jc 9c]
+Dealt to ANDERSON [Ad 9h]
+MZAREULOV: folds
+PHAM: folds
+SIMS: calls 150000
+ANDERSON: checks
+*** FLOP *** [4d 7h 3h]
+SIMS: checks
+ANDERSON: checks
+*** TURN *** [4d 7h 3h] [Qd]
+SIMS: bets 450000
+ANDERSON: calls 450000
+*** RIVER *** [4d 7h 3h Qd] [6s]
+SIMS: bets 1150000
+ANDERSON: calls 1150000
+*** SUMMARY ***
+Board [4d 7h 3h Qd 6s]
+Seat 1: MZAREULOV showed [8s 7d]
+Seat 2: PHAM showed [Jh 4c]
+Seat 3: SIMS showed [Jc 9c]
+Seat 4: ANDERSON showed [Ad 9h]
+
+PokerStars Hand #VX6QW1pHCTc-0123: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 17241s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: PHAM (7550000 in chips)
+Seat 2: SIMS (4050000 in chips)
+Seat 3: ANDERSON (11375000 in chips)
+Seat 4: MZAREULOV (15675000 in chips)
+MZAREULOV: posts the ante 300000
+ANDERSON: posts small blind 150000
+MZAREULOV: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PHAM [3d 3c]
+Dealt to SIMS [Ks 5d]
+Dealt to ANDERSON [8c 2h]
+Dealt to MZAREULOV [As Jd]
+PHAM: raises 700000 to 700000
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: raises 7550000 to 7550000
+PHAM: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [3d 3c]
+Seat 2: SIMS showed [Ks 5d]
+Seat 3: ANDERSON showed [8c 2h]
+Seat 4: MZAREULOV showed [As Jd]
+
+PokerStars Hand #VX6QW1pHCTc-0124: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 17355s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: SIMS (4050000 in chips)
+Seat 2: ANDERSON (11225000 in chips)
+Seat 3: MZAREULOV (16525000 in chips)
+Seat 4: PHAM (6850000 in chips)
+PHAM: posts the ante 300000
+MZAREULOV: posts small blind 150000
+PHAM: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SIMS [Qh 6d]
+Dealt to ANDERSON [Ts 4h]
+Dealt to MZAREULOV [5c 4c]
+Dealt to PHAM [9c 7d]
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: calls 150000
+PHAM: checks
+*** FLOP *** [9h 3d 3h]
+MZAREULOV: bets 300000
+PHAM: calls 300000
+*** TURN *** [9h 3d 3h] [Ks]
+MZAREULOV: bets 800000
+PHAM: calls 800000
+*** RIVER *** [9h 3d 3h Ks] [8s]
+MZAREULOV: checks
+PHAM: checks
+*** SUMMARY ***
+Board [9h 3d 3h Ks 8s]
+Seat 1: SIMS showed [Qh 6d]
+Seat 2: ANDERSON showed [Ts 4h]
+Seat 3: MZAREULOV showed [5c 4c]
+Seat 4: PHAM showed [9c 7d]
+
+PokerStars Hand #VX6QW1pHCTc-0125: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 17522s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: ANDERSON (11225000 in chips)
+Seat 2: MZAREULOV (15125000 in chips)
+Seat 3: PHAM (8250000 in chips)
+Seat 4: SIMS (4050000 in chips)
+SIMS: posts the ante 300000
+PHAM: posts small blind 150000
+SIMS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ad 4d]
+Dealt to MZAREULOV [7s 4c]
+Dealt to PHAM [7c 5c]
+Dealt to SIMS [8c 6d]
+ANDERSON: raises 600000 to 600000
+MZAREULOV: folds
+PHAM: folds
+SIMS: calls 300000
+*** FLOP *** [6h 4s Th]
+SIMS: checks
+ANDERSON: checks
+*** TURN *** [6h 4s Th] [9s]
+SIMS: checks
+ANDERSON: checks
+*** RIVER *** [6h 4s Th 9s] [Jd]
+SIMS: checks
+ANDERSON: checks
+*** SUMMARY ***
+Board [6h 4s Th 9s Jd]
+Seat 1: ANDERSON showed [Ad 4d]
+Seat 2: MZAREULOV showed [7s 4c]
+Seat 3: PHAM showed [7c 5c]
+Seat 4: SIMS showed [8c 6d]
+
+PokerStars Hand #VX6QW1pHCTc-0126: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 17642s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: MZAREULOV (15125000 in chips)
+Seat 2: PHAM (8100000 in chips)
+Seat 3: SIMS (4800000 in chips)
+Seat 4: ANDERSON (10625000 in chips)
+ANDERSON: posts the ante 300000
+SIMS: posts small blind 150000
+ANDERSON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [5s 4h]
+Dealt to PHAM [Ts 2c]
+Dealt to SIMS [Tc 2d]
+Dealt to ANDERSON [9c 8s]
+MZAREULOV: folds
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [5s 4h]
+Seat 2: PHAM showed [Ts 2c]
+Seat 3: SIMS showed [Tc 2d]
+Seat 4: ANDERSON showed [9c 8s]
+
+PokerStars Hand #VX6QW1pHCTc-0127: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 17698s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: PHAM (8100000 in chips)
+Seat 2: SIMS (4650000 in chips)
+Seat 3: ANDERSON (10775000 in chips)
+Seat 4: MZAREULOV (15125000 in chips)
+MZAREULOV: posts the ante 300000
+ANDERSON: posts small blind 150000
+MZAREULOV: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PHAM [7s 6s]
+Dealt to SIMS [Ah 2d]
+Dealt to ANDERSON [Qc 9d]
+Dealt to MZAREULOV [9s 2c]
+PHAM: raises 600000 to 600000
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [7s 6s]
+Seat 2: SIMS showed [Ah 2d]
+Seat 3: ANDERSON showed [Qc 9d]
+Seat 4: MZAREULOV showed [9s 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0128: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 17767s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: SIMS (4650000 in chips)
+Seat 2: ANDERSON (10625000 in chips)
+Seat 3: MZAREULOV (14525000 in chips)
+Seat 4: PHAM (8850000 in chips)
+PHAM: posts the ante 300000
+MZAREULOV: posts small blind 150000
+PHAM: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SIMS [Th 5d]
+Dealt to ANDERSON [Js 2s]
+Dealt to MZAREULOV [Qh 7s]
+Dealt to PHAM [Kh 9d]
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: calls 150000
+PHAM: checks
+*** FLOP *** [Tc Ac Qc]
+MZAREULOV: checks
+PHAM: bets 300000
+MZAREULOV: calls 300000
+*** TURN *** [Tc Ac Qc] [5s]
+MZAREULOV: checks
+PHAM: bets 975000
+MZAREULOV: calls 975000
+*** RIVER *** [Tc Ac Qc 5s] [Jd]
+MZAREULOV: checks
+PHAM: bets 1700000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [Tc Ac Qc 5s Jd]
+Seat 1: SIMS showed [Th 5d]
+Seat 2: ANDERSON showed [Js 2s]
+Seat 3: MZAREULOV showed [Qh 7s]
+Seat 4: PHAM showed [Kh 9d]
+
+PokerStars Hand #VX6QW1pHCTc-0129: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 17992s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: ANDERSON (10625000 in chips)
+Seat 2: MZAREULOV (12950000 in chips)
+Seat 3: PHAM (10425000 in chips)
+Seat 4: SIMS (4650000 in chips)
+SIMS: posts the ante 300000
+PHAM: posts small blind 150000
+SIMS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Jd 8s]
+Dealt to MZAREULOV [Ah 5d]
+Dealt to PHAM [Kh 4d]
+Dealt to SIMS [9d 7d]
+ANDERSON: folds
+MZAREULOV: raises 700000 to 700000
+PHAM: folds
+SIMS: calls 400000
+*** FLOP *** [5s 7s 9s]
+SIMS: checks
+MZAREULOV: checks
+*** TURN *** [5s 7s 9s] [2d]
+SIMS: bets 1200000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [5s 7s 9s 2d]
+Seat 1: ANDERSON showed [Jd 8s]
+Seat 2: MZAREULOV showed [Ah 5d]
+Seat 3: PHAM showed [Kh 4d]
+Seat 4: SIMS showed [9d 7d]
+
+PokerStars Hand #VX6QW1pHCTc-0130: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 18146s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: MZAREULOV (12250000 in chips)
+Seat 2: PHAM (10275000 in chips)
+Seat 3: SIMS (5500000 in chips)
+Seat 4: ANDERSON (10625000 in chips)
+ANDERSON: posts the ante 300000
+SIMS: posts small blind 150000
+ANDERSON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [7s 5c]
+Dealt to PHAM [Qs 3d]
+Dealt to SIMS [As Kc]
+Dealt to ANDERSON [9h 4s]
+MZAREULOV: folds
+PHAM: raises 700000 to 700000
+SIMS: raises 5500000 to 5500000 and is all-in
+ANDERSON: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [7s 5c]
+Seat 2: PHAM showed [Qs 3d]
+Seat 3: SIMS showed [As Kc]
+Seat 4: ANDERSON showed [9h 4s]
+
+PokerStars Hand #VX6QW1pHCTc-0131: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 18241s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: PHAM (9575000 in chips)
+Seat 2: SIMS (6800000 in chips)
+Seat 3: ANDERSON (10025000 in chips)
+Seat 4: MZAREULOV (12250000 in chips)
+MZAREULOV: posts the ante 300000
+ANDERSON: posts small blind 150000
+MZAREULOV: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PHAM [Ts Td]
+Dealt to SIMS [Jc 3d]
+Dealt to MZAREULOV [Qs 6s]
+PHAM: raises 700000 to 700000
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: calls 400000
+*** FLOP *** [5d 5s 7c]
+MZAREULOV: checks
+PHAM: checks
+*** TURN *** [5d 5s 7c] [6h]
+MZAREULOV: bets 700000
+PHAM: calls 700000
+*** RIVER *** [5d 5s 7c 6h] [Tc]
+MZAREULOV: checks
+PHAM: bets 1800000
+MZAREULOV: calls 1800000
+*** SUMMARY ***
+Board [5d 5s 7c 6h Tc]
+Seat 1: PHAM showed [Ts Td]
+Seat 2: SIMS showed [Jc 3d]
+Seat 3: ANDERSON
+Seat 4: MZAREULOV showed [Qs 6s]
+
+PokerStars Hand #VX6QW1pHCTc-0132: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 18445s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: SIMS (6800000 in chips)
+Seat 2: ANDERSON (9875000 in chips)
+Seat 3: MZAREULOV (8750000 in chips)
+Seat 4: PHAM (13225000 in chips)
+PHAM: posts the ante 300000
+MZAREULOV: posts small blind 150000
+PHAM: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SIMS [Ts 8d]
+Dealt to ANDERSON [Js 5s]
+Dealt to MZAREULOV [Tc 4d]
+Dealt to PHAM [Ad 6s]
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Ts 8d]
+Seat 2: ANDERSON showed [Js 5s]
+Seat 3: MZAREULOV showed [Tc 4d]
+Seat 4: PHAM showed [Ad 6s]
+
+PokerStars Hand #VX6QW1pHCTc-0133: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 18498s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: ANDERSON (9875000 in chips)
+Seat 2: MZAREULOV (8600000 in chips)
+Seat 3: PHAM (13375000 in chips)
+Seat 4: SIMS (6800000 in chips)
+SIMS: posts the ante 300000
+PHAM: posts small blind 150000
+SIMS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Jc 9h]
+Dealt to MZAREULOV [6c 4h]
+Dealt to PHAM [Ac 5h]
+Dealt to SIMS [Kh Js]
+ANDERSON: folds
+MZAREULOV: folds
+PHAM: calls 150000
+SIMS: checks
+*** FLOP *** [8c 4s 9d]
+PHAM: checks
+SIMS: bets 400000
+PHAM: folds
+*** SUMMARY ***
+Board [8c 4s 9d]
+Seat 1: ANDERSON showed [Jc 9h]
+Seat 2: MZAREULOV showed [6c 4h]
+Seat 3: PHAM showed [Ac 5h]
+Seat 4: SIMS showed [Kh Js]
+
+PokerStars Hand #VX6QW1pHCTc-0134: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 18611s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: MZAREULOV (8600000 in chips)
+Seat 2: PHAM (13075000 in chips)
+Seat 3: SIMS (7100000 in chips)
+Seat 4: ANDERSON (9875000 in chips)
+ANDERSON: posts the ante 300000
+SIMS: posts small blind 150000
+ANDERSON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Ks 7d]
+Dealt to PHAM [9c 6c]
+Dealt to SIMS [Ah Ac]
+Dealt to ANDERSON [Qh 9s]
+MZAREULOV: folds
+PHAM: raises 650000 to 650000
+SIMS: calls 500000
+ANDERSON: folds
+*** FLOP *** [Ad 3h As]
+SIMS: checks
+PHAM: checks
+*** TURN *** [Ad 3h As] [2c]
+SIMS: checks
+PHAM: bets 700000
+SIMS: calls 700000
+*** RIVER *** [Ad 3h As 2c] [4c]
+SIMS: checks
+PHAM: checks
+*** SUMMARY ***
+Board [Ad 3h As 2c 4c]
+Seat 1: MZAREULOV showed [Ks 7d]
+Seat 2: PHAM showed [9c 6c]
+Seat 3: SIMS showed [Ah Ac]
+Seat 4: ANDERSON showed [Qh 9s]
+
+PokerStars Hand #VX6QW1pHCTc-0135: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 18818s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: PHAM (11725000 in chips)
+Seat 2: SIMS (9050000 in chips)
+Seat 3: ANDERSON (9275000 in chips)
+Seat 4: MZAREULOV (8600000 in chips)
+MZAREULOV: posts the ante 300000
+ANDERSON: posts small blind 150000
+MZAREULOV: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PHAM [Jc Th]
+Dealt to SIMS [Ac 4c]
+Dealt to MZAREULOV [4h 2c]
+PHAM: raises 600000 to 600000
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [Jc Th]
+Seat 2: SIMS showed [Ac 4c]
+Seat 3: ANDERSON
+Seat 4: MZAREULOV showed [4h 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0136: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 18899s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: SIMS (9050000 in chips)
+Seat 2: ANDERSON (9125000 in chips)
+Seat 3: MZAREULOV (8000000 in chips)
+Seat 4: PHAM (12475000 in chips)
+PHAM: posts the ante 300000
+MZAREULOV: posts small blind 150000
+PHAM: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SIMS [Ts 5c]
+Dealt to ANDERSON [7d 6c]
+Dealt to MZAREULOV [Ah 2c]
+Dealt to PHAM [Js 2d]
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: calls 150000
+PHAM: checks
+*** FLOP *** [Ad Kc Jc]
+MZAREULOV: bets 300000
+PHAM: calls 300000
+*** TURN *** [Ad Kc Jc] [4s]
+MZAREULOV: checks
+PHAM: bets 400000
+MZAREULOV: calls 400000
+*** RIVER *** [Ad Kc Jc 4s] [7h]
+MZAREULOV: checks
+PHAM: checks
+*** SUMMARY ***
+Board [Ad Kc Jc 4s 7h]
+Seat 1: SIMS showed [Ts 5c]
+Seat 2: ANDERSON showed [7d 6c]
+Seat 3: MZAREULOV showed [Ah 2c]
+Seat 4: PHAM showed [Js 2d]
+
+PokerStars Hand #VX6QW1pHCTc-0137: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 19064s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: ANDERSON (9125000 in chips)
+Seat 2: MZAREULOV (9300000 in chips)
+Seat 3: PHAM (11175000 in chips)
+Seat 4: SIMS (9050000 in chips)
+SIMS: posts the ante 300000
+PHAM: posts small blind 150000
+SIMS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDERSON [9h 6s]
+Dealt to MZAREULOV [4s 2c]
+Dealt to PHAM [Kd 3c]
+Dealt to SIMS [6d 5s]
+ANDERSON: folds
+MZAREULOV: folds
+PHAM: calls 150000
+SIMS: raises 900000 to 900000
+PHAM: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [9h 6s]
+Seat 2: MZAREULOV showed [4s 2c]
+Seat 3: PHAM showed [Kd 3c]
+Seat 4: SIMS showed [6d 5s]
+
+PokerStars Hand #VX6QW1pHCTc-0138: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 19141s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: MZAREULOV (9300000 in chips)
+Seat 2: PHAM (10875000 in chips)
+Seat 3: SIMS (9350000 in chips)
+Seat 4: ANDERSON (9125000 in chips)
+ANDERSON: posts the ante 300000
+SIMS: posts small blind 150000
+ANDERSON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Ah 8h]
+Dealt to PHAM [Td 9d]
+Dealt to SIMS [4h 4c]
+Dealt to ANDERSON [Js 5h]
+MZAREULOV: raises 600000 to 600000
+PHAM: folds
+SIMS: calls 450000
+ANDERSON: folds
+*** FLOP *** [Tc Kc 3c]
+SIMS: checks
+MZAREULOV: bets 400000
+SIMS: calls 400000
+*** TURN *** [Tc Kc 3c] [Qd]
+SIMS: checks
+MZAREULOV: checks
+*** RIVER *** [Tc Kc 3c Qd] [7h]
+SIMS: checks
+MZAREULOV: checks
+*** SUMMARY ***
+Board [Tc Kc 3c Qd 7h]
+Seat 1: MZAREULOV showed [Ah 8h]
+Seat 2: PHAM showed [Td 9d]
+Seat 3: SIMS showed [4h 4c]
+Seat 4: ANDERSON showed [Js 5h]
+
+PokerStars Hand #VX6QW1pHCTc-0139: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 19429s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: PHAM (10875000 in chips)
+Seat 2: SIMS (10950000 in chips)
+Seat 3: ANDERSON (8525000 in chips)
+Seat 4: MZAREULOV (8300000 in chips)
+MZAREULOV: posts the ante 300000
+ANDERSON: posts small blind 150000
+MZAREULOV: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PHAM [8s 4c]
+Dealt to SIMS [5d 2s]
+Dealt to ANDERSON [Ac Jc]
+Dealt to MZAREULOV [7h 3s]
+PHAM: folds
+SIMS: folds
+ANDERSON: raises 800000 to 800000
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: PHAM showed [8s 4c]
+Seat 2: SIMS showed [5d 2s]
+Seat 3: ANDERSON showed [Ac Jc]
+Seat 4: MZAREULOV showed [7h 3s]
+
+PokerStars Hand #VX6QW1pHCTc-0140: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 19508s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: SIMS (10950000 in chips)
+Seat 2: ANDERSON (9125000 in chips)
+Seat 3: MZAREULOV (7700000 in chips)
+Seat 4: PHAM (10875000 in chips)
+PHAM: posts the ante 300000
+MZAREULOV: posts small blind 150000
+PHAM: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SIMS [Jc 5d]
+Dealt to ANDERSON [Qh 7h]
+Dealt to MZAREULOV [5s 2h]
+Dealt to PHAM [6c 2d]
+SIMS: folds
+ANDERSON: raises 700000 to 700000
+MZAREULOV: folds
+PHAM: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Jc 5d]
+Seat 2: ANDERSON showed [Qh 7h]
+Seat 3: MZAREULOV showed [5s 2h]
+Seat 4: PHAM showed [6c 2d]
+
+PokerStars Hand #VX6QW1pHCTc-0141: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 19593s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: ANDERSON (9875000 in chips)
+Seat 2: MZAREULOV (7550000 in chips)
+Seat 3: PHAM (10275000 in chips)
+Seat 4: SIMS (10950000 in chips)
+SIMS: posts the ante 300000
+PHAM: posts small blind 150000
+SIMS: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDERSON [9d 3c]
+Dealt to MZAREULOV [9h 7s]
+Dealt to PHAM [8s 7h]
+Dealt to SIMS [6s 2h]
+ANDERSON: folds
+MZAREULOV: folds
+PHAM: calls 150000
+SIMS: checks
+*** FLOP *** [5s 5c Kh]
+PHAM: checks
+SIMS: checks
+*** TURN *** [5s 5c Kh] [4h]
+PHAM: bets 300000
+SIMS: calls 300000
+*** RIVER *** [5s 5c Kh 4h] [Jc]
+PHAM: checks
+SIMS: bets 750000
+PHAM: folds
+*** SUMMARY ***
+Board [5s 5c Kh 4h Jc]
+Seat 1: ANDERSON showed [9d 3c]
+Seat 2: MZAREULOV showed [9h 7s]
+Seat 3: PHAM showed [8s 7h]
+Seat 4: SIMS showed [6s 2h]
+
+PokerStars Hand #VX6QW1pHCTc-0142: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (150000/300000) - video 19746s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: MZAREULOV (7550000 in chips)
+Seat 2: PHAM (9675000 in chips)
+Seat 3: SIMS (11550000 in chips)
+Seat 4: ANDERSON (9875000 in chips)
+ANDERSON: posts the ante 300000
+SIMS: posts small blind 150000
+ANDERSON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qs 7h]
+Dealt to PHAM [Jh 3h]
+Dealt to SIMS [Ts 5c]
+Dealt to ANDERSON [As 7c]
+MZAREULOV: folds
+PHAM: raises 650000 to 650000
+SIMS: folds
+ANDERSON: calls 350000
+*** FLOP *** [Td 3s 5d]
+ANDERSON: checks
+PHAM: bets 500000
+ANDERSON: folds
+*** SUMMARY ***
+Board [Td 3s 5d]
+Seat 1: MZAREULOV showed [Qs 7h]
+Seat 2: PHAM showed [Jh 3h]
+Seat 3: SIMS showed [Ts 5c]
+Seat 4: ANDERSON showed [As 7c]
+
+PokerStars Hand #VX6QW1pHCTc-0144: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 20501s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: SIMS (11400000 in chips)
+Seat 2: ANDERSON (8725000 in chips)
+Seat 3: MZAREULOV (5950000 in chips)
+Seat 4: PHAM (12575000 in chips)
+PHAM: posts the ante 400000
+MZAREULOV: posts small blind 200000
+PHAM: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SIMS [Kc 9s]
+Dealt to ANDERSON [3c 2d]
+Dealt to MZAREULOV [Kd 9c]
+Dealt to PHAM [Jc Th]
+SIMS: raises 800000 to 800000
+ANDERSON: folds
+MZAREULOV: folds
+PHAM: calls 400000
+*** FLOP *** [8h 3s Ac]
+PHAM: checks
+SIMS: bets 550000
+PHAM: folds
+*** SUMMARY ***
+Board [8h 3s Ac]
+Seat 1: SIMS showed [Kc 9s]
+Seat 2: ANDERSON showed [3c 2d]
+Seat 3: MZAREULOV showed [Kd 9c]
+Seat 4: PHAM showed [Jc Th]
+
+PokerStars Hand #VX6QW1pHCTc-0145: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 20596s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: ANDERSON (8725000 in chips)
+Seat 2: MZAREULOV (5750000 in chips)
+Seat 3: PHAM (11375000 in chips)
+Seat 4: SIMS (12800000 in chips)
+SIMS: posts the ante 400000
+PHAM: posts small blind 200000
+SIMS: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Jd 7c]
+Dealt to MZAREULOV [Ah 2h]
+Dealt to SIMS [Qc 7d]
+ANDERSON: folds
+MZAREULOV: raises 5750000 to 5750000 and is all-in
+PHAM: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Jd 7c]
+Seat 2: MZAREULOV showed [Ah 2h]
+Seat 3: PHAM
+Seat 4: SIMS showed [Qc 7d]
+
+PokerStars Hand #VX6QW1pHCTc-0146: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 20668s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: MZAREULOV (6750000 in chips)
+Seat 2: PHAM (11175000 in chips)
+Seat 3: SIMS (12000000 in chips)
+Seat 4: ANDERSON (8725000 in chips)
+ANDERSON: posts the ante 400000
+SIMS: posts small blind 200000
+ANDERSON: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qs 8d]
+Dealt to PHAM [Qc 5c]
+Dealt to SIMS [Td 8s]
+Dealt to ANDERSON [Qh 4d]
+MZAREULOV: folds
+PHAM: raises 850000 to 850000
+SIMS: folds
+ANDERSON: calls 450000
+*** FLOP *** [Qd 7d 9d]
+ANDERSON: checks
+PHAM: bets 500000
+ANDERSON: raises 1800000 to 1800000
+PHAM: calls 1300000
+*** TURN *** [Qd 7d 9d] [Jc]
+ANDERSON: bets 3000000
+PHAM: raises 5675000 to 5675000
+ANDERSON: calls 2675000 and is all-in
+*** RIVER *** [Qd 7d 9d Jc] [Jd]
+*** SUMMARY ***
+Board [Qd 7d 9d Jc Jd]
+Seat 1: MZAREULOV showed [Qs 8d]
+Seat 2: PHAM showed [Qc 5c]
+Seat 3: SIMS showed [Td 8s]
+Seat 4: ANDERSON showed [Qh 4d]
+
+PokerStars Hand #VX6QW1pHCTc-0147: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 20885s
+Table 'champions_club' 9-max Seat #2 is the button
+Seat 1: PHAM (2850000 in chips)
+Seat 2: SIMS (11800000 in chips)
+Seat 3: ANDERSON (17250000 in chips)
+Seat 4: MZAREULOV (6750000 in chips)
+MZAREULOV: posts the ante 400000
+ANDERSON: posts small blind 200000
+MZAREULOV: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to PHAM [7c 4c]
+Dealt to SIMS [Td 8c]
+Dealt to ANDERSON [Ks 6d]
+Dealt to MZAREULOV [8s 8d]
+PHAM: raises 2850000 to 2850000 and is all-in
+SIMS: folds
+ANDERSON: folds
+MZAREULOV: calls 2450000
+*** FLOP *** [6c 8h Ts]
+*** TURN *** [6c 8h Ts] [2c]
+*** RIVER *** [6c 8h Ts 2c] [3s]
+*** SUMMARY ***
+Board [6c 8h Ts 2c 3s]
+Seat 1: PHAM showed [7c 4c]
+Seat 2: SIMS showed [Td 8c]
+Seat 3: ANDERSON showed [Ks 6d]
+Seat 4: MZAREULOV showed [8s 8d]
+
+PokerStars Hand #VX6QW1pHCTc-0148: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21001s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (17050000 in chips)
+Seat 2: MZAREULOV (9800000 in chips)
+Seat 3: SIMS (11800000 in chips)
+SIMS: posts the ante 400000
+MZAREULOV: posts small blind 200000
+SIMS: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ah Ks]
+Dealt to MZAREULOV [7s 4c]
+Dealt to SIMS [Ts 3s]
+ANDERSON: raises 900000 to 900000
+MZAREULOV: folds
+SIMS: calls 500000
+*** FLOP *** [2d 8s 9d]
+SIMS: checks
+ANDERSON: checks
+*** TURN *** [2d 8s 9d] [Qc]
+SIMS: checks
+ANDERSON: bets 2000000
+SIMS: folds
+*** SUMMARY ***
+Board [2d 8s 9d Qc]
+Seat 1: ANDERSON showed [Ah Ks]
+Seat 2: MZAREULOV showed [7s 4c]
+Seat 3: SIMS showed [Ts 3s]
+
+PokerStars Hand #VX6QW1pHCTc-0149: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21101s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: MZAREULOV (9600000 in chips)
+Seat 2: SIMS (10500000 in chips)
+Seat 3: ANDERSON (18550000 in chips)
+ANDERSON: posts the ante 400000
+SIMS: posts small blind 200000
+ANDERSON: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Ac 8h]
+Dealt to ANDERSON [Jc Td]
+MZAREULOV: raises 800000 to 800000
+SIMS: folds
+ANDERSON: calls 400000
+*** FLOP *** [4d 2d Kh]
+ANDERSON: checks
+MZAREULOV: bets 700000
+ANDERSON: folds
+*** SUMMARY ***
+Board [4d 2d Kh]
+Seat 1: MZAREULOV showed [Ac 8h]
+Seat 2: SIMS
+Seat 3: ANDERSON showed [Jc Td]
+
+PokerStars Hand #VX6QW1pHCTc-0150: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21199s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (10300000 in chips)
+Seat 2: ANDERSON (17350000 in chips)
+Seat 3: MZAREULOV (11000000 in chips)
+MZAREULOV: posts the ante 400000
+ANDERSON: posts small blind 200000
+MZAREULOV: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SIMS [6h 5h]
+Dealt to ANDERSON [Kc 9d]
+Dealt to MZAREULOV [Qh 3h]
+SIMS: raises 800000 to 800000
+ANDERSON: folds
+MZAREULOV: calls 400000
+*** FLOP *** [5d 8d 9s]
+MZAREULOV: checks
+SIMS: checks
+*** TURN *** [5d 8d 9s] [2s]
+MZAREULOV: bets 1000000
+SIMS: calls 1000000
+*** RIVER *** [5d 8d 9s 2s] [4h]
+MZAREULOV: bets 3000000
+SIMS: calls 3000000
+*** SUMMARY ***
+Board [5d 8d 9s 2s 4h]
+Seat 1: SIMS showed [6h 5h]
+Seat 2: ANDERSON showed [Kc 9d]
+Seat 3: MZAREULOV showed [Qh 3h]
+
+PokerStars Hand #VX6QW1pHCTc-0151: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21374s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (17150000 in chips)
+Seat 2: MZAREULOV (5800000 in chips)
+Seat 3: SIMS (15700000 in chips)
+SIMS: posts the ante 400000
+MZAREULOV: posts small blind 200000
+SIMS: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Tc 8h]
+Dealt to MZAREULOV [Ac Qh]
+Dealt to SIMS [5d 5c]
+ANDERSON: folds
+MZAREULOV: calls 200000
+SIMS: raises 5800000 to 5800000
+MZAREULOV: calls 5400000 and is all-in
+*** FLOP *** [Kh 9c 4c]
+*** TURN *** [Kh 9c 4c] [As]
+*** RIVER *** [Kh 9c 4c As] [Qs]
+*** SUMMARY ***
+Board [Kh 9c 4c As Qs]
+Seat 1: ANDERSON showed [Tc 8h]
+Seat 2: MZAREULOV showed [Ac Qh]
+Seat 3: SIMS showed [5d 5c]
+
+PokerStars Hand #VX6QW1pHCTc-0152: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21527s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: MZAREULOV (12000000 in chips)
+Seat 2: SIMS (9500000 in chips)
+Seat 3: ANDERSON (17150000 in chips)
+ANDERSON: posts the ante 400000
+SIMS: posts small blind 200000
+ANDERSON: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Qs 6d]
+Dealt to SIMS [As Jd]
+Dealt to ANDERSON [9d 3d]
+MZAREULOV: folds
+SIMS: calls 200000
+ANDERSON: checks
+*** FLOP *** [Qd 5c 5h]
+SIMS: checks
+ANDERSON: bets 500000
+SIMS: calls 500000
+*** TURN *** [Qd 5c 5h] [4h]
+SIMS: checks
+ANDERSON: checks
+*** RIVER *** [Qd 5c 5h 4h] [Ad]
+SIMS: bets 800000
+ANDERSON: folds
+*** SUMMARY ***
+Board [Qd 5c 5h 4h Ad]
+Seat 1: MZAREULOV showed [Qs 6d]
+Seat 2: SIMS showed [As Jd]
+Seat 3: ANDERSON showed [9d 3d]
+
+PokerStars Hand #VX6QW1pHCTc-0153: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21666s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (10800000 in chips)
+Seat 2: ANDERSON (15850000 in chips)
+Seat 3: MZAREULOV (12000000 in chips)
+MZAREULOV: posts the ante 400000
+ANDERSON: posts small blind 200000
+MZAREULOV: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SIMS [Kd 9c]
+Dealt to ANDERSON [Qh 6h]
+Dealt to MZAREULOV [Jc Ts]
+SIMS: raises 800000 to 800000
+ANDERSON: calls 600000
+MZAREULOV: calls 400000
+*** FLOP *** [Jh Qs 9h]
+ANDERSON: checks
+MZAREULOV: checks
+SIMS: checks
+*** TURN *** [Jh Qs 9h] [Qd]
+ANDERSON: bets 2200000
+MZAREULOV: calls 2200000
+SIMS: folds
+*** RIVER *** [Jh Qs 9h Qd] [Ah]
+ANDERSON: checks
+MZAREULOV: checks
+*** SUMMARY ***
+Board [Jh Qs 9h Qd Ah]
+Seat 1: SIMS showed [Kd 9c]
+Seat 2: ANDERSON showed [Qh 6h]
+Seat 3: MZAREULOV showed [Jc Ts]
+
+PokerStars Hand #VX6QW1pHCTc-0154: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21884s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (20050000 in chips)
+Seat 2: MZAREULOV (8600000 in chips)
+Seat 3: SIMS (10000000 in chips)
+SIMS: posts the ante 400000
+MZAREULOV: posts small blind 200000
+SIMS: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Tc 5h]
+Dealt to MZAREULOV [Qc Ts]
+Dealt to SIMS [6s 4c]
+ANDERSON: folds
+MZAREULOV: calls 200000
+SIMS: checks
+*** FLOP *** [7h Qh 9d]
+MZAREULOV: bets 400000
+SIMS: folds
+*** SUMMARY ***
+Board [7h Qh 9d]
+Seat 1: ANDERSON showed [Tc 5h]
+Seat 2: MZAREULOV showed [Qc Ts]
+Seat 3: SIMS showed [6s 4c]
+
+PokerStars Hand #VX6QW1pHCTc-0155: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 21970s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: MZAREULOV (9400000 in chips)
+Seat 2: SIMS (9200000 in chips)
+Seat 3: ANDERSON (20050000 in chips)
+ANDERSON: posts the ante 400000
+SIMS: posts small blind 200000
+ANDERSON: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [9c 4h]
+Dealt to SIMS [8h 3c]
+Dealt to ANDERSON [Qs 6h]
+MZAREULOV: folds
+SIMS: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [9c 4h]
+Seat 2: SIMS showed [8h 3c]
+Seat 3: ANDERSON showed [Qs 6h]
+
+PokerStars Hand #VX6QW1pHCTc-0156: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 22025s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (9000000 in chips)
+Seat 2: ANDERSON (20250000 in chips)
+Seat 3: MZAREULOV (9400000 in chips)
+MZAREULOV: posts the ante 400000
+ANDERSON: posts small blind 200000
+MZAREULOV: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SIMS [8c 7c]
+Dealt to ANDERSON [4h 2h]
+Dealt to MZAREULOV [Tc 8h]
+SIMS: raises 800000 to 800000
+ANDERSON: folds
+MZAREULOV: calls 400000
+*** FLOP *** [Qc Ah Kh]
+MZAREULOV: checks
+SIMS: bets 550000
+MZAREULOV: calls 550000
+*** TURN *** [Qc Ah Kh] [6c]
+MZAREULOV: checks
+SIMS: bets 2200000
+MZAREULOV: folds
+*** SUMMARY ***
+Board [Qc Ah Kh 6c]
+Seat 1: SIMS showed [8c 7c]
+Seat 2: ANDERSON showed [4h 2h]
+Seat 3: MZAREULOV showed [Tc 8h]
+
+PokerStars Hand #VX6QW1pHCTc-0157: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (200000/400000) - video 22164s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (20050000 in chips)
+Seat 2: MZAREULOV (7650000 in chips)
+Seat 3: SIMS (10950000 in chips)
+SIMS: posts the ante 400000
+MZAREULOV: posts small blind 200000
+SIMS: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANDERSON [9c 5d]
+Dealt to MZAREULOV [Qc 5h]
+Dealt to SIMS [4h 3s]
+ANDERSON: folds
+MZAREULOV: calls 200000
+SIMS: raises 1200000 to 1200000
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [9c 5d]
+Seat 2: MZAREULOV showed [Qc 5h]
+Seat 3: SIMS showed [4h 3s]
+
+PokerStars Hand #VX6QW1pHCTc-0159: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 22448s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (12900000 in chips)
+Seat 2: ANDERSON (19275000 in chips)
+Seat 3: MZAREULOV (6475000 in chips)
+MZAREULOV: posts the ante 500000
+ANDERSON: posts small blind 250000
+MZAREULOV: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SIMS [Kh 5c]
+Dealt to ANDERSON [Td 3c]
+Dealt to MZAREULOV [Qc 6s]
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Kh 5c]
+Seat 2: ANDERSON showed [Td 3c]
+Seat 3: MZAREULOV showed [Qc 6s]
+
+PokerStars Hand #VX6QW1pHCTc-0160: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 22498s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (19025000 in chips)
+Seat 2: MZAREULOV (6725000 in chips)
+Seat 3: SIMS (12900000 in chips)
+SIMS: posts the ante 500000
+MZAREULOV: posts small blind 250000
+SIMS: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Kh 7c]
+Dealt to MZAREULOV [Js 3h]
+Dealt to SIMS [Ac 8h]
+ANDERSON: folds
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Kh 7c]
+Seat 2: MZAREULOV showed [Js 3h]
+Seat 3: SIMS showed [Ac 8h]
+
+PokerStars Hand #VX6QW1pHCTc-0161: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 22551s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: MZAREULOV (6475000 in chips)
+Seat 2: SIMS (13150000 in chips)
+Seat 3: ANDERSON (19025000 in chips)
+ANDERSON: posts the ante 500000
+SIMS: posts small blind 250000
+ANDERSON: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Ah 8d]
+Dealt to SIMS [Kh 6d]
+Dealt to ANDERSON [7c 4d]
+MZAREULOV: raises 6475000 to 6475000 and is all-in
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: MZAREULOV showed [Ah 8d]
+Seat 2: SIMS showed [Kh 6d]
+Seat 3: ANDERSON showed [7c 4d]
+
+PokerStars Hand #VX6QW1pHCTc-0162: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 22616s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (12900000 in chips)
+Seat 2: ANDERSON (19025000 in chips)
+Seat 3: MZAREULOV (7725000 in chips)
+MZAREULOV: posts the ante 500000
+ANDERSON: posts small blind 250000
+MZAREULOV: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SIMS [Kd 4c]
+Dealt to ANDERSON [Jc 9s]
+Dealt to MZAREULOV [9h 5h]
+SIMS: folds
+ANDERSON: raises 1500000 to 1500000
+MZAREULOV: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [Kd 4c]
+Seat 2: ANDERSON showed [Jc 9s]
+Seat 3: MZAREULOV showed [9h 5h]
+
+PokerStars Hand #VX6QW1pHCTc-0163: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 22675s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (19025000 in chips)
+Seat 2: MZAREULOV (6725000 in chips)
+Seat 3: SIMS (12900000 in chips)
+SIMS: posts the ante 500000
+MZAREULOV: posts small blind 250000
+SIMS: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ks 4h]
+Dealt to MZAREULOV [9c 8c]
+Dealt to SIMS [Qh 7h]
+ANDERSON: raises 1200000 to 1200000
+MZAREULOV: raises 6725000 to 6725000 and is all-in
+SIMS: folds
+ANDERSON: folds
+*** SUMMARY ***
+Seat 1: ANDERSON showed [Ks 4h]
+Seat 2: MZAREULOV showed [9c 8c]
+Seat 3: SIMS showed [Qh 7h]
+
+PokerStars Hand #VX6QW1pHCTc-0164: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 22779s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: MZAREULOV (8925000 in chips)
+Seat 2: SIMS (11900000 in chips)
+Seat 3: ANDERSON (17825000 in chips)
+ANDERSON: posts the ante 500000
+SIMS: posts small blind 250000
+ANDERSON: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to MZAREULOV [Jh Td]
+Dealt to ANDERSON [3c 2c]
+MZAREULOV: raises 1000000 to 1000000
+SIMS: folds
+ANDERSON: calls 500000
+*** FLOP *** [6c 8h 4h]
+ANDERSON: checks
+MZAREULOV: bets 800000
+ANDERSON: calls 800000
+*** TURN *** [6c 8h 4h] [2d]
+ANDERSON: checks
+MZAREULOV: checks
+*** RIVER *** [6c 8h 4h 2d] [6d]
+ANDERSON: checks
+MZAREULOV: checks
+*** SUMMARY ***
+Board [6c 8h 4h 2d 6d]
+Seat 1: MZAREULOV showed [Jh Td]
+Seat 2: SIMS
+Seat 3: ANDERSON showed [3c 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0165: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 22974s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (11650000 in chips)
+Seat 2: ANDERSON (19875000 in chips)
+Seat 3: MZAREULOV (7125000 in chips)
+MZAREULOV: posts the ante 500000
+ANDERSON: posts small blind 250000
+MZAREULOV: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SIMS [Kd 7c]
+Dealt to ANDERSON [As 6c]
+Dealt to MZAREULOV [Ac 4d]
+SIMS: raises 1000000 to 1000000
+ANDERSON: calls 750000
+MZAREULOV: raises 6625000 to 6625000 and is all-in
+SIMS: folds
+ANDERSON: calls 5625000
+*** FLOP *** [Tc 3h Qd]
+*** TURN *** [Tc 3h Qd] [Td]
+*** RIVER *** [Tc 3h Qd Td] [6d]
+*** SUMMARY ***
+Board [Tc 3h Qd Td 6d]
+Seat 1: SIMS showed [Kd 7c]
+Seat 2: ANDERSON showed [As 6c]
+Seat 3: MZAREULOV showed [Ac 4d]
+
+PokerStars Hand #VX6QW1pHCTc-0166: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23169s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (11150000 in chips)
+Seat 2: ANDERSON (27500000 in chips)
+ANDERSON: posts the ante 500000
+SIMS: posts small blind 250000
+ANDERSON: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SIMS [9s 7h]
+Dealt to ANDERSON [Td 3c]
+SIMS: raises 1000000 to 1000000
+ANDERSON: calls 500000
+*** FLOP *** [4s 6d 5h]
+ANDERSON: checks
+SIMS: bets 500000
+ANDERSON: calls 500000
+*** TURN *** [4s 6d 5h] [8s]
+ANDERSON: checks
+SIMS: bets 1500000
+ANDERSON: folds
+*** SUMMARY ***
+Board [4s 6d 5h 8s]
+Seat 1: SIMS showed [9s 7h]
+Seat 2: ANDERSON showed [Td 3c]
+
+PokerStars Hand #VX6QW1pHCTc-0167: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23287s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (25500000 in chips)
+Seat 2: SIMS (13150000 in chips)
+SIMS: posts the ante 500000
+ANDERSON: posts small blind 250000
+SIMS: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANDERSON [5c 3s]
+Dealt to SIMS [5d 4h]
+ANDERSON: raises 1300000 to 1300000
+SIMS: calls 800000
+*** FLOP *** [Qh Ts As]
+SIMS: checks
+ANDERSON: bets 1000000
+SIMS: folds
+*** SUMMARY ***
+Board [Qh Ts As]
+Seat 1: ANDERSON showed [5c 3s]
+Seat 2: SIMS showed [5d 4h]
+
+PokerStars Hand #VX6QW1pHCTc-0168: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23396s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (11350000 in chips)
+Seat 2: ANDERSON (27300000 in chips)
+ANDERSON: posts the ante 500000
+SIMS: posts small blind 250000
+ANDERSON: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SIMS [9h 7c]
+Dealt to ANDERSON [Th Tc]
+SIMS: raises 1000000 to 1000000
+ANDERSON: raises 11350000 to 11350000
+SIMS: folds
+*** SUMMARY ***
+Seat 1: SIMS showed [9h 7c]
+Seat 2: ANDERSON showed [Th Tc]
+
+PokerStars Hand #VX6QW1pHCTc-0169: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23452s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (28300000 in chips)
+Seat 2: SIMS (10350000 in chips)
+SIMS: posts the ante 500000
+ANDERSON: posts small blind 250000
+SIMS: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ks Qh]
+Dealt to SIMS [Jh 4c]
+ANDERSON: calls 250000
+SIMS: checks
+*** FLOP *** [Kh Qd 4d]
+SIMS: checks
+ANDERSON: bets 1000000
+SIMS: calls 1000000
+*** TURN *** [Kh Qd 4d] [Td]
+SIMS: checks
+ANDERSON: bets 8350000
+SIMS: folds
+*** SUMMARY ***
+Board [Kh Qd 4d Td]
+Seat 1: ANDERSON showed [Ks Qh]
+Seat 2: SIMS showed [Jh 4c]
+
+PokerStars Hand #VX6QW1pHCTc-0170: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23580s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (8350000 in chips)
+Seat 2: ANDERSON (30300000 in chips)
+ANDERSON: posts the ante 500000
+SIMS: posts small blind 250000
+ANDERSON: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SIMS [9s 5d]
+Dealt to ANDERSON [5h 4c]
+SIMS: calls 250000
+ANDERSON: checks
+*** FLOP *** [Qs 8s As]
+ANDERSON: checks
+SIMS: bets 500000
+ANDERSON: folds
+*** SUMMARY ***
+Board [Qs 8s As]
+Seat 1: SIMS showed [9s 5d]
+Seat 2: ANDERSON showed [5h 4c]
+
+PokerStars Hand #VX6QW1pHCTc-0171: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23658s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (29300000 in chips)
+Seat 2: SIMS (9350000 in chips)
+SIMS: posts the ante 500000
+ANDERSON: posts small blind 250000
+SIMS: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANDERSON [As Ts]
+Dealt to SIMS [6c 5d]
+ANDERSON: calls 250000
+SIMS: checks
+*** FLOP *** [Js 3h 8d]
+SIMS: checks
+ANDERSON: checks
+*** TURN *** [Js 3h 8d] [6d]
+SIMS: bets 500000
+ANDERSON: calls 500000
+*** RIVER *** [Js 3h 8d 6d] [2s]
+SIMS: bets 1400000
+ANDERSON: calls 1400000
+*** SUMMARY ***
+Board [Js 3h 8d 6d 2s]
+Seat 1: ANDERSON showed [As Ts]
+Seat 2: SIMS showed [6c 5d]
+
+PokerStars Hand #VX6QW1pHCTc-0172: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23855s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: SIMS (11750000 in chips)
+Seat 2: ANDERSON (26900000 in chips)
+ANDERSON: posts the ante 500000
+SIMS: posts small blind 250000
+ANDERSON: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SIMS [4h 2h]
+Dealt to ANDERSON [Ad 2c]
+SIMS: calls 250000
+ANDERSON: checks
+*** FLOP *** [Jh 8d Jd]
+ANDERSON: bets 1000000
+SIMS: folds
+*** SUMMARY ***
+Board [Jh 8d Jd]
+Seat 1: SIMS showed [4h 2h]
+Seat 2: ANDERSON showed [Ad 2c]
+
+PokerStars Hand #VX6QW1pHCTc-0173: Tournament #1, FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas - Level I (250000/500000) - video 23940s
+Table 'champions_club' 9-max Seat #1 is the button
+Seat 1: ANDERSON (27400000 in chips)
+Seat 2: SIMS (11250000 in chips)
+SIMS: posts the ante 500000
+ANDERSON: posts small blind 250000
+SIMS: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANDERSON [Ad Kd]
+Dealt to SIMS [Ah 3c]
+ANDERSON: calls 250000
+SIMS: raises 10750000 to 10750000 and is all-in
+ANDERSON: calls 10250000
+*** FLOP *** [Js 3h 2h]
+*** TURN *** [Js 3h 2h] [Ac]
+*** RIVER *** [Js 3h 2h Ac] [Jd]
+*** SUMMARY ***
+Board [Js 3h 2h Ac Jd]
+Seat 1: ANDERSON showed [Ad Kd]
+Seat 2: SIMS showed [Ah 3c]
+

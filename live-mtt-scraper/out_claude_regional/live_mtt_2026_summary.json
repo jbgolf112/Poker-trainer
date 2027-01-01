@@ -1,0 +1,234 @@
+{
+ "updated": "2027-01-01T15:49:23-07:00",
+ "batch": "2026 live NLH MTT, 5 calibrated channels",
+ "queue_streams": 47,
+ "queue_hours": 233.89,
+ "status_counts": {
+  "done": 3,
+  "pending": 30,
+  "extracting": 1,
+  "downloaded": 13
+ },
+ "overall": {
+  "streams_done": 3,
+  "hours_scraped": 12.91,
+  "hands_exported": 285,
+  "hands_parsed_ok": 285,
+  "headers_ok": 285,
+  "parser_crashes": 0,
+  "hands_with_duplicate_cards": 0,
+  "hands_with_button_seat_0": 0,
+  "hands_with_placeholder_blind_seat": 0,
+  "hands_per_video_hour": 22.07,
+  "streets": {
+   "flop": 134,
+   "turn": 97,
+   "river": 79,
+   "preflop_only": 151
+  },
+  "vpip": {
+   "player_hands": 1670,
+   "vpip": 448,
+   "pct": 26.8
+  },
+  "rfi": {
+   "opps": 1036,
+   "raises": 400,
+   "pct": 38.6
+  },
+  "threebet_vs_rfi": {
+   "opps": 685,
+   "threebets": 62,
+   "pct": 9.1
+  },
+  "flop_cbet": {
+   "opps": 118,
+   "cbets": 78,
+   "pct": 66.1
+  }
+ },
+ "by_tier": {
+  "live_mtt_low_mid": {
+   "streams_done": 3,
+   "hours_scraped": 12.91,
+   "hands_exported": 285,
+   "hands_parsed_ok": 285,
+   "headers_ok": 285,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 22.07,
+   "streets": {
+    "flop": 134,
+    "turn": 97,
+    "river": 79,
+    "preflop_only": 151
+   },
+   "vpip": {
+    "player_hands": 1670,
+    "vpip": 448,
+    "pct": 26.8
+   },
+   "rfi": {
+    "opps": 1036,
+    "raises": 400,
+    "pct": 38.6
+   },
+   "threebet_vs_rfi": {
+    "opps": 685,
+    "threebets": 62,
+    "pct": 9.1
+   },
+   "flop_cbet": {
+    "opps": 118,
+    "cbets": 78,
+    "pct": 66.1
+   }
+  }
+ },
+ "by_channel": {
+  "ChampionsClubLive": {
+   "streams_done": 3,
+   "hours_scraped": 12.91,
+   "hands_exported": 285,
+   "hands_parsed_ok": 285,
+   "headers_ok": 285,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 22.07,
+   "streets": {
+    "flop": 134,
+    "turn": 97,
+    "river": 79,
+    "preflop_only": 151
+   },
+   "vpip": {
+    "player_hands": 1670,
+    "vpip": 448,
+    "pct": 26.8
+   },
+   "rfi": {
+    "opps": 1036,
+    "raises": 400,
+    "pct": 38.6
+   },
+   "threebet_vs_rfi": {
+    "opps": 685,
+    "threebets": 62,
+    "pct": 9.1
+   },
+   "flop_cbet": {
+    "opps": 118,
+    "cbets": 78,
+    "pct": 66.1
+   }
+  }
+ },
+ "streams": [
+  {
+   "seq": 1,
+   "video_id": "HMapsHluodA",
+   "channel": "ChampionsClubLive",
+   "tier": "live_mtt_low_mid",
+   "title": "FINAL TABLE 🏆 $200K GTD Multi-Flight / Multi-Bag  | Winter Poker Open 2026 | Champions Club Texas",
+   "hours": 1.95,
+   "hands_exported": 45,
+   "hands_parsed_ok": 45,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 23.5,
+   "rfi_pct": 37.0,
+   "threebet_pct": 9.8,
+   "flop_cbet_pct": 65.2,
+   "card_rank_counts": {
+    "2": 757,
+    "3": 844,
+    "4": 1338,
+    "5": 1022,
+    "6": 1456,
+    "7": 1072,
+    "8": 1211,
+    "9": 1398,
+    "A": 3002,
+    "J": 1920,
+    "K": 2715,
+    "Q": 2075,
+    "T": 1449
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 2,
+   "video_id": "VX6QW1pHCTc",
+   "channel": "ChampionsClubLive",
+   "tier": "live_mtt_low_mid",
+   "title": "FINAL TABLE 🏆 $500K GTD Main Event  | Winter Poker Open 2026 | $117K Up Top!! | Champions Club Texas",
+   "hours": 6.72,
+   "hands_exported": 169,
+   "hands_parsed_ok": 169,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 27.3,
+   "rfi_pct": 37.7,
+   "threebet_pct": 7.8,
+   "flop_cbet_pct": 62.5,
+   "card_rank_counts": {
+    "2": 3302,
+    "3": 3683,
+    "4": 5853,
+    "5": 5159,
+    "6": 3714,
+    "7": 5907,
+    "8": 4814,
+    "9": 5966,
+    "A": 10837,
+    "J": 8017,
+    "K": 7386,
+    "Q": 7191,
+    "T": 5839
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 3,
+   "video_id": "BrvW1RO9R9g",
+   "channel": "ChampionsClubLive",
+   "tier": "live_mtt_low_mid",
+   "title": "FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas",
+   "hours": 4.24,
+   "hands_exported": 71,
+   "hands_parsed_ok": 71,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 28.5,
+   "rfi_pct": 42.4,
+   "threebet_pct": 11.2,
+   "flop_cbet_pct": 86.7,
+   "card_rank_counts": {
+    "2": 2445,
+    "3": 3360,
+    "4": 2479,
+    "5": 2865,
+    "6": 2196,
+    "7": 2366,
+    "8": 3408,
+    "9": 3665,
+    "A": 6275,
+    "J": 4373,
+    "K": 5851,
+    "Q": 3818,
+    "T": 2313
+   },
+   "tch_rank_check": null
+  }
+ ],
+ "failed": [],
+ "total_streams_done": 3,
+ "hours_scraped": 12.91,
+ "hands_exported": 285,
+ "hands_parsed": 285,
+ "duplicate_card_count": 0
+}
