@@ -1,0 +1,614 @@
+PokerStars Hand #m7HmrNfZEYM-0001: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (20000/40000) - video 640s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: JAYG (415000 in chips)
+Seat 2: ALAN (40000 in chips)
+Seat 3: AARON (320000 in chips)
+Seat 4: MIKE (510000 in chips)
+Seat 5: CHRIS (490000 in chips)
+Seat 6: DON (305000 in chips)
+Seat 7: RIC (130000 in chips)
+DON: posts small blind 20000
+RIC: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JAYG [Ks 3s]
+Dealt to ALAN [9h 4h]
+Dealt to MIKE [Ac 8h]
+Dealt to DON [3d 2c]
+Dealt to RIC [Jc 4s]
+JAYG: calls 40000
+ALAN: folds
+AARON: folds
+MIKE: folds
+CHRIS: folds
+DON: calls 20000
+RIC: checks
+*** FLOP *** [3c Jd 7s]
+DON: checks
+RIC: bets 90000 and is all-in
+JAYG: folds
+DON: folds
+*** SUMMARY ***
+Board [3c Jd 7s]
+Seat 1: JAYG showed [Ks 3s]
+Seat 2: ALAN showed [9h 4h]
+Seat 3: AARON
+Seat 4: MIKE showed [Ac 8h]
+Seat 5: CHRIS
+Seat 6: DON showed [3d 2c]
+Seat 7: RIC showed [Jc 4s]
+
+PokerStars Hand #m7HmrNfZEYM-0002: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (20000/40000) - video 797s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: ALAN (40000 in chips)
+Seat 2: AARON (320000 in chips)
+Seat 3: MIKE (510000 in chips)
+Seat 4: CHRIS (490000 in chips)
+Seat 5: DON (265000 in chips)
+Seat 6: RIC (210000 in chips)
+Seat 7: JAYG (375000 in chips)
+RIC: posts small blind 20000
+JAYG: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ALAN [4c 3s]
+Dealt to AARON [Kh 6d]
+Dealt to MIKE [7c 2d]
+Dealt to CHRIS [Kd Qh]
+Dealt to DON [7h 4h]
+Dealt to RIC [Jh 6c]
+Dealt to JAYG [Td Tc]
+ALAN: folds
+AARON: calls 40000
+MIKE: folds
+CHRIS: folds
+DON: folds
+RIC: folds
+JAYG: raises 160000 to 160000
+AARON: calls 120000
+*** FLOP *** [3c 4s 8d]
+JAYG: bets 215000 and is all-in
+AARON: folds
+*** SUMMARY ***
+Board [3c 4s 8d]
+Seat 1: ALAN showed [4c 3s]
+Seat 2: AARON showed [Kh 6d]
+Seat 3: MIKE showed [7c 2d]
+Seat 4: CHRIS showed [Kd Qh]
+Seat 5: DON showed [7h 4h]
+Seat 6: RIC showed [Jh 6c]
+Seat 7: JAYG showed [Td Tc]
+
+PokerStars Hand #m7HmrNfZEYM-0003: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (20000/40000) - video 902s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: AARON (160000 in chips)
+Seat 2: MIKE (510000 in chips)
+Seat 3: CHRIS (490000 in chips)
+Seat 4: DON (265000 in chips)
+Seat 5: RIC (190000 in chips)
+Seat 6: JAYG (555000 in chips)
+Seat 7: ALAN (40000 in chips)
+JAYG: posts small blind 20000
+ALAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to AARON [7d 2s]
+Dealt to MIKE [Th 4s]
+Dealt to CHRIS [Js 3h]
+Dealt to DON [Jh 5s]
+Dealt to RIC [Kh 9h]
+Dealt to JAYG [Jd 9d]
+Dealt to ALAN [6d 4c]
+CHRIS: calls 40000
+JAYG: calls 20000
+AARON: folds
+MIKE: folds
+DON: folds
+RIC: folds
+ALAN: checks
+*** FLOP *** [6h Qs Qd]
+JAYG: checks
+ALAN: checks
+CHRIS: checks
+*** TURN *** [6h Qs Qd] [As]
+JAYG: checks
+ALAN: checks
+CHRIS: bets 75000
+JAYG: folds
+*** SUMMARY ***
+Board [6h Qs Qd As]
+Seat 1: AARON showed [7d 2s]
+Seat 2: MIKE showed [Th 4s]
+Seat 3: CHRIS showed [Js 3h]
+Seat 4: DON showed [Jh 5s]
+Seat 5: RIC showed [Kh 9h]
+Seat 6: JAYG showed [Jd 9d]
+Seat 7: ALAN showed [6d 4c]
+
+PokerStars Hand #m7HmrNfZEYM-0004: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (30000/60000) - video 1199s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: CHRIS (450000 in chips)
+Seat 2: DON (265000 in chips)
+Seat 3: RIC (190000 in chips)
+Seat 4: JAYG (395000 in chips)
+Seat 5: ALAN (90000 in chips)
+Seat 6: AARON (100000 in chips)
+Seat 7: MIKE (720000 in chips)
+AARON: posts small blind 30000
+MIKE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DON [Ks 6s]
+Dealt to RIC [Th 5h]
+Dealt to JAYG [5d 4d]
+Dealt to AARON [9h 8c]
+Dealt to MIKE [Kh 6h]
+CHRIS: folds
+DON: calls 60000
+RIC: folds
+JAYG: calls 60000
+ALAN: folds
+AARON: calls 30000
+MIKE: checks
+*** FLOP *** [Td 4c Ac]
+AARON: checks
+MIKE: bets 100000
+DON: raises 205000 to 205000 and is all-in
+JAYG: folds
+AARON: folds
+MIKE: calls 105000
+*** TURN *** [Td 4c Ac] [9d]
+*** RIVER *** [Td 4c Ac 9d] [7h]
+*** SUMMARY ***
+Board [Td 4c Ac 9d 7h]
+Seat 1: CHRIS
+Seat 2: DON showed [Ks 6s]
+Seat 3: RIC showed [Th 5h]
+Seat 4: JAYG showed [5d 4d]
+Seat 5: ALAN
+Seat 6: AARON showed [9h 8c]
+Seat 7: MIKE showed [Kh 6h]
+
+PokerStars Hand #m7HmrNfZEYM-0005: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (40000/80000) - video 1374s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: DON (325000 in chips)
+Seat 2: RIC (190000 in chips)
+Seat 3: JAYG (335000 in chips)
+Seat 4: ALAN (90000 in chips)
+Seat 5: AARON (40000 in chips)
+Seat 6: MIKE (780000 in chips)
+Seat 7: CHRIS (450000 in chips)
+MIKE: posts small blind 40000
+CHRIS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RIC [Jc Ts]
+Dealt to JAYG [Ad Js]
+Dealt to ALAN [Qs 3d]
+Dealt to AARON [9h 7d]
+Dealt to MIKE [9d 5c]
+Dealt to CHRIS [5d 4c]
+DON: folds
+RIC: raises 190000 to 190000 and is all-in
+JAYG: raises 335000 to 335000 and is all-in
+ALAN: folds
+AARON: folds
+MIKE: folds
+CHRIS: folds
+*** FLOP *** [4s 2h Th]
+*** TURN *** [4s 2h Th] [Kd]
+*** RIVER *** [4s 2h Th Kd] [4h]
+*** SUMMARY ***
+Board [4s 2h Th Kd 4h]
+Seat 1: DON
+Seat 2: RIC showed [Jc Ts]
+Seat 3: JAYG showed [Ad Js]
+Seat 4: ALAN showed [Qs 3d]
+Seat 5: AARON showed [9h 7d]
+Seat 6: MIKE showed [9d 5c]
+Seat 7: CHRIS showed [5d 4c]
+
+PokerStars Hand #m7HmrNfZEYM-0006: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (40000/80000) - video 1523s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: RIC (500000 in chips)
+Seat 2: JAYG (145000 in chips)
+Seat 3: ALAN (90000 in chips)
+Seat 4: AARON (40000 in chips)
+Seat 5: MIKE (740000 in chips)
+Seat 6: CHRIS (370000 in chips)
+Seat 7: DON (325000 in chips)
+CHRIS: posts small blind 40000
+DON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RIC [9h 4s]
+Dealt to JAYG [Tc 6d]
+Dealt to AARON [7h 2h]
+Dealt to MIKE [Ts 3h]
+Dealt to CHRIS [5h 4c]
+Dealt to DON [6s 3s]
+RIC: folds
+JAYG: raises 145000 to 145000 and is all-in
+ALAN: folds
+AARON: folds
+MIKE: folds
+CHRIS: folds
+DON: calls 65000
+*** FLOP *** [8s 7d 9s]
+*** TURN *** [8s 7d 9s] [Qd]
+*** SUMMARY ***
+Board [8s 7d 9s Qd]
+Seat 1: RIC showed [9h 4s]
+Seat 2: JAYG showed [Tc 6d]
+Seat 3: ALAN
+Seat 4: AARON showed [7h 2h]
+Seat 5: MIKE showed [Ts 3h]
+Seat 6: CHRIS showed [5h 4c]
+Seat 7: DON showed [6s 3s]
+
+PokerStars Hand #m7HmrNfZEYM-0007: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (40000/80000) - video 1674s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: JAYG (330000 in chips)
+Seat 2: ALAN (90000 in chips)
+Seat 3: AARON (40000 in chips)
+Seat 4: MIKE (740000 in chips)
+Seat 5: CHRIS (330000 in chips)
+Seat 6: DON (180000 in chips)
+Seat 7: RIC (500000 in chips)
+DON: posts small blind 40000
+RIC: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JAYG [Ad 6s]
+Dealt to ALAN [9h 3h]
+Dealt to AARON [Ts 2s]
+Dealt to MIKE [7c 3s]
+Dealt to CHRIS [6h 5h]
+Dealt to DON [Jh 4c]
+Dealt to RIC [Ah Th]
+JAYG: raises 330000 to 330000 and is all-in
+ALAN: folds
+AARON: folds
+MIKE: folds
+CHRIS: folds
+DON: folds
+RIC: folds
+*** SUMMARY ***
+Seat 1: JAYG showed [Ad 6s]
+Seat 2: ALAN showed [9h 3h]
+Seat 3: AARON showed [Ts 2s]
+Seat 4: MIKE showed [7c 3s]
+Seat 5: CHRIS showed [6h 5h]
+Seat 6: DON showed [Jh 4c]
+Seat 7: RIC showed [Ah Th]
+
+PokerStars Hand #m7HmrNfZEYM-0008: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (40000/80000) - video 1755s
+Table 'champions_dallas' 9-max Seat #5 is the button
+Seat 1: ALAN (90000 in chips)
+Seat 2: AARON (40000 in chips)
+Seat 3: MIKE (740000 in chips)
+Seat 4: CHRIS (330000 in chips)
+Seat 5: DON (140000 in chips)
+Seat 6: RIC (420000 in chips)
+Seat 7: JAYG (450000 in chips)
+RIC: posts small blind 40000
+JAYG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ALAN [5s 4d]
+Dealt to AARON [Ad 7d]
+Dealt to MIKE [9c 6c]
+Dealt to DON [Ks 8d]
+Dealt to RIC [Qd Th]
+Dealt to JAYG [Ah Kc]
+ALAN: folds
+AARON: calls 40000 and is all-in
+MIKE: calls 80000
+CHRIS: folds
+DON: folds
+RIC: calls 40000
+JAYG: raises 450000 to 450000 and is all-in
+MIKE: calls 370000
+RIC: folds
+*** FLOP *** [Qs 9d 2s]
+*** TURN *** [Qs 9d 2s] [Qc]
+*** RIVER *** [Qs 9d 2s Qc] [9s]
+*** SUMMARY ***
+Board [Qs 9d 2s Qc 9s]
+Seat 1: ALAN showed [5s 4d]
+Seat 2: AARON showed [Ad 7d]
+Seat 3: MIKE showed [9c 6c]
+Seat 4: CHRIS
+Seat 5: DON showed [Ks 8d]
+Seat 6: RIC showed [Qd Th]
+Seat 7: JAYG showed [Ah Kc]
+
+PokerStars Hand #m7HmrNfZEYM-0009: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (40000/80000) - video 1981s
+Table 'champions_dallas' 9-max Seat #4 is the button
+Seat 1: MIKE (1310000 in chips)
+Seat 2: CHRIS (330000 in chips)
+Seat 3: DON (140000 in chips)
+Seat 4: RIC (340000 in chips)
+Seat 5: ALAN (90000 in chips)
+ALAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MIKE [4s 2d]
+Dealt to CHRIS [Ah 8h]
+Dealt to DON [5s 3c]
+Dealt to RIC [Kh Jh]
+Dealt to ALAN [2s 2c]
+MIKE: folds
+CHRIS: calls 80000
+DON: folds
+RIC: calls 80000
+ALAN: raises 90000 to 90000 and is all-in
+CHRIS: calls 10000
+RIC: calls 10000
+*** FLOP *** [2h 4d 5d]
+CHRIS: bets 80000
+RIC: folds
+*** TURN *** [2h 4d 5d] [5h]
+*** SUMMARY ***
+Board [2h 4d 5d 5h]
+Seat 1: MIKE showed [4s 2d]
+Seat 2: CHRIS showed [Ah 8h]
+Seat 3: DON showed [5s 3c]
+Seat 4: RIC showed [Kh Jh]
+Seat 5: ALAN showed [2s 2c]
+
+PokerStars Hand #m7HmrNfZEYM-0010: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (50000/100000) - video 2158s
+Table 'champions_dallas' 9-max Seat #3 is the button
+Seat 1: CHRIS (240000 in chips)
+Seat 2: DON (140000 in chips)
+Seat 3: RIC (250000 in chips)
+Seat 4: ALAN (270000 in chips)
+Seat 5: MIKE (1310000 in chips)
+ALAN: posts small blind 50000
+MIKE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to CHRIS [Kc 8s]
+Dealt to DON [9c 3h]
+Dealt to RIC [Ah Ks]
+Dealt to ALAN [Td 6d]
+Dealt to MIKE [Ac 4c]
+CHRIS: folds
+DON: folds
+RIC: raises 250000 to 250000 and is all-in
+ALAN: folds
+MIKE: calls 150000
+*** FLOP *** [2h Jh 3d]
+*** TURN *** [2h Jh 3d] [6s]
+*** RIVER *** [2h Jh 3d 6s] [7c]
+*** SUMMARY ***
+Board [2h Jh 3d 6s 7c]
+Seat 1: CHRIS showed [Kc 8s]
+Seat 2: DON showed [9c 3h]
+Seat 3: RIC showed [Ah Ks]
+Seat 4: ALAN showed [Td 6d]
+Seat 5: MIKE showed [Ac 4c]
+
+PokerStars Hand #m7HmrNfZEYM-0011: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (50000/100000) - video 2437s
+Table 'champions_dallas' 9-max Seat #3 is the button
+Seat 1: RIC (550000 in chips)
+Seat 2: ALAN (220000 in chips)
+Seat 3: MIKE (860000 in chips)
+Seat 4: CHRIS (440000 in chips)
+Seat 5: DON (140000 in chips)
+CHRIS: posts small blind 50000
+DON: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to RIC [6s 5h]
+Dealt to ALAN [Jd 4h]
+Dealt to MIKE [Ks Ts]
+Dealt to CHRIS [Td 6d]
+Dealt to DON [3d 3c]
+RIC: folds
+ALAN: folds
+MIKE: raises 200000 to 200000
+CHRIS: folds
+DON: calls 40000 and is all-in
+*** FLOP *** [8c Th 9d]
+*** TURN *** [8c Th 9d] [Kh]
+*** RIVER *** [8c Th 9d Kh] [Qc]
+*** SUMMARY ***
+Board [8c Th 9d Kh Qc]
+Seat 1: RIC showed [6s 5h]
+Seat 2: ALAN showed [Jd 4h]
+Seat 3: MIKE showed [Ks Ts]
+Seat 4: CHRIS showed [Td 6d]
+Seat 5: DON showed [3d 3c]
+
+PokerStars Hand #m7HmrNfZEYM-0012: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (75000/150000) - video 2620s
+Table 'champions_dallas' 9-max Seat #3 is the button
+Seat 1: ALAN (220000 in chips)
+Seat 2: MIKE (1050000 in chips)
+Seat 3: CHRIS (390000 in chips)
+Seat 4: RIC (550000 in chips)
+RIC: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ALAN [9h 4h]
+Dealt to MIKE [Js 7c]
+Dealt to CHRIS [Qc 9d]
+Dealt to RIC [5d 4s]
+ALAN: folds
+MIKE: folds
+CHRIS: folds
+*** SUMMARY ***
+Seat 1: ALAN showed [9h 4h]
+Seat 2: MIKE showed [Js 7c]
+Seat 3: CHRIS showed [Qc 9d]
+Seat 4: RIC showed [5d 4s]
+
+PokerStars Hand #m7HmrNfZEYM-0013: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (75000/150000) - video 2679s
+Table 'champions_dallas' 9-max Seat #2 is the button
+Seat 1: MIKE (1050000 in chips)
+Seat 2: CHRIS (390000 in chips)
+Seat 3: RIC (550000 in chips)
+Seat 4: ALAN (220000 in chips)
+RIC: posts small blind 75000
+ALAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MIKE [Kc 9c]
+Dealt to CHRIS [8c 5d]
+Dealt to RIC [9s 3c]
+Dealt to ALAN [Jh 3d]
+MIKE: calls 150000
+CHRIS: folds
+RIC: calls 75000
+ALAN: checks
+*** FLOP *** [Ah 2h Jd]
+RIC: checks
+ALAN: bets 70000 and is all-in
+MIKE: calls 70000
+RIC: folds
+*** TURN *** [Ah 2h Jd] [Kh]
+*** SUMMARY ***
+Board [Ah 2h Jd Kh]
+Seat 1: MIKE showed [Kc 9c]
+Seat 2: CHRIS showed [8c 5d]
+Seat 3: RIC showed [9s 3c]
+Seat 4: ALAN showed [Jh 3d]
+
+PokerStars Hand #m7HmrNfZEYM-0014: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (75000/150000) - video 2801s
+Table 'champions_dallas' 9-max Seat #2 is the button
+Seat 1: CHRIS (390000 in chips)
+Seat 2: RIC (400000 in chips)
+Seat 3: MIKE (1420000 in chips)
+MIKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RIC [9c 4s]
+Dealt to MIKE [8c 4d]
+CHRIS: raises 300000 to 300000
+RIC: folds
+MIKE: folds
+*** SUMMARY ***
+Seat 1: CHRIS
+Seat 2: RIC showed [9c 4s]
+Seat 3: MIKE showed [8c 4d]
+
+PokerStars Hand #m7HmrNfZEYM-0015: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (75000/150000) - video 2853s
+Table 'champions_dallas' 9-max Seat #1 is the button
+Seat 1: RIC (400000 in chips)
+Seat 2: MIKE (1270000 in chips)
+Seat 3: CHRIS (540000 in chips)
+MIKE: posts small blind 75000
+CHRIS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RIC [7s 6h]
+Dealt to MIKE [Kh 2h]
+Dealt to CHRIS [8d 7h]
+RIC: folds
+MIKE: calls 75000
+CHRIS: checks
+*** FLOP *** [Jc 8h Qs]
+MIKE: bets 200000
+CHRIS: folds
+*** SUMMARY ***
+Board [Jc 8h Qs]
+Seat 1: RIC showed [7s 6h]
+Seat 2: MIKE showed [Kh 2h]
+Seat 3: CHRIS showed [8d 7h]
+
+PokerStars Hand #m7HmrNfZEYM-0016: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (75000/150000) - video 2966s
+Table 'champions_dallas' 9-max Seat #1 is the button
+Seat 1: MIKE (1420000 in chips)
+Seat 2: CHRIS (390000 in chips)
+Seat 3: RIC (400000 in chips)
+CHRIS: posts small blind 75000
+RIC: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MIKE [7s 2h]
+Dealt to CHRIS [Ac 8d]
+Dealt to RIC [Jc 6d]
+MIKE: folds
+CHRIS: raises 300000 to 300000
+RIC: folds
+*** SUMMARY ***
+Seat 1: MIKE showed [7s 2h]
+Seat 2: CHRIS showed [Ac 8d]
+Seat 3: RIC showed [Jc 6d]
+
+PokerStars Hand #m7HmrNfZEYM-0017: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (75000/150000) - video 3024s
+Table 'champions_dallas' 9-max Seat #1 is the button
+Seat 1: CHRIS (540000 in chips)
+Seat 2: RIC (250000 in chips)
+Seat 3: MIKE (1420000 in chips)
+RIC: posts small blind 75000
+MIKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to CHRIS [Js 5d]
+Dealt to RIC [Ad Qc]
+Dealt to MIKE [As Qs]
+CHRIS: folds
+RIC: raises 250000 to 250000 and is all-in
+MIKE: calls 100000
+*** FLOP *** [Jh 2d 7h]
+*** TURN *** [Jh 2d 7h] [3h]
+*** RIVER *** [Jh 2d 7h 3h] [6c]
+*** SUMMARY ***
+Board [Jh 2d 7h 3h 6c]
+Seat 1: CHRIS showed [Js 5d]
+Seat 2: RIC showed [Ad Qc]
+Seat 3: MIKE showed [As Qs]
+
+PokerStars Hand #m7HmrNfZEYM-0018: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (75000/150000) - video 3118s
+Table 'champions_dallas' 9-max Seat #1 is the button
+Seat 1: RIC (250000 in chips)
+Seat 2: MIKE (1420000 in chips)
+Seat 3: CHRIS (540000 in chips)
+MIKE: posts small blind 75000
+CHRIS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RIC [Jh Jd]
+Dealt to MIKE [9h 8c]
+Dealt to CHRIS [Qs Ts]
+RIC: raises 250000 to 250000 and is all-in
+MIKE: folds
+CHRIS: calls 100000
+*** FLOP *** [8h Ah 3c]
+*** TURN *** [8h Ah 3c] [2s]
+*** RIVER *** [8h Ah 3c 2s] [4h]
+*** SUMMARY ***
+Board [8h Ah 3c 2s 4h]
+Seat 1: RIC showed [Jh Jd]
+Seat 2: MIKE showed [9h 8c]
+Seat 3: CHRIS showed [Qs Ts]
+
+PokerStars Hand #m7HmrNfZEYM-0019: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (100000/200000) - video 3193s
+Table 'champions_dallas' 9-max Seat #1 is the button
+Seat 1: MIKE (1345000 in chips)
+Seat 2: CHRIS (290000 in chips)
+Seat 3: RIC (575000 in chips)
+CHRIS: posts small blind 100000
+RIC: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MIKE [Qh 5h]
+Dealt to CHRIS [Kc Th]
+Dealt to RIC [8c 2d]
+MIKE: calls 200000
+CHRIS: folds
+RIC: checks
+*** FLOP *** [7d 4h 6d]
+RIC: checks
+MIKE: bets 200000
+RIC: raises 375000 to 375000 and is all-in
+MIKE: calls 175000
+*** TURN *** [7d 4h 6d] [Qs]
+*** RIVER *** [7d 4h 6d Qs] [Js]
+*** SUMMARY ***
+Board [7d 4h 6d Qs Js]
+Seat 1: MIKE showed [Qh 5h]
+Seat 2: CHRIS showed [Kc Th]
+Seat 3: RIC showed [8c 2d]
+
+PokerStars Hand #m7HmrNfZEYM-0020: Tournament #1, POKER FOR A PURPOSE! 🏆 ManKind Charity Tournament FINAL TABLE | Champions Club LIVE - Level I (100000/200000) - video 3430s
+Table 'champions_dallas' 9-max Seat #1 is the button
+Seat 1: MIKE (1830000 in chips)
+Seat 2: CHRIS (380000 in chips)
+MIKE: posts small blind 100000
+CHRIS: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MIKE [Kd 8d]
+Dealt to CHRIS [As 4c]
+MIKE: calls 100000
+CHRIS: raises 380000 to 380000 and is all-in
+MIKE: calls 180000
+*** FLOP *** [8s Jc 7c]
+*** TURN *** [8s Jc 7c] [Kh]
+*** SUMMARY ***
+Board [8s Jc 7c Kh]
+Seat 1: MIKE showed [Kd 8d]
+Seat 2: CHRIS showed [As 4c]
+
