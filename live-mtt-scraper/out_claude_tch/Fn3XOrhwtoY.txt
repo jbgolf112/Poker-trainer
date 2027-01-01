@@ -1,0 +1,3266 @@
+PokerStars Hand #Fn3XOrhwtoY-0001: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (20000/40000) - video 58s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: IZZY (1355000 in chips)
+Seat 2: MARIO (1575000 in chips)
+Seat 3: ANDREAS (830000 in chips)
+Seat 4: HIKER (1135000 in chips)
+Seat 5: XENO (3555000 in chips)
+Seat 6: MCDEEZY (1415000 in chips)
+Seat 7: BRODY (925000 in chips)
+Seat 8: KEITH (890000 in chips)
+Seat 9: AARON (1170000 in chips)
+AARON: posts the ante 40000
+KEITH: posts small blind 20000
+AARON: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to IZZY [Ks 6h]
+Dealt to ANDREAS [Qs 7c]
+Dealt to HIKER [Kh 3c]
+Dealt to XENO [4s 3h]
+Dealt to MCDEEZY [Js 9d]
+Dealt to BRODY [Ad Jc]
+Dealt to KEITH [Kc Th]
+Dealt to AARON [Qc 5c]
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: raises 100000 to 100000
+KEITH: calls 80000
+AARON: folds
+*** FLOP *** [4h Ts 2s]
+KEITH: checks
+BRODY: checks
+*** TURN *** [4h Ts 2s] [3s]
+KEITH: bets 125000
+BRODY: calls 125000
+*** RIVER *** [4h Ts 2s 3s] [Kd]
+KEITH: bets 175000
+BRODY: folds
+*** SUMMARY ***
+Board [4h Ts 2s 3s Kd]
+Seat 1: IZZY showed [Ks 6h]
+Seat 2: MARIO
+Seat 3: ANDREAS showed [Qs 7c]
+Seat 4: HIKER showed [Kh 3c]
+Seat 5: XENO showed [4s 3h]
+Seat 6: MCDEEZY showed [Js 9d]
+Seat 7: BRODY showed [Ad Jc]
+Seat 8: KEITH showed [Kc Th]
+Seat 9: AARON showed [Qc 5c]
+
+PokerStars Hand #Fn3XOrhwtoY-0002: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 215s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MARIO (1575000 in chips)
+Seat 2: ANDREAS (830000 in chips)
+Seat 3: HIKER (1135000 in chips)
+Seat 4: XENO (3555000 in chips)
+Seat 5: MCDEEZY (1415000 in chips)
+Seat 6: BRODY (700000 in chips)
+Seat 7: KEITH (1195000 in chips)
+Seat 8: AARON (1090000 in chips)
+Seat 9: IZZY (1355000 in chips)
+IZZY: posts the ante 50000
+AARON: posts small blind 25000
+IZZY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MARIO [4s 3c]
+Dealt to ANDREAS [8s 8h]
+Dealt to HIKER [Ah Td]
+Dealt to XENO [Ac 2c]
+Dealt to MCDEEZY [4d 2h]
+Dealt to BRODY [6c 4c]
+Dealt to KEITH [Kh 4h]
+Dealt to AARON [Jd 3d]
+Dealt to IZZY [5s 3h]
+MARIO: folds
+ANDREAS: raises 120000 to 120000
+HIKER: folds
+XENO: calls 120000
+MCDEEZY: folds
+BRODY: folds
+KEITH: folds
+AARON: folds
+IZZY: folds
+*** FLOP *** [9d 7c Kc]
+ANDREAS: checks
+XENO: bets 250000
+ANDREAS: folds
+*** SUMMARY ***
+Board [9d 7c Kc]
+Seat 1: MARIO showed [4s 3c]
+Seat 2: ANDREAS showed [8s 8h]
+Seat 3: HIKER showed [Ah Td]
+Seat 4: XENO showed [Ac 2c]
+Seat 5: MCDEEZY showed [4d 2h]
+Seat 6: BRODY showed [6c 4c]
+Seat 7: KEITH showed [Kh 4h]
+Seat 8: AARON showed [Jd 3d]
+Seat 9: IZZY showed [5s 3h]
+
+PokerStars Hand #Fn3XOrhwtoY-0003: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 325s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: ANDREAS (710000 in chips)
+Seat 2: HIKER (1135000 in chips)
+Seat 3: XENO (3800000 in chips)
+Seat 4: MCDEEZY (1415000 in chips)
+Seat 5: BRODY (700000 in chips)
+Seat 6: KEITH (1195000 in chips)
+Seat 7: AARON (1065000 in chips)
+Seat 8: IZZY (1255000 in chips)
+Seat 9: MARIO (1575000 in chips)
+MARIO: posts the ante 50000
+IZZY: posts small blind 25000
+MARIO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ANDREAS [6d 5s]
+Dealt to HIKER [6h 5h]
+Dealt to XENO [Ad Ac]
+Dealt to MCDEEZY [Qh Td]
+Dealt to BRODY [Ah 7c]
+Dealt to KEITH [Ks 7d]
+Dealt to AARON [Tc 2s]
+Dealt to IZZY [Jh 8d]
+Dealt to MARIO [Jd Ts]
+ANDREAS: folds
+HIKER: folds
+XENO: raises 110000 to 110000
+MCDEEZY: folds
+BRODY: raises 700000 to 700000 and is all-in
+KEITH: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+XENO: calls 590000
+*** FLOP *** [3h 5c 4h]
+XENO: checks
+*** TURN *** [3h 5c 4h] [2d]
+XENO: checks
+*** RIVER *** [3h 5c 4h 2d] [Kc]
+XENO: checks
+*** SUMMARY ***
+Board [3h 5c 4h 2d Kc]
+Seat 1: ANDREAS showed [6d 5s]
+Seat 2: HIKER showed [6h 5h]
+Seat 3: XENO showed [Ad Ac]
+Seat 4: MCDEEZY showed [Qh Td]
+Seat 5: BRODY showed [Ah 7c]
+Seat 6: KEITH showed [Ks 7d]
+Seat 7: AARON showed [Tc 2s]
+Seat 8: IZZY showed [Jh 8d]
+Seat 9: MARIO showed [Jd Ts]
+
+PokerStars Hand #Fn3XOrhwtoY-0004: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 441s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: HIKER (1135000 in chips)
+Seat 2: XENO (3865000 in chips)
+Seat 3: MCDEEZY (1415000 in chips)
+Seat 4: BRODY (760000 in chips)
+Seat 5: KEITH (1195000 in chips)
+Seat 6: AARON (1065000 in chips)
+Seat 7: IZZY (1230000 in chips)
+Seat 8: MARIO (1475000 in chips)
+Seat 9: ANDREAS (710000 in chips)
+ANDREAS: posts the ante 50000
+MARIO: posts small blind 25000
+ANDREAS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HIKER [Ks 2d]
+Dealt to XENO [Ah Tc]
+Dealt to MCDEEZY [8s 8h]
+Dealt to BRODY [Kd 3h]
+Dealt to KEITH [6c 2h]
+Dealt to AARON [Kc Qh]
+Dealt to IZZY [Ac 9d]
+Dealt to ANDREAS [8d 6d]
+HIKER: folds
+XENO: raises 110000 to 110000
+MCDEEZY: calls 110000
+BRODY: folds
+KEITH: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: calls 60000
+*** FLOP *** [3c 7c Td]
+ANDREAS: checks
+XENO: bets 150000
+MCDEEZY: calls 150000
+ANDREAS: folds
+*** TURN *** [3c 7c Td] [4c]
+XENO: bets 300000
+MCDEEZY: calls 300000
+*** SUMMARY ***
+Board [3c 7c Td 4c]
+Seat 1: HIKER showed [Ks 2d]
+Seat 2: XENO showed [Ah Tc]
+Seat 3: MCDEEZY showed [8s 8h]
+Seat 4: BRODY showed [Kd 3h]
+Seat 5: KEITH showed [6c 2h]
+Seat 6: AARON showed [Kc Qh]
+Seat 7: IZZY showed [Ac 9d]
+Seat 8: MARIO
+Seat 9: ANDREAS showed [8d 6d]
+
+PokerStars Hand #Fn3XOrhwtoY-0005: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 609s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: XENO (4310000 in chips)
+Seat 2: MCDEEZY (1155000 in chips)
+Seat 3: BRODY (760000 in chips)
+Seat 4: KEITH (1195000 in chips)
+Seat 5: AARON (1065000 in chips)
+Seat 6: IZZY (1230000 in chips)
+Seat 7: MARIO (1450000 in chips)
+Seat 8: ANDREAS (550000 in chips)
+Seat 9: HIKER (1135000 in chips)
+HIKER: posts the ante 50000
+ANDREAS: posts small blind 25000
+HIKER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to XENO [6h 4c]
+Dealt to MCDEEZY [Td 2s]
+Dealt to BRODY [Th Tc]
+Dealt to KEITH [Ks 9s]
+Dealt to AARON [Ad Js]
+Dealt to IZZY [Qc 6d]
+Dealt to MARIO [7s 4h]
+Dealt to ANDREAS [Jd 8d]
+Dealt to HIKER [Qd 7c]
+XENO: folds
+MCDEEZY: folds
+BRODY: raises 760000 to 760000 and is all-in
+KEITH: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+*** SUMMARY ***
+Seat 1: XENO showed [6h 4c]
+Seat 2: MCDEEZY showed [Td 2s]
+Seat 3: BRODY showed [Th Tc]
+Seat 4: KEITH showed [Ks 9s]
+Seat 5: AARON showed [Ad Js]
+Seat 6: IZZY showed [Qc 6d]
+Seat 7: MARIO showed [7s 4h]
+Seat 8: ANDREAS showed [Jd 8d]
+Seat 9: HIKER showed [Qd 7c]
+
+PokerStars Hand #Fn3XOrhwtoY-0006: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 682s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MCDEEZY (1155000 in chips)
+Seat 2: BRODY (875000 in chips)
+Seat 3: KEITH (1195000 in chips)
+Seat 4: AARON (1065000 in chips)
+Seat 5: IZZY (1230000 in chips)
+Seat 6: MARIO (1450000 in chips)
+Seat 7: ANDREAS (525000 in chips)
+Seat 8: HIKER (1035000 in chips)
+Seat 9: XENO (4310000 in chips)
+XENO: posts the ante 50000
+HIKER: posts small blind 25000
+XENO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Ad 9s]
+Dealt to BRODY [Qh Jh]
+Dealt to KEITH [8s 6c]
+Dealt to AARON [6d 3s]
+Dealt to IZZY [Kh 2d]
+Dealt to MARIO [Kc 3h]
+Dealt to ANDREAS [8c 2h]
+Dealt to HIKER [Jd 4d]
+Dealt to XENO [5s 4h]
+MCDEEZY: folds
+BRODY: raises 100000 to 100000
+KEITH: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: calls 50000
+*** FLOP *** [5d 8d Jc]
+XENO: checks
+BRODY: bets 75000
+XENO: calls 75000
+*** TURN *** [5d 8d Jc] [Ac]
+XENO: checks
+BRODY: bets 125000
+XENO: calls 125000
+*** RIVER *** [5d 8d Jc Ac] [Td]
+XENO: bets 300000
+BRODY: calls 300000
+*** SUMMARY ***
+Board [5d 8d Jc Ac Td]
+Seat 1: MCDEEZY showed [Ad 9s]
+Seat 2: BRODY showed [Qh Jh]
+Seat 3: KEITH showed [8s 6c]
+Seat 4: AARON showed [6d 3s]
+Seat 5: IZZY showed [Kh 2d]
+Seat 6: MARIO showed [Kc 3h]
+Seat 7: ANDREAS showed [8c 2h]
+Seat 8: HIKER showed [Jd 4d]
+Seat 9: XENO showed [5s 4h]
+
+PokerStars Hand #Fn3XOrhwtoY-0007: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 928s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: BRODY (1550000 in chips)
+Seat 2: KEITH (1195000 in chips)
+Seat 3: AARON (1065000 in chips)
+Seat 4: IZZY (1230000 in chips)
+Seat 5: MARIO (1450000 in chips)
+Seat 6: ANDREAS (525000 in chips)
+Seat 7: HIKER (1010000 in chips)
+Seat 8: XENO (3670000 in chips)
+Seat 9: MCDEEZY (1155000 in chips)
+MCDEEZY: posts the ante 50000
+XENO: posts small blind 25000
+MCDEEZY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRODY [Ad 9h]
+Dealt to AARON [Kh 6h]
+Dealt to IZZY [Qc 9c]
+Dealt to MARIO [Tc 6d]
+Dealt to ANDREAS [Kc 2s]
+Dealt to XENO [7d 2d]
+Dealt to MCDEEZY [As Jd]
+BRODY: folds
+KEITH: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+*** SUMMARY ***
+Seat 1: BRODY showed [Ad 9h]
+Seat 2: KEITH
+Seat 3: AARON showed [Kh 6h]
+Seat 4: IZZY showed [Qc 9c]
+Seat 5: MARIO showed [Tc 6d]
+Seat 6: ANDREAS showed [Kc 2s]
+Seat 7: HIKER
+Seat 8: XENO showed [7d 2d]
+Seat 9: MCDEEZY showed [As Jd]
+
+PokerStars Hand #Fn3XOrhwtoY-0008: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 999s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: KEITH (1195000 in chips)
+Seat 2: AARON (1065000 in chips)
+Seat 3: IZZY (1230000 in chips)
+Seat 4: MARIO (1450000 in chips)
+Seat 5: ANDREAS (525000 in chips)
+Seat 6: HIKER (1010000 in chips)
+Seat 7: XENO (3645000 in chips)
+Seat 8: MCDEEZY (1180000 in chips)
+Seat 9: BRODY (1550000 in chips)
+BRODY: posts the ante 50000
+MCDEEZY: posts small blind 25000
+BRODY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KEITH [Jc 7d]
+Dealt to AARON [Ad 8s]
+Dealt to IZZY [6h 3s]
+Dealt to ANDREAS [Th 7c]
+Dealt to HIKER [7h 5d]
+Dealt to XENO [5c 4d]
+Dealt to MCDEEZY [Ah 8d]
+Dealt to BRODY [Jd 5s]
+KEITH: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: raises 165000 to 165000
+BRODY: folds
+*** SUMMARY ***
+Seat 1: KEITH showed [Jc 7d]
+Seat 2: AARON showed [Ad 8s]
+Seat 3: IZZY showed [6h 3s]
+Seat 4: MARIO
+Seat 5: ANDREAS showed [Th 7c]
+Seat 6: HIKER showed [7h 5d]
+Seat 7: XENO showed [5c 4d]
+Seat 8: MCDEEZY showed [Ah 8d]
+Seat 9: BRODY showed [Jd 5s]
+
+PokerStars Hand #Fn3XOrhwtoY-0009: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1075s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: AARON (1065000 in chips)
+Seat 2: IZZY (1230000 in chips)
+Seat 3: MARIO (1450000 in chips)
+Seat 4: ANDREAS (525000 in chips)
+Seat 5: HIKER (1010000 in chips)
+Seat 6: XENO (3645000 in chips)
+Seat 7: MCDEEZY (1280000 in chips)
+Seat 8: BRODY (1450000 in chips)
+Seat 9: KEITH (1195000 in chips)
+KEITH: posts the ante 50000
+BRODY: posts small blind 25000
+KEITH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to AARON [Kh 9s]
+Dealt to IZZY [6h 6d]
+Dealt to MARIO [Ts Tc]
+Dealt to HIKER [Ac 6c]
+Dealt to XENO [8s 2s]
+Dealt to MCDEEZY [8d 4c]
+Dealt to BRODY [Qh 3d]
+Dealt to KEITH [Qc 7c]
+AARON: folds
+IZZY: folds
+MARIO: raises 100000 to 100000
+ANDREAS: folds
+HIKER: calls 100000
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+KEITH: calls 50000
+*** FLOP *** [Ad 3s 2d]
+KEITH: checks
+MARIO: bets 75000
+HIKER: calls 75000
+KEITH: folds
+*** TURN *** [Ad 3s 2d] [5c]
+MARIO: checks
+HIKER: bets 150000
+MARIO: folds
+*** SUMMARY ***
+Board [Ad 3s 2d 5c]
+Seat 1: AARON showed [Kh 9s]
+Seat 2: IZZY showed [6h 6d]
+Seat 3: MARIO showed [Ts Tc]
+Seat 4: ANDREAS
+Seat 5: HIKER showed [Ac 6c]
+Seat 6: XENO showed [8s 2s]
+Seat 7: MCDEEZY showed [8d 4c]
+Seat 8: BRODY showed [Qh 3d]
+Seat 9: KEITH showed [Qc 7c]
+
+PokerStars Hand #Fn3XOrhwtoY-0010: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1198s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: IZZY (1230000 in chips)
+Seat 2: MARIO (1275000 in chips)
+Seat 3: ANDREAS (525000 in chips)
+Seat 4: HIKER (1360000 in chips)
+Seat 5: XENO (3645000 in chips)
+Seat 6: MCDEEZY (1280000 in chips)
+Seat 7: BRODY (1425000 in chips)
+Seat 8: KEITH (1045000 in chips)
+Seat 9: AARON (1065000 in chips)
+AARON: posts the ante 50000
+KEITH: posts small blind 25000
+AARON: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to IZZY [Qs 6d]
+Dealt to HIKER [Kh Kc]
+Dealt to XENO [As 4s]
+Dealt to MCDEEZY [Jh 9d]
+Dealt to AARON [Qc 7d]
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: raises 110000 to 110000
+XENO: raises 300000 to 300000
+MCDEEZY: folds
+BRODY: folds
+KEITH: folds
+AARON: folds
+HIKER: raises 700000 to 700000
+XENO: folds
+*** SUMMARY ***
+Seat 1: IZZY showed [Qs 6d]
+Seat 2: MARIO
+Seat 3: ANDREAS
+Seat 4: HIKER showed [Kh Kc]
+Seat 5: XENO showed [As 4s]
+Seat 6: MCDEEZY showed [Jh 9d]
+Seat 7: BRODY
+Seat 8: KEITH
+Seat 9: AARON showed [Qc 7d]
+
+PokerStars Hand #Fn3XOrhwtoY-0011: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1328s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MARIO (1275000 in chips)
+Seat 2: ANDREAS (525000 in chips)
+Seat 3: HIKER (1785000 in chips)
+Seat 4: XENO (3345000 in chips)
+Seat 5: MCDEEZY (1280000 in chips)
+Seat 6: BRODY (1425000 in chips)
+Seat 7: KEITH (1020000 in chips)
+Seat 8: AARON (965000 in chips)
+Seat 9: IZZY (1230000 in chips)
+IZZY: posts the ante 50000
+AARON: posts small blind 25000
+IZZY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to XENO [Kh Ts]
+Dealt to MCDEEZY [As 7d]
+Dealt to BRODY [Kd 4c]
+Dealt to KEITH [Qc 8c]
+Dealt to AARON [Tc 4d]
+Dealt to IZZY [8h 5c]
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: raises 110000 to 110000
+MCDEEZY: folds
+BRODY: folds
+KEITH: folds
+AARON: folds
+IZZY: folds
+*** SUMMARY ***
+Seat 1: MARIO
+Seat 2: ANDREAS
+Seat 3: HIKER
+Seat 4: XENO showed [Kh Ts]
+Seat 5: MCDEEZY showed [As 7d]
+Seat 6: BRODY showed [Kd 4c]
+Seat 7: KEITH showed [Qc 8c]
+Seat 8: AARON showed [Tc 4d]
+Seat 9: IZZY showed [8h 5c]
+
+PokerStars Hand #Fn3XOrhwtoY-0012: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1379s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: ANDREAS (525000 in chips)
+Seat 2: HIKER (1785000 in chips)
+Seat 3: XENO (3470000 in chips)
+Seat 4: MCDEEZY (1280000 in chips)
+Seat 5: BRODY (1425000 in chips)
+Seat 6: KEITH (1020000 in chips)
+Seat 7: AARON (940000 in chips)
+Seat 8: IZZY (1130000 in chips)
+Seat 9: MARIO (1275000 in chips)
+MARIO: posts the ante 50000
+IZZY: posts small blind 25000
+MARIO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ANDREAS [Kh 4c]
+Dealt to HIKER [Jc 6c]
+Dealt to XENO [Qd 9c]
+Dealt to MCDEEZY [2d 2c]
+Dealt to BRODY [Ad Qc]
+Dealt to KEITH [Ah Qs]
+Dealt to AARON [5d 4h]
+Dealt to IZZY [Kd 8h]
+Dealt to MARIO [Ac 8d]
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: raises 100000 to 100000
+KEITH: raises 1020000 to 1020000 and is all-in
+AARON: folds
+IZZY: folds
+MARIO: folds
+BRODY: calls 920000
+*** FLOP *** [8c 5c 7h]
+BRODY: checks
+*** TURN *** [8c 5c 7h] [Jh]
+BRODY: checks
+*** RIVER *** [8c 5c 7h Jh] [7c]
+BRODY: checks
+*** SUMMARY ***
+Board [8c 5c 7h Jh 7c]
+Seat 1: ANDREAS showed [Kh 4c]
+Seat 2: HIKER showed [Jc 6c]
+Seat 3: XENO showed [Qd 9c]
+Seat 4: MCDEEZY showed [2d 2c]
+Seat 5: BRODY showed [Ad Qc]
+Seat 6: KEITH showed [Ah Qs]
+Seat 7: AARON showed [5d 4h]
+Seat 8: IZZY showed [Kd 8h]
+Seat 9: MARIO showed [Ac 8d]
+
+PokerStars Hand #Fn3XOrhwtoY-0013: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1555s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: HIKER (1785000 in chips)
+Seat 2: XENO (3470000 in chips)
+Seat 3: MCDEEZY (1280000 in chips)
+Seat 4: BRODY (1490000 in chips)
+Seat 5: KEITH (1080000 in chips)
+Seat 6: AARON (940000 in chips)
+Seat 7: IZZY (1105000 in chips)
+Seat 8: MARIO (1175000 in chips)
+Seat 9: ANDREAS (525000 in chips)
+ANDREAS: posts the ante 50000
+MARIO: posts small blind 25000
+ANDREAS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HIKER [Ts 7d]
+Dealt to XENO [Ad 2s]
+Dealt to MCDEEZY [Ks 9d]
+Dealt to BRODY [7h 6s]
+Dealt to KEITH [Qh 3d]
+Dealt to AARON [Ah Td]
+Dealt to IZZY [Qs 4h]
+Dealt to MARIO [Kc 8c]
+Dealt to ANDREAS [Kh 6d]
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+KEITH: folds
+AARON: raises 100000 to 100000
+IZZY: folds
+MARIO: folds
+ANDREAS: calls 50000
+*** FLOP *** [6h 5h Qc]
+ANDREAS: bets 375000 and is all-in
+AARON: folds
+*** SUMMARY ***
+Board [6h 5h Qc]
+Seat 1: HIKER showed [Ts 7d]
+Seat 2: XENO showed [Ad 2s]
+Seat 3: MCDEEZY showed [Ks 9d]
+Seat 4: BRODY showed [7h 6s]
+Seat 5: KEITH showed [Qh 3d]
+Seat 6: AARON showed [Ah Td]
+Seat 7: IZZY showed [Qs 4h]
+Seat 8: MARIO showed [Kc 8c]
+Seat 9: ANDREAS showed [Kh 6d]
+
+PokerStars Hand #Fn3XOrhwtoY-0014: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1651s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: XENO (3470000 in chips)
+Seat 2: MCDEEZY (1280000 in chips)
+Seat 3: BRODY (1490000 in chips)
+Seat 4: KEITH (1080000 in chips)
+Seat 5: AARON (840000 in chips)
+Seat 6: IZZY (1105000 in chips)
+Seat 7: MARIO (1150000 in chips)
+Seat 8: ANDREAS (650000 in chips)
+Seat 9: HIKER (1785000 in chips)
+HIKER: posts the ante 50000
+ANDREAS: posts small blind 25000
+HIKER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to XENO [Qc 9h]
+Dealt to MCDEEZY [Js 2s]
+Dealt to BRODY [Th 3s]
+Dealt to KEITH [4h 2h]
+Dealt to AARON [Ad 4c]
+Dealt to IZZY [8d 3d]
+Dealt to MARIO [9d 5s]
+Dealt to ANDREAS [As Kd]
+Dealt to HIKER [Qd 6s]
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+KEITH: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: raises 175000 to 175000
+HIKER: folds
+*** SUMMARY ***
+Seat 1: XENO showed [Qc 9h]
+Seat 2: MCDEEZY showed [Js 2s]
+Seat 3: BRODY showed [Th 3s]
+Seat 4: KEITH showed [4h 2h]
+Seat 5: AARON showed [Ad 4c]
+Seat 6: IZZY showed [8d 3d]
+Seat 7: MARIO showed [9d 5s]
+Seat 8: ANDREAS showed [As Kd]
+Seat 9: HIKER showed [Qd 6s]
+
+PokerStars Hand #Fn3XOrhwtoY-0015: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1720s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: MCDEEZY (1280000 in chips)
+Seat 2: BRODY (1490000 in chips)
+Seat 3: KEITH (1080000 in chips)
+Seat 4: AARON (840000 in chips)
+Seat 5: IZZY (1105000 in chips)
+Seat 6: MARIO (1150000 in chips)
+Seat 7: ANDREAS (750000 in chips)
+Seat 8: HIKER (1685000 in chips)
+Seat 9: XENO (3470000 in chips)
+XENO: posts the ante 50000
+HIKER: posts small blind 25000
+XENO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Qd 5s]
+Dealt to KEITH [Ah Kc]
+Dealt to AARON [Qs 6c]
+Dealt to IZZY [3c 2s]
+Dealt to MARIO [Ac 9h]
+Dealt to ANDREAS [Kd Jc]
+Dealt to HIKER [As 3d]
+Dealt to XENO [Td 9s]
+MCDEEZY: folds
+BRODY: folds
+KEITH: raises 115000 to 115000
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: calls 115000
+HIKER: folds
+XENO: calls 65000
+*** FLOP *** [4s 7c 8h]
+XENO: bets 150000
+KEITH: calls 150000
+ANDREAS: folds
+*** TURN *** [4s 7c 8h] [Ad]
+XENO: checks
+KEITH: bets 175000
+XENO: raises 3155000 to 3155000 and is all-in
+KEITH: calls 640000 and is all-in
+*** RIVER *** [4s 7c 8h Ad] [6d]
+*** SUMMARY ***
+Board [4s 7c 8h Ad 6d]
+Seat 1: MCDEEZY showed [Qd 5s]
+Seat 2: BRODY
+Seat 3: KEITH showed [Ah Kc]
+Seat 4: AARON showed [Qs 6c]
+Seat 5: IZZY showed [3c 2s]
+Seat 6: MARIO showed [Ac 9h]
+Seat 7: ANDREAS showed [Kd Jc]
+Seat 8: HIKER showed [As 3d]
+Seat 9: XENO showed [Td 9s]
+
+PokerStars Hand #Fn3XOrhwtoY-0016: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1932s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BRODY (1490000 in chips)
+Seat 2: AARON (840000 in chips)
+Seat 3: IZZY (1105000 in chips)
+Seat 4: MARIO (1150000 in chips)
+Seat 5: ANDREAS (635000 in chips)
+Seat 6: HIKER (1660000 in chips)
+Seat 7: XENO (4690000 in chips)
+Seat 8: MCDEEZY (1280000 in chips)
+MCDEEZY: posts the ante 50000
+XENO: posts small blind 25000
+MCDEEZY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRODY [7s 4h]
+Dealt to AARON [Kh Ts]
+Dealt to IZZY [Ah 2d]
+Dealt to ANDREAS [Kd Qc]
+Dealt to HIKER [Jh 3s]
+Dealt to XENO [Qs 6d]
+Dealt to MCDEEZY [Jd 9d]
+BRODY: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: raises 635000 to 635000 and is all-in
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+*** SUMMARY ***
+Seat 1: BRODY showed [7s 4h]
+Seat 2: AARON showed [Kh Ts]
+Seat 3: IZZY showed [Ah 2d]
+Seat 4: MARIO
+Seat 5: ANDREAS showed [Kd Qc]
+Seat 6: HIKER showed [Jh 3s]
+Seat 7: XENO showed [Qs 6d]
+Seat 8: MCDEEZY showed [Jd 9d]
+
+PokerStars Hand #Fn3XOrhwtoY-0017: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 1990s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: AARON (840000 in chips)
+Seat 2: IZZY (1105000 in chips)
+Seat 3: MARIO (1150000 in chips)
+Seat 4: ANDREAS (760000 in chips)
+Seat 5: HIKER (1660000 in chips)
+Seat 6: XENO (4665000 in chips)
+Seat 7: MCDEEZY (1180000 in chips)
+Seat 8: BRODY (1490000 in chips)
+BRODY: posts the ante 50000
+MCDEEZY: posts small blind 25000
+BRODY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to AARON [Qc 6h]
+Dealt to IZZY [Kc 6c]
+Dealt to MARIO [Kd 7c]
+Dealt to ANDREAS [Qh 5d]
+Dealt to HIKER [Jc 8h]
+Dealt to XENO [3d 3c]
+Dealt to MCDEEZY [Ad Th]
+Dealt to BRODY [7d 6d]
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: raises 110000 to 110000
+MCDEEZY: raises 1180000 to 1180000 and is all-in
+BRODY: folds
+XENO: folds
+*** SUMMARY ***
+Seat 1: AARON showed [Qc 6h]
+Seat 2: IZZY showed [Kc 6c]
+Seat 3: MARIO showed [Kd 7c]
+Seat 4: ANDREAS showed [Qh 5d]
+Seat 5: HIKER showed [Jc 8h]
+Seat 6: XENO showed [3d 3c]
+Seat 7: MCDEEZY showed [Ad Th]
+Seat 8: BRODY showed [7d 6d]
+
+PokerStars Hand #Fn3XOrhwtoY-0018: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 2106s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: IZZY (1105000 in chips)
+Seat 2: MARIO (1150000 in chips)
+Seat 3: ANDREAS (760000 in chips)
+Seat 4: HIKER (1660000 in chips)
+Seat 5: XENO (4555000 in chips)
+Seat 6: MCDEEZY (1390000 in chips)
+Seat 7: BRODY (1390000 in chips)
+Seat 8: AARON (840000 in chips)
+AARON: posts the ante 50000
+BRODY: posts small blind 25000
+AARON: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to IZZY [9c 8c]
+Dealt to HIKER [Js Ts]
+Dealt to XENO [8h 3s]
+Dealt to MCDEEZY [5c 2d]
+Dealt to BRODY [Ad 6c]
+Dealt to AARON [Qh 5h]
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: raises 110000 to 110000
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+AARON: calls 60000
+*** FLOP *** [Kc 9s Td]
+AARON: checks
+HIKER: bets 150000
+AARON: folds
+*** SUMMARY ***
+Board [Kc 9s Td]
+Seat 1: IZZY showed [9c 8c]
+Seat 2: MARIO
+Seat 3: ANDREAS
+Seat 4: HIKER showed [Js Ts]
+Seat 5: XENO showed [8h 3s]
+Seat 6: MCDEEZY showed [5c 2d]
+Seat 7: BRODY showed [Ad 6c]
+Seat 8: AARON showed [Qh 5h]
+
+PokerStars Hand #Fn3XOrhwtoY-0019: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 2213s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MARIO (1150000 in chips)
+Seat 2: ANDREAS (760000 in chips)
+Seat 3: HIKER (1845000 in chips)
+Seat 4: XENO (4555000 in chips)
+Seat 5: MCDEEZY (1390000 in chips)
+Seat 6: BRODY (1365000 in chips)
+Seat 7: AARON (680000 in chips)
+Seat 8: IZZY (1105000 in chips)
+IZZY: posts the ante 50000
+AARON: posts small blind 25000
+IZZY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MARIO [9c 4h]
+Dealt to ANDREAS [Ac Js]
+Dealt to HIKER [Qs Th]
+Dealt to XENO [8s 4c]
+Dealt to MCDEEZY [Kd 2s]
+Dealt to BRODY [Ad Qd]
+Dealt to AARON [5d 3d]
+Dealt to IZZY [9s 2h]
+MARIO: folds
+ANDREAS: raises 130000 to 130000
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: raises 1365000 to 1365000 and is all-in
+AARON: folds
+IZZY: folds
+ANDREAS: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [9c 4h]
+Seat 2: ANDREAS showed [Ac Js]
+Seat 3: HIKER showed [Qs Th]
+Seat 4: XENO showed [8s 4c]
+Seat 5: MCDEEZY showed [Kd 2s]
+Seat 6: BRODY showed [Ad Qd]
+Seat 7: AARON showed [5d 3d]
+Seat 8: IZZY showed [9s 2h]
+
+PokerStars Hand #Fn3XOrhwtoY-0020: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 2300s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: ANDREAS (630000 in chips)
+Seat 2: HIKER (1845000 in chips)
+Seat 3: XENO (4555000 in chips)
+Seat 4: MCDEEZY (1390000 in chips)
+Seat 5: BRODY (1620000 in chips)
+Seat 6: AARON (655000 in chips)
+Seat 7: IZZY (1005000 in chips)
+Seat 8: MARIO (1150000 in chips)
+MARIO: posts the ante 50000
+IZZY: posts small blind 25000
+MARIO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ANDREAS [Jd 5d]
+Dealt to HIKER [9d 8h]
+Dealt to MCDEEZY [Qs 4c]
+Dealt to BRODY [Ks 7h]
+Dealt to AARON [Td 6d]
+Dealt to IZZY [Th 8d]
+Dealt to MARIO [7d 5s]
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+IZZY: calls 25000
+MARIO: checks
+*** FLOP *** [8s Ah 9s]
+IZZY: bets 50000
+MARIO: folds
+*** SUMMARY ***
+Board [8s Ah 9s]
+Seat 1: ANDREAS showed [Jd 5d]
+Seat 2: HIKER showed [9d 8h]
+Seat 3: XENO
+Seat 4: MCDEEZY showed [Qs 4c]
+Seat 5: BRODY showed [Ks 7h]
+Seat 6: AARON showed [Td 6d]
+Seat 7: IZZY showed [Th 8d]
+Seat 8: MARIO showed [7d 5s]
+
+PokerStars Hand #Fn3XOrhwtoY-0021: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (25000/50000) - video 2396s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: HIKER (1845000 in chips)
+Seat 2: XENO (4555000 in chips)
+Seat 3: MCDEEZY (1390000 in chips)
+Seat 4: BRODY (1620000 in chips)
+Seat 5: AARON (655000 in chips)
+Seat 6: IZZY (1105000 in chips)
+Seat 7: MARIO (1050000 in chips)
+Seat 8: ANDREAS (630000 in chips)
+ANDREAS: posts the ante 50000
+MARIO: posts small blind 25000
+ANDREAS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HIKER [7s 6c]
+Dealt to XENO [As 9s]
+Dealt to MCDEEZY [Kh 2d]
+Dealt to AARON [9d 2s]
+Dealt to IZZY [Jc Ts]
+Dealt to MARIO [Ad Ac]
+Dealt to ANDREAS [3d 2h]
+HIKER: folds
+XENO: raises 110000 to 110000
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+IZZY: folds
+MARIO: raises 350000 to 350000
+ANDREAS: folds
+XENO: calls 240000
+*** FLOP *** [Tc 5c 4d]
+MARIO: bets 150000
+XENO: calls 150000
+*** TURN *** [Tc 5c 4d] [5h]
+MARIO: bets 550000 and is all-in
+XENO: calls 550000
+*** RIVER *** [Tc 5c 4d 5h] [6h]
+XENO: checks
+*** SUMMARY ***
+Board [Tc 5c 4d 5h 6h]
+Seat 1: HIKER showed [7s 6c]
+Seat 2: XENO showed [As 9s]
+Seat 3: MCDEEZY showed [Kh 2d]
+Seat 4: BRODY
+Seat 5: AARON showed [9d 2s]
+Seat 6: IZZY showed [Jc Ts]
+Seat 7: MARIO showed [Ad Ac]
+Seat 8: ANDREAS showed [3d 2h]
+
+PokerStars Hand #Fn3XOrhwtoY-0022: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 2652s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: XENO (3505000 in chips)
+Seat 2: MCDEEZY (1390000 in chips)
+Seat 3: BRODY (1620000 in chips)
+Seat 4: AARON (655000 in chips)
+Seat 5: IZZY (1105000 in chips)
+Seat 6: MARIO (2200000 in chips)
+Seat 7: ANDREAS (530000 in chips)
+Seat 8: HIKER (1845000 in chips)
+HIKER: posts the ante 60000
+ANDREAS: posts small blind 30000
+HIKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to XENO [8c 4c]
+Dealt to MCDEEZY [Ks 3d]
+Dealt to AARON [Kc 3s]
+Dealt to IZZY [Qh Td]
+Dealt to MARIO [Qc 9s]
+Dealt to ANDREAS [Ah Kd]
+Dealt to HIKER [2s 2c]
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+IZZY: raises 120000 to 120000
+MARIO: folds
+ANDREAS: raises 530000 to 530000 and is all-in
+HIKER: folds
+IZZY: folds
+*** SUMMARY ***
+Seat 1: XENO showed [8c 4c]
+Seat 2: MCDEEZY showed [Ks 3d]
+Seat 3: BRODY
+Seat 4: AARON showed [Kc 3s]
+Seat 5: IZZY showed [Qh Td]
+Seat 6: MARIO showed [Qc 9s]
+Seat 7: ANDREAS showed [Ah Kd]
+Seat 8: HIKER showed [2s 2c]
+
+PokerStars Hand #Fn3XOrhwtoY-0023: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 2773s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MCDEEZY (1390000 in chips)
+Seat 2: BRODY (1620000 in chips)
+Seat 3: AARON (655000 in chips)
+Seat 4: IZZY (985000 in chips)
+Seat 5: MARIO (2200000 in chips)
+Seat 6: ANDREAS (770000 in chips)
+Seat 7: HIKER (1725000 in chips)
+Seat 8: XENO (3505000 in chips)
+XENO: posts the ante 60000
+HIKER: posts small blind 30000
+XENO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [8c 2d]
+Dealt to BRODY [Jd 2h]
+Dealt to AARON [Th 8h]
+Dealt to IZZY [8d 4s]
+Dealt to MARIO [7d 3d]
+Dealt to ANDREAS [Qh 3s]
+Dealt to HIKER [Ah 6d]
+Dealt to XENO [7s 5d]
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: calls 30000
+XENO: checks
+*** FLOP *** [6h Tc Ac]
+HIKER: checks
+XENO: checks
+*** TURN *** [6h Tc Ac] [4h]
+HIKER: checks
+XENO: bets 100000
+HIKER: raises 300000 to 300000
+XENO: calls 200000
+*** RIVER *** [6h Tc Ac 4h] [Kd]
+HIKER: bets 600000
+XENO: folds
+*** SUMMARY ***
+Board [6h Tc Ac 4h Kd]
+Seat 1: MCDEEZY showed [8c 2d]
+Seat 2: BRODY showed [Jd 2h]
+Seat 3: AARON showed [Th 8h]
+Seat 4: IZZY showed [8d 4s]
+Seat 5: MARIO showed [7d 3d]
+Seat 6: ANDREAS showed [Qh 3s]
+Seat 7: HIKER showed [Ah 6d]
+Seat 8: XENO showed [7s 5d]
+
+PokerStars Hand #Fn3XOrhwtoY-0024: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 2899s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BRODY (1620000 in chips)
+Seat 2: AARON (655000 in chips)
+Seat 3: IZZY (985000 in chips)
+Seat 4: MARIO (2200000 in chips)
+Seat 5: ANDREAS (770000 in chips)
+Seat 6: HIKER (2145000 in chips)
+Seat 7: XENO (3085000 in chips)
+Seat 8: MCDEEZY (1390000 in chips)
+MCDEEZY: posts the ante 60000
+XENO: posts small blind 30000
+MCDEEZY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRODY [9d 6d]
+Dealt to AARON [Jh 9c]
+Dealt to IZZY [7c 2c]
+Dealt to MARIO [5c 3h]
+Dealt to HIKER [As Ks]
+Dealt to XENO [Kd Tc]
+Dealt to MCDEEZY [Ts 4d]
+BRODY: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: raises 150000 to 150000
+XENO: calls 120000
+MCDEEZY: folds
+*** FLOP *** [8s 6h Td]
+XENO: bets 175000
+HIKER: calls 175000
+*** TURN *** [8s 6h Td] [5d]
+XENO: checks
+HIKER: checks
+*** RIVER *** [8s 6h Td 5d] [Jc]
+XENO: checks
+HIKER: checks
+*** SUMMARY ***
+Board [8s 6h Td 5d Jc]
+Seat 1: BRODY showed [9d 6d]
+Seat 2: AARON showed [Jh 9c]
+Seat 3: IZZY showed [7c 2c]
+Seat 4: MARIO showed [5c 3h]
+Seat 5: ANDREAS
+Seat 6: HIKER showed [As Ks]
+Seat 7: XENO showed [Kd Tc]
+Seat 8: MCDEEZY showed [Ts 4d]
+
+PokerStars Hand #Fn3XOrhwtoY-0025: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3045s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: AARON (655000 in chips)
+Seat 2: IZZY (985000 in chips)
+Seat 3: MARIO (2200000 in chips)
+Seat 4: ANDREAS (770000 in chips)
+Seat 5: HIKER (1820000 in chips)
+Seat 6: XENO (3530000 in chips)
+Seat 7: MCDEEZY (1270000 in chips)
+Seat 8: BRODY (1620000 in chips)
+BRODY: posts the ante 60000
+MCDEEZY: posts small blind 30000
+BRODY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to AARON [Kc 9c]
+Dealt to IZZY [9s 2c]
+Dealt to MARIO [Ad Td]
+Dealt to ANDREAS [6h 3h]
+Dealt to HIKER [8d 3c]
+Dealt to XENO [Ks 3s]
+Dealt to MCDEEZY [As 6d]
+Dealt to BRODY [Jh Tc]
+AARON: folds
+IZZY: folds
+MARIO: raises 125000 to 125000
+ANDREAS: folds
+HIKER: folds
+XENO: raises 335000 to 335000
+MCDEEZY: folds
+BRODY: folds
+MARIO: calls 210000
+*** FLOP *** [4c 7c 8c]
+MARIO: checks
+XENO: bets 250000
+MARIO: calls 250000
+*** SUMMARY ***
+Board [4c 7c 8c]
+Seat 1: AARON showed [Kc 9c]
+Seat 2: IZZY showed [9s 2c]
+Seat 3: MARIO showed [Ad Td]
+Seat 4: ANDREAS showed [6h 3h]
+Seat 5: HIKER showed [8d 3c]
+Seat 6: XENO showed [Ks 3s]
+Seat 7: MCDEEZY showed [As 6d]
+Seat 8: BRODY showed [Jh Tc]
+
+PokerStars Hand #Fn3XOrhwtoY-0026: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3198s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: IZZY (985000 in chips)
+Seat 2: MARIO (1865000 in chips)
+Seat 3: ANDREAS (770000 in chips)
+Seat 4: HIKER (1820000 in chips)
+Seat 5: XENO (4015000 in chips)
+Seat 6: MCDEEZY (1240000 in chips)
+Seat 7: BRODY (1500000 in chips)
+Seat 8: AARON (655000 in chips)
+AARON: posts the ante 60000
+BRODY: posts small blind 30000
+AARON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to IZZY [Qs 3d]
+Dealt to MARIO [3c 2c]
+Dealt to ANDREAS [Kc Qd]
+Dealt to HIKER [Kh Jh]
+Dealt to XENO [8d 7s]
+Dealt to MCDEEZY [Kd 3h]
+Dealt to BRODY [Td 4s]
+Dealt to AARON [As 6c]
+IZZY: folds
+MARIO: folds
+ANDREAS: raises 120000 to 120000
+HIKER: calls 120000
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+*** FLOP *** [7d 5c 9d]
+ANDREAS: bets 155000
+HIKER: folds
+*** SUMMARY ***
+Board [7d 5c 9d]
+Seat 1: IZZY showed [Qs 3d]
+Seat 2: MARIO showed [3c 2c]
+Seat 3: ANDREAS showed [Kc Qd]
+Seat 4: HIKER showed [Kh Jh]
+Seat 5: XENO showed [8d 7s]
+Seat 6: MCDEEZY showed [Kd 3h]
+Seat 7: BRODY showed [Td 4s]
+Seat 8: AARON showed [As 6c]
+
+PokerStars Hand #Fn3XOrhwtoY-0027: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3322s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MARIO (1865000 in chips)
+Seat 2: ANDREAS (1040000 in chips)
+Seat 3: HIKER (1700000 in chips)
+Seat 4: XENO (4015000 in chips)
+Seat 5: MCDEEZY (1240000 in chips)
+Seat 6: BRODY (1470000 in chips)
+Seat 7: AARON (535000 in chips)
+Seat 8: IZZY (985000 in chips)
+IZZY: posts the ante 60000
+AARON: posts small blind 30000
+IZZY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MARIO [Qd 9s]
+Dealt to HIKER [Ad Js]
+Dealt to XENO [5h 2s]
+Dealt to BRODY [9c 4s]
+Dealt to AARON [Kc 3d]
+Dealt to IZZY [8s 7h]
+MARIO: folds
+ANDREAS: folds
+HIKER: raises 150000 to 150000
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+IZZY: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [Qd 9s]
+Seat 2: ANDREAS
+Seat 3: HIKER showed [Ad Js]
+Seat 4: XENO showed [5h 2s]
+Seat 5: MCDEEZY
+Seat 6: BRODY showed [9c 4s]
+Seat 7: AARON showed [Kc 3d]
+Seat 8: IZZY showed [8s 7h]
+
+PokerStars Hand #Fn3XOrhwtoY-0028: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3381s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: ANDREAS (1040000 in chips)
+Seat 2: HIKER (1850000 in chips)
+Seat 3: XENO (4015000 in chips)
+Seat 4: MCDEEZY (1240000 in chips)
+Seat 5: BRODY (1470000 in chips)
+Seat 6: AARON (505000 in chips)
+Seat 7: IZZY (865000 in chips)
+Seat 8: MARIO (1865000 in chips)
+MARIO: posts the ante 60000
+IZZY: posts small blind 30000
+MARIO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ANDREAS [2s 2c]
+Dealt to HIKER [7h 4h]
+Dealt to MCDEEZY [Ks 5c]
+Dealt to AARON [Th 3s]
+Dealt to IZZY [6h 2h]
+Dealt to MARIO [5d 3d]
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+*** SUMMARY ***
+Seat 1: ANDREAS showed [2s 2c]
+Seat 2: HIKER showed [7h 4h]
+Seat 3: XENO
+Seat 4: MCDEEZY showed [Ks 5c]
+Seat 5: BRODY
+Seat 6: AARON showed [Th 3s]
+Seat 7: IZZY showed [6h 2h]
+Seat 8: MARIO showed [5d 3d]
+
+PokerStars Hand #Fn3XOrhwtoY-0029: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3444s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: HIKER (1850000 in chips)
+Seat 2: XENO (4015000 in chips)
+Seat 3: MCDEEZY (1240000 in chips)
+Seat 4: BRODY (1470000 in chips)
+Seat 5: AARON (505000 in chips)
+Seat 6: IZZY (835000 in chips)
+Seat 7: MARIO (1895000 in chips)
+Seat 8: ANDREAS (1040000 in chips)
+ANDREAS: posts the ante 60000
+MARIO: posts small blind 30000
+ANDREAS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HIKER [Td 5d]
+Dealt to XENO [8h 6h]
+Dealt to MCDEEZY [6d 5c]
+Dealt to AARON [Qs 3h]
+Dealt to IZZY [Ad Kc]
+Dealt to MARIO [3d 3c]
+HIKER: folds
+XENO: raises 135000 to 135000
+MCDEEZY: folds
+BRODY: folds
+AARON: folds
+IZZY: raises 835000 to 835000 and is all-in
+MARIO: folds
+ANDREAS: folds
+XENO: folds
+*** SUMMARY ***
+Seat 1: HIKER showed [Td 5d]
+Seat 2: XENO showed [8h 6h]
+Seat 3: MCDEEZY showed [6d 5c]
+Seat 4: BRODY
+Seat 5: AARON showed [Qs 3h]
+Seat 6: IZZY showed [Ad Kc]
+Seat 7: MARIO showed [3d 3c]
+Seat 8: ANDREAS
+
+PokerStars Hand #Fn3XOrhwtoY-0030: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3524s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: XENO (3880000 in chips)
+Seat 2: MCDEEZY (1240000 in chips)
+Seat 3: BRODY (1470000 in chips)
+Seat 4: AARON (505000 in chips)
+Seat 5: IZZY (1120000 in chips)
+Seat 6: MARIO (1865000 in chips)
+Seat 7: ANDREAS (920000 in chips)
+Seat 8: HIKER (1850000 in chips)
+HIKER: posts the ante 60000
+ANDREAS: posts small blind 30000
+HIKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to XENO [Qd 4s]
+Dealt to BRODY [Ts 6s]
+Dealt to AARON [Jh Th]
+Dealt to IZZY [Ks 7d]
+Dealt to ANDREAS [Jd 2s]
+Dealt to HIKER [Qc 7h]
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+AARON: raises 505000 to 505000 and is all-in
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+*** SUMMARY ***
+Seat 1: XENO showed [Qd 4s]
+Seat 2: MCDEEZY
+Seat 3: BRODY showed [Ts 6s]
+Seat 4: AARON showed [Jh Th]
+Seat 5: IZZY showed [Ks 7d]
+Seat 6: MARIO
+Seat 7: ANDREAS showed [Jd 2s]
+Seat 8: HIKER showed [Qc 7h]
+
+PokerStars Hand #Fn3XOrhwtoY-0031: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3579s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: MCDEEZY (1240000 in chips)
+Seat 2: BRODY (1470000 in chips)
+Seat 3: AARON (655000 in chips)
+Seat 4: IZZY (1120000 in chips)
+Seat 5: MARIO (1865000 in chips)
+Seat 6: ANDREAS (890000 in chips)
+Seat 7: HIKER (1730000 in chips)
+Seat 8: XENO (3880000 in chips)
+XENO: posts the ante 60000
+HIKER: posts small blind 30000
+XENO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Qd Td]
+Dealt to BRODY [5c 2h]
+Dealt to IZZY [Ts 8s]
+Dealt to ANDREAS [Qc 5d]
+Dealt to HIKER [Ac 9c]
+Dealt to XENO [Kc 9h]
+MCDEEZY: raises 125000 to 125000
+BRODY: folds
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: calls 95000
+XENO: calls 65000
+*** FLOP *** [3d 8d Th]
+HIKER: checks
+XENO: checks
+MCDEEZY: bets 150000
+HIKER: folds
+XENO: folds
+*** SUMMARY ***
+Board [3d 8d Th]
+Seat 1: MCDEEZY showed [Qd Td]
+Seat 2: BRODY showed [5c 2h]
+Seat 3: AARON
+Seat 4: IZZY showed [Ts 8s]
+Seat 5: MARIO
+Seat 6: ANDREAS showed [Qc 5d]
+Seat 7: HIKER showed [Ac 9c]
+Seat 8: XENO showed [Kc 9h]
+
+PokerStars Hand #Fn3XOrhwtoY-0032: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3680s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BRODY (1470000 in chips)
+Seat 2: AARON (655000 in chips)
+Seat 3: IZZY (1120000 in chips)
+Seat 4: MARIO (1865000 in chips)
+Seat 5: ANDREAS (890000 in chips)
+Seat 6: HIKER (1605000 in chips)
+Seat 7: XENO (3695000 in chips)
+Seat 8: MCDEEZY (1550000 in chips)
+MCDEEZY: posts the ante 60000
+XENO: posts small blind 30000
+MCDEEZY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRODY [Ah Qd]
+Dealt to AARON [5d 3d]
+Dealt to IZZY [4c 2h]
+Dealt to MARIO [Ad 9c]
+Dealt to ANDREAS [Td 8d]
+Dealt to HIKER [Ac 2s]
+Dealt to XENO [7s 6c]
+Dealt to MCDEEZY [Qc Tc]
+BRODY: raises 140000 to 140000
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: calls 80000
+*** FLOP *** [Js 8c 2c]
+MCDEEZY: checks
+BRODY: bets 125000
+MCDEEZY: raises 400000 to 400000
+BRODY: folds
+*** SUMMARY ***
+Board [Js 8c 2c]
+Seat 1: BRODY showed [Ah Qd]
+Seat 2: AARON showed [5d 3d]
+Seat 3: IZZY showed [4c 2h]
+Seat 4: MARIO showed [Ad 9c]
+Seat 5: ANDREAS showed [Td 8d]
+Seat 6: HIKER showed [Ac 2s]
+Seat 7: XENO showed [7s 6c]
+Seat 8: MCDEEZY showed [Qc Tc]
+
+PokerStars Hand #Fn3XOrhwtoY-0033: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3843s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: AARON (655000 in chips)
+Seat 2: IZZY (1120000 in chips)
+Seat 3: MARIO (1865000 in chips)
+Seat 4: ANDREAS (890000 in chips)
+Seat 5: HIKER (1605000 in chips)
+Seat 6: XENO (3665000 in chips)
+Seat 7: MCDEEZY (1845000 in chips)
+Seat 8: BRODY (1205000 in chips)
+BRODY: posts the ante 60000
+MCDEEZY: posts small blind 30000
+BRODY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to AARON [Ts 4c]
+Dealt to IZZY [9c 7h]
+Dealt to MARIO [9h 6h]
+Dealt to ANDREAS [7s 4d]
+Dealt to HIKER [Th 2c]
+Dealt to XENO [8h 2h]
+Dealt to MCDEEZY [Ac Td]
+Dealt to BRODY [4h 3d]
+AARON: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: raises 135000 to 135000
+MCDEEZY: raises 425000 to 425000
+BRODY: folds
+XENO: folds
+*** SUMMARY ***
+Seat 1: AARON showed [Ts 4c]
+Seat 2: IZZY showed [9c 7h]
+Seat 3: MARIO showed [9h 6h]
+Seat 4: ANDREAS showed [7s 4d]
+Seat 5: HIKER showed [Th 2c]
+Seat 6: XENO showed [8h 2h]
+Seat 7: MCDEEZY showed [Ac Td]
+Seat 8: BRODY showed [4h 3d]
+
+PokerStars Hand #Fn3XOrhwtoY-0034: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 3934s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: IZZY (1120000 in chips)
+Seat 2: MARIO (1865000 in chips)
+Seat 3: ANDREAS (890000 in chips)
+Seat 4: HIKER (1605000 in chips)
+Seat 5: XENO (3530000 in chips)
+Seat 6: MCDEEZY (2100000 in chips)
+Seat 7: BRODY (1085000 in chips)
+Seat 8: AARON (655000 in chips)
+AARON: posts the ante 60000
+BRODY: posts small blind 30000
+AARON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to IZZY [Js 5c]
+Dealt to HIKER [Kd 2d]
+Dealt to XENO [Jd 8s]
+Dealt to MCDEEZY [6c 3h]
+Dealt to BRODY [7h 6d]
+Dealt to AARON [Kc Tc]
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: raises 135000 to 135000
+MCDEEZY: folds
+BRODY: folds
+AARON: calls 75000
+*** FLOP *** [9s 7s 8c]
+AARON: bets 460000 and is all-in
+XENO: calls 460000
+*** TURN *** [9s 7s 8c] [9c]
+XENO: checks
+*** RIVER *** [9s 7s 8c 9c] [Qh]
+XENO: checks
+*** SUMMARY ***
+Board [9s 7s 8c 9c Qh]
+Seat 1: IZZY showed [Js 5c]
+Seat 2: MARIO
+Seat 3: ANDREAS
+Seat 4: HIKER showed [Kd 2d]
+Seat 5: XENO showed [Jd 8s]
+Seat 6: MCDEEZY showed [6c 3h]
+Seat 7: BRODY showed [7h 6d]
+Seat 8: AARON showed [Kc Tc]
+
+PokerStars Hand #Fn3XOrhwtoY-0035: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 4237s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: HIKER (1755000 in chips)
+Seat 2: XENO (4215000 in chips)
+Seat 3: MCDEEZY (2100000 in chips)
+Seat 4: BRODY (1055000 in chips)
+Seat 5: IZZY (30000 in chips)
+Seat 6: MARIO (1745000 in chips)
+Seat 7: ANDREAS (890000 in chips)
+ANDREAS: posts the ante 60000
+MARIO: posts small blind 30000
+ANDREAS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HIKER [Jc 7s]
+Dealt to IZZY [7h 2c]
+Dealt to MARIO [Kh Qd]
+Dealt to ANDREAS [9h 8s]
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+IZZY: folds
+MARIO: raises 1745000 to 1745000 and is all-in
+ANDREAS: folds
+*** SUMMARY ***
+Seat 1: HIKER showed [Jc 7s]
+Seat 2: XENO
+Seat 3: MCDEEZY
+Seat 4: BRODY
+Seat 5: IZZY showed [7h 2c]
+Seat 6: MARIO showed [Kh Qd]
+Seat 7: ANDREAS showed [9h 8s]
+
+PokerStars Hand #Fn3XOrhwtoY-0036: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 4320s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: XENO (4215000 in chips)
+Seat 2: MCDEEZY (2100000 in chips)
+Seat 3: BRODY (1055000 in chips)
+Seat 4: IZZY (900000 in chips)
+Seat 5: MARIO (1850000 in chips)
+Seat 6: ANDREAS (770000 in chips)
+Seat 7: HIKER (1755000 in chips)
+HIKER: posts the ante 60000
+ANDREAS: posts small blind 30000
+HIKER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to XENO [6d 4s]
+Dealt to MCDEEZY [6s 6h]
+Dealt to BRODY [9h 8c]
+Dealt to MARIO [Kh Kc]
+Dealt to ANDREAS [Tc 2c]
+Dealt to HIKER [7h 3s]
+XENO: folds
+MCDEEZY: raises 125000 to 125000
+BRODY: folds
+IZZY: folds
+MARIO: raises 350000 to 350000
+ANDREAS: folds
+HIKER: folds
+MCDEEZY: folds
+*** SUMMARY ***
+Seat 1: XENO showed [6d 4s]
+Seat 2: MCDEEZY showed [6s 6h]
+Seat 3: BRODY showed [9h 8c]
+Seat 4: IZZY
+Seat 5: MARIO showed [Kh Kc]
+Seat 6: ANDREAS showed [Tc 2c]
+Seat 7: HIKER showed [7h 3s]
+
+PokerStars Hand #Fn3XOrhwtoY-0037: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 4403s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: MCDEEZY (1975000 in chips)
+Seat 2: BRODY (1055000 in chips)
+Seat 3: IZZY (900000 in chips)
+Seat 4: MARIO (2125000 in chips)
+Seat 5: ANDREAS (740000 in chips)
+Seat 6: HIKER (1635000 in chips)
+Seat 7: XENO (4215000 in chips)
+XENO: posts the ante 60000
+HIKER: posts small blind 30000
+XENO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Kd 8s]
+Dealt to BRODY [Kh 6c]
+Dealt to IZZY [As 2h]
+Dealt to MARIO [9h 9d]
+Dealt to ANDREAS [Jh 6s]
+Dealt to HIKER [Qs 5c]
+Dealt to XENO [Kc 5d]
+MCDEEZY: folds
+BRODY: folds
+IZZY: folds
+MARIO: raises 125000 to 125000
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+*** SUMMARY ***
+Seat 1: MCDEEZY showed [Kd 8s]
+Seat 2: BRODY showed [Kh 6c]
+Seat 3: IZZY showed [As 2h]
+Seat 4: MARIO showed [9h 9d]
+Seat 5: ANDREAS showed [Jh 6s]
+Seat 6: HIKER showed [Qs 5c]
+Seat 7: XENO showed [Kc 5d]
+
+PokerStars Hand #Fn3XOrhwtoY-0038: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 4459s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: BRODY (1055000 in chips)
+Seat 2: IZZY (900000 in chips)
+Seat 3: MARIO (2275000 in chips)
+Seat 4: ANDREAS (740000 in chips)
+Seat 5: HIKER (1605000 in chips)
+Seat 6: XENO (4095000 in chips)
+Seat 7: MCDEEZY (1975000 in chips)
+MCDEEZY: posts the ante 60000
+XENO: posts small blind 30000
+MCDEEZY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRODY [7h 5h]
+Dealt to IZZY [Jh 2c]
+Dealt to MARIO [Qs 2h]
+Dealt to ANDREAS [7d 6s]
+Dealt to HIKER [Tc 2d]
+Dealt to XENO [Ks Jc]
+Dealt to MCDEEZY [Ah 7s]
+BRODY: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: calls 30000
+MCDEEZY: raises 190000 to 190000
+XENO: calls 130000
+*** FLOP *** [4s 5d Ac]
+XENO: checks
+MCDEEZY: bets 125000
+XENO: calls 125000
+*** TURN *** [4s 5d Ac] [Jd]
+XENO: checks
+MCDEEZY: bets 425000
+XENO: calls 425000
+*** RIVER *** [4s 5d Ac Jd] [9h]
+XENO: checks
+MCDEEZY: checks
+*** SUMMARY ***
+Board [4s 5d Ac Jd 9h]
+Seat 1: BRODY showed [7h 5h]
+Seat 2: IZZY showed [Jh 2c]
+Seat 3: MARIO showed [Qs 2h]
+Seat 4: ANDREAS showed [7d 6s]
+Seat 5: HIKER showed [Tc 2d]
+Seat 6: XENO showed [Ks Jc]
+Seat 7: MCDEEZY showed [Ah 7s]
+
+PokerStars Hand #Fn3XOrhwtoY-0039: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 4765s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: MARIO (2275000 in chips)
+Seat 2: ANDREAS (605000 in chips)
+Seat 3: HIKER (1605000 in chips)
+Seat 4: XENO (3640000 in chips)
+Seat 5: MCDEEZY (2685000 in chips)
+Seat 6: BRODY (935000 in chips)
+Seat 7: IZZY (900000 in chips)
+IZZY: posts the ante 60000
+BRODY: posts small blind 30000
+IZZY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MARIO [8d 3c]
+Dealt to ANDREAS [Ts Td]
+Dealt to HIKER [4s 4c]
+Dealt to XENO [Qh 9h]
+Dealt to MCDEEZY [Ac 4d]
+Dealt to BRODY [Tc 6h]
+Dealt to IZZY [Qd 2d]
+MARIO: folds
+ANDREAS: raises 605000 to 605000 and is all-in
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+BRODY: folds
+IZZY: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [8d 3c]
+Seat 2: ANDREAS showed [Ts Td]
+Seat 3: HIKER showed [4s 4c]
+Seat 4: XENO showed [Qh 9h]
+Seat 5: MCDEEZY showed [Ac 4d]
+Seat 6: BRODY showed [Tc 6h]
+Seat 7: IZZY showed [Qd 2d]
+
+PokerStars Hand #Fn3XOrhwtoY-0040: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (30000/60000) - video 4858s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: ANDREAS (755000 in chips)
+Seat 2: HIKER (1605000 in chips)
+Seat 3: XENO (3640000 in chips)
+Seat 4: MCDEEZY (2685000 in chips)
+Seat 5: BRODY (905000 in chips)
+Seat 6: IZZY (780000 in chips)
+Seat 7: MARIO (2275000 in chips)
+MARIO: posts the ante 60000
+IZZY: posts small blind 30000
+MARIO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ANDREAS [Js 4d]
+Dealt to HIKER [Qh 5s]
+Dealt to XENO [Kc 3s]
+Dealt to MCDEEZY [Ah 2h]
+Dealt to BRODY [Kh 9s]
+Dealt to IZZY [Qc 7c]
+Dealt to MARIO [Kd 5d]
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: raises 125000 to 125000
+BRODY: folds
+IZZY: folds
+MARIO: calls 65000
+*** FLOP *** [3d 6d 5c]
+MARIO: checks
+MCDEEZY: checks
+*** TURN *** [3d 6d 5c] [Qs]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [3d 6d 5c Qs] [Jc]
+MARIO: checks
+MCDEEZY: checks
+*** SUMMARY ***
+Board [3d 6d 5c Qs Jc]
+Seat 1: ANDREAS showed [Js 4d]
+Seat 2: HIKER showed [Qh 5s]
+Seat 3: XENO showed [Kc 3s]
+Seat 4: MCDEEZY showed [Ah 2h]
+Seat 5: BRODY showed [Kh 9s]
+Seat 6: IZZY showed [Qc 7c]
+Seat 7: MARIO showed [Kd 5d]
+
+PokerStars Hand #Fn3XOrhwtoY-0041: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5008s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: HIKER (1605000 in chips)
+Seat 2: XENO (3640000 in chips)
+Seat 3: MCDEEZY (2560000 in chips)
+Seat 4: BRODY (905000 in chips)
+Seat 5: IZZY (750000 in chips)
+Seat 6: MARIO (2430000 in chips)
+Seat 7: ANDREAS (755000 in chips)
+ANDREAS: posts the ante 80000
+MARIO: posts small blind 40000
+ANDREAS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HIKER [Qc 6d]
+Dealt to MCDEEZY [Ac 6c]
+Dealt to ANDREAS [Kc Td]
+HIKER: folds
+XENO: folds
+MCDEEZY: calls 80000
+BRODY: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: checks
+MCDEEZY: raises 160000 to 160000
+ANDREAS: calls 80000
+*** FLOP *** [Qs 8h 3d]
+ANDREAS: checks
+MCDEEZY: bets 150000
+ANDREAS: folds
+*** SUMMARY ***
+Board [Qs 8h 3d]
+Seat 1: HIKER showed [Qc 6d]
+Seat 2: XENO
+Seat 3: MCDEEZY showed [Ac 6c]
+Seat 4: BRODY
+Seat 5: IZZY
+Seat 6: MARIO
+Seat 7: ANDREAS showed [Kc Td]
+
+PokerStars Hand #Fn3XOrhwtoY-0042: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5161s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: MCDEEZY (2680000 in chips)
+Seat 2: BRODY (1385000 in chips)
+Seat 3: IZZY (750000 in chips)
+Seat 4: MARIO (2390000 in chips)
+Seat 5: ANDREAS (475000 in chips)
+Seat 6: HIKER (1445000 in chips)
+Seat 7: XENO (3640000 in chips)
+XENO: posts the ante 80000
+HIKER: posts small blind 40000
+XENO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Qd Jd]
+Dealt to BRODY [Qc 8h]
+Dealt to MARIO [8d 7s]
+Dealt to ANDREAS [Ac 8c]
+Dealt to HIKER [7d 4c]
+Dealt to XENO [9c 4h]
+MCDEEZY: raises 175000 to 175000
+BRODY: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+*** SUMMARY ***
+Seat 1: MCDEEZY showed [Qd Jd]
+Seat 2: BRODY showed [Qc 8h]
+Seat 3: IZZY
+Seat 4: MARIO showed [8d 7s]
+Seat 5: ANDREAS showed [Ac 8c]
+Seat 6: HIKER showed [7d 4c]
+Seat 7: XENO showed [9c 4h]
+
+PokerStars Hand #Fn3XOrhwtoY-0043: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5215s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: BRODY (1385000 in chips)
+Seat 2: IZZY (750000 in chips)
+Seat 3: MARIO (2390000 in chips)
+Seat 4: ANDREAS (475000 in chips)
+Seat 5: HIKER (1405000 in chips)
+Seat 6: XENO (3480000 in chips)
+Seat 7: MCDEEZY (2880000 in chips)
+MCDEEZY: posts the ante 80000
+XENO: posts small blind 40000
+MCDEEZY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRODY [Ah Ad]
+Dealt to IZZY [Ts 9c]
+Dealt to MARIO [Jh 6d]
+Dealt to ANDREAS [Js 2c]
+Dealt to HIKER [As 3c]
+Dealt to XENO [Kd 7c]
+Dealt to MCDEEZY [5h 5c]
+BRODY: raises 200000 to 200000
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: calls 120000
+*** FLOP *** [7d Qd Kh]
+MCDEEZY: checks
+BRODY: bets 175000
+MCDEEZY: folds
+*** SUMMARY ***
+Board [7d Qd Kh]
+Seat 1: BRODY showed [Ah Ad]
+Seat 2: IZZY showed [Ts 9c]
+Seat 3: MARIO showed [Jh 6d]
+Seat 4: ANDREAS showed [Js 2c]
+Seat 5: HIKER showed [As 3c]
+Seat 6: XENO showed [Kd 7c]
+Seat 7: MCDEEZY showed [5h 5c]
+
+PokerStars Hand #Fn3XOrhwtoY-0044: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5322s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: IZZY (750000 in chips)
+Seat 2: MARIO (2390000 in chips)
+Seat 3: ANDREAS (475000 in chips)
+Seat 4: HIKER (1405000 in chips)
+Seat 5: XENO (3440000 in chips)
+Seat 6: MCDEEZY (2600000 in chips)
+Seat 7: BRODY (1705000 in chips)
+BRODY: posts the ante 80000
+MCDEEZY: posts small blind 40000
+BRODY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to IZZY [7h 5d]
+Dealt to MARIO [8h 4d]
+Dealt to HIKER [Th 2d]
+Dealt to XENO [Kd Jd]
+Dealt to MCDEEZY [Ac Ks]
+Dealt to BRODY [Qc 7d]
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+XENO: raises 180000 to 180000
+MCDEEZY: raises 575000 to 575000
+BRODY: raises 1625000 to 1625000 and is all-in
+XENO: folds
+MCDEEZY: calls 1050000
+*** FLOP *** [Js As 3c]
+MCDEEZY: checks
+*** TURN *** [Js As 3c] [Tc]
+MCDEEZY: checks
+*** RIVER *** [Js As 3c Tc] [5s]
+MCDEEZY: checks
+*** SUMMARY ***
+Board [Js As 3c Tc 5s]
+Seat 1: IZZY showed [7h 5d]
+Seat 2: MARIO showed [8h 4d]
+Seat 3: ANDREAS
+Seat 4: HIKER showed [Th 2d]
+Seat 5: XENO showed [Kd Jd]
+Seat 6: MCDEEZY showed [Ac Ks]
+Seat 7: BRODY showed [Qc 7d]
+
+PokerStars Hand #Fn3XOrhwtoY-0045: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5547s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANDREAS (475000 in chips)
+Seat 2: HIKER (1565000 in chips)
+Seat 3: XENO (3260000 in chips)
+Seat 4: MCDEEZY (4485000 in chips)
+Seat 5: IZZY (590000 in chips)
+Seat 6: MARIO (2390000 in chips)
+MARIO: posts the ante 80000
+IZZY: posts small blind 40000
+MARIO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ANDREAS [Qs 5c]
+Dealt to HIKER [8h 2c]
+Dealt to MCDEEZY [Ac 2h]
+Dealt to IZZY [4h 3c]
+ANDREAS: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: raises 160000 to 160000
+IZZY: folds
+MARIO: folds
+*** SUMMARY ***
+Seat 1: ANDREAS showed [Qs 5c]
+Seat 2: HIKER showed [8h 2c]
+Seat 3: XENO
+Seat 4: MCDEEZY showed [Ac 2h]
+Seat 5: IZZY showed [4h 3c]
+Seat 6: MARIO
+
+PokerStars Hand #Fn3XOrhwtoY-0046: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5595s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: HIKER (1565000 in chips)
+Seat 2: XENO (3260000 in chips)
+Seat 3: MCDEEZY (4685000 in chips)
+Seat 4: IZZY (550000 in chips)
+Seat 5: MARIO (2230000 in chips)
+Seat 6: ANDREAS (475000 in chips)
+ANDREAS: posts the ante 80000
+MARIO: posts small blind 40000
+ANDREAS: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HIKER [8s 7d]
+Dealt to MCDEEZY [Kd Tc]
+Dealt to IZZY [Jc 7c]
+Dealt to MARIO [Ad 9d]
+Dealt to ANDREAS [9h 5d]
+HIKER: folds
+XENO: folds
+MCDEEZY: raises 160000 to 160000
+IZZY: folds
+MARIO: calls 120000
+ANDREAS: calls 80000
+*** FLOP *** [Qc 8h 4c]
+MARIO: checks
+ANDREAS: checks
+MCDEEZY: checks
+*** TURN *** [Qc 8h 4c] [Ah]
+MARIO: checks
+ANDREAS: checks
+MCDEEZY: bets 250000
+MARIO: calls 250000
+ANDREAS: folds
+*** RIVER *** [Qc 8h 4c Ah] [Js]
+MARIO: checks
+MCDEEZY: bets 650000
+MARIO: folds
+*** SUMMARY ***
+Board [Qc 8h 4c Ah Js]
+Seat 1: HIKER showed [8s 7d]
+Seat 2: XENO
+Seat 3: MCDEEZY showed [Kd Tc]
+Seat 4: IZZY showed [Jc 7c]
+Seat 5: MARIO showed [Ad 9d]
+Seat 6: ANDREAS showed [9h 5d]
+
+PokerStars Hand #Fn3XOrhwtoY-0047: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5848s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: XENO (3260000 in chips)
+Seat 2: MCDEEZY (5335000 in chips)
+Seat 3: IZZY (550000 in chips)
+Seat 4: MARIO (1820000 in chips)
+Seat 5: ANDREAS (235000 in chips)
+Seat 6: HIKER (1565000 in chips)
+HIKER: posts the ante 80000
+ANDREAS: posts small blind 40000
+HIKER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to XENO [Ah Ks]
+Dealt to MCDEEZY [Kd Js]
+Dealt to IZZY [Qs 5d]
+Dealt to MARIO [Qc 7c]
+Dealt to ANDREAS [Tc 6d]
+Dealt to HIKER [Jh 9c]
+XENO: raises 180000 to 180000
+MCDEEZY: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: calls 100000
+*** FLOP *** [7d 4s 2h]
+HIKER: checks
+XENO: bets 150000
+HIKER: folds
+*** SUMMARY ***
+Board [7d 4s 2h]
+Seat 1: XENO showed [Ah Ks]
+Seat 2: MCDEEZY showed [Kd Js]
+Seat 3: IZZY showed [Qs 5d]
+Seat 4: MARIO showed [Qc 7c]
+Seat 5: ANDREAS showed [Tc 6d]
+Seat 6: HIKER showed [Jh 9c]
+
+PokerStars Hand #Fn3XOrhwtoY-0048: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5930s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: MCDEEZY (5335000 in chips)
+Seat 2: IZZY (550000 in chips)
+Seat 3: MARIO (1820000 in chips)
+Seat 4: ANDREAS (195000 in chips)
+Seat 5: HIKER (1305000 in chips)
+Seat 6: XENO (3560000 in chips)
+XENO: posts the ante 80000
+HIKER: posts small blind 40000
+XENO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Qh 4s]
+Dealt to IZZY [9s 4d]
+Dealt to MARIO [Ts 5h]
+Dealt to HIKER [Js 5d]
+Dealt to XENO [Jd Jc]
+MCDEEZY: folds
+IZZY: folds
+MARIO: folds
+ANDREAS: folds
+HIKER: folds
+*** SUMMARY ***
+Seat 1: MCDEEZY showed [Qh 4s]
+Seat 2: IZZY showed [9s 4d]
+Seat 3: MARIO showed [Ts 5h]
+Seat 4: ANDREAS
+Seat 5: HIKER showed [Js 5d]
+Seat 6: XENO showed [Jd Jc]
+
+PokerStars Hand #Fn3XOrhwtoY-0049: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 5981s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: IZZY (550000 in chips)
+Seat 2: MARIO (1820000 in chips)
+Seat 3: ANDREAS (195000 in chips)
+Seat 4: HIKER (1265000 in chips)
+Seat 5: XENO (3600000 in chips)
+Seat 6: MCDEEZY (5335000 in chips)
+MCDEEZY: posts the ante 80000
+XENO: posts small blind 40000
+MCDEEZY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to IZZY [3s 3h]
+Dealt to MARIO [Qc Jh]
+Dealt to ANDREAS [Js 8s]
+Dealt to HIKER [Ts 8c]
+Dealt to MCDEEZY [Ad Jd]
+IZZY: folds
+MARIO: raises 160000 to 160000
+ANDREAS: raises 195000 to 195000 and is all-in
+HIKER: folds
+XENO: folds
+MCDEEZY: raises 5255000 to 5255000 and is all-in
+MARIO: folds
+*** FLOP *** [Ah 9s 3c]
+*** TURN *** [Ah 9s 3c] [8d]
+*** RIVER *** [Ah 9s 3c 8d] [3d]
+*** SUMMARY ***
+Board [Ah 9s 3c 8d 3d]
+Seat 1: IZZY showed [3s 3h]
+Seat 2: MARIO showed [Qc Jh]
+Seat 3: ANDREAS showed [Js 8s]
+Seat 4: HIKER showed [Ts 8c]
+Seat 5: XENO
+Seat 6: MCDEEZY showed [Ad Jd]
+
+PokerStars Hand #Fn3XOrhwtoY-0050: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6112s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: MARIO (1660000 in chips)
+Seat 2: HIKER (1265000 in chips)
+Seat 3: XENO (3560000 in chips)
+Seat 4: MCDEEZY (5730000 in chips)
+Seat 5: IZZY (550000 in chips)
+IZZY: posts the ante 80000
+MCDEEZY: posts small blind 40000
+IZZY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MARIO [Ks 3h]
+Dealt to HIKER [5s 4c]
+Dealt to XENO [Ts 4h]
+Dealt to MCDEEZY [Ac 7h]
+Dealt to IZZY [Jc 6h]
+MARIO: folds
+HIKER: folds
+XENO: folds
+MCDEEZY: raises 5730000 to 5730000 and is all-in
+IZZY: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [Ks 3h]
+Seat 2: HIKER showed [5s 4c]
+Seat 3: XENO showed [Ts 4h]
+Seat 4: MCDEEZY showed [Ac 7h]
+Seat 5: IZZY showed [Jc 6h]
+
+PokerStars Hand #Fn3XOrhwtoY-0051: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6207s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: HIKER (1265000 in chips)
+Seat 2: XENO (3560000 in chips)
+Seat 3: MCDEEZY (5890000 in chips)
+Seat 4: IZZY (390000 in chips)
+Seat 5: MARIO (1660000 in chips)
+MARIO: posts the ante 80000
+IZZY: posts small blind 40000
+MARIO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HIKER [Qc 6s]
+Dealt to MCDEEZY [7h 4h]
+Dealt to IZZY [Kh Ts]
+Dealt to MARIO [Ah 9s]
+HIKER: folds
+XENO: folds
+MCDEEZY: folds
+IZZY: raises 390000 to 390000 and is all-in
+MARIO: calls 310000
+*** FLOP *** [5h As 9h]
+MARIO: checks
+*** TURN *** [5h As 9h] [Kd]
+MARIO: checks
+*** RIVER *** [5h As 9h Kd] [Jd]
+MARIO: checks
+*** SUMMARY ***
+Board [5h As 9h Kd Jd]
+Seat 1: HIKER showed [Qc 6s]
+Seat 2: XENO
+Seat 3: MCDEEZY showed [7h 4h]
+Seat 4: IZZY showed [Kh Ts]
+Seat 5: MARIO showed [Ah 9s]
+
+PokerStars Hand #Fn3XOrhwtoY-0052: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6307s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: XENO (3560000 in chips)
+Seat 2: MCDEEZY (5890000 in chips)
+Seat 3: MARIO (2050000 in chips)
+Seat 4: HIKER (1265000 in chips)
+HIKER: posts the ante 80000
+MARIO: posts small blind 40000
+HIKER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to XENO [Qd 9d]
+Dealt to MCDEEZY [6s 3h]
+Dealt to MARIO [8s 3c]
+Dealt to HIKER [Jd 2s]
+XENO: raises 180000 to 180000
+MCDEEZY: folds
+MARIO: folds
+HIKER: folds
+*** SUMMARY ***
+Seat 1: XENO showed [Qd 9d]
+Seat 2: MCDEEZY showed [6s 3h]
+Seat 3: MARIO showed [8s 3c]
+Seat 4: HIKER showed [Jd 2s]
+
+PokerStars Hand #Fn3XOrhwtoY-0053: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6368s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: MCDEEZY (5890000 in chips)
+Seat 2: MARIO (2010000 in chips)
+Seat 3: HIKER (1105000 in chips)
+Seat 4: XENO (3760000 in chips)
+XENO: posts the ante 80000
+HIKER: posts small blind 40000
+XENO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Ah 6s]
+Dealt to MARIO [Qc 3d]
+Dealt to HIKER [8d 7h]
+Dealt to XENO [Th 6d]
+MCDEEZY: raises 170000 to 170000
+MARIO: folds
+HIKER: folds
+XENO: calls 90000
+*** FLOP *** [2h 8c 5c]
+XENO: checks
+MCDEEZY: bets 150000
+XENO: folds
+*** SUMMARY ***
+Board [2h 8c 5c]
+Seat 1: MCDEEZY showed [Ah 6s]
+Seat 2: MARIO showed [Qc 3d]
+Seat 3: HIKER showed [8d 7h]
+Seat 4: XENO showed [Th 6d]
+
+PokerStars Hand #Fn3XOrhwtoY-0054: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6453s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: MARIO (2010000 in chips)
+Seat 2: HIKER (1065000 in chips)
+Seat 3: XENO (3510000 in chips)
+Seat 4: MCDEEZY (6180000 in chips)
+MCDEEZY: posts the ante 80000
+XENO: posts small blind 40000
+MCDEEZY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MARIO [9c 6c]
+Dealt to HIKER [Ah Kh]
+Dealt to XENO [Jd 5d]
+MARIO: raises 160000 to 160000
+HIKER: raises 1065000 to 1065000 and is all-in
+XENO: folds
+MCDEEZY: folds
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [9c 6c]
+Seat 2: HIKER showed [Ah Kh]
+Seat 3: XENO showed [Jd 5d]
+Seat 4: MCDEEZY
+
+PokerStars Hand #Fn3XOrhwtoY-0055: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6514s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HIKER (1425000 in chips)
+Seat 2: XENO (3470000 in chips)
+Seat 3: MCDEEZY (6020000 in chips)
+Seat 4: MARIO (1850000 in chips)
+MARIO: posts the ante 80000
+MCDEEZY: posts small blind 40000
+MARIO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HIKER [8h 2h]
+Dealt to XENO [Qh Js]
+Dealt to MCDEEZY [Jh 5s]
+HIKER: folds
+XENO: raises 180000 to 180000
+MCDEEZY: folds
+MARIO: folds
+*** SUMMARY ***
+Seat 1: HIKER showed [8h 2h]
+Seat 2: XENO showed [Qh Js]
+Seat 3: MCDEEZY showed [Jh 5s]
+Seat 4: MARIO
+
+PokerStars Hand #Fn3XOrhwtoY-0056: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6564s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: XENO (3670000 in chips)
+Seat 2: MCDEEZY (5980000 in chips)
+Seat 3: MARIO (1690000 in chips)
+Seat 4: HIKER (1425000 in chips)
+HIKER: posts the ante 80000
+MARIO: posts small blind 40000
+HIKER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to XENO [9h 8d]
+Dealt to MCDEEZY [Qh 2s]
+Dealt to MARIO [6s 2d]
+Dealt to HIKER [Tc 7c]
+XENO: folds
+MCDEEZY: raises 160000 to 160000
+MARIO: folds
+HIKER: calls 80000
+*** FLOP *** [2h 6d Td]
+HIKER: checks
+MCDEEZY: checks
+*** TURN *** [2h 6d Td] [6h]
+HIKER: bets 300000
+MCDEEZY: calls 300000
+*** RIVER *** [2h 6d Td 6h] [6c]
+HIKER: bets 885000 and is all-in
+MCDEEZY: folds
+*** SUMMARY ***
+Board [2h 6d Td 6h 6c]
+Seat 1: XENO showed [9h 8d]
+Seat 2: MCDEEZY showed [Qh 2s]
+Seat 3: MARIO showed [6s 2d]
+Seat 4: HIKER showed [Tc 7c]
+
+PokerStars Hand #Fn3XOrhwtoY-0057: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 6707s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: MCDEEZY (5520000 in chips)
+Seat 2: MARIO (1650000 in chips)
+Seat 3: HIKER (1925000 in chips)
+Seat 4: XENO (3670000 in chips)
+XENO: posts the ante 80000
+HIKER: posts small blind 40000
+XENO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [As Td]
+Dealt to MARIO [7d 3d]
+Dealt to XENO [Ah 7h]
+MCDEEZY: raises 175000 to 175000
+MARIO: folds
+HIKER: folds
+XENO: calls 95000
+*** FLOP *** [Ac Th 3h]
+XENO: checks
+MCDEEZY: bets 150000
+XENO: calls 150000
+*** TURN *** [Ac Th 3h] [Ad]
+XENO: checks
+MCDEEZY: checks
+*** RIVER *** [Ac Th 3h Ad] [7c]
+XENO: checks
+MCDEEZY: checks
+XENO: bets 700000
+MCDEEZY: raises 5195000 to 5195000 and is all-in
+XENO: calls 2565000 and is all-in
+*** SUMMARY ***
+Board [Ac Th 3h Ad 7c]
+Seat 1: MCDEEZY showed [As Td]
+Seat 2: MARIO showed [7d 3d]
+Seat 3: HIKER
+Seat 4: XENO showed [Ah 7h]
+
+PokerStars Hand #Fn3XOrhwtoY-0058: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 7045s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HIKER (1885000 in chips)
+Seat 2: MCDEEZY (9390000 in chips)
+Seat 3: MARIO (1490000 in chips)
+MARIO: posts the ante 80000
+MCDEEZY: posts small blind 40000
+MARIO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HIKER [6c 3c]
+Dealt to MCDEEZY [9c 2h]
+Dealt to MARIO [7h 3d]
+HIKER: folds
+MCDEEZY: raises 250000 to 250000
+MARIO: folds
+*** SUMMARY ***
+Seat 1: HIKER showed [6c 3c]
+Seat 2: MCDEEZY showed [9c 2h]
+Seat 3: MARIO showed [7h 3d]
+
+PokerStars Hand #Fn3XOrhwtoY-0059: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 7099s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9550000 in chips)
+Seat 2: MARIO (1330000 in chips)
+Seat 3: HIKER (1885000 in chips)
+HIKER: posts the ante 80000
+MARIO: posts small blind 40000
+HIKER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Js 4h]
+Dealt to HIKER [Ks Kh]
+MCDEEZY: folds
+*** SUMMARY ***
+Seat 1: MCDEEZY showed [Js 4h]
+Seat 2: MARIO
+Seat 3: HIKER showed [Ks Kh]
+
+PokerStars Hand #Fn3XOrhwtoY-0060: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 7145s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (1290000 in chips)
+Seat 2: HIKER (1925000 in chips)
+Seat 3: MCDEEZY (9550000 in chips)
+MCDEEZY: posts the ante 80000
+HIKER: posts small blind 40000
+MCDEEZY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MARIO [9s 8d]
+Dealt to HIKER [6h 3c]
+Dealt to MCDEEZY [Jh 4s]
+MARIO: folds
+HIKER: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [9s 8d]
+Seat 2: HIKER showed [6h 3c]
+Seat 3: MCDEEZY showed [Jh 4s]
+
+PokerStars Hand #Fn3XOrhwtoY-0061: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 7182s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HIKER (1885000 in chips)
+Seat 2: MCDEEZY (9590000 in chips)
+Seat 3: MARIO (1290000 in chips)
+MARIO: posts the ante 80000
+MCDEEZY: posts small blind 40000
+MARIO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HIKER [Td Tc]
+Dealt to MARIO [9c 7c]
+HIKER: raises 160000 to 160000
+MCDEEZY: folds
+MARIO: calls 80000
+*** FLOP *** [Jh 4s 5c]
+MARIO: checks
+HIKER: bets 225000
+MARIO: folds
+*** SUMMARY ***
+Board [Jh 4s 5c]
+Seat 1: HIKER showed [Td Tc]
+Seat 2: MCDEEZY
+Seat 3: MARIO showed [9c 7c]
+
+PokerStars Hand #Fn3XOrhwtoY-0062: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 7257s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9550000 in chips)
+Seat 2: MARIO (1050000 in chips)
+Seat 3: HIKER (2165000 in chips)
+HIKER: posts the ante 80000
+MARIO: posts small blind 40000
+HIKER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Ad Qs]
+Dealt to HIKER [8c 6c]
+MCDEEZY: raises 160000 to 160000
+MARIO: folds
+HIKER: calls 80000
+*** FLOP *** [8d 5c 5h]
+HIKER: checks
+MCDEEZY: bets 140000
+HIKER: raises 1925000 to 1925000 and is all-in
+MCDEEZY: folds
+*** SUMMARY ***
+Board [8d 5c 5h]
+Seat 1: MCDEEZY showed [Ad Qs]
+Seat 2: MARIO
+Seat 3: HIKER showed [8c 6c]
+
+PokerStars Hand #Fn3XOrhwtoY-0063: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (40000/80000) - video 7339s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (1010000 in chips)
+Seat 2: HIKER (2505000 in chips)
+Seat 3: MCDEEZY (9250000 in chips)
+MCDEEZY: posts the ante 80000
+HIKER: posts small blind 40000
+MCDEEZY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MARIO [9s 5h]
+Dealt to HIKER [7d 4c]
+Dealt to MCDEEZY [Jh 2h]
+MARIO: folds
+HIKER: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [9s 5h]
+Seat 2: HIKER showed [7d 4c]
+Seat 3: MCDEEZY showed [Jh 2h]
+
+PokerStars Hand #Fn3XOrhwtoY-0064: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 7419s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HIKER (2465000 in chips)
+Seat 2: MCDEEZY (9290000 in chips)
+Seat 3: MARIO (1010000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to HIKER [As Jd]
+HIKER: raises 250000 to 250000
+MCDEEZY: folds
+MARIO: folds
+*** SUMMARY ***
+Seat 1: HIKER showed [As Jd]
+Seat 2: MCDEEZY
+Seat 3: MARIO
+
+PokerStars Hand #Fn3XOrhwtoY-0065: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 7465s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9240000 in chips)
+Seat 2: MARIO (810000 in chips)
+Seat 3: HIKER (2715000 in chips)
+HIKER: posts the ante 100000
+MARIO: posts small blind 50000
+HIKER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [9s 6h]
+MCDEEZY: folds
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MCDEEZY showed [9s 6h]
+Seat 2: MARIO
+Seat 3: HIKER
+
+PokerStars Hand #Fn3XOrhwtoY-0066: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 7507s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (760000 in chips)
+Seat 2: HIKER (2765000 in chips)
+Seat 3: MCDEEZY (9240000 in chips)
+MCDEEZY: posts the ante 100000
+HIKER: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [8d 2c]
+Dealt to HIKER [9d 9c]
+Dealt to MCDEEZY [Js 6s]
+MARIO: folds
+HIKER: raises 250000 to 250000
+MCDEEZY: calls 150000
+*** FLOP *** [2s 6h Jd]
+HIKER: bets 300000
+MCDEEZY: calls 300000
+*** TURN *** [2s 6h Jd] [As]
+HIKER: bets 500000
+MCDEEZY: raises 8590000 to 8590000 and is all-in
+HIKER: folds
+*** SUMMARY ***
+Board [2s 6h Jd As]
+Seat 1: MARIO showed [8d 2c]
+Seat 2: HIKER showed [9d 9c]
+Seat 3: MCDEEZY showed [Js 6s]
+
+PokerStars Hand #Fn3XOrhwtoY-0067: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 7630s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HIKER (1715000 in chips)
+Seat 2: MCDEEZY (10290000 in chips)
+Seat 3: MARIO (760000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to HIKER [Jh 8h]
+Dealt to MCDEEZY [6d 2s]
+Dealt to MARIO [7s 4h]
+HIKER: raises 200000 to 200000
+MCDEEZY: folds
+MARIO: folds
+*** SUMMARY ***
+Seat 1: HIKER showed [Jh 8h]
+Seat 2: MCDEEZY showed [6d 2s]
+Seat 3: MARIO showed [7s 4h]
+
+PokerStars Hand #Fn3XOrhwtoY-0068: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 7786s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (1490000 in chips)
+Seat 2: HIKER (1765000 in chips)
+Seat 3: MCDEEZY (9595000 in chips)
+MCDEEZY: posts the ante 100000
+HIKER: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [7s 6h]
+Dealt to HIKER [Jc 6c]
+Dealt to MCDEEZY [Js 6s]
+MARIO: folds
+HIKER: calls 50000
+MCDEEZY: raises 325000 to 325000
+HIKER: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [7s 6h]
+Seat 2: HIKER showed [Jc 6c]
+Seat 3: MCDEEZY showed [Js 6s]
+
+PokerStars Hand #Fn3XOrhwtoY-0069: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 7839s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HIKER (1665000 in chips)
+Seat 2: MCDEEZY (9695000 in chips)
+Seat 3: MARIO (1490000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to HIKER [Ks 9d]
+Dealt to MCDEEZY [Ah Jc]
+Dealt to MARIO [Ac 3c]
+HIKER: raises 225000 to 225000
+MCDEEZY: raises 9695000 to 9695000 and is all-in
+MARIO: folds
+HIKER: calls 1435000 and is all-in
+*** FLOP *** [7h Qh Jh]
+*** TURN *** [7h Qh Jh] [6c]
+*** RIVER *** [7h Qh Jh 6c] [2c]
+*** SUMMARY ***
+Board [7h Qh Jh 6c 2c]
+Seat 1: HIKER showed [Ks 9d]
+Seat 2: MCDEEZY showed [Ah Jc]
+Seat 3: MARIO showed [Ac 3c]
+
+PokerStars Hand #Fn3XOrhwtoY-0070: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8008s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (11605000 in chips)
+Seat 2: MARIO (1240000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Jd 5c]
+Dealt to MARIO [Kd 6d]
+MCDEEZY: raises 11605000 to 11605000 and is all-in
+MARIO: calls 1040000 and is all-in
+*** FLOP *** [Th 2d Qd]
+*** TURN *** [Th 2d Qd] [Ad]
+*** RIVER *** [Th 2d Qd Ad] [5s]
+*** SUMMARY ***
+Board [Th 2d Qd Ad 5s]
+Seat 1: MCDEEZY showed [Jd 5c]
+Seat 2: MARIO showed [Kd 6d]
+
+PokerStars Hand #Fn3XOrhwtoY-0071: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8148s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (2380000 in chips)
+Seat 2: MCDEEZY (10465000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Ks Js]
+Dealt to MCDEEZY [Kd 4c]
+MARIO: raises 325000 to 325000
+MCDEEZY: raises 10365000 to 10365000 and is all-in
+MARIO: calls 2055000 and is all-in
+*** FLOP *** [7c Ah Kc]
+*** TURN *** [7c Ah Kc] [5h]
+*** RIVER *** [7c Ah Kc 5h] [Jd]
+*** SUMMARY ***
+Board [7c Ah Kc 5h Jd]
+Seat 1: MARIO showed [Ks Js]
+Seat 2: MCDEEZY showed [Kd 4c]
+
+PokerStars Hand #Fn3XOrhwtoY-0072: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8283s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (7985000 in chips)
+Seat 2: MARIO (4860000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Ad Kc]
+Dealt to MARIO [Td 5s]
+MCDEEZY: raises 225000 to 225000
+MARIO: calls 125000
+*** FLOP *** [As 4c Jh]
+MARIO: checks
+MCDEEZY: bets 175000
+MARIO: folds
+*** SUMMARY ***
+Board [As 4c Jh]
+Seat 1: MCDEEZY showed [Ad Kc]
+Seat 2: MARIO showed [Td 5s]
+
+PokerStars Hand #Fn3XOrhwtoY-0073: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8363s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (4535000 in chips)
+Seat 2: MCDEEZY (8310000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Th 2d]
+Dealt to MCDEEZY [Td 8s]
+MARIO: raises 300000 to 300000
+MCDEEZY: calls 200000
+*** FLOP *** [9d Qc 9s]
+MCDEEZY: checks
+MARIO: bets 150000
+MCDEEZY: raises 500000 to 500000
+MARIO: folds
+*** SUMMARY ***
+Board [9d Qc 9s]
+Seat 1: MARIO showed [Th 2d]
+Seat 2: MCDEEZY showed [Td 8s]
+
+PokerStars Hand #Fn3XOrhwtoY-0074: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8469s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (8760000 in chips)
+Seat 2: MARIO (4085000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Ac 5h]
+Dealt to MARIO [Qc 6c]
+MCDEEZY: raises 225000 to 225000
+MARIO: calls 125000
+*** FLOP *** [8d Td Ts]
+MARIO: checks
+MCDEEZY: bets 175000
+MARIO: folds
+*** SUMMARY ***
+Board [8d Td Ts]
+Seat 1: MCDEEZY showed [Ac 5h]
+Seat 2: MARIO showed [Qc 6c]
+
+PokerStars Hand #Fn3XOrhwtoY-0075: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8538s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3760000 in chips)
+Seat 2: MCDEEZY (9085000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Ac 3s]
+Dealt to MCDEEZY [9s 7d]
+MARIO: raises 250000 to 250000
+MCDEEZY: calls 150000
+*** FLOP *** [2h 8c Ts]
+MCDEEZY: checks
+MARIO: checks
+*** TURN *** [2h 8c Ts] [2c]
+MCDEEZY: bets 400000
+MARIO: folds
+*** SUMMARY ***
+Board [2h 8c Ts 2c]
+Seat 1: MARIO showed [Ac 3s]
+Seat 2: MCDEEZY showed [9s 7d]
+
+PokerStars Hand #Fn3XOrhwtoY-0076: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8629s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9335000 in chips)
+Seat 2: MARIO (3510000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [9s 9d]
+Dealt to MARIO [Qd Jc]
+MCDEEZY: raises 225000 to 225000
+MARIO: calls 125000
+*** FLOP *** [Ks 3s 8s]
+MARIO: checks
+MCDEEZY: bets 125000
+MARIO: folds
+*** SUMMARY ***
+Board [Ks 3s 8s]
+Seat 1: MCDEEZY showed [9s 9d]
+Seat 2: MARIO showed [Qd Jc]
+
+PokerStars Hand #Fn3XOrhwtoY-0077: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8709s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3185000 in chips)
+Seat 2: MCDEEZY (9660000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Td 7c]
+Dealt to MCDEEZY [Ad Tc]
+MARIO: calls 50000
+MCDEEZY: raises 325000 to 325000
+MARIO: calls 225000
+*** FLOP *** [Qs Qc 9h]
+MCDEEZY: checks
+MARIO: checks
+*** SUMMARY ***
+Board [Qs Qc 9h]
+Seat 1: MARIO showed [Td 7c]
+Seat 2: MCDEEZY showed [Ad Tc]
+
+PokerStars Hand #Fn3XOrhwtoY-0078: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8790s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9985000 in chips)
+Seat 2: MARIO (2860000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Js 4d]
+Dealt to MARIO [9h 8d]
+MCDEEZY: raises 225000 to 225000
+MARIO: calls 125000
+*** FLOP *** [3s 5h 3h]
+MARIO: checks
+MCDEEZY: checks
+*** TURN *** [3s 5h 3h] [Tc]
+MARIO: checks
+MCDEEZY: bets 275000
+MARIO: folds
+*** SUMMARY ***
+Board [3s 5h 3h Tc]
+Seat 1: MCDEEZY showed [Js 4d]
+Seat 2: MARIO showed [9h 8d]
+
+PokerStars Hand #Fn3XOrhwtoY-0079: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 8883s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (2535000 in chips)
+Seat 2: MCDEEZY (10310000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [4s 3s]
+Dealt to MCDEEZY [Kd Jh]
+MARIO: calls 50000
+MCDEEZY: raises 300000 to 300000
+MARIO: calls 200000
+*** FLOP *** [7d Ks Qc]
+MCDEEZY: bets 200000
+MARIO: folds
+*** SUMMARY ***
+Board [7d Ks Qc]
+Seat 1: MARIO showed [4s 3s]
+Seat 2: MCDEEZY showed [Kd Jh]
+
+PokerStars Hand #Fn3XOrhwtoY-0080: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9063s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (4370000 in chips)
+Seat 2: MCDEEZY (8475000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Jh 2c]
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [Jh 2c]
+Seat 2: MCDEEZY
+
+PokerStars Hand #Fn3XOrhwtoY-0081: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9098s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (8525000 in chips)
+Seat 2: MARIO (4320000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Qc Js]
+Dealt to MARIO [Jd 6d]
+MCDEEZY: raises 225000 to 225000
+MARIO: calls 125000
+*** FLOP *** [Qh 5h Jc]
+MARIO: checks
+MCDEEZY: bets 175000
+MARIO: calls 175000
+*** TURN *** [Qh 5h Jc] [Qs]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [Qh 5h Jc Qs] [5s]
+MARIO: bets 500000
+MCDEEZY: raises 1900000 to 1900000
+MARIO: folds
+*** SUMMARY ***
+Board [Qh 5h Jc Qs 5s]
+Seat 1: MCDEEZY showed [Qc Js]
+Seat 2: MARIO showed [Jd 6d]
+
+PokerStars Hand #Fn3XOrhwtoY-0082: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9229s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3320000 in chips)
+Seat 2: MCDEEZY (9525000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Ac 9s]
+Dealt to MCDEEZY [Qd 2c]
+MARIO: raises 250000 to 250000
+MCDEEZY: calls 150000
+*** FLOP *** [7h 8d 8s]
+MCDEEZY: checks
+MARIO: bets 150000
+MCDEEZY: folds
+*** SUMMARY ***
+Board [7h 8d 8s]
+Seat 1: MARIO showed [Ac 9s]
+Seat 2: MCDEEZY showed [Qd 2c]
+
+PokerStars Hand #Fn3XOrhwtoY-0083: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9305s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9175000 in chips)
+Seat 2: MARIO (3670000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Ah 9d]
+Dealt to MARIO [8h 5s]
+MCDEEZY: raises 225000 to 225000
+MARIO: calls 125000
+*** FLOP *** [5c 6c 4c]
+MARIO: checks
+MCDEEZY: checks
+*** TURN *** [5c 6c 4c] [Jc]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [5c 6c 4c Jc] [2h]
+MARIO: checks
+MCDEEZY: checks
+*** SUMMARY ***
+Board [5c 6c 4c Jc 2h]
+Seat 1: MCDEEZY showed [Ah 9d]
+Seat 2: MARIO showed [8h 5s]
+
+PokerStars Hand #Fn3XOrhwtoY-0084: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9417s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3895000 in chips)
+Seat 2: MCDEEZY (8950000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Tc 5c]
+Dealt to MCDEEZY [8h 8d]
+MARIO: raises 250000 to 250000
+MCDEEZY: raises 8850000 to 8850000 and is all-in
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [Tc 5c]
+Seat 2: MCDEEZY showed [8h 8d]
+
+PokerStars Hand #Fn3XOrhwtoY-0085: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9475s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9200000 in chips)
+Seat 2: MARIO (3645000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [4s 3h]
+Dealt to MARIO [Ad 7d]
+MCDEEZY: raises 225000 to 225000
+MARIO: calls 125000
+*** FLOP *** [7s Ac Kd]
+MARIO: checks
+MCDEEZY: bets 175000
+MARIO: calls 175000
+*** TURN *** [7s Ac Kd] [8d]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [7s Ac Kd 8d] [4c]
+MARIO: checks
+MCDEEZY: checks
+*** SUMMARY ***
+Board [7s Ac Kd 8d 4c]
+Seat 1: MCDEEZY showed [4s 3h]
+Seat 2: MARIO showed [Ad 7d]
+
+PokerStars Hand #Fn3XOrhwtoY-0086: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9575s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (4045000 in chips)
+Seat 2: MCDEEZY (8800000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [Td 6d]
+Dealt to MCDEEZY [Kd Kc]
+MARIO: raises 250000 to 250000
+MCDEEZY: raises 750000 to 750000
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [Td 6d]
+Seat 2: MCDEEZY showed [Kd Kc]
+
+PokerStars Hand #Fn3XOrhwtoY-0087: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 9684s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3470000 in chips)
+Seat 2: MCDEEZY (9375000 in chips)
+MCDEEZY: posts the ante 100000
+MARIO: posts small blind 50000
+MCDEEZY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MARIO [8c 5c]
+Dealt to MCDEEZY [Tc 7d]
+MARIO: raises 225000 to 225000
+MCDEEZY: calls 125000
+*** FLOP *** [Kh 4c Ac]
+MCDEEZY: checks
+MARIO: bets 175000
+MCDEEZY: folds
+*** SUMMARY ***
+Board [Kh 4c Ac]
+Seat 1: MARIO showed [8c 5c]
+Seat 2: MCDEEZY showed [Tc 7d]
+
+PokerStars Hand #Fn3XOrhwtoY-0088: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (50000/100000) - video 10188s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (8850000 in chips)
+Seat 2: MARIO (4000000 in chips)
+MARIO: posts the ante 100000
+MCDEEZY: posts small blind 50000
+MARIO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Tc 2h]
+Dealt to MARIO [Qd 8c]
+MCDEEZY: raises 275000 to 275000
+MARIO: calls 175000
+*** FLOP *** [Qc Qh 5c]
+MARIO: checks
+MCDEEZY: bets 200000
+MARIO: raises 650000 to 650000
+MCDEEZY: folds
+*** SUMMARY ***
+Board [Qc Qh 5c]
+Seat 1: MCDEEZY showed [Tc 2h]
+Seat 2: MARIO showed [Qd 8c]
+
+PokerStars Hand #Fn3XOrhwtoY-0089: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10297s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (4475000 in chips)
+Seat 2: MCDEEZY (8375000 in chips)
+MCDEEZY: posts the ante 125000
+MARIO: posts small blind 75000
+MCDEEZY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MARIO [3h 3c]
+Dealt to MCDEEZY [Ad 2d]
+MARIO: raises 275000 to 275000
+MCDEEZY: raises 8250000 to 8250000 and is all-in
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [3h 3c]
+Seat 2: MCDEEZY showed [Ad 2d]
+
+PokerStars Hand #Fn3XOrhwtoY-0090: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10382s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (8650000 in chips)
+Seat 2: MARIO (4200000 in chips)
+MARIO: posts the ante 125000
+MCDEEZY: posts small blind 75000
+MARIO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [9c 8h]
+Dealt to MARIO [Kh 6h]
+MCDEEZY: raises 275000 to 275000
+MARIO: calls 150000
+*** FLOP *** [Kc Js 5c]
+MARIO: checks
+MCDEEZY: bets 225000
+MARIO: calls 225000
+*** TURN *** [Kc Js 5c] [2h]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [Kc Js 5c 2h] [Qh]
+MARIO: bets 600000
+MCDEEZY: folds
+*** SUMMARY ***
+Board [Kc Js 5c 2h Qh]
+Seat 1: MCDEEZY showed [9c 8h]
+Seat 2: MARIO showed [Kh 6h]
+
+PokerStars Hand #Fn3XOrhwtoY-0091: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10506s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (4700000 in chips)
+Seat 2: MCDEEZY (8150000 in chips)
+MCDEEZY: posts the ante 125000
+MARIO: posts small blind 75000
+MCDEEZY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MARIO [Kc 4d]
+Dealt to MCDEEZY [5d 2d]
+MARIO: calls 50000
+MCDEEZY: checks
+*** FLOP *** [Js Ac Ks]
+MCDEEZY: checks
+MARIO: checks
+*** TURN *** [Js Ac Ks] [Qc]
+MCDEEZY: bets 250000
+MARIO: folds
+*** SUMMARY ***
+Board [Js Ac Ks Qc]
+Seat 1: MARIO showed [Kc 4d]
+Seat 2: MCDEEZY showed [5d 2d]
+
+PokerStars Hand #Fn3XOrhwtoY-0092: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10570s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (8275000 in chips)
+Seat 2: MARIO (4575000 in chips)
+MARIO: posts the ante 125000
+MCDEEZY: posts small blind 75000
+MARIO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [8s 4s]
+Dealt to MARIO [Jd 9d]
+MCDEEZY: raises 275000 to 275000
+MARIO: calls 150000
+*** FLOP *** [6c Qc 4h]
+MARIO: checks
+MCDEEZY: checks
+*** TURN *** [6c Qc 4h] [Ad]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [6c Qc 4h Ad] [2s]
+MARIO: checks
+MCDEEZY: checks
+*** SUMMARY ***
+Board [6c Qc 4h Ad 2s]
+Seat 1: MCDEEZY showed [8s 4s]
+Seat 2: MARIO showed [Jd 9d]
+
+PokerStars Hand #Fn3XOrhwtoY-0093: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10658s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (4175000 in chips)
+Seat 2: MCDEEZY (8675000 in chips)
+MCDEEZY: posts the ante 125000
+MARIO: posts small blind 75000
+MCDEEZY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MARIO [6s 5h]
+Dealt to MCDEEZY [Kd 7d]
+MARIO: raises 400000 to 400000
+MCDEEZY: calls 275000
+*** FLOP *** [Ad 2s 5d]
+MCDEEZY: bets 300000
+MARIO: calls 300000
+*** TURN *** [Ad 2s 5d] [2d]
+MCDEEZY: checks
+MARIO: checks
+*** RIVER *** [Ad 2s 5d 2d] [Qs]
+MCDEEZY: bets 750000
+MARIO: folds
+*** SUMMARY ***
+Board [Ad 2s 5d 2d Qs]
+Seat 1: MARIO showed [6s 5h]
+Seat 2: MCDEEZY showed [Kd 7d]
+
+PokerStars Hand #Fn3XOrhwtoY-0094: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10825s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9375000 in chips)
+Seat 2: MARIO (3475000 in chips)
+MARIO: posts the ante 125000
+MCDEEZY: posts small blind 75000
+MARIO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [9d 3d]
+Dealt to MARIO [Qd Jc]
+MCDEEZY: raises 275000 to 275000
+MARIO: calls 150000
+*** FLOP *** [Qh Ah 3s]
+MARIO: checks
+MCDEEZY: bets 200000
+MARIO: calls 200000
+*** TURN *** [Qh Ah 3s] [4c]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [Qh Ah 3s 4c] [As]
+MARIO: checks
+MCDEEZY: checks
+*** SUMMARY ***
+Board [Qh Ah 3s 4c As]
+Seat 1: MCDEEZY showed [9d 3d]
+Seat 2: MARIO showed [Qd Jc]
+
+PokerStars Hand #Fn3XOrhwtoY-0095: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10927s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3950000 in chips)
+Seat 2: MCDEEZY (8900000 in chips)
+MCDEEZY: posts the ante 125000
+MARIO: posts small blind 75000
+MCDEEZY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MARIO [Jd 5d]
+Dealt to MCDEEZY [4d 4c]
+MARIO: raises 275000 to 275000
+MCDEEZY: raises 8775000 to 8775000 and is all-in
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [Jd 5d]
+Seat 2: MCDEEZY showed [4d 4c]
+
+PokerStars Hand #Fn3XOrhwtoY-0096: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 10975s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9175000 in chips)
+Seat 2: MARIO (3675000 in chips)
+MARIO: posts the ante 125000
+MCDEEZY: posts small blind 75000
+MARIO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Kc 7s]
+Dealt to MARIO [Js Td]
+MCDEEZY: raises 275000 to 275000
+MARIO: calls 150000
+*** FLOP *** [5d 2h 3c]
+MARIO: checks
+MCDEEZY: checks
+*** TURN *** [5d 2h 3c] [4h]
+MARIO: checks
+MCDEEZY: bets 225000
+MARIO: folds
+*** SUMMARY ***
+Board [5d 2h 3c 4h]
+Seat 1: MCDEEZY showed [Kc 7s]
+Seat 2: MARIO showed [Js Td]
+
+PokerStars Hand #Fn3XOrhwtoY-0097: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 11080s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MCDEEZY (9650000 in chips)
+Seat 2: MARIO (3200000 in chips)
+MARIO: posts the ante 125000
+MCDEEZY: posts small blind 75000
+MARIO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MCDEEZY [Ah 8h]
+Dealt to MARIO [9h 4h]
+MCDEEZY: raises 275000 to 275000
+MARIO: calls 150000
+*** FLOP *** [6c 8s 9d]
+MARIO: checks
+MCDEEZY: bets 225000
+MARIO: calls 225000
+*** TURN *** [6c 8s 9d] [Kd]
+MARIO: checks
+MCDEEZY: checks
+*** RIVER *** [6c 8s 9d Kd] [Tc]
+MARIO: checks
+MCDEEZY: checks
+*** SUMMARY ***
+Board [6c 8s 9d Kd Tc]
+Seat 1: MCDEEZY showed [Ah 8h]
+Seat 2: MARIO showed [9h 4h]
+
+PokerStars Hand #Fn3XOrhwtoY-0098: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 11197s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3700000 in chips)
+Seat 2: MCDEEZY (9150000 in chips)
+MCDEEZY: posts the ante 125000
+MARIO: posts small blind 75000
+MCDEEZY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MARIO [Qc 4s]
+Dealt to MCDEEZY [6s 6d]
+MARIO: raises 275000 to 275000
+MCDEEZY: raises 9025000 to 9025000 and is all-in
+MARIO: folds
+*** SUMMARY ***
+Seat 1: MARIO showed [Qc 4s]
+Seat 2: MCDEEZY showed [6s 6d]
+
+PokerStars Hand #Fn3XOrhwtoY-0099: Tournament #1, $100,000GTD PokerAtlas Value Town Final Table | TCH LIVE Austin - Level I (75000/125000) - video 11318s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: MARIO (3700000 in chips)
+Seat 2: MCDEEZY (9150000 in chips)
+MCDEEZY: posts the ante 125000
+MARIO: posts small blind 75000
+MCDEEZY: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MARIO [8d 6c]
+Dealt to MCDEEZY [7d 7c]
+MARIO: calls 50000
+MCDEEZY: raises 400000 to 400000
+MARIO: calls 275000
+*** FLOP *** [8h 2d 6s]
+MCDEEZY: bets 300000
+MARIO: calls 300000
+*** TURN *** [8h 2d 6s] [5h]
+MCDEEZY: checks
+MARIO: bets 750000
+MCDEEZY: raises 8325000 to 8325000 and is all-in
+MARIO: calls 2250000 and is all-in
+*** RIVER *** [8h 2d 6s 5h] [7s]
+*** SUMMARY ***
+Board [8h 2d 6s 5h 7s]
+Seat 1: MARIO showed [8d 6c]
+Seat 2: MCDEEZY showed [7d 7c]
+
