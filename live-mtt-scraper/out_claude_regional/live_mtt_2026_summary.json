@@ -1,129 +1,129 @@
 {
- "updated": "2027-01-01T16:15:29-07:00",
+ "updated": "2027-01-01T16:26:05-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 4,
+  "done": 5,
   "pending": 30,
   "extracting": 1,
-  "downloaded": 12
+  "downloaded": 11
  },
  "overall": {
-  "streams_done": 4,
-  "hours_scraped": 19.21,
-  "hands_exported": 386,
-  "hands_parsed_ok": 386,
-  "headers_ok": 386,
+  "streams_done": 5,
+  "hours_scraped": 22.67,
+  "hands_exported": 449,
+  "hands_parsed_ok": 449,
+  "headers_ok": 449,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 20.1,
+  "hands_per_video_hour": 19.81,
   "streets": {
-   "flop": 184,
-   "turn": 136,
-   "river": 110,
-   "preflop_only": 202
+   "flop": 215,
+   "turn": 161,
+   "river": 131,
+   "preflop_only": 234
   },
   "vpip": {
-   "player_hands": 2209,
-   "vpip": 598,
-   "pct": 27.1
+   "player_hands": 2575,
+   "vpip": 696,
+   "pct": 27.0
   },
   "rfi": {
-   "opps": 1364,
-   "raises": 534,
-   "pct": 39.1
+   "opps": 1580,
+   "raises": 608,
+   "pct": 38.5
   },
   "threebet_vs_rfi": {
-   "opps": 915,
-   "threebets": 82,
+   "opps": 1050,
+   "threebets": 94,
    "pct": 9.0
   },
   "flop_cbet": {
-   "opps": 172,
-   "cbets": 115,
-   "pct": 66.9
+   "opps": 196,
+   "cbets": 132,
+   "pct": 67.3
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 4,
-   "hours_scraped": 19.21,
-   "hands_exported": 386,
-   "hands_parsed_ok": 386,
-   "headers_ok": 386,
+   "streams_done": 5,
+   "hours_scraped": 22.67,
+   "hands_exported": 449,
+   "hands_parsed_ok": 449,
+   "headers_ok": 449,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.1,
+   "hands_per_video_hour": 19.81,
    "streets": {
-    "flop": 184,
-    "turn": 136,
-    "river": 110,
-    "preflop_only": 202
+    "flop": 215,
+    "turn": 161,
+    "river": 131,
+    "preflop_only": 234
    },
    "vpip": {
-    "player_hands": 2209,
-    "vpip": 598,
-    "pct": 27.1
+    "player_hands": 2575,
+    "vpip": 696,
+    "pct": 27.0
    },
    "rfi": {
-    "opps": 1364,
-    "raises": 534,
-    "pct": 39.1
+    "opps": 1580,
+    "raises": 608,
+    "pct": 38.5
    },
    "threebet_vs_rfi": {
-    "opps": 915,
-    "threebets": 82,
+    "opps": 1050,
+    "threebets": 94,
     "pct": 9.0
    },
    "flop_cbet": {
-    "opps": 172,
-    "cbets": 115,
-    "pct": 66.9
+    "opps": 196,
+    "cbets": 132,
+    "pct": 67.3
    }
   }
  },
  "by_channel": {
   "ChampionsClubLive": {
-   "streams_done": 4,
-   "hours_scraped": 19.21,
-   "hands_exported": 386,
-   "hands_parsed_ok": 386,
-   "headers_ok": 386,
+   "streams_done": 5,
+   "hours_scraped": 22.67,
+   "hands_exported": 449,
+   "hands_parsed_ok": 449,
+   "headers_ok": 449,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.1,
+   "hands_per_video_hour": 19.81,
    "streets": {
-    "flop": 184,
-    "turn": 136,
-    "river": 110,
-    "preflop_only": 202
+    "flop": 215,
+    "turn": 161,
+    "river": 131,
+    "preflop_only": 234
    },
    "vpip": {
-    "player_hands": 2209,
-    "vpip": 598,
-    "pct": 27.1
+    "player_hands": 2575,
+    "vpip": 696,
+    "pct": 27.0
    },
    "rfi": {
-    "opps": 1364,
-    "raises": 534,
-    "pct": 39.1
+    "opps": 1580,
+    "raises": 608,
+    "pct": 38.5
    },
    "threebet_vs_rfi": {
-    "opps": 915,
-    "threebets": 82,
+    "opps": 1050,
+    "threebets": 94,
     "pct": 9.0
    },
    "flop_cbet": {
-    "opps": 172,
-    "cbets": 115,
-    "pct": 66.9
+    "opps": 196,
+    "cbets": 132,
+    "pct": 67.3
    }
   }
  },
@@ -255,12 +255,44 @@
     "T": 4723
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 10,
+   "video_id": "-XfVbfbfOAc",
+   "channel": "ChampionsClubLive",
+   "tier": "live_mtt_low_mid",
+   "title": "$200K GTD Multi-Bag Mystery Bounty Day 2 Final Table | Summer Poker Open | Champions Club Live",
+   "hours": 3.46,
+   "hands_exported": 63,
+   "hands_parsed_ok": 63,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 26.8,
+   "rfi_pct": 34.3,
+   "threebet_pct": 8.9,
+   "flop_cbet_pct": 70.8,
+   "card_rank_counts": {
+    "2": 1915,
+    "3": 2608,
+    "4": 2123,
+    "5": 1809,
+    "6": 1730,
+    "7": 1887,
+    "8": 2904,
+    "9": 2955,
+    "A": 4068,
+    "J": 4123,
+    "K": 2526,
+    "Q": 2774,
+    "T": 3576
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 4,
- "hours_scraped": 19.21,
- "hands_exported": 386,
- "hands_parsed": 386,
+ "total_streams_done": 5,
+ "hours_scraped": 22.67,
+ "hands_exported": 449,
+ "hands_parsed": 449,
  "duplicate_card_count": 0
 }
