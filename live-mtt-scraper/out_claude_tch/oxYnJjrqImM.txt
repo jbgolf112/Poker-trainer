@@ -1,0 +1,6072 @@
+PokerStars Hand #oxYnJjrqImM-0001: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (60000/120000) - video 32s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: JOHN (1570000 in chips)
+Seat 2: LUCAS (11215000 in chips)
+Seat 3: TAYLOR (5505000 in chips)
+Seat 4: KAI (2065000 in chips)
+Seat 5: XIN (4105000 in chips)
+Seat 6: KALY (4270000 in chips)
+Seat 7: RYAN (7915000 in chips)
+Seat 8: RANDY (3985000 in chips)
+Seat 9: SLICK RIC (6745000 in chips)
+SLICK RIC: posts the ante 120000
+RANDY: posts small blind 60000
+SLICK RIC: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to JOHN [Qs 2c]
+Dealt to LUCAS [Kh Kc]
+Dealt to TAYLOR [Js 7s]
+Dealt to KAI [5h 3c]
+Dealt to XIN [Tc 9d]
+Dealt to KALY [Ks 9c]
+Dealt to RYAN [Jh 8s]
+Dealt to RANDY [6d 5d]
+Dealt to SLICK RIC [Ad 4s]
+JOHN: folds
+LUCAS: raises 240000 to 240000
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: folds
+RANDY: folds
+SLICK RIC: calls 120000
+*** FLOP *** [8c 8d Th]
+SLICK RIC: checks
+LUCAS: checks
+*** TURN *** [8c 8d Th] [7h]
+SLICK RIC: checks
+LUCAS: bets 425000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [8c 8d Th 7h]
+Seat 1: JOHN showed [Qs 2c]
+Seat 2: LUCAS showed [Kh Kc]
+Seat 3: TAYLOR showed [Js 7s]
+Seat 4: KAI showed [5h 3c]
+Seat 5: XIN showed [Tc 9d]
+Seat 6: KALY showed [Ks 9c]
+Seat 7: RYAN showed [Jh 8s]
+Seat 8: RANDY showed [6d 5d]
+Seat 9: SLICK RIC showed [Ad 4s]
+
+PokerStars Hand #oxYnJjrqImM-0002: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (60000/120000) - video 204s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: LUCAS (11635000 in chips)
+Seat 2: TAYLOR (5505000 in chips)
+Seat 3: KAI (2065000 in chips)
+Seat 4: XIN (4105000 in chips)
+Seat 5: KALY (4270000 in chips)
+Seat 6: RYAN (7915000 in chips)
+Seat 7: RANDY (3925000 in chips)
+Seat 8: SLICK RIC (6385000 in chips)
+Seat 9: JOHN (1570000 in chips)
+JOHN: posts the ante 120000
+SLICK RIC: posts small blind 60000
+JOHN: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to LUCAS [8h 6s]
+Dealt to TAYLOR [Qc 6h]
+Dealt to KAI [5h 2s]
+Dealt to XIN [Ks 3s]
+Dealt to KALY [Qd 2h]
+Dealt to RYAN [Ts Th]
+Dealt to RANDY [Ad Kd]
+Dealt to SLICK RIC [As 6c]
+Dealt to JOHN [Js 7c]
+LUCAS: folds
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: raises 240000 to 240000
+RANDY: raises 750000 to 750000
+SLICK RIC: folds
+JOHN: folds
+RYAN: raises 7915000 to 7915000 and is all-in
+RANDY: raises 3925000 to 3925000 and is all-in
+*** FLOP *** [9h 4h Tc]
+*** TURN *** [9h 4h Tc] [Td]
+*** RIVER *** [9h 4h Tc Td] [7h]
+*** SUMMARY ***
+Board [9h 4h Tc Td 7h]
+Seat 1: LUCAS showed [8h 6s]
+Seat 2: TAYLOR showed [Qc 6h]
+Seat 3: KAI showed [5h 2s]
+Seat 4: XIN showed [Ks 3s]
+Seat 5: KALY showed [Qd 2h]
+Seat 6: RYAN showed [Ts Th]
+Seat 7: RANDY showed [Ad Kd]
+Seat 8: SLICK RIC showed [As 6c]
+Seat 9: JOHN showed [Js 7c]
+
+PokerStars Hand #oxYnJjrqImM-0003: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (60000/120000) - video 471s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TAYLOR (5505000 in chips)
+Seat 2: KAI (2065000 in chips)
+Seat 3: XIN (4105000 in chips)
+Seat 4: KALY (4270000 in chips)
+Seat 5: RYAN (12140000 in chips)
+Seat 6: SLICK RIC (6325000 in chips)
+Seat 7: JOHN (1330000 in chips)
+Seat 8: LUCAS (11635000 in chips)
+LUCAS: posts the ante 120000
+JOHN: posts small blind 60000
+LUCAS: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to TAYLOR [Jd 5h]
+Dealt to KAI [Qs 7h]
+Dealt to XIN [As 4h]
+Dealt to KALY [8c 2c]
+Dealt to RYAN [7c 5s]
+Dealt to SLICK RIC [Td 9h]
+Dealt to JOHN [6d 5c]
+Dealt to LUCAS [Kd 9s]
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: folds
+SLICK RIC: raises 250000 to 250000
+JOHN: folds
+LUCAS: calls 130000
+*** FLOP *** [3d 5d Qd]
+LUCAS: checks
+SLICK RIC: bets 250000
+LUCAS: calls 250000
+*** TURN *** [3d 5d Qd] [6h]
+LUCAS: bets 250000
+SLICK RIC: calls 250000
+LUCAS: raises 600000 to 600000
+SLICK RIC: calls 350000
+*** RIVER *** [3d 5d Qd 6h] [9d]
+LUCAS: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [3d 5d Qd 6h 9d]
+Seat 1: TAYLOR showed [Jd 5h]
+Seat 2: KAI showed [Qs 7h]
+Seat 3: XIN showed [As 4h]
+Seat 4: KALY showed [8c 2c]
+Seat 5: RYAN showed [7c 5s]
+Seat 6: SLICK RIC showed [Td 9h]
+Seat 7: JOHN showed [6d 5c]
+Seat 8: LUCAS showed [Kd 9s]
+
+PokerStars Hand #oxYnJjrqImM-0004: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (60000/120000) - video 727s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KAI (2065000 in chips)
+Seat 2: XIN (4105000 in chips)
+Seat 3: KALY (4270000 in chips)
+Seat 4: RYAN (12140000 in chips)
+Seat 5: SLICK RIC (5225000 in chips)
+Seat 6: JOHN (1270000 in chips)
+Seat 7: LUCAS (12795000 in chips)
+Seat 8: TAYLOR (5505000 in chips)
+TAYLOR: posts the ante 120000
+LUCAS: posts small blind 60000
+TAYLOR: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to KAI [Jh Jc]
+Dealt to XIN [5d 4h]
+Dealt to KALY [7s 6s]
+Dealt to RYAN [Jd 9s]
+Dealt to SLICK RIC [6d 2d]
+Dealt to JOHN [Qd Qc]
+Dealt to LUCAS [9d 2h]
+Dealt to TAYLOR [6c 4d]
+KAI: raises 300000 to 300000
+XIN: folds
+KALY: folds
+RYAN: folds
+SLICK RIC: folds
+JOHN: raises 1270000 to 1270000 and is all-in
+LUCAS: folds
+TAYLOR: folds
+KAI: calls 970000
+*** FLOP *** [Ah 4s 9c]
+KAI: checks
+*** TURN *** [Ah 4s 9c] [Kd]
+KAI: checks
+*** RIVER *** [Ah 4s 9c Kd] [9h]
+KAI: checks
+*** SUMMARY ***
+Board [Ah 4s 9c Kd 9h]
+Seat 1: KAI showed [Jh Jc]
+Seat 2: XIN showed [5d 4h]
+Seat 3: KALY showed [7s 6s]
+Seat 4: RYAN showed [Jd 9s]
+Seat 5: SLICK RIC showed [6d 2d]
+Seat 6: JOHN showed [Qd Qc]
+Seat 7: LUCAS showed [9d 2h]
+Seat 8: TAYLOR showed [6c 4d]
+
+PokerStars Hand #oxYnJjrqImM-0005: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (60000/120000) - video 901s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: XIN (4105000 in chips)
+Seat 2: KALY (4270000 in chips)
+Seat 3: RYAN (12140000 in chips)
+Seat 4: SLICK RIC (5225000 in chips)
+Seat 5: JOHN (2840000 in chips)
+Seat 6: LUCAS (12735000 in chips)
+Seat 7: TAYLOR (5265000 in chips)
+Seat 8: KAI (795000 in chips)
+KAI: posts the ante 120000
+TAYLOR: posts small blind 60000
+KAI: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to XIN [9h 3h]
+Dealt to KALY [Jh 3s]
+Dealt to RYAN [As 4s]
+Dealt to SLICK RIC [Kd Th]
+Dealt to JOHN [Ac 3c]
+Dealt to LUCAS [Ah 8c]
+Dealt to KAI [Kh Jc]
+XIN: folds
+KALY: folds
+RYAN: raises 350000 to 350000
+SLICK RIC: folds
+JOHN: calls 350000
+LUCAS: folds
+TAYLOR: folds
+KAI: calls 380000
+*** FLOP *** [6d 8d 6h]
+KAI: checks
+RYAN: bets 300000
+JOHN: folds
+KAI: calls 175000 and is all-in
+RYAN: calls 25000
+*** TURN *** [6d 8d 6h] [Td]
+RYAN: checks
+*** RIVER *** [6d 8d 6h Td] [Kc]
+RYAN: checks
+*** SUMMARY ***
+Board [6d 8d 6h Td Kc]
+Seat 1: XIN showed [9h 3h]
+Seat 2: KALY showed [Jh 3s]
+Seat 3: RYAN showed [As 4s]
+Seat 4: SLICK RIC showed [Kd Th]
+Seat 5: JOHN showed [Ac 3c]
+Seat 6: LUCAS showed [Ah 8c]
+Seat 7: TAYLOR
+Seat 8: KAI showed [Kh Jc]
+
+PokerStars Hand #oxYnJjrqImM-0006: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 1114s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KALY (4270000 in chips)
+Seat 2: RYAN (11465000 in chips)
+Seat 3: SLICK RIC (5225000 in chips)
+Seat 4: JOHN (2490000 in chips)
+Seat 5: LUCAS (12735000 in chips)
+Seat 6: TAYLOR (5205000 in chips)
+Seat 7: KAI (1880000 in chips)
+Seat 8: XIN (4105000 in chips)
+XIN: posts the ante 150000
+KAI: posts small blind 75000
+XIN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to KALY [8d 2c]
+Dealt to RYAN [7c 6c]
+Dealt to JOHN [Td 8c]
+Dealt to LUCAS [9d 2s]
+Dealt to TAYLOR [3s 3c]
+Dealt to KAI [Ac 7d]
+Dealt to XIN [Jd 6d]
+KALY: folds
+RYAN: folds
+SLICK RIC: folds
+JOHN: folds
+LUCAS: folds
+TAYLOR: raises 325000 to 325000
+KAI: folds
+XIN: calls 175000
+*** FLOP *** [8h 4s Qh]
+XIN: checks
+TAYLOR: bets 350000
+XIN: folds
+*** SUMMARY ***
+Board [8h 4s Qh]
+Seat 1: KALY showed [8d 2c]
+Seat 2: RYAN showed [7c 6c]
+Seat 3: SLICK RIC
+Seat 4: JOHN showed [Td 8c]
+Seat 5: LUCAS showed [9d 2s]
+Seat 6: TAYLOR showed [3s 3c]
+Seat 7: KAI showed [Ac 7d]
+Seat 8: XIN showed [Jd 6d]
+
+PokerStars Hand #oxYnJjrqImM-0007: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 1235s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RYAN (11465000 in chips)
+Seat 2: SLICK RIC (5225000 in chips)
+Seat 3: JOHN (2490000 in chips)
+Seat 4: LUCAS (12735000 in chips)
+Seat 5: TAYLOR (5755000 in chips)
+Seat 6: KAI (1805000 in chips)
+Seat 7: XIN (3630000 in chips)
+Seat 8: KALY (4270000 in chips)
+KALY: posts the ante 150000
+XIN: posts small blind 75000
+KALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RYAN [9s 3h]
+Dealt to SLICK RIC [Jh 9d]
+Dealt to LUCAS [7h 5d]
+Dealt to TAYLOR [Qs 8s]
+Dealt to KAI [7c 4d]
+Dealt to XIN [Js Tc]
+Dealt to KALY [Th 8d]
+RYAN: folds
+SLICK RIC: folds
+JOHN: folds
+LUCAS: folds
+TAYLOR: raises 325000 to 325000
+KAI: folds
+XIN: folds
+KALY: calls 175000
+*** FLOP *** [Jc Kd Ks]
+KALY: checks
+TAYLOR: checks
+*** TURN *** [Jc Kd Ks] [8c]
+KALY: checks
+TAYLOR: bets 300000
+KALY: calls 300000
+*** RIVER *** [Jc Kd Ks 8c] [6c]
+KALY: checks
+TAYLOR: checks
+*** SUMMARY ***
+Board [Jc Kd Ks 8c 6c]
+Seat 1: RYAN showed [9s 3h]
+Seat 2: SLICK RIC showed [Jh 9d]
+Seat 3: JOHN
+Seat 4: LUCAS showed [7h 5d]
+Seat 5: TAYLOR showed [Qs 8s]
+Seat 6: KAI showed [7c 4d]
+Seat 7: XIN showed [Js Tc]
+Seat 8: KALY showed [Th 8d]
+
+PokerStars Hand #oxYnJjrqImM-0008: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 1399s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: SLICK RIC (5225000 in chips)
+Seat 2: JOHN (2490000 in chips)
+Seat 3: LUCAS (12735000 in chips)
+Seat 4: TAYLOR (6605000 in chips)
+Seat 5: KAI (1805000 in chips)
+Seat 6: XIN (3555000 in chips)
+Seat 7: KALY (3495000 in chips)
+Seat 8: RYAN (11465000 in chips)
+RYAN: posts the ante 150000
+KALY: posts small blind 75000
+RYAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Jh 8c]
+Dealt to JOHN [4d 2c]
+Dealt to LUCAS [Jd Ts]
+Dealt to TAYLOR [Ah 2h]
+Dealt to KAI [Qd 8h]
+Dealt to XIN [8d 7d]
+Dealt to KALY [5c 3s]
+Dealt to RYAN [5d 4h]
+SLICK RIC: folds
+JOHN: folds
+LUCAS: raises 300000 to 300000
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Jh 8c]
+Seat 2: JOHN showed [4d 2c]
+Seat 3: LUCAS showed [Jd Ts]
+Seat 4: TAYLOR showed [Ah 2h]
+Seat 5: KAI showed [Qd 8h]
+Seat 6: XIN showed [8d 7d]
+Seat 7: KALY showed [5c 3s]
+Seat 8: RYAN showed [5d 4h]
+
+PokerStars Hand #oxYnJjrqImM-0009: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 1672s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: LUCAS (12410000 in chips)
+Seat 2: TAYLOR (6605000 in chips)
+Seat 3: KAI (1805000 in chips)
+Seat 4: XIN (3555000 in chips)
+Seat 5: KALY (4495000 in chips)
+Seat 6: RYAN (11090000 in chips)
+Seat 7: SLICK RIC (4925000 in chips)
+Seat 8: JOHN (2490000 in chips)
+JOHN: posts the ante 150000
+SLICK RIC: posts small blind 75000
+JOHN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to LUCAS [Jd 5d]
+Dealt to TAYLOR [Kh Td]
+Dealt to KAI [3h 2h]
+Dealt to XIN [Ks Js]
+Dealt to KALY [Qs 7s]
+Dealt to RYAN [Qh 9c]
+Dealt to SLICK RIC [8d 7d]
+Dealt to JOHN [Tc 2d]
+LUCAS: folds
+TAYLOR: raises 325000 to 325000
+KAI: folds
+XIN: raises 1050000 to 1050000
+KALY: folds
+RYAN: folds
+SLICK RIC: folds
+JOHN: folds
+TAYLOR: folds
+*** SUMMARY ***
+Seat 1: LUCAS showed [Jd 5d]
+Seat 2: TAYLOR showed [Kh Td]
+Seat 3: KAI showed [3h 2h]
+Seat 4: XIN showed [Ks Js]
+Seat 5: KALY showed [Qs 7s]
+Seat 6: RYAN showed [Qh 9c]
+Seat 7: SLICK RIC showed [8d 7d]
+Seat 8: JOHN showed [Tc 2d]
+
+PokerStars Hand #oxYnJjrqImM-0010: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 1757s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TAYLOR (6280000 in chips)
+Seat 2: KAI (1805000 in chips)
+Seat 3: XIN (4255000 in chips)
+Seat 4: KALY (4495000 in chips)
+Seat 5: RYAN (11090000 in chips)
+Seat 6: SLICK RIC (4850000 in chips)
+Seat 7: JOHN (2190000 in chips)
+Seat 8: LUCAS (12410000 in chips)
+LUCAS: posts the ante 150000
+JOHN: posts small blind 75000
+LUCAS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to TAYLOR [8d 5s]
+Dealt to XIN [9d 7d]
+Dealt to KALY [Ac 9s]
+Dealt to RYAN [5c 3d]
+Dealt to SLICK RIC [Kc 4s]
+Dealt to JOHN [7c 4c]
+Dealt to LUCAS [Qd Jh]
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: raises 300000 to 300000
+RYAN: folds
+SLICK RIC: folds
+JOHN: folds
+LUCAS: calls 150000
+*** FLOP *** [6d 6c 2h]
+LUCAS: checks
+KALY: checks
+*** TURN *** [6d 6c 2h] [Kd]
+LUCAS: checks
+KALY: bets 200000
+LUCAS: folds
+*** SUMMARY ***
+Board [6d 6c 2h Kd]
+Seat 1: TAYLOR showed [8d 5s]
+Seat 2: KAI
+Seat 3: XIN showed [9d 7d]
+Seat 4: KALY showed [Ac 9s]
+Seat 5: RYAN showed [5c 3d]
+Seat 6: SLICK RIC showed [Kc 4s]
+Seat 7: JOHN showed [7c 4c]
+Seat 8: LUCAS showed [Qd Jh]
+
+PokerStars Hand #oxYnJjrqImM-0011: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 1873s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KAI (1805000 in chips)
+Seat 2: XIN (4255000 in chips)
+Seat 3: KALY (5020000 in chips)
+Seat 4: RYAN (11090000 in chips)
+Seat 5: SLICK RIC (4850000 in chips)
+Seat 6: JOHN (2115000 in chips)
+Seat 7: LUCAS (11960000 in chips)
+Seat 8: TAYLOR (6280000 in chips)
+TAYLOR: posts the ante 150000
+LUCAS: posts small blind 75000
+TAYLOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to KAI [8s 3c]
+Dealt to XIN [7c 6s]
+Dealt to KALY [5c 4d]
+Dealt to RYAN [3s 3d]
+Dealt to JOHN [Ac 8d]
+Dealt to LUCAS [Ah 9s]
+Dealt to TAYLOR [Kh 5h]
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: raises 300000 to 300000
+SLICK RIC: folds
+JOHN: folds
+LUCAS: raises 1200000 to 1200000
+TAYLOR: folds
+RYAN: calls 900000
+*** FLOP *** [Tc 4h 3h]
+LUCAS: bets 900000
+RYAN: calls 900000
+*** TURN *** [Tc 4h 3h] [2h]
+LUCAS: bets 2800000
+RYAN: calls 2800000
+*** RIVER *** [Tc 4h 3h 2h] [2d]
+LUCAS: bets 4000000
+RYAN: raises 6190000 to 6190000 and is all-in
+LUCAS: folds
+*** SUMMARY ***
+Board [Tc 4h 3h 2h 2d]
+Seat 1: KAI showed [8s 3c]
+Seat 2: XIN showed [7c 6s]
+Seat 3: KALY showed [5c 4d]
+Seat 4: RYAN showed [3s 3d]
+Seat 5: SLICK RIC
+Seat 6: JOHN showed [Ac 8d]
+Seat 7: LUCAS showed [Ah 9s]
+Seat 8: TAYLOR showed [Kh 5h]
+
+PokerStars Hand #oxYnJjrqImM-0012: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 2261s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: XIN (4255000 in chips)
+Seat 2: KALY (5020000 in chips)
+Seat 3: RYAN (20290000 in chips)
+Seat 4: SLICK RIC (4850000 in chips)
+Seat 5: JOHN (2115000 in chips)
+Seat 6: LUCAS (3060000 in chips)
+Seat 7: TAYLOR (5980000 in chips)
+Seat 8: KAI (1805000 in chips)
+KAI: posts the ante 150000
+TAYLOR: posts small blind 75000
+KAI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to XIN [9h 6s]
+Dealt to RYAN [4h 2s]
+Dealt to SLICK RIC [Qd 5s]
+Dealt to JOHN [Ac Th]
+Dealt to LUCAS [Jh 2c]
+Dealt to TAYLOR [Jc 9d]
+Dealt to KAI [Kc 7c]
+XIN: folds
+KALY: folds
+RYAN: folds
+SLICK RIC: folds
+JOHN: raises 315000 to 315000
+LUCAS: folds
+TAYLOR: folds
+KAI: calls 165000
+*** FLOP *** [8d 8c 7s]
+KAI: checks
+JOHN: checks
+*** TURN *** [8d 8c 7s] [5c]
+KAI: bets 175000
+JOHN: calls 175000
+*** RIVER *** [8d 8c 7s 5c] [4c]
+KAI: bets 300000
+JOHN: raises 1625000 to 1625000 and is all-in
+KAI: calls 865000 and is all-in
+*** SUMMARY ***
+Board [8d 8c 7s 5c 4c]
+Seat 1: XIN showed [9h 6s]
+Seat 2: KALY
+Seat 3: RYAN showed [4h 2s]
+Seat 4: SLICK RIC showed [Qd 5s]
+Seat 5: JOHN showed [Ac Th]
+Seat 6: LUCAS showed [Jh 2c]
+Seat 7: TAYLOR showed [Jc 9d]
+Seat 8: KAI showed [Kc 7c]
+
+PokerStars Hand #oxYnJjrqImM-0013: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 2496s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KALY (5020000 in chips)
+Seat 2: RYAN (20290000 in chips)
+Seat 3: SLICK RIC (4850000 in chips)
+Seat 4: JOHN (460000 in chips)
+Seat 5: LUCAS (3060000 in chips)
+Seat 6: TAYLOR (5905000 in chips)
+Seat 7: KAI (3535000 in chips)
+Seat 8: XIN (4255000 in chips)
+XIN: posts the ante 150000
+KAI: posts small blind 75000
+XIN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to KALY [Ts Td]
+Dealt to RYAN [6s 6d]
+Dealt to SLICK RIC [9h 5c]
+Dealt to JOHN [Qs 4s]
+Dealt to LUCAS [Jh 7s]
+Dealt to TAYLOR [Ks 3h]
+Dealt to KAI [Kh Jd]
+Dealt to XIN [8c 7h]
+KALY: raises 300000 to 300000
+RYAN: calls 300000
+SLICK RIC: folds
+JOHN: folds
+LUCAS: folds
+TAYLOR: folds
+KAI: folds
+XIN: folds
+*** FLOP *** [Kd 2c 7d]
+KALY: bets 325000
+RYAN: calls 325000
+*** TURN *** [Kd 2c 7d] [As]
+KALY: bets 825000
+RYAN: folds
+*** SUMMARY ***
+Board [Kd 2c 7d As]
+Seat 1: KALY showed [Ts Td]
+Seat 2: RYAN showed [6s 6d]
+Seat 3: SLICK RIC showed [9h 5c]
+Seat 4: JOHN showed [Qs 4s]
+Seat 5: LUCAS showed [Jh 7s]
+Seat 6: TAYLOR showed [Ks 3h]
+Seat 7: KAI showed [Kh Jd]
+Seat 8: XIN showed [8c 7h]
+
+PokerStars Hand #oxYnJjrqImM-0014: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 2673s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RYAN (19665000 in chips)
+Seat 2: SLICK RIC (4850000 in chips)
+Seat 3: JOHN (460000 in chips)
+Seat 4: LUCAS (3060000 in chips)
+Seat 5: TAYLOR (5905000 in chips)
+Seat 6: KAI (3460000 in chips)
+Seat 7: XIN (3955000 in chips)
+Seat 8: KALY (6020000 in chips)
+KALY: posts the ante 150000
+XIN: posts small blind 75000
+KALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RYAN [As Kd]
+Dealt to JOHN [Qs Qc]
+Dealt to LUCAS [8c 7s]
+Dealt to TAYLOR [4c 3s]
+Dealt to KAI [Jc Tc]
+Dealt to KALY [Ac Kh]
+RYAN: raises 300000 to 300000
+SLICK RIC: folds
+JOHN: raises 460000 to 460000 and is all-in
+LUCAS: folds
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: raises 5870000 to 5870000 and is all-in
+RYAN: calls 5570000
+*** FLOP *** [Ah 5d Js]
+RYAN: checks
+*** TURN *** [Ah 5d Js] [6h]
+RYAN: checks
+*** RIVER *** [Ah 5d Js 6h] [8d]
+RYAN: checks
+*** SUMMARY ***
+Board [Ah 5d Js 6h 8d]
+Seat 1: RYAN showed [As Kd]
+Seat 2: SLICK RIC
+Seat 3: JOHN showed [Qs Qc]
+Seat 4: LUCAS showed [8c 7s]
+Seat 5: TAYLOR showed [4c 3s]
+Seat 6: KAI showed [Jc Tc]
+Seat 7: XIN
+Seat 8: KALY showed [Ac Kh]
+
+PokerStars Hand #oxYnJjrqImM-0015: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 2988s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SLICK RIC (4850000 in chips)
+Seat 2: LUCAS (3060000 in chips)
+Seat 3: TAYLOR (5905000 in chips)
+Seat 4: KAI (3460000 in chips)
+Seat 5: XIN (3880000 in chips)
+Seat 6: KALY (6220000 in chips)
+Seat 7: RYAN (20015000 in chips)
+RYAN: posts the ante 150000
+KALY: posts small blind 75000
+RYAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [8s 8d]
+Dealt to KAI [5s 5d]
+Dealt to XIN [Qd 6h]
+Dealt to KALY [Ks 6c]
+Dealt to RYAN [Kh 4d]
+SLICK RIC: raises 300000 to 300000
+LUCAS: folds
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [8s 8d]
+Seat 2: LUCAS
+Seat 3: TAYLOR
+Seat 4: KAI showed [5s 5d]
+Seat 5: XIN showed [Qd 6h]
+Seat 6: KALY showed [Ks 6c]
+Seat 7: RYAN showed [Kh 4d]
+
+PokerStars Hand #oxYnJjrqImM-0016: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3077s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: LUCAS (3060000 in chips)
+Seat 2: TAYLOR (5905000 in chips)
+Seat 3: KAI (3460000 in chips)
+Seat 4: XIN (3880000 in chips)
+Seat 5: KALY (6145000 in chips)
+Seat 6: RYAN (19715000 in chips)
+Seat 7: SLICK RIC (5225000 in chips)
+SLICK RIC: posts the ante 150000
+RYAN: posts small blind 75000
+SLICK RIC: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to LUCAS [Jd 9s]
+Dealt to TAYLOR [Th 5s]
+Dealt to KAI [9h 3h]
+Dealt to XIN [Jc 2c]
+Dealt to RYAN [Tc 4c]
+Dealt to SLICK RIC [Qs Qd]
+LUCAS: raises 300000 to 300000
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: folds
+SLICK RIC: raises 1200000 to 1200000
+LUCAS: folds
+*** SUMMARY ***
+Seat 1: LUCAS showed [Jd 9s]
+Seat 2: TAYLOR showed [Th 5s]
+Seat 3: KAI showed [9h 3h]
+Seat 4: XIN showed [Jc 2c]
+Seat 5: KALY
+Seat 6: RYAN showed [Tc 4c]
+Seat 7: SLICK RIC showed [Qs Qd]
+
+PokerStars Hand #oxYnJjrqImM-0017: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3258s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: TAYLOR (5905000 in chips)
+Seat 2: KAI (3460000 in chips)
+Seat 3: XIN (3880000 in chips)
+Seat 4: KALY (6145000 in chips)
+Seat 5: RYAN (19640000 in chips)
+Seat 6: SLICK RIC (5600000 in chips)
+Seat 7: LUCAS (2760000 in chips)
+LUCAS: posts the ante 150000
+SLICK RIC: posts small blind 75000
+LUCAS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to TAYLOR [Th 7c]
+Dealt to KAI [As Js]
+Dealt to XIN [Jh 9h]
+Dealt to RYAN [7h 5h]
+Dealt to SLICK RIC [Qh 7d]
+Dealt to LUCAS [Ts 2s]
+TAYLOR: folds
+KAI: raises 325000 to 325000
+XIN: folds
+KALY: folds
+RYAN: folds
+SLICK RIC: folds
+LUCAS: folds
+*** SUMMARY ***
+Seat 1: TAYLOR showed [Th 7c]
+Seat 2: KAI showed [As Js]
+Seat 3: XIN showed [Jh 9h]
+Seat 4: KALY
+Seat 5: RYAN showed [7h 5h]
+Seat 6: SLICK RIC showed [Qh 7d]
+Seat 7: LUCAS showed [Ts 2s]
+
+PokerStars Hand #oxYnJjrqImM-0018: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3332s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: KAI (3835000 in chips)
+Seat 2: XIN (3880000 in chips)
+Seat 3: KALY (6145000 in chips)
+Seat 4: RYAN (19640000 in chips)
+Seat 5: SLICK RIC (5525000 in chips)
+Seat 6: LUCAS (2460000 in chips)
+Seat 7: TAYLOR (5905000 in chips)
+TAYLOR: posts the ante 150000
+LUCAS: posts small blind 75000
+TAYLOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to KAI [Kc 9s]
+Dealt to KALY [Tc 9c]
+Dealt to RYAN [Td 9h]
+Dealt to SLICK RIC [Jh 6h]
+Dealt to LUCAS [7d 3h]
+Dealt to TAYLOR [9d 3c]
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: raises 300000 to 300000
+SLICK RIC: folds
+LUCAS: folds
+TAYLOR: folds
+*** SUMMARY ***
+Seat 1: KAI showed [Kc 9s]
+Seat 2: XIN
+Seat 3: KALY showed [Tc 9c]
+Seat 4: RYAN showed [Td 9h]
+Seat 5: SLICK RIC showed [Jh 6h]
+Seat 6: LUCAS showed [7d 3h]
+Seat 7: TAYLOR showed [9d 3c]
+
+PokerStars Hand #oxYnJjrqImM-0019: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3392s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: XIN (3880000 in chips)
+Seat 2: KALY (6145000 in chips)
+Seat 3: RYAN (20015000 in chips)
+Seat 4: SLICK RIC (5525000 in chips)
+Seat 5: LUCAS (2385000 in chips)
+Seat 6: TAYLOR (5605000 in chips)
+Seat 7: KAI (3835000 in chips)
+KAI: posts the ante 150000
+TAYLOR: posts small blind 75000
+KAI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to XIN [4c 3c]
+Dealt to RYAN [Kd 9c]
+Dealt to LUCAS [Ah Jc]
+Dealt to TAYLOR [7d 6h]
+Dealt to KAI [Ac Th]
+XIN: folds
+KALY: folds
+RYAN: raises 300000 to 300000
+SLICK RIC: folds
+LUCAS: raises 2000000 to 2000000
+TAYLOR: folds
+KAI: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: XIN showed [4c 3c]
+Seat 2: KALY
+Seat 3: RYAN showed [Kd 9c]
+Seat 4: SLICK RIC
+Seat 5: LUCAS showed [Ah Jc]
+Seat 6: TAYLOR showed [7d 6h]
+Seat 7: KAI showed [Ac Th]
+
+PokerStars Hand #oxYnJjrqImM-0020: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3478s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: KALY (6145000 in chips)
+Seat 2: RYAN (19715000 in chips)
+Seat 3: SLICK RIC (5525000 in chips)
+Seat 4: LUCAS (3060000 in chips)
+Seat 5: TAYLOR (5530000 in chips)
+Seat 6: KAI (3535000 in chips)
+Seat 7: XIN (3880000 in chips)
+XIN: posts the ante 150000
+KAI: posts small blind 75000
+XIN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to KALY [Qs 9d]
+Dealt to RYAN [As 4d]
+Dealt to LUCAS [Th Td]
+Dealt to TAYLOR [3s 3h]
+Dealt to XIN [Ac 7d]
+KALY: folds
+RYAN: raises 300000 to 300000
+SLICK RIC: folds
+LUCAS: raises 750000 to 750000
+TAYLOR: folds
+KAI: folds
+XIN: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALY showed [Qs 9d]
+Seat 2: RYAN showed [As 4d]
+Seat 3: SLICK RIC
+Seat 4: LUCAS showed [Th Td]
+Seat 5: TAYLOR showed [3s 3h]
+Seat 6: KAI
+Seat 7: XIN showed [Ac 7d]
+
+PokerStars Hand #oxYnJjrqImM-0021: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3569s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RYAN (19415000 in chips)
+Seat 2: SLICK RIC (5525000 in chips)
+Seat 3: LUCAS (3735000 in chips)
+Seat 4: TAYLOR (5530000 in chips)
+Seat 5: KAI (3460000 in chips)
+Seat 6: XIN (3580000 in chips)
+Seat 7: KALY (6145000 in chips)
+KALY: posts the ante 150000
+XIN: posts small blind 75000
+KALY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RYAN [Qd Jd]
+Dealt to SLICK RIC [Kh 5c]
+Dealt to LUCAS [Ks 7d]
+Dealt to KAI [Ac Qc]
+Dealt to XIN [Ah 8d]
+Dealt to KALY [8h 4h]
+RYAN: raises 300000 to 300000
+SLICK RIC: folds
+LUCAS: folds
+TAYLOR: folds
+KAI: calls 300000
+XIN: raises 1300000 to 1300000
+KALY: folds
+RYAN: folds
+KAI: raises 3460000 to 3460000 and is all-in
+XIN: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [Qd Jd]
+Seat 2: SLICK RIC showed [Kh 5c]
+Seat 3: LUCAS showed [Ks 7d]
+Seat 4: TAYLOR
+Seat 5: KAI showed [Ac Qc]
+Seat 6: XIN showed [Ah 8d]
+Seat 7: KALY showed [8h 4h]
+
+PokerStars Hand #oxYnJjrqImM-0022: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3797s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SLICK RIC (5525000 in chips)
+Seat 2: LUCAS (3735000 in chips)
+Seat 3: TAYLOR (5530000 in chips)
+Seat 4: KAI (5325000 in chips)
+Seat 5: XIN (2280000 in chips)
+Seat 6: KALY (5845000 in chips)
+Seat 7: RYAN (19115000 in chips)
+RYAN: posts the ante 150000
+KALY: posts small blind 75000
+RYAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [4h 2h]
+Dealt to LUCAS [6s 5s]
+Dealt to TAYLOR [9c 4s]
+Dealt to KAI [Td 8c]
+Dealt to XIN [Jd 7c]
+Dealt to RYAN [Js 7s]
+SLICK RIC: folds
+LUCAS: folds
+TAYLOR: folds
+KAI: folds
+XIN: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [4h 2h]
+Seat 2: LUCAS showed [6s 5s]
+Seat 3: TAYLOR showed [9c 4s]
+Seat 4: KAI showed [Td 8c]
+Seat 5: XIN showed [Jd 7c]
+Seat 6: KALY
+Seat 7: RYAN showed [Js 7s]
+
+PokerStars Hand #oxYnJjrqImM-0023: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3871s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: LUCAS (3735000 in chips)
+Seat 2: TAYLOR (5530000 in chips)
+Seat 3: KAI (5325000 in chips)
+Seat 4: XIN (2280000 in chips)
+Seat 5: KALY (5770000 in chips)
+Seat 6: RYAN (19190000 in chips)
+Seat 7: SLICK RIC (5525000 in chips)
+SLICK RIC: posts the ante 150000
+RYAN: posts small blind 75000
+SLICK RIC: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to LUCAS [Kc 4d]
+Dealt to KAI [Ks 6c]
+Dealt to XIN [Tc 3c]
+Dealt to KALY [9h 8s]
+Dealt to RYAN [Kd Jd]
+Dealt to SLICK RIC [Ac Td]
+LUCAS: folds
+TAYLOR: folds
+KAI: folds
+XIN: folds
+KALY: raises 300000 to 300000
+RYAN: raises 1000000 to 1000000
+SLICK RIC: folds
+KALY: folds
+*** SUMMARY ***
+Seat 1: LUCAS showed [Kc 4d]
+Seat 2: TAYLOR
+Seat 3: KAI showed [Ks 6c]
+Seat 4: XIN showed [Tc 3c]
+Seat 5: KALY showed [9h 8s]
+Seat 6: RYAN showed [Kd Jd]
+Seat 7: SLICK RIC showed [Ac Td]
+
+PokerStars Hand #oxYnJjrqImM-0024: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 3972s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: TAYLOR (5530000 in chips)
+Seat 2: KAI (5325000 in chips)
+Seat 3: XIN (2280000 in chips)
+Seat 4: KALY (5470000 in chips)
+Seat 5: RYAN (19790000 in chips)
+Seat 6: SLICK RIC (5225000 in chips)
+Seat 7: LUCAS (3735000 in chips)
+LUCAS: posts the ante 150000
+SLICK RIC: posts small blind 75000
+LUCAS: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to TAYLOR [3h 3c]
+Dealt to KAI [9s 6d]
+Dealt to XIN [Ks Kc]
+Dealt to KALY [Qd 9h]
+Dealt to RYAN [7d 4s]
+Dealt to SLICK RIC [9c 7c]
+Dealt to LUCAS [8c 5d]
+TAYLOR: raises 300000 to 300000
+KAI: folds
+XIN: raises 900000 to 900000
+KALY: folds
+RYAN: folds
+SLICK RIC: folds
+LUCAS: folds
+TAYLOR: folds
+*** SUMMARY ***
+Seat 1: TAYLOR showed [3h 3c]
+Seat 2: KAI showed [9s 6d]
+Seat 3: XIN showed [Ks Kc]
+Seat 4: KALY showed [Qd 9h]
+Seat 5: RYAN showed [7d 4s]
+Seat 6: SLICK RIC showed [9c 7c]
+Seat 7: LUCAS showed [8c 5d]
+
+PokerStars Hand #oxYnJjrqImM-0025: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 4066s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: KAI (5325000 in chips)
+Seat 2: XIN (2955000 in chips)
+Seat 3: KALY (5470000 in chips)
+Seat 4: RYAN (19790000 in chips)
+Seat 5: SLICK RIC (5150000 in chips)
+Seat 6: LUCAS (3435000 in chips)
+Seat 7: TAYLOR (5230000 in chips)
+TAYLOR: posts the ante 150000
+LUCAS: posts small blind 75000
+TAYLOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to XIN [9d 4d]
+Dealt to KALY [7h 6c]
+Dealt to RYAN [Jd 7d]
+Dealt to SLICK RIC [Qd 6d]
+Dealt to LUCAS [7c 3s]
+Dealt to TAYLOR [9c 3c]
+KAI: folds
+XIN: folds
+KALY: folds
+RYAN: raises 300000 to 300000
+SLICK RIC: folds
+LUCAS: folds
+TAYLOR: calls 150000
+*** FLOP *** [6s 8s Tc]
+TAYLOR: checks
+RYAN: bets 550000
+TAYLOR: folds
+*** SUMMARY ***
+Board [6s 8s Tc]
+Seat 1: KAI
+Seat 2: XIN showed [9d 4d]
+Seat 3: KALY showed [7h 6c]
+Seat 4: RYAN showed [Jd 7d]
+Seat 5: SLICK RIC showed [Qd 6d]
+Seat 6: LUCAS showed [7c 3s]
+Seat 7: TAYLOR showed [9c 3c]
+
+PokerStars Hand #oxYnJjrqImM-0026: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (75000/150000) - video 4198s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: XIN (2955000 in chips)
+Seat 2: KALY (5470000 in chips)
+Seat 3: RYAN (20315000 in chips)
+Seat 4: SLICK RIC (5150000 in chips)
+Seat 5: LUCAS (3360000 in chips)
+Seat 6: TAYLOR (4780000 in chips)
+Seat 7: KAI (5325000 in chips)
+KAI: posts the ante 150000
+TAYLOR: posts small blind 75000
+KAI: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to XIN [Kd Qs]
+Dealt to KALY [Qh 2s]
+Dealt to RYAN [8s 3d]
+Dealt to SLICK RIC [7c 6s]
+Dealt to LUCAS [Ah 5h]
+Dealt to TAYLOR [9h 7d]
+XIN: raises 300000 to 300000
+KALY: folds
+RYAN: folds
+SLICK RIC: folds
+LUCAS: raises 700000 to 700000
+TAYLOR: folds
+KAI: folds
+XIN: raises 1100000 to 1100000
+LUCAS: raises 3360000 to 3360000 and is all-in
+XIN: folds
+*** SUMMARY ***
+Seat 1: XIN showed [Kd Qs]
+Seat 2: KALY showed [Qh 2s]
+Seat 3: RYAN showed [8s 3d]
+Seat 4: SLICK RIC showed [7c 6s]
+Seat 5: LUCAS showed [Ah 5h]
+Seat 6: TAYLOR showed [9h 7d]
+Seat 7: KAI
+
+PokerStars Hand #oxYnJjrqImM-0027: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 5847s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: BRANT (3400000 in chips)
+Seat 2: AARON (2300000 in chips)
+Seat 3: PAUL (3825000 in chips)
+Seat 4: RAZ3RPUP (9400000 in chips)
+Seat 5: ANIL (9975000 in chips)
+Seat 6: SIMON (4875000 in chips)
+Seat 7: TEXAS KIM (3350000 in chips)
+TEXAS KIM: posts the ante 200000
+SIMON: posts small blind 100000
+TEXAS KIM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to BRANT [Qh 6d]
+Dealt to AARON [9d 8s]
+Dealt to PAUL [7h 6c]
+Dealt to RAZ3RPUP [Tc 4s]
+Dealt to ANIL [As Kh]
+Dealt to SIMON [Ad Jh]
+Dealt to TEXAS KIM [Jc 2h]
+BRANT: folds
+AARON: folds
+PAUL: folds
+RAZ3RPUP: folds
+ANIL: raises 450000 to 450000
+SIMON: calls 350000
+TEXAS KIM: folds
+*** FLOP *** [9s 2c Ac]
+SIMON: checks
+ANIL: bets 300000
+SIMON: calls 300000
+*** TURN *** [9s 2c Ac] [Td]
+SIMON: checks
+ANIL: checks
+*** RIVER *** [9s 2c Ac Td] [7d]
+SIMON: checks
+ANIL: bets 675000
+ANIL: raises 1350000 to 1350000
+*** SUMMARY ***
+Board [9s 2c Ac Td 7d]
+Seat 1: BRANT showed [Qh 6d]
+Seat 2: AARON showed [9d 8s]
+Seat 3: PAUL showed [7h 6c]
+Seat 4: RAZ3RPUP showed [Tc 4s]
+Seat 5: ANIL showed [As Kh]
+Seat 6: SIMON showed [Ad Jh]
+Seat 7: TEXAS KIM showed [Jc 2h]
+
+PokerStars Hand #oxYnJjrqImM-0028: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 6091s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: AARON (2300000 in chips)
+Seat 2: PAUL (3825000 in chips)
+Seat 3: RAZ3RPUP (9400000 in chips)
+Seat 4: ANIL (11800000 in chips)
+Seat 5: SIMON (3450000 in chips)
+Seat 6: TEXAS KIM (2950000 in chips)
+Seat 7: BRANT (3400000 in chips)
+BRANT: posts the ante 200000
+TEXAS KIM: posts small blind 100000
+BRANT: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to AARON [9c 6s]
+Dealt to PAUL [8h 5d]
+Dealt to RAZ3RPUP [Qs 5h]
+Dealt to ANIL [Tc 2d]
+Dealt to SIMON [9h 4h]
+Dealt to TEXAS KIM [6c 5c]
+Dealt to BRANT [7s 7h]
+AARON: folds
+PAUL: folds
+RAZ3RPUP: raises 400000 to 400000
+ANIL: folds
+SIMON: folds
+TEXAS KIM: folds
+BRANT: calls 200000
+*** FLOP *** [Ah 2s 6d]
+BRANT: checks
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [Ah 2s 6d]
+Seat 1: AARON showed [9c 6s]
+Seat 2: PAUL showed [8h 5d]
+Seat 3: RAZ3RPUP showed [Qs 5h]
+Seat 4: ANIL showed [Tc 2d]
+Seat 5: SIMON showed [9h 4h]
+Seat 6: TEXAS KIM showed [6c 5c]
+Seat 7: BRANT showed [7s 7h]
+
+PokerStars Hand #oxYnJjrqImM-0029: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 6259s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: PAUL (3825000 in chips)
+Seat 2: RAZ3RPUP (10100000 in chips)
+Seat 3: ANIL (11800000 in chips)
+Seat 4: SIMON (3450000 in chips)
+Seat 5: TEXAS KIM (2850000 in chips)
+Seat 6: BRANT (2800000 in chips)
+Seat 7: AARON (2300000 in chips)
+AARON: posts the ante 200000
+BRANT: posts small blind 100000
+AARON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PAUL [Qd 2s]
+Dealt to RAZ3RPUP [Qc 3c]
+Dealt to ANIL [3d 2c]
+Dealt to SIMON [Ts 8h]
+Dealt to TEXAS KIM [7h 7d]
+Dealt to BRANT [Ks Kh]
+Dealt to AARON [Js Jh]
+PAUL: folds
+RAZ3RPUP: raises 400000 to 400000
+ANIL: folds
+SIMON: folds
+TEXAS KIM: raises 1000000 to 1000000
+BRANT: raises 2800000 to 2800000 and is all-in
+AARON: folds
+RAZ3RPUP: folds
+TEXAS KIM: folds
+*** SUMMARY ***
+Seat 1: PAUL showed [Qd 2s]
+Seat 2: RAZ3RPUP showed [Qc 3c]
+Seat 3: ANIL showed [3d 2c]
+Seat 4: SIMON showed [Ts 8h]
+Seat 5: TEXAS KIM showed [7h 7d]
+Seat 6: BRANT showed [Ks Kh]
+Seat 7: AARON showed [Js Jh]
+
+PokerStars Hand #oxYnJjrqImM-0030: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 6531s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RAZ3RPUP (9700000 in chips)
+Seat 2: ANIL (11800000 in chips)
+Seat 3: SIMON (3450000 in chips)
+Seat 4: TEXAS KIM (1850000 in chips)
+Seat 5: BRANT (4600000 in chips)
+Seat 6: AARON (1900000 in chips)
+Seat 7: PAUL (3825000 in chips)
+PAUL: posts the ante 200000
+AARON: posts small blind 100000
+PAUL: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [4h 2s]
+Dealt to ANIL [As 5d]
+Dealt to SIMON [8h 6d]
+Dealt to TEXAS KIM [4d 2d]
+Dealt to AARON [Jd 6h]
+Dealt to PAUL [Kc 3h]
+RAZ3RPUP: folds
+ANIL: raises 425000 to 425000
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+PAUL: folds
+*** SUMMARY ***
+Seat 1: RAZ3RPUP showed [4h 2s]
+Seat 2: ANIL showed [As 5d]
+Seat 3: SIMON showed [8h 6d]
+Seat 4: TEXAS KIM showed [4d 2d]
+Seat 5: BRANT
+Seat 6: AARON showed [Jd 6h]
+Seat 7: PAUL showed [Kc 3h]
+
+PokerStars Hand #oxYnJjrqImM-0031: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 6638s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: ANIL (12300000 in chips)
+Seat 2: SIMON (3450000 in chips)
+Seat 3: TEXAS KIM (1850000 in chips)
+Seat 4: BRANT (4600000 in chips)
+Seat 5: AARON (1800000 in chips)
+Seat 6: PAUL (3425000 in chips)
+Seat 7: RAZ3RPUP (9700000 in chips)
+RAZ3RPUP: posts the ante 200000
+PAUL: posts small blind 100000
+RAZ3RPUP: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ANIL [3h 2s]
+Dealt to SIMON [Ad 8c]
+Dealt to TEXAS KIM [Ah 8s]
+Dealt to BRANT [7h 5c]
+Dealt to AARON [Th 9s]
+Dealt to PAUL [9d 4d]
+Dealt to RAZ3RPUP [Qh 6c]
+ANIL: folds
+SIMON: folds
+TEXAS KIM: raises 1850000 to 1850000 and is all-in
+BRANT: folds
+AARON: calls 1800000 and is all-in
+PAUL: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [3h 2s]
+Seat 2: SIMON showed [Ad 8c]
+Seat 3: TEXAS KIM showed [Ah 8s]
+Seat 4: BRANT showed [7h 5c]
+Seat 5: AARON showed [Th 9s]
+Seat 6: PAUL showed [9d 4d]
+Seat 7: RAZ3RPUP showed [Qh 6c]
+
+PokerStars Hand #oxYnJjrqImM-0032: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 6776s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SIMON (3450000 in chips)
+Seat 2: TEXAS KIM (2350000 in chips)
+Seat 3: BRANT (4600000 in chips)
+Seat 4: AARON (1800000 in chips)
+Seat 5: PAUL (3325000 in chips)
+Seat 6: RAZ3RPUP (9300000 in chips)
+Seat 7: ANIL (12300000 in chips)
+ANIL: posts the ante 200000
+RAZ3RPUP: posts small blind 100000
+ANIL: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SIMON [Jc 9s]
+Dealt to TEXAS KIM [Ad 5h]
+Dealt to BRANT [9d 4h]
+Dealt to AARON [7d 6d]
+Dealt to PAUL [Jh 7s]
+Dealt to RAZ3RPUP [8d 5d]
+Dealt to ANIL [9c 6h]
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+PAUL: folds
+RAZ3RPUP: calls 100000
+ANIL: raises 600000 to 600000
+RAZ3RPUP: calls 400000
+*** FLOP *** [5s As 9h]
+RAZ3RPUP: checks
+ANIL: checks
+*** TURN *** [5s As 9h] [6c]
+RAZ3RPUP: checks
+ANIL: bets 400000
+RAZ3RPUP: calls 400000
+*** RIVER *** [5s As 9h 6c] [Tc]
+RAZ3RPUP: checks
+ANIL: bets 700000
+RAZ3RPUP: calls 700000
+*** SUMMARY ***
+Board [5s As 9h 6c Tc]
+Seat 1: SIMON showed [Jc 9s]
+Seat 2: TEXAS KIM showed [Ad 5h]
+Seat 3: BRANT showed [9d 4h]
+Seat 4: AARON showed [7d 6d]
+Seat 5: PAUL showed [Jh 7s]
+Seat 6: RAZ3RPUP showed [8d 5d]
+Seat 7: ANIL showed [9c 6h]
+
+PokerStars Hand #oxYnJjrqImM-0033: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 7046s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: TEXAS KIM (2350000 in chips)
+Seat 2: BRANT (4600000 in chips)
+Seat 3: AARON (1800000 in chips)
+Seat 4: PAUL (3325000 in chips)
+Seat 5: RAZ3RPUP (8300000 in chips)
+Seat 6: ANIL (13300000 in chips)
+Seat 7: SIMON (3450000 in chips)
+SIMON: posts the ante 200000
+ANIL: posts small blind 100000
+SIMON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to TEXAS KIM [5c 3h]
+Dealt to BRANT [Kd Qh]
+Dealt to AARON [Qc 3c]
+Dealt to PAUL [As 6d]
+Dealt to RAZ3RPUP [Ah 5d]
+Dealt to ANIL [Jd 2d]
+Dealt to SIMON [Ac 2h]
+TEXAS KIM: folds
+BRANT: raises 450000 to 450000
+AARON: folds
+PAUL: folds
+RAZ3RPUP: folds
+ANIL: folds
+SIMON: folds
+*** SUMMARY ***
+Seat 1: TEXAS KIM showed [5c 3h]
+Seat 2: BRANT showed [Kd Qh]
+Seat 3: AARON showed [Qc 3c]
+Seat 4: PAUL showed [As 6d]
+Seat 5: RAZ3RPUP showed [Ah 5d]
+Seat 6: ANIL showed [Jd 2d]
+Seat 7: SIMON showed [Ac 2h]
+
+PokerStars Hand #oxYnJjrqImM-0034: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 7164s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: BRANT (5100000 in chips)
+Seat 2: AARON (1800000 in chips)
+Seat 3: PAUL (3325000 in chips)
+Seat 4: RAZ3RPUP (8300000 in chips)
+Seat 5: ANIL (13200000 in chips)
+Seat 6: SIMON (3050000 in chips)
+Seat 7: TEXAS KIM (2350000 in chips)
+TEXAS KIM: posts the ante 200000
+SIMON: posts small blind 100000
+TEXAS KIM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to BRANT [6c 4s]
+Dealt to AARON [Tc 3d]
+Dealt to PAUL [7d 5d]
+Dealt to RAZ3RPUP [8c 5s]
+Dealt to ANIL [7c 4c]
+Dealt to SIMON [6d 2c]
+Dealt to TEXAS KIM [Qs 8d]
+BRANT: folds
+AARON: folds
+PAUL: folds
+RAZ3RPUP: folds
+ANIL: folds
+*** SUMMARY ***
+Seat 1: BRANT showed [6c 4s]
+Seat 2: AARON showed [Tc 3d]
+Seat 3: PAUL showed [7d 5d]
+Seat 4: RAZ3RPUP showed [8c 5s]
+Seat 5: ANIL showed [7c 4c]
+Seat 6: SIMON showed [6d 2c]
+Seat 7: TEXAS KIM showed [Qs 8d]
+
+PokerStars Hand #oxYnJjrqImM-0035: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 7251s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: AARON (1800000 in chips)
+Seat 2: PAUL (3325000 in chips)
+Seat 3: RAZ3RPUP (8300000 in chips)
+Seat 4: ANIL (13200000 in chips)
+Seat 5: SIMON (2950000 in chips)
+Seat 6: TEXAS KIM (2450000 in chips)
+Seat 7: BRANT (5100000 in chips)
+BRANT: posts the ante 200000
+TEXAS KIM: posts small blind 100000
+BRANT: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to AARON [9c 6d]
+Dealt to PAUL [Kh Tc]
+Dealt to RAZ3RPUP [Qh Th]
+Dealt to ANIL [Ks 9s]
+Dealt to SIMON [7s 5h]
+Dealt to TEXAS KIM [Ad Jd]
+Dealt to BRANT [Td 2s]
+AARON: folds
+PAUL: folds
+RAZ3RPUP: raises 400000 to 400000
+ANIL: folds
+SIMON: folds
+TEXAS KIM: raises 2450000 to 2450000 and is all-in
+BRANT: folds
+RAZ3RPUP: raises 2750000 to 2750000
+*** SUMMARY ***
+Seat 1: AARON showed [9c 6d]
+Seat 2: PAUL showed [Kh Tc]
+Seat 3: RAZ3RPUP showed [Qh Th]
+Seat 4: ANIL showed [Ks 9s]
+Seat 5: SIMON showed [7s 5h]
+Seat 6: TEXAS KIM showed [Ad Jd]
+Seat 7: BRANT showed [Td 2s]
+
+PokerStars Hand #oxYnJjrqImM-0036: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 7412s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: PAUL (3325000 in chips)
+Seat 2: RAZ3RPUP (7900000 in chips)
+Seat 3: ANIL (13200000 in chips)
+Seat 4: SIMON (2950000 in chips)
+Seat 5: TEXAS KIM (3250000 in chips)
+Seat 6: BRANT (4700000 in chips)
+Seat 7: AARON (1800000 in chips)
+AARON: posts the ante 200000
+BRANT: posts small blind 100000
+AARON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PAUL [As Ks]
+Dealt to RAZ3RPUP [9s 7s]
+Dealt to ANIL [Ah Jc]
+Dealt to SIMON [9c 8h]
+Dealt to TEXAS KIM [Ad 4s]
+Dealt to BRANT [7c 3h]
+Dealt to AARON [8s 5c]
+PAUL: raises 500000 to 500000
+RAZ3RPUP: calls 500000
+ANIL: folds
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+*** SUMMARY ***
+Seat 1: PAUL showed [As Ks]
+Seat 2: RAZ3RPUP showed [9s 7s]
+Seat 3: ANIL showed [Ah Jc]
+Seat 4: SIMON showed [9c 8h]
+Seat 5: TEXAS KIM showed [Ad 4s]
+Seat 6: BRANT showed [7c 3h]
+Seat 7: AARON showed [8s 5c]
+
+PokerStars Hand #oxYnJjrqImM-0037: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 7553s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RAZ3RPUP (7900000 in chips)
+Seat 2: ANIL (13200000 in chips)
+Seat 3: SIMON (2950000 in chips)
+Seat 4: TEXAS KIM (3250000 in chips)
+Seat 5: BRANT (4600000 in chips)
+Seat 6: AARON (1400000 in chips)
+Seat 7: PAUL (3825000 in chips)
+PAUL: posts the ante 200000
+AARON: posts small blind 100000
+PAUL: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [Ad 9s]
+Dealt to ANIL [Ts Th]
+Dealt to SIMON [Qh 8h]
+Dealt to TEXAS KIM [5d 3c]
+Dealt to BRANT [Jh 5c]
+Dealt to AARON [8s 3s]
+Dealt to PAUL [Qc Jd]
+RAZ3RPUP: raises 400000 to 400000
+ANIL: calls 400000
+SIMON: folds
+TEXAS KIM: folds
+AARON: folds
+PAUL: calls 200000
+BRANT: folds
+*** FLOP *** [Td 7c Jc]
+PAUL: checks
+RAZ3RPUP: checks
+ANIL: bets 500000
+PAUL: raises 3225000 to 3225000 and is all-in
+RAZ3RPUP: folds
+ANIL: calls 2725000
+*** TURN *** [Td 7c Jc] [4s]
+ANIL: checks
+*** RIVER *** [Td 7c Jc 4s] [4c]
+ANIL: checks
+*** SUMMARY ***
+Board [Td 7c Jc 4s 4c]
+Seat 1: RAZ3RPUP showed [Ad 9s]
+Seat 2: ANIL showed [Ts Th]
+Seat 3: SIMON showed [Qh 8h]
+Seat 4: TEXAS KIM showed [5d 3c]
+Seat 5: BRANT showed [Jh 5c]
+Seat 6: AARON showed [8s 3s]
+Seat 7: PAUL showed [Qc Jd]
+
+PokerStars Hand #oxYnJjrqImM-0038: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 8052s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: SIMON (2950000 in chips)
+Seat 2: TEXAS KIM (3250000 in chips)
+Seat 3: BRANT (4600000 in chips)
+Seat 4: AARON (1300000 in chips)
+Seat 5: RAZ3RPUP (8100000 in chips)
+Seat 6: ANIL (16925000 in chips)
+ANIL: posts the ante 200000
+RAZ3RPUP: posts small blind 100000
+ANIL: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SIMON [Qh 9h]
+Dealt to TEXAS KIM [9c 3d]
+Dealt to BRANT [Qc 7s]
+Dealt to AARON [Qd 3s]
+Dealt to RAZ3RPUP [6d 2d]
+Dealt to ANIL [9d 5c]
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [Qh 9h]
+Seat 2: TEXAS KIM showed [9c 3d]
+Seat 3: BRANT showed [Qc 7s]
+Seat 4: AARON showed [Qd 3s]
+Seat 5: RAZ3RPUP showed [6d 2d]
+Seat 6: ANIL showed [9d 5c]
+
+PokerStars Hand #oxYnJjrqImM-0039: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 8136s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TEXAS KIM (3250000 in chips)
+Seat 2: BRANT (4600000 in chips)
+Seat 3: AARON (1300000 in chips)
+Seat 4: RAZ3RPUP (8000000 in chips)
+Seat 5: ANIL (17025000 in chips)
+Seat 6: SIMON (2950000 in chips)
+SIMON: posts the ante 200000
+ANIL: posts small blind 100000
+SIMON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to TEXAS KIM [6c 2c]
+Dealt to AARON [5h 4d]
+Dealt to RAZ3RPUP [Ad Kh]
+Dealt to ANIL [Ah Qh]
+Dealt to SIMON [Ks 4s]
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+RAZ3RPUP: raises 400000 to 400000
+ANIL: raises 1100000 to 1100000
+SIMON: folds
+RAZ3RPUP: calls 700000
+*** FLOP *** [3d 9d 7s]
+ANIL: checks
+RAZ3RPUP: checks
+*** TURN *** [3d 9d 7s] [Tc]
+ANIL: bets 325000
+RAZ3RPUP: calls 325000
+*** RIVER *** [3d 9d 7s Tc] [6s]
+ANIL: checks
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [3d 9d 7s Tc 6s]
+Seat 1: TEXAS KIM showed [6c 2c]
+Seat 2: BRANT
+Seat 3: AARON showed [5h 4d]
+Seat 4: RAZ3RPUP showed [Ad Kh]
+Seat 5: ANIL showed [Ah Qh]
+Seat 6: SIMON showed [Ks 4s]
+
+PokerStars Hand #oxYnJjrqImM-0040: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 8414s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: BRANT (4600000 in chips)
+Seat 2: AARON (1300000 in chips)
+Seat 3: RAZ3RPUP (9825000 in chips)
+Seat 4: ANIL (15600000 in chips)
+Seat 5: SIMON (2550000 in chips)
+Seat 6: TEXAS KIM (3250000 in chips)
+TEXAS KIM: posts the ante 200000
+SIMON: posts small blind 100000
+TEXAS KIM: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to BRANT [8h 2d]
+Dealt to AARON [6d 5d]
+Dealt to RAZ3RPUP [Jh 5h]
+Dealt to ANIL [Kh Qs]
+Dealt to SIMON [Jc Td]
+Dealt to TEXAS KIM [Th 3d]
+BRANT: folds
+AARON: folds
+RAZ3RPUP: raises 400000 to 400000
+ANIL: calls 400000
+SIMON: folds
+TEXAS KIM: folds
+*** FLOP *** [7s 8c 9d]
+RAZ3RPUP: checks
+ANIL: bets 300000
+RAZ3RPUP: raises 1000000 to 1000000
+ANIL: folds
+*** SUMMARY ***
+Board [7s 8c 9d]
+Seat 1: BRANT showed [8h 2d]
+Seat 2: AARON showed [6d 5d]
+Seat 3: RAZ3RPUP showed [Jh 5h]
+Seat 4: ANIL showed [Kh Qs]
+Seat 5: SIMON showed [Jc Td]
+Seat 6: TEXAS KIM showed [Th 3d]
+
+PokerStars Hand #oxYnJjrqImM-0041: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 8580s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: AARON (1300000 in chips)
+Seat 2: RAZ3RPUP (11025000 in chips)
+Seat 3: ANIL (14900000 in chips)
+Seat 4: SIMON (2450000 in chips)
+Seat 5: TEXAS KIM (2850000 in chips)
+Seat 6: BRANT (4600000 in chips)
+BRANT: posts the ante 200000
+TEXAS KIM: posts small blind 100000
+BRANT: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to AARON [8d 7c]
+Dealt to RAZ3RPUP [Jc 7h]
+Dealt to ANIL [Qd 9d]
+Dealt to SIMON [Ts 6h]
+Dealt to TEXAS KIM [Ah 8c]
+AARON: folds
+RAZ3RPUP: folds
+ANIL: raises 400000 to 400000
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+*** SUMMARY ***
+Seat 1: AARON showed [8d 7c]
+Seat 2: RAZ3RPUP showed [Jc 7h]
+Seat 3: ANIL showed [Qd 9d]
+Seat 4: SIMON showed [Ts 6h]
+Seat 5: TEXAS KIM showed [Ah 8c]
+Seat 6: BRANT
+
+PokerStars Hand #oxYnJjrqImM-0042: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 8708s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RAZ3RPUP (11025000 in chips)
+Seat 2: ANIL (15400000 in chips)
+Seat 3: SIMON (2450000 in chips)
+Seat 4: TEXAS KIM (2750000 in chips)
+Seat 5: BRANT (4200000 in chips)
+Seat 6: AARON (1300000 in chips)
+AARON: posts the ante 200000
+BRANT: posts small blind 100000
+AARON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [8c 5s]
+Dealt to ANIL [9c 6h]
+Dealt to SIMON [7d 3s]
+Dealt to TEXAS KIM [Th 4d]
+Dealt to BRANT [Jd 5h]
+Dealt to AARON [Ad 5d]
+RAZ3RPUP: folds
+ANIL: folds
+SIMON: folds
+TEXAS KIM: folds
+BRANT: raises 4200000 to 4200000 and is all-in
+AARON: calls 900000 and is all-in
+*** FLOP *** [Qd Td Ac]
+*** TURN *** [Qd Td Ac] [2c]
+*** RIVER *** [Qd Td Ac 2c] [3d]
+*** SUMMARY ***
+Board [Qd Td Ac 2c 3d]
+Seat 1: RAZ3RPUP showed [8c 5s]
+Seat 2: ANIL showed [9c 6h]
+Seat 3: SIMON showed [7d 3s]
+Seat 4: TEXAS KIM showed [Th 4d]
+Seat 5: BRANT showed [Jd 5h]
+Seat 6: AARON showed [Ad 5d]
+
+PokerStars Hand #oxYnJjrqImM-0043: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 8835s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANIL (15400000 in chips)
+Seat 2: SIMON (2450000 in chips)
+Seat 3: TEXAS KIM (2750000 in chips)
+Seat 4: BRANT (3100000 in chips)
+Seat 5: AARON (2400000 in chips)
+Seat 6: RAZ3RPUP (11025000 in chips)
+RAZ3RPUP: posts the ante 200000
+AARON: posts small blind 100000
+RAZ3RPUP: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ANIL [Jc 7d]
+Dealt to SIMON [Ts 8s]
+Dealt to TEXAS KIM [Ac Jh]
+Dealt to BRANT [Tc 2s]
+Dealt to AARON [7c 5d]
+Dealt to RAZ3RPUP [Qh Qc]
+ANIL: folds
+SIMON: folds
+TEXAS KIM: raises 550000 to 550000
+BRANT: folds
+AARON: folds
+RAZ3RPUP: raises 10825000 to 10825000 and is all-in
+TEXAS KIM: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Jc 7d]
+Seat 2: SIMON showed [Ts 8s]
+Seat 3: TEXAS KIM showed [Ac Jh]
+Seat 4: BRANT showed [Tc 2s]
+Seat 5: AARON showed [7c 5d]
+Seat 6: RAZ3RPUP showed [Qh Qc]
+
+PokerStars Hand #oxYnJjrqImM-0044: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 8988s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: SIMON (2450000 in chips)
+Seat 2: TEXAS KIM (2200000 in chips)
+Seat 3: BRANT (3100000 in chips)
+Seat 4: AARON (2300000 in chips)
+Seat 5: RAZ3RPUP (11675000 in chips)
+Seat 6: ANIL (15400000 in chips)
+ANIL: posts the ante 200000
+RAZ3RPUP: posts small blind 100000
+ANIL: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SIMON [5c 3c]
+Dealt to TEXAS KIM [9c 8d]
+Dealt to BRANT [Ad 3s]
+Dealt to AARON [Qs 9d]
+Dealt to RAZ3RPUP [As Td]
+Dealt to ANIL [Ks Qd]
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+RAZ3RPUP: raises 625000 to 625000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [5c 3c]
+Seat 2: TEXAS KIM showed [9c 8d]
+Seat 3: BRANT showed [Ad 3s]
+Seat 4: AARON showed [Qs 9d]
+Seat 5: RAZ3RPUP showed [As Td]
+Seat 6: ANIL showed [Ks Qd]
+
+PokerStars Hand #oxYnJjrqImM-0045: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (100000/200000) - video 9086s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TEXAS KIM (2200000 in chips)
+Seat 2: BRANT (3100000 in chips)
+Seat 3: AARON (2300000 in chips)
+Seat 4: RAZ3RPUP (12075000 in chips)
+Seat 5: ANIL (15000000 in chips)
+Seat 6: SIMON (2450000 in chips)
+SIMON: posts the ante 200000
+ANIL: posts small blind 100000
+SIMON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to TEXAS KIM [6d 4s]
+Dealt to BRANT [8c 2h]
+Dealt to AARON [Ks 5h]
+Dealt to RAZ3RPUP [6c 4c]
+Dealt to ANIL [7s 3d]
+Dealt to SIMON [5s 3c]
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: TEXAS KIM showed [6d 4s]
+Seat 2: BRANT showed [8c 2h]
+Seat 3: AARON showed [Ks 5h]
+Seat 4: RAZ3RPUP showed [6c 4c]
+Seat 5: ANIL showed [7s 3d]
+Seat 6: SIMON showed [5s 3c]
+
+PokerStars Hand #oxYnJjrqImM-0046: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 9176s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: BRANT (3100000 in chips)
+Seat 2: AARON (2300000 in chips)
+Seat 3: RAZ3RPUP (12075000 in chips)
+Seat 4: ANIL (14900000 in chips)
+Seat 5: SIMON (2550000 in chips)
+Seat 6: TEXAS KIM (2200000 in chips)
+TEXAS KIM: posts the ante 250000
+SIMON: posts small blind 125000
+TEXAS KIM: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to BRANT [Ah Jh]
+Dealt to AARON [6d 5h]
+Dealt to RAZ3RPUP [9s 9c]
+Dealt to ANIL [Jd 7h]
+Dealt to SIMON [Kc Qc]
+Dealt to TEXAS KIM [Jc 3h]
+BRANT: raises 600000 to 600000
+AARON: folds
+RAZ3RPUP: raises 1500000 to 1500000
+ANIL: folds
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+*** SUMMARY ***
+Seat 1: BRANT showed [Ah Jh]
+Seat 2: AARON showed [6d 5h]
+Seat 3: RAZ3RPUP showed [9s 9c]
+Seat 4: ANIL showed [Jd 7h]
+Seat 5: SIMON showed [Kc Qc]
+Seat 6: TEXAS KIM showed [Jc 3h]
+
+PokerStars Hand #oxYnJjrqImM-0047: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 9294s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: AARON (2300000 in chips)
+Seat 2: RAZ3RPUP (13300000 in chips)
+Seat 3: ANIL (14900000 in chips)
+Seat 4: SIMON (2425000 in chips)
+Seat 5: TEXAS KIM (1700000 in chips)
+Seat 6: BRANT (2500000 in chips)
+BRANT: posts the ante 250000
+TEXAS KIM: posts small blind 125000
+BRANT: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to AARON [Tc 7s]
+Dealt to RAZ3RPUP [Qs 9c]
+Dealt to ANIL [Ah 7h]
+Dealt to SIMON [Ac Qh]
+Dealt to TEXAS KIM [Kh 6d]
+Dealt to BRANT [Ad 5h]
+AARON: folds
+RAZ3RPUP: raises 500000 to 500000
+ANIL: folds
+SIMON: raises 2425000 to 2425000 and is all-in
+TEXAS KIM: folds
+BRANT: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: AARON showed [Tc 7s]
+Seat 2: RAZ3RPUP showed [Qs 9c]
+Seat 3: ANIL showed [Ah 7h]
+Seat 4: SIMON showed [Ac Qh]
+Seat 5: TEXAS KIM showed [Kh 6d]
+Seat 6: BRANT showed [Ad 5h]
+
+PokerStars Hand #oxYnJjrqImM-0048: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 9444s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RAZ3RPUP (12800000 in chips)
+Seat 2: ANIL (14900000 in chips)
+Seat 3: SIMON (3550000 in chips)
+Seat 4: TEXAS KIM (1575000 in chips)
+Seat 5: BRANT (2000000 in chips)
+Seat 6: AARON (2300000 in chips)
+AARON: posts the ante 250000
+BRANT: posts small blind 125000
+AARON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [5c 2d]
+Dealt to ANIL [Th 7d]
+Dealt to SIMON [Qs 3s]
+Dealt to TEXAS KIM [Ah Ac]
+Dealt to BRANT [Jc 5d]
+Dealt to AARON [Ks 9d]
+RAZ3RPUP: folds
+ANIL: folds
+SIMON: folds
+TEXAS KIM: raises 1075000 to 1075000
+BRANT: folds
+AARON: folds
+*** SUMMARY ***
+Seat 1: RAZ3RPUP showed [5c 2d]
+Seat 2: ANIL showed [Th 7d]
+Seat 3: SIMON showed [Qs 3s]
+Seat 4: TEXAS KIM showed [Ah Ac]
+Seat 5: BRANT showed [Jc 5d]
+Seat 6: AARON showed [Ks 9d]
+
+PokerStars Hand #oxYnJjrqImM-0049: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 9604s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANIL (14900000 in chips)
+Seat 2: SIMON (3550000 in chips)
+Seat 3: TEXAS KIM (2200000 in chips)
+Seat 4: BRANT (1875000 in chips)
+Seat 5: AARON (1800000 in chips)
+Seat 6: RAZ3RPUP (12800000 in chips)
+RAZ3RPUP: posts the ante 250000
+AARON: posts small blind 125000
+RAZ3RPUP: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANIL [Kd 9s]
+Dealt to SIMON [9h 8d]
+Dealt to TEXAS KIM [6s 3d]
+Dealt to BRANT [Ks Jh]
+Dealt to AARON [Td Tc]
+Dealt to RAZ3RPUP [9d 2d]
+ANIL: folds
+SIMON: folds
+TEXAS KIM: folds
+BRANT: raises 1875000 to 1875000 and is all-in
+AARON: calls 1675000 and is all-in
+RAZ3RPUP: folds
+*** FLOP *** [Qh 5c 3h]
+*** TURN *** [Qh 5c 3h] [3s]
+*** RIVER *** [Qh 5c 3h 3s] [5d]
+*** SUMMARY ***
+Board [Qh 5c 3h 3s 5d]
+Seat 1: ANIL showed [Kd 9s]
+Seat 2: SIMON showed [9h 8d]
+Seat 3: TEXAS KIM showed [6s 3d]
+Seat 4: BRANT showed [Ks Jh]
+Seat 5: AARON showed [Td Tc]
+Seat 6: RAZ3RPUP showed [9d 2d]
+
+PokerStars Hand #oxYnJjrqImM-0050: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 9758s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: SIMON (3550000 in chips)
+Seat 2: TEXAS KIM (2200000 in chips)
+Seat 3: BRANT (75000 in chips)
+Seat 4: AARON (4100000 in chips)
+Seat 5: RAZ3RPUP (12300000 in chips)
+Seat 6: ANIL (14900000 in chips)
+ANIL: posts the ante 250000
+RAZ3RPUP: posts small blind 125000
+ANIL: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMON [5c 3h]
+Dealt to TEXAS KIM [Tc 2h]
+Dealt to BRANT [Qd 7h]
+Dealt to AARON [Jh 5h]
+Dealt to RAZ3RPUP [9d 4h]
+Dealt to ANIL [Kc 3s]
+SIMON: folds
+TEXAS KIM: folds
+BRANT: folds
+AARON: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [5c 3h]
+Seat 2: TEXAS KIM showed [Tc 2h]
+Seat 3: BRANT showed [Qd 7h]
+Seat 4: AARON showed [Jh 5h]
+Seat 5: RAZ3RPUP showed [9d 4h]
+Seat 6: ANIL showed [Kc 3s]
+
+PokerStars Hand #oxYnJjrqImM-0051: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 9826s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TEXAS KIM (2200000 in chips)
+Seat 2: BRANT (75000 in chips)
+Seat 3: AARON (4100000 in chips)
+Seat 4: RAZ3RPUP (12175000 in chips)
+Seat 5: ANIL (15025000 in chips)
+Seat 6: SIMON (3550000 in chips)
+SIMON: posts the ante 250000
+ANIL: posts small blind 125000
+SIMON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to TEXAS KIM [8s 2s]
+Dealt to BRANT [Jc 3d]
+Dealt to AARON [Ah 9s]
+Dealt to RAZ3RPUP [Qh 7c]
+Dealt to SIMON [9c 7s]
+TEXAS KIM: folds
+BRANT: folds
+AARON: raises 575000 to 575000
+ANIL: folds
+RAZ3RPUP: folds
+SIMON: folds
+*** SUMMARY ***
+Seat 1: TEXAS KIM showed [8s 2s]
+Seat 2: BRANT showed [Jc 3d]
+Seat 3: AARON showed [Ah 9s]
+Seat 4: RAZ3RPUP showed [Qh 7c]
+Seat 5: ANIL
+Seat 6: SIMON showed [9c 7s]
+
+PokerStars Hand #oxYnJjrqImM-0052: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 12040s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: ANIL (13900000 in chips)
+Seat 2: BRANT (75000 in chips)
+Seat 3: RYAN (17500000 in chips)
+Seat 4: KALYA (2950000 in chips)
+Seat 5: TEXAS KIM (1700000 in chips)
+Seat 6: SLICK RIC (7825000 in chips)
+Seat 7: RAZ3RPUP (17400000 in chips)
+Seat 8: TAYLOR (19425000 in chips)
+Seat 9: SIMON (2925000 in chips)
+SIMON: posts the ante 250000
+TAYLOR: posts small blind 125000
+SIMON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANIL [Jd 7s]
+Dealt to BRANT [Qs Qh]
+Dealt to RYAN [Kh Td]
+Dealt to KALYA [9d 4d]
+Dealt to SLICK RIC [8d 5h]
+Dealt to RAZ3RPUP [Ac Qd]
+Dealt to TAYLOR [Kc 8c]
+ANIL: folds
+BRANT: calls 75000 and is all-in
+RYAN: folds
+KALYA: folds
+TEXAS KIM: folds
+SLICK RIC: folds
+RAZ3RPUP: raises 525000 to 525000
+TAYLOR: folds
+SIMON: folds
+*** FLOP *** [4c Kd 9h]
+RAZ3RPUP: checks
+*** TURN *** [4c Kd 9h] [6h]
+RAZ3RPUP: checks
+*** RIVER *** [4c Kd 9h 6h] [Ts]
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [4c Kd 9h 6h Ts]
+Seat 1: ANIL showed [Jd 7s]
+Seat 2: BRANT showed [Qs Qh]
+Seat 3: RYAN showed [Kh Td]
+Seat 4: KALYA showed [9d 4d]
+Seat 5: TEXAS KIM
+Seat 6: SLICK RIC showed [8d 5h]
+Seat 7: RAZ3RPUP showed [Ac Qd]
+Seat 8: TAYLOR showed [Kc 8c]
+Seat 9: SIMON
+
+PokerStars Hand #oxYnJjrqImM-0053: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 12180s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: BRANT (550000 in chips)
+Seat 2: RYAN (17500000 in chips)
+Seat 3: KALYA (2950000 in chips)
+Seat 4: TEXAS KIM (1700000 in chips)
+Seat 5: SLICK RIC (7825000 in chips)
+Seat 6: RAZ3RPUP (17550000 in chips)
+Seat 7: TAYLOR (19300000 in chips)
+Seat 8: SIMON (2425000 in chips)
+Seat 9: ANIL (13900000 in chips)
+ANIL: posts the ante 250000
+SIMON: posts small blind 125000
+ANIL: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to BRANT [9d 7c]
+Dealt to RYAN [5h 3s]
+Dealt to TEXAS KIM [Qh Th]
+Dealt to RAZ3RPUP [Qs 8d]
+Dealt to TAYLOR [Kh 7s]
+Dealt to ANIL [Qc Jh]
+BRANT: folds
+RYAN: folds
+KALYA: folds
+TEXAS KIM: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 550000 to 550000
+SIMON: folds
+ANIL: calls 300000
+*** FLOP *** [Jd Ad 2s]
+ANIL: checks
+TAYLOR: bets 450000
+ANIL: calls 450000
+*** TURN *** [Jd Ad 2s] [6s]
+ANIL: checks
+TAYLOR: checks
+*** RIVER *** [Jd Ad 2s 6s] [4s]
+ANIL: checks
+TAYLOR: checks
+*** SUMMARY ***
+Board [Jd Ad 2s 6s 4s]
+Seat 1: BRANT showed [9d 7c]
+Seat 2: RYAN showed [5h 3s]
+Seat 3: KALYA
+Seat 4: TEXAS KIM showed [Qh Th]
+Seat 5: SLICK RIC
+Seat 6: RAZ3RPUP showed [Qs 8d]
+Seat 7: TAYLOR showed [Kh 7s]
+Seat 8: SIMON
+Seat 9: ANIL showed [Qc Jh]
+
+PokerStars Hand #oxYnJjrqImM-0054: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 12327s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: RYAN (17500000 in chips)
+Seat 2: KALYA (2950000 in chips)
+Seat 3: TEXAS KIM (1700000 in chips)
+Seat 4: SLICK RIC (7825000 in chips)
+Seat 5: RAZ3RPUP (17550000 in chips)
+Seat 6: TAYLOR (18300000 in chips)
+Seat 7: SIMON (2300000 in chips)
+Seat 8: ANIL (15025000 in chips)
+Seat 9: BRANT (550000 in chips)
+BRANT: posts the ante 250000
+ANIL: posts small blind 125000
+BRANT: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RYAN [Tc 8s]
+Dealt to KALYA [Qc 3d]
+Dealt to TEXAS KIM [9s 3s]
+Dealt to SLICK RIC [Ah 9c]
+Dealt to RAZ3RPUP [9d 7h]
+Dealt to TAYLOR [Ad 5h]
+Dealt to SIMON [Kd 8d]
+Dealt to ANIL [Ac 6h]
+Dealt to BRANT [Jh 9h]
+RYAN: folds
+KALYA: folds
+TEXAS KIM: folds
+SLICK RIC: raises 500000 to 500000
+RAZ3RPUP: folds
+TAYLOR: calls 500000
+SIMON: folds
+ANIL: folds
+BRANT: calls 50000 and is all-in
+*** FLOP *** [Kh 4s 6d]
+SLICK RIC: checks
+TAYLOR: checks
+*** TURN *** [Kh 4s 6d] [6s]
+SLICK RIC: checks
+TAYLOR: checks
+*** RIVER *** [Kh 4s 6d 6s] [3c]
+SLICK RIC: checks
+TAYLOR: checks
+*** SUMMARY ***
+Board [Kh 4s 6d 6s 3c]
+Seat 1: RYAN showed [Tc 8s]
+Seat 2: KALYA showed [Qc 3d]
+Seat 3: TEXAS KIM showed [9s 3s]
+Seat 4: SLICK RIC showed [Ah 9c]
+Seat 5: RAZ3RPUP showed [9d 7h]
+Seat 6: TAYLOR showed [Ad 5h]
+Seat 7: SIMON showed [Kd 8d]
+Seat 8: ANIL showed [Ac 6h]
+Seat 9: BRANT showed [Jh 9h]
+
+PokerStars Hand #oxYnJjrqImM-0055: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 12564s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TEXAS KIM (1700000 in chips)
+Seat 2: SLICK RIC (9000000 in chips)
+Seat 3: RAZ3RPUP (17550000 in chips)
+Seat 4: TAYLOR (18300000 in chips)
+Seat 5: SIMON (2300000 in chips)
+Seat 6: ANIL (14900000 in chips)
+Seat 7: RYAN (17000000 in chips)
+Seat 8: KALYA (2950000 in chips)
+KALYA: posts the ante 250000
+RYAN: posts small blind 125000
+KALYA: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to TEXAS KIM [Kh 4s]
+Dealt to SLICK RIC [9s 3c]
+Dealt to RAZ3RPUP [Js Jd]
+Dealt to TAYLOR [9d 4d]
+Dealt to ANIL [Jc 7s]
+Dealt to RYAN [8h 6d]
+Dealt to KALYA [Qs Jh]
+TEXAS KIM: folds
+SLICK RIC: folds
+RAZ3RPUP: raises 500000 to 500000
+TAYLOR: folds
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: calls 250000
+*** FLOP *** [4h 8d Qh]
+KALYA: checks
+RAZ3RPUP: bets 400000
+KALYA: raises 2200000 to 2200000 and is all-in
+RAZ3RPUP: calls 1800000
+*** TURN *** [4h 8d Qh] [7c]
+RAZ3RPUP: checks
+*** RIVER *** [4h 8d Qh 7c] [5h]
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [4h 8d Qh 7c 5h]
+Seat 1: TEXAS KIM showed [Kh 4s]
+Seat 2: SLICK RIC showed [9s 3c]
+Seat 3: RAZ3RPUP showed [Js Jd]
+Seat 4: TAYLOR showed [9d 4d]
+Seat 5: SIMON
+Seat 6: ANIL showed [Jc 7s]
+Seat 7: RYAN showed [8h 6d]
+Seat 8: KALYA showed [Qs Jh]
+
+PokerStars Hand #oxYnJjrqImM-0056: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 12726s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: SLICK RIC (9000000 in chips)
+Seat 2: RAZ3RPUP (14850000 in chips)
+Seat 3: TAYLOR (18300000 in chips)
+Seat 4: SIMON (2300000 in chips)
+Seat 5: ANIL (14900000 in chips)
+Seat 6: RYAN (16875000 in chips)
+Seat 7: KALYA (5775000 in chips)
+Seat 8: TEXAS KIM (1700000 in chips)
+TEXAS KIM: posts the ante 250000
+KALYA: posts small blind 125000
+TEXAS KIM: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [9d 8c]
+Dealt to RAZ3RPUP [Qh 9s]
+Dealt to TAYLOR [Ad Qs]
+Dealt to RYAN [As 2d]
+Dealt to KALYA [Kd Qc]
+Dealt to TEXAS KIM [Jc 2c]
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 550000 to 550000
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: calls 425000
+TEXAS KIM: folds
+*** FLOP *** [Td 4h Ah]
+KALYA: checks
+TAYLOR: bets 400000
+KALYA: calls 400000
+*** TURN *** [Td 4h Ah] [6s]
+KALYA: checks
+TAYLOR: bets 800000
+KALYA: folds
+*** SUMMARY ***
+Board [Td 4h Ah 6s]
+Seat 1: SLICK RIC showed [9d 8c]
+Seat 2: RAZ3RPUP showed [Qh 9s]
+Seat 3: TAYLOR showed [Ad Qs]
+Seat 4: SIMON
+Seat 5: ANIL
+Seat 6: RYAN showed [As 2d]
+Seat 7: KALYA showed [Kd Qc]
+Seat 8: TEXAS KIM showed [Jc 2c]
+
+PokerStars Hand #oxYnJjrqImM-0057: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 12870s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: RAZ3RPUP (14850000 in chips)
+Seat 2: TAYLOR (19750000 in chips)
+Seat 3: SIMON (2300000 in chips)
+Seat 4: ANIL (14900000 in chips)
+Seat 5: RYAN (16875000 in chips)
+Seat 6: KALYA (4825000 in chips)
+Seat 7: TEXAS KIM (1200000 in chips)
+Seat 8: SLICK RIC (9000000 in chips)
+SLICK RIC: posts the ante 250000
+TEXAS KIM: posts small blind 125000
+SLICK RIC: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [Jd 2c]
+Dealt to TAYLOR [4s 2s]
+Dealt to SIMON [9h 3d]
+Dealt to ANIL [Qd 7c]
+Dealt to RYAN [Tc 9c]
+Dealt to KALYA [Qh 2d]
+Dealt to TEXAS KIM [6h 4c]
+Dealt to SLICK RIC [Kc 3h]
+RAZ3RPUP: folds
+TAYLOR: folds
+SIMON: folds
+ANIL: folds
+RYAN: raises 500000 to 500000
+KALYA: folds
+TEXAS KIM: folds
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: RAZ3RPUP showed [Jd 2c]
+Seat 2: TAYLOR showed [4s 2s]
+Seat 3: SIMON showed [9h 3d]
+Seat 4: ANIL showed [Qd 7c]
+Seat 5: RYAN showed [Tc 9c]
+Seat 6: KALYA showed [Qh 2d]
+Seat 7: TEXAS KIM showed [6h 4c]
+Seat 8: SLICK RIC showed [Kc 3h]
+
+PokerStars Hand #oxYnJjrqImM-0058: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 12944s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: TAYLOR (19750000 in chips)
+Seat 2: SIMON (2300000 in chips)
+Seat 3: ANIL (14900000 in chips)
+Seat 4: RYAN (17500000 in chips)
+Seat 5: KALYA (4825000 in chips)
+Seat 6: TEXAS KIM (1075000 in chips)
+Seat 7: SLICK RIC (8500000 in chips)
+Seat 8: RAZ3RPUP (14850000 in chips)
+RAZ3RPUP: posts the ante 250000
+SLICK RIC: posts small blind 125000
+RAZ3RPUP: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to TAYLOR [Jd 6s]
+Dealt to SIMON [Qs 4h]
+Dealt to ANIL [Ad 2h]
+Dealt to RYAN [Qc 8d]
+Dealt to TEXAS KIM [8c 5h]
+Dealt to RAZ3RPUP [Jc 2c]
+TAYLOR: folds
+SIMON: folds
+ANIL: folds
+RYAN: raises 500000 to 500000
+KALYA: folds
+TEXAS KIM: folds
+SLICK RIC: folds
+RAZ3RPUP: calls 250000
+*** FLOP *** [3s Ts 4d]
+RAZ3RPUP: checks
+RYAN: checks
+*** TURN *** [3s Ts 4d] [5d]
+RAZ3RPUP: bets 800000
+RYAN: folds
+*** SUMMARY ***
+Board [3s Ts 4d 5d]
+Seat 1: TAYLOR showed [Jd 6s]
+Seat 2: SIMON showed [Qs 4h]
+Seat 3: ANIL showed [Ad 2h]
+Seat 4: RYAN showed [Qc 8d]
+Seat 5: KALYA
+Seat 6: TEXAS KIM showed [8c 5h]
+Seat 7: SLICK RIC
+Seat 8: RAZ3RPUP showed [Jc 2c]
+
+PokerStars Hand #oxYnJjrqImM-0059: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13084s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: SIMON (2300000 in chips)
+Seat 2: ANIL (14900000 in chips)
+Seat 3: RYAN (17000000 in chips)
+Seat 4: KALYA (4825000 in chips)
+Seat 5: TEXAS KIM (1075000 in chips)
+Seat 6: SLICK RIC (8375000 in chips)
+Seat 7: RAZ3RPUP (15475000 in chips)
+Seat 8: TAYLOR (19750000 in chips)
+TAYLOR: posts the ante 250000
+RAZ3RPUP: posts small blind 125000
+TAYLOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMON [Kc 4d]
+Dealt to RYAN [Th 3h]
+Dealt to KALYA [Qc Tc]
+Dealt to TEXAS KIM [Jc 5c]
+Dealt to RAZ3RPUP [Qs 9d]
+Dealt to TAYLOR [As Qh]
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: raises 500000 to 500000
+TEXAS KIM: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 19500000 to 19500000 and is all-in
+KALYA: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [Kc 4d]
+Seat 2: ANIL
+Seat 3: RYAN showed [Th 3h]
+Seat 4: KALYA showed [Qc Tc]
+Seat 5: TEXAS KIM showed [Jc 5c]
+Seat 6: SLICK RIC
+Seat 7: RAZ3RPUP showed [Qs 9d]
+Seat 8: TAYLOR showed [As Qh]
+
+PokerStars Hand #oxYnJjrqImM-0060: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13178s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: ANIL (14900000 in chips)
+Seat 2: RYAN (17000000 in chips)
+Seat 3: KALYA (4325000 in chips)
+Seat 4: TEXAS KIM (1075000 in chips)
+Seat 5: SLICK RIC (8375000 in chips)
+Seat 6: RAZ3RPUP (15350000 in chips)
+Seat 7: TAYLOR (20375000 in chips)
+Seat 8: SIMON (2300000 in chips)
+SIMON: posts the ante 250000
+TAYLOR: posts small blind 125000
+SIMON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANIL [6s 3d]
+Dealt to RYAN [7c 6c]
+Dealt to TEXAS KIM [Ad Jh]
+Dealt to SLICK RIC [Qh 4h]
+Dealt to RAZ3RPUP [3s 2c]
+Dealt to TAYLOR [As 7d]
+Dealt to SIMON [Td Tc]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+TEXAS KIM: raises 1075000 to 1075000 and is all-in
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: folds
+SIMON: calls 825000
+*** FLOP *** [Ks 7h 5c]
+SIMON: checks
+*** TURN *** [Ks 7h 5c] [5s]
+SIMON: checks
+*** RIVER *** [Ks 7h 5c 5s] [Kd]
+SIMON: checks
+*** SUMMARY ***
+Board [Ks 7h 5c 5s Kd]
+Seat 1: ANIL showed [6s 3d]
+Seat 2: RYAN showed [7c 6c]
+Seat 3: KALYA
+Seat 4: TEXAS KIM showed [Ad Jh]
+Seat 5: SLICK RIC showed [Qh 4h]
+Seat 6: RAZ3RPUP showed [3s 2c]
+Seat 7: TAYLOR showed [As 7d]
+Seat 8: SIMON showed [Td Tc]
+
+PokerStars Hand #oxYnJjrqImM-0061: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13326s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RYAN (17000000 in chips)
+Seat 2: KALYA (4325000 in chips)
+Seat 3: SLICK RIC (8375000 in chips)
+Seat 4: RAZ3RPUP (15350000 in chips)
+Seat 5: TAYLOR (20250000 in chips)
+Seat 6: SIMON (3500000 in chips)
+Seat 7: ANIL (14900000 in chips)
+ANIL: posts the ante 250000
+SIMON: posts small blind 125000
+ANIL: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RYAN [Jh 3h]
+Dealt to KALYA [As Js]
+Dealt to SLICK RIC [8d 3c]
+Dealt to TAYLOR [Qh 4c]
+Dealt to SIMON [5c 2c]
+Dealt to ANIL [Kd Jd]
+RYAN: folds
+KALYA: raises 550000 to 550000
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: folds
+SIMON: folds
+ANIL: calls 300000
+*** FLOP *** [Kc 9d 4d]
+ANIL: checks
+KALYA: bets 850000
+ANIL: raises 14100000 to 14100000 and is all-in
+KALYA: folds
+*** SUMMARY ***
+Board [Kc 9d 4d]
+Seat 1: RYAN showed [Jh 3h]
+Seat 2: KALYA showed [As Js]
+Seat 3: SLICK RIC showed [8d 3c]
+Seat 4: RAZ3RPUP
+Seat 5: TAYLOR showed [Qh 4c]
+Seat 6: SIMON showed [5c 2c]
+Seat 7: ANIL showed [Kd Jd]
+
+PokerStars Hand #oxYnJjrqImM-0062: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13450s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: KALYA (2925000 in chips)
+Seat 2: SLICK RIC (8375000 in chips)
+Seat 3: RAZ3RPUP (15350000 in chips)
+Seat 4: TAYLOR (20250000 in chips)
+Seat 5: SIMON (3375000 in chips)
+Seat 6: ANIL (16425000 in chips)
+Seat 7: RYAN (17000000 in chips)
+RYAN: posts the ante 250000
+ANIL: posts small blind 125000
+RYAN: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to KALYA [Kd 8d]
+Dealt to RAZ3RPUP [Jd 9c]
+Dealt to TAYLOR [Qc 9s]
+Dealt to SIMON [Qd 9d]
+Dealt to RYAN [Jc 5d]
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 550000 to 550000
+SIMON: folds
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Kd 8d]
+Seat 2: SLICK RIC
+Seat 3: RAZ3RPUP showed [Jd 9c]
+Seat 4: TAYLOR showed [Qc 9s]
+Seat 5: SIMON showed [Qd 9d]
+Seat 6: ANIL
+Seat 7: RYAN showed [Jc 5d]
+
+PokerStars Hand #oxYnJjrqImM-0063: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13511s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SLICK RIC (8375000 in chips)
+Seat 2: RAZ3RPUP (15350000 in chips)
+Seat 3: TAYLOR (20875000 in chips)
+Seat 4: SIMON (3375000 in chips)
+Seat 5: ANIL (16300000 in chips)
+Seat 6: RYAN (16500000 in chips)
+Seat 7: KALYA (2925000 in chips)
+KALYA: posts the ante 250000
+RYAN: posts small blind 125000
+KALYA: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qd 4d]
+Dealt to RAZ3RPUP [Kh Kd]
+Dealt to TAYLOR [Jd 3s]
+Dealt to SIMON [Jh 9c]
+Dealt to ANIL [9d 3h]
+Dealt to RYAN [Ad 3d]
+Dealt to KALYA [8d 7s]
+SLICK RIC: folds
+RAZ3RPUP: raises 525000 to 525000
+TAYLOR: folds
+SIMON: folds
+ANIL: folds
+RYAN: raises 2025000 to 2025000
+KALYA: folds
+RAZ3RPUP: raises 4400000 to 4400000
+RYAN: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Qd 4d]
+Seat 2: RAZ3RPUP showed [Kh Kd]
+Seat 3: TAYLOR showed [Jd 3s]
+Seat 4: SIMON showed [Jh 9c]
+Seat 5: ANIL showed [9d 3h]
+Seat 6: RYAN showed [Ad 3d]
+Seat 7: KALYA showed [8d 7s]
+
+PokerStars Hand #oxYnJjrqImM-0064: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13623s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RAZ3RPUP (17875000 in chips)
+Seat 2: TAYLOR (20875000 in chips)
+Seat 3: SIMON (3375000 in chips)
+Seat 4: ANIL (16300000 in chips)
+Seat 5: RYAN (14475000 in chips)
+Seat 6: KALYA (2425000 in chips)
+Seat 7: SLICK RIC (8375000 in chips)
+SLICK RIC: posts the ante 250000
+KALYA: posts small blind 125000
+SLICK RIC: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [7s 4s]
+Dealt to SIMON [Qh 8h]
+Dealt to ANIL [As Js]
+Dealt to RYAN [Ac 5d]
+Dealt to KALYA [8d 6h]
+Dealt to SLICK RIC [Jh 4d]
+RAZ3RPUP: folds
+TAYLOR: folds
+SIMON: folds
+ANIL: raises 650000 to 650000
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: RAZ3RPUP showed [7s 4s]
+Seat 2: TAYLOR
+Seat 3: SIMON showed [Qh 8h]
+Seat 4: ANIL showed [As Js]
+Seat 5: RYAN showed [Ac 5d]
+Seat 6: KALYA showed [8d 6h]
+Seat 7: SLICK RIC showed [Jh 4d]
+
+PokerStars Hand #oxYnJjrqImM-0065: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13695s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: TAYLOR (20875000 in chips)
+Seat 2: SIMON (3375000 in chips)
+Seat 3: ANIL (16925000 in chips)
+Seat 4: RYAN (14475000 in chips)
+Seat 5: KALYA (2300000 in chips)
+Seat 6: SLICK RIC (7875000 in chips)
+Seat 7: RAZ3RPUP (17875000 in chips)
+RAZ3RPUP: posts the ante 250000
+SLICK RIC: posts small blind 125000
+RAZ3RPUP: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to TAYLOR [As Kh]
+Dealt to SIMON [6s 4h]
+Dealt to ANIL [7d 2s]
+Dealt to RYAN [9c 7h]
+Dealt to KALYA [3d 2h]
+Dealt to SLICK RIC [Jd 7s]
+Dealt to RAZ3RPUP [9d 7c]
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+RAZ3RPUP: checks
+TAYLOR: raises 550000 to 550000
+SLICK RIC: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: TAYLOR showed [As Kh]
+Seat 2: SIMON showed [6s 4h]
+Seat 3: ANIL showed [7d 2s]
+Seat 4: RYAN showed [9c 7h]
+Seat 5: KALYA showed [3d 2h]
+Seat 6: SLICK RIC showed [Jd 7s]
+Seat 7: RAZ3RPUP showed [9d 7c]
+
+PokerStars Hand #oxYnJjrqImM-0066: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13750s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SIMON (3375000 in chips)
+Seat 2: ANIL (16925000 in chips)
+Seat 3: RYAN (14475000 in chips)
+Seat 4: KALYA (2300000 in chips)
+Seat 5: SLICK RIC (7750000 in chips)
+Seat 6: RAZ3RPUP (17375000 in chips)
+Seat 7: TAYLOR (21500000 in chips)
+TAYLOR: posts the ante 250000
+RAZ3RPUP: posts small blind 125000
+TAYLOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMON [Td 3s]
+Dealt to ANIL [Qs 9c]
+Dealt to RYAN [Qh 4c]
+Dealt to KALYA [6d 2c]
+Dealt to SLICK RIC [Ah 7h]
+Dealt to RAZ3RPUP [2s 2h]
+Dealt to TAYLOR [8c 3d]
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 550000 to 550000
+RAZ3RPUP: folds
+TAYLOR: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [Td 3s]
+Seat 2: ANIL showed [Qs 9c]
+Seat 3: RYAN showed [Qh 4c]
+Seat 4: KALYA showed [6d 2c]
+Seat 5: SLICK RIC showed [Ah 7h]
+Seat 6: RAZ3RPUP showed [2s 2h]
+Seat 7: TAYLOR showed [8c 3d]
+
+PokerStars Hand #oxYnJjrqImM-0067: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13828s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: ANIL (16925000 in chips)
+Seat 2: RYAN (14475000 in chips)
+Seat 3: KALYA (2300000 in chips)
+Seat 4: SLICK RIC (8375000 in chips)
+Seat 5: RAZ3RPUP (17250000 in chips)
+Seat 6: TAYLOR (21000000 in chips)
+Seat 7: SIMON (3375000 in chips)
+SIMON: posts the ante 250000
+TAYLOR: posts small blind 125000
+SIMON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANIL [Jd 3c]
+Dealt to RYAN [Jh 3d]
+Dealt to SLICK RIC [5d 2d]
+Dealt to RAZ3RPUP [Kd 5c]
+Dealt to TAYLOR [Td 5h]
+Dealt to SIMON [6s 5s]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: raises 500000 to 500000
+TAYLOR: folds
+SIMON: calls 250000
+*** FLOP *** [4d As Ac]
+SIMON: checks
+RAZ3RPUP: bets 250000
+SIMON: folds
+*** SUMMARY ***
+Board [4d As Ac]
+Seat 1: ANIL showed [Jd 3c]
+Seat 2: RYAN showed [Jh 3d]
+Seat 3: KALYA
+Seat 4: SLICK RIC showed [5d 2d]
+Seat 5: RAZ3RPUP showed [Kd 5c]
+Seat 6: TAYLOR showed [Td 5h]
+Seat 7: SIMON showed [6s 5s]
+
+PokerStars Hand #oxYnJjrqImM-0068: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 13931s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RYAN (14475000 in chips)
+Seat 2: KALYA (2300000 in chips)
+Seat 3: SLICK RIC (8375000 in chips)
+Seat 4: RAZ3RPUP (18125000 in chips)
+Seat 5: TAYLOR (20875000 in chips)
+Seat 6: SIMON (2625000 in chips)
+Seat 7: ANIL (16925000 in chips)
+ANIL: posts the ante 250000
+SIMON: posts small blind 125000
+ANIL: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RYAN [3d 2h]
+Dealt to SLICK RIC [6d 3h]
+Dealt to RAZ3RPUP [Kd 5s]
+Dealt to TAYLOR [Qh 2c]
+Dealt to ANIL [Qs Ts]
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 550000 to 550000
+SIMON: folds
+ANIL: calls 300000
+*** FLOP *** [7s 6s Qd]
+ANIL: checks
+TAYLOR: checks
+*** TURN *** [7s 6s Qd] [Tc]
+ANIL: bets 550000
+TAYLOR: calls 550000
+*** RIVER *** [7s 6s Qd Tc] [2d]
+ANIL: bets 2000000
+TAYLOR: raises 4000000 to 4000000
+ANIL: calls 2000000
+*** SUMMARY ***
+Board [7s 6s Qd Tc 2d]
+Seat 1: RYAN showed [3d 2h]
+Seat 2: KALYA
+Seat 3: SLICK RIC showed [6d 3h]
+Seat 4: RAZ3RPUP showed [Kd 5s]
+Seat 5: TAYLOR showed [Qh 2c]
+Seat 6: SIMON
+Seat 7: ANIL showed [Qs Ts]
+
+PokerStars Hand #oxYnJjrqImM-0069: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 14112s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: KALYA (2300000 in chips)
+Seat 2: SLICK RIC (8375000 in chips)
+Seat 3: RAZ3RPUP (18125000 in chips)
+Seat 4: TAYLOR (15775000 in chips)
+Seat 5: SIMON (2500000 in chips)
+Seat 6: ANIL (22150000 in chips)
+Seat 7: RYAN (14475000 in chips)
+RYAN: posts the ante 250000
+ANIL: posts small blind 125000
+RYAN: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to KALYA [7c 4c]
+Dealt to SLICK RIC [9d 5s]
+Dealt to RAZ3RPUP [9s 5c]
+Dealt to TAYLOR [Kh Kd]
+Dealt to SIMON [Qh 2c]
+Dealt to ANIL [8c 6c]
+Dealt to RYAN [Jc 4d]
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 550000 to 550000
+SIMON: folds
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [7c 4c]
+Seat 2: SLICK RIC showed [9d 5s]
+Seat 3: RAZ3RPUP showed [9s 5c]
+Seat 4: TAYLOR showed [Kh Kd]
+Seat 5: SIMON showed [Qh 2c]
+Seat 6: ANIL showed [8c 6c]
+Seat 7: RYAN showed [Jc 4d]
+
+PokerStars Hand #oxYnJjrqImM-0070: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 14176s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SLICK RIC (8375000 in chips)
+Seat 2: RAZ3RPUP (18125000 in chips)
+Seat 3: TAYLOR (16400000 in chips)
+Seat 4: SIMON (2500000 in chips)
+Seat 5: ANIL (22025000 in chips)
+Seat 6: RYAN (13975000 in chips)
+Seat 7: KALYA (2300000 in chips)
+KALYA: posts the ante 250000
+RYAN: posts small blind 125000
+KALYA: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [8s 3d]
+Dealt to RAZ3RPUP [Kd Qs]
+Dealt to TAYLOR [7d 5c]
+Dealt to ANIL [5h 3c]
+Dealt to RYAN [As 8d]
+Dealt to KALYA [Qd 3s]
+SLICK RIC: folds
+RAZ3RPUP: raises 525000 to 525000
+TAYLOR: folds
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [8s 3d]
+Seat 2: RAZ3RPUP showed [Kd Qs]
+Seat 3: TAYLOR showed [7d 5c]
+Seat 4: SIMON
+Seat 5: ANIL showed [5h 3c]
+Seat 6: RYAN showed [As 8d]
+Seat 7: KALYA showed [Qd 3s]
+
+PokerStars Hand #oxYnJjrqImM-0071: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 14251s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RAZ3RPUP (18750000 in chips)
+Seat 2: TAYLOR (16400000 in chips)
+Seat 3: SIMON (2500000 in chips)
+Seat 4: ANIL (22025000 in chips)
+Seat 5: RYAN (13850000 in chips)
+Seat 6: KALYA (1800000 in chips)
+Seat 7: SLICK RIC (8375000 in chips)
+SLICK RIC: posts the ante 250000
+KALYA: posts small blind 125000
+SLICK RIC: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [7s 5h]
+Dealt to TAYLOR [Qd 9h]
+Dealt to ANIL [Ks Kc]
+Dealt to RYAN [Ts 8h]
+Dealt to KALYA [Kd Th]
+Dealt to SLICK RIC [8s 7c]
+RAZ3RPUP: folds
+TAYLOR: folds
+SIMON: folds
+ANIL: raises 550000 to 550000
+RYAN: folds
+KALYA: folds
+SLICK RIC: calls 300000
+*** FLOP *** [3h Qc Ah]
+SLICK RIC: checks
+ANIL: bets 550000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [3h Qc Ah]
+Seat 1: RAZ3RPUP showed [7s 5h]
+Seat 2: TAYLOR showed [Qd 9h]
+Seat 3: SIMON
+Seat 4: ANIL showed [Ks Kc]
+Seat 5: RYAN showed [Ts 8h]
+Seat 6: KALYA showed [Kd Th]
+Seat 7: SLICK RIC showed [8s 7c]
+
+PokerStars Hand #oxYnJjrqImM-0072: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 14364s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: TAYLOR (16400000 in chips)
+Seat 2: SIMON (2500000 in chips)
+Seat 3: ANIL (22950000 in chips)
+Seat 4: RYAN (13850000 in chips)
+Seat 5: KALYA (1675000 in chips)
+Seat 6: SLICK RIC (7575000 in chips)
+Seat 7: RAZ3RPUP (18750000 in chips)
+RAZ3RPUP: posts the ante 250000
+SLICK RIC: posts small blind 125000
+RAZ3RPUP: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to TAYLOR [Kd 4d]
+Dealt to SIMON [Jh 8h]
+Dealt to ANIL [Ad 9h]
+Dealt to RYAN [9c 2c]
+Dealt to KALYA [4c 3d]
+Dealt to SLICK RIC [Td 6d]
+Dealt to RAZ3RPUP [Qd 3h]
+TAYLOR: raises 550000 to 550000
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: TAYLOR showed [Kd 4d]
+Seat 2: SIMON showed [Jh 8h]
+Seat 3: ANIL showed [Ad 9h]
+Seat 4: RYAN showed [9c 2c]
+Seat 5: KALYA showed [4c 3d]
+Seat 6: SLICK RIC showed [Td 6d]
+Seat 7: RAZ3RPUP showed [Qd 3h]
+
+PokerStars Hand #oxYnJjrqImM-0073: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 14432s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SIMON (2500000 in chips)
+Seat 2: ANIL (22950000 in chips)
+Seat 3: RYAN (13850000 in chips)
+Seat 4: KALYA (1675000 in chips)
+Seat 5: SLICK RIC (7450000 in chips)
+Seat 6: RAZ3RPUP (18250000 in chips)
+Seat 7: TAYLOR (17025000 in chips)
+TAYLOR: posts the ante 250000
+RAZ3RPUP: posts small blind 125000
+TAYLOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SIMON [8c 4s]
+Dealt to RYAN [Ac 6h]
+Dealt to KALYA [Kh 2c]
+Dealt to SLICK RIC [Ah Kd]
+Dealt to RAZ3RPUP [5h 5d]
+Dealt to TAYLOR [8s 4h]
+SIMON: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 550000 to 550000
+RAZ3RPUP: raises 1750000 to 1750000
+TAYLOR: folds
+SLICK RIC: raises 7450000 to 7450000 and is all-in
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [8c 4s]
+Seat 2: ANIL
+Seat 3: RYAN showed [Ac 6h]
+Seat 4: KALYA showed [Kh 2c]
+Seat 5: SLICK RIC showed [Ah Kd]
+Seat 6: RAZ3RPUP showed [5h 5d]
+Seat 7: TAYLOR showed [8s 4h]
+
+PokerStars Hand #oxYnJjrqImM-0074: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (125000/250000) - video 14603s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: ANIL (22950000 in chips)
+Seat 2: RYAN (13850000 in chips)
+Seat 3: KALYA (1675000 in chips)
+Seat 4: SLICK RIC (9600000 in chips)
+Seat 5: RAZ3RPUP (16500000 in chips)
+Seat 6: TAYLOR (16525000 in chips)
+Seat 7: SIMON (2500000 in chips)
+SIMON: posts the ante 250000
+TAYLOR: posts small blind 125000
+SIMON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to ANIL [9s 4h]
+Dealt to KALYA [Ad Qd]
+Dealt to SLICK RIC [Jd 6d]
+Dealt to RAZ3RPUP [Ks Jh]
+Dealt to TAYLOR [Ah 9h]
+Dealt to SIMON [Ac 7d]
+ANIL: folds
+RYAN: folds
+KALYA: raises 1675000 to 1675000 and is all-in
+SLICK RIC: folds
+RAZ3RPUP: calls 1675000
+TAYLOR: folds
+SIMON: folds
+*** FLOP *** [7c 3d 5d]
+RAZ3RPUP: checks
+*** TURN *** [7c 3d 5d] [4c]
+RAZ3RPUP: checks
+*** RIVER *** [7c 3d 5d 4c] [3c]
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [7c 3d 5d 4c 3c]
+Seat 1: ANIL showed [9s 4h]
+Seat 2: RYAN
+Seat 3: KALYA showed [Ad Qd]
+Seat 4: SLICK RIC showed [Jd 6d]
+Seat 5: RAZ3RPUP showed [Ks Jh]
+Seat 6: TAYLOR showed [Ah 9h]
+Seat 7: SIMON showed [Ac 7d]
+
+PokerStars Hand #oxYnJjrqImM-0075: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 14753s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RYAN (13850000 in chips)
+Seat 2: KALYA (3975000 in chips)
+Seat 3: SLICK RIC (9600000 in chips)
+Seat 4: RAZ3RPUP (14825000 in chips)
+Seat 5: TAYLOR (16400000 in chips)
+Seat 6: SIMON (2000000 in chips)
+Seat 7: ANIL (22950000 in chips)
+ANIL: posts the ante 300000
+SIMON: posts small blind 150000
+ANIL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RYAN [Js 4c]
+Dealt to KALYA [Ts 8d]
+Dealt to SLICK RIC [Ah 9s]
+Dealt to RAZ3RPUP [6s 6h]
+Dealt to TAYLOR [Qh Qc]
+Dealt to SIMON [Kd 9h]
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 650000 to 650000
+RAZ3RPUP: calls 650000
+TAYLOR: raises 1900000 to 1900000
+SIMON: folds
+ANIL: folds
+SLICK RIC: folds
+RAZ3RPUP: calls 1250000
+*** FLOP *** [5d Ks Jh]
+RAZ3RPUP: checks
+TAYLOR: bets 1400000
+RAZ3RPUP: folds
+*** SUMMARY ***
+Board [5d Ks Jh]
+Seat 1: RYAN showed [Js 4c]
+Seat 2: KALYA showed [Ts 8d]
+Seat 3: SLICK RIC showed [Ah 9s]
+Seat 4: RAZ3RPUP showed [6s 6h]
+Seat 5: TAYLOR showed [Qh Qc]
+Seat 6: SIMON showed [Kd 9h]
+Seat 7: ANIL
+
+PokerStars Hand #oxYnJjrqImM-0076: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 14950s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: KALYA (3975000 in chips)
+Seat 2: SLICK RIC (8950000 in chips)
+Seat 3: RAZ3RPUP (12925000 in chips)
+Seat 4: TAYLOR (19700000 in chips)
+Seat 5: SIMON (1850000 in chips)
+Seat 6: ANIL (22350000 in chips)
+Seat 7: RYAN (13850000 in chips)
+RYAN: posts the ante 300000
+ANIL: posts small blind 150000
+RYAN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to KALYA [Ad Kh]
+Dealt to SLICK RIC [Ac 9d]
+Dealt to RAZ3RPUP [9s 5s]
+Dealt to TAYLOR [8h 7c]
+Dealt to ANIL [6s 4d]
+KALYA: raises 3975000 to 3975000 and is all-in
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: folds
+SIMON: folds
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Ad Kh]
+Seat 2: SLICK RIC showed [Ac 9d]
+Seat 3: RAZ3RPUP showed [9s 5s]
+Seat 4: TAYLOR showed [8h 7c]
+Seat 5: SIMON
+Seat 6: ANIL showed [6s 4d]
+Seat 7: RYAN
+
+PokerStars Hand #oxYnJjrqImM-0077: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 15016s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: SLICK RIC (8950000 in chips)
+Seat 2: RAZ3RPUP (12925000 in chips)
+Seat 3: TAYLOR (19700000 in chips)
+Seat 4: SIMON (1850000 in chips)
+Seat 5: ANIL (22200000 in chips)
+Seat 6: RYAN (13250000 in chips)
+Seat 7: KALYA (4725000 in chips)
+KALYA: posts the ante 300000
+RYAN: posts small blind 150000
+KALYA: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [As 5d]
+Dealt to RAZ3RPUP [Ts 6d]
+Dealt to TAYLOR [Qc 6c]
+Dealt to SIMON [9s 4c]
+Dealt to RYAN [7d 7c]
+Dealt to KALYA [Ad 9d]
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 650000 to 650000
+SIMON: folds
+ANIL: folds
+RYAN: calls 500000
+KALYA: calls 350000
+*** FLOP *** [Th Ac 5h]
+RYAN: checks
+KALYA: checks
+TAYLOR: bets 800000
+RYAN: folds
+KALYA: calls 800000
+*** TURN *** [Th Ac 5h] [5c]
+KALYA: checks
+TAYLOR: bets 18250000 and is all-in
+KALYA: calls 2975000 and is all-in
+*** RIVER *** [Th Ac 5h 5c] [2s]
+*** SUMMARY ***
+Board [Th Ac 5h 5c 2s]
+Seat 1: SLICK RIC showed [As 5d]
+Seat 2: RAZ3RPUP showed [Ts 6d]
+Seat 3: TAYLOR showed [Qc 6c]
+Seat 4: SIMON showed [9s 4c]
+Seat 5: ANIL
+Seat 6: RYAN showed [7d 7c]
+Seat 7: KALYA showed [Ad 9d]
+
+PokerStars Hand #oxYnJjrqImM-0078: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 15344s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: RAZ3RPUP (12925000 in chips)
+Seat 2: TAYLOR (15275000 in chips)
+Seat 3: SIMON (1850000 in chips)
+Seat 4: ANIL (22200000 in chips)
+Seat 5: RYAN (12600000 in chips)
+Seat 6: KALYA (9800000 in chips)
+Seat 7: SLICK RIC (8950000 in chips)
+SLICK RIC: posts the ante 300000
+KALYA: posts small blind 150000
+SLICK RIC: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [Kd 8c]
+Dealt to TAYLOR [Jd 4h]
+Dealt to SIMON [9c 5h]
+Dealt to ANIL [Ad 7s]
+Dealt to RYAN [Td 2c]
+Dealt to KALYA [7c 3d]
+Dealt to SLICK RIC [7h 6d]
+RAZ3RPUP: folds
+TAYLOR: folds
+SIMON: folds
+ANIL: raises 650000 to 650000
+RYAN: folds
+KALYA: folds
+SLICK RIC: calls 350000
+*** FLOP *** [Ts 8h Ks]
+SLICK RIC: checks
+ANIL: bets 500000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [Ts 8h Ks]
+Seat 1: RAZ3RPUP showed [Kd 8c]
+Seat 2: TAYLOR showed [Jd 4h]
+Seat 3: SIMON showed [9c 5h]
+Seat 4: ANIL showed [Ad 7s]
+Seat 5: RYAN showed [Td 2c]
+Seat 6: KALYA showed [7c 3d]
+Seat 7: SLICK RIC showed [7h 6d]
+
+PokerStars Hand #oxYnJjrqImM-0079: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 15445s
+Table 'tch' 9-max Seat #5 is the button
+Seat 1: TAYLOR (15275000 in chips)
+Seat 2: SIMON (1850000 in chips)
+Seat 3: ANIL (23300000 in chips)
+Seat 4: RYAN (12600000 in chips)
+Seat 5: KALYA (9650000 in chips)
+Seat 6: SLICK RIC (8000000 in chips)
+Seat 7: RAZ3RPUP (12925000 in chips)
+RAZ3RPUP: posts the ante 300000
+SLICK RIC: posts small blind 150000
+RAZ3RPUP: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TAYLOR [As 5c]
+Dealt to SIMON [Kh Qh]
+Dealt to ANIL [Qd 3c]
+Dealt to KALYA [Jh 3s]
+Dealt to SLICK RIC [8c 3d]
+Dealt to RAZ3RPUP [Kc Th]
+TAYLOR: folds
+SIMON: raises 1850000 to 1850000 and is all-in
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: calls 1550000
+*** FLOP *** [Jc 5d 2c]
+RAZ3RPUP: checks
+*** TURN *** [Jc 5d 2c] [Tc]
+RAZ3RPUP: checks
+*** RIVER *** [Jc 5d 2c Tc] [6s]
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [Jc 5d 2c Tc 6s]
+Seat 1: TAYLOR showed [As 5c]
+Seat 2: SIMON showed [Kh Qh]
+Seat 3: ANIL showed [Qd 3c]
+Seat 4: RYAN
+Seat 5: KALYA showed [Jh 3s]
+Seat 6: SLICK RIC showed [8c 3d]
+Seat 7: RAZ3RPUP showed [Kc Th]
+
+PokerStars Hand #oxYnJjrqImM-0080: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 15586s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANIL (23300000 in chips)
+Seat 2: RYAN (12600000 in chips)
+Seat 3: KALYA (9650000 in chips)
+Seat 4: SLICK RIC (7850000 in chips)
+Seat 5: RAZ3RPUP (14925000 in chips)
+Seat 6: TAYLOR (15275000 in chips)
+TAYLOR: posts the ante 300000
+RAZ3RPUP: posts small blind 150000
+TAYLOR: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANIL [Ac 6c]
+Dealt to RYAN [9c 3d]
+Dealt to SLICK RIC [6d 4d]
+Dealt to RAZ3RPUP [Ad 2h]
+Dealt to TAYLOR [Qc 6s]
+ANIL: raises 650000 to 650000
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Ac 6c]
+Seat 2: RYAN showed [9c 3d]
+Seat 3: KALYA
+Seat 4: SLICK RIC showed [6d 4d]
+Seat 5: RAZ3RPUP showed [Ad 2h]
+Seat 6: TAYLOR showed [Qc 6s]
+
+PokerStars Hand #oxYnJjrqImM-0081: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 15649s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RYAN (12600000 in chips)
+Seat 2: KALYA (9650000 in chips)
+Seat 3: SLICK RIC (7850000 in chips)
+Seat 4: RAZ3RPUP (14775000 in chips)
+Seat 5: TAYLOR (14675000 in chips)
+Seat 6: ANIL (24050000 in chips)
+ANIL: posts the ante 300000
+TAYLOR: posts small blind 150000
+ANIL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RYAN [Jd 2h]
+Dealt to SLICK RIC [Qs 7s]
+Dealt to RAZ3RPUP [Ah 8h]
+Dealt to TAYLOR [Kd 8s]
+Dealt to ANIL [Ac 5h]
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 650000 to 650000
+RAZ3RPUP: raises 1750000 to 1750000
+TAYLOR: folds
+ANIL: folds
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [Jd 2h]
+Seat 2: KALYA
+Seat 3: SLICK RIC showed [Qs 7s]
+Seat 4: RAZ3RPUP showed [Ah 8h]
+Seat 5: TAYLOR showed [Kd 8s]
+Seat 6: ANIL showed [Ac 5h]
+
+PokerStars Hand #oxYnJjrqImM-0082: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 15749s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: KALYA (9650000 in chips)
+Seat 2: SLICK RIC (7200000 in chips)
+Seat 3: RAZ3RPUP (16175000 in chips)
+Seat 4: TAYLOR (14525000 in chips)
+Seat 5: ANIL (23450000 in chips)
+Seat 6: RYAN (12600000 in chips)
+RYAN: posts the ante 300000
+ANIL: posts small blind 150000
+RYAN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to KALYA [Js 4h]
+Dealt to SLICK RIC [4c 3d]
+Dealt to RAZ3RPUP [Ah Jh]
+Dealt to TAYLOR [Ad Kc]
+Dealt to ANIL [4d 2s]
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: raises 600000 to 600000
+TAYLOR: raises 1700000 to 1700000
+ANIL: folds
+RYAN: folds
+RAZ3RPUP: calls 1100000
+*** FLOP *** [2h Ac Qs]
+RAZ3RPUP: checks
+TAYLOR: checks
+*** TURN *** [2h Ac Qs] [Jd]
+RAZ3RPUP: bets 2200000
+TAYLOR: calls 2200000
+*** RIVER *** [2h Ac Qs Jd] [3s]
+RAZ3RPUP: bets 5300000
+TAYLOR: folds
+*** SUMMARY ***
+Board [2h Ac Qs Jd 3s]
+Seat 1: KALYA showed [Js 4h]
+Seat 2: SLICK RIC showed [4c 3d]
+Seat 3: RAZ3RPUP showed [Ah Jh]
+Seat 4: TAYLOR showed [Ad Kc]
+Seat 5: ANIL showed [4d 2s]
+Seat 6: RYAN
+
+PokerStars Hand #oxYnJjrqImM-0083: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 16165s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: SLICK RIC (7200000 in chips)
+Seat 2: RAZ3RPUP (20825000 in chips)
+Seat 3: TAYLOR (10625000 in chips)
+Seat 4: ANIL (23300000 in chips)
+Seat 5: RYAN (12000000 in chips)
+Seat 6: KALYA (9650000 in chips)
+KALYA: posts the ante 300000
+RYAN: posts small blind 150000
+KALYA: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qd 5s]
+Dealt to RAZ3RPUP [Kh 9h]
+Dealt to TAYLOR [Tc 5h]
+Dealt to RYAN [Ad 4c]
+Dealt to KALYA [7s 5d]
+SLICK RIC: folds
+RAZ3RPUP: raises 600000 to 600000
+TAYLOR: folds
+ANIL: folds
+RYAN: folds
+KALYA: calls 300000
+*** FLOP *** [2c Ah 4h]
+KALYA: checks
+RAZ3RPUP: bets 350000
+KALYA: folds
+*** SUMMARY ***
+Board [2c Ah 4h]
+Seat 1: SLICK RIC showed [Qd 5s]
+Seat 2: RAZ3RPUP showed [Kh 9h]
+Seat 3: TAYLOR showed [Tc 5h]
+Seat 4: ANIL
+Seat 5: RYAN showed [Ad 4c]
+Seat 6: KALYA showed [7s 5d]
+
+PokerStars Hand #oxYnJjrqImM-0084: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 16244s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RAZ3RPUP (21875000 in chips)
+Seat 2: TAYLOR (10625000 in chips)
+Seat 3: ANIL (23300000 in chips)
+Seat 4: RYAN (11850000 in chips)
+Seat 5: KALYA (8750000 in chips)
+Seat 6: SLICK RIC (7200000 in chips)
+SLICK RIC: posts the ante 300000
+KALYA: posts small blind 150000
+SLICK RIC: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [Ad 6s]
+Dealt to TAYLOR [Th 2h]
+Dealt to ANIL [7s 2c]
+Dealt to RYAN [Ks Kh]
+Dealt to KALYA [Jh 9d]
+Dealt to SLICK RIC [Ah 4s]
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: folds
+RYAN: raises 600000 to 600000
+KALYA: folds
+SLICK RIC: raises 2250000 to 2250000
+RYAN: raises 11850000 to 11850000 and is all-in
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: RAZ3RPUP showed [Ad 6s]
+Seat 2: TAYLOR showed [Th 2h]
+Seat 3: ANIL showed [7s 2c]
+Seat 4: RYAN showed [Ks Kh]
+Seat 5: KALYA showed [Jh 9d]
+Seat 6: SLICK RIC showed [Ah 4s]
+
+PokerStars Hand #oxYnJjrqImM-0085: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 16371s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TAYLOR (10625000 in chips)
+Seat 2: ANIL (23300000 in chips)
+Seat 3: RYAN (14550000 in chips)
+Seat 4: KALYA (8600000 in chips)
+Seat 5: SLICK RIC (4650000 in chips)
+Seat 6: RAZ3RPUP (21875000 in chips)
+RAZ3RPUP: posts the ante 300000
+SLICK RIC: posts small blind 150000
+RAZ3RPUP: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TAYLOR [7h 6c]
+Dealt to ANIL [Qh 6d]
+Dealt to RYAN [Jd 9h]
+Dealt to SLICK RIC [Kd 3h]
+Dealt to RAZ3RPUP [Kc 8c]
+TAYLOR: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: calls 150000
+RAZ3RPUP: raises 21575000 to 21575000 and is all-in
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: TAYLOR showed [7h 6c]
+Seat 2: ANIL showed [Qh 6d]
+Seat 3: RYAN showed [Jd 9h]
+Seat 4: KALYA
+Seat 5: SLICK RIC showed [Kd 3h]
+Seat 6: RAZ3RPUP showed [Kc 8c]
+
+PokerStars Hand #oxYnJjrqImM-0086: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 16451s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANIL (23300000 in chips)
+Seat 2: RYAN (14550000 in chips)
+Seat 3: KALYA (8600000 in chips)
+Seat 4: SLICK RIC (4350000 in chips)
+Seat 5: RAZ3RPUP (22175000 in chips)
+Seat 6: TAYLOR (10625000 in chips)
+TAYLOR: posts the ante 300000
+RAZ3RPUP: posts small blind 150000
+TAYLOR: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANIL [6d 4d]
+Dealt to RYAN [8d 6s]
+Dealt to KALYA [Ks 3h]
+Dealt to SLICK RIC [Ad 2d]
+Dealt to RAZ3RPUP [Ts Tc]
+Dealt to TAYLOR [Jh 2s]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 4350000 to 4350000 and is all-in
+RAZ3RPUP: calls 4200000
+TAYLOR: folds
+RAZ3RPUP: raises 8550000 to 8550000
+*** FLOP *** [9s Qd 3d]
+RAZ3RPUP: checks
+*** TURN *** [9s Qd 3d] [Ac]
+RAZ3RPUP: checks
+*** RIVER *** [9s Qd 3d Ac] [Td]
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [9s Qd 3d Ac Td]
+Seat 1: ANIL showed [6d 4d]
+Seat 2: RYAN showed [8d 6s]
+Seat 3: KALYA showed [Ks 3h]
+Seat 4: SLICK RIC showed [Ad 2d]
+Seat 5: RAZ3RPUP showed [Ts Tc]
+Seat 6: TAYLOR showed [Jh 2s]
+
+PokerStars Hand #oxYnJjrqImM-0087: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 16607s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RYAN (14550000 in chips)
+Seat 2: KALYA (8600000 in chips)
+Seat 3: SLICK RIC (9300000 in chips)
+Seat 4: RAZ3RPUP (17825000 in chips)
+Seat 5: TAYLOR (10025000 in chips)
+Seat 6: ANIL (23300000 in chips)
+ANIL: posts the ante 300000
+TAYLOR: posts small blind 150000
+ANIL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RYAN [Th 2c]
+Dealt to KALYA [Qh Qc]
+Dealt to SLICK RIC [Ts 9c]
+Dealt to RAZ3RPUP [Kc 3d]
+Dealt to TAYLOR [7h 2h]
+Dealt to ANIL [Ad 5h]
+RYAN: folds
+KALYA: raises 8600000 to 8600000 and is all-in
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [Th 2c]
+Seat 2: KALYA showed [Qh Qc]
+Seat 3: SLICK RIC showed [Ts 9c]
+Seat 4: RAZ3RPUP showed [Kc 3d]
+Seat 5: TAYLOR showed [7h 2h]
+Seat 6: ANIL showed [Ad 5h]
+
+PokerStars Hand #oxYnJjrqImM-0088: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 16712s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: KALYA (9350000 in chips)
+Seat 2: SLICK RIC (9300000 in chips)
+Seat 3: RAZ3RPUP (17825000 in chips)
+Seat 4: TAYLOR (9875000 in chips)
+Seat 5: ANIL (22700000 in chips)
+Seat 6: RYAN (14550000 in chips)
+RYAN: posts the ante 300000
+ANIL: posts small blind 150000
+RYAN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to KALYA [Kh Jh]
+Dealt to SLICK RIC [Td 5c]
+Dealt to RAZ3RPUP [Qs 2s]
+Dealt to TAYLOR [4h 2c]
+Dealt to ANIL [4d 3c]
+Dealt to RYAN [Ks Kd]
+KALYA: calls 300000
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: folds
+RYAN: raises 1800000 to 1800000
+KALYA: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Kh Jh]
+Seat 2: SLICK RIC showed [Td 5c]
+Seat 3: RAZ3RPUP showed [Qs 2s]
+Seat 4: TAYLOR showed [4h 2c]
+Seat 5: ANIL showed [4d 3c]
+Seat 6: RYAN showed [Ks Kd]
+
+PokerStars Hand #oxYnJjrqImM-0089: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 16917s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RAZ3RPUP (18575000 in chips)
+Seat 2: TAYLOR (9875000 in chips)
+Seat 3: ANIL (22550000 in chips)
+Seat 4: RYAN (14850000 in chips)
+Seat 5: KALYA (8450000 in chips)
+Seat 6: SLICK RIC (9300000 in chips)
+SLICK RIC: posts the ante 300000
+KALYA: posts small blind 150000
+SLICK RIC: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [9h 3c]
+Dealt to TAYLOR [Kh Qd]
+Dealt to ANIL [4s 3h]
+Dealt to RYAN [6d 4c]
+Dealt to KALYA [9d 8d]
+Dealt to SLICK RIC [8s 5c]
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: folds
+RYAN: folds
+KALYA: calls 150000
+SLICK RIC: raises 1100000 to 1100000
+KALYA: calls 800000
+*** FLOP *** [2s Js Ac]
+KALYA: checks
+SLICK RIC: bets 700000
+KALYA: raises 2200000 to 2200000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [2s Js Ac]
+Seat 1: RAZ3RPUP showed [9h 3c]
+Seat 2: TAYLOR showed [Kh Qd]
+Seat 3: ANIL showed [4s 3h]
+Seat 4: RYAN showed [6d 4c]
+Seat 5: KALYA showed [9d 8d]
+Seat 6: SLICK RIC showed [8s 5c]
+
+PokerStars Hand #oxYnJjrqImM-0090: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17061s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TAYLOR (9875000 in chips)
+Seat 2: ANIL (22550000 in chips)
+Seat 3: RYAN (14850000 in chips)
+Seat 4: KALYA (10550000 in chips)
+Seat 5: SLICK RIC (7200000 in chips)
+Seat 6: RAZ3RPUP (18575000 in chips)
+RAZ3RPUP: posts the ante 300000
+SLICK RIC: posts small blind 150000
+RAZ3RPUP: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TAYLOR [5h 5c]
+Dealt to ANIL [Kc 4c]
+Dealt to RYAN [3d 2c]
+Dealt to KALYA [Jh 2d]
+Dealt to SLICK RIC [9s 4d]
+Dealt to RAZ3RPUP [9h 2s]
+TAYLOR: raises 600000 to 600000
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: TAYLOR showed [5h 5c]
+Seat 2: ANIL showed [Kc 4c]
+Seat 3: RYAN showed [3d 2c]
+Seat 4: KALYA showed [Jh 2d]
+Seat 5: SLICK RIC showed [9s 4d]
+Seat 6: RAZ3RPUP showed [9h 2s]
+
+PokerStars Hand #oxYnJjrqImM-0091: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17121s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANIL (22550000 in chips)
+Seat 2: RYAN (14850000 in chips)
+Seat 3: KALYA (10550000 in chips)
+Seat 4: SLICK RIC (7050000 in chips)
+Seat 5: RAZ3RPUP (17975000 in chips)
+Seat 6: TAYLOR (10625000 in chips)
+TAYLOR: posts the ante 300000
+RAZ3RPUP: posts small blind 150000
+TAYLOR: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANIL [7s 5s]
+Dealt to RYAN [2s 2c]
+Dealt to KALYA [Th 2h]
+Dealt to SLICK RIC [Ah 4s]
+Dealt to RAZ3RPUP [Kd Ts]
+Dealt to TAYLOR [Ac 3c]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 650000 to 650000
+RAZ3RPUP: folds
+TAYLOR: calls 350000
+*** FLOP *** [6d 8h 8d]
+TAYLOR: checks
+SLICK RIC: checks
+*** TURN *** [6d 8h 8d] [3h]
+TAYLOR: checks
+SLICK RIC: checks
+*** RIVER *** [6d 8h 8d 3h] [Ad]
+TAYLOR: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [6d 8h 8d 3h Ad]
+Seat 1: ANIL showed [7s 5s]
+Seat 2: RYAN showed [2s 2c]
+Seat 3: KALYA showed [Th 2h]
+Seat 4: SLICK RIC showed [Ah 4s]
+Seat 5: RAZ3RPUP showed [Kd Ts]
+Seat 6: TAYLOR showed [Ac 3c]
+
+PokerStars Hand #oxYnJjrqImM-0092: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17301s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RYAN (14850000 in chips)
+Seat 2: KALYA (10550000 in chips)
+Seat 3: SLICK RIC (7275000 in chips)
+Seat 4: RAZ3RPUP (17825000 in chips)
+Seat 5: TAYLOR (10550000 in chips)
+Seat 6: ANIL (22550000 in chips)
+ANIL: posts the ante 300000
+TAYLOR: posts small blind 150000
+ANIL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RYAN [Ad Js]
+Dealt to KALYA [8d 3h]
+Dealt to SLICK RIC [Th Tc]
+Dealt to RAZ3RPUP [Jc 8h]
+Dealt to TAYLOR [6h 6c]
+Dealt to ANIL [Kh 2c]
+RYAN: raises 600000 to 600000
+KALYA: folds
+SLICK RIC: raises 1500000 to 1500000
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [Ad Js]
+Seat 2: KALYA showed [8d 3h]
+Seat 3: SLICK RIC showed [Th Tc]
+Seat 4: RAZ3RPUP showed [Jc 8h]
+Seat 5: TAYLOR showed [6h 6c]
+Seat 6: ANIL showed [Kh 2c]
+
+PokerStars Hand #oxYnJjrqImM-0093: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17402s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: KALYA (10550000 in chips)
+Seat 2: SLICK RIC (8625000 in chips)
+Seat 3: RAZ3RPUP (17825000 in chips)
+Seat 4: TAYLOR (10400000 in chips)
+Seat 5: ANIL (21950000 in chips)
+Seat 6: RYAN (14250000 in chips)
+RYAN: posts the ante 300000
+ANIL: posts small blind 150000
+RYAN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to KALYA [8d 4s]
+Dealt to SLICK RIC [5s 4d]
+Dealt to RAZ3RPUP [Qs 7d]
+Dealt to TAYLOR [9d 8c]
+Dealt to ANIL [4c 3d]
+Dealt to RYAN [Js 5d]
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 600000 to 600000
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [8d 4s]
+Seat 2: SLICK RIC showed [5s 4d]
+Seat 3: RAZ3RPUP showed [Qs 7d]
+Seat 4: TAYLOR showed [9d 8c]
+Seat 5: ANIL showed [4c 3d]
+Seat 6: RYAN showed [Js 5d]
+
+PokerStars Hand #oxYnJjrqImM-0094: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17470s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: SLICK RIC (8625000 in chips)
+Seat 2: RAZ3RPUP (17825000 in chips)
+Seat 3: TAYLOR (11150000 in chips)
+Seat 4: ANIL (21800000 in chips)
+Seat 5: RYAN (13650000 in chips)
+Seat 6: KALYA (10550000 in chips)
+KALYA: posts the ante 300000
+RYAN: posts small blind 150000
+KALYA: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Jh 3h]
+Dealt to RAZ3RPUP [Ks 9d]
+Dealt to ANIL [8c 6h]
+Dealt to RYAN [9c 8d]
+Dealt to KALYA [9s 5s]
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: folds
+RYAN: raises 600000 to 600000
+KALYA: calls 300000
+*** FLOP *** [6d 7d 2c]
+RYAN: bets 900000
+KALYA: folds
+*** SUMMARY ***
+Board [6d 7d 2c]
+Seat 1: SLICK RIC showed [Jh 3h]
+Seat 2: RAZ3RPUP showed [Ks 9d]
+Seat 3: TAYLOR
+Seat 4: ANIL showed [8c 6h]
+Seat 5: RYAN showed [9c 8d]
+Seat 6: KALYA showed [9s 5s]
+
+PokerStars Hand #oxYnJjrqImM-0095: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17575s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RAZ3RPUP (17825000 in chips)
+Seat 2: TAYLOR (11150000 in chips)
+Seat 3: ANIL (21800000 in chips)
+Seat 4: RYAN (14550000 in chips)
+Seat 5: KALYA (9650000 in chips)
+Seat 6: SLICK RIC (8625000 in chips)
+SLICK RIC: posts the ante 300000
+KALYA: posts small blind 150000
+SLICK RIC: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [8h 7c]
+Dealt to TAYLOR [9d 6c]
+Dealt to ANIL [7h 2c]
+Dealt to RYAN [Ah 2d]
+Dealt to SLICK RIC [Jc 7s]
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: raises 700000 to 700000
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: RAZ3RPUP showed [8h 7c]
+Seat 2: TAYLOR showed [9d 6c]
+Seat 3: ANIL showed [7h 2c]
+Seat 4: RYAN showed [Ah 2d]
+Seat 5: KALYA
+Seat 6: SLICK RIC showed [Jc 7s]
+
+PokerStars Hand #oxYnJjrqImM-0096: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17641s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TAYLOR (11150000 in chips)
+Seat 2: ANIL (22550000 in chips)
+Seat 3: RYAN (14550000 in chips)
+Seat 4: KALYA (9500000 in chips)
+Seat 5: SLICK RIC (8025000 in chips)
+Seat 6: RAZ3RPUP (17825000 in chips)
+RAZ3RPUP: posts the ante 300000
+SLICK RIC: posts small blind 150000
+RAZ3RPUP: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TAYLOR [6s 4d]
+Dealt to RYAN [Td 4c]
+Dealt to KALYA [9h 6h]
+Dealt to SLICK RIC [Ad 4s]
+Dealt to RAZ3RPUP [As 7s]
+TAYLOR: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: calls 150000
+RAZ3RPUP: checks
+*** FLOP *** [Ks 9s 5h]
+SLICK RIC: checks
+RAZ3RPUP: bets 300000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [Ks 9s 5h]
+Seat 1: TAYLOR showed [6s 4d]
+Seat 2: ANIL
+Seat 3: RYAN showed [Td 4c]
+Seat 4: KALYA showed [9h 6h]
+Seat 5: SLICK RIC showed [Ad 4s]
+Seat 6: RAZ3RPUP showed [As 7s]
+
+PokerStars Hand #oxYnJjrqImM-0097: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (150000/300000) - video 17918s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RYAN (14550000 in chips)
+Seat 2: KALYA (11650000 in chips)
+Seat 3: SLICK RIC (7725000 in chips)
+Seat 4: RAZ3RPUP (17975000 in chips)
+Seat 5: TAYLOR (10250000 in chips)
+Seat 6: ANIL (21450000 in chips)
+ANIL: posts the ante 300000
+TAYLOR: posts small blind 150000
+ANIL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to RYAN [9s 7h]
+Dealt to KALYA [7c 6d]
+Dealt to SLICK RIC [Kd Qd]
+Dealt to RAZ3RPUP [8c 5s]
+Dealt to TAYLOR [Th 7s]
+Dealt to ANIL [9c 4d]
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 650000 to 650000
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [9s 7h]
+Seat 2: KALYA showed [7c 6d]
+Seat 3: SLICK RIC showed [Kd Qd]
+Seat 4: RAZ3RPUP showed [8c 5s]
+Seat 5: TAYLOR showed [Th 7s]
+Seat 6: ANIL showed [9c 4d]
+
+PokerStars Hand #oxYnJjrqImM-0098: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 19281s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: RAZ3RPUP (14500000 in chips)
+Seat 2: TAYLOR (10100000 in chips)
+Seat 3: ANIL (20700000 in chips)
+Seat 4: RYAN (17700000 in chips)
+Seat 5: KALYA (12100000 in chips)
+Seat 6: SLICK RIC (8500000 in chips)
+SLICK RIC: posts the ante 400000
+KALYA: posts small blind 200000
+SLICK RIC: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [9d 4s]
+Dealt to TAYLOR [Qc 5d]
+Dealt to ANIL [Ac 3h]
+Dealt to RYAN [8h 6s]
+Dealt to KALYA [9c 7c]
+Dealt to SLICK RIC [Kc 8d]
+RAZ3RPUP: folds
+TAYLOR: folds
+ANIL: raises 800000 to 800000
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 2400000 to 2400000
+ANIL: raises 20700000 to 20700000 and is all-in
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: RAZ3RPUP showed [9d 4s]
+Seat 2: TAYLOR showed [Qc 5d]
+Seat 3: ANIL showed [Ac 3h]
+Seat 4: RYAN showed [8h 6s]
+Seat 5: KALYA showed [9c 7c]
+Seat 6: SLICK RIC showed [Kc 8d]
+
+PokerStars Hand #oxYnJjrqImM-0099: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 19381s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TAYLOR (10100000 in chips)
+Seat 2: ANIL (23700000 in chips)
+Seat 3: RYAN (17700000 in chips)
+Seat 4: KALYA (11900000 in chips)
+Seat 5: SLICK RIC (5700000 in chips)
+Seat 6: RAZ3RPUP (14500000 in chips)
+RAZ3RPUP: posts the ante 400000
+SLICK RIC: posts small blind 200000
+RAZ3RPUP: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to TAYLOR [8s 8h]
+Dealt to ANIL [As Ad]
+Dealt to RYAN [Kh 9c]
+Dealt to RAZ3RPUP [Td 5s]
+TAYLOR: raises 800000 to 800000
+ANIL: raises 2000000 to 2000000
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+TAYLOR: raises 10100000 to 10100000 and is all-in
+ANIL: calls 8100000
+*** FLOP *** [Jh Qh 6s]
+ANIL: checks
+*** TURN *** [Jh Qh 6s] [Js]
+ANIL: checks
+*** RIVER *** [Jh Qh 6s Js] [5h]
+ANIL: checks
+*** SUMMARY ***
+Board [Jh Qh 6s Js 5h]
+Seat 1: TAYLOR showed [8s 8h]
+Seat 2: ANIL showed [As Ad]
+Seat 3: RYAN showed [Kh 9c]
+Seat 4: KALYA
+Seat 5: SLICK RIC
+Seat 6: RAZ3RPUP showed [Td 5s]
+
+PokerStars Hand #oxYnJjrqImM-0100: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 19513s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RYAN (17700000 in chips)
+Seat 2: KALYA (11900000 in chips)
+Seat 3: SLICK RIC (5500000 in chips)
+Seat 4: RAZ3RPUP (13700000 in chips)
+Seat 5: ANIL (34800000 in chips)
+ANIL: posts the ante 400000
+RAZ3RPUP: posts small blind 200000
+ANIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RYAN [Js 4c]
+Dealt to KALYA [4s 2s]
+Dealt to SLICK RIC [6d 3c]
+Dealt to RAZ3RPUP [Qc Jc]
+Dealt to ANIL [Ks 6h]
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: calls 200000
+ANIL: checks
+*** FLOP *** [6s 7h Qh]
+RAZ3RPUP: bets 600000
+ANIL: calls 600000
+*** TURN *** [6s 7h Qh] [9c]
+RAZ3RPUP: bets 1500000
+ANIL: folds
+*** SUMMARY ***
+Board [6s 7h Qh 9c]
+Seat 1: RYAN showed [Js 4c]
+Seat 2: KALYA showed [4s 2s]
+Seat 3: SLICK RIC showed [6d 3c]
+Seat 4: RAZ3RPUP showed [Qc Jc]
+Seat 5: ANIL showed [Ks 6h]
+
+PokerStars Hand #oxYnJjrqImM-0101: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 19657s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KALYA (11900000 in chips)
+Seat 2: SLICK RIC (5500000 in chips)
+Seat 3: RAZ3RPUP (15100000 in chips)
+Seat 4: ANIL (33400000 in chips)
+Seat 5: RYAN (17700000 in chips)
+RYAN: posts the ante 400000
+ANIL: posts small blind 200000
+RYAN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to KALYA [9s 9d]
+Dealt to SLICK RIC [Qc 3h]
+Dealt to RAZ3RPUP [Ad 3d]
+Dealt to ANIL [8c 6d]
+Dealt to RYAN [Jc 5s]
+KALYA: raises 800000 to 800000
+SLICK RIC: folds
+RAZ3RPUP: raises 2200000 to 2200000
+ANIL: folds
+RYAN: folds
+KALYA: calls 1400000
+*** FLOP *** [4s 4h 2d]
+KALYA: checks
+RAZ3RPUP: bets 1400000
+KALYA: raises 4500000 to 4500000
+RAZ3RPUP: raises 12900000 to 12900000 and is all-in
+KALYA: raises 9700000 to 9700000 and is all-in
+*** SUMMARY ***
+Board [4s 4h 2d]
+Seat 1: KALYA showed [9s 9d]
+Seat 2: SLICK RIC showed [Qc 3h]
+Seat 3: RAZ3RPUP showed [Ad 3d]
+Seat 4: ANIL showed [8c 6d]
+Seat 5: RYAN showed [Jc 5s]
+
+PokerStars Hand #oxYnJjrqImM-0102: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 19948s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SLICK RIC (5500000 in chips)
+Seat 2: RAZ3RPUP (22800000 in chips)
+Seat 3: ANIL (33200000 in chips)
+Seat 4: RYAN (16900000 in chips)
+Seat 5: KALYA (5200000 in chips)
+KALYA: posts the ante 400000
+RYAN: posts small blind 200000
+KALYA: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Ad 4d]
+Dealt to RAZ3RPUP [Td 3s]
+Dealt to ANIL [Ts 5c]
+Dealt to KALYA [Kd 9s]
+SLICK RIC: raises 800000 to 800000
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: folds
+KALYA: calls 400000
+*** FLOP *** [2s Jd Jh]
+KALYA: checks
+SLICK RIC: bets 500000
+KALYA: folds
+*** SUMMARY ***
+Board [2s Jd Jh]
+Seat 1: SLICK RIC showed [Ad 4d]
+Seat 2: RAZ3RPUP showed [Td 3s]
+Seat 3: ANIL showed [Ts 5c]
+Seat 4: RYAN
+Seat 5: KALYA showed [Kd 9s]
+
+PokerStars Hand #oxYnJjrqImM-0103: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20038s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RAZ3RPUP (22800000 in chips)
+Seat 2: ANIL (33200000 in chips)
+Seat 3: RYAN (16700000 in chips)
+Seat 4: KALYA (4000000 in chips)
+Seat 5: SLICK RIC (6900000 in chips)
+SLICK RIC: posts the ante 400000
+KALYA: posts small blind 200000
+SLICK RIC: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [5s 5h]
+Dealt to ANIL [Qs 4s]
+Dealt to RYAN [Ah 7c]
+Dealt to KALYA [6d 2d]
+Dealt to SLICK RIC [8h 7s]
+RAZ3RPUP: raises 800000 to 800000
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: calls 400000
+*** FLOP *** [7h 4h Ks]
+SLICK RIC: checks
+RAZ3RPUP: bets 600000
+SLICK RIC: calls 600000
+*** TURN *** [7h 4h Ks] [Qd]
+SLICK RIC: checks
+RAZ3RPUP: checks
+*** RIVER *** [7h 4h Ks Qd] [3c]
+SLICK RIC: bets 400000
+RAZ3RPUP: calls 400000
+*** SUMMARY ***
+Board [7h 4h Ks Qd 3c]
+Seat 1: RAZ3RPUP showed [5s 5h]
+Seat 2: ANIL showed [Qs 4s]
+Seat 3: RYAN showed [Ah 7c]
+Seat 4: KALYA showed [6d 2d]
+Seat 5: SLICK RIC showed [8h 7s]
+
+PokerStars Hand #oxYnJjrqImM-0104: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20244s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: ANIL (33200000 in chips)
+Seat 2: RYAN (16700000 in chips)
+Seat 3: KALYA (3800000 in chips)
+Seat 4: SLICK RIC (8900000 in chips)
+Seat 5: RAZ3RPUP (21000000 in chips)
+RAZ3RPUP: posts the ante 400000
+SLICK RIC: posts small blind 200000
+RAZ3RPUP: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANIL [9h 5h]
+Dealt to RYAN [As Ac]
+Dealt to KALYA [Td 7h]
+Dealt to SLICK RIC [6c 3s]
+Dealt to RAZ3RPUP [Th 5d]
+ANIL: raises 800000 to 800000
+RYAN: raises 2200000 to 2200000
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+ANIL: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [9h 5h]
+Seat 2: RYAN showed [As Ac]
+Seat 3: KALYA showed [Td 7h]
+Seat 4: SLICK RIC showed [6c 3s]
+Seat 5: RAZ3RPUP showed [Th 5d]
+
+PokerStars Hand #oxYnJjrqImM-0105: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20320s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RYAN (18500000 in chips)
+Seat 2: KALYA (3800000 in chips)
+Seat 3: SLICK RIC (8700000 in chips)
+Seat 4: RAZ3RPUP (20200000 in chips)
+Seat 5: ANIL (32400000 in chips)
+ANIL: posts the ante 400000
+RAZ3RPUP: posts small blind 200000
+ANIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RYAN [Ks 8d]
+Dealt to KALYA [Ah 4h]
+Dealt to SLICK RIC [Kh 2d]
+Dealt to RAZ3RPUP [7c 4c]
+Dealt to ANIL [8h 7h]
+RYAN: folds
+KALYA: raises 3800000 to 3800000 and is all-in
+SLICK RIC: folds
+RAZ3RPUP: folds
+ANIL: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [Ks 8d]
+Seat 2: KALYA showed [Ah 4h]
+Seat 3: SLICK RIC showed [Kh 2d]
+Seat 4: RAZ3RPUP showed [7c 4c]
+Seat 5: ANIL showed [8h 7h]
+
+PokerStars Hand #oxYnJjrqImM-0106: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20378s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KALYA (4800000 in chips)
+Seat 2: SLICK RIC (8700000 in chips)
+Seat 3: RAZ3RPUP (20000000 in chips)
+Seat 4: ANIL (31600000 in chips)
+Seat 5: RYAN (18500000 in chips)
+RYAN: posts the ante 400000
+ANIL: posts small blind 200000
+RYAN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to KALYA [Jd 7h]
+Dealt to SLICK RIC [Qs 7d]
+Dealt to RAZ3RPUP [5h 5c]
+Dealt to ANIL [7s 6d]
+Dealt to RYAN [Qh 3s]
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: raises 800000 to 800000
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Jd 7h]
+Seat 2: SLICK RIC showed [Qs 7d]
+Seat 3: RAZ3RPUP showed [5h 5c]
+Seat 4: ANIL showed [7s 6d]
+Seat 5: RYAN showed [Qh 3s]
+
+PokerStars Hand #oxYnJjrqImM-0107: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20443s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SLICK RIC (8700000 in chips)
+Seat 2: RAZ3RPUP (21000000 in chips)
+Seat 3: ANIL (31400000 in chips)
+Seat 4: RYAN (17700000 in chips)
+Seat 5: KALYA (4800000 in chips)
+KALYA: posts the ante 400000
+RYAN: posts small blind 200000
+KALYA: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [5h 2c]
+Dealt to RAZ3RPUP [Kh Qh]
+Dealt to ANIL [9c 5c]
+Dealt to KALYA [Ts Th]
+SLICK RIC: folds
+RAZ3RPUP: raises 800000 to 800000
+ANIL: folds
+RYAN: folds
+KALYA: raises 4400000 to 4400000 and is all-in
+RAZ3RPUP: calls 3600000
+*** FLOP *** [Ks Td 9d]
+RAZ3RPUP: checks
+*** TURN *** [Ks Td 9d] [7s]
+RAZ3RPUP: checks
+*** RIVER *** [Ks Td 9d 7s] [5d]
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [Ks Td 9d 7s 5d]
+Seat 1: SLICK RIC showed [5h 2c]
+Seat 2: RAZ3RPUP showed [Kh Qh]
+Seat 3: ANIL showed [9c 5c]
+Seat 4: RYAN
+Seat 5: KALYA showed [Ts Th]
+
+PokerStars Hand #oxYnJjrqImM-0108: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20550s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RAZ3RPUP (16600000 in chips)
+Seat 2: ANIL (31400000 in chips)
+Seat 3: RYAN (17500000 in chips)
+Seat 4: KALYA (9400000 in chips)
+Seat 5: SLICK RIC (8700000 in chips)
+SLICK RIC: posts the ante 400000
+KALYA: posts small blind 200000
+SLICK RIC: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [Ts 2h]
+Dealt to RYAN [As Kd]
+Dealt to KALYA [Tc 2s]
+Dealt to SLICK RIC [Qd 9h]
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: raises 800000 to 800000
+KALYA: folds
+SLICK RIC: calls 400000
+*** FLOP *** [6c Qh 9s]
+SLICK RIC: checks
+RYAN: bets 500000
+SLICK RIC: raises 1800000 to 1800000
+RYAN: calls 1300000
+*** TURN *** [6c Qh 9s] [9c]
+SLICK RIC: checks
+RYAN: checks
+*** RIVER *** [6c Qh 9s 9c] [Ac]
+SLICK RIC: bets 5600000
+RYAN: calls 5600000
+*** SUMMARY ***
+Board [6c Qh 9s 9c Ac]
+Seat 1: RAZ3RPUP showed [Ts 2h]
+Seat 2: ANIL
+Seat 3: RYAN showed [As Kd]
+Seat 4: KALYA showed [Tc 2s]
+Seat 5: SLICK RIC showed [Qd 9h]
+
+PokerStars Hand #oxYnJjrqImM-0109: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20882s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: ANIL (31400000 in chips)
+Seat 2: RYAN (9300000 in chips)
+Seat 3: KALYA (9200000 in chips)
+Seat 4: SLICK RIC (17100000 in chips)
+Seat 5: RAZ3RPUP (16600000 in chips)
+RAZ3RPUP: posts the ante 400000
+SLICK RIC: posts small blind 200000
+RAZ3RPUP: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANIL [Kd 5s]
+Dealt to RYAN [As 8s]
+Dealt to KALYA [Qc 3h]
+Dealt to SLICK RIC [Kh 7s]
+Dealt to RAZ3RPUP [5h 2c]
+ANIL: folds
+RYAN: raises 800000 to 800000
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Kd 5s]
+Seat 2: RYAN showed [As 8s]
+Seat 3: KALYA showed [Qc 3h]
+Seat 4: SLICK RIC showed [Kh 7s]
+Seat 5: RAZ3RPUP showed [5h 2c]
+
+PokerStars Hand #oxYnJjrqImM-0110: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 20952s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RYAN (10300000 in chips)
+Seat 2: KALYA (9200000 in chips)
+Seat 3: SLICK RIC (16900000 in chips)
+Seat 4: RAZ3RPUP (15800000 in chips)
+Seat 5: ANIL (31400000 in chips)
+ANIL: posts the ante 400000
+RAZ3RPUP: posts small blind 200000
+ANIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RYAN [3c 2h]
+Dealt to SLICK RIC [Ks 2s]
+Dealt to RAZ3RPUP [Ts 8c]
+Dealt to ANIL [Kd Jc]
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 900000 to 900000
+RAZ3RPUP: folds
+ANIL: calls 500000
+*** FLOP *** [8d Ad 9s]
+ANIL: checks
+SLICK RIC: checks
+*** TURN *** [8d Ad 9s] [8s]
+ANIL: bets 500000
+SLICK RIC: raises 1800000 to 1800000
+ANIL: folds
+*** SUMMARY ***
+Board [8d Ad 9s 8s]
+Seat 1: RYAN showed [3c 2h]
+Seat 2: KALYA
+Seat 3: SLICK RIC showed [Ks 2s]
+Seat 4: RAZ3RPUP showed [Ts 8c]
+Seat 5: ANIL showed [Kd Jc]
+
+PokerStars Hand #oxYnJjrqImM-0111: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21092s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KALYA (9200000 in chips)
+Seat 2: SLICK RIC (18900000 in chips)
+Seat 3: RAZ3RPUP (15600000 in chips)
+Seat 4: ANIL (29600000 in chips)
+Seat 5: RYAN (10300000 in chips)
+RYAN: posts the ante 400000
+ANIL: posts small blind 200000
+RYAN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to KALYA [Ac Kh]
+Dealt to SLICK RIC [9c 4s]
+Dealt to RAZ3RPUP [Jd 6h]
+Dealt to ANIL [4d 3h]
+Dealt to RYAN [Ah 9h]
+KALYA: raises 9200000 to 9200000 and is all-in
+SLICK RIC: folds
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Ac Kh]
+Seat 2: SLICK RIC showed [9c 4s]
+Seat 3: RAZ3RPUP showed [Jd 6h]
+Seat 4: ANIL showed [4d 3h]
+Seat 5: RYAN showed [Ah 9h]
+
+PokerStars Hand #oxYnJjrqImM-0112: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21149s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SLICK RIC (18900000 in chips)
+Seat 2: RAZ3RPUP (15600000 in chips)
+Seat 3: ANIL (29400000 in chips)
+Seat 4: RYAN (9500000 in chips)
+Seat 5: KALYA (10200000 in chips)
+KALYA: posts the ante 400000
+RYAN: posts small blind 200000
+KALYA: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [8c 4s]
+Dealt to RAZ3RPUP [7s 3d]
+Dealt to ANIL [5d 2c]
+Dealt to RYAN [Qd 8d]
+Dealt to KALYA [Ah Ks]
+SLICK RIC: folds
+RAZ3RPUP: folds
+ANIL: raises 800000 to 800000
+RYAN: folds
+KALYA: raises 9800000 to 9800000 and is all-in
+ANIL: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [8c 4s]
+Seat 2: RAZ3RPUP showed [7s 3d]
+Seat 3: ANIL showed [5d 2c]
+Seat 4: RYAN showed [Qd 8d]
+Seat 5: KALYA showed [Ah Ks]
+
+PokerStars Hand #oxYnJjrqImM-0113: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21222s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RAZ3RPUP (15600000 in chips)
+Seat 2: ANIL (28600000 in chips)
+Seat 3: RYAN (9300000 in chips)
+Seat 4: KALYA (11200000 in chips)
+Seat 5: SLICK RIC (18900000 in chips)
+SLICK RIC: posts the ante 400000
+KALYA: posts small blind 200000
+SLICK RIC: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [Ks 9c]
+Dealt to RYAN [Qh 9d]
+Dealt to KALYA [6c 5h]
+Dealt to SLICK RIC [Kc 2s]
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: folds
+KALYA: calls 200000
+SLICK RIC: checks
+*** FLOP *** [Jd 8s Td]
+KALYA: checks
+SLICK RIC: checks
+*** TURN *** [Jd 8s Td] [6h]
+KALYA: checks
+SLICK RIC: checks
+*** RIVER *** [Jd 8s Td 6h] [3c]
+KALYA: checks
+SLICK RIC: bets 2200000
+KALYA: folds
+*** SUMMARY ***
+Board [Jd 8s Td 6h 3c]
+Seat 1: RAZ3RPUP showed [Ks 9c]
+Seat 2: ANIL
+Seat 3: RYAN showed [Qh 9d]
+Seat 4: KALYA showed [6c 5h]
+Seat 5: SLICK RIC showed [Kc 2s]
+
+PokerStars Hand #oxYnJjrqImM-0114: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21373s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: ANIL (28600000 in chips)
+Seat 2: RYAN (9300000 in chips)
+Seat 3: KALYA (10800000 in chips)
+Seat 4: SLICK RIC (19300000 in chips)
+Seat 5: RAZ3RPUP (15600000 in chips)
+RAZ3RPUP: posts the ante 400000
+SLICK RIC: posts small blind 200000
+RAZ3RPUP: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANIL [5h 4h]
+Dealt to RYAN [Jc 4d]
+Dealt to KALYA [8c 5d]
+Dealt to SLICK RIC [Kc 7d]
+Dealt to RAZ3RPUP [Td 3h]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 1400000 to 1400000
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [5h 4h]
+Seat 2: RYAN showed [Jc 4d]
+Seat 3: KALYA showed [8c 5d]
+Seat 4: SLICK RIC showed [Kc 7d]
+Seat 5: RAZ3RPUP showed [Td 3h]
+
+PokerStars Hand #oxYnJjrqImM-0115: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21440s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RYAN (9300000 in chips)
+Seat 2: KALYA (10800000 in chips)
+Seat 3: SLICK RIC (20100000 in chips)
+Seat 4: RAZ3RPUP (14800000 in chips)
+Seat 5: ANIL (28600000 in chips)
+ANIL: posts the ante 400000
+RAZ3RPUP: posts small blind 200000
+ANIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RYAN [Qh 9c]
+Dealt to SLICK RIC [Jc 4d]
+Dealt to RAZ3RPUP [5d 3s]
+Dealt to ANIL [Jd 9s]
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: calls 200000
+ANIL: checks
+*** FLOP *** [7c 5h 3h]
+RAZ3RPUP: bets 1000000
+ANIL: folds
+*** SUMMARY ***
+Board [7c 5h 3h]
+Seat 1: RYAN showed [Qh 9c]
+Seat 2: KALYA
+Seat 3: SLICK RIC showed [Jc 4d]
+Seat 4: RAZ3RPUP showed [5d 3s]
+Seat 5: ANIL showed [Jd 9s]
+
+PokerStars Hand #oxYnJjrqImM-0116: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21529s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KALYA (10800000 in chips)
+Seat 2: SLICK RIC (20100000 in chips)
+Seat 3: RAZ3RPUP (15600000 in chips)
+Seat 4: ANIL (27800000 in chips)
+Seat 5: RYAN (9300000 in chips)
+RYAN: posts the ante 400000
+ANIL: posts small blind 200000
+RYAN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to KALYA [Qh 3c]
+Dealt to SLICK RIC [Ac 5c]
+Dealt to RAZ3RPUP [9s 6c]
+Dealt to ANIL [Ks 8d]
+Dealt to RYAN [5s 2s]
+KALYA: folds
+SLICK RIC: raises 800000 to 800000
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Qh 3c]
+Seat 2: SLICK RIC showed [Ac 5c]
+Seat 3: RAZ3RPUP showed [9s 6c]
+Seat 4: ANIL showed [Ks 8d]
+Seat 5: RYAN showed [5s 2s]
+
+PokerStars Hand #oxYnJjrqImM-0117: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21595s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SLICK RIC (21100000 in chips)
+Seat 2: RAZ3RPUP (15600000 in chips)
+Seat 3: ANIL (27600000 in chips)
+Seat 4: RYAN (8500000 in chips)
+Seat 5: KALYA (10800000 in chips)
+KALYA: posts the ante 400000
+RYAN: posts small blind 200000
+KALYA: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qd 4s]
+Dealt to RAZ3RPUP [Kc Ts]
+Dealt to ANIL [5s 2h]
+Dealt to RYAN [Kd 6d]
+Dealt to KALYA [Ah 8d]
+SLICK RIC: folds
+RAZ3RPUP: raises 800000 to 800000
+ANIL: folds
+RYAN: folds
+KALYA: calls 400000
+*** FLOP *** [2d 6s Jc]
+KALYA: checks
+RAZ3RPUP: bets 600000
+KALYA: calls 600000
+*** TURN *** [2d 6s Jc] [Js]
+KALYA: checks
+RAZ3RPUP: checks
+*** RIVER *** [2d 6s Jc Js] [3h]
+KALYA: bets 1300000
+RAZ3RPUP: folds
+*** SUMMARY ***
+Board [2d 6s Jc Js 3h]
+Seat 1: SLICK RIC showed [Qd 4s]
+Seat 2: RAZ3RPUP showed [Kc Ts]
+Seat 3: ANIL showed [5s 2h]
+Seat 4: RYAN showed [Kd 6d]
+Seat 5: KALYA showed [Ah 8d]
+
+PokerStars Hand #oxYnJjrqImM-0118: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21734s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RAZ3RPUP (14200000 in chips)
+Seat 2: ANIL (27600000 in chips)
+Seat 3: RYAN (8300000 in chips)
+Seat 4: KALYA (12400000 in chips)
+Seat 5: SLICK RIC (21100000 in chips)
+SLICK RIC: posts the ante 400000
+KALYA: posts small blind 200000
+SLICK RIC: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [4h 3h]
+Dealt to ANIL [Kd Jc]
+Dealt to RYAN [Jd 4s]
+Dealt to SLICK RIC [Tc 9c]
+RAZ3RPUP: folds
+ANIL: raises 900000 to 900000
+RYAN: folds
+KALYA: folds
+SLICK RIC: calls 500000
+*** FLOP *** [7c 6s 6c]
+SLICK RIC: bets 1000000
+ANIL: folds
+*** SUMMARY ***
+Board [7c 6s 6c]
+Seat 1: RAZ3RPUP showed [4h 3h]
+Seat 2: ANIL showed [Kd Jc]
+Seat 3: RYAN showed [Jd 4s]
+Seat 4: KALYA
+Seat 5: SLICK RIC showed [Tc 9c]
+
+PokerStars Hand #oxYnJjrqImM-0119: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21827s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: ANIL (26700000 in chips)
+Seat 2: RYAN (8300000 in chips)
+Seat 3: KALYA (12200000 in chips)
+Seat 4: SLICK RIC (22200000 in chips)
+Seat 5: RAZ3RPUP (14200000 in chips)
+RAZ3RPUP: posts the ante 400000
+SLICK RIC: posts small blind 200000
+RAZ3RPUP: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANIL [Qs 2d]
+Dealt to KALYA [Qh Jc]
+Dealt to SLICK RIC [Th 4d]
+Dealt to RAZ3RPUP [8s 8c]
+ANIL: folds
+RYAN: folds
+KALYA: raises 800000 to 800000
+SLICK RIC: folds
+RAZ3RPUP: raises 13800000 to 13800000 and is all-in
+KALYA: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Qs 2d]
+Seat 2: RYAN
+Seat 3: KALYA showed [Qh Jc]
+Seat 4: SLICK RIC showed [Th 4d]
+Seat 5: RAZ3RPUP showed [8s 8c]
+
+PokerStars Hand #oxYnJjrqImM-0120: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 21898s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RYAN (8300000 in chips)
+Seat 2: KALYA (11400000 in chips)
+Seat 3: SLICK RIC (22000000 in chips)
+Seat 4: RAZ3RPUP (15200000 in chips)
+Seat 5: ANIL (26700000 in chips)
+ANIL: posts the ante 400000
+RAZ3RPUP: posts small blind 200000
+ANIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RYAN [8c 3h]
+Dealt to KALYA [8s 4d]
+Dealt to SLICK RIC [7h 2d]
+Dealt to RAZ3RPUP [As 5d]
+Dealt to ANIL [5h 2h]
+RYAN: folds
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: raises 1300000 to 1300000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [8c 3h]
+Seat 2: KALYA showed [8s 4d]
+Seat 3: SLICK RIC showed [7h 2d]
+Seat 4: RAZ3RPUP showed [As 5d]
+Seat 5: ANIL showed [5h 2h]
+
+PokerStars Hand #oxYnJjrqImM-0121: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 22037s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SLICK RIC (22000000 in chips)
+Seat 2: RAZ3RPUP (16000000 in chips)
+Seat 3: ANIL (26700000 in chips)
+Seat 4: RYAN (7500000 in chips)
+Seat 5: KALYA (11400000 in chips)
+KALYA: posts the ante 400000
+RYAN: posts small blind 200000
+KALYA: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [5d 2c]
+Dealt to RAZ3RPUP [9h 6d]
+Dealt to ANIL [Jh 9c]
+Dealt to RYAN [Tc 6s]
+Dealt to KALYA [Ad 7d]
+SLICK RIC: folds
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [5d 2c]
+Seat 2: RAZ3RPUP showed [9h 6d]
+Seat 3: ANIL showed [Jh 9c]
+Seat 4: RYAN showed [Tc 6s]
+Seat 5: KALYA showed [Ad 7d]
+
+PokerStars Hand #oxYnJjrqImM-0122: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 22301s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: ANIL (27200000 in chips)
+Seat 2: RYAN (7300000 in chips)
+Seat 3: KALYA (11400000 in chips)
+Seat 4: SLICK RIC (21200000 in chips)
+Seat 5: RAZ3RPUP (16500000 in chips)
+RAZ3RPUP: posts the ante 400000
+SLICK RIC: posts small blind 200000
+RAZ3RPUP: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ANIL [Tc 7h]
+Dealt to RYAN [9d 2h]
+Dealt to KALYA [7d 2d]
+Dealt to SLICK RIC [Ad 8c]
+Dealt to RAZ3RPUP [Th 5d]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 1300000 to 1300000
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Tc 7h]
+Seat 2: RYAN showed [9d 2h]
+Seat 3: KALYA showed [7d 2d]
+Seat 4: SLICK RIC showed [Ad 8c]
+Seat 5: RAZ3RPUP showed [Th 5d]
+
+PokerStars Hand #oxYnJjrqImM-0123: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 22373s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RYAN (7300000 in chips)
+Seat 2: KALYA (11400000 in chips)
+Seat 3: SLICK RIC (22000000 in chips)
+Seat 4: RAZ3RPUP (15700000 in chips)
+Seat 5: ANIL (27200000 in chips)
+ANIL: posts the ante 400000
+RAZ3RPUP: posts small blind 200000
+ANIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to RYAN [Qd Js]
+Dealt to KALYA [8s 6h]
+Dealt to SLICK RIC [8c 7c]
+Dealt to RAZ3RPUP [Kh Qc]
+Dealt to ANIL [Qs 9d]
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 900000 to 900000
+RAZ3RPUP: calls 700000
+ANIL: calls 500000
+*** FLOP *** [2d 5d 4d]
+RAZ3RPUP: checks
+ANIL: checks
+SLICK RIC: checks
+*** TURN *** [2d 5d 4d] [3h]
+RAZ3RPUP: checks
+ANIL: bets 1000000
+SLICK RIC: folds
+RAZ3RPUP: folds
+*** SUMMARY ***
+Board [2d 5d 4d 3h]
+Seat 1: RYAN showed [Qd Js]
+Seat 2: KALYA showed [8s 6h]
+Seat 3: SLICK RIC showed [8c 7c]
+Seat 4: RAZ3RPUP showed [Kh Qc]
+Seat 5: ANIL showed [Qs 9d]
+
+PokerStars Hand #oxYnJjrqImM-0124: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (200000/400000) - video 22542s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KALYA (11400000 in chips)
+Seat 2: SLICK RIC (21100000 in chips)
+Seat 3: RAZ3RPUP (14800000 in chips)
+Seat 4: ANIL (29000000 in chips)
+Seat 5: RYAN (7300000 in chips)
+RYAN: posts the ante 400000
+ANIL: posts small blind 200000
+RYAN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to KALYA [9s 2s]
+Dealt to SLICK RIC [Jc 9h]
+Dealt to RAZ3RPUP [Qh Tc]
+Dealt to RYAN [Ad 5c]
+KALYA: folds
+SLICK RIC: folds
+RAZ3RPUP: raises 800000 to 800000
+ANIL: folds
+RYAN: calls 400000
+*** FLOP *** [7d Ac 5d]
+RYAN: checks
+RAZ3RPUP: bets 600000
+RYAN: calls 600000
+*** TURN *** [7d Ac 5d] [8d]
+RYAN: checks
+RAZ3RPUP: checks
+*** RIVER *** [7d Ac 5d 8d] [8h]
+RYAN: checks
+RAZ3RPUP: checks
+*** SUMMARY ***
+Board [7d Ac 5d 8d 8h]
+Seat 1: KALYA showed [9s 2s]
+Seat 2: SLICK RIC showed [Jc 9h]
+Seat 3: RAZ3RPUP showed [Qh Tc]
+Seat 4: ANIL
+Seat 5: RYAN showed [Ad 5c]
+
+PokerStars Hand #oxYnJjrqImM-0125: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 22813s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SLICK RIC (21100000 in chips)
+Seat 2: RAZ3RPUP (13400000 in chips)
+Seat 3: ANIL (28800000 in chips)
+Seat 4: RYAN (8900000 in chips)
+Seat 5: KALYA (11400000 in chips)
+KALYA: posts the ante 500000
+RYAN: posts small blind 300000
+KALYA: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Ac 5c]
+Dealt to RAZ3RPUP [5h 4s]
+Dealt to ANIL [As 4h]
+Dealt to RYAN [Tc 8h]
+Dealt to KALYA [Ts 4d]
+SLICK RIC: raises 1000000 to 1000000
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: folds
+KALYA: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Ac 5c]
+Seat 2: RAZ3RPUP showed [5h 4s]
+Seat 3: ANIL showed [As 4h]
+Seat 4: RYAN showed [Tc 8h]
+Seat 5: KALYA showed [Ts 4d]
+
+PokerStars Hand #oxYnJjrqImM-0126: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 22872s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RAZ3RPUP (13400000 in chips)
+Seat 2: ANIL (28800000 in chips)
+Seat 3: RYAN (8600000 in chips)
+Seat 4: KALYA (10400000 in chips)
+Seat 5: SLICK RIC (22400000 in chips)
+SLICK RIC: posts the ante 500000
+KALYA: posts small blind 300000
+SLICK RIC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [6d 3c]
+Dealt to ANIL [Qs 8s]
+Dealt to RYAN [Ad Tc]
+Dealt to KALYA [Qc 8d]
+Dealt to SLICK RIC [2d 2c]
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: raises 1000000 to 1000000
+KALYA: folds
+SLICK RIC: raises 21900000 to 21900000 and is all-in
+RYAN: calls 7600000 and is all-in
+*** FLOP *** [Qd Kd 5c]
+*** TURN *** [Qd Kd 5c] [As]
+*** RIVER *** [Qd Kd 5c As] [6s]
+*** SUMMARY ***
+Board [Qd Kd 5c As 6s]
+Seat 1: RAZ3RPUP showed [6d 3c]
+Seat 2: ANIL showed [Qs 8s]
+Seat 3: RYAN showed [Ad Tc]
+Seat 4: KALYA showed [Qc 8d]
+Seat 5: SLICK RIC showed [2d 2c]
+
+PokerStars Hand #oxYnJjrqImM-0127: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 23077s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: ANIL (28800000 in chips)
+Seat 2: RYAN (18000000 in chips)
+Seat 3: KALYA (10100000 in chips)
+Seat 4: SLICK RIC (13300000 in chips)
+Seat 5: RAZ3RPUP (13400000 in chips)
+RAZ3RPUP: posts the ante 500000
+SLICK RIC: posts small blind 300000
+RAZ3RPUP: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANIL [Jd 3h]
+Dealt to RYAN [9h 5c]
+Dealt to KALYA [Kd 7s]
+Dealt to SLICK RIC [Ac Ks]
+Dealt to RAZ3RPUP [Kc 3d]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 1600000 to 1600000
+RAZ3RPUP: raises 4200000 to 4200000
+SLICK RIC: raises 13300000 to 13300000 and is all-in
+RAZ3RPUP: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Jd 3h]
+Seat 2: RYAN showed [9h 5c]
+Seat 3: KALYA showed [Kd 7s]
+Seat 4: SLICK RIC showed [Ac Ks]
+Seat 5: RAZ3RPUP showed [Kc 3d]
+
+PokerStars Hand #oxYnJjrqImM-0128: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 23212s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RYAN (18000000 in chips)
+Seat 2: KALYA (10100000 in chips)
+Seat 3: SLICK RIC (18000000 in chips)
+Seat 4: RAZ3RPUP (8700000 in chips)
+Seat 5: ANIL (28800000 in chips)
+ANIL: posts the ante 500000
+RAZ3RPUP: posts small blind 300000
+ANIL: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to RYAN [Ah Qc]
+Dealt to KALYA [4h 4d]
+Dealt to SLICK RIC [7d 6d]
+Dealt to RAZ3RPUP [3c 2c]
+Dealt to ANIL [Kh 4c]
+RYAN: raises 1000000 to 1000000
+KALYA: calls 1000000
+SLICK RIC: folds
+RAZ3RPUP: folds
+ANIL: folds
+*** FLOP *** [Qd 9d 2h]
+RYAN: checks
+KALYA: checks
+*** TURN *** [Qd 9d 2h] [8s]
+RYAN: bets 1600000
+KALYA: folds
+*** SUMMARY ***
+Board [Qd 9d 2h 8s]
+Seat 1: RYAN showed [Ah Qc]
+Seat 2: KALYA showed [4h 4d]
+Seat 3: SLICK RIC showed [7d 6d]
+Seat 4: RAZ3RPUP showed [3c 2c]
+Seat 5: ANIL showed [Kh 4c]
+
+PokerStars Hand #oxYnJjrqImM-0129: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 23348s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KALYA (9100000 in chips)
+Seat 2: SLICK RIC (18000000 in chips)
+Seat 3: RAZ3RPUP (8400000 in chips)
+Seat 4: ANIL (27800000 in chips)
+Seat 5: RYAN (20300000 in chips)
+RYAN: posts the ante 500000
+ANIL: posts small blind 300000
+RYAN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to KALYA [Td 2h]
+Dealt to SLICK RIC [Ks Ts]
+Dealt to RAZ3RPUP [7s 7c]
+Dealt to ANIL [Th 8c]
+KALYA: folds
+SLICK RIC: raises 1100000 to 1100000
+RAZ3RPUP: raises 5000000 to 5000000
+ANIL: folds
+RYAN: folds
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Td 2h]
+Seat 2: SLICK RIC showed [Ks Ts]
+Seat 3: RAZ3RPUP showed [7s 7c]
+Seat 4: ANIL showed [Th 8c]
+Seat 5: RYAN
+
+PokerStars Hand #oxYnJjrqImM-0130: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 23433s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SLICK RIC (16900000 in chips)
+Seat 2: RAZ3RPUP (10800000 in chips)
+Seat 3: ANIL (27500000 in chips)
+Seat 4: RYAN (19300000 in chips)
+Seat 5: KALYA (9100000 in chips)
+KALYA: posts the ante 500000
+RYAN: posts small blind 300000
+KALYA: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [As 8s]
+Dealt to RAZ3RPUP [5h 5c]
+Dealt to ANIL [9d 5s]
+Dealt to RYAN [Jd Tc]
+Dealt to KALYA [9c 7c]
+SLICK RIC: raises 1000000 to 1000000
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: folds
+KALYA: calls 500000
+*** FLOP *** [Qs 6h Jc]
+KALYA: checks
+SLICK RIC: checks
+*** TURN *** [Qs 6h Jc] [Jh]
+KALYA: bets 2300000
+SLICK RIC: calls 2300000
+*** RIVER *** [Qs 6h Jc Jh] [Kd]
+KALYA: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [Qs 6h Jc Jh Kd]
+Seat 1: SLICK RIC showed [As 8s]
+Seat 2: RAZ3RPUP showed [5h 5c]
+Seat 3: ANIL showed [9d 5s]
+Seat 4: RYAN showed [Jd Tc]
+Seat 5: KALYA showed [9c 7c]
+
+PokerStars Hand #oxYnJjrqImM-0131: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 23625s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: RAZ3RPUP (10800000 in chips)
+Seat 2: ANIL (27500000 in chips)
+Seat 3: RYAN (19000000 in chips)
+Seat 4: KALYA (5300000 in chips)
+Seat 5: SLICK RIC (21000000 in chips)
+SLICK RIC: posts the ante 500000
+KALYA: posts small blind 300000
+SLICK RIC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to RAZ3RPUP [9h 2h]
+Dealt to ANIL [Td 9d]
+Dealt to RYAN [Ks Th]
+Dealt to KALYA [5d 2s]
+Dealt to SLICK RIC [4s 4d]
+RAZ3RPUP: folds
+ANIL: folds
+RYAN: raises 1000000 to 1000000
+KALYA: folds
+SLICK RIC: calls 500000
+*** FLOP *** [3d 6s Tc]
+SLICK RIC: checks
+RYAN: bets 1400000
+SLICK RIC: calls 1400000
+*** TURN *** [3d 6s Tc] [5c]
+SLICK RIC: checks
+RYAN: bets 2800000
+SLICK RIC: calls 2800000
+*** RIVER *** [3d 6s Tc 5c] [7s]
+SLICK RIC: bets 3800000
+RYAN: calls 3800000
+*** SUMMARY ***
+Board [3d 6s Tc 5c 7s]
+Seat 1: RAZ3RPUP showed [9h 2h]
+Seat 2: ANIL showed [Td 9d]
+Seat 3: RYAN showed [Ks Th]
+Seat 4: KALYA showed [5d 2s]
+Seat 5: SLICK RIC showed [4s 4d]
+
+PokerStars Hand #oxYnJjrqImM-0132: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 23987s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: ANIL (27500000 in chips)
+Seat 2: RYAN (10000000 in chips)
+Seat 3: KALYA (5000000 in chips)
+Seat 4: SLICK RIC (30300000 in chips)
+Seat 5: RAZ3RPUP (10800000 in chips)
+RAZ3RPUP: posts the ante 500000
+SLICK RIC: posts small blind 300000
+RAZ3RPUP: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANIL [9d 7h]
+Dealt to RYAN [6h 2h]
+Dealt to KALYA [Kc 5s]
+Dealt to SLICK RIC [Ad Kd]
+Dealt to RAZ3RPUP [Ac Jc]
+ANIL: folds
+RYAN: folds
+KALYA: folds
+SLICK RIC: raises 1600000 to 1600000
+RAZ3RPUP: raises 10300000 to 10300000 and is all-in
+SLICK RIC: calls 8700000
+*** FLOP *** [8h 4h Qs]
+SLICK RIC: checks
+*** TURN *** [8h 4h Qs] [Td]
+SLICK RIC: checks
+*** RIVER *** [8h 4h Qs Td] [4s]
+SLICK RIC: checks
+*** SUMMARY ***
+Board [8h 4h Qs Td 4s]
+Seat 1: ANIL showed [9d 7h]
+Seat 2: RYAN showed [6h 2h]
+Seat 3: KALYA showed [Kc 5s]
+Seat 4: SLICK RIC showed [Ad Kd]
+Seat 5: RAZ3RPUP showed [Ac Jc]
+
+PokerStars Hand #oxYnJjrqImM-0133: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 24189s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: KALYA (6000000 in chips)
+Seat 2: SLICK RIC (41100000 in chips)
+Seat 3: ANIL (26500000 in chips)
+Seat 4: RYAN (10000000 in chips)
+RYAN: posts the ante 500000
+ANIL: posts small blind 300000
+RYAN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to KALYA [Kc 8d]
+Dealt to SLICK RIC [Th 6s]
+Dealt to ANIL [Ac 5d]
+Dealt to RYAN [6c 3s]
+KALYA: folds
+SLICK RIC: raises 1100000 to 1100000
+ANIL: folds
+RYAN: folds
+*** SUMMARY ***
+Seat 1: KALYA showed [Kc 8d]
+Seat 2: SLICK RIC showed [Th 6s]
+Seat 3: ANIL showed [Ac 5d]
+Seat 4: RYAN showed [6c 3s]
+
+PokerStars Hand #oxYnJjrqImM-0134: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 24246s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: SLICK RIC (42400000 in chips)
+Seat 2: ANIL (26200000 in chips)
+Seat 3: RYAN (9000000 in chips)
+Seat 4: KALYA (6000000 in chips)
+KALYA: posts the ante 500000
+RYAN: posts small blind 300000
+KALYA: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Th 8d]
+Dealt to ANIL [Qc 6s]
+Dealt to RYAN [Ad 5d]
+Dealt to KALYA [As Ts]
+SLICK RIC: raises 1100000 to 1100000
+ANIL: folds
+RYAN: raises 9000000 to 9000000 and is all-in
+KALYA: calls 5000000 and is all-in
+SLICK RIC: folds
+*** FLOP *** [Ac Kc 7d]
+*** TURN *** [Ac Kc 7d] [7c]
+*** RIVER *** [Ac Kc 7d 7c] [Ks]
+*** SUMMARY ***
+Board [Ac Kc 7d 7c Ks]
+Seat 1: SLICK RIC showed [Th 8d]
+Seat 2: ANIL showed [Qc 6s]
+Seat 3: RYAN showed [Ad 5d]
+Seat 4: KALYA showed [As Ts]
+
+PokerStars Hand #oxYnJjrqImM-0135: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 24425s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: ANIL (26200000 in chips)
+Seat 2: RYAN (3500000 in chips)
+Seat 3: KALYA (12600000 in chips)
+Seat 4: SLICK RIC (41300000 in chips)
+SLICK RIC: posts the ante 500000
+KALYA: posts small blind 300000
+SLICK RIC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANIL [2h 2c]
+Dealt to RYAN [7c 3s]
+Dealt to KALYA [Qh 6h]
+Dealt to SLICK RIC [8d 3h]
+ANIL: folds
+RYAN: folds
+KALYA: calls 200000
+SLICK RIC: raises 2000000 to 2000000
+KALYA: calls 1500000
+*** FLOP *** [2s 7d Jd]
+KALYA: checks
+SLICK RIC: checks
+*** TURN *** [2s 7d Jd] [5c]
+KALYA: checks
+SLICK RIC: checks
+*** RIVER *** [2s 7d Jd 5c] [As]
+KALYA: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [2s 7d Jd 5c As]
+Seat 1: ANIL showed [2h 2c]
+Seat 2: RYAN showed [7c 3s]
+Seat 3: KALYA showed [Qh 6h]
+Seat 4: SLICK RIC showed [8d 3h]
+
+PokerStars Hand #oxYnJjrqImM-0136: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 24563s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: RYAN (3500000 in chips)
+Seat 2: KALYA (15100000 in chips)
+Seat 3: SLICK RIC (38800000 in chips)
+Seat 4: ANIL (26200000 in chips)
+ANIL: posts the ante 500000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to RYAN [7s 5c]
+Dealt to SLICK RIC [8c 3d]
+Dealt to ANIL [Ad 3s]
+RYAN: folds
+KALYA: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [7s 5c]
+Seat 2: KALYA
+Seat 3: SLICK RIC showed [8c 3d]
+Seat 4: ANIL showed [Ad 3s]
+
+PokerStars Hand #oxYnJjrqImM-0137: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 24609s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: KALYA (15100000 in chips)
+Seat 2: SLICK RIC (38500000 in chips)
+Seat 3: ANIL (26500000 in chips)
+Seat 4: RYAN (3500000 in chips)
+RYAN: posts the ante 500000
+ANIL: posts small blind 300000
+RYAN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to KALYA [7s 2c]
+Dealt to SLICK RIC [8s 8d]
+Dealt to ANIL [Qc 9d]
+Dealt to RYAN [6s 4s]
+KALYA: folds
+SLICK RIC: raises 1200000 to 1200000
+ANIL: folds
+RYAN: calls 700000
+*** FLOP *** [3s 8c Jh]
+RYAN: checks
+SLICK RIC: checks
+*** TURN *** [3s 8c Jh] [Ah]
+RYAN: checks
+SLICK RIC: bets 600000
+RYAN: folds
+*** SUMMARY ***
+Board [3s 8c Jh Ah]
+Seat 1: KALYA showed [7s 2c]
+Seat 2: SLICK RIC showed [8s 8d]
+Seat 3: ANIL showed [Qc 9d]
+Seat 4: RYAN showed [6s 4s]
+
+PokerStars Hand #oxYnJjrqImM-0138: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 24721s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: SLICK RIC (40500000 in chips)
+Seat 2: ANIL (26200000 in chips)
+Seat 3: RYAN (1800000 in chips)
+Seat 4: KALYA (15100000 in chips)
+KALYA: posts the ante 500000
+RYAN: posts small blind 300000
+KALYA: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Jh 8c]
+Dealt to ANIL [6s 5h]
+Dealt to RYAN [7h 3s]
+Dealt to KALYA [3h 3d]
+SLICK RIC: raises 1100000 to 1100000
+ANIL: folds
+RYAN: folds
+KALYA: calls 600000
+*** FLOP *** [4c 3c 7d]
+KALYA: checks
+SLICK RIC: bets 2200000
+KALYA: raises 13500000 to 13500000 and is all-in
+SLICK RIC: folds
+*** SUMMARY ***
+Board [4c 3c 7d]
+Seat 1: SLICK RIC showed [Jh 8c]
+Seat 2: ANIL showed [6s 5h]
+Seat 3: RYAN showed [7h 3s]
+Seat 4: KALYA showed [3h 3d]
+
+PokerStars Hand #oxYnJjrqImM-0139: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 25087s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: RYAN (1500000 in chips)
+Seat 2: KALYA (18400000 in chips)
+Seat 3: SLICK RIC (10500000 in chips)
+Seat 4: ANIL (53200000 in chips)
+ANIL: posts the ante 500000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to RYAN [9h 2d]
+Dealt to KALYA [As 6h]
+Dealt to SLICK RIC [Kc Qd]
+Dealt to ANIL [8h 6d]
+RYAN: folds
+KALYA: raises 1200000 to 1200000
+SLICK RIC: folds
+ANIL: folds
+*** SUMMARY ***
+Seat 1: RYAN showed [9h 2d]
+Seat 2: KALYA showed [As 6h]
+Seat 3: SLICK RIC showed [Kc Qd]
+Seat 4: ANIL showed [8h 6d]
+
+PokerStars Hand #oxYnJjrqImM-0140: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 25154s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: KALYA (19700000 in chips)
+Seat 2: SLICK RIC (10200000 in chips)
+Seat 3: ANIL (52200000 in chips)
+Seat 4: RYAN (1500000 in chips)
+RYAN: posts the ante 500000
+ANIL: posts small blind 300000
+RYAN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to KALYA [Qh 3d]
+Dealt to SLICK RIC [6d 3s]
+Dealt to ANIL [Kc 2s]
+Dealt to RYAN [Ad Kh]
+KALYA: folds
+SLICK RIC: folds
+ANIL: raises 52200000 to 52200000 and is all-in
+RYAN: calls 500000 and is all-in
+*** FLOP *** [9c 4s As]
+*** TURN *** [9c 4s As] [7s]
+*** RIVER *** [9c 4s As 7s] [9s]
+*** SUMMARY ***
+Board [9c 4s As 7s 9s]
+Seat 1: KALYA showed [Qh 3d]
+Seat 2: SLICK RIC showed [6d 3s]
+Seat 3: ANIL showed [Kc 2s]
+Seat 4: RYAN showed [Ad Kh]
+
+PokerStars Hand #oxYnJjrqImM-0141: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 25404s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KALYA (17700000 in chips)
+Seat 2: SLICK RIC (10700000 in chips)
+Seat 3: ANIL (55200000 in chips)
+ANIL: posts the ante 500000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to KALYA [5c 4c]
+Dealt to SLICK RIC [8d 7c]
+Dealt to ANIL [3h 2s]
+KALYA: raises 1000000 to 1000000
+SLICK RIC: folds
+ANIL: calls 500000
+*** FLOP *** [Js 6c Qd]
+ANIL: checks
+KALYA: bets 2200000
+ANIL: folds
+*** SUMMARY ***
+Board [Js 6c Qd]
+Seat 1: KALYA showed [5c 4c]
+Seat 2: SLICK RIC showed [8d 7c]
+Seat 3: ANIL showed [3h 2s]
+
+PokerStars Hand #oxYnJjrqImM-0142: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 25479s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (10400000 in chips)
+Seat 2: ANIL (53700000 in chips)
+Seat 3: KALYA (19500000 in chips)
+KALYA: posts the ante 500000
+ANIL: posts small blind 300000
+KALYA: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Ac 3s]
+Dealt to ANIL [Qh Jc]
+Dealt to KALYA [Ks 9s]
+SLICK RIC: raises 1100000 to 1100000
+ANIL: calls 800000
+KALYA: calls 600000
+*** FLOP *** [5d 7d 2d]
+ANIL: checks
+KALYA: checks
+SLICK RIC: bets 1200000
+ANIL: folds
+KALYA: folds
+*** SUMMARY ***
+Board [5d 7d 2d]
+Seat 1: SLICK RIC showed [Ac 3s]
+Seat 2: ANIL showed [Qh Jc]
+Seat 3: KALYA showed [Ks 9s]
+
+PokerStars Hand #oxYnJjrqImM-0143: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 25572s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (52600000 in chips)
+Seat 2: KALYA (17900000 in chips)
+Seat 3: SLICK RIC (13100000 in chips)
+SLICK RIC: posts the ante 500000
+KALYA: posts small blind 300000
+SLICK RIC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANIL [Tc 4d]
+Dealt to KALYA [Jd 6h]
+Dealt to SLICK RIC [5c 4c]
+ANIL: folds
+KALYA: calls 200000
+SLICK RIC: checks
+*** FLOP *** [Ac 8h 5h]
+KALYA: checks
+SLICK RIC: checks
+*** TURN *** [Ac 8h 5h] [8c]
+KALYA: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [Ac 8h 5h 8c]
+Seat 1: ANIL showed [Tc 4d]
+Seat 2: KALYA showed [Jd 6h]
+Seat 3: SLICK RIC showed [5c 4c]
+
+PokerStars Hand #oxYnJjrqImM-0144: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 25641s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KALYA (17400000 in chips)
+Seat 2: SLICK RIC (13600000 in chips)
+Seat 3: ANIL (52600000 in chips)
+ANIL: posts the ante 500000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to KALYA [Qh 4c]
+Dealt to SLICK RIC [Js Jc]
+Dealt to ANIL [3h 3d]
+KALYA: folds
+SLICK RIC: calls 200000
+ANIL: checks
+*** SUMMARY ***
+Seat 1: KALYA showed [Qh 4c]
+Seat 2: SLICK RIC showed [Js Jc]
+Seat 3: ANIL showed [3h 3d]
+
+PokerStars Hand #oxYnJjrqImM-0145: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 27008s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (37400000 in chips)
+Seat 2: SLICK RIC (46200000 in chips)
+SLICK RIC: posts the ante 500000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANIL [Ac 9d]
+Dealt to SLICK RIC [Qh Ts]
+ANIL: calls 200000
+SLICK RIC: checks
+*** FLOP *** [9c 5h 4d]
+SLICK RIC: checks
+ANIL: checks
+*** TURN *** [9c 5h 4d] [8c]
+SLICK RIC: bets 1000000
+ANIL: calls 1000000
+*** RIVER *** [9c 5h 4d 8c] [5c]
+SLICK RIC: checks
+ANIL: bets 2000000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [9c 5h 4d 8c 5c]
+Seat 1: ANIL showed [Ac 9d]
+Seat 2: SLICK RIC showed [Qh Ts]
+
+PokerStars Hand #oxYnJjrqImM-0146: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 27127s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (44200000 in chips)
+Seat 2: ANIL (39400000 in chips)
+ANIL: posts the ante 500000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Tc 9h]
+Dealt to ANIL [9d 3c]
+SLICK RIC: raises 1200000 to 1200000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Tc 9h]
+Seat 2: ANIL showed [9d 3c]
+
+PokerStars Hand #oxYnJjrqImM-0147: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 27164s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (38400000 in chips)
+Seat 2: SLICK RIC (45200000 in chips)
+SLICK RIC: posts the ante 500000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANIL [Ts 4d]
+Dealt to SLICK RIC [Kc 7d]
+ANIL: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Ts 4d]
+Seat 2: SLICK RIC showed [Kc 7d]
+
+PokerStars Hand #oxYnJjrqImM-0148: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 27200s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (45500000 in chips)
+Seat 2: ANIL (38100000 in chips)
+ANIL: posts the ante 500000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [4h 2c]
+Dealt to ANIL [Ah 5d]
+SLICK RIC: raises 1200000 to 1200000
+ANIL: raises 3500000 to 3500000
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [4h 2c]
+Seat 2: ANIL showed [Ah 5d]
+
+PokerStars Hand #oxYnJjrqImM-0149: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/500000) - video 27253s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (39300000 in chips)
+Seat 2: SLICK RIC (44300000 in chips)
+SLICK RIC: posts the ante 500000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to ANIL [Js Jc]
+Dealt to SLICK RIC [9h 4s]
+ANIL: raises 1300000 to 1300000
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Js Jc]
+Seat 2: SLICK RIC showed [9h 4s]
+
+PokerStars Hand #oxYnJjrqImM-0150: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 27297s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (43300000 in chips)
+Seat 2: ANIL (40300000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Kh 4c]
+Dealt to ANIL [6s 6h]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: calls 900000
+*** FLOP *** [7h 5c 3s]
+ANIL: checks
+SLICK RIC: bets 1800000
+ANIL: calls 1800000
+*** TURN *** [7h 5c 3s] [Tc]
+ANIL: checks
+SLICK RIC: bets 5600000
+*** SUMMARY ***
+Board [7h 5c 3s Tc]
+Seat 1: SLICK RIC showed [Kh 4c]
+Seat 2: ANIL showed [6s 6h]
+
+PokerStars Hand #oxYnJjrqImM-0151: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 27497s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (49200000 in chips)
+Seat 2: SLICK RIC (34400000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [6h 4h]
+Dealt to SLICK RIC [Td 8d]
+ANIL: calls 300000
+SLICK RIC: raises 2500000 to 2500000
+ANIL: calls 1900000
+*** FLOP *** [Ts 9c 3h]
+SLICK RIC: checks
+ANIL: bets 2000000
+SLICK RIC: calls 2000000
+*** TURN *** [Ts 9c 3h] [Ah]
+SLICK RIC: checks
+ANIL: checks
+*** RIVER *** [Ts 9c 3h Ah] [7c]
+SLICK RIC: checks
+ANIL: checks
+*** SUMMARY ***
+Board [Ts 9c 3h Ah 7c]
+Seat 1: ANIL showed [6h 4h]
+Seat 2: SLICK RIC showed [Td 8d]
+
+PokerStars Hand #oxYnJjrqImM-0152: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 27798s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (38900000 in chips)
+Seat 2: ANIL (44700000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Ts Tc]
+Dealt to ANIL [8d 8c]
+SLICK RIC: calls 300000
+ANIL: checks
+*** FLOP *** [Kc Qs 6c]
+ANIL: checks
+SLICK RIC: checks
+*** TURN *** [Kc Qs 6c] [5s]
+ANIL: checks
+SLICK RIC: checks
+ANIL: bets 2000000
+SLICK RIC: calls 2000000
+*** RIVER *** [Kc Qs 6c 5s] [6s]
+ANIL: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [Kc Qs 6c 5s 6s]
+Seat 1: SLICK RIC showed [Ts Tc]
+Seat 2: ANIL showed [8d 8c]
+
+PokerStars Hand #oxYnJjrqImM-0153: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 27900s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (41500000 in chips)
+Seat 2: SLICK RIC (42100000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Ac 3c]
+Dealt to SLICK RIC [9d 5h]
+ANIL: raises 1500000 to 1500000
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Ac 3c]
+Seat 2: SLICK RIC showed [9d 5h]
+
+PokerStars Hand #oxYnJjrqImM-0154: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 27952s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (40900000 in chips)
+Seat 2: ANIL (42700000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [9s 4h]
+Dealt to ANIL [Ac Th]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: calls 900000
+*** FLOP *** [Kh 6c 5h]
+ANIL: checks
+SLICK RIC: bets 1300000
+ANIL: calls 1300000
+*** TURN *** [Kh 6c 5h] [Ks]
+ANIL: checks
+SLICK RIC: checks
+*** RIVER *** [Kh 6c 5h Ks] [Ad]
+ANIL: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [Kh 6c 5h Ks Ad]
+Seat 1: SLICK RIC showed [9s 4h]
+Seat 2: ANIL showed [Ac Th]
+
+PokerStars Hand #oxYnJjrqImM-0155: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28070s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (45500000 in chips)
+Seat 2: SLICK RIC (38100000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Ac 2d]
+Dealt to SLICK RIC [Js 8c]
+ANIL: calls 300000
+SLICK RIC: checks
+*** FLOP *** [5s Qd 2c]
+SLICK RIC: checks
+ANIL: checks
+*** TURN *** [5s Qd 2c] [Ah]
+SLICK RIC: checks
+ANIL: bets 1500000
+SLICK RIC: calls 1500000
+*** RIVER *** [5s Qd 2c Ah] [4h]
+SLICK RIC: checks
+ANIL: bets 3000000
+SLICK RIC: calls 3000000
+*** SUMMARY ***
+Board [5s Qd 2c Ah 4h]
+Seat 1: ANIL showed [Ac 2d]
+Seat 2: SLICK RIC showed [Js 8c]
+
+PokerStars Hand #oxYnJjrqImM-0156: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28207s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (32400000 in chips)
+Seat 2: ANIL (51200000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [8s 8d]
+Dealt to ANIL [Qh 7c]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [8s 8d]
+Seat 2: ANIL showed [Qh 7c]
+
+PokerStars Hand #oxYnJjrqImM-0157: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28417s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (43900000 in chips)
+Seat 2: SLICK RIC (39700000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Ks 8s]
+Dealt to SLICK RIC [Jh 7d]
+ANIL: calls 300000
+SLICK RIC: raises 2500000 to 2500000
+ANIL: calls 1900000
+*** FLOP *** [Js Qh 4c]
+SLICK RIC: bets 2500000
+ANIL: folds
+*** SUMMARY ***
+Board [Js Qh 4c]
+Seat 1: ANIL showed [Ks 8s]
+Seat 2: SLICK RIC showed [Jh 7d]
+
+PokerStars Hand #oxYnJjrqImM-0158: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28518s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (42200000 in chips)
+Seat 2: ANIL (41400000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qc 6s]
+Dealt to ANIL [8c 2c]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: calls 900000
+*** FLOP *** [Kc 5d 8d]
+ANIL: checks
+SLICK RIC: checks
+*** TURN *** [Kc 5d 8d] [2s]
+ANIL: bets 2000000
+SLICK RIC: calls 2000000
+*** RIVER *** [Kc 5d 8d 2s] [7s]
+ANIL: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [Kc 5d 8d 2s 7s]
+Seat 1: SLICK RIC showed [Qc 6s]
+Seat 2: ANIL showed [8c 2c]
+
+PokerStars Hand #oxYnJjrqImM-0159: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28630s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (44900000 in chips)
+Seat 2: SLICK RIC (38700000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [9c 7d]
+Dealt to SLICK RIC [Kc 8c]
+ANIL: calls 300000
+SLICK RIC: checks
+*** FLOP *** [4h Jd 2s]
+SLICK RIC: checks
+ANIL: bets 1500000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [4h Jd 2s]
+Seat 1: ANIL showed [9c 7d]
+Seat 2: SLICK RIC showed [Kc 8c]
+
+PokerStars Hand #oxYnJjrqImM-0160: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28697s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (37500000 in chips)
+Seat 2: ANIL (46100000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [9s 7s]
+Dealt to ANIL [8s 3c]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [9s 7s]
+Seat 2: ANIL showed [8s 3c]
+
+PokerStars Hand #oxYnJjrqImM-0161: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28740s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (44900000 in chips)
+Seat 2: SLICK RIC (38700000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Js 3d]
+Dealt to SLICK RIC [Ts 5s]
+ANIL: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [Js 3d]
+Seat 2: SLICK RIC showed [Ts 5s]
+
+PokerStars Hand #oxYnJjrqImM-0162: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28776s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (39000000 in chips)
+Seat 2: ANIL (44600000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Js 9d]
+Dealt to ANIL [Kh Ts]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: calls 900000
+*** FLOP *** [4h 4c 7d]
+ANIL: checks
+SLICK RIC: bets 2000000
+ANIL: calls 2000000
+*** TURN *** [4h 4c 7d] [Jh]
+ANIL: checks
+SLICK RIC: bets 5500000
+ANIL: folds
+*** SUMMARY ***
+Board [4h 4c 7d Jh]
+Seat 1: SLICK RIC showed [Js 9d]
+Seat 2: ANIL showed [Kh Ts]
+
+PokerStars Hand #oxYnJjrqImM-0163: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28899s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (40500000 in chips)
+Seat 2: SLICK RIC (43100000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Jh 2c]
+Dealt to SLICK RIC [8s 5d]
+ANIL: calls 300000
+SLICK RIC: checks
+*** FLOP *** [Qc 5c Jc]
+SLICK RIC: checks
+ANIL: checks
+*** TURN *** [Qc 5c Jc] [6h]
+SLICK RIC: checks
+ANIL: checks
+*** RIVER *** [Qc 5c Jc 6h] [2d]
+SLICK RIC: bets 600000
+*** SUMMARY ***
+Board [Qc 5c Jc 6h 2d]
+Seat 1: ANIL showed [Jh 2c]
+Seat 2: SLICK RIC showed [8s 5d]
+
+PokerStars Hand #oxYnJjrqImM-0164: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 28982s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (41300000 in chips)
+Seat 2: ANIL (42300000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Ks 5h]
+Dealt to ANIL [Jd 5s]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Ks 5h]
+Seat 2: ANIL showed [Jd 5s]
+
+PokerStars Hand #oxYnJjrqImM-0165: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 29094s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (41100000 in chips)
+Seat 2: SLICK RIC (42500000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Kd 5d]
+Dealt to SLICK RIC [9c 8s]
+ANIL: raises 1500000 to 1500000
+SLICK RIC: calls 900000
+*** FLOP *** [8c Ts 4c]
+SLICK RIC: checks
+ANIL: bets 1800000
+SLICK RIC: calls 1800000
+*** TURN *** [8c Ts 4c] [2c]
+SLICK RIC: checks
+ANIL: bets 3000000
+SLICK RIC: calls 3000000
+*** RIVER *** [8c Ts 4c 2c] [2s]
+SLICK RIC: checks
+ANIL: checks
+*** SUMMARY ***
+Board [8c Ts 4c 2c 2s]
+Seat 1: ANIL showed [Kd 5d]
+Seat 2: SLICK RIC showed [9c 8s]
+
+PokerStars Hand #oxYnJjrqImM-0166: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 29235s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (48800000 in chips)
+Seat 2: ANIL (34800000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qs Js]
+Dealt to ANIL [Qc Jc]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: raises 3600000 to 3600000
+SLICK RIC: calls 2100000
+*** FLOP *** [4d 6s As]
+ANIL: bets 4000000
+SLICK RIC: calls 4000000
+*** TURN *** [4d 6s As] [4c]
+ANIL: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [4d 6s As 4c]
+Seat 1: SLICK RIC showed [Qs Js]
+Seat 2: ANIL showed [Qc Jc]
+
+PokerStars Hand #oxYnJjrqImM-0167: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 29426s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (42400000 in chips)
+Seat 2: SLICK RIC (41200000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [6h 5d]
+Dealt to SLICK RIC [Ks Kd]
+ANIL: calls 300000
+SLICK RIC: raises 2500000 to 2500000
+ANIL: calls 1900000
+*** FLOP *** [3h 7d 9s]
+SLICK RIC: bets 2500000
+ANIL: calls 2500000
+*** TURN *** [3h 7d 9s] [Js]
+SLICK RIC: checks
+ANIL: checks
+*** RIVER *** [3h 7d 9s Js] [Qs]
+SLICK RIC: bets 5500000
+ANIL: folds
+*** SUMMARY ***
+Board [3h 7d 9s Js Qs]
+Seat 1: ANIL showed [6h 5d]
+Seat 2: SLICK RIC showed [Ks Kd]
+
+PokerStars Hand #oxYnJjrqImM-0168: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 29847s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (40100000 in chips)
+Seat 2: SLICK RIC (43500000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [7s 6d]
+Dealt to SLICK RIC [Tc 9d]
+ANIL: calls 300000
+SLICK RIC: checks
+*** FLOP *** [Kc 3d 4s]
+SLICK RIC: checks
+ANIL: bets 1100000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [Kc 3d 4s]
+Seat 1: ANIL showed [7s 6d]
+Seat 2: SLICK RIC showed [Tc 9d]
+
+PokerStars Hand #oxYnJjrqImM-0169: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 29918s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (42300000 in chips)
+Seat 2: ANIL (41300000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qc 3d]
+Dealt to ANIL [Td 5d]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: calls 900000
+*** FLOP *** [6h 2s 3s]
+ANIL: checks
+SLICK RIC: bets 1800000
+ANIL: folds
+*** SUMMARY ***
+Board [6h 2s 3s]
+Seat 1: SLICK RIC showed [Qc 3d]
+Seat 2: ANIL showed [Td 5d]
+
+PokerStars Hand #oxYnJjrqImM-0170: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 29992s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (39200000 in chips)
+Seat 2: SLICK RIC (44400000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Ac 2h]
+Dealt to SLICK RIC [4s 2d]
+ANIL: calls 300000
+SLICK RIC: checks
+*** FLOP *** [8h 9h 7h]
+SLICK RIC: checks
+ANIL: checks
+*** TURN *** [8h 9h 7h] [Js]
+SLICK RIC: checks
+ANIL: bets 1200000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [8h 9h 7h Js]
+Seat 1: ANIL showed [Ac 2h]
+Seat 2: SLICK RIC showed [4s 2d]
+
+PokerStars Hand #oxYnJjrqImM-0171: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30081s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (43200000 in chips)
+Seat 2: ANIL (40400000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qs 2d]
+Dealt to ANIL [9c 3d]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Qs 2d]
+Seat 2: ANIL showed [9c 3d]
+
+PokerStars Hand #oxYnJjrqImM-0172: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30125s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (39200000 in chips)
+Seat 2: SLICK RIC (44400000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [As 3h]
+Dealt to SLICK RIC [Td 5h]
+ANIL: calls 300000
+SLICK RIC: checks
+*** FLOP *** [3s Ad 6s]
+SLICK RIC: checks
+ANIL: bets 2000000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [3s Ad 6s]
+Seat 1: ANIL showed [As 3h]
+Seat 2: SLICK RIC showed [Td 5h]
+
+PokerStars Hand #oxYnJjrqImM-0173: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30186s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (43200000 in chips)
+Seat 2: ANIL (40400000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Ts 4c]
+Dealt to ANIL [6d 2d]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: raises 3600000 to 3600000
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Ts 4c]
+Seat 2: ANIL showed [6d 2d]
+
+PokerStars Hand #oxYnJjrqImM-0174: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30235s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (41900000 in chips)
+Seat 2: SLICK RIC (41700000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [Th 6h]
+Dealt to SLICK RIC [9s 3h]
+ANIL: calls 300000
+SLICK RIC: checks
+*** FLOP *** [2s 4c 5d]
+SLICK RIC: bets 1000000
+ANIL: calls 1000000
+*** TURN *** [2s 4c 5d] [5h]
+SLICK RIC: bets 1000000
+SLICK RIC: raises 3000000 to 3000000
+ANIL: calls 3000000
+*** SUMMARY ***
+Board [2s 4c 5d 5h]
+Seat 1: ANIL showed [Th 6h]
+Seat 2: SLICK RIC showed [9s 3h]
+
+PokerStars Hand #oxYnJjrqImM-0175: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30585s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (30900000 in chips)
+Seat 2: SLICK RIC (52700000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [As 6h]
+Dealt to SLICK RIC [Kh 5d]
+ANIL: raises 1500000 to 1500000
+SLICK RIC: calls 900000
+*** FLOP *** [Qc 8c 7c]
+SLICK RIC: checks
+ANIL: bets 2000000
+SLICK RIC: folds
+*** SUMMARY ***
+Board [Qc 8c 7c]
+Seat 1: ANIL showed [As 6h]
+Seat 2: SLICK RIC showed [Kh 5d]
+
+PokerStars Hand #oxYnJjrqImM-0176: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30662s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (50600000 in chips)
+Seat 2: ANIL (33000000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Td Tc]
+Dealt to ANIL [Kc 7c]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: calls 900000
+*** FLOP *** [Qh 4d Jc]
+ANIL: checks
+SLICK RIC: checks
+*** TURN *** [Qh 4d Jc] [7h]
+ANIL: checks
+SLICK RIC: checks
+*** RIVER *** [Qh 4d Jc 7h] [Ks]
+ANIL: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [Qh 4d Jc 7h Ks]
+Seat 1: SLICK RIC showed [Td Tc]
+Seat 2: ANIL showed [Kc 7c]
+
+PokerStars Hand #oxYnJjrqImM-0177: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30828s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (46700000 in chips)
+Seat 2: ANIL (36900000 in chips)
+ANIL: posts the ante 600000
+SLICK RIC: posts small blind 300000
+ANIL: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [9d 6d]
+Dealt to ANIL [Ad 7d]
+SLICK RIC: raises 1500000 to 1500000
+ANIL: calls 900000
+*** FLOP *** [Kh Th 8d]
+ANIL: checks
+SLICK RIC: bets 3500000
+ANIL: folds
+*** SUMMARY ***
+Board [Kh Th 8d]
+Seat 1: SLICK RIC showed [9d 6d]
+Seat 2: ANIL showed [Ad 7d]
+
+PokerStars Hand #oxYnJjrqImM-0178: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (300000/600000) - video 30906s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (34800000 in chips)
+Seat 2: SLICK RIC (48800000 in chips)
+SLICK RIC: posts the ante 600000
+ANIL: posts small blind 300000
+SLICK RIC: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to ANIL [5s 2c]
+Dealt to SLICK RIC [9s 9d]
+ANIL: raises 1500000 to 1500000
+SLICK RIC: raises 4500000 to 4500000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [5s 2c]
+Seat 2: SLICK RIC showed [9s 9d]
+
+PokerStars Hand #oxYnJjrqImM-0179: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (400000/800000) - video 31381s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (54300000 in chips)
+Seat 2: ANIL (29300000 in chips)
+ANIL: posts the ante 800000
+SLICK RIC: posts small blind 400000
+ANIL: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Jc 6c]
+Dealt to ANIL [Kd Jd]
+SLICK RIC: raises 2000000 to 2000000
+ANIL: calls 1200000
+*** FLOP *** [Ac 7d 3h]
+ANIL: checks
+SLICK RIC: bets 1800000
+ANIL: calls 1800000
+*** TURN *** [Ac 7d 3h] [Qd]
+ANIL: checks
+SLICK RIC: checks
+*** RIVER *** [Ac 7d 3h Qd] [As]
+ANIL: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [Ac 7d 3h Qd As]
+Seat 1: SLICK RIC showed [Jc 6c]
+Seat 2: ANIL showed [Kd Jd]
+
+PokerStars Hand #oxYnJjrqImM-0180: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (400000/800000) - video 31495s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ANIL (33100000 in chips)
+Seat 2: SLICK RIC (50500000 in chips)
+SLICK RIC: posts the ante 800000
+ANIL: posts small blind 400000
+SLICK RIC: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to ANIL [6c 4d]
+Dealt to SLICK RIC [7d 5d]
+ANIL: calls 400000
+SLICK RIC: raises 3200000 to 3200000
+ANIL: folds
+*** SUMMARY ***
+Seat 1: ANIL showed [6c 4d]
+Seat 2: SLICK RIC showed [7d 5d]
+
+PokerStars Hand #oxYnJjrqImM-0181: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (400000/800000) - video 31559s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (51300000 in chips)
+Seat 2: ANIL (32300000 in chips)
+ANIL: posts the ante 800000
+SLICK RIC: posts small blind 400000
+ANIL: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Qh Jh]
+Dealt to ANIL [Jd 5c]
+SLICK RIC: raises 2000000 to 2000000
+ANIL: calls 1200000
+*** FLOP *** [9d 7s 8s]
+ANIL: checks
+SLICK RIC: checks
+*** TURN *** [9d 7s 8s] [8d]
+ANIL: bets 2000000
+SLICK RIC: calls 2000000
+*** RIVER *** [9d 7s 8s 8d] [8h]
+ANIL: checks
+SLICK RIC: checks
+*** SUMMARY ***
+Board [9d 7s 8s 8d 8h]
+Seat 1: SLICK RIC showed [Qh Jh]
+Seat 2: ANIL showed [Jd 5c]
+
+PokerStars Hand #oxYnJjrqImM-0182: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (400000/800000) - video 31743s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: SLICK RIC (56500000 in chips)
+Seat 2: ANIL (27100000 in chips)
+ANIL: posts the ante 800000
+SLICK RIC: posts small blind 400000
+ANIL: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to SLICK RIC [Ad 9c]
+Dealt to ANIL [As 5d]
+SLICK RIC: raises 2000000 to 2000000
+ANIL: raises 26300000 to 26300000 and is all-in
+SLICK RIC: folds
+*** SUMMARY ***
+Seat 1: SLICK RIC showed [Ad 9c]
+Seat 2: ANIL showed [As 5d]
+
