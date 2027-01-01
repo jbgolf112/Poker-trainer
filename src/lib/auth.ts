@@ -1,16 +1,9 @@
-import { getIdentity } from "../../cursor/identity";
-import { passwordConfigured, requestUnlocked } from "./gate";
+import { requireIdentity } from "../../cursor/identity";
 
-export type Viewer = { sub: string; name: string; simulated: boolean };
-
-export async function requireViewer(request: Request): Promise<Viewer | Response> {
-  if (!passwordConfigured()) return json({ error: "setup required" }, 503);
-  if (!requestUnlocked(request)) return json({ error: "unauthorized" }, 401);
-  const identity = await getIdentity(request);
-  if (identity.verified) {
-    return { sub: identity.sub, name: identity.name, simulated: identity.simulated };
-  }
-  return { sub: "shared-trainer", name: "Trainer", simulated: false };
+export async function requireViewer(request: Request) {
+  const identity = await requireIdentity(request);
+  if (identity instanceof Response) return identity;
+  return identity;
 }
 
 export function json(data: unknown, status = 200) {
