@@ -1729,7 +1729,39 @@ Seat 3: VAS showed [7d 5h]
 Seat 4: DREADZOE showed [9h 3d]
 Seat 5: STRTGY showed [Ks 5d]
 
-PokerStars Hand #8fc0wr-Ar5w-0046: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 8712s
+PokerStars Hand #8fc0wr-Ar5w-0046: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 8596s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: TIN N (2675000 in chips)
+Seat 2: VAS (1550000 in chips)
+Seat 3: DREADZOE (2900000 in chips)
+Seat 4: STRTGY (3275000 in chips)
+Seat 5: JESSE J (1900000 in chips)
+JESSE J: posts the ante 150000
+STRTGY: posts small blind 75000
+JESSE J: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to TIN N [4s 2h]
+Dealt to VAS [Kd 2c]
+Dealt to DREADZOE [7c 6h]
+Dealt to STRTGY [Qh Qd]
+Dealt to JESSE J [Th 9c]
+TIN N: folds
+VAS: folds
+DREADZOE: folds
+STRTGY: raises 375000 to 375000
+JESSE J: calls 225000
+*** FLOP *** [2s Ad Kc]
+STRTGY: bets 400000
+JESSE J: folds
+*** SUMMARY ***
+Board [2s Ad Kc]
+Seat 1: TIN N showed [4s 2h]
+Seat 2: VAS showed [Kd 2c]
+Seat 3: DREADZOE showed [7c 6h]
+Seat 4: STRTGY showed [Qh Qd]
+Seat 5: JESSE J showed [Th 9c]
+
+PokerStars Hand #8fc0wr-Ar5w-0047: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 8712s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: VAS (1550000 in chips)
 Seat 2: DREADZOE (2900000 in chips)
@@ -1758,7 +1790,7 @@ Seat 3: STRTGY showed [8c 7d]
 Seat 4: JESSE J showed [Qs 6d]
 Seat 5: TIN N showed [Ac 7c]
 
-PokerStars Hand #8fc0wr-Ar5w-0047: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 8875s
+PokerStars Hand #8fc0wr-Ar5w-0048: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 8875s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: STRTGY (3800000 in chips)
 Seat 2: JESSE J (1225000 in chips)
@@ -1794,7 +1826,7 @@ Seat 3: TIN N showed [Tc 9h]
 Seat 4: VAS showed [6d 6c]
 Seat 5: DREADZOE showed [Td 8d]
 
-PokerStars Hand #8fc0wr-Ar5w-0048: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9047s
+PokerStars Hand #8fc0wr-Ar5w-0049: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9047s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: JESSE J (1225000 in chips)
 Seat 2: TIN N (2750000 in chips)
@@ -1822,7 +1854,7 @@ Seat 3: VAS showed [8s 6s]
 Seat 4: DREADZOE showed [Jd 9h]
 Seat 5: STRTGY showed [Td 7h]
 
-PokerStars Hand #8fc0wr-Ar5w-0049: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9120s
+PokerStars Hand #8fc0wr-Ar5w-0050: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9120s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: TIN N (2750000 in chips)
 Seat 2: VAS (2450000 in chips)
@@ -1859,7 +1891,7 @@ Seat 3: DREADZOE showed [7s 4d]
 Seat 4: STRTGY showed [Jd Jc]
 Seat 5: JESSE J showed [3d 2s]
 
-PokerStars Hand #8fc0wr-Ar5w-0050: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9273s
+PokerStars Hand #8fc0wr-Ar5w-0051: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9273s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: VAS (2450000 in chips)
 Seat 2: DREADZOE (2325000 in chips)
@@ -1887,7 +1919,7 @@ Seat 3: STRTGY showed [9d 5d]
 Seat 4: JESSE J showed [3s 2d]
 Seat 5: TIN N showed [8d 6c]
 
-PokerStars Hand #8fc0wr-Ar5w-0051: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9336s
+PokerStars Hand #8fc0wr-Ar5w-0052: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9336s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: DREADZOE (2700000 in chips)
 Seat 2: STRTGY (3475000 in chips)
@@ -1915,7 +1947,7 @@ Seat 3: JESSE J showed [7s 2c]
 Seat 4: TIN N showed [Kc 4d]
 Seat 5: VAS showed [3s 2s]
 
-PokerStars Hand #8fc0wr-Ar5w-0052: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9395s
+PokerStars Hand #8fc0wr-Ar5w-0053: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9395s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: STRTGY (3850000 in chips)
 Seat 2: JESSE J (1225000 in chips)
@@ -1949,7 +1981,7 @@ Seat 3: TIN N showed [Ks Tc]
 Seat 4: VAS showed [Jd Jc]
 Seat 5: DREADZOE showed [Kc Td]
 
-PokerStars Hand #8fc0wr-Ar5w-0053: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9729s
+PokerStars Hand #8fc0wr-Ar5w-0054: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9729s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: TIN N (2375000 in chips)
 Seat 2: VAS (1800000 in chips)
@@ -1973,7 +2005,7 @@ Seat 2: VAS showed [7c 4s]
 Seat 3: DREADZOE showed [Ad 9d]
 Seat 4: STRTGY showed [Kh 7d]
 
-PokerStars Hand #8fc0wr-Ar5w-0054: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9817s
+PokerStars Hand #8fc0wr-Ar5w-0055: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9817s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: VAS (1800000 in chips)
 Seat 2: DREADZOE (4200000 in chips)
@@ -1997,7 +2029,7 @@ Seat 2: DREADZOE showed [7d 5h]
 Seat 3: STRTGY showed [Th 8h]
 Seat 4: TIN N showed [6h 2h]
 
-PokerStars Hand #8fc0wr-Ar5w-0055: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9888s
+PokerStars Hand #8fc0wr-Ar5w-0056: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9888s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DREADZOE (4200000 in chips)
 Seat 2: STRTGY (3850000 in chips)
@@ -2028,7 +2060,7 @@ Seat 2: STRTGY showed [Js 7h]
 Seat 3: TIN N showed [Kd 5h]
 Seat 4: VAS showed [6h 3c]
 
-PokerStars Hand #8fc0wr-Ar5w-0056: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9962s
+PokerStars Hand #8fc0wr-Ar5w-0057: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (75000/150000) - video 9962s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: STRTGY (3850000 in chips)
 Seat 2: TIN N (2750000 in chips)
@@ -2052,7 +2084,7 @@ Seat 2: TIN N showed [8d 8c]
 Seat 3: VAS showed [Jd 2s]
 Seat 4: DREADZOE showed [9h 8s]
 
-PokerStars Hand #8fc0wr-Ar5w-0057: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10112s
+PokerStars Hand #8fc0wr-Ar5w-0058: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10112s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DREADZOE (5725000 in chips)
 Seat 2: STRTGY (3450000 in chips)
@@ -2085,7 +2117,7 @@ Seat 1: DREADZOE showed [Ks 7s]
 Seat 2: STRTGY showed [5d 5c]
 Seat 3: TIN N showed [Ad 2h]
 
-PokerStars Hand #8fc0wr-Ar5w-0058: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10261s
+PokerStars Hand #8fc0wr-Ar5w-0059: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10261s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STRTGY (4500000 in chips)
 Seat 2: TIN N (2500000 in chips)
@@ -2110,7 +2142,7 @@ Seat 1: STRTGY showed [Ks Th]
 Seat 2: TIN N
 Seat 3: DREADZOE showed [2s 2c]
 
-PokerStars Hand #8fc0wr-Ar5w-0059: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10440s
+PokerStars Hand #8fc0wr-Ar5w-0060: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10440s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TIN N (2400000 in chips)
 Seat 2: DREADZOE (6350000 in chips)
@@ -2129,7 +2161,7 @@ Seat 1: TIN N showed [4s 2d]
 Seat 2: DREADZOE showed [8s 3c]
 Seat 3: STRTGY showed [5c 3d]
 
-PokerStars Hand #8fc0wr-Ar5w-0060: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10475s
+PokerStars Hand #8fc0wr-Ar5w-0061: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10475s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DREADZOE (6250000 in chips)
 Seat 2: STRTGY (3650000 in chips)
@@ -2150,7 +2182,7 @@ Seat 1: DREADZOE showed [Jd 8c]
 Seat 2: STRTGY showed [As 4d]
 Seat 3: TIN N showed [Kc 2s]
 
-PokerStars Hand #8fc0wr-Ar5w-0061: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10559s
+PokerStars Hand #8fc0wr-Ar5w-0062: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10559s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STRTGY (4475000 in chips)
 Seat 2: TIN N (2000000 in chips)
@@ -2170,7 +2202,7 @@ Seat 1: STRTGY showed [Kh Qs]
 Seat 2: TIN N showed [6d 4c]
 Seat 3: DREADZOE showed [7h 2h]
 
-PokerStars Hand #8fc0wr-Ar5w-0062: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 10761s
+PokerStars Hand #8fc0wr-Ar5w-0063: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (125000/250000) - video 10761s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STRTGY (4150000 in chips)
 Seat 2: TIN N (2825000 in chips)
@@ -2188,7 +2220,7 @@ Seat 1: STRTGY showed [Qd 4d]
 Seat 2: TIN N showed [Tc 6d]
 Seat 3: DREADZOE
 
-PokerStars Hand #8fc0wr-Ar5w-0063: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10825s
+PokerStars Hand #8fc0wr-Ar5w-0064: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10825s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TIN N (2700000 in chips)
 Seat 2: DREADZOE (5450000 in chips)
@@ -2219,7 +2251,7 @@ Seat 1: TIN N showed [Kh 2h]
 Seat 2: DREADZOE showed [Jd 7d]
 Seat 3: STRTGY showed [Ks Qc]
 
-PokerStars Hand #8fc0wr-Ar5w-0064: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10935s
+PokerStars Hand #8fc0wr-Ar5w-0065: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 10935s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DREADZOE (5350000 in chips)
 Seat 2: STRTGY (5350000 in chips)
@@ -2240,7 +2272,7 @@ Seat 1: DREADZOE showed [Jh 6h]
 Seat 2: STRTGY showed [Ah Qc]
 Seat 3: TIN N showed [Ks 5c]
 
-PokerStars Hand #8fc0wr-Ar5w-0065: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11012s
+PokerStars Hand #8fc0wr-Ar5w-0066: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11012s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STRTGY (6250000 in chips)
 Seat 2: TIN N (1200000 in chips)
@@ -2259,7 +2291,7 @@ Seat 1: STRTGY showed [Jd 4h]
 Seat 2: TIN N showed [9h 3d]
 Seat 3: DREADZOE showed [Ts Th]
 
-PokerStars Hand #8fc0wr-Ar5w-0066: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11051s
+PokerStars Hand #8fc0wr-Ar5w-0067: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11051s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TIN N (1100000 in chips)
 Seat 2: DREADZOE (4950000 in chips)
@@ -2279,7 +2311,7 @@ Seat 1: TIN N showed [Qd 7h]
 Seat 2: DREADZOE showed [3d 2h]
 Seat 3: STRTGY showed [Qh 5s]
 
-PokerStars Hand #8fc0wr-Ar5w-0067: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11276s
+PokerStars Hand #8fc0wr-Ar5w-0068: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11276s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DREADZOE (4450000 in chips)
 Seat 2: STRTGY (7850000 in chips)
@@ -2296,7 +2328,7 @@ DREADZOE: folds
 Seat 1: DREADZOE showed [8h 2d]
 Seat 2: STRTGY showed [Ad 2s]
 
-PokerStars Hand #8fc0wr-Ar5w-0068: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11331s
+PokerStars Hand #8fc0wr-Ar5w-0069: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11331s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STRTGY (8050000 in chips)
 Seat 2: DREADZOE (4250000 in chips)
@@ -2324,7 +2356,7 @@ Board [Qd 5s 3h 8d 3c]
 Seat 1: STRTGY showed [Qh 8c]
 Seat 2: DREADZOE showed [Jd 5d]
 
-PokerStars Hand #8fc0wr-Ar5w-0069: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11439s
+PokerStars Hand #8fc0wr-Ar5w-0070: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11439s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DREADZOE (2850000 in chips)
 Seat 2: STRTGY (9450000 in chips)
@@ -2340,7 +2372,7 @@ STRTGY: folds
 Seat 1: DREADZOE showed [Qd 4h]
 Seat 2: STRTGY showed [8h 2d]
 
-PokerStars Hand #8fc0wr-Ar5w-0070: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11481s
+PokerStars Hand #8fc0wr-Ar5w-0071: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11481s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STRTGY (9050000 in chips)
 Seat 2: DREADZOE (3250000 in chips)
@@ -2356,7 +2388,7 @@ DREADZOE: folds
 Seat 1: STRTGY showed [Jd 9h]
 Seat 2: DREADZOE showed [Td 5c]
 
-PokerStars Hand #8fc0wr-Ar5w-0071: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11526s
+PokerStars Hand #8fc0wr-Ar5w-0072: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11526s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DREADZOE (2850000 in chips)
 Seat 2: STRTGY (9450000 in chips)
@@ -2385,7 +2417,7 @@ Board [Kc 6h 3s 3h Tc]
 Seat 1: DREADZOE showed [4d 2d]
 Seat 2: STRTGY showed [Qd 3c]
 
-PokerStars Hand #8fc0wr-Ar5w-0072: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11629s
+PokerStars Hand #8fc0wr-Ar5w-0073: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11629s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: STRTGY (10650000 in chips)
 Seat 2: DREADZOE (1650000 in chips)
@@ -2400,7 +2432,7 @@ STRTGY: folds
 Seat 1: STRTGY showed [Tc 3s]
 Seat 2: DREADZOE showed [8d 6h]
 
-PokerStars Hand #8fc0wr-Ar5w-0073: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11672s
+PokerStars Hand #8fc0wr-Ar5w-0074: Tournament #1, $50,000GTD Lone Star Showdown Final Table | TCH LIVE Dallas - Level I (100000/200000) - video 11672s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DREADZOE (1750000 in chips)
 Seat 2: STRTGY (10550000 in chips)

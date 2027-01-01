@@ -1,4 +1,226 @@
-PokerStars Hand #Wm4Ky3Gu3kU-0001: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1082s
+PokerStars Hand #Wm4Ky3Gu3kU-0001: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (25000/50000) - video 33s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JUNG HEE K (3875000 in chips)
+Seat 2: MYMY (1390000 in chips)
+Seat 3: JOHN R (285000 in chips)
+Seat 4: ADAM J (1560000 in chips)
+Seat 5: KYLE J (5145000 in chips)
+Seat 6: ANDREW T (1720000 in chips)
+Seat 7: ANDRE O (4400000 in chips)
+Seat 8: JACKSON H (1125000 in chips)
+JACKSON H: posts the ante 50000
+ANDRE O: posts small blind 25000
+JACKSON H: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JUNG HEE K [Qs 3c]
+Dealt to MYMY [8h 8d]
+Dealt to JOHN R [Qd Tc]
+Dealt to ADAM J [8c 7s]
+Dealt to KYLE J [5c 3h]
+Dealt to ANDREW T [Td 4d]
+Dealt to ANDRE O [Jc 2c]
+Dealt to JACKSON H [Ac Js]
+JUNG HEE K: folds
+MYMY: raises 125000 to 125000
+JOHN R: folds
+ADAM J: folds
+KYLE J: folds
+ANDREW T: folds
+ANDRE O: calls 100000
+JACKSON H: calls 75000
+*** FLOP *** [As 9s 4s]
+ANDRE O: checks
+JACKSON H: checks
+MYMY: checks
+*** TURN *** [As 9s 4s] [Ad]
+ANDRE O: checks
+JACKSON H: bets 100000
+MYMY: raises 350000 to 350000
+ANDRE O: folds
+JACKSON H: calls 250000 and is all-in
+*** RIVER *** [As 9s 4s Ad] [Jd]
+MYMY: checks
+*** SUMMARY ***
+Board [As 9s 4s Ad Jd]
+Seat 1: JUNG HEE K showed [Qs 3c]
+Seat 2: MYMY showed [8h 8d]
+Seat 3: JOHN R showed [Qd Tc]
+Seat 4: ADAM J showed [8c 7s]
+Seat 5: KYLE J showed [5c 3h]
+Seat 6: ANDREW T showed [Td 4d]
+Seat 7: ANDRE O showed [Jc 2c]
+Seat 8: JACKSON H showed [Ac Js]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0002: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (30000/60000) - video 359s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JOHN R (285000 in chips)
+Seat 2: ADAM J (1560000 in chips)
+Seat 3: KYLE J (5145000 in chips)
+Seat 4: ANDREW T (1720000 in chips)
+Seat 5: ANDRE O (4400000 in chips)
+Seat 6: JACKSON H (1095000 in chips)
+Seat 7: JUNG HEE K (4030000 in chips)
+Seat 8: MYMY (1265000 in chips)
+MYMY: posts the ante 60000
+JUNG HEE K: posts small blind 30000
+MYMY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JOHN R [2d 2c]
+Dealt to ADAM J [Kc 9c]
+Dealt to ANDREW T [5h 4d]
+Dealt to ANDRE O [Qc 6s]
+Dealt to JACKSON H [5c 3d]
+Dealt to JUNG HEE K [Js 8h]
+Dealt to MYMY [Qs 2s]
+JOHN R: folds
+ADAM J: raises 120000 to 120000
+KYLE J: folds
+ANDREW T: folds
+ANDRE O: folds
+JACKSON H: folds
+JUNG HEE K: folds
+MYMY: folds
+*** SUMMARY ***
+Seat 1: JOHN R showed [2d 2c]
+Seat 2: ADAM J showed [Kc 9c]
+Seat 3: KYLE J
+Seat 4: ANDREW T showed [5h 4d]
+Seat 5: ANDRE O showed [Qc 6s]
+Seat 6: JACKSON H showed [5c 3d]
+Seat 7: JUNG HEE K showed [Js 8h]
+Seat 8: MYMY showed [Qs 2s]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0003: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (30000/60000) - video 457s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: ADAM J (1710000 in chips)
+Seat 2: KYLE J (5145000 in chips)
+Seat 3: ANDREW T (1720000 in chips)
+Seat 4: ANDRE O (4400000 in chips)
+Seat 5: JACKSON H (1095000 in chips)
+Seat 6: JUNG HEE K (4000000 in chips)
+Seat 7: MYMY (1145000 in chips)
+Seat 8: JOHN R (285000 in chips)
+JOHN R: posts the ante 60000
+MYMY: posts small blind 30000
+JOHN R: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ADAM J [Kc Jd]
+Dealt to KYLE J [9s 2c]
+Dealt to ANDREW T [Kh 4s]
+Dealt to ANDRE O [6h 6d]
+Dealt to JACKSON H [7h 4h]
+Dealt to JUNG HEE K [8d 7d]
+Dealt to MYMY [4d 3s]
+Dealt to JOHN R [Qs Js]
+ADAM J: raises 120000 to 120000
+KYLE J: folds
+ANDREW T: folds
+ANDRE O: raises 350000 to 350000
+JACKSON H: folds
+JUNG HEE K: folds
+MYMY: folds
+JOHN R: folds
+ADAM J: folds
+*** SUMMARY ***
+Seat 1: ADAM J showed [Kc Jd]
+Seat 2: KYLE J showed [9s 2c]
+Seat 3: ANDREW T showed [Kh 4s]
+Seat 4: ANDRE O showed [6h 6d]
+Seat 5: JACKSON H showed [7h 4h]
+Seat 6: JUNG HEE K showed [8d 7d]
+Seat 7: MYMY showed [4d 3s]
+Seat 8: JOHN R showed [Qs Js]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0004: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (30000/60000) - video 539s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KYLE J (5145000 in chips)
+Seat 2: ANDREW T (1720000 in chips)
+Seat 3: ANDRE O (4670000 in chips)
+Seat 4: JACKSON H (1095000 in chips)
+Seat 5: JUNG HEE K (4000000 in chips)
+Seat 6: MYMY (1115000 in chips)
+Seat 7: JOHN R (165000 in chips)
+Seat 8: ADAM J (1590000 in chips)
+ADAM J: posts the ante 60000
+JOHN R: posts small blind 30000
+ADAM J: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to KYLE J [Jd Ts]
+Dealt to ANDREW T [3h 3c]
+Dealt to ANDRE O [8h 7h]
+Dealt to JACKSON H [Ah 2c]
+Dealt to JUNG HEE K [6h 5d]
+Dealt to JOHN R [Kd 9h]
+Dealt to ADAM J [Ac 4s]
+KYLE J: folds
+ANDREW T: folds
+ANDRE O: raises 160000 to 160000
+JACKSON H: folds
+JUNG HEE K: folds
+MYMY: folds
+JOHN R: folds
+ADAM J: calls 100000
+*** FLOP *** [4c Kh Td]
+ADAM J: checks
+ANDRE O: bets 275000
+ADAM J: folds
+*** SUMMARY ***
+Board [4c Kh Td]
+Seat 1: KYLE J showed [Jd Ts]
+Seat 2: ANDREW T showed [3h 3c]
+Seat 3: ANDRE O showed [8h 7h]
+Seat 4: JACKSON H showed [Ah 2c]
+Seat 5: JUNG HEE K showed [6h 5d]
+Seat 6: MYMY
+Seat 7: JOHN R showed [Kd 9h]
+Seat 8: ADAM J showed [Ac 4s]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0005: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (30000/60000) - video 654s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: ANDREW T (1720000 in chips)
+Seat 2: ANDRE O (4920000 in chips)
+Seat 3: JACKSON H (1095000 in chips)
+Seat 4: JUNG HEE K (4000000 in chips)
+Seat 5: MYMY (1115000 in chips)
+Seat 6: JOHN R (135000 in chips)
+Seat 7: ADAM J (1370000 in chips)
+Seat 8: KYLE J (5145000 in chips)
+KYLE J: posts the ante 60000
+ADAM J: posts small blind 30000
+KYLE J: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to ANDREW T [Th Tc]
+Dealt to ANDRE O [9c 7c]
+Dealt to JACKSON H [7d 4d]
+Dealt to JUNG HEE K [Ks 8h]
+Dealt to MYMY [Ah Jh]
+Dealt to ADAM J [As Qc]
+Dealt to KYLE J [Kh 5c]
+ANDREW T: raises 120000 to 120000
+ANDRE O: calls 120000
+JACKSON H: folds
+JUNG HEE K: folds
+MYMY: raises 1115000 to 1115000 and is all-in
+JOHN R: folds
+ADAM J: raises 1370000 to 1370000 and is all-in
+KYLE J: folds
+ANDREW T: folds
+ANDRE O: folds
+*** FLOP *** [6h 9s 7s]
+*** TURN *** [6h 9s 7s] [2h]
+*** RIVER *** [6h 9s 7s 2h] [9d]
+*** SUMMARY ***
+Board [6h 9s 7s 2h 9d]
+Seat 1: ANDREW T showed [Th Tc]
+Seat 2: ANDRE O showed [9c 7c]
+Seat 3: JACKSON H showed [7d 4d]
+Seat 4: JUNG HEE K showed [Ks 8h]
+Seat 5: MYMY showed [Ah Jh]
+Seat 6: JOHN R
+Seat 7: ADAM J showed [As Qc]
+Seat 8: KYLE J showed [Kh 5c]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0006: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1082s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: JUNG HEE K (4000000 in chips)
 Seat 2: ADAM J (2845000 in chips)
@@ -43,7 +265,44 @@ Seat 4: ANDREW T showed [Kh Td]
 Seat 5: ANDRE O showed [Jh 9d]
 Seat 6: JACKSON H showed [Th 4d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0002: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1373s
+PokerStars Hand #Wm4Ky3Gu3kU-0007: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1250s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ADAM J (2845000 in chips)
+Seat 2: KYLE J (5025000 in chips)
+Seat 3: ANDREW T (1580000 in chips)
+Seat 4: ANDRE O (3995000 in chips)
+Seat 5: JACKSON H (935000 in chips)
+Seat 6: JUNG HEE K (5140000 in chips)
+JUNG HEE K: posts the ante 80000
+JACKSON H: posts small blind 40000
+JUNG HEE K: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ADAM J [Qc 7d]
+Dealt to KYLE J [Jc 6s]
+Dealt to ANDREW T [9d 6c]
+Dealt to ANDRE O [Jh 2d]
+Dealt to JACKSON H [8d 5h]
+Dealt to JUNG HEE K [Kh 6h]
+ADAM J: folds
+KYLE J: folds
+ANDREW T: folds
+ANDRE O: folds
+JACKSON H: raises 180000 to 180000
+JUNG HEE K: calls 100000
+*** FLOP *** [3c 2s 6d]
+JACKSON H: bets 130000
+JUNG HEE K: raises 1000000 to 1000000
+JACKSON H: folds
+*** SUMMARY ***
+Board [3c 2s 6d]
+Seat 1: ADAM J showed [Qc 7d]
+Seat 2: KYLE J showed [Jc 6s]
+Seat 3: ANDREW T showed [9d 6c]
+Seat 4: ANDRE O showed [Jh 2d]
+Seat 5: JACKSON H showed [8d 5h]
+Seat 6: JUNG HEE K showed [Kh 6h]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0008: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1373s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: KYLE J (5025000 in chips)
 Seat 2: ANDREW T (1580000 in chips)
@@ -79,7 +338,84 @@ Seat 4: JACKSON H showed [Qd 7s]
 Seat 5: JUNG HEE K showed [9s 8h]
 Seat 6: ADAM J showed [Kc 8d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0003: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1902s
+PokerStars Hand #Wm4Ky3Gu3kU-0009: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1478s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANDREW T (1580000 in chips)
+Seat 2: ANDRE O (3995000 in chips)
+Seat 3: JACKSON H (625000 in chips)
+Seat 4: JUNG HEE K (5220000 in chips)
+Seat 5: ADAM J (3075000 in chips)
+Seat 6: KYLE J (5025000 in chips)
+KYLE J: posts the ante 80000
+ADAM J: posts small blind 40000
+KYLE J: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ANDREW T [9s 6s]
+Dealt to ANDRE O [3h 3d]
+Dealt to JACKSON H [7h 7d]
+Dealt to JUNG HEE K [As 7s]
+Dealt to ADAM J [8c 5c]
+Dealt to KYLE J [Kh 6h]
+ANDREW T: folds
+ANDRE O: raises 180000 to 180000
+JACKSON H: raises 625000 to 625000 and is all-in
+JUNG HEE K: folds
+ADAM J: folds
+KYLE J: folds
+ANDRE O: calls 445000
+*** FLOP *** [Qd 4h Kd]
+ANDRE O: checks
+*** TURN *** [Qd 4h Kd] [4s]
+ANDRE O: checks
+*** RIVER *** [Qd 4h Kd 4s] [2h]
+ANDRE O: checks
+*** SUMMARY ***
+Board [Qd 4h Kd 4s 2h]
+Seat 1: ANDREW T showed [9s 6s]
+Seat 2: ANDRE O showed [3h 3d]
+Seat 3: JACKSON H showed [7h 7d]
+Seat 4: JUNG HEE K showed [As 7s]
+Seat 5: ADAM J showed [8c 5c]
+Seat 6: KYLE J showed [Kh 6h]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0010: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1603s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANDRE O (3370000 in chips)
+Seat 2: JACKSON H (1450000 in chips)
+Seat 3: JUNG HEE K (5220000 in chips)
+Seat 4: ADAM J (3035000 in chips)
+Seat 5: KYLE J (4865000 in chips)
+Seat 6: ANDREW T (1580000 in chips)
+ANDREW T: posts the ante 80000
+KYLE J: posts small blind 40000
+ANDREW T: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ANDRE O [3h 2d]
+Dealt to JACKSON H [5d 3c]
+Dealt to JUNG HEE K [Ad 4c]
+Dealt to ADAM J [Tc 8d]
+Dealt to ANDREW T [4s 3d]
+ANDRE O: folds
+JACKSON H: folds
+JUNG HEE K: raises 180000 to 180000
+ADAM J: folds
+KYLE J: folds
+ANDREW T: calls 100000
+*** FLOP *** [7c 6c 7s]
+ANDREW T: checks
+JUNG HEE K: bets 125000
+ANDREW T: raises 310000 to 310000
+JUNG HEE K: folds
+*** SUMMARY ***
+Board [7c 6c 7s]
+Seat 1: ANDRE O showed [3h 2d]
+Seat 2: JACKSON H showed [5d 3c]
+Seat 3: JUNG HEE K showed [Ad 4c]
+Seat 4: ADAM J showed [Tc 8d]
+Seat 5: KYLE J
+Seat 6: ANDREW T showed [4s 3d]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0011: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 1902s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: ADAM J (3415000 in chips)
 Seat 2: KYLE J (4825000 in chips)
@@ -126,7 +462,106 @@ Seat 4: ANDRE O showed [Qh 3h]
 Seat 5: JACKSON H showed [8d 8c]
 Seat 6: JUNG HEE K showed [9s 5h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0004: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 2344s
+PokerStars Hand #Wm4Ky3Gu3kU-0012: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 2093s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: KYLE J (4665000 in chips)
+Seat 2: ANDREW T (1885000 in chips)
+Seat 3: ANDRE O (4100000 in chips)
+Seat 4: JACKSON H (680000 in chips)
+Seat 5: JUNG HEE K (4775000 in chips)
+Seat 6: ADAM J (3415000 in chips)
+ADAM J: posts the ante 80000
+JUNG HEE K: posts small blind 40000
+ADAM J: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to KYLE J [5c 2c]
+Dealt to ANDREW T [Ks 5d]
+Dealt to ANDRE O [8h 8d]
+Dealt to JACKSON H [Th 2s]
+Dealt to JUNG HEE K [Qs Qd]
+Dealt to ADAM J [Ad Jd]
+KYLE J: folds
+ANDREW T: folds
+ANDRE O: raises 200000 to 200000
+JACKSON H: folds
+JUNG HEE K: raises 500000 to 500000
+ADAM J: folds
+ANDRE O: calls 300000
+*** FLOP *** [Tc Kd Ac]
+JUNG HEE K: bets 600000
+ANDRE O: folds
+*** SUMMARY ***
+Board [Tc Kd Ac]
+Seat 1: KYLE J showed [5c 2c]
+Seat 2: ANDREW T showed [Ks 5d]
+Seat 3: ANDRE O showed [8h 8d]
+Seat 4: JACKSON H showed [Th 2s]
+Seat 5: JUNG HEE K showed [Qs Qd]
+Seat 6: ADAM J showed [Ad Jd]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0013: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 2221s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANDREW T (1885000 in chips)
+Seat 2: ANDRE O (3600000 in chips)
+Seat 3: JACKSON H (680000 in chips)
+Seat 4: JUNG HEE K (5435000 in chips)
+Seat 5: ADAM J (3255000 in chips)
+Seat 6: KYLE J (4665000 in chips)
+KYLE J: posts the ante 80000
+ADAM J: posts small blind 40000
+KYLE J: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ANDREW T [Th 2d]
+Dealt to ANDRE O [Td 2s]
+Dealt to JACKSON H [Jd 3h]
+Dealt to JUNG HEE K [Ad 5d]
+Dealt to ADAM J [Qc 7d]
+ANDREW T: folds
+ANDRE O: folds
+JACKSON H: folds
+JUNG HEE K: raises 180000 to 180000
+ADAM J: folds
+KYLE J: folds
+*** SUMMARY ***
+Seat 1: ANDREW T showed [Th 2d]
+Seat 2: ANDRE O showed [Td 2s]
+Seat 3: JACKSON H showed [Jd 3h]
+Seat 4: JUNG HEE K showed [Ad 5d]
+Seat 5: ADAM J showed [Qc 7d]
+Seat 6: KYLE J
+
+PokerStars Hand #Wm4Ky3Gu3kU-0014: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 2276s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: ANDRE O (3600000 in chips)
+Seat 2: JACKSON H (680000 in chips)
+Seat 3: JUNG HEE K (5635000 in chips)
+Seat 4: ADAM J (3215000 in chips)
+Seat 5: KYLE J (4505000 in chips)
+Seat 6: ANDREW T (1885000 in chips)
+ANDREW T: posts the ante 80000
+KYLE J: posts small blind 40000
+ANDREW T: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to ANDRE O [2h 2d]
+Dealt to JACKSON H [Jh 5s]
+Dealt to JUNG HEE K [Qs Th]
+Dealt to KYLE J [Kd 9h]
+Dealt to ANDREW T [Js 5d]
+ANDRE O: raises 160000 to 160000
+JACKSON H: folds
+JUNG HEE K: folds
+ADAM J: folds
+KYLE J: folds
+ANDREW T: folds
+*** SUMMARY ***
+Seat 1: ANDRE O showed [2h 2d]
+Seat 2: JACKSON H showed [Jh 5s]
+Seat 3: JUNG HEE K showed [Qs Th]
+Seat 4: ADAM J
+Seat 5: KYLE J showed [Kd 9h]
+Seat 6: ANDREW T showed [Js 5d]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0015: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 2344s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: JACKSON H (680000 in chips)
 Seat 2: JUNG HEE K (5635000 in chips)
@@ -170,46 +605,45 @@ Seat 4: KYLE J
 Seat 5: ANDREW T showed [Tc 4c]
 Seat 6: ANDRE O showed [Ah 7h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0005: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3245s
+PokerStars Hand #Wm4Ky3Gu3kU-0016: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 2542s
 Table 'tch' 9-max Seat #4 is the button
-Seat 1: ADAM J (3655000 in chips)
-Seat 2: KYLE J (4465000 in chips)
-Seat 3: ANDREW T (1525000 in chips)
-Seat 4: ANDRE O (5440000 in chips)
-Seat 5: JACKSON H (560000 in chips)
-Seat 6: JUNG HEE K (3995000 in chips)
-JUNG HEE K: posts the ante 80000
-JACKSON H: posts small blind 40000
-JUNG HEE K: posts big blind 80000
+Seat 1: JUNG HEE K (3995000 in chips)
+Seat 2: ADAM J (3215000 in chips)
+Seat 3: KYLE J (4465000 in chips)
+Seat 4: ANDREW T (1685000 in chips)
+Seat 5: ANDRE O (5480000 in chips)
+Seat 6: JACKSON H (680000 in chips)
+JACKSON H: posts the ante 80000
+ANDRE O: posts small blind 40000
+JACKSON H: posts big blind 80000
 *** HOLE CARDS ***
-Dealt to ADAM J [Js Jd]
-Dealt to KYLE J [Jh 7s]
-Dealt to ANDREW T [Kc 5h]
-Dealt to ANDRE O [Kd 2h]
-Dealt to JACKSON H [4s 4d]
+Dealt to JUNG HEE K [7s 2h]
+Dealt to ADAM J [Qh Ts]
+Dealt to KYLE J [Qs 6d]
+Dealt to ANDREW T [4h 4d]
+Dealt to ANDRE O [Qc 2d]
+Dealt to JACKSON H [Tc 7c]
+JUNG HEE K: folds
 ADAM J: raises 160000 to 160000
 KYLE J: folds
-ANDREW T: folds
+ANDREW T: calls 160000
 ANDRE O: folds
-JACKSON H: raises 560000 to 560000 and is all-in
-JUNG HEE K: folds
-ADAM J: calls 400000
-*** FLOP *** [As Ah 8s]
-ADAM J: checks
-*** TURN *** [As Ah 8s] [6h]
-ADAM J: checks
-*** RIVER *** [As Ah 8s 6h] [5d]
-ADAM J: checks
+JACKSON H: calls 80000
+*** FLOP *** [9h Ah 6c]
+JACKSON H: checks
+ADAM J: bets 160000
+ANDREW T: folds
+JACKSON H: folds
 *** SUMMARY ***
-Board [As Ah 8s 6h 5d]
-Seat 1: ADAM J showed [Js Jd]
-Seat 2: KYLE J showed [Jh 7s]
-Seat 3: ANDREW T showed [Kc 5h]
-Seat 4: ANDRE O showed [Kd 2h]
-Seat 5: JACKSON H showed [4s 4d]
-Seat 6: JUNG HEE K
+Board [9h Ah 6c]
+Seat 1: JUNG HEE K showed [7s 2h]
+Seat 2: ADAM J showed [Qh Ts]
+Seat 3: KYLE J showed [Qs 6d]
+Seat 4: ANDREW T showed [4h 4d]
+Seat 5: ANDRE O showed [Qc 2d]
+Seat 6: JACKSON H showed [Tc 7c]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0006: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3642s
+PokerStars Hand #Wm4Ky3Gu3kU-0017: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3642s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDREW T (1475000 in chips)
 Seat 2: ANDRE O (5530000 in chips)
@@ -237,7 +671,7 @@ Seat 3: JUNG HEE K showed [9h 8c]
 Seat 4: ADAM J showed [9d 5s]
 Seat 5: KYLE J showed [As Ad]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0007: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3733s
+PokerStars Hand #Wm4Ky3Gu3kU-0018: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3733s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDRE O (5280000 in chips)
 Seat 2: JUNG HEE K (3705000 in chips)
@@ -263,7 +697,7 @@ Seat 3: ADAM J showed [Jh Td]
 Seat 4: KYLE J showed [Jc 3s]
 Seat 5: ANDREW T showed [Tc 4h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0008: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3785s
+PokerStars Hand #Wm4Ky3Gu3kU-0019: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3785s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: JUNG HEE K (3705000 in chips)
 Seat 2: ADAM J (3915000 in chips)
@@ -297,7 +731,7 @@ Seat 3: KYLE J showed [Ks 7d]
 Seat 4: ANDREW T showed [Tc 9d]
 Seat 5: ANDRE O showed [Jh 6d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0009: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3918s
+PokerStars Hand #Wm4Ky3Gu3kU-0020: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 3918s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ADAM J (3915000 in chips)
 Seat 2: KYLE J (5000000 in chips)
@@ -332,7 +766,7 @@ Seat 3: ANDREW T
 Seat 4: ANDRE O showed [9h 6h]
 Seat 5: JUNG HEE K showed [5h 3s]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0010: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4015s
+PokerStars Hand #Wm4Ky3Gu3kU-0021: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4015s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: KYLE J (5000000 in chips)
 Seat 2: ANDREW T (1275000 in chips)
@@ -368,7 +802,7 @@ Seat 3: ANDRE O
 Seat 4: JUNG HEE K showed [Qd 6c]
 Seat 5: ADAM J showed [Qc Tc]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0011: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4200s
+PokerStars Hand #Wm4Ky3Gu3kU-0022: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4200s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDRE O (5575000 in chips)
 Seat 2: JUNG HEE K (3945000 in chips)
@@ -392,7 +826,7 @@ Seat 3: ADAM J
 Seat 4: KYLE J
 Seat 5: ANDREW T showed [Jc 2d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0012: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4261s
+PokerStars Hand #Wm4Ky3Gu3kU-0023: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4261s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: JUNG HEE K (3945000 in chips)
 Seat 2: ADAM J (4405000 in chips)
@@ -421,7 +855,7 @@ Seat 3: KYLE J showed [Qc Tc]
 Seat 4: ANDREW T showed [Kc 8d]
 Seat 5: ANDRE O showed [Kd 6h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0013: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4638s
+PokerStars Hand #Wm4Ky3Gu3kU-0024: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4638s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDREW T (815000 in chips)
 Seat 2: ANDRE O (5375000 in chips)
@@ -454,7 +888,7 @@ Seat 3: JUNG HEE K showed [Qd 7c]
 Seat 4: ADAM J showed [9d 5h]
 Seat 5: KYLE J showed [Ks 8s]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0014: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4708s
+PokerStars Hand #Wm4Ky3Gu3kU-0025: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 4708s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDRE O (5720000 in chips)
 Seat 2: JUNG HEE K (3140000 in chips)
@@ -493,7 +927,7 @@ Seat 3: ADAM J showed [Ad Th]
 Seat 4: KYLE J showed [Qd 9c]
 Seat 5: ANDREW T showed [Jh 2d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0015: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5119s
+PokerStars Hand #Wm4Ky3Gu3kU-0026: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5119s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: KYLE J (4645000 in chips)
 Seat 2: ANDREW T (615000 in chips)
@@ -531,7 +965,7 @@ Seat 3: ANDRE O showed [Jd 9s]
 Seat 4: JUNG HEE K showed [Ac Kc]
 Seat 5: ADAM J
 
-PokerStars Hand #Wm4Ky3Gu3kU-0016: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5222s
+PokerStars Hand #Wm4Ky3Gu3kU-0027: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5222s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDREW T (615000 in chips)
 Seat 2: ANDRE O (4660000 in chips)
@@ -564,7 +998,7 @@ Seat 3: JUNG HEE K showed [9c 7c]
 Seat 4: ADAM J showed [5s 4d]
 Seat 5: KYLE J showed [Kd 2s]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0017: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5332s
+PokerStars Hand #Wm4Ky3Gu3kU-0028: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5332s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDRE O (4485000 in chips)
 Seat 2: JUNG HEE K (5320000 in chips)
@@ -594,7 +1028,7 @@ Seat 3: ADAM J showed [4c 3c]
 Seat 4: KYLE J
 Seat 5: ANDREW T showed [Ad 5h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0018: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5397s
+PokerStars Hand #Wm4Ky3Gu3kU-0029: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5397s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: JUNG HEE K (5690000 in chips)
 Seat 2: ADAM J (4645000 in chips)
@@ -625,7 +1059,7 @@ Seat 3: KYLE J showed [Qc 9d]
 Seat 4: ANDREW T showed [6d 2h]
 Seat 5: ANDRE O showed [Jd 5d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0019: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5560s
+PokerStars Hand #Wm4Ky3Gu3kU-0030: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5560s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: KYLE J (4285000 in chips)
 Seat 2: ANDREW T (610000 in chips)
@@ -653,7 +1087,7 @@ Seat 3: ANDRE O showed [7s 6s]
 Seat 4: JUNG HEE K showed [Ks Jd]
 Seat 5: ADAM J showed [4h 2h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0020: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5643s
+PokerStars Hand #Wm4Ky3Gu3kU-0031: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (40000/80000) - video 5643s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDREW T (810000 in chips)
 Seat 2: ANDRE O (4645000 in chips)
@@ -693,7 +1127,7 @@ Seat 3: JUNG HEE K
 Seat 4: ADAM J showed [Kh 3d]
 Seat 5: KYLE J showed [6s 3c]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0021: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6069s
+PokerStars Hand #Wm4Ky3Gu3kU-0032: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6069s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: JUNG HEE K (5325000 in chips)
 Seat 2: ADAM J (4445000 in chips)
@@ -733,7 +1167,7 @@ Seat 3: KYLE J showed [Ks 8s]
 Seat 4: ANDREW T showed [7d 3d]
 Seat 5: ANDRE O showed [9h 5c]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0022: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6346s
+PokerStars Hand #Wm4Ky3Gu3kU-0033: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6346s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ANDREW T (360000 in chips)
 Seat 2: ANDRE O (8900000 in chips)
@@ -769,7 +1203,7 @@ Seat 3: JUNG HEE K
 Seat 4: ADAM J showed [4h 4d]
 Seat 5: KYLE J showed [Ah 5d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0023: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6542s
+PokerStars Hand #Wm4Ky3Gu3kU-0034: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6542s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: JUNG HEE K (4475000 in chips)
 Seat 2: ADAM J (3995000 in chips)
@@ -808,7 +1242,7 @@ Seat 3: KYLE J
 Seat 4: ANDREW T showed [7c 4d]
 Seat 5: ANDRE O showed [Qh 4c]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0024: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6665s
+PokerStars Hand #Wm4Ky3Gu3kU-0035: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6665s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: ADAM J (3995000 in chips)
 Seat 2: KYLE J (1705000 in chips)
@@ -845,7 +1279,7 @@ Seat 3: ANDREW T showed [Ts 6s]
 Seat 4: ANDRE O showed [Ac 3s]
 Seat 5: JUNG HEE K showed [Td 6h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0025: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6773s
+PokerStars Hand #Wm4Ky3Gu3kU-0036: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6773s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: KYLE J (1705000 in chips)
 Seat 2: ANDREW T (200000 in chips)
@@ -884,7 +1318,7 @@ Seat 3: ANDRE O showed [8s 7h]
 Seat 4: JUNG HEE K showed [Kc Qc]
 Seat 5: ADAM J showed [Kh 8c]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0026: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6889s
+PokerStars Hand #Wm4Ky3Gu3kU-0037: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6889s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: ANDRE O (7890000 in chips)
 Seat 2: JUNG HEE K (6465000 in chips)
@@ -908,7 +1342,32 @@ Seat 2: JUNG HEE K showed [Tc 2h]
 Seat 3: ADAM J showed [Ah 3d]
 Seat 4: KYLE J showed [8s 7h]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0027: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7062s
+PokerStars Hand #Wm4Ky3Gu3kU-0038: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 6997s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JUNG HEE K (6465000 in chips)
+Seat 2: ADAM J (3650000 in chips)
+Seat 3: KYLE J (1505000 in chips)
+Seat 4: ANDRE O (7890000 in chips)
+ANDRE O: posts the ante 100000
+KYLE J: posts small blind 50000
+ANDRE O: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JUNG HEE K [Qh 7s]
+Dealt to ADAM J [9c 2d]
+Dealt to KYLE J [Qd Tc]
+Dealt to ANDRE O [6d 6c]
+JUNG HEE K: folds
+ADAM J: folds
+KYLE J: calls 50000
+ANDRE O: raises 400000 to 400000
+KYLE J: folds
+*** SUMMARY ***
+Seat 1: JUNG HEE K showed [Qh 7s]
+Seat 2: ADAM J showed [9c 2d]
+Seat 3: KYLE J showed [Qd Tc]
+Seat 4: ANDRE O showed [6d 6c]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0039: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7062s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: ADAM J (3650000 in chips)
 Seat 2: KYLE J (1405000 in chips)
@@ -944,7 +1403,7 @@ Seat 2: KYLE J
 Seat 3: ANDRE O showed [8h 6h]
 Seat 4: JUNG HEE K showed [Qc 8d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0028: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7170s
+PokerStars Hand #Wm4Ky3Gu3kU-0040: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7170s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: KYLE J (1405000 in chips)
 Seat 2: ANDRE O (7540000 in chips)
@@ -969,7 +1428,39 @@ Seat 2: ANDRE O showed [As Jh]
 Seat 3: JUNG HEE K showed [7h 6h]
 Seat 4: ADAM J showed [Ad Js]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0029: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7566s
+PokerStars Hand #Wm4Ky3Gu3kU-0041: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7465s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ADAM J (4150000 in chips)
+Seat 2: ANDRE O (6790000 in chips)
+Seat 3: JUNG HEE K (8540000 in chips)
+JUNG HEE K: posts the ante 100000
+ANDRE O: posts small blind 50000
+JUNG HEE K: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ADAM J [9s 8d]
+Dealt to ANDRE O [Jc 4h]
+Dealt to JUNG HEE K [Ah 2c]
+ADAM J: folds
+ANDRE O: calls 50000
+JUNG HEE K: raises 300000 to 300000
+ANDRE O: calls 200000
+*** FLOP *** [Td Qs Kh]
+ANDRE O: checks
+JUNG HEE K: bets 300000
+ANDRE O: calls 300000
+*** TURN *** [Td Qs Kh] [3c]
+ANDRE O: checks
+JUNG HEE K: checks
+*** RIVER *** [Td Qs Kh 3c] [5s]
+ANDRE O: checks
+JUNG HEE K: checks
+*** SUMMARY ***
+Board [Td Qs Kh 3c 5s]
+Seat 1: ADAM J showed [9s 8d]
+Seat 2: ANDRE O showed [Jc 4h]
+Seat 3: JUNG HEE K showed [Ah 2c]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0042: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7566s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ADAM J (4150000 in chips)
 Seat 2: ANDRE O (6190000 in chips)
@@ -994,32 +1485,86 @@ Seat 1: ADAM J showed [Qc 2h]
 Seat 2: ANDRE O showed [8s 5d]
 Seat 3: JUNG HEE K showed [Ts Th]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0030: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7700s
+PokerStars Hand #Wm4Ky3Gu3kU-0043: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7647s
 Table 'tch' 9-max Seat #1 is the button
-Seat 1: ADAM J (10140000 in chips)
-Seat 2: ANDRE O (5390000 in chips)
+Seat 1: ANDRE O (5140000 in chips)
+Seat 2: JUNG HEE K (10190000 in chips)
+Seat 3: ADAM J (4150000 in chips)
+ADAM J: posts the ante 100000
+JUNG HEE K: posts small blind 50000
+ADAM J: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ANDRE O [Ts 3s]
+Dealt to JUNG HEE K [6c 3d]
+Dealt to ADAM J [8c 4d]
+ANDRE O: raises 300000 to 300000
+JUNG HEE K: folds
+ADAM J: folds
+*** SUMMARY ***
+Seat 1: ANDRE O showed [Ts 3s]
+Seat 2: JUNG HEE K showed [6c 3d]
+Seat 3: ADAM J showed [8c 4d]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0044: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7692s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JUNG HEE K (10140000 in chips)
+Seat 2: ADAM J (3950000 in chips)
+Seat 3: ANDRE O (5390000 in chips)
 ANDRE O: posts the ante 100000
 ADAM J: posts small blind 50000
 ANDRE O: posts big blind 100000
 *** HOLE CARDS ***
+Dealt to JUNG HEE K [Td 3s]
 Dealt to ADAM J [Qd Tc]
 Dealt to ANDRE O [Qc 3d]
+JUNG HEE K: folds
 ADAM J: raises 200000 to 200000
 ANDRE O: calls 100000
 *** FLOP *** [9d 2h 3h]
-ANDRE O: checks
 ADAM J: bets 275000
 ANDRE O: calls 275000
 *** TURN *** [9d 2h 3h] [Ad]
-ANDRE O: checks
 ADAM J: bets 475000
 ANDRE O: folds
 *** SUMMARY ***
 Board [9d 2h 3h Ad]
-Seat 1: ADAM J showed [Qd Tc]
-Seat 2: ANDRE O showed [Qc 3d]
+Seat 1: JUNG HEE K showed [Td 3s]
+Seat 2: ADAM J showed [Qd Tc]
+Seat 3: ANDRE O showed [Qc 3d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0031: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7934s
+PokerStars Hand #Wm4Ky3Gu3kU-0045: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7764s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: ADAM J (4525000 in chips)
+Seat 2: ANDRE O (4815000 in chips)
+Seat 3: JUNG HEE K (10140000 in chips)
+JUNG HEE K: posts the ante 100000
+ANDRE O: posts small blind 50000
+JUNG HEE K: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ADAM J [7h 2s]
+Dealt to ANDRE O [Qd 8s]
+Dealt to JUNG HEE K [Qs Jc]
+ADAM J: folds
+ANDRE O: calls 50000
+JUNG HEE K: raises 300000 to 300000
+ANDRE O: calls 200000
+*** FLOP *** [2c Qc 7s]
+ANDRE O: checks
+JUNG HEE K: bets 400000
+ANDRE O: raises 800000 to 800000
+JUNG HEE K: calls 400000
+*** TURN *** [2c Qc 7s] [5d]
+ANDRE O: bets 1100000
+JUNG HEE K: raises 8940000 to 8940000 and is all-in
+ANDRE O: calls 2615000 and is all-in
+*** RIVER *** [2c Qc 7s 5d] [Ks]
+*** SUMMARY ***
+Board [2c Qc 7s 5d Ks]
+Seat 1: ADAM J showed [7h 2s]
+Seat 2: ANDRE O showed [Qd 8s]
+Seat 3: JUNG HEE K showed [Qs Jc]
+
+PokerStars Hand #Wm4Ky3Gu3kU-0046: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7934s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JUNG HEE K (14950000 in chips)
 Seat 2: ADAM J (4525000 in chips)
@@ -1039,7 +1584,7 @@ Board [Ah Js 9s]
 Seat 1: JUNG HEE K showed [4c 2c]
 Seat 2: ADAM J showed [Ts 3d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0032: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7996s
+PokerStars Hand #Wm4Ky3Gu3kU-0047: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 7996s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ADAM J (4625000 in chips)
 Seat 2: JUNG HEE K (14850000 in chips)
@@ -1060,7 +1605,7 @@ Board [2d 5d 5h]
 Seat 1: ADAM J showed [Qd Th]
 Seat 2: JUNG HEE K showed [Kh Kd]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0033: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 8052s
+PokerStars Hand #Wm4Ky3Gu3kU-0048: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (50000/100000) - video 8052s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JUNG HEE K (15350000 in chips)
 Seat 2: ADAM J (4125000 in chips)
@@ -1081,7 +1626,7 @@ Board [9s 8s Qs]
 Seat 1: JUNG HEE K showed [5d 2h]
 Seat 2: ADAM J showed [8c 2d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0034: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8155s
+PokerStars Hand #Wm4Ky3Gu3kU-0049: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8155s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ADAM J (4525000 in chips)
 Seat 2: JUNG HEE K (14950000 in chips)
@@ -1104,7 +1649,7 @@ Board [7c Jc 2h 7d 2c]
 Seat 1: ADAM J showed [Ad 9d]
 Seat 2: JUNG HEE K showed [Kh Tc]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0035: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8298s
+PokerStars Hand #Wm4Ky3Gu3kU-0050: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8298s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JUNG HEE K (10300000 in chips)
 Seat 2: ADAM J (9175000 in chips)
@@ -1120,7 +1665,7 @@ ADAM J: folds
 Seat 1: JUNG HEE K showed [Ah 5d]
 Seat 2: ADAM J showed [Td 6s]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0036: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8387s
+PokerStars Hand #Wm4Ky3Gu3kU-0051: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8387s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JUNG HEE K (10800000 in chips)
 Seat 2: ADAM J (8675000 in chips)
@@ -1140,7 +1685,7 @@ Board [6h 3c 3s]
 Seat 1: JUNG HEE K showed [Tc 7h]
 Seat 2: ADAM J showed [Qd 5s]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0037: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8448s
+PokerStars Hand #Wm4Ky3Gu3kU-0052: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8448s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ADAM J (8800000 in chips)
 Seat 2: JUNG HEE K (10675000 in chips)
@@ -1168,7 +1713,7 @@ Board [4h Qh 2s Qd 5c]
 Seat 1: ADAM J showed [Th 3h]
 Seat 2: JUNG HEE K showed [Ac Ts]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0038: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8631s
+PokerStars Hand #Wm4Ky3Gu3kU-0053: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8631s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JUNG HEE K (7400000 in chips)
 Seat 2: ADAM J (12075000 in chips)
@@ -1184,7 +1729,7 @@ ADAM J: folds
 Seat 1: JUNG HEE K showed [Js 9s]
 Seat 2: ADAM J showed [8s 4d]
 
-PokerStars Hand #Wm4Ky3Gu3kU-0039: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8680s
+PokerStars Hand #Wm4Ky3Gu3kU-0054: Tournament #1, $100,000GTD Summer Warmup Final Table | TCH Social Austin - Level I (75000/125000) - video 8680s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ADAM J (11825000 in chips)
 Seat 2: JUNG HEE K (7650000 in chips)

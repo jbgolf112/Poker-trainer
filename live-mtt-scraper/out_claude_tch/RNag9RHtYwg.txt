@@ -2959,34 +2959,7 @@ Board [3d 9h 4c 2s Qd]
 Seat 1: JAY showed [Jh 5c]
 Seat 2: LOUISIANAMAL showed [Qc Tc]
 
-PokerStars Hand #RNag9RHtYwg-0085: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 14031s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: LOUISIANAMAL (45700000 in chips)
-Seat 2: JAY (22400000 in chips)
-JAY: posts the ante 800000
-LOUISIANAMAL: posts small blind 400000
-JAY: posts big blind 800000
-*** HOLE CARDS ***
-Dealt to LOUISIANAMAL [Kc 9d]
-Dealt to JAY [7s 7d]
-LOUISIANAMAL: raises 1700000 to 1700000
-JAY: calls 900000
-*** FLOP *** [6c Jc 9h]
-JAY: checks
-LOUISIANAMAL: checks
-*** TURN *** [6c Jc 9h] [4d]
-JAY: checks
-LOUISIANAMAL: bets 1900000
-JAY: calls 1900000
-*** RIVER *** [6c Jc 9h 4d] [Qc]
-JAY: checks
-LOUISIANAMAL: checks
-*** SUMMARY ***
-Board [6c Jc 9h 4d Qc]
-Seat 1: LOUISIANAMAL showed [Kc 9d]
-Seat 2: JAY showed [7s 7d]
-
-PokerStars Hand #RNag9RHtYwg-0086: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 14210s
+PokerStars Hand #RNag9RHtYwg-0085: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 14210s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (15800000 in chips)
 Seat 2: LOUISIANAMAL (52300000 in chips)
@@ -3012,7 +2985,7 @@ Board [9h Qc 7d 5c 6d]
 Seat 1: JAY showed [Ks Jc]
 Seat 2: LOUISIANAMAL showed [Tc 8h]
 
-PokerStars Hand #RNag9RHtYwg-0087: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 14570s
+PokerStars Hand #RNag9RHtYwg-0086: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 14570s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (52800000 in chips)
 Seat 2: JAY (15300000 in chips)
@@ -3032,6 +3005,22 @@ JAY: folds
 Board [3h 8c Kd]
 Seat 1: LOUISIANAMAL showed [8h 2c]
 Seat 2: JAY showed [Qs 2d]
+
+PokerStars Hand #RNag9RHtYwg-0087: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 14727s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: LOUISIANAMAL (55200000 in chips)
+Seat 2: JAY (12900000 in chips)
+JAY: posts the ante 800000
+LOUISIANAMAL: posts small blind 400000
+JAY: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to LOUISIANAMAL [9c 8c]
+Dealt to JAY [6c 3c]
+LOUISIANAMAL: raises 55200000 to 55200000 and is all-in
+JAY: folds
+*** SUMMARY ***
+Seat 1: LOUISIANAMAL showed [9c 8c]
+Seat 2: JAY showed [6c 3c]
 
 PokerStars Hand #RNag9RHtYwg-0088: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (400000/800000) - video 14819s
 Table 'tch' 9-max Seat #1 is the button
@@ -3061,8 +3050,10 @@ Dealt to JAY [As 7d]
 LOUISIANAMAL: raises 57600000 to 57600000 and is all-in
 JAY: calls 8900000 and is all-in
 *** FLOP *** [6c 6d 7s]
+*** TURN *** [6c 6d 7s] [Ad]
+*** RIVER *** [6c 6d 7s Ad] [Jd]
 *** SUMMARY ***
-Board [6c 6d 7s]
+Board [6c 6d 7s Ad Jd]
 Seat 1: LOUISIANAMAL showed [Kh 7h]
 Seat 2: JAY showed [As 7d]
 
@@ -3248,28 +3239,7 @@ JAY: folds
 Seat 1: LOUISIANAMAL showed [7h 6s]
 Seat 2: JAY
 
-PokerStars Hand #RNag9RHtYwg-0098: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16138s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JAY (28200000 in chips)
-Seat 2: LOUISIANAMAL (39900000 in chips)
-LOUISIANAMAL: posts the ante 1000000
-JAY: posts small blind 500000
-LOUISIANAMAL: posts big blind 1000000
-*** HOLE CARDS ***
-Dealt to JAY [7s 6h]
-Dealt to LOUISIANAMAL [As Ad]
-JAY: calls 500000
-LOUISIANAMAL: raises 3800000 to 3800000
-JAY: calls 2800000
-*** FLOP *** [Ac Qs 9s]
-LOUISIANAMAL: bets 5600000
-JAY: folds
-*** SUMMARY ***
-Board [Ac Qs 9s]
-Seat 1: JAY showed [7s 6h]
-Seat 2: LOUISIANAMAL showed [As Ad]
-
-PokerStars Hand #RNag9RHtYwg-0099: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16240s
+PokerStars Hand #RNag9RHtYwg-0098: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16240s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (43700000 in chips)
 Seat 2: JAY (24400000 in chips)
@@ -3294,33 +3264,35 @@ LOUISIANAMAL: checks
 JAY: checks
 LOUISIANAMAL: bets 3700000
 JAY: raises 10000000 to 10000000
+LOUISIANAMAL: calls 6300000
 *** SUMMARY ***
 Board [7d 6c Js Jd 9c]
 Seat 1: LOUISIANAMAL showed [9h 5d]
 Seat 2: JAY showed [Jh 3h]
 
-PokerStars Hand #RNag9RHtYwg-0100: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16483s
+PokerStars Hand #RNag9RHtYwg-0099: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16700s
 Table 'tch' 9-max Seat #1 is the button
-Seat 1: JAY (36800000 in chips)
-Seat 2: LOUISIANAMAL (31300000 in chips)
-LOUISIANAMAL: posts the ante 1000000
-JAY: posts small blind 500000
-LOUISIANAMAL: posts big blind 1000000
+Seat 1: LOUISIANAMAL (23800000 in chips)
+Seat 2: JAY (44300000 in chips)
+JAY: posts the ante 1000000
+LOUISIANAMAL: posts small blind 500000
+JAY: posts big blind 1000000
 *** HOLE CARDS ***
-Dealt to JAY [7c 6c]
-Dealt to LOUISIANAMAL [Jd Td]
-JAY: calls 500000
-LOUISIANAMAL: raises 3700000 to 3700000
-JAY: calls 2700000
-*** FLOP *** [2d 3c 9s]
-LOUISIANAMAL: bets 2800000
-JAY: calls 2800000
+Dealt to LOUISIANAMAL [Qh 7c]
+Dealt to JAY [Jh 8c]
+LOUISIANAMAL: calls 500000
+JAY: checks
+*** FLOP *** [6s 4c 8s]
+JAY: checks
+LOUISIANAMAL: bets 1200000
+JAY: raises 42300000 to 42300000 and is all-in
+LOUISIANAMAL: raises 22800000 to 22800000 and is all-in
 *** SUMMARY ***
-Board [2d 3c 9s]
-Seat 1: JAY showed [7c 6c]
-Seat 2: LOUISIANAMAL showed [Jd Td]
+Board [6s 4c 8s]
+Seat 1: LOUISIANAMAL showed [Qh 7c]
+Seat 2: JAY showed [Jh 8c]
 
-PokerStars Hand #RNag9RHtYwg-0101: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16786s
+PokerStars Hand #RNag9RHtYwg-0100: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16786s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (46500000 in chips)
 Seat 2: LOUISIANAMAL (21600000 in chips)
@@ -3346,7 +3318,7 @@ Board [9d 8h 4d Kd 6s]
 Seat 1: JAY showed [Jc 5h]
 Seat 2: LOUISIANAMAL showed [Qc 7h]
 
-PokerStars Hand #RNag9RHtYwg-0102: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16864s
+PokerStars Hand #RNag9RHtYwg-0101: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 16864s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (22600000 in chips)
 Seat 2: JAY (45500000 in chips)
@@ -3367,7 +3339,7 @@ Board [8d Qc Qs]
 Seat 1: LOUISIANAMAL showed [Ac Qd]
 Seat 2: JAY showed [4d 2d]
 
-PokerStars Hand #RNag9RHtYwg-0103: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17139s
+PokerStars Hand #RNag9RHtYwg-0102: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17139s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (50600000 in chips)
 Seat 2: JAY (17500000 in chips)
@@ -3393,7 +3365,7 @@ Board [3s Tc 5s 5d Ts]
 Seat 1: LOUISIANAMAL showed [9d 2d]
 Seat 2: JAY showed [Kd 6d]
 
-PokerStars Hand #RNag9RHtYwg-0104: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17245s
+PokerStars Hand #RNag9RHtYwg-0103: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17245s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (19800000 in chips)
 Seat 2: LOUISIANAMAL (48300000 in chips)
@@ -3419,7 +3391,7 @@ Board [4c Ad 3s 7d Js]
 Seat 1: JAY showed [Tc 8s]
 Seat 2: LOUISIANAMAL showed [Qs 6d]
 
-PokerStars Hand #RNag9RHtYwg-0105: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17316s
+PokerStars Hand #RNag9RHtYwg-0104: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17316s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (49300000 in chips)
 Seat 2: JAY (18800000 in chips)
@@ -3446,7 +3418,7 @@ Board [Ts Kd 5c 2c As]
 Seat 1: LOUISIANAMAL showed [6c 2h]
 Seat 2: JAY showed [Td 9h]
 
-PokerStars Hand #RNag9RHtYwg-0106: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17407s
+PokerStars Hand #RNag9RHtYwg-0105: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17407s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (20900000 in chips)
 Seat 2: LOUISIANAMAL (47200000 in chips)
@@ -3470,7 +3442,7 @@ Board [6c Ah 2h 9s]
 Seat 1: JAY showed [8c 7c]
 Seat 2: LOUISIANAMAL showed [Qd 8s]
 
-PokerStars Hand #RNag9RHtYwg-0107: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17476s
+PokerStars Hand #RNag9RHtYwg-0106: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17476s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (45200000 in chips)
 Seat 2: JAY (22900000 in chips)
@@ -3486,7 +3458,7 @@ JAY: folds
 Seat 1: LOUISIANAMAL showed [Ah 2s]
 Seat 2: JAY showed [7c 4h]
 
-PokerStars Hand #RNag9RHtYwg-0108: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17513s
+PokerStars Hand #RNag9RHtYwg-0107: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17513s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (20900000 in chips)
 Seat 2: LOUISIANAMAL (47200000 in chips)
@@ -3510,7 +3482,7 @@ Board [Kc 6c 5c Tc]
 Seat 1: JAY showed [As 7c]
 Seat 2: LOUISIANAMAL showed [7d 4h]
 
-PokerStars Hand #RNag9RHtYwg-0109: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17880s
+PokerStars Hand #RNag9RHtYwg-0108: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17880s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (23800000 in chips)
 Seat 2: JAY (44300000 in chips)
@@ -3524,7 +3496,7 @@ LOUISIANAMAL: folds
 Seat 1: LOUISIANAMAL showed [5c 3s]
 Seat 2: JAY
 
-PokerStars Hand #RNag9RHtYwg-0110: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17906s
+PokerStars Hand #RNag9RHtYwg-0109: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 17906s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (44800000 in chips)
 Seat 2: LOUISIANAMAL (23300000 in chips)
@@ -3552,7 +3524,7 @@ Board [Qc 3c Ac Th 6d]
 Seat 1: JAY showed [Kc 6h]
 Seat 2: LOUISIANAMAL showed [Jd 4s]
 
-PokerStars Hand #RNag9RHtYwg-0111: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 18000s
+PokerStars Hand #RNag9RHtYwg-0110: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 18000s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (20000000 in chips)
 Seat 2: JAY (48100000 in chips)
@@ -3573,7 +3545,7 @@ Board [4h 9d Tc]
 Seat 1: LOUISIANAMAL showed [9h 7h]
 Seat 2: JAY showed [Qc 6d]
 
-PokerStars Hand #RNag9RHtYwg-0112: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 18057s
+PokerStars Hand #RNag9RHtYwg-0111: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 18057s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (46100000 in chips)
 Seat 2: LOUISIANAMAL (22000000 in chips)
@@ -3591,12 +3563,15 @@ JAY: calls 1600000
 *** TURN *** [Td 7h 2c] [6d]
 LOUISIANAMAL: bets 3700000
 JAY: calls 3700000
+*** RIVER *** [Td 7h 2c 6d] [9c]
+LOUISIANAMAL: checks
+JAY: checks
 *** SUMMARY ***
-Board [Td 7h 2c 6d]
+Board [Td 7h 2c 6d 9c]
 Seat 1: JAY showed [Jd 2d]
 Seat 2: LOUISIANAMAL showed [Th 6s]
 
-PokerStars Hand #RNag9RHtYwg-0113: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 18210s
+PokerStars Hand #RNag9RHtYwg-0112: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (500000/1000000) - video 18210s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (28300000 in chips)
 Seat 2: JAY (39800000 in chips)
@@ -3623,7 +3598,7 @@ Board [5d 8c 7d Qc As]
 Seat 1: LOUISIANAMAL showed [Ts 3c]
 Seat 2: JAY showed [Js 4d]
 
-PokerStars Hand #RNag9RHtYwg-0114: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 18890s
+PokerStars Hand #RNag9RHtYwg-0113: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 18890s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (37800000 in chips)
 Seat 2: LOUISIANAMAL (30300000 in chips)
@@ -3646,7 +3621,7 @@ Board [5h Ts Qh 2s]
 Seat 1: JAY showed [Jc 7s]
 Seat 2: LOUISIANAMAL showed [Kh 5c]
 
-PokerStars Hand #RNag9RHtYwg-0115: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 18967s
+PokerStars Hand #RNag9RHtYwg-0114: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 18967s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (31500000 in chips)
 Seat 2: JAY (36600000 in chips)
@@ -3673,32 +3648,7 @@ Board [Ks Td 7s 2s Qd]
 Seat 1: LOUISIANAMAL showed [Tc 6h]
 Seat 2: JAY showed [Qh 7h]
 
-PokerStars Hand #RNag9RHtYwg-0116: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 19082s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: JAY (39600000 in chips)
-Seat 2: LOUISIANAMAL (28500000 in chips)
-LOUISIANAMAL: posts the ante 1200000
-JAY: posts small blind 600000
-LOUISIANAMAL: posts big blind 1200000
-*** HOLE CARDS ***
-Dealt to JAY [Kh 8c]
-Dealt to LOUISIANAMAL [Qh 3c]
-JAY: calls 600000
-LOUISIANAMAL: checks
-*** FLOP *** [5s 7h Ks]
-LOUISIANAMAL: checks
-JAY: checks
-*** TURN *** [5s 7h Ks] [Qd]
-LOUISIANAMAL: bets 1800000
-JAY: calls 1800000
-*** RIVER *** [5s 7h Ks Qd] [4c]
-LOUISIANAMAL: bets 2900000
-*** SUMMARY ***
-Board [5s 7h Ks Qd 4c]
-Seat 1: JAY showed [Kh 8c]
-Seat 2: LOUISIANAMAL showed [Qh 3c]
-
-PokerStars Hand #RNag9RHtYwg-0117: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 19194s
+PokerStars Hand #RNag9RHtYwg-0115: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 19194s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (21400000 in chips)
 Seat 2: JAY (46700000 in chips)
@@ -3716,13 +3666,18 @@ LOUISIANAMAL: bets 1300000
 JAY: calls 1300000
 *** TURN *** [8d 2c 6h] [2s]
 JAY: bets 3800000
-LOUISIANAMAL: folds
+LOUISIANAMAL: calls 3800000
+JAY: checks
+*** RIVER *** [8d 2c 6h 2s] [6d]
+JAY: checks
+LOUISIANAMAL: bets 11600000
+JAY: calls 11600000
 *** SUMMARY ***
-Board [8d 2c 6h 2s]
+Board [8d 2c 6h 2s 6d]
 Seat 1: LOUISIANAMAL showed [Jc 6c]
 Seat 2: JAY showed [Ks Tc]
 
-PokerStars Hand #RNag9RHtYwg-0118: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 19472s
+PokerStars Hand #RNag9RHtYwg-0116: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 19472s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (27600000 in chips)
 Seat 2: LOUISIANAMAL (40500000 in chips)
@@ -3739,13 +3694,18 @@ LOUISIANAMAL: bets 1600000
 JAY: calls 1600000
 *** TURN *** [3h 8d 4d] [Ac]
 LOUISIANAMAL: bets 1600000
+JAY: calls 1600000
 LOUISIANAMAL: raises 4100000 to 4100000
+JAY: calls 2500000
+*** RIVER *** [3h 8d 4d Ac] [7d]
+LOUISIANAMAL: bets 6900000
+JAY: calls 6900000
 *** SUMMARY ***
-Board [3h 8d 4d Ac]
+Board [3h 8d 4d Ac 7d]
 Seat 1: JAY showed [8s 5d]
 Seat 2: LOUISIANAMAL showed [5c 2h]
 
-PokerStars Hand #RNag9RHtYwg-0119: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 19859s
+PokerStars Hand #RNag9RHtYwg-0117: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 19859s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: LOUISIANAMAL (41700000 in chips)
 Seat 2: JAY (26400000 in chips)
@@ -3765,12 +3725,13 @@ JAY: checks
 LOUISIANAMAL: checks
 *** RIVER *** [5c 6c Js Qc] [3c]
 JAY: bets 3400000
+LOUISIANAMAL: folds
 *** SUMMARY ***
 Board [5c 6c Js Qc 3c]
 Seat 1: LOUISIANAMAL
 Seat 2: JAY showed [9s 6d]
 
-PokerStars Hand #RNag9RHtYwg-0120: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 20084s
+PokerStars Hand #RNag9RHtYwg-0118: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 20084s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JAY (25600000 in chips)
 Seat 2: LOUISIANAMAL (42500000 in chips)
@@ -3796,4 +3757,25 @@ JAY: folds
 Board [4d 4h Ts 7s As]
 Seat 1: JAY showed [Jc 6c]
 Seat 2: LOUISIANAMAL showed [Td 2d]
+
+PokerStars Hand #RNag9RHtYwg-0119: Tournament #1, $250,000GTD Monster Stack Final Table | WSOPC | TCH Social Austin - Level I (600000/1200000) - video 20354s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JAY (10200000 in chips)
+Seat 2: LOUISIANAMAL (57900000 in chips)
+LOUISIANAMAL: posts the ante 1200000
+JAY: posts small blind 600000
+LOUISIANAMAL: posts big blind 1200000
+*** HOLE CARDS ***
+Dealt to JAY [Kd 2h]
+Dealt to LOUISIANAMAL [Jh Jd]
+JAY: calls 600000
+LOUISIANAMAL: raises 56700000 to 56700000 and is all-in
+JAY: calls 9000000 and is all-in
+*** FLOP *** [Jc 2c Qd]
+*** TURN *** [Jc 2c Qd] [7s]
+*** RIVER *** [Jc 2c Qd 7s] [9h]
+*** SUMMARY ***
+Board [Jc 2c Qd 7s 9h]
+Seat 1: JAY showed [Kd 2h]
+Seat 2: LOUISIANAMAL showed [Jh Jd]
 

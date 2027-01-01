@@ -2452,7 +2452,7 @@ Seat 1: JAMES G (8590000 in chips)
 Seat 2: THIAGO E (12690000 in chips)
 Seat 3: EDUARDO P (2580000 in chips)
 Seat 4: DAVE S (6940000 in chips)
-DAVE S: posts the ante 250000
+DAVE S: posts the ante 200000
 EDUARDO P: posts small blind 125000
 DAVE S: posts big blind 250000
 *** HOLE CARDS ***

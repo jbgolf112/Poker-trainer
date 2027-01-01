@@ -2348,7 +2348,443 @@ Seat 2: JOHN Y showed [Ad Qc]
 Seat 3: HAYDEN D showed [Td 2c]
 Seat 4: WILLIAM S showed [9d 8h]
 
-PokerStars Hand #z8q8RAB_UGc-0060: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11202s
+PokerStars Hand #z8q8RAB_UGc-0060: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 8959s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN Y (1200000 in chips)
+Seat 2: HAYDEN D (2490000 in chips)
+Seat 3: WILLIAM S (1680000 in chips)
+Seat 4: TALIANNA R (3120000 in chips)
+TALIANNA R: posts the ante 50000
+WILLIAM S: posts small blind 25000
+TALIANNA R: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOHN Y [Kh 2d]
+Dealt to HAYDEN D [4d 2c]
+Dealt to WILLIAM S [Ac Js]
+Dealt to TALIANNA R [Qh 7c]
+JOHN Y: folds
+HAYDEN D: folds
+WILLIAM S: raises 120000 to 120000
+TALIANNA R: folds
+*** SUMMARY ***
+Seat 1: JOHN Y showed [Kh 2d]
+Seat 2: HAYDEN D showed [4d 2c]
+Seat 3: WILLIAM S showed [Ac Js]
+Seat 4: TALIANNA R showed [Qh 7c]
+
+PokerStars Hand #z8q8RAB_UGc-0061: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9029s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HAYDEN D (2490000 in chips)
+Seat 2: WILLIAM S (1780000 in chips)
+Seat 3: TALIANNA R (3020000 in chips)
+Seat 4: JOHN Y (1200000 in chips)
+JOHN Y: posts the ante 50000
+TALIANNA R: posts small blind 25000
+JOHN Y: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Qd 3d]
+Dealt to WILLIAM S [Kd 5h]
+Dealt to TALIANNA R [Ks 6d]
+Dealt to JOHN Y [Ah 5c]
+HAYDEN D: raises 100000 to 100000
+WILLIAM S: folds
+TALIANNA R: folds
+JOHN Y: calls 50000
+*** FLOP *** [Td Ac Jh]
+JOHN Y: checks
+HAYDEN D: bets 50000
+JOHN Y: calls 50000
+*** TURN *** [Td Ac Jh] [4s]
+JOHN Y: checks
+HAYDEN D: bets 225000
+JOHN Y: calls 225000
+*** RIVER *** [Td Ac Jh 4s] [3h]
+JOHN Y: checks
+HAYDEN D: bets 2115000 and is all-in
+*** SUMMARY ***
+Board [Td Ac Jh 4s 3h]
+Seat 1: HAYDEN D showed [Qd 3d]
+Seat 2: WILLIAM S showed [Kd 5h]
+Seat 3: TALIANNA R showed [Ks 6d]
+Seat 4: JOHN Y showed [Ah 5c]
+
+PokerStars Hand #z8q8RAB_UGc-0062: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9345s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WILLIAM S (1780000 in chips)
+Seat 2: TALIANNA R (2995000 in chips)
+Seat 3: JOHN Y (2375000 in chips)
+Seat 4: HAYDEN D (1340000 in chips)
+HAYDEN D: posts the ante 50000
+JOHN Y: posts small blind 25000
+HAYDEN D: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WILLIAM S [Ad Kc]
+Dealt to TALIANNA R [9h 2d]
+Dealt to JOHN Y [Kd Jh]
+Dealt to HAYDEN D [Qc 5h]
+WILLIAM S: raises 120000 to 120000
+TALIANNA R: folds
+JOHN Y: raises 400000 to 400000
+HAYDEN D: folds
+WILLIAM S: raises 1780000 to 1780000 and is all-in
+JOHN Y: folds
+*** SUMMARY ***
+Seat 1: WILLIAM S showed [Ad Kc]
+Seat 2: TALIANNA R showed [9h 2d]
+Seat 3: JOHN Y showed [Kd Jh]
+Seat 4: HAYDEN D showed [Qc 5h]
+
+PokerStars Hand #z8q8RAB_UGc-0063: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9477s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TALIANNA R (2995000 in chips)
+Seat 2: JOHN Y (1975000 in chips)
+Seat 3: HAYDEN D (1240000 in chips)
+Seat 4: WILLIAM S (2280000 in chips)
+WILLIAM S: posts the ante 50000
+HAYDEN D: posts small blind 25000
+WILLIAM S: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [8s 2d]
+Dealt to JOHN Y [Kc 8h]
+Dealt to HAYDEN D [Ac 9h]
+Dealt to WILLIAM S [Kd 3h]
+TALIANNA R: folds
+JOHN Y: raises 100000 to 100000
+HAYDEN D: raises 1240000 to 1240000 and is all-in
+WILLIAM S: folds
+JOHN Y: folds
+*** SUMMARY ***
+Seat 1: TALIANNA R showed [8s 2d]
+Seat 2: JOHN Y showed [Kc 8h]
+Seat 3: HAYDEN D showed [Ac 9h]
+Seat 4: WILLIAM S showed [Kd 3h]
+
+PokerStars Hand #z8q8RAB_UGc-0064: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9560s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN Y (1875000 in chips)
+Seat 2: HAYDEN D (1440000 in chips)
+Seat 3: WILLIAM S (2180000 in chips)
+Seat 4: TALIANNA R (2995000 in chips)
+TALIANNA R: posts the ante 50000
+WILLIAM S: posts small blind 25000
+TALIANNA R: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOHN Y [Ad 3h]
+Dealt to WILLIAM S [Jh Th]
+Dealt to TALIANNA R [Ks 8c]
+JOHN Y: raises 100000 to 100000
+HAYDEN D: folds
+WILLIAM S: calls 75000
+TALIANNA R: raises 400000 to 400000
+JOHN Y: folds
+WILLIAM S: folds
+*** SUMMARY ***
+Seat 1: JOHN Y showed [Ad 3h]
+Seat 2: HAYDEN D
+Seat 3: WILLIAM S showed [Jh Th]
+Seat 4: TALIANNA R showed [Ks 8c]
+
+PokerStars Hand #z8q8RAB_UGc-0065: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9661s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HAYDEN D (1440000 in chips)
+Seat 2: WILLIAM S (2080000 in chips)
+Seat 3: TALIANNA R (3195000 in chips)
+Seat 4: JOHN Y (1775000 in chips)
+JOHN Y: posts the ante 50000
+TALIANNA R: posts small blind 25000
+JOHN Y: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [4s 3h]
+Dealt to WILLIAM S [Ks Qc]
+Dealt to TALIANNA R [5d 3d]
+Dealt to JOHN Y [Qd 3c]
+HAYDEN D: folds
+WILLIAM S: raises 120000 to 120000
+TALIANNA R: folds
+JOHN Y: folds
+*** SUMMARY ***
+Seat 1: HAYDEN D showed [4s 3h]
+Seat 2: WILLIAM S showed [Ks Qc]
+Seat 3: TALIANNA R showed [5d 3d]
+Seat 4: JOHN Y showed [Qd 3c]
+
+PokerStars Hand #z8q8RAB_UGc-0066: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9716s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WILLIAM S (2205000 in chips)
+Seat 2: TALIANNA R (3170000 in chips)
+Seat 3: JOHN Y (1675000 in chips)
+Seat 4: HAYDEN D (1440000 in chips)
+HAYDEN D: posts the ante 50000
+JOHN Y: posts small blind 25000
+HAYDEN D: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WILLIAM S [7c 6h]
+Dealt to TALIANNA R [Qs Qd]
+Dealt to JOHN Y [Td 7d]
+Dealt to HAYDEN D [Ks Jh]
+WILLIAM S: folds
+TALIANNA R: raises 100000 to 100000
+JOHN Y: folds
+HAYDEN D: calls 50000
+*** FLOP *** [Kc 3s 8c]
+HAYDEN D: checks
+TALIANNA R: bets 50000
+HAYDEN D: raises 200000 to 200000
+TALIANNA R: calls 150000
+*** TURN *** [Kc 3s 8c] [Ac]
+HAYDEN D: checks
+TALIANNA R: checks
+*** RIVER *** [Kc 3s 8c Ac] [6d]
+HAYDEN D: checks
+TALIANNA R: checks
+*** SUMMARY ***
+Board [Kc 3s 8c Ac 6d]
+Seat 1: WILLIAM S showed [7c 6h]
+Seat 2: TALIANNA R showed [Qs Qd]
+Seat 3: JOHN Y showed [Td 7d]
+Seat 4: HAYDEN D showed [Ks Jh]
+
+PokerStars Hand #z8q8RAB_UGc-0067: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9905s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TALIANNA R (2870000 in chips)
+Seat 2: JOHN Y (1650000 in chips)
+Seat 3: HAYDEN D (1765000 in chips)
+Seat 4: WILLIAM S (2205000 in chips)
+WILLIAM S: posts the ante 50000
+HAYDEN D: posts small blind 25000
+WILLIAM S: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [Th 4h]
+Dealt to JOHN Y [Ts Tc]
+Dealt to HAYDEN D [Kh 6d]
+Dealt to WILLIAM S [4d 2d]
+TALIANNA R: raises 100000 to 100000
+JOHN Y: raises 300000 to 300000
+HAYDEN D: folds
+WILLIAM S: folds
+TALIANNA R: folds
+*** SUMMARY ***
+Seat 1: TALIANNA R showed [Th 4h]
+Seat 2: JOHN Y showed [Ts Tc]
+Seat 3: HAYDEN D showed [Kh 6d]
+Seat 4: WILLIAM S showed [4d 2d]
+
+PokerStars Hand #z8q8RAB_UGc-0068: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 9984s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN Y (1875000 in chips)
+Seat 2: HAYDEN D (1740000 in chips)
+Seat 3: WILLIAM S (2105000 in chips)
+Seat 4: TALIANNA R (2770000 in chips)
+TALIANNA R: posts the ante 50000
+WILLIAM S: posts small blind 25000
+TALIANNA R: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOHN Y [9d 6h]
+Dealt to HAYDEN D [9h 4d]
+Dealt to WILLIAM S [6s 5s]
+Dealt to TALIANNA R [Kd Qs]
+JOHN Y: folds
+HAYDEN D: folds
+WILLIAM S: raises 100000 to 100000
+TALIANNA R: calls 50000
+*** FLOP *** [Jd Ad 8d]
+WILLIAM S: bets 85000
+TALIANNA R: raises 300000 to 300000
+WILLIAM S: folds
+*** SUMMARY ***
+Board [Jd Ad 8d]
+Seat 1: JOHN Y showed [9d 6h]
+Seat 2: HAYDEN D showed [9h 4d]
+Seat 3: WILLIAM S showed [6s 5s]
+Seat 4: TALIANNA R showed [Kd Qs]
+
+PokerStars Hand #z8q8RAB_UGc-0069: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 10101s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HAYDEN D (1740000 in chips)
+Seat 2: WILLIAM S (1920000 in chips)
+Seat 3: TALIANNA R (2955000 in chips)
+Seat 4: JOHN Y (1875000 in chips)
+JOHN Y: posts the ante 50000
+TALIANNA R: posts small blind 25000
+JOHN Y: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Th 5c]
+Dealt to WILLIAM S [Qd Td]
+Dealt to TALIANNA R [Ah 4d]
+Dealt to JOHN Y [9h 6h]
+HAYDEN D: folds
+WILLIAM S: raises 100000 to 100000
+TALIANNA R: raises 300000 to 300000
+JOHN Y: folds
+WILLIAM S: calls 200000
+*** FLOP *** [5d Kd 9s]
+TALIANNA R: bets 175000
+WILLIAM S: raises 625000 to 625000
+TALIANNA R: folds
+*** SUMMARY ***
+Board [5d Kd 9s]
+Seat 1: HAYDEN D showed [Th 5c]
+Seat 2: WILLIAM S showed [Qd Td]
+Seat 3: TALIANNA R showed [Ah 4d]
+Seat 4: JOHN Y showed [9h 6h]
+
+PokerStars Hand #z8q8RAB_UGc-0070: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 10274s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WILLIAM S (2495000 in chips)
+Seat 2: TALIANNA R (2480000 in chips)
+Seat 3: JOHN Y (1775000 in chips)
+Seat 4: HAYDEN D (1740000 in chips)
+HAYDEN D: posts the ante 50000
+JOHN Y: posts small blind 25000
+HAYDEN D: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to WILLIAM S [Ts 6h]
+Dealt to TALIANNA R [8s 2c]
+Dealt to JOHN Y [Ac 2d]
+Dealt to HAYDEN D [6d 5s]
+WILLIAM S: folds
+TALIANNA R: folds
+JOHN Y: calls 25000
+HAYDEN D: checks
+*** FLOP *** [4d 5d Qs]
+JOHN Y: checks
+HAYDEN D: checks
+*** TURN *** [4d 5d Qs] [Js]
+JOHN Y: checks
+HAYDEN D: checks
+JOHN Y: checks
+HAYDEN D: bets 50000
+JOHN Y: calls 50000
+*** RIVER *** [4d 5d Qs Js] [6s]
+JOHN Y: bets 250000
+HAYDEN D: calls 250000
+*** SUMMARY ***
+Board [4d 5d Qs Js 6s]
+Seat 1: WILLIAM S showed [Ts 6h]
+Seat 2: TALIANNA R showed [8s 2c]
+Seat 3: JOHN Y showed [Ac 2d]
+Seat 4: HAYDEN D showed [6d 5s]
+
+PokerStars Hand #z8q8RAB_UGc-0071: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 10487s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TALIANNA R (2480000 in chips)
+Seat 2: JOHN Y (1425000 in chips)
+Seat 3: HAYDEN D (2090000 in chips)
+Seat 4: WILLIAM S (2495000 in chips)
+WILLIAM S: posts the ante 50000
+HAYDEN D: posts small blind 25000
+WILLIAM S: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [Ac Kd]
+Dealt to JOHN Y [6h 4c]
+Dealt to HAYDEN D [7c 2h]
+Dealt to WILLIAM S [7d 2s]
+TALIANNA R: raises 100000 to 100000
+JOHN Y: folds
+HAYDEN D: folds
+WILLIAM S: folds
+*** SUMMARY ***
+Seat 1: TALIANNA R showed [Ac Kd]
+Seat 2: JOHN Y showed [6h 4c]
+Seat 3: HAYDEN D showed [7c 2h]
+Seat 4: WILLIAM S showed [7d 2s]
+
+PokerStars Hand #z8q8RAB_UGc-0072: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (25000/50000) - video 10533s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN Y (1425000 in chips)
+Seat 2: HAYDEN D (2065000 in chips)
+Seat 3: WILLIAM S (2395000 in chips)
+Seat 4: TALIANNA R (2605000 in chips)
+TALIANNA R: posts the ante 50000
+WILLIAM S: posts small blind 25000
+TALIANNA R: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOHN Y [Th 7h]
+Dealt to HAYDEN D [Ac 3d]
+Dealt to TALIANNA R [Ts 7d]
+JOHN Y: raises 100000 to 100000
+HAYDEN D: folds
+WILLIAM S: folds
+TALIANNA R: calls 50000
+*** FLOP *** [7c 6d Kd]
+TALIANNA R: checks
+JOHN Y: bets 75000
+TALIANNA R: calls 75000
+*** TURN *** [7c 6d Kd] [4s]
+TALIANNA R: checks
+JOHN Y: bets 125000
+TALIANNA R: calls 125000
+*** RIVER *** [7c 6d Kd 4s] [As]
+TALIANNA R: checks
+JOHN Y: checks
+*** SUMMARY ***
+Board [7c 6d Kd 4s As]
+Seat 1: JOHN Y showed [Th 7h]
+Seat 2: HAYDEN D showed [Ac 3d]
+Seat 3: WILLIAM S
+Seat 4: TALIANNA R showed [Ts 7d]
+
+PokerStars Hand #z8q8RAB_UGc-0073: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 10794s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HAYDEN D (2065000 in chips)
+Seat 2: WILLIAM S (2370000 in chips)
+Seat 3: TALIANNA R (2595000 in chips)
+Seat 4: JOHN Y (1460000 in chips)
+JOHN Y: posts the ante 60000
+TALIANNA R: posts small blind 30000
+JOHN Y: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Kd 5h]
+Dealt to WILLIAM S [9d 4h]
+Dealt to TALIANNA R [Tc 6s]
+Dealt to JOHN Y [Ac 2c]
+HAYDEN D: folds
+WILLIAM S: folds
+TALIANNA R: calls 30000
+JOHN Y: checks
+*** FLOP *** [2d Td Jh]
+TALIANNA R: checks
+JOHN Y: bets 60000
+TALIANNA R: calls 60000
+*** TURN *** [2d Td Jh] [Qs]
+TALIANNA R: checks
+JOHN Y: checks
+*** RIVER *** [2d Td Jh Qs] [Ks]
+TALIANNA R: checks
+JOHN Y: bets 450000
+TALIANNA R: folds
+*** SUMMARY ***
+Board [2d Td Jh Qs Ks]
+Seat 1: HAYDEN D showed [Kd 5h]
+Seat 2: WILLIAM S showed [9d 4h]
+Seat 3: TALIANNA R showed [Tc 6s]
+Seat 4: JOHN Y showed [Ac 2c]
+
+PokerStars Hand #z8q8RAB_UGc-0074: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11134s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TALIANNA R (2475000 in chips)
+Seat 2: JOHN Y (1550000 in chips)
+Seat 3: HAYDEN D (2320000 in chips)
+Seat 4: WILLIAM S (2145000 in chips)
+WILLIAM S: posts the ante 60000
+HAYDEN D: posts small blind 30000
+WILLIAM S: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [Kc 7d]
+Dealt to JOHN Y [9d 3d]
+Dealt to HAYDEN D [Kh Qd]
+Dealt to WILLIAM S [9h 4h]
+TALIANNA R: folds
+JOHN Y: folds
+HAYDEN D: raises 180000 to 180000
+WILLIAM S: folds
+*** SUMMARY ***
+Seat 1: TALIANNA R showed [Kc 7d]
+Seat 2: JOHN Y showed [9d 3d]
+Seat 3: HAYDEN D showed [Kh Qd]
+Seat 4: WILLIAM S showed [9h 4h]
+
+PokerStars Hand #z8q8RAB_UGc-0075: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11202s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: JOHN Y (1550000 in chips)
 Seat 2: HAYDEN D (2440000 in chips)
@@ -2373,7 +2809,728 @@ Seat 2: HAYDEN D showed [Ks Th]
 Seat 3: WILLIAM S
 Seat 4: TALIANNA R showed [Qd 2c]
 
-PokerStars Hand #z8q8RAB_UGc-0061: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 15401s
+PokerStars Hand #z8q8RAB_UGc-0076: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11396s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HAYDEN D (2140000 in chips)
+Seat 2: WILLIAM S (1995000 in chips)
+Seat 3: TALIANNA R (2355000 in chips)
+Seat 4: JOHN Y (2000000 in chips)
+JOHN Y: posts the ante 60000
+TALIANNA R: posts small blind 30000
+JOHN Y: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [As Jc]
+Dealt to WILLIAM S [7c 5h]
+Dealt to TALIANNA R [Jh 4d]
+Dealt to JOHN Y [Ad 9s]
+HAYDEN D: raises 120000 to 120000
+WILLIAM S: folds
+TALIANNA R: folds
+JOHN Y: calls 60000
+*** FLOP *** [3d 3c 6d]
+JOHN Y: checks
+HAYDEN D: checks
+*** TURN *** [3d 3c 6d] [Qs]
+JOHN Y: checks
+HAYDEN D: bets 165000
+JOHN Y: folds
+*** SUMMARY ***
+Board [3d 3c 6d Qs]
+Seat 1: HAYDEN D showed [As Jc]
+Seat 2: WILLIAM S showed [7c 5h]
+Seat 3: TALIANNA R showed [Jh 4d]
+Seat 4: JOHN Y showed [Ad 9s]
+
+PokerStars Hand #z8q8RAB_UGc-0077: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11557s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WILLIAM S (1995000 in chips)
+Seat 2: TALIANNA R (2325000 in chips)
+Seat 3: JOHN Y (1820000 in chips)
+Seat 4: HAYDEN D (2350000 in chips)
+HAYDEN D: posts the ante 60000
+JOHN Y: posts small blind 30000
+HAYDEN D: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILLIAM S [Qd 9h]
+Dealt to TALIANNA R [Kd 2h]
+Dealt to JOHN Y [Ah 6d]
+WILLIAM S: raises 120000 to 120000
+TALIANNA R: folds
+JOHN Y: raises 450000 to 450000
+HAYDEN D: folds
+WILLIAM S: folds
+*** SUMMARY ***
+Seat 1: WILLIAM S showed [Qd 9h]
+Seat 2: TALIANNA R showed [Kd 2h]
+Seat 3: JOHN Y showed [Ah 6d]
+Seat 4: HAYDEN D
+
+PokerStars Hand #z8q8RAB_UGc-0078: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11666s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TALIANNA R (2325000 in chips)
+Seat 2: JOHN Y (2060000 in chips)
+Seat 3: HAYDEN D (2230000 in chips)
+Seat 4: WILLIAM S (1875000 in chips)
+WILLIAM S: posts the ante 60000
+HAYDEN D: posts small blind 30000
+WILLIAM S: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [5d 2d]
+Dealt to JOHN Y [Ac 9d]
+Dealt to HAYDEN D [6d 5c]
+Dealt to WILLIAM S [4c 2c]
+TALIANNA R: folds
+JOHN Y: raises 120000 to 120000
+HAYDEN D: folds
+WILLIAM S: folds
+*** SUMMARY ***
+Seat 1: TALIANNA R showed [5d 2d]
+Seat 2: JOHN Y showed [Ac 9d]
+Seat 3: HAYDEN D showed [6d 5c]
+Seat 4: WILLIAM S showed [4c 2c]
+
+PokerStars Hand #z8q8RAB_UGc-0079: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11723s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN Y (2210000 in chips)
+Seat 2: HAYDEN D (2200000 in chips)
+Seat 3: WILLIAM S (1755000 in chips)
+Seat 4: TALIANNA R (2325000 in chips)
+TALIANNA R: posts the ante 60000
+WILLIAM S: posts small blind 30000
+TALIANNA R: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JOHN Y [7h 6d]
+Dealt to HAYDEN D [Kc 2h]
+Dealt to WILLIAM S [Ks 5s]
+Dealt to TALIANNA R [8c 6h]
+JOHN Y: folds
+HAYDEN D: raises 120000 to 120000
+WILLIAM S: folds
+TALIANNA R: calls 60000
+*** FLOP *** [3s 3h 8d]
+TALIANNA R: checks
+HAYDEN D: bets 110000
+TALIANNA R: raises 350000 to 350000
+HAYDEN D: folds
+*** SUMMARY ***
+Board [3s 3h 8d]
+Seat 1: JOHN Y showed [7h 6d]
+Seat 2: HAYDEN D showed [Kc 2h]
+Seat 3: WILLIAM S showed [Ks 5s]
+Seat 4: TALIANNA R showed [8c 6h]
+
+PokerStars Hand #z8q8RAB_UGc-0080: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11853s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HAYDEN D (1970000 in chips)
+Seat 2: WILLIAM S (1725000 in chips)
+Seat 3: TALIANNA R (2585000 in chips)
+Seat 4: JOHN Y (2210000 in chips)
+JOHN Y: posts the ante 60000
+TALIANNA R: posts small blind 30000
+JOHN Y: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [5c 3s]
+Dealt to WILLIAM S [6c 4d]
+Dealt to TALIANNA R [Qd 2c]
+Dealt to JOHN Y [Ad 7s]
+HAYDEN D: folds
+WILLIAM S: folds
+TALIANNA R: raises 130000 to 130000
+JOHN Y: raises 400000 to 400000
+TALIANNA R: folds
+*** SUMMARY ***
+Seat 1: HAYDEN D showed [5c 3s]
+Seat 2: WILLIAM S showed [6c 4d]
+Seat 3: TALIANNA R showed [Qd 2c]
+Seat 4: JOHN Y showed [Ad 7s]
+
+PokerStars Hand #z8q8RAB_UGc-0081: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 11984s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WILLIAM S (1725000 in chips)
+Seat 2: TALIANNA R (2455000 in chips)
+Seat 3: JOHN Y (2340000 in chips)
+Seat 4: HAYDEN D (1970000 in chips)
+HAYDEN D: posts the ante 60000
+JOHN Y: posts small blind 30000
+HAYDEN D: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILLIAM S [Kc 4s]
+Dealt to TALIANNA R [Js 2c]
+Dealt to JOHN Y [Qc 6c]
+Dealt to HAYDEN D [7d 4c]
+WILLIAM S: folds
+TALIANNA R: folds
+JOHN Y: calls 30000
+HAYDEN D: checks
+*** FLOP *** [Td 6d Ks]
+JOHN Y: checks
+HAYDEN D: checks
+*** TURN *** [Td 6d Ks] [Jd]
+JOHN Y: checks
+HAYDEN D: bets 120000
+JOHN Y: calls 120000
+*** RIVER *** [Td 6d Ks Jd] [6h]
+JOHN Y: bets 425000
+HAYDEN D: folds
+*** SUMMARY ***
+Board [Td 6d Ks Jd 6h]
+Seat 1: WILLIAM S showed [Kc 4s]
+Seat 2: TALIANNA R showed [Js 2c]
+Seat 3: JOHN Y showed [Qc 6c]
+Seat 4: HAYDEN D showed [7d 4c]
+
+PokerStars Hand #z8q8RAB_UGc-0082: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 12212s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TALIANNA R (2455000 in chips)
+Seat 2: JOHN Y (2580000 in chips)
+Seat 3: HAYDEN D (1730000 in chips)
+Seat 4: WILLIAM S (1725000 in chips)
+WILLIAM S: posts the ante 60000
+HAYDEN D: posts small blind 30000
+WILLIAM S: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [Ah Qc]
+Dealt to JOHN Y [Kd Jd]
+Dealt to HAYDEN D [Qd 2h]
+Dealt to WILLIAM S [Jc 2s]
+TALIANNA R: raises 120000 to 120000
+JOHN Y: calls 120000
+HAYDEN D: folds
+WILLIAM S: calls 60000
+*** FLOP *** [Kc 4s 7d]
+WILLIAM S: checks
+TALIANNA R: bets 200000
+JOHN Y: calls 200000
+WILLIAM S: folds
+*** TURN *** [Kc 4s 7d] [2c]
+TALIANNA R: bets 450000
+JOHN Y: calls 450000
+*** RIVER *** [Kc 4s 7d 2c] [8s]
+TALIANNA R: bets 1685000 and is all-in
+JOHN Y: folds
+*** SUMMARY ***
+Board [Kc 4s 7d 2c 8s]
+Seat 1: TALIANNA R showed [Ah Qc]
+Seat 2: JOHN Y showed [Kd Jd]
+Seat 3: HAYDEN D showed [Qd 2h]
+Seat 4: WILLIAM S showed [Jc 2s]
+
+PokerStars Hand #z8q8RAB_UGc-0083: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 12635s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOHN Y (1810000 in chips)
+Seat 2: HAYDEN D (1700000 in chips)
+Seat 3: WILLIAM S (1545000 in chips)
+Seat 4: TALIANNA R (3435000 in chips)
+TALIANNA R: posts the ante 60000
+WILLIAM S: posts small blind 30000
+TALIANNA R: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JOHN Y [Qd 2h]
+Dealt to HAYDEN D [Ks 2s]
+Dealt to WILLIAM S [Th Td]
+Dealt to TALIANNA R [Js 5d]
+JOHN Y: folds
+HAYDEN D: raises 125000 to 125000
+WILLIAM S: raises 400000 to 400000
+TALIANNA R: folds
+HAYDEN D: folds
+*** SUMMARY ***
+Seat 1: JOHN Y showed [Qd 2h]
+Seat 2: HAYDEN D showed [Ks 2s]
+Seat 3: WILLIAM S showed [Th Td]
+Seat 4: TALIANNA R showed [Js 5d]
+
+PokerStars Hand #z8q8RAB_UGc-0084: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 12706s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: HAYDEN D (1575000 in chips)
+Seat 2: WILLIAM S (1790000 in chips)
+Seat 3: TALIANNA R (3315000 in chips)
+Seat 4: JOHN Y (1810000 in chips)
+JOHN Y: posts the ante 60000
+TALIANNA R: posts small blind 30000
+JOHN Y: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Ah Jd]
+Dealt to WILLIAM S [Kh 9s]
+Dealt to TALIANNA R [Ad Qh]
+Dealt to JOHN Y [As 6h]
+HAYDEN D: raises 125000 to 125000
+WILLIAM S: raises 400000 to 400000
+TALIANNA R: raises 3315000 to 3315000 and is all-in
+JOHN Y: folds
+HAYDEN D: calls 1450000 and is all-in
+WILLIAM S: folds
+*** FLOP *** [8d Qc 5d]
+*** TURN *** [8d Qc 5d] [Th]
+*** RIVER *** [8d Qc 5d Th] [Kc]
+*** SUMMARY ***
+Board [8d Qc 5d Th Kc]
+Seat 1: HAYDEN D showed [Ah Jd]
+Seat 2: WILLIAM S showed [Kh 9s]
+Seat 3: TALIANNA R showed [Ad Qh]
+Seat 4: JOHN Y showed [As 6h]
+
+PokerStars Hand #z8q8RAB_UGc-0085: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (30000/60000) - video 12923s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: WILLIAM S (1390000 in chips)
+Seat 2: TALIANNA R (1740000 in chips)
+Seat 3: JOHN Y (1690000 in chips)
+Seat 4: HAYDEN D (3670000 in chips)
+HAYDEN D: posts the ante 60000
+JOHN Y: posts small blind 30000
+HAYDEN D: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to WILLIAM S [Kh 4s]
+Dealt to TALIANNA R [Qc Jd]
+Dealt to JOHN Y [Jc 5c]
+Dealt to HAYDEN D [As 7h]
+WILLIAM S: folds
+TALIANNA R: raises 125000 to 125000
+JOHN Y: folds
+HAYDEN D: calls 65000
+*** FLOP *** [6s 3c Kd]
+HAYDEN D: checks
+TALIANNA R: bets 60000
+HAYDEN D: calls 60000
+*** TURN *** [6s 3c Kd] [Js]
+HAYDEN D: checks
+TALIANNA R: checks
+*** RIVER *** [6s 3c Kd Js] [Tc]
+HAYDEN D: checks
+TALIANNA R: bets 325000
+HAYDEN D: folds
+*** SUMMARY ***
+Board [6s 3c Kd Js Tc]
+Seat 1: WILLIAM S showed [Kh 4s]
+Seat 2: TALIANNA R showed [Qc Jd]
+Seat 3: JOHN Y showed [Jc 5c]
+Seat 4: HAYDEN D showed [As 7h]
+
+PokerStars Hand #z8q8RAB_UGc-0086: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 13104s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TALIANNA R (2015000 in chips)
+Seat 2: JOHN Y (1660000 in chips)
+Seat 3: HAYDEN D (3425000 in chips)
+Seat 4: WILLIAM S (1390000 in chips)
+WILLIAM S: posts the ante 80000
+HAYDEN D: posts small blind 40000
+WILLIAM S: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [6c 2s]
+Dealt to JOHN Y [5s 2c]
+Dealt to HAYDEN D [Ah Jc]
+Dealt to WILLIAM S [Qd 9s]
+TALIANNA R: folds
+JOHN Y: folds
+HAYDEN D: calls 40000
+WILLIAM S: raises 1310000 to 1310000 and is all-in
+HAYDEN D: calls 1230000
+*** FLOP *** [Kc 8h Td]
+HAYDEN D: checks
+*** TURN *** [Kc 8h Td] [4s]
+HAYDEN D: checks
+*** RIVER *** [Kc 8h Td 4s] [Ac]
+HAYDEN D: checks
+*** SUMMARY ***
+Board [Kc 8h Td 4s Ac]
+Seat 1: TALIANNA R showed [6c 2s]
+Seat 2: JOHN Y showed [5s 2c]
+Seat 3: HAYDEN D showed [Ah Jc]
+Seat 4: WILLIAM S showed [Qd 9s]
+
+PokerStars Hand #z8q8RAB_UGc-0087: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 13341s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HAYDEN D (5135000 in chips)
+Seat 2: TALIANNA R (1695000 in chips)
+Seat 3: JOHN Y (1660000 in chips)
+JOHN Y: posts the ante 80000
+TALIANNA R: posts small blind 40000
+JOHN Y: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [8h 3s]
+Dealt to TALIANNA R [Kh 7h]
+Dealt to JOHN Y [7d 5h]
+HAYDEN D: folds
+TALIANNA R: calls 40000
+JOHN Y: checks
+*** FLOP *** [4d Ah As]
+TALIANNA R: checks
+JOHN Y: checks
+*** TURN *** [4d Ah As] [Qs]
+TALIANNA R: bets 80000
+JOHN Y: folds
+*** SUMMARY ***
+Board [4d Ah As Qs]
+Seat 1: HAYDEN D showed [8h 3s]
+Seat 2: TALIANNA R showed [Kh 7h]
+Seat 3: JOHN Y showed [7d 5h]
+
+PokerStars Hand #z8q8RAB_UGc-0088: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 13432s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: TALIANNA R (1855000 in chips)
+Seat 2: JOHN Y (1500000 in chips)
+Seat 3: HAYDEN D (5135000 in chips)
+HAYDEN D: posts the ante 80000
+JOHN Y: posts small blind 40000
+HAYDEN D: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [As 7c]
+Dealt to JOHN Y [Jc Td]
+Dealt to HAYDEN D [Ah 4d]
+TALIANNA R: calls 80000
+JOHN Y: folds
+HAYDEN D: raises 5055000 to 5055000 and is all-in
+TALIANNA R: calls 1775000 and is all-in
+*** FLOP *** [Kc 3s 9s]
+*** TURN *** [Kc 3s 9s] [Jd]
+*** RIVER *** [Kc 3s 9s Jd] [5c]
+*** SUMMARY ***
+Board [Kc 3s 9s Jd 5c]
+Seat 1: TALIANNA R showed [As 7c]
+Seat 2: JOHN Y showed [Jc Td]
+Seat 3: HAYDEN D showed [Ah 4d]
+
+PokerStars Hand #z8q8RAB_UGc-0089: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 13629s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JOHN Y (1460000 in chips)
+Seat 2: HAYDEN D (3200000 in chips)
+Seat 3: TALIANNA R (3830000 in chips)
+TALIANNA R: posts the ante 100000
+HAYDEN D: posts small blind 50000
+TALIANNA R: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JOHN Y [Td 9h]
+Dealt to HAYDEN D [Ad Ts]
+Dealt to TALIANNA R [3h 3d]
+JOHN Y: raises 200000 to 200000
+HAYDEN D: raises 3200000 to 3200000 and is all-in
+TALIANNA R: calls 3100000
+JOHN Y: folds
+*** SUMMARY ***
+Seat 1: JOHN Y showed [Td 9h]
+Seat 2: HAYDEN D showed [Ad Ts]
+Seat 3: TALIANNA R showed [3h 3d]
+
+PokerStars Hand #z8q8RAB_UGc-0090: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 13780s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HAYDEN D (3600000 in chips)
+Seat 2: TALIANNA R (3630000 in chips)
+Seat 3: JOHN Y (1260000 in chips)
+JOHN Y: posts the ante 80000
+TALIANNA R: posts small blind 40000
+JOHN Y: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Jd 7h]
+Dealt to TALIANNA R [6c 5s]
+Dealt to JOHN Y [Ks 8s]
+HAYDEN D: raises 160000 to 160000
+TALIANNA R: folds
+JOHN Y: calls 80000
+*** FLOP *** [Qd Qs 3c]
+JOHN Y: checks
+HAYDEN D: bets 80000
+JOHN Y: calls 80000
+*** TURN *** [Qd Qs 3c] [Jc]
+JOHN Y: checks
+HAYDEN D: checks
+*** RIVER *** [Qd Qs 3c Jc] [6h]
+JOHN Y: bets 250000
+HAYDEN D: calls 250000
+*** SUMMARY ***
+Board [Qd Qs 3c Jc 6h]
+Seat 1: HAYDEN D showed [Jd 7h]
+Seat 2: TALIANNA R showed [6c 5s]
+Seat 3: JOHN Y showed [Ks 8s]
+
+PokerStars Hand #z8q8RAB_UGc-0091: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 13953s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: TALIANNA R (3590000 in chips)
+Seat 2: JOHN Y (690000 in chips)
+Seat 3: HAYDEN D (4210000 in chips)
+HAYDEN D: posts the ante 80000
+JOHN Y: posts small blind 40000
+HAYDEN D: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [Jh 7c]
+Dealt to JOHN Y [Qs Td]
+Dealt to HAYDEN D [9h 2h]
+TALIANNA R: raises 160000 to 160000
+JOHN Y: folds
+HAYDEN D: calls 80000
+*** FLOP *** [Qh 2c 8h]
+HAYDEN D: checks
+TALIANNA R: bets 80000
+HAYDEN D: raises 375000 to 375000
+TALIANNA R: folds
+*** SUMMARY ***
+Board [Qh 2c 8h]
+Seat 1: TALIANNA R showed [Jh 7c]
+Seat 2: JOHN Y showed [Qs Td]
+Seat 3: HAYDEN D showed [9h 2h]
+
+PokerStars Hand #z8q8RAB_UGc-0092: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14079s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JOHN Y (650000 in chips)
+Seat 2: HAYDEN D (4490000 in chips)
+Seat 3: TALIANNA R (3350000 in chips)
+TALIANNA R: posts the ante 80000
+HAYDEN D: posts small blind 40000
+TALIANNA R: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JOHN Y [9h 4h]
+Dealt to HAYDEN D [Qh Jd]
+Dealt to TALIANNA R [Js 6c]
+JOHN Y: folds
+HAYDEN D: raises 240000 to 240000
+TALIANNA R: folds
+*** SUMMARY ***
+Seat 1: JOHN Y showed [9h 4h]
+Seat 2: HAYDEN D showed [Qh Jd]
+Seat 3: TALIANNA R showed [Js 6c]
+
+PokerStars Hand #z8q8RAB_UGc-0093: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14145s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HAYDEN D (4650000 in chips)
+Seat 2: TALIANNA R (3190000 in chips)
+Seat 3: JOHN Y (650000 in chips)
+JOHN Y: posts the ante 80000
+TALIANNA R: posts small blind 40000
+JOHN Y: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Kc 6d]
+Dealt to TALIANNA R [8c 5c]
+Dealt to JOHN Y [Ks 6h]
+HAYDEN D: folds
+TALIANNA R: raises 3190000 to 3190000 and is all-in
+JOHN Y: calls 490000 and is all-in
+*** FLOP *** [Jh Jd 9h]
+*** TURN *** [Jh Jd 9h] [5h]
+*** RIVER *** [Jh Jd 9h 5h] [9d]
+*** SUMMARY ***
+Board [Jh Jd 9h 5h 9d]
+Seat 1: HAYDEN D showed [Kc 6d]
+Seat 2: TALIANNA R showed [8c 5c]
+Seat 3: JOHN Y showed [Ks 6h]
+
+PokerStars Hand #z8q8RAB_UGc-0094: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14268s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: TALIANNA R (2620000 in chips)
+Seat 2: JOHN Y (1220000 in chips)
+Seat 3: HAYDEN D (4650000 in chips)
+HAYDEN D: posts the ante 80000
+JOHN Y: posts small blind 40000
+HAYDEN D: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [5d 4c]
+Dealt to JOHN Y [Qd Tc]
+Dealt to HAYDEN D [5h 4s]
+TALIANNA R: folds
+JOHN Y: raises 160000 to 160000
+HAYDEN D: calls 80000
+*** FLOP *** [Kc 9s 9h]
+JOHN Y: checks
+HAYDEN D: checks
+*** TURN *** [Kc 9s 9h] [Th]
+JOHN Y: checks
+HAYDEN D: checks
+*** RIVER *** [Kc 9s 9h Th] [4h]
+JOHN Y: bets 100000
+HAYDEN D: calls 100000
+*** SUMMARY ***
+Board [Kc 9s 9h Th 4h]
+Seat 1: TALIANNA R showed [5d 4c]
+Seat 2: JOHN Y showed [Qd Tc]
+Seat 3: HAYDEN D showed [5h 4s]
+
+PokerStars Hand #z8q8RAB_UGc-0095: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14529s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HAYDEN D (4070000 in chips)
+Seat 2: TALIANNA R (2860000 in chips)
+Seat 3: JOHN Y (1560000 in chips)
+JOHN Y: posts the ante 80000
+TALIANNA R: posts small blind 40000
+JOHN Y: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Ad Jc]
+Dealt to TALIANNA R [4c 2c]
+HAYDEN D: raises 160000 to 160000
+TALIANNA R: folds
+JOHN Y: folds
+*** SUMMARY ***
+Seat 1: HAYDEN D showed [Ad Jc]
+Seat 2: TALIANNA R showed [4c 2c]
+Seat 3: JOHN Y
+
+PokerStars Hand #z8q8RAB_UGc-0096: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14560s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: TALIANNA R (2820000 in chips)
+Seat 2: JOHN Y (1400000 in chips)
+Seat 3: HAYDEN D (4270000 in chips)
+HAYDEN D: posts the ante 80000
+JOHN Y: posts small blind 40000
+HAYDEN D: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [5c 4h]
+Dealt to JOHN Y [Js 6s]
+Dealt to HAYDEN D [Kh 9c]
+TALIANNA R: folds
+JOHN Y: calls 40000
+HAYDEN D: raises 4190000 to 4190000 and is all-in
+JOHN Y: folds
+*** SUMMARY ***
+Seat 1: TALIANNA R showed [5c 4h]
+Seat 2: JOHN Y showed [Js 6s]
+Seat 3: HAYDEN D showed [Kh 9c]
+
+PokerStars Hand #z8q8RAB_UGc-0097: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14625s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JOHN Y (1320000 in chips)
+Seat 2: HAYDEN D (4350000 in chips)
+Seat 3: TALIANNA R (2820000 in chips)
+TALIANNA R: posts the ante 80000
+HAYDEN D: posts small blind 40000
+TALIANNA R: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JOHN Y [Ts 3d]
+Dealt to HAYDEN D [Kh 7h]
+Dealt to TALIANNA R [Kc 4c]
+JOHN Y: folds
+HAYDEN D: raises 240000 to 240000
+TALIANNA R: calls 160000
+*** FLOP *** [8s 3h Js]
+HAYDEN D: bets 160000
+TALIANNA R: folds
+*** SUMMARY ***
+Board [8s 3h Js]
+Seat 1: JOHN Y showed [Ts 3d]
+Seat 2: HAYDEN D showed [Kh 7h]
+Seat 3: TALIANNA R showed [Kc 4c]
+
+PokerStars Hand #z8q8RAB_UGc-0098: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14706s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HAYDEN D (4670000 in chips)
+Seat 2: TALIANNA R (2500000 in chips)
+Seat 3: JOHN Y (1320000 in chips)
+JOHN Y: posts the ante 80000
+TALIANNA R: posts small blind 40000
+JOHN Y: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [4s 2c]
+Dealt to TALIANNA R [8h 4d]
+Dealt to JOHN Y [7d 3h]
+HAYDEN D: folds
+TALIANNA R: calls 40000
+JOHN Y: checks
+*** FLOP *** [6d Js 5d]
+TALIANNA R: bets 80000
+JOHN Y: raises 225000 to 225000
+TALIANNA R: folds
+*** SUMMARY ***
+Board [6d Js 5d]
+Seat 1: HAYDEN D showed [4s 2c]
+Seat 2: TALIANNA R showed [8h 4d]
+Seat 3: JOHN Y showed [7d 3h]
+
+PokerStars Hand #z8q8RAB_UGc-0099: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14829s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: TALIANNA R (2340000 in chips)
+Seat 2: JOHN Y (1480000 in chips)
+Seat 3: HAYDEN D (4670000 in chips)
+HAYDEN D: posts the ante 80000
+JOHN Y: posts small blind 40000
+HAYDEN D: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [Ts 6c]
+Dealt to JOHN Y [Kc 3h]
+Dealt to HAYDEN D [Js Jd]
+TALIANNA R: folds
+JOHN Y: calls 40000
+HAYDEN D: raises 240000 to 240000
+JOHN Y: folds
+*** SUMMARY ***
+Seat 1: TALIANNA R showed [Ts 6c]
+Seat 2: JOHN Y showed [Kc 3h]
+Seat 3: HAYDEN D showed [Js Jd]
+
+PokerStars Hand #z8q8RAB_UGc-0100: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14901s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JOHN Y (1400000 in chips)
+Seat 2: HAYDEN D (4750000 in chips)
+Seat 3: TALIANNA R (2340000 in chips)
+TALIANNA R: posts the ante 80000
+HAYDEN D: posts small blind 40000
+TALIANNA R: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JOHN Y [Kc 4c]
+Dealt to HAYDEN D [Jc 7h]
+Dealt to TALIANNA R [9c 6h]
+JOHN Y: raises 160000 to 160000
+HAYDEN D: folds
+TALIANNA R: folds
+*** SUMMARY ***
+Seat 1: JOHN Y showed [Kc 4c]
+Seat 2: HAYDEN D showed [Jc 7h]
+Seat 3: TALIANNA R showed [9c 6h]
+
+PokerStars Hand #z8q8RAB_UGc-0101: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 14950s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: HAYDEN D (4710000 in chips)
+Seat 2: TALIANNA R (2180000 in chips)
+Seat 3: JOHN Y (1600000 in chips)
+JOHN Y: posts the ante 80000
+TALIANNA R: posts small blind 40000
+JOHN Y: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HAYDEN D [Ac 4s]
+Dealt to TALIANNA R [7d 5d]
+Dealt to JOHN Y [5h 4h]
+HAYDEN D: raises 160000 to 160000
+TALIANNA R: calls 120000
+JOHN Y: calls 80000
+*** FLOP *** [As 5c 2s]
+TALIANNA R: checks
+JOHN Y: checks
+HAYDEN D: bets 100000
+TALIANNA R: calls 100000
+JOHN Y: raises 400000 to 400000
+HAYDEN D: raises 4550000 to 4550000 and is all-in
+TALIANNA R: folds
+JOHN Y: folds
+*** SUMMARY ***
+Board [As 5c 2s]
+Seat 1: HAYDEN D showed [Ac 4s]
+Seat 2: TALIANNA R showed [7d 5d]
+Seat 3: JOHN Y showed [5h 4h]
+
+PokerStars Hand #z8q8RAB_UGc-0102: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 15103s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: TALIANNA R (1920000 in chips)
+Seat 2: JOHN Y (960000 in chips)
+Seat 3: HAYDEN D (5610000 in chips)
+HAYDEN D: posts the ante 80000
+JOHN Y: posts small blind 40000
+HAYDEN D: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to TALIANNA R [As Kc]
+Dealt to JOHN Y [Ac 8d]
+Dealt to HAYDEN D [5s 2d]
+TALIANNA R: raises 180000 to 180000
+JOHN Y: raises 960000 to 960000 and is all-in
+HAYDEN D: folds
+TALIANNA R: calls 780000
+*** FLOP *** [Kd Jd Td]
+TALIANNA R: checks
+*** TURN *** [Kd Jd Td] [Ah]
+TALIANNA R: checks
+*** RIVER *** [Kd Jd Td Ah] [7c]
+TALIANNA R: checks
+*** SUMMARY ***
+Board [Kd Jd Td Ah 7c]
+Seat 1: TALIANNA R showed [As Kc]
+Seat 2: JOHN Y showed [Ac 8d]
+Seat 3: HAYDEN D showed [5s 2d]
+
+PokerStars Hand #z8q8RAB_UGc-0103: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 15401s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: HAYDEN D (5450000 in chips)
 Seat 2: TALIANNA R (3040000 in chips)
@@ -2389,7 +3546,7 @@ TALIANNA R: folds
 Seat 1: HAYDEN D showed [Th 5s]
 Seat 2: TALIANNA R showed [4c 2h]
 
-PokerStars Hand #z8q8RAB_UGc-0062: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 16202s
+PokerStars Hand #z8q8RAB_UGc-0104: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (40000/80000) - video 16202s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: HAYDEN D (4780000 in chips)
 Seat 2: TALIANNA R (3710000 in chips)
@@ -2413,7 +3570,7 @@ Board [Td 2d Qc]
 Seat 1: HAYDEN D showed [7s 2h]
 Seat 2: TALIANNA R showed [Qs 8d]
 
-PokerStars Hand #z8q8RAB_UGc-0063: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16355s
+PokerStars Hand #z8q8RAB_UGc-0105: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16355s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: HAYDEN D (5280000 in chips)
 Seat 2: TALIANNA R (3230000 in chips)
@@ -2440,7 +3597,7 @@ Board [Qd Jd Kd 5d 3d]
 Seat 1: HAYDEN D showed [9c 8c]
 Seat 2: TALIANNA R showed [Kc 5c]
 
-PokerStars Hand #z8q8RAB_UGc-0064: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16494s
+PokerStars Hand #z8q8RAB_UGc-0106: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16494s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TALIANNA R (3180000 in chips)
 Seat 2: HAYDEN D (5330000 in chips)
@@ -2455,7 +3612,7 @@ TALIANNA R: folds
 Seat 1: TALIANNA R showed [9c 5s]
 Seat 2: HAYDEN D showed [9d 4h]
 
-PokerStars Hand #z8q8RAB_UGc-0065: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16526s
+PokerStars Hand #z8q8RAB_UGc-0107: Tournament #1, Texas Trailblazer Final Table WSOPC | TCH Social Austin - Level I (50000/100000) - video 16526s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: HAYDEN D (5380000 in chips)
 Seat 2: TALIANNA R (3130000 in chips)

@@ -1,4 +1,33 @@
-PokerStars Hand #BIFYk-_ZZNs-0001: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/5000) - video 183s
+PokerStars Hand #BIFYk-_ZZNs-0001: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/5000) - video 149s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TREY (379000 in chips)
+Seat 2: PHILLIP L (395000 in chips)
+Seat 3: WINSTON D (156000 in chips)
+Seat 4: JEREMY M (278000 in chips)
+Seat 5: DEES (39000 in chips)
+Seat 6: KYLE M (399000 in chips)
+KYLE M: posts the ante 5000
+DEES: posts small blind 3000
+KYLE M: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to TREY [5s 4s]
+Dealt to PHILLIP L [7d 4h]
+Dealt to JEREMY M [Js 2s]
+Dealt to DEES [8h 4d]
+TREY: folds
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: folds
+DEES: folds
+*** SUMMARY ***
+Seat 1: TREY showed [5s 4s]
+Seat 2: PHILLIP L showed [7d 4h]
+Seat 3: WINSTON D
+Seat 4: JEREMY M showed [Js 2s]
+Seat 5: DEES showed [8h 4d]
+Seat 6: KYLE M
+
+PokerStars Hand #BIFYk-_ZZNs-0002: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/5000) - video 183s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: PHILLIP L (395000 in chips)
 Seat 2: WINSTON D (156000 in chips)
@@ -34,7 +63,614 @@ Seat 4: DEE S showed [Kh 8h]
 Seat 5: KYLE M showed [6d 6c]
 Seat 6: TREY showed [Jh 3s]
 
-PokerStars Hand #BIFYk-_ZZNs-0002: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2309s
+PokerStars Hand #BIFYk-_ZZNs-0003: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/5000) - video 258s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: WINSTON D (156000 in chips)
+Seat 2: JEREMY M (267000 in chips)
+Seat 3: DEE S (36000 in chips)
+Seat 4: KYLE M (423000 in chips)
+Seat 5: TREY (369000 in chips)
+Seat 6: PHILLIP L (395000 in chips)
+PHILLIP L: posts the ante 5000
+TREY: posts small blind 3000
+PHILLIP L: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to WINSTON D [7s 6d]
+Dealt to DEE S [Qc Jd]
+Dealt to KYLE M [Kd Td]
+Dealt to TREY [Qh Qd]
+Dealt to PHILLIP L [6s 3c]
+WINSTON D: folds
+JEREMY M: folds
+DEE S: folds
+KYLE M: raises 15000 to 15000
+TREY: raises 42000 to 42000
+PHILLIP L: folds
+KYLE M: calls 27000
+*** FLOP *** [3s 5d 6h]
+TREY: checks
+KYLE M: checks
+*** TURN *** [3s 5d 6h] [8c]
+TREY: bets 50000
+KYLE M: folds
+*** SUMMARY ***
+Board [3s 5d 6h 8c]
+Seat 1: WINSTON D showed [7s 6d]
+Seat 2: JEREMY M
+Seat 3: DEE S showed [Qc Jd]
+Seat 4: KYLE M showed [Kd Td]
+Seat 5: TREY showed [Qh Qd]
+Seat 6: PHILLIP L showed [6s 3c]
+
+PokerStars Hand #BIFYk-_ZZNs-0004: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/5000) - video 364s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JEREMY M (267000 in chips)
+Seat 2: DEES (36000 in chips)
+Seat 3: KYLE M (381000 in chips)
+Seat 4: TREY (421000 in chips)
+Seat 5: PHILLIP L (385000 in chips)
+Seat 6: WINSTON D (156000 in chips)
+WINSTON D: posts the ante 5000
+PHILLIP L: posts small blind 3000
+WINSTON D: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to JEREMY M [Jh 7s]
+Dealt to DEES [7d 3c]
+Dealt to KYLE M [Ah Kc]
+Dealt to TREY [Td 6c]
+Dealt to PHILLIP L [8h 2d]
+Dealt to WINSTON D [Ad Qd]
+JEREMY M: folds
+DEES: folds
+KYLE M: raises 15000 to 15000
+TREY: folds
+PHILLIP L: folds
+WINSTON D: calls 10000
+*** FLOP *** [Qs As Qc]
+WINSTON D: checks
+KYLE M: bets 25000
+WINSTON D: calls 25000
+*** TURN *** [Qs As Qc] [6s]
+WINSTON D: checks
+KYLE M: bets 341000 and is all-in
+WINSTON D: calls 111000 and is all-in
+*** RIVER *** [Qs As Qc 6s] [Jd]
+*** SUMMARY ***
+Board [Qs As Qc 6s Jd]
+Seat 1: JEREMY M showed [Jh 7s]
+Seat 2: DEES showed [7d 3c]
+Seat 3: KYLE M showed [Ah Kc]
+Seat 4: TREY showed [Td 6c]
+Seat 5: PHILLIP L showed [8h 2d]
+Seat 6: WINSTON D showed [Ad Qd]
+
+PokerStars Hand #BIFYk-_ZZNs-0005: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/5000) - video 520s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: DEES (36000 in chips)
+Seat 2: KYLE M (230000 in chips)
+Seat 3: TREY (421000 in chips)
+Seat 4: PHILLIP L (382000 in chips)
+Seat 5: WINSTON D (310000 in chips)
+Seat 6: JEREMY M (267000 in chips)
+JEREMY M: posts the ante 5000
+WINSTON D: posts small blind 3000
+JEREMY M: posts big blind 5000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ah 4h]
+Dealt to TREY [4s 2d]
+Dealt to PHILLIP L [Jh 3c]
+Dealt to WINSTON D [8c 6d]
+Dealt to JEREMY M [8s 8d]
+DEES: folds
+KYLE M: raises 10000 to 10000
+TREY: folds
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: calls 5000
+*** FLOP *** [8h As 9s]
+JEREMY M: checks
+KYLE M: checks
+*** TURN *** [8h As 9s] [Td]
+JEREMY M: checks
+KYLE M: checks
+JEREMY M: bets 15000
+KYLE M: calls 15000
+*** RIVER *** [8h As 9s Td] [7s]
+JEREMY M: bets 17000
+KYLE M: folds
+*** SUMMARY ***
+Board [8h As 9s Td 7s]
+Seat 1: DEES
+Seat 2: KYLE M showed [Ah 4h]
+Seat 3: TREY showed [4s 2d]
+Seat 4: PHILLIP L showed [Jh 3c]
+Seat 5: WINSTON D showed [8c 6d]
+Seat 6: JEREMY M showed [8s 8d]
+
+PokerStars Hand #BIFYk-_ZZNs-0006: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 645s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: KYLE M (205000 in chips)
+Seat 2: TREY (421000 in chips)
+Seat 3: PHILLIP L (382000 in chips)
+Seat 4: WINSTON D (307000 in chips)
+Seat 5: JEREMY M (295000 in chips)
+Seat 6: DEE S (36000 in chips)
+DEE S: posts the ante 6000
+JEREMY M: posts small blind 3000
+DEE S: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ts 3c]
+Dealt to TREY [7c 5c]
+Dealt to PHILLIP L [Kd 2s]
+Dealt to WINSTON D [As 5d]
+Dealt to JEREMY M [9d 4c]
+Dealt to DEE S [Td 7h]
+KYLE M: folds
+TREY: raises 14000 to 14000
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: folds
+DEE S: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Ts 3c]
+Seat 2: TREY showed [7c 5c]
+Seat 3: PHILLIP L showed [Kd 2s]
+Seat 4: WINSTON D showed [As 5d]
+Seat 5: JEREMY M showed [9d 4c]
+Seat 6: DEE S showed [Td 7h]
+
+PokerStars Hand #BIFYk-_ZZNs-0007: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 710s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TREY (436000 in chips)
+Seat 2: PHILLIP L (382000 in chips)
+Seat 3: WINSTON D (307000 in chips)
+Seat 4: JEREMY M (292000 in chips)
+Seat 5: DEE S (24000 in chips)
+Seat 6: KYLE M (205000 in chips)
+KYLE M: posts the ante 6000
+DEE S: posts small blind 3000
+KYLE M: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to TREY [Ah Jc]
+Dealt to PHILLIP L [7d 2d]
+Dealt to WINSTON D [9h 6c]
+Dealt to JEREMY M [Ks Td]
+Dealt to DEE S [Qd 3c]
+Dealt to KYLE M [Qc 9c]
+TREY: raises 14000 to 14000
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: folds
+DEE S: folds
+KYLE M: calls 8000
+*** FLOP *** [4d 5c 8d]
+KYLE M: checks
+TREY: checks
+*** TURN *** [4d 5c 8d] [5s]
+KYLE M: bets 15000
+TREY: calls 15000
+*** RIVER *** [4d 5c 8d 5s] [5h]
+KYLE M: checks
+TREY: checks
+*** SUMMARY ***
+Board [4d 5c 8d 5s 5h]
+Seat 1: TREY showed [Ah Jc]
+Seat 2: PHILLIP L showed [7d 2d]
+Seat 3: WINSTON D showed [9h 6c]
+Seat 4: JEREMY M showed [Ks Td]
+Seat 5: DEE S showed [Qd 3c]
+Seat 6: KYLE M showed [Qc 9c]
+
+PokerStars Hand #BIFYk-_ZZNs-0008: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 817s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: PHILLIP L (382000 in chips)
+Seat 2: WINSTON D (307000 in chips)
+Seat 3: JEREMY M (292000 in chips)
+Seat 4: DEE S (21000 in chips)
+Seat 5: KYLE M (170000 in chips)
+Seat 6: TREY (474000 in chips)
+TREY: posts the ante 6000
+KYLE M: posts small blind 3000
+TREY: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [8d 2c]
+Dealt to WINSTON D [9c 6c]
+Dealt to JEREMY M [8c 2s]
+Dealt to DEE S [Ad Jh]
+Dealt to KYLE M [Qh Tc]
+Dealt to TREY [9d 7s]
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: folds
+DEE S: raises 21000 to 21000 and is all-in
+KYLE M: calls 18000
+TREY: calls 15000
+*** FLOP *** [6h 3d As]
+KYLE M: checks
+TREY: checks
+*** TURN *** [6h 3d As] [7d]
+KYLE M: checks
+TREY: checks
+*** RIVER *** [6h 3d As 7d] [5c]
+KYLE M: checks
+TREY: checks
+*** SUMMARY ***
+Board [6h 3d As 7d 5c]
+Seat 1: PHILLIP L showed [8d 2c]
+Seat 2: WINSTON D showed [9c 6c]
+Seat 3: JEREMY M showed [8c 2s]
+Seat 4: DEE S showed [Ad Jh]
+Seat 5: KYLE M showed [Qh Tc]
+Seat 6: TREY showed [9d 7s]
+
+PokerStars Hand #BIFYk-_ZZNs-0009: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 922s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: WINSTON D (307000 in chips)
+Seat 2: JEREMY M (292000 in chips)
+Seat 3: DEE S (69000 in chips)
+Seat 4: KYLE M (149000 in chips)
+Seat 5: TREY (447000 in chips)
+Seat 6: PHILLIP L (382000 in chips)
+PHILLIP L: posts the ante 6000
+TREY: posts small blind 3000
+PHILLIP L: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WINSTON D [Ts 9h]
+Dealt to JEREMY M [Qd Tc]
+Dealt to DEE S [9d 8h]
+Dealt to KYLE M [Qs 8c]
+Dealt to TREY [2s 2h]
+Dealt to PHILLIP L [Jd 6c]
+WINSTON D: folds
+JEREMY M: raises 13000 to 13000
+DEE S: folds
+KYLE M: folds
+TREY: calls 10000
+PHILLIP L: calls 7000
+*** FLOP *** [Ks 5d Td]
+TREY: checks
+PHILLIP L: checks
+JEREMY M: bets 13000
+TREY: folds
+PHILLIP L: folds
+*** SUMMARY ***
+Board [Ks 5d Td]
+Seat 1: WINSTON D showed [Ts 9h]
+Seat 2: JEREMY M showed [Qd Tc]
+Seat 3: DEE S showed [9d 8h]
+Seat 4: KYLE M showed [Qs 8c]
+Seat 5: TREY showed [2s 2h]
+Seat 6: PHILLIP L showed [Jd 6c]
+
+PokerStars Hand #BIFYk-_ZZNs-0010: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 1022s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JEREMY M (324000 in chips)
+Seat 2: DEE S (69000 in chips)
+Seat 3: KYLE M (149000 in chips)
+Seat 4: TREY (434000 in chips)
+Seat 5: PHILLIP L (363000 in chips)
+Seat 6: WINSTON D (307000 in chips)
+WINSTON D: posts the ante 6000
+PHILLIP L: posts small blind 3000
+WINSTON D: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to JEREMY M [8s 5d]
+Dealt to DEE S [Ks 3d]
+Dealt to KYLE M [Jd 7h]
+Dealt to TREY [Qh Jc]
+Dealt to PHILLIP L [Kd 6c]
+Dealt to WINSTON D [Kc 3s]
+JEREMY M: folds
+DEE S: folds
+KYLE M: folds
+TREY: raises 14000 to 14000
+PHILLIP L: folds
+WINSTON D: folds
+*** SUMMARY ***
+Seat 1: JEREMY M showed [8s 5d]
+Seat 2: DEE S showed [Ks 3d]
+Seat 3: KYLE M showed [Jd 7h]
+Seat 4: TREY showed [Qh Jc]
+Seat 5: PHILLIP L showed [Kd 6c]
+Seat 6: WINSTON D showed [Kc 3s]
+
+PokerStars Hand #BIFYk-_ZZNs-0011: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 1081s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: DEE S (69000 in chips)
+Seat 2: KYLE M (149000 in chips)
+Seat 3: TREY (449000 in chips)
+Seat 4: PHILLIP L (360000 in chips)
+Seat 5: WINSTON D (295000 in chips)
+Seat 6: JEREMY M (324000 in chips)
+JEREMY M: posts the ante 6000
+WINSTON D: posts small blind 3000
+JEREMY M: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to DEE S [Ac 9s]
+Dealt to KYLE M [9c 5s]
+Dealt to TREY [7d 2c]
+Dealt to PHILLIP L [Kd Th]
+Dealt to WINSTON D [6d 4s]
+Dealt to JEREMY M [Td 7c]
+DEE S: folds
+KYLE M: folds
+TREY: folds
+PHILLIP L: raises 14000 to 14000
+WINSTON D: folds
+JEREMY M: calls 8000
+*** FLOP *** [Jd As 6c]
+JEREMY M: checks
+PHILLIP L: bets 7000
+JEREMY M: folds
+*** SUMMARY ***
+Board [Jd As 6c]
+Seat 1: DEE S showed [Ac 9s]
+Seat 2: KYLE M showed [9c 5s]
+Seat 3: TREY showed [7d 2c]
+Seat 4: PHILLIP L showed [Kd Th]
+Seat 5: WINSTON D showed [6d 4s]
+Seat 6: JEREMY M showed [Td 7c]
+
+PokerStars Hand #BIFYk-_ZZNs-0012: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 1411s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: PHILLIP L (436000 in chips)
+Seat 2: WINSTON D (269000 in chips)
+Seat 3: JEREMY M (301000 in chips)
+Seat 4: DEE S (54000 in chips)
+Seat 5: KYLE M (137000 in chips)
+Seat 6: TREY (449000 in chips)
+TREY: posts the ante 6000
+KYLE M: posts small blind 3000
+TREY: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [4d 4c]
+Dealt to WINSTON D [As 2s]
+Dealt to DEE S [5d 2c]
+Dealt to KYLE M [Ad Jc]
+Dealt to TREY [9c 2h]
+PHILLIP L: raises 14000 to 14000
+WINSTON D: folds
+JEREMY M: folds
+DEE S: folds
+KYLE M: calls 11000
+TREY: folds
+*** FLOP *** [Ah Ks 5h]
+KYLE M: checks
+PHILLIP L: bets 11000
+KYLE M: calls 11000
+*** TURN *** [Ah Ks 5h] [3c]
+KYLE M: checks
+PHILLIP L: bets 56000
+KYLE M: folds
+*** SUMMARY ***
+Board [Ah Ks 5h 3c]
+Seat 1: PHILLIP L showed [4d 4c]
+Seat 2: WINSTON D showed [As 2s]
+Seat 3: JEREMY M
+Seat 4: DEE S showed [5d 2c]
+Seat 5: KYLE M showed [Ad Jc]
+Seat 6: TREY showed [9c 2h]
+
+PokerStars Hand #BIFYk-_ZZNs-0013: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 1548s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: WINSTON D (269000 in chips)
+Seat 2: JEREMY M (301000 in chips)
+Seat 3: DEE S (54000 in chips)
+Seat 4: KYLE M (112000 in chips)
+Seat 5: TREY (437000 in chips)
+Seat 6: PHILLIP L (473000 in chips)
+PHILLIP L: posts the ante 6000
+TREY: posts small blind 3000
+PHILLIP L: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to WINSTON D [Jh Jd]
+Dealt to JEREMY M [Kh 4d]
+Dealt to DEE S [9c 8s]
+Dealt to KYLE M [Qc 5h]
+Dealt to TREY [7d 3s]
+Dealt to PHILLIP L [Ah 4c]
+WINSTON D: raises 12000 to 12000
+JEREMY M: folds
+DEE S: folds
+KYLE M: folds
+TREY: folds
+PHILLIP L: calls 6000
+*** FLOP *** [9h 8c 4h]
+PHILLIP L: checks
+WINSTON D: checks
+*** TURN *** [9h 8c 4h] [5s]
+PHILLIP L: bets 15000
+WINSTON D: calls 15000
+*** RIVER *** [9h 8c 4h 5s] [Qh]
+PHILLIP L: bets 65000
+WINSTON D: raises 150000 to 150000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [9h 8c 4h 5s Qh]
+Seat 1: WINSTON D showed [Jh Jd]
+Seat 2: JEREMY M showed [Kh 4d]
+Seat 3: DEE S showed [9c 8s]
+Seat 4: KYLE M showed [Qc 5h]
+Seat 5: TREY showed [7d 3s]
+Seat 6: PHILLIP L showed [Ah 4c]
+
+PokerStars Hand #BIFYk-_ZZNs-0014: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 1748s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JEREMY M (301000 in chips)
+Seat 2: DEE S (54000 in chips)
+Seat 3: KYLE M (112000 in chips)
+Seat 4: TREY (434000 in chips)
+Seat 5: PHILLIP L (375000 in chips)
+Seat 6: WINSTON D (370000 in chips)
+WINSTON D: posts the ante 6000
+PHILLIP L: posts small blind 3000
+WINSTON D: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to JEREMY M [Kd 7s]
+Dealt to DEE S [Jd 5s]
+Dealt to KYLE M [8h 2d]
+Dealt to TREY [Ah 3d]
+Dealt to PHILLIP L [Td 4c]
+Dealt to WINSTON D [8d 6s]
+JEREMY M: folds
+DEE S: folds
+KYLE M: folds
+TREY: raises 14000 to 14000
+PHILLIP L: folds
+WINSTON D: calls 8000
+*** FLOP *** [3h Ts 7h]
+WINSTON D: checks
+TREY: bets 10000
+WINSTON D: folds
+*** SUMMARY ***
+Board [3h Ts 7h]
+Seat 1: JEREMY M showed [Kd 7s]
+Seat 2: DEE S showed [Jd 5s]
+Seat 3: KYLE M showed [8h 2d]
+Seat 4: TREY showed [Ah 3d]
+Seat 5: PHILLIP L showed [Td 4c]
+Seat 6: WINSTON D showed [8d 6s]
+
+PokerStars Hand #BIFYk-_ZZNs-0015: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 1851s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: DEE S (54000 in chips)
+Seat 2: KYLE M (112000 in chips)
+Seat 3: TREY (457000 in chips)
+Seat 4: PHILLIP L (372000 in chips)
+Seat 5: WINSTON D (350000 in chips)
+Seat 6: JEREMY M (301000 in chips)
+JEREMY M: posts the ante 6000
+WINSTON D: posts small blind 3000
+JEREMY M: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to DEE S [Ks 2s]
+Dealt to KYLE M [Qh Jd]
+Dealt to TREY [Jc 3s]
+Dealt to PHILLIP L [8h 4h]
+Dealt to WINSTON D [Kd 5h]
+Dealt to JEREMY M [Ac 8c]
+DEE S: folds
+KYLE M: raises 13000 to 13000
+TREY: folds
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: calls 7000
+*** FLOP *** [5s 8s Kc]
+JEREMY M: checks
+KYLE M: checks
+*** TURN *** [5s 8s Kc] [7d]
+JEREMY M: bets 17000
+KYLE M: folds
+*** SUMMARY ***
+Board [5s 8s Kc 7d]
+Seat 1: DEE S showed [Ks 2s]
+Seat 2: KYLE M showed [Qh Jd]
+Seat 3: TREY showed [Jc 3s]
+Seat 4: PHILLIP L showed [8h 4h]
+Seat 5: WINSTON D showed [Kd 5h]
+Seat 6: JEREMY M showed [Ac 8c]
+
+PokerStars Hand #BIFYk-_ZZNs-0016: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 1934s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: KYLE M (99000 in chips)
+Seat 2: TREY (457000 in chips)
+Seat 3: PHILLIP L (372000 in chips)
+Seat 4: WINSTON D (347000 in chips)
+Seat 5: JEREMY M (317000 in chips)
+Seat 6: DEE S (54000 in chips)
+DEE S: posts the ante 6000
+JEREMY M: posts small blind 3000
+DEE S: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to KYLE M [6c 4c]
+Dealt to TREY [Kd Qh]
+Dealt to PHILLIP L [9s 7c]
+Dealt to WINSTON D [Kc Jd]
+Dealt to JEREMY M [Kh Th]
+Dealt to DEE S [5s 3c]
+KYLE M: folds
+TREY: raises 14000 to 14000
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: calls 11000
+DEE S: folds
+*** FLOP *** [7d Ah 4s]
+JEREMY M: checks
+TREY: bets 11000
+JEREMY M: folds
+*** SUMMARY ***
+Board [7d Ah 4s]
+Seat 1: KYLE M showed [6c 4c]
+Seat 2: TREY showed [Kd Qh]
+Seat 3: PHILLIP L showed [9s 7c]
+Seat 4: WINSTON D showed [Kc Jd]
+Seat 5: JEREMY M showed [Kh Th]
+Seat 6: DEE S showed [5s 3c]
+
+PokerStars Hand #BIFYk-_ZZNs-0017: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2026s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: TREY (483000 in chips)
+Seat 2: PHILLIP L (372000 in chips)
+Seat 3: WINSTON D (347000 in chips)
+Seat 4: JEREMY M (303000 in chips)
+Seat 5: DEE S (42000 in chips)
+Seat 6: KYLE M (99000 in chips)
+KYLE M: posts the ante 6000
+DEE S: posts small blind 3000
+KYLE M: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to TREY [6d 4s]
+Dealt to PHILLIP L [6s 3c]
+Dealt to WINSTON D [8s 3s]
+Dealt to JEREMY M [7h 4d]
+Dealt to DEE S [Th 3d]
+Dealt to KYLE M [Qh 8d]
+TREY: folds
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: folds
+DEE S: folds
+*** SUMMARY ***
+Seat 1: TREY showed [6d 4s]
+Seat 2: PHILLIP L showed [6s 3c]
+Seat 3: WINSTON D showed [8s 3s]
+Seat 4: JEREMY M showed [7h 4d]
+Seat 5: DEE S showed [Th 3d]
+Seat 6: KYLE M showed [Qh 8d]
+
+PokerStars Hand #BIFYk-_ZZNs-0018: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2076s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: PHILLIP L (372000 in chips)
+Seat 2: WINSTON D (347000 in chips)
+Seat 3: JEREMY M (303000 in chips)
+Seat 4: DEE S (39000 in chips)
+Seat 5: KYLE M (102000 in chips)
+Seat 6: TREY (483000 in chips)
+TREY: posts the ante 6000
+KYLE M: posts small blind 3000
+TREY: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [8c 2d]
+Dealt to WINSTON D [Td 2c]
+Dealt to JEREMY M [6d 2s]
+Dealt to DEE S [7d 4s]
+Dealt to KYLE M [Kd Qc]
+Dealt to TREY [Qh Ts]
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: folds
+DEE S: folds
+KYLE M: raises 28000 to 28000
+TREY: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [8c 2d]
+Seat 2: WINSTON D showed [Td 2c]
+Seat 3: JEREMY M showed [6d 2s]
+Seat 4: DEE S showed [7d 4s]
+Seat 5: KYLE M showed [Kd Qc]
+Seat 6: TREY showed [Qh Ts]
+
+PokerStars Hand #BIFYk-_ZZNs-0019: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2309s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: JEREMY M (303000 in chips)
 Seat 2: KYLE M (114000 in chips)
@@ -64,28 +700,753 @@ Seat 3: TREY showed [7h 4h]
 Seat 4: PHILLIP L showed [Jc 9c]
 Seat 5: WINSTON D showed [7d 2s]
 
-PokerStars Hand #BIFYk-_ZZNs-0003: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 6201s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: TREY (337000 in chips)
-Seat 2: PHILLIP L (932000 in chips)
-Seat 3: KYLE M (277000 in chips)
-KYLE M: posts the ante 8000
-PHILLIP L: posts small blind 4000
-KYLE M: posts big blind 8000
+PokerStars Hand #BIFYk-_ZZNs-0020: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2379s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KYLE M (161000 in chips)
+Seat 2: TREY (468000 in chips)
+Seat 3: PHILLIP L (379000 in chips)
+Seat 4: WINSTON D (335000 in chips)
+Seat 5: JEREMY M (303000 in chips)
+JEREMY M: posts the ante 6000
+WINSTON D: posts small blind 3000
+JEREMY M: posts big blind 6000
 *** HOLE CARDS ***
-Dealt to TREY [Ah 6s]
-Dealt to PHILLIP L [4s 4c]
-Dealt to KYLE M [Kd 4d]
-TREY: raises 16000 to 16000
-PHILLIP L: raises 60000 to 60000
+Dealt to KYLE M [9d 2s]
+Dealt to PHILLIP L [9h 6c]
+Dealt to WINSTON D [Tc 8s]
+Dealt to JEREMY M [Kd 3d]
+KYLE M: folds
+TREY: folds
+PHILLIP L: folds
+WINSTON D: calls 3000
+JEREMY M: checks
+*** FLOP *** [2h Td Ad]
+WINSTON D: bets 6000
+JEREMY M: calls 6000
+*** TURN *** [2h Td Ad] [Qh]
+WINSTON D: checks
+JEREMY M: bets 17000
+WINSTON D: folds
+*** SUMMARY ***
+Board [2h Td Ad Qh]
+Seat 1: KYLE M showed [9d 2s]
+Seat 2: TREY
+Seat 3: PHILLIP L showed [9h 6c]
+Seat 4: WINSTON D showed [Tc 8s]
+Seat 5: JEREMY M showed [Kd 3d]
+
+PokerStars Hand #BIFYk-_ZZNs-0021: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2495s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: TREY (468000 in chips)
+Seat 2: PHILLIP L (379000 in chips)
+Seat 3: WINSTON D (323000 in chips)
+Seat 4: JEREMY M (315000 in chips)
+Seat 5: KYLE M (161000 in chips)
+KYLE M: posts the ante 6000
+JEREMY M: posts small blind 3000
+KYLE M: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to TREY [6h 6d]
+Dealt to WINSTON D [7d 4h]
+Dealt to JEREMY M [Ad 8d]
+Dealt to KYLE M [Qh 6s]
+TREY: raises 14000 to 14000
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: calls 11000
+KYLE M: folds
+*** FLOP *** [Qc 9s Kd]
+JEREMY M: checks
+TREY: checks
+*** TURN *** [Qc 9s Kd] [9c]
+JEREMY M: bets 23000
+TREY: folds
+*** SUMMARY ***
+Board [Qc 9s Kd 9c]
+Seat 1: TREY showed [6h 6d]
+Seat 2: PHILLIP L
+Seat 3: WINSTON D showed [7d 4h]
+Seat 4: JEREMY M showed [Ad 8d]
+Seat 5: KYLE M showed [Qh 6s]
+
+PokerStars Hand #BIFYk-_ZZNs-0022: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2609s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PHILLIP L (379000 in chips)
+Seat 2: WINSTON D (323000 in chips)
+Seat 3: JEREMY M (341000 in chips)
+Seat 4: KYLE M (149000 in chips)
+Seat 5: TREY (454000 in chips)
+TREY: posts the ante 6000
+KYLE M: posts small blind 3000
+TREY: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Qd 2s]
+Dealt to WINSTON D [Js 6h]
+Dealt to JEREMY M [As 3d]
+Dealt to KYLE M [Qh Qc]
+Dealt to TREY [Ad 2h]
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: raises 13000 to 13000
+KYLE M: raises 30000 to 30000
+TREY: folds
+JEREMY M: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Qd 2s]
+Seat 2: WINSTON D showed [Js 6h]
+Seat 3: JEREMY M showed [As 3d]
+Seat 4: KYLE M showed [Qh Qc]
+Seat 5: TREY showed [Ad 2h]
+
+PokerStars Hand #BIFYk-_ZZNs-0023: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2741s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JEREMY M (328000 in chips)
+Seat 2: KYLE M (174000 in chips)
+Seat 3: TREY (454000 in chips)
+Seat 4: PHILLIP L (367000 in chips)
+Seat 5: WINSTON D (323000 in chips)
+WINSTON D: posts the ante 6000
+PHILLIP L: posts small blind 3000
+WINSTON D: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to JEREMY M [Ks 6h]
+Dealt to TREY [Ah Jc]
+Dealt to PHILLIP L [Qs 5d]
+Dealt to WINSTON D [Kd 6s]
+JEREMY M: folds
+KYLE M: folds
+TREY: raises 14000 to 14000
+PHILLIP L: folds
+WINSTON D: calls 8000
+*** FLOP *** [4h 9h Qh]
+WINSTON D: checks
+TREY: bets 10000
+WINSTON D: folds
+*** SUMMARY ***
+Board [4h 9h Qh]
+Seat 1: JEREMY M showed [Ks 6h]
+Seat 2: KYLE M
+Seat 3: TREY showed [Ah Jc]
+Seat 4: PHILLIP L showed [Qs 5d]
+Seat 5: WINSTON D showed [Kd 6s]
+
+PokerStars Hand #BIFYk-_ZZNs-0024: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (3000/6000) - video 2846s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KYLE M (174000 in chips)
+Seat 2: TREY (477000 in chips)
+Seat 3: PHILLIP L (364000 in chips)
+Seat 4: WINSTON D (303000 in chips)
+Seat 5: JEREMY M (328000 in chips)
+JEREMY M: posts the ante 6000
+WINSTON D: posts small blind 3000
+JEREMY M: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to KYLE M [8h 2h]
+Dealt to PHILLIP L [Kc Td]
+Dealt to WINSTON D [Tc 3d]
+Dealt to JEREMY M [Ad 9s]
+KYLE M: folds
+TREY: folds
+PHILLIP L: raises 14000 to 14000
+WINSTON D: folds
+JEREMY M: calls 8000
+*** FLOP *** [Ks 7s 8s]
+JEREMY M: checks
+PHILLIP L: bets 11000
+JEREMY M: calls 11000
+*** TURN *** [Ks 7s 8s] [Jh]
+JEREMY M: checks
+PHILLIP L: checks
+*** RIVER *** [Ks 7s 8s Jh] [3h]
+JEREMY M: checks
+PHILLIP L: checks
+*** SUMMARY ***
+Board [Ks 7s 8s Jh 3h]
+Seat 1: KYLE M showed [8h 2h]
+Seat 2: TREY
+Seat 3: PHILLIP L showed [Kc Td]
+Seat 4: WINSTON D showed [Tc 3d]
+Seat 5: JEREMY M showed [Ad 9s]
+
+PokerStars Hand #BIFYk-_ZZNs-0025: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 3892s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PHILLIP L (398000 in chips)
+Seat 2: WINSTON D (300000 in chips)
+Seat 3: JEREMY M (313000 in chips)
+Seat 4: KYLE M (158000 in chips)
+Seat 5: TREY (477000 in chips)
+TREY: posts the ante 8000
+KYLE M: posts small blind 4000
+TREY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Qh 9h]
+Dealt to WINSTON D [4h 4d]
+Dealt to JEREMY M [8c 5h]
+Dealt to KYLE M [Ac 2c]
+Dealt to TREY [5c 3d]
+PHILLIP L: raises 19000 to 19000
+WINSTON D: folds
+JEREMY M: folds
 KYLE M: folds
 TREY: folds
 *** SUMMARY ***
-Seat 1: TREY showed [Ah 6s]
-Seat 2: PHILLIP L showed [4s 4c]
-Seat 3: KYLE M showed [Kd 4d]
+Seat 1: PHILLIP L showed [Qh 9h]
+Seat 2: WINSTON D showed [4h 4d]
+Seat 3: JEREMY M showed [8c 5h]
+Seat 4: KYLE M showed [Ac 2c]
+Seat 5: TREY showed [5c 3d]
 
-PokerStars Hand #BIFYk-_ZZNs-0004: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 6317s
+PokerStars Hand #BIFYk-_ZZNs-0026: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 3965s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: WINSTON D (300000 in chips)
+Seat 2: JEREMY M (313000 in chips)
+Seat 3: KYLE M (154000 in chips)
+Seat 4: TREY (461000 in chips)
+Seat 5: PHILLIP L (418000 in chips)
+PHILLIP L: posts the ante 8000
+TREY: posts small blind 4000
+PHILLIP L: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to WINSTON D [Qs 2h]
+Dealt to JEREMY M [Th 9d]
+Dealt to KYLE M [7c 6c]
+Dealt to TREY [6h 4d]
+Dealt to PHILLIP L [Js 8h]
+WINSTON D: folds
+JEREMY M: raises 17000 to 17000
+KYLE M: calls 17000
+TREY: folds
+PHILLIP L: calls 9000
+*** FLOP *** [9c As Ac]
+PHILLIP L: checks
+JEREMY M: bets 14000
+KYLE M: calls 14000
+PHILLIP L: folds
+*** TURN *** [9c As Ac] [7h]
+JEREMY M: bets 20000
+KYLE M: raises 55000 to 55000
+JEREMY M: folds
+*** SUMMARY ***
+Board [9c As Ac 7h]
+Seat 1: WINSTON D showed [Qs 2h]
+Seat 2: JEREMY M showed [Th 9d]
+Seat 3: KYLE M showed [7c 6c]
+Seat 4: TREY showed [6h 4d]
+Seat 5: PHILLIP L showed [Js 8h]
+
+PokerStars Hand #BIFYk-_ZZNs-0027: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4095s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JEREMY M (262000 in chips)
+Seat 2: KYLE M (234000 in chips)
+Seat 3: TREY (457000 in chips)
+Seat 4: PHILLIP L (393000 in chips)
+Seat 5: WINSTON D (300000 in chips)
+WINSTON D: posts the ante 8000
+PHILLIP L: posts small blind 4000
+WINSTON D: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to JEREMY M [9c 5s]
+Dealt to KYLE M [As Ts]
+Dealt to TREY [6s 2c]
+Dealt to PHILLIP L [Jd 6d]
+Dealt to WINSTON D [Js Td]
+JEREMY M: folds
+KYLE M: raises 18000 to 18000
+TREY: folds
+PHILLIP L: folds
+WINSTON D: calls 10000
+*** FLOP *** [7c 2d Kd]
+WINSTON D: checks
+KYLE M: bets 20000
+WINSTON D: folds
+*** SUMMARY ***
+Board [7c 2d Kd]
+Seat 1: JEREMY M showed [9c 5s]
+Seat 2: KYLE M showed [As Ts]
+Seat 3: TREY showed [6s 2c]
+Seat 4: PHILLIP L showed [Jd 6d]
+Seat 5: WINSTON D showed [Js Td]
+
+PokerStars Hand #BIFYk-_ZZNs-0028: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4178s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KYLE M (264000 in chips)
+Seat 2: TREY (457000 in chips)
+Seat 3: PHILLIP L (389000 in chips)
+Seat 4: WINSTON D (274000 in chips)
+Seat 5: JEREMY M (262000 in chips)
+JEREMY M: posts the ante 8000
+WINSTON D: posts small blind 4000
+JEREMY M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ac Tc]
+Dealt to TREY [Ts 4h]
+Dealt to PHILLIP L [Th 3s]
+Dealt to JEREMY M [Ks 3h]
+KYLE M: raises 18000 to 18000
+TREY: folds
+PHILLIP L: folds
+WINSTON D: folds
+JEREMY M: calls 10000
+*** FLOP *** [8s Qs Qc]
+JEREMY M: checks
+KYLE M: checks
+*** TURN *** [8s Qs Qc] [8c]
+JEREMY M: checks
+KYLE M: bets 10000
+JEREMY M: folds
+*** SUMMARY ***
+Board [8s Qs Qc 8c]
+Seat 1: KYLE M showed [Ac Tc]
+Seat 2: TREY showed [Ts 4h]
+Seat 3: PHILLIP L showed [Th 3s]
+Seat 4: WINSTON D
+Seat 5: JEREMY M showed [Ks 3h]
+
+PokerStars Hand #BIFYk-_ZZNs-0029: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4284s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: TREY (457000 in chips)
+Seat 2: PHILLIP L (389000 in chips)
+Seat 3: WINSTON D (270000 in chips)
+Seat 4: JEREMY M (236000 in chips)
+Seat 5: KYLE M (294000 in chips)
+KYLE M: posts the ante 8000
+JEREMY M: posts small blind 4000
+KYLE M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to TREY [9d 2h]
+Dealt to PHILLIP L [Jc Ts]
+Dealt to WINSTON D [Kc Tc]
+Dealt to JEREMY M [Jh 9c]
+Dealt to KYLE M [8s 5c]
+TREY: folds
+PHILLIP L: raises 19000 to 19000
+WINSTON D: raises 40000 to 40000
+JEREMY M: folds
+KYLE M: folds
+PHILLIP L: calls 21000
+*** FLOP *** [6h Js 3d]
+PHILLIP L: checks
+WINSTON D: bets 20000
+PHILLIP L: calls 20000
+*** TURN *** [6h Js 3d] [5s]
+PHILLIP L: checks
+WINSTON D: checks
+*** RIVER *** [6h Js 3d 5s] [8d]
+PHILLIP L: bets 26000
+WINSTON D: folds
+*** SUMMARY ***
+Board [6h Js 3d 5s 8d]
+Seat 1: TREY showed [9d 2h]
+Seat 2: PHILLIP L showed [Jc Ts]
+Seat 3: WINSTON D showed [Kc Tc]
+Seat 4: JEREMY M showed [Jh 9c]
+Seat 5: KYLE M showed [8s 5c]
+
+PokerStars Hand #BIFYk-_ZZNs-0030: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4440s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: PHILLIP L (469000 in chips)
+Seat 2: WINSTON D (210000 in chips)
+Seat 3: JEREMY M (232000 in chips)
+Seat 4: KYLE M (278000 in chips)
+Seat 5: TREY (457000 in chips)
+TREY: posts the ante 8000
+KYLE M: posts small blind 4000
+TREY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [5d 5c]
+Dealt to JEREMY M [Jh Tc]
+Dealt to KYLE M [Ah 6h]
+Dealt to TREY [Qc 2d]
+PHILLIP L: raises 19000 to 19000
+WINSTON D: folds
+JEREMY M: folds
+KYLE M: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [5d 5c]
+Seat 2: WINSTON D
+Seat 3: JEREMY M showed [Jh Tc]
+Seat 4: KYLE M showed [Ah 6h]
+Seat 5: TREY showed [Qc 2d]
+
+PokerStars Hand #BIFYk-_ZZNs-0031: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4496s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: WINSTON D (210000 in chips)
+Seat 2: JEREMY M (232000 in chips)
+Seat 3: KYLE M (274000 in chips)
+Seat 4: TREY (441000 in chips)
+Seat 5: PHILLIP L (489000 in chips)
+PHILLIP L: posts the ante 8000
+TREY: posts small blind 4000
+PHILLIP L: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to WINSTON D [Qd 5d]
+Dealt to KYLE M [Jd 2h]
+Dealt to TREY [Kc 4c]
+Dealt to PHILLIP L [Kh 3c]
+WINSTON D: folds
+JEREMY M: folds
+KYLE M: raises 18000 to 18000
+TREY: calls 14000
+PHILLIP L: calls 10000
+*** FLOP *** [Ac 3d Ah]
+TREY: checks
+PHILLIP L: bets 10000
+KYLE M: folds
+TREY: folds
+*** SUMMARY ***
+Board [Ac 3d Ah]
+Seat 1: WINSTON D showed [Qd 5d]
+Seat 2: JEREMY M
+Seat 3: KYLE M showed [Jd 2h]
+Seat 4: TREY showed [Kc 4c]
+Seat 5: PHILLIP L showed [Kh 3c]
+
+PokerStars Hand #BIFYk-_ZZNs-0032: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4585s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JEREMY M (232000 in chips)
+Seat 2: KYLE M (256000 in chips)
+Seat 3: TREY (423000 in chips)
+Seat 4: PHILLIP L (525000 in chips)
+Seat 5: WINSTON D (210000 in chips)
+WINSTON D: posts the ante 8000
+PHILLIP L: posts small blind 4000
+WINSTON D: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to JEREMY M [As 9s]
+Dealt to KYLE M [Ac 3s]
+Dealt to TREY [6h 4s]
+Dealt to PHILLIP L [8c 3c]
+Dealt to WINSTON D [Kh 6c]
+JEREMY M: raises 17000 to 17000
+KYLE M: folds
+TREY: folds
+PHILLIP L: folds
+WINSTON D: folds
+*** SUMMARY ***
+Seat 1: JEREMY M showed [As 9s]
+Seat 2: KYLE M showed [Ac 3s]
+Seat 3: TREY showed [6h 4s]
+Seat 4: PHILLIP L showed [8c 3c]
+Seat 5: WINSTON D showed [Kh 6c]
+
+PokerStars Hand #BIFYk-_ZZNs-0033: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4651s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KYLE M (256000 in chips)
+Seat 2: TREY (423000 in chips)
+Seat 3: PHILLIP L (521000 in chips)
+Seat 4: WINSTON D (194000 in chips)
+Seat 5: JEREMY M (252000 in chips)
+JEREMY M: posts the ante 8000
+WINSTON D: posts small blind 4000
+JEREMY M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to KYLE M [8s 6d]
+Dealt to TREY [Tc 4h]
+Dealt to PHILLIP L [Ts 8c]
+Dealt to WINSTON D [Jd 9d]
+Dealt to JEREMY M [Th 7s]
+KYLE M: folds
+TREY: folds
+PHILLIP L: raises 19000 to 19000
+WINSTON D: folds
+JEREMY M: calls 11000
+*** FLOP *** [6h Ks Ac]
+JEREMY M: checks
+PHILLIP L: bets 13000
+JEREMY M: folds
+*** SUMMARY ***
+Board [6h Ks Ac]
+Seat 1: KYLE M showed [8s 6d]
+Seat 2: TREY showed [Tc 4h]
+Seat 3: PHILLIP L showed [Ts 8c]
+Seat 4: WINSTON D showed [Jd 9d]
+Seat 5: JEREMY M showed [Th 7s]
+
+PokerStars Hand #BIFYk-_ZZNs-0034: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 4761s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: TREY (423000 in chips)
+Seat 2: PHILLIP L (552000 in chips)
+Seat 3: WINS (190000 in chips)
+Seat 4: JEREMY M (225000 in chips)
+Seat 5: KYLE M (256000 in chips)
+KYLE M: posts the ante 8000
+JEREMY M: posts small blind 4000
+KYLE M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to TREY [Jh 7h]
+Dealt to PHILLIP L [Ts 4c]
+Dealt to JEREMY M [As Ad]
+Dealt to KYLE M [Ah 4h]
+TREY: raises 18000 to 18000
+PHILLIP L: folds
+WINS: folds
+JEREMY M: raises 55000 to 55000
+KYLE M: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: TREY showed [Jh 7h]
+Seat 2: PHILLIP L showed [Ts 4c]
+Seat 3: WINS
+Seat 4: JEREMY M showed [As Ad]
+Seat 5: KYLE M showed [Ah 4h]
+
+PokerStars Hand #BIFYk-_ZZNs-0035: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 5163s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JEREMY M (243000 in chips)
+Seat 2: KYLE M (194000 in chips)
+Seat 3: TREY (377000 in chips)
+Seat 4: PHILLIP L (448000 in chips)
+Seat 5: WINSTON D (384000 in chips)
+WINSTON D: posts the ante 8000
+PHILLIP L: posts small blind 4000
+WINSTON D: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to JEREMY M [9s 7h]
+Dealt to KYLE M [Ah 4d]
+Dealt to TREY [9c 2c]
+Dealt to PHILLIP L [Th 7s]
+Dealt to WINSTON D [3c 2s]
+JEREMY M: folds
+KYLE M: folds
+TREY: folds
+PHILLIP L: calls 4000
+WINSTON D: checks
+*** FLOP *** [6h Ks 5d]
+PHILLIP L: checks
+WINSTON D: checks
+*** TURN *** [6h Ks 5d] [Kd]
+PHILLIP L: checks
+WINSTON D: checks
+*** RIVER *** [6h Ks 5d Kd] [Tc]
+PHILLIP L: bets 25000
+WINSTON D: folds
+*** SUMMARY ***
+Board [6h Ks 5d Kd Tc]
+Seat 1: JEREMY M showed [9s 7h]
+Seat 2: KYLE M showed [Ah 4d]
+Seat 3: TREY showed [9c 2c]
+Seat 4: PHILLIP L showed [Th 7s]
+Seat 5: WINSTON D showed [3c 2s]
+
+PokerStars Hand #BIFYk-_ZZNs-0036: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 5253s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: KYLE M (194000 in chips)
+Seat 2: TREY (377000 in chips)
+Seat 3: PHILLIP L (464000 in chips)
+Seat 4: WINSTON D (368000 in chips)
+Seat 5: JEREMY M (243000 in chips)
+JEREMY M: posts the ante 8000
+WINSTON D: posts small blind 4000
+JEREMY M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to KYLE M [Td 8c]
+Dealt to PHILLIP L [4s 4d]
+Dealt to WINSTON D [9s 2h]
+Dealt to JEREMY M [Qs Js]
+KYLE M: folds
+TREY: folds
+PHILLIP L: raises 19000 to 19000
+WINSTON D: folds
+JEREMY M: calls 11000
+*** FLOP *** [3h 5d Ts]
+JEREMY M: checks
+PHILLIP L: bets 11000
+JEREMY M: raises 27000 to 27000
+PHILLIP L: calls 16000
+*** TURN *** [3h 5d Ts] [As]
+JEREMY M: bets 55000
+PHILLIP L: raises 418000 to 418000 and is all-in
+JEREMY M: folds
+*** SUMMARY ***
+Board [3h 5d Ts As]
+Seat 1: KYLE M showed [Td 8c]
+Seat 2: TREY
+Seat 3: PHILLIP L showed [4s 4d]
+Seat 4: WINSTON D showed [9s 2h]
+Seat 5: JEREMY M showed [Qs Js]
+
+PokerStars Hand #BIFYk-_ZZNs-0037: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 5561s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: TREY (377000 in chips)
+Seat 2: PHILLIP L (577000 in chips)
+Seat 3: WINSTON D (364000 in chips)
+Seat 4: JEREMY M (134000 in chips)
+Seat 5: KYLE M (194000 in chips)
+KYLE M: posts the ante 8000
+JEREMY M: posts small blind 4000
+KYLE M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to TREY [7d 2d]
+Dealt to PHILLIP L [Kc Tc]
+Dealt to WINSTON D [Ah Qh]
+Dealt to JEREMY M [8h 3d]
+Dealt to KYLE M [Th 9h]
+TREY: folds
+PHILLIP L: raises 19000 to 19000
+WINSTON D: calls 19000
+JEREMY M: folds
+KYLE M: calls 11000
+*** FLOP *** [9s Ac Qc]
+KYLE M: checks
+PHILLIP L: bets 35000
+WINSTON D: raises 90000 to 90000
+KYLE M: folds
+PHILLIP L: raises 558000 to 558000 and is all-in
+WINSTON D: calls 255000 and is all-in
+*** TURN *** [9s Ac Qc] [Jd]
+*** RIVER *** [9s Ac Qc Jd] [5c]
+*** SUMMARY ***
+Board [9s Ac Qc Jd 5c]
+Seat 1: TREY showed [7d 2d]
+Seat 2: PHILLIP L showed [Kc Tc]
+Seat 3: WINSTON D showed [Ah Qh]
+Seat 4: JEREMY M showed [8h 3d]
+Seat 5: KYLE M showed [Th 9h]
+
+PokerStars Hand #BIFYk-_ZZNs-0038: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 5834s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JEREMY M (130000 in chips)
+Seat 2: KYLE M (195000 in chips)
+Seat 3: TREY (349000 in chips)
+Seat 4: PHILLIP L (972000 in chips)
+PHILLIP L: posts the ante 8000
+TREY: posts small blind 4000
+PHILLIP L: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to JEREMY M [6s 4d]
+Dealt to KYLE M [Th 3h]
+Dealt to TREY [9h 7c]
+Dealt to PHILLIP L [7d 5c]
+JEREMY M: folds
+KYLE M: folds
+TREY: calls 4000
+PHILLIP L: checks
+*** FLOP *** [Tc 7h 2h]
+TREY: checks
+PHILLIP L: bets 10000
+TREY: calls 10000
+*** TURN *** [Tc 7h 2h] [Jc]
+TREY: checks
+PHILLIP L: checks
+*** RIVER *** [Tc 7h 2h Jc] [8c]
+TREY: checks
+PHILLIP L: checks
+TREY: bets 55000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [Tc 7h 2h Jc 8c]
+Seat 1: JEREMY M showed [6s 4d]
+Seat 2: KYLE M showed [Th 3h]
+Seat 3: TREY showed [9h 7c]
+Seat 4: PHILLIP L showed [7d 5c]
+
+PokerStars Hand #BIFYk-_ZZNs-0039: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 5919s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: KYLE M (195000 in chips)
+Seat 2: TREY (375000 in chips)
+Seat 3: PHILLIP L (946000 in chips)
+Seat 4: JEREMY M (130000 in chips)
+JEREMY M: posts the ante 8000
+PHILLIP L: posts small blind 4000
+JEREMY M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to KYLE M [Tc 8c]
+Dealt to TREY [8s 6s]
+Dealt to PHILLIP L [Ad 6h]
+Dealt to JEREMY M [9d 7d]
+KYLE M: raises 18000 to 18000
+TREY: calls 18000
+PHILLIP L: calls 14000
+JEREMY M: calls 10000
+*** FLOP *** [Jh 8d 7s]
+PHILLIP L: checks
+JEREMY M: checks
+KYLE M: bets 55000
+TREY: folds
+PHILLIP L: folds
+JEREMY M: folds
+*** SUMMARY ***
+Board [Jh 8d 7s]
+Seat 1: KYLE M showed [Tc 8c]
+Seat 2: TREY showed [8s 6s]
+Seat 3: PHILLIP L showed [Ad 6h]
+Seat 4: JEREMY M showed [9d 7d]
+
+PokerStars Hand #BIFYk-_ZZNs-0040: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 6047s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TREY (357000 in chips)
+Seat 2: PHILLIP L (928000 in chips)
+Seat 3: JEREMY M (104000 in chips)
+Seat 4: KYLE M (257000 in chips)
+KYLE M: posts the ante 8000
+JEREMY M: posts small blind 4000
+KYLE M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to TREY [Th 4d]
+Dealt to PHILLIP L [Ah 8s]
+Dealt to JEREMY M [7c 5c]
+Dealt to KYLE M [7s 6h]
+TREY: folds
+PHILLIP L: raises 20000 to 20000
+JEREMY M: folds
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: TREY showed [Th 4d]
+Seat 2: PHILLIP L showed [Ah 8s]
+Seat 3: JEREMY M showed [7c 5c]
+Seat 4: KYLE M showed [7s 6h]
+
+PokerStars Hand #BIFYk-_ZZNs-0041: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 6110s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: PHILLIP L (948000 in chips)
+Seat 2: JEREMY M (100000 in chips)
+Seat 3: KYLE M (241000 in chips)
+Seat 4: TREY (357000 in chips)
+TREY: posts the ante 8000
+KYLE M: posts small blind 4000
+TREY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9d 5c]
+Dealt to JEREMY M [Js 8h]
+Dealt to KYLE M [Ks Tc]
+Dealt to TREY [9h 3s]
+PHILLIP L: folds
+JEREMY M: folds
+KYLE M: raises 16000 to 16000
+TREY: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [9d 5c]
+Seat 2: JEREMY M showed [Js 8h]
+Seat 3: KYLE M showed [Ks Tc]
+Seat 4: TREY showed [9h 3s]
+
+PokerStars Hand #BIFYk-_ZZNs-0042: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (4000/8000) - video 6201s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: KYLE M (277000 in chips)
+Seat 2: TREY (337000 in chips)
+Seat 3: PHILLIP L (932000 in chips)
+Seat 4: JEREMY M (100000 in chips)
+JEREMY M: posts the ante 8000
+PHILLIP L: posts small blind 4000
+JEREMY M: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to KYLE M [Kd 4d]
+Dealt to TREY [Ah 6s]
+Dealt to PHILLIP L [4s 4c]
+Dealt to JEREMY M [7d 6d]
+KYLE M: folds
+TREY: raises 16000 to 16000
+PHILLIP L: raises 60000 to 60000
+JEREMY M: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Kd 4d]
+Seat 2: TREY showed [Ah 6s]
+Seat 3: PHILLIP L showed [4s 4c]
+Seat 4: JEREMY M showed [7d 6d]
+
+PokerStars Hand #BIFYk-_ZZNs-0043: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 6317s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: TREY (321000 in chips)
 Seat 2: PHILLIP L (964000 in chips)
@@ -110,18 +1471,95 @@ Seat 2: PHILLIP L showed [As Ac]
 Seat 3: JEREMY M showed [Ks 5s]
 Seat 4: KYLE M showed [6s 6h]
 
-PokerStars Hand #BIFYk-_ZZNs-0005: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 6753s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: KYLE M (292000 in chips)
-Seat 2: TREY (254000 in chips)
-Seat 3: PHILLIP L (959000 in chips)
+PokerStars Hand #BIFYk-_ZZNs-0044: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 6389s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: PHILLIP L (1010000 in chips)
+Seat 2: JEREMY M (79000 in chips)
+Seat 3: KYLE M (257000 in chips)
+Seat 4: TREY (301000 in chips)
+TREY: posts the ante 10000
+KYLE M: posts small blind 5000
+TREY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Js 6c]
+Dealt to JEREMY M [Ah 3h]
+Dealt to KYLE M [5d 3c]
+Dealt to TREY [Kh 2d]
+PHILLIP L: folds
+JEREMY M: raises 79000 to 79000 and is all-in
+KYLE M: folds
+TREY: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Js 6c]
+Seat 2: JEREMY M showed [Ah 3h]
+Seat 3: KYLE M showed [5d 3c]
+Seat 4: TREY showed [Kh 2d]
+
+PokerStars Hand #BIFYk-_ZZNs-0045: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 6544s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: KYLE M (297000 in chips)
+Seat 2: TREY (276000 in chips)
+Seat 3: PHILLIP L (969000 in chips)
+Seat 4: JEREMY M (104000 in chips)
+JEREMY M: posts the ante 10000
+PHILLIP L: posts small blind 5000
+JEREMY M: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ah 5h]
+Dealt to TREY [7c 2c]
+Dealt to PHILLIP L [Jc 4d]
+Dealt to JEREMY M [Ad 2d]
+KYLE M: calls 10000
+TREY: folds
+PHILLIP L: calls 5000
+JEREMY M: raises 94000 to 94000 and is all-in
+KYLE M: folds
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Ah 5h]
+Seat 2: TREY showed [7c 2c]
+Seat 3: PHILLIP L showed [Jc 4d]
+Seat 4: JEREMY M showed [Ad 2d]
+
+PokerStars Hand #BIFYk-_ZZNs-0046: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 6620s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TREY (276000 in chips)
+Seat 2: PHILLIP L (959000 in chips)
+Seat 3: JEREMY M (119000 in chips)
+Seat 4: KYLE M (287000 in chips)
+KYLE M: posts the ante 10000
+JEREMY M: posts small blind 5000
+KYLE M: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TREY [Jh Tc]
+Dealt to JEREMY M [8d 6h]
+Dealt to KYLE M [As 5h]
+TREY: folds
+PHILLIP L: folds
+JEREMY M: calls 5000
+KYLE M: raises 35000 to 35000
+JEREMY M: folds
+*** SUMMARY ***
+Seat 1: TREY showed [Jh Tc]
+Seat 2: PHILLIP L
+Seat 3: JEREMY M showed [8d 6h]
+Seat 4: KYLE M showed [As 5h]
+
+PokerStars Hand #BIFYk-_ZZNs-0047: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 6748s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JEREMY M (131000 in chips)
+Seat 2: KYLE M (292000 in chips)
+Seat 3: TREY (254000 in chips)
+Seat 4: PHILLIP L (959000 in chips)
 PHILLIP L: posts the ante 10000
 TREY: posts small blind 5000
 PHILLIP L: posts big blind 10000
 *** HOLE CARDS ***
+Dealt to JEREMY M [Qc 2d]
 Dealt to KYLE M [3h 3c]
 Dealt to TREY [Td 4h]
 Dealt to PHILLIP L [8h 7c]
+JEREMY M: folds
 KYLE M: raises 25000 to 25000
 TREY: folds
 PHILLIP L: calls 15000
@@ -137,11 +1575,12 @@ PHILLIP L: checks
 KYLE M: checks
 *** SUMMARY ***
 Board [5h 6h Qd Jd 6s]
-Seat 1: KYLE M showed [3h 3c]
-Seat 2: TREY showed [Td 4h]
-Seat 3: PHILLIP L showed [8h 7c]
+Seat 1: JEREMY M showed [Qc 2d]
+Seat 2: KYLE M showed [3h 3c]
+Seat 3: TREY showed [Td 4h]
+Seat 4: PHILLIP L showed [8h 7c]
 
-PokerStars Hand #BIFYk-_ZZNs-0006: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7061s
+PokerStars Hand #BIFYk-_ZZNs-0048: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7061s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: PHILLIP L (1170000 in chips)
 Seat 2: JEREMY M (111000 in chips)
@@ -166,7 +1605,7 @@ Seat 1: PHILLIP L showed [Qd Jc]
 Seat 2: JEREMY M showed [Tc 6c]
 Seat 3: KYLE M showed [Kd 8h]
 
-PokerStars Hand #BIFYk-_ZZNs-0007: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7127s
+PokerStars Hand #BIFYk-_ZZNs-0049: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7127s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JEREMY M (106000 in chips)
 Seat 2: KYLE M (317000 in chips)
@@ -185,7 +1624,7 @@ Seat 1: JEREMY M showed [8c 3h]
 Seat 2: KYLE M showed [Th 4c]
 Seat 3: PHILLIP L showed [Ac 5d]
 
-PokerStars Hand #BIFYk-_ZZNs-0008: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7164s
+PokerStars Hand #BIFYk-_ZZNs-0050: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7164s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: KYLE M (312000 in chips)
 Seat 2: PHILLIP L (1220000 in chips)
@@ -213,7 +1652,7 @@ Seat 1: KYLE M showed [4h 4d]
 Seat 2: PHILLIP L showed [Qd 2d]
 Seat 3: JEREMY M showed [7d 6s]
 
-PokerStars Hand #BIFYk-_ZZNs-0009: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7279s
+PokerStars Hand #BIFYk-_ZZNs-0051: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7279s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: PHILLIP L (1210000 in chips)
 Seat 2: JEREMY M (58000 in chips)
@@ -237,7 +1676,7 @@ Seat 1: PHILLIP L showed [Qs 3s]
 Seat 2: JEREMY M showed [8h 6d]
 Seat 3: KYLE M showed [9c 7h]
 
-PokerStars Hand #BIFYk-_ZZNs-0010: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7353s
+PokerStars Hand #BIFYk-_ZZNs-0052: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7353s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JEREMY M (78000 in chips)
 Seat 2: KYLE M (345000 in chips)
@@ -257,7 +1696,7 @@ Seat 1: JEREMY M showed [Ac 4d]
 Seat 2: KYLE M showed [8c 5c]
 Seat 3: PHILLIP L showed [Js 6c]
 
-PokerStars Hand #BIFYk-_ZZNs-0011: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7408s
+PokerStars Hand #BIFYk-_ZZNs-0053: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7408s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: KYLE M (340000 in chips)
 Seat 2: PHILLIP L (1190000 in chips)
@@ -281,7 +1720,7 @@ Seat 1: KYLE M showed [6c 5c]
 Seat 2: PHILLIP L
 Seat 3: JEREMY M showed [Jc 9d]
 
-PokerStars Hand #BIFYk-_ZZNs-0012: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7500s
+PokerStars Hand #BIFYk-_ZZNs-0054: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7500s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: PHILLIP L (1190000 in chips)
 Seat 2: JEREMY M (71000 in chips)
@@ -314,7 +1753,7 @@ Seat 1: PHILLIP L showed [Ah 8h]
 Seat 2: JEREMY M showed [Th 6d]
 Seat 3: KYLE M showed [Qd 4c]
 
-PokerStars Hand #BIFYk-_ZZNs-0013: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7613s
+PokerStars Hand #BIFYk-_ZZNs-0055: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7613s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JEREMY M (66000 in chips)
 Seat 2: KYLE M (262000 in chips)
@@ -334,7 +1773,7 @@ Seat 1: JEREMY M showed [Qh 6h]
 Seat 2: KYLE M showed [6c 4d]
 Seat 3: PHILLIP L showed [9s 7c]
 
-PokerStars Hand #BIFYk-_ZZNs-0014: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7675s
+PokerStars Hand #BIFYk-_ZZNs-0056: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7675s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: KYLE M (257000 in chips)
 Seat 2: PHILLIP L (1290000 in chips)
@@ -365,7 +1804,7 @@ Seat 1: KYLE M showed [8h 7d]
 Seat 2: PHILLIP L showed [6d 3h]
 Seat 3: JEREMY M showed [Qh 4h]
 
-PokerStars Hand #BIFYk-_ZZNs-0015: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7975s
+PokerStars Hand #BIFYk-_ZZNs-0057: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 7975s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JEREMY M (55000 in chips)
 Seat 2: KYLE M (453000 in chips)
@@ -392,7 +1831,7 @@ Seat 1: JEREMY M showed [8d 6s]
 Seat 2: KYLE M showed [Js 2d]
 Seat 3: PHILLIP L showed [8c 2h]
 
-PokerStars Hand #BIFYk-_ZZNs-0016: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 8775s
+PokerStars Hand #BIFYk-_ZZNs-0058: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 8775s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: PHILLIP L (1170000 in chips)
 Seat 2: KYLE M (556000 in chips)
@@ -407,7 +1846,671 @@ PHILLIP L: folds
 Seat 1: PHILLIP L showed [Js 3d]
 Seat 2: KYLE M showed [Jd 4d]
 
-PokerStars Hand #BIFYk-_ZZNs-0017: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 11776s
+PokerStars Hand #BIFYk-_ZZNs-0059: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 8809s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (561000 in chips)
+Seat 2: PHILLIP L (1080000 in chips)
+PHILLIP L: posts the ante 10000
+KYLE M: posts small blind 5000
+PHILLIP L: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ac 8d]
+Dealt to PHILLIP L [Jc Ts]
+KYLE M: raises 25000 to 25000
+PHILLIP L: calls 15000
+*** FLOP *** [6s 3s 8s]
+PHILLIP L: checks
+KYLE M: bets 25000
+PHILLIP L: calls 25000
+*** TURN *** [6s 3s 8s] [5h]
+PHILLIP L: checks
+KYLE M: bets 55000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [6s 3s 8s 5h]
+Seat 1: KYLE M showed [Ac 8d]
+Seat 2: PHILLIP L showed [Jc Ts]
+
+PokerStars Hand #BIFYk-_ZZNs-0060: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 8888s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1020000 in chips)
+Seat 2: KYLE M (621000 in chips)
+KYLE M: posts the ante 10000
+PHILLIP L: posts small blind 5000
+KYLE M: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Ks 4c]
+Dealt to KYLE M [Jh 6s]
+PHILLIP L: raises 25000 to 25000
+KYLE M: calls 15000
+*** FLOP *** [4d Ac 6c]
+KYLE M: checks
+PHILLIP L: bets 20000
+KYLE M: calls 20000
+*** TURN *** [4d Ac 6c] [8s]
+KYLE M: checks
+PHILLIP L: bets 80000
+KYLE M: folds
+*** SUMMARY ***
+Board [4d Ac 6c 8s]
+Seat 1: PHILLIP L showed [Ks 4c]
+Seat 2: KYLE M showed [Jh 6s]
+
+PokerStars Hand #BIFYk-_ZZNs-0061: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 8995s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (566000 in chips)
+Seat 2: PHILLIP L (1080000 in chips)
+PHILLIP L: posts the ante 10000
+KYLE M: posts small blind 5000
+PHILLIP L: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KYLE M [9d 4d]
+Dealt to PHILLIP L [7c 5c]
+KYLE M: raises 25000 to 25000
+PHILLIP L: raises 100000 to 100000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [9d 4d]
+Seat 2: PHILLIP L showed [7c 5c]
+
+PokerStars Hand #BIFYk-_ZZNs-0062: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 9047s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1100000 in chips)
+Seat 2: KYLE M (541000 in chips)
+KYLE M: posts the ante 10000
+PHILLIP L: posts small blind 5000
+KYLE M: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Kc Qs]
+Dealt to KYLE M [Jd 2h]
+PHILLIP L: raises 25000 to 25000
+KYLE M: calls 15000
+*** FLOP *** [2c 7d 3s]
+KYLE M: checks
+PHILLIP L: bets 20000
+KYLE M: calls 20000
+*** TURN *** [2c 7d 3s] [6c]
+KYLE M: checks
+PHILLIP L: checks
+*** RIVER *** [2c 7d 3s 6c] [8c]
+KYLE M: checks
+PHILLIP L: checks
+KYLE M: bets 55000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [2c 7d 3s 6c 8c]
+Seat 1: PHILLIP L showed [Kc Qs]
+Seat 2: KYLE M showed [Jd 2h]
+
+PokerStars Hand #BIFYk-_ZZNs-0063: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (5000/10000) - video 9149s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (586000 in chips)
+Seat 2: PHILLIP L (1060000 in chips)
+PHILLIP L: posts the ante 10000
+KYLE M: posts small blind 5000
+PHILLIP L: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to KYLE M [Tc 7d]
+Dealt to PHILLIP L [Qd 3h]
+KYLE M: calls 5000
+PHILLIP L: checks
+*** FLOP *** [8c 7c Jd]
+PHILLIP L: checks
+KYLE M: bets 15000
+PHILLIP L: calls 15000
+*** TURN *** [8c 7c Jd] [3c]
+PHILLIP L: checks
+KYLE M: checks
+*** RIVER *** [8c 7c Jd 3c] [2h]
+PHILLIP L: bets 65000
+KYLE M: folds
+*** SUMMARY ***
+Board [8c 7c Jd 3c 2h]
+Seat 1: KYLE M showed [Tc 7d]
+Seat 2: PHILLIP L showed [Qd 3h]
+
+PokerStars Hand #BIFYk-_ZZNs-0064: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 9301s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1080000 in chips)
+Seat 2: KYLE M (561000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Jc Tc]
+Dealt to KYLE M [Qc 6c]
+PHILLIP L: raises 30000 to 30000
+KYLE M: calls 18000
+*** FLOP *** [3c 8c 6s]
+KYLE M: checks
+PHILLIP L: bets 25000
+KYLE M: raises 75000 to 75000
+PHILLIP L: calls 50000
+*** TURN *** [3c 8c 6s] [4s]
+KYLE M: bets 85000
+PHILLIP L: calls 85000
+*** RIVER *** [3c 8c 6s 4s] [6d]
+KYLE M: checks
+PHILLIP L: bets 104000
+KYLE M: raises 359000 to 359000 and is all-in
+PHILLIP L: folds
+*** SUMMARY ***
+Board [3c 8c 6s 4s 6d]
+Seat 1: PHILLIP L showed [Jc Tc]
+Seat 2: KYLE M showed [Qc 6c]
+
+PokerStars Hand #BIFYk-_ZZNs-0065: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 9524s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (855000 in chips)
+Seat 2: PHILLIP L (786000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [8h 6d]
+Dealt to PHILLIP L [9h 2c]
+KYLE M: calls 6000
+PHILLIP L: checks
+*** FLOP *** [7d 3d Kd]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [7d 3d Kd] [5c]
+PHILLIP L: checks
+KYLE M: bets 80000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [7d 3d Kd 5c]
+Seat 1: KYLE M showed [8h 6d]
+Seat 2: PHILLIP L showed [9h 2c]
+
+PokerStars Hand #BIFYk-_ZZNs-0066: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 9595s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (762000 in chips)
+Seat 2: KYLE M (879000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9h 8c]
+Dealt to KYLE M [Ah Tc]
+PHILLIP L: raises 30000 to 30000
+KYLE M: calls 18000
+*** FLOP *** [Jc 5s 6s]
+KYLE M: checks
+PHILLIP L: bets 25000
+KYLE M: calls 25000
+*** TURN *** [Jc 5s 6s] [3c]
+KYLE M: checks
+PHILLIP L: bets 65000
+KYLE M: folds
+*** SUMMARY ***
+Board [Jc 5s 6s 3c]
+Seat 1: PHILLIP L showed [9h 8c]
+Seat 2: KYLE M showed [Ah Tc]
+
+PokerStars Hand #BIFYk-_ZZNs-0067: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 9735s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (841000 in chips)
+Seat 2: KYLE M (800000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Ac 2s]
+Dealt to KYLE M [Jd 5d]
+PHILLIP L: raises 30000 to 30000
+KYLE M: calls 18000
+*** FLOP *** [Qh Js Ah]
+KYLE M: checks
+PHILLIP L: bets 25000
+KYLE M: calls 25000
+*** TURN *** [Qh Js Ah] [6s]
+KYLE M: calls 25000
+PHILLIP L: calls 25000
+KYLE M: checks
+PHILLIP L: raises 65000 to 65000
+KYLE M: calls 40000
+*** RIVER *** [Qh Js Ah 6s] [Th]
+KYLE M: bets 100000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [Qh Js Ah 6s Th]
+Seat 1: PHILLIP L showed [Ac 2s]
+Seat 2: KYLE M showed [Jd 5d]
+
+PokerStars Hand #BIFYk-_ZZNs-0068: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 9990s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (920000 in chips)
+Seat 2: PHILLIP L (721000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [4c 2c]
+Dealt to PHILLIP L [Kd Ts]
+KYLE M: calls 6000
+PHILLIP L: raises 48000 to 48000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [4c 2c]
+Seat 2: PHILLIP L showed [Kd Ts]
+
+PokerStars Hand #BIFYk-_ZZNs-0069: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10047s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (733000 in chips)
+Seat 2: KYLE M (908000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9h 4c]
+Dealt to KYLE M [Ad Ts]
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [9h 4c]
+Seat 2: KYLE M showed [Ad Ts]
+
+PokerStars Hand #BIFYk-_ZZNs-0070: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10074s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (914000 in chips)
+Seat 2: PHILLIP L (727000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [Js Jc]
+Dealt to PHILLIP L [9c 7s]
+KYLE M: raises 30000 to 30000
+PHILLIP L: calls 18000
+*** FLOP *** [Qd 2c 3d]
+PHILLIP L: checks
+KYLE M: bets 40000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [Qd 2c 3d]
+Seat 1: KYLE M showed [Js Jc]
+Seat 2: PHILLIP L showed [9c 7s]
+
+PokerStars Hand #BIFYk-_ZZNs-0071: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10128s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (685000 in chips)
+Seat 2: KYLE M (956000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [8s 7h]
+Dealt to KYLE M [Ah Th]
+PHILLIP L: raises 30000 to 30000
+KYLE M: raises 90000 to 90000
+PHILLIP L: calls 60000
+*** FLOP *** [Qs 3h Qd]
+KYLE M: checks
+PHILLIP L: bets 25000
+KYLE M: calls 25000
+*** TURN *** [Qs 3h Qd] [5d]
+KYLE M: checks
+PHILLIP L: bets 60000
+KYLE M: calls 60000
+*** RIVER *** [Qs 3h Qd 5d] [5c]
+KYLE M: bets 75000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [Qs 3h Qd 5d 5c]
+Seat 1: PHILLIP L showed [8s 7h]
+Seat 2: KYLE M showed [Ah Th]
+
+PokerStars Hand #BIFYk-_ZZNs-0072: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10241s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (1130000 in chips)
+Seat 2: PHILLIP L (510000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [Qc Ts]
+Dealt to PHILLIP L [6h 2d]
+KYLE M: raises 36000 to 36000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Qc Ts]
+Seat 2: PHILLIP L showed [6h 2d]
+
+PokerStars Hand #BIFYk-_ZZNs-0073: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10280s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (486000 in chips)
+Seat 2: KYLE M (1160000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [As 5h]
+Dealt to KYLE M [Ac Qs]
+PHILLIP L: raises 30000 to 30000
+KYLE M: raises 90000 to 90000
+PHILLIP L: calls 60000
+*** FLOP *** [9h Jc 9c]
+KYLE M: checks
+PHILLIP L: checks
+*** TURN *** [9h Jc 9c] [8s]
+KYLE M: checks
+PHILLIP L: checks
+*** RIVER *** [9h Jc 9c 8s] [Th]
+KYLE M: bets 125000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [9h Jc 9c 8s Th]
+Seat 1: PHILLIP L showed [As 5h]
+Seat 2: KYLE M showed [Ac Qs]
+
+PokerStars Hand #BIFYk-_ZZNs-0074: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10376s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (1250000 in chips)
+Seat 2: PHILLIP L (396000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [Js 4h]
+Dealt to PHILLIP L [7c 3c]
+KYLE M: calls 6000
+PHILLIP L: checks
+*** FLOP *** [3d 2h 5d]
+PHILLIP L: checks
+KYLE M: bets 30000
+PHILLIP L: raises 90000 to 90000
+KYLE M: calls 60000
+*** TURN *** [3d 2h 5d] [7d]
+PHILLIP L: bets 100000
+KYLE M: calls 100000
+*** RIVER *** [3d 2h 5d 7d] [Jc]
+PHILLIP L: checks
+KYLE M: checks
+*** SUMMARY ***
+Board [3d 2h 5d 7d Jc]
+Seat 1: KYLE M showed [Js 4h]
+Seat 2: PHILLIP L showed [7c 3c]
+
+PokerStars Hand #BIFYk-_ZZNs-0075: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10517s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (598000 in chips)
+Seat 2: KYLE M (1040000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Ac Kd]
+Dealt to KYLE M [9d 9c]
+PHILLIP L: raises 30000 to 30000
+KYLE M: raises 1028000 to 1028000 and is all-in
+PHILLIP L: calls 568000 and is all-in
+*** FLOP *** [6c Ah Jh]
+*** TURN *** [6c Ah Jh] [Jd]
+*** RIVER *** [6c Ah Jh Jd] [3c]
+*** SUMMARY ***
+Board [6c Ah Jh Jd 3c]
+Seat 1: PHILLIP L showed [Ac Kd]
+Seat 2: KYLE M showed [9d 9c]
+
+PokerStars Hand #BIFYk-_ZZNs-0076: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10757s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1120000 in chips)
+Seat 2: KYLE M (518000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Jh 7d]
+Dealt to KYLE M [Kd 2c]
+PHILLIP L: raises 30000 to 30000
+KYLE M: calls 18000
+*** FLOP *** [7c Ad 3h]
+KYLE M: checks
+PHILLIP L: bets 25000
+KYLE M: folds
+*** SUMMARY ***
+Board [7c Ad 3h]
+Seat 1: PHILLIP L showed [Jh 7d]
+Seat 2: KYLE M showed [Kd 2c]
+
+PokerStars Hand #BIFYk-_ZZNs-0077: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10819s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (476000 in chips)
+Seat 2: PHILLIP L (1170000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [Kh 3h]
+Dealt to PHILLIP L [Qh 8d]
+KYLE M: raises 25000 to 25000
+PHILLIP L: calls 13000
+*** FLOP *** [As 7h 9c]
+PHILLIP L: checks
+KYLE M: bets 30000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [As 7h 9c]
+Seat 1: KYLE M showed [Kh 3h]
+Seat 2: PHILLIP L showed [Qh 8d]
+
+PokerStars Hand #BIFYk-_ZZNs-0078: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10868s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1130000 in chips)
+Seat 2: KYLE M (513000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Qc 2c]
+Dealt to KYLE M [Kc Jh]
+PHILLIP L: raises 30000 to 30000
+KYLE M: raises 120000 to 120000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Qc 2c]
+Seat 2: KYLE M showed [Kc Jh]
+
+PokerStars Hand #BIFYk-_ZZNs-0079: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10914s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (543000 in chips)
+Seat 2: PHILLIP L (1100000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [7h 5s]
+Dealt to PHILLIP L [7d 4c]
+KYLE M: calls 6000
+PHILLIP L: checks
+*** FLOP *** [Qs 3c Js]
+PHILLIP L: checks
+KYLE M: bets 30000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [Qs 3c Js]
+Seat 1: KYLE M showed [7h 5s]
+Seat 2: PHILLIP L showed [7d 4c]
+
+PokerStars Hand #BIFYk-_ZZNs-0080: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 10968s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1070000 in chips)
+Seat 2: KYLE M (567000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9c 4d]
+Dealt to KYLE M [Ks 6h]
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [9c 4d]
+Seat 2: KYLE M showed [Ks 6h]
+
+PokerStars Hand #BIFYk-_ZZNs-0081: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11001s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (573000 in chips)
+Seat 2: PHILLIP L (1070000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [Tc 7h]
+Dealt to PHILLIP L [Jc 3d]
+KYLE M: calls 6000
+PHILLIP L: checks
+*** FLOP *** [Qh 6c Ac]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [Qh 6c Ac] [Ad]
+PHILLIP L: bets 20000
+KYLE M: folds
+*** SUMMARY ***
+Board [Qh 6c Ac Ad]
+Seat 1: KYLE M showed [Tc 7h]
+Seat 2: PHILLIP L showed [Jc 3d]
+
+PokerStars Hand #BIFYk-_ZZNs-0082: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11060s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1080000 in chips)
+Seat 2: KYLE M (561000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9d 6s]
+Dealt to KYLE M [Ah Js]
+PHILLIP L: raises 30000 to 30000
+KYLE M: raises 90000 to 90000
+PHILLIP L: raises 255000 to 255000
+KYLE M: raises 549000 to 549000 and is all-in
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [9d 6s]
+Seat 2: KYLE M showed [Ah Js]
+
+PokerStars Hand #BIFYk-_ZZNs-0083: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11149s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (816000 in chips)
+Seat 2: PHILLIP L (825000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [6c 5c]
+Dealt to PHILLIP L [7c 3c]
+KYLE M: raises 35000 to 35000
+PHILLIP L: calls 23000
+*** FLOP *** [6d 8d Kh]
+PHILLIP L: checks
+KYLE M: bets 50000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [6d 8d Kh]
+Seat 1: KYLE M showed [6c 5c]
+Seat 2: PHILLIP L showed [7c 3c]
+
+PokerStars Hand #BIFYk-_ZZNs-0084: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11205s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (778000 in chips)
+Seat 2: KYLE M (863000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [5s 2d]
+Dealt to KYLE M [8h 8d]
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [5s 2d]
+Seat 2: KYLE M showed [8h 8d]
+
+PokerStars Hand #BIFYk-_ZZNs-0085: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11236s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (869000 in chips)
+Seat 2: PHILLIP L (772000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [Kc 8c]
+Dealt to PHILLIP L [Kh 5h]
+KYLE M: raises 35000 to 35000
+PHILLIP L: calls 23000
+*** FLOP *** [6d 5s 5d]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [6d 5s 5d] [Qs]
+PHILLIP L: bets 25000
+KYLE M: calls 25000
+*** RIVER *** [6d 5s 5d Qs] [7d]
+PHILLIP L: bets 75000
+KYLE M: calls 75000
+*** SUMMARY ***
+Board [6d 5s 5d Qs 7d]
+Seat 1: KYLE M showed [Kc 8c]
+Seat 2: PHILLIP L showed [Kh 5h]
+
+PokerStars Hand #BIFYk-_ZZNs-0086: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11463s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (723000 in chips)
+Seat 2: PHILLIP L (913000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [4h 2h]
+Dealt to PHILLIP L [Ac 8h]
+KYLE M: raises 30000 to 30000
+PHILLIP L: raises 120000 to 120000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [4h 2h]
+Seat 2: PHILLIP L showed [Ac 8h]
+
+PokerStars Hand #BIFYk-_ZZNs-0087: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11530s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (943000 in chips)
+Seat 2: KYLE M (693000 in chips)
+KYLE M: posts the ante 12000
+PHILLIP L: posts small blind 6000
+KYLE M: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Kd 7s]
+Dealt to KYLE M [Qs Jc]
+PHILLIP L: raises 30000 to 30000
+KYLE M: raises 90000 to 90000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Kd 7s]
+Seat 2: KYLE M showed [Qs Jc]
+
+PokerStars Hand #BIFYk-_ZZNs-0088: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (6000/12000) - video 11552s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (723000 in chips)
+Seat 2: PHILLIP L (913000 in chips)
+PHILLIP L: posts the ante 12000
+KYLE M: posts small blind 6000
+PHILLIP L: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to KYLE M [9d 2d]
+Dealt to PHILLIP L [Qd 8d]
+KYLE M: calls 6000
+PHILLIP L: raises 48000 to 48000
+KYLE M: calls 36000
+*** FLOP *** [9s 9c Js]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [9s 9c Js] [Ks]
+PHILLIP L: bets 35000
+KYLE M: raises 135000 to 135000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [9s 9c Js Ks]
+Seat 1: KYLE M showed [9d 2d]
+Seat 2: PHILLIP L showed [Qd 8d]
+
+PokerStars Hand #BIFYk-_ZZNs-0089: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 11776s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: PHILLIP L (818000 in chips)
 Seat 2: KYLE M (818000 in chips)
@@ -428,7 +2531,635 @@ Board [2d 2c 4s]
 Seat 1: PHILLIP L showed [Jc 8h]
 Seat 2: KYLE M showed [Jh 3d]
 
-PokerStars Hand #BIFYk-_ZZNs-0018: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/20000) - video 14135s
+PokerStars Hand #BIFYk-_ZZNs-0090: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 11853s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (763000 in chips)
+Seat 2: PHILLIP L (873000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Kh 4h]
+Dealt to PHILLIP L [7s 2h]
+KYLE M: raises 45000 to 45000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Kh 4h]
+Seat 2: PHILLIP L showed [7s 2h]
+
+PokerStars Hand #BIFYk-_ZZNs-0091: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 11891s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (843000 in chips)
+Seat 2: KYLE M (793000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9h 5h]
+PHILLIP L: raises 40000 to 40000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [9h 5h]
+Seat 2: KYLE M
+
+PokerStars Hand #BIFYk-_ZZNs-0092: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 11932s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (763000 in chips)
+Seat 2: PHILLIP L (873000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [9h 3h]
+Dealt to PHILLIP L [Ac 5c]
+KYLE M: calls 5000
+PHILLIP L: checks
+*** FLOP *** [2s Jc 6h]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [2s Jc 6h] [5s]
+PHILLIP L: checks
+KYLE M: bets 35000
+PHILLIP L: calls 35000
+*** RIVER *** [2s Jc 6h 5s] [Ad]
+PHILLIP L: checks
+KYLE M: bets 65000
+PHILLIP L: calls 65000
+*** SUMMARY ***
+Board [2s Jc 6h 5s Ad]
+Seat 1: KYLE M showed [9h 3h]
+Seat 2: PHILLIP L showed [Ac 5c]
+
+PokerStars Hand #BIFYk-_ZZNs-0093: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12029s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (988000 in chips)
+Seat 2: KYLE M (648000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Kd 2h]
+Dealt to KYLE M [Ad 8d]
+PHILLIP L: calls 5000
+KYLE M: raises 65000 to 65000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Kd 2h]
+Seat 2: KYLE M showed [Ad 8d]
+
+PokerStars Hand #BIFYk-_ZZNs-0094: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12072s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (663000 in chips)
+Seat 2: PHILLIP L (973000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [9s 7c]
+Dealt to PHILLIP L [Kc 9c]
+KYLE M: calls 5000
+PHILLIP L: raises 45000 to 45000
+KYLE M: calls 30000
+*** FLOP *** [Ad Ac 6s]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [Ad Ac 6s] [Td]
+PHILLIP L: checks
+KYLE M: checks
+*** RIVER *** [Ad Ac 6s Td] [5s]
+PHILLIP L: checks
+KYLE M: checks
+*** SUMMARY ***
+Board [Ad Ac 6s Td 5s]
+Seat 1: KYLE M showed [9s 7c]
+Seat 2: PHILLIP L showed [Kc 9c]
+
+PokerStars Hand #BIFYk-_ZZNs-0095: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12157s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1020000 in chips)
+Seat 2: KYLE M (618000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Ks 8d]
+PHILLIP L: raises 40000 to 40000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Ks 8d]
+Seat 2: KYLE M
+
+PokerStars Hand #BIFYk-_ZZNs-0096: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12306s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1040000 in chips)
+Seat 2: KYLE M (593000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [6h 3h]
+Dealt to KYLE M [Ks 3d]
+PHILLIP L: raises 40000 to 40000
+KYLE M: calls 25000
+*** FLOP *** [7c Kd 2s]
+KYLE M: checks
+PHILLIP L: bets 30000
+KYLE M: calls 30000
+*** TURN *** [7c Kd 2s] [5c]
+KYLE M: checks
+PHILLIP L: bets 85000
+KYLE M: calls 85000
+*** RIVER *** [7c Kd 2s 5c] [6c]
+KYLE M: checks
+PHILLIP L: checks
+*** SUMMARY ***
+Board [7c Kd 2s 5c 6c]
+Seat 1: PHILLIP L showed [6h 3h]
+Seat 2: KYLE M showed [Ks 3d]
+
+PokerStars Hand #BIFYk-_ZZNs-0097: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12412s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (748000 in chips)
+Seat 2: PHILLIP L (888000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ts 7d]
+Dealt to PHILLIP L [Ad 4c]
+KYLE M: raises 35000 to 35000
+PHILLIP L: raises 125000 to 125000
+KYLE M: calls 90000
+*** FLOP *** [7s 3s 4s]
+PHILLIP L: bets 90000
+KYLE M: raises 225000 to 225000
+PHILLIP L: calls 135000
+*** TURN *** [7s 3s 4s] [Qs]
+PHILLIP L: bets 100000
+KYLE M: raises 398000 to 398000 and is all-in
+PHILLIP L: folds
+*** SUMMARY ***
+Board [7s 3s 4s Qs]
+Seat 1: KYLE M showed [Ts 7d]
+Seat 2: PHILLIP L showed [Ad 4c]
+
+PokerStars Hand #BIFYk-_ZZNs-0098: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12587s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (423000 in chips)
+Seat 2: KYLE M (1210000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Ad Ks]
+Dealt to KYLE M [Jd 4d]
+PHILLIP L: raises 40000 to 40000
+KYLE M: calls 25000
+*** FLOP *** [6d 4s 9c]
+KYLE M: bets 75000
+PHILLIP L: calls 75000
+*** SUMMARY ***
+Board [6d 4s 9c]
+Seat 1: PHILLIP L showed [Ad Ks]
+Seat 2: KYLE M showed [Jd 4d]
+
+PokerStars Hand #BIFYk-_ZZNs-0099: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12661s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (1250000 in chips)
+Seat 2: PHILLIP L (383000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Jh 9c]
+Dealt to PHILLIP L [Kh Qd]
+KYLE M: calls 5000
+PHILLIP L: raises 60000 to 60000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Jh 9c]
+Seat 2: PHILLIP L showed [Kh Qd]
+
+PokerStars Hand #BIFYk-_ZZNs-0100: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12703s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (398000 in chips)
+Seat 2: KYLE M (1240000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [As 5h]
+Dealt to KYLE M [Jc 8s]
+PHILLIP L: raises 40000 to 40000
+KYLE M: calls 25000
+*** FLOP *** [8c 2s 2d]
+KYLE M: checks
+PHILLIP L: bets 45000
+KYLE M: raises 1180000 to 1180000 and is all-in
+PHILLIP L: folds
+*** SUMMARY ***
+Board [8c 2s 2d]
+Seat 1: PHILLIP L showed [As 5h]
+Seat 2: KYLE M showed [Jc 8s]
+
+PokerStars Hand #BIFYk-_ZZNs-0101: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12777s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (1320000 in chips)
+Seat 2: PHILLIP L (313000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [4d 2c]
+Dealt to PHILLIP L [Kd 3d]
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [4d 2c]
+Seat 2: PHILLIP L showed [Kd 3d]
+
+PokerStars Hand #BIFYk-_ZZNs-0102: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12810s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (323000 in chips)
+Seat 2: KYLE M (1310000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [5s 5c]
+Dealt to KYLE M [Qd Js]
+PHILLIP L: raises 40000 to 40000
+KYLE M: raises 1295000 to 1295000 and is all-in
+PHILLIP L: calls 283000 and is all-in
+*** FLOP *** [6d 8s 7s]
+*** TURN *** [6d 8s 7s] [3c]
+*** RIVER *** [6d 8s 7s 3c] [Ac]
+*** SUMMARY ***
+Board [6d 8s 7s 3c Ac]
+Seat 1: PHILLIP L showed [5s 5c]
+Seat 2: KYLE M showed [Qd Js]
+
+PokerStars Hand #BIFYk-_ZZNs-0103: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12935s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (970000 in chips)
+Seat 2: PHILLIP L (660000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [6s 3h]
+Dealt to PHILLIP L [6d 6c]
+KYLE M: calls 5000
+PHILLIP L: raises 60000 to 60000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [6s 3h]
+Seat 2: PHILLIP L showed [6d 6c]
+
+PokerStars Hand #BIFYk-_ZZNs-0104: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 12979s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (675000 in chips)
+Seat 2: KYLE M (955000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Jd 2h]
+Dealt to KYLE M [Qc 4c]
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Jd 2h]
+Seat 2: KYLE M showed [Qc 4c]
+
+PokerStars Hand #BIFYk-_ZZNs-0105: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13011s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (965000 in chips)
+Seat 2: PHILLIP L (665000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [8c 5d]
+Dealt to PHILLIP L [Kd Qd]
+KYLE M: raises 35000 to 35000
+PHILLIP L: raises 140000 to 140000
+KYLE M: calls 105000
+*** FLOP *** [Th 2c 5c]
+PHILLIP L: bets 510000 and is all-in
+KYLE M: folds
+*** SUMMARY ***
+Board [Th 2c 5c]
+Seat 1: KYLE M showed [8c 5d]
+Seat 2: PHILLIP L showed [Kd Qd]
+
+PokerStars Hand #BIFYk-_ZZNs-0106: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13095s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (805000 in chips)
+Seat 2: KYLE M (825000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9s 9c]
+Dealt to KYLE M [5h 3c]
+PHILLIP L: raises 40000 to 40000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [9s 9c]
+Seat 2: KYLE M showed [5h 3c]
+
+PokerStars Hand #BIFYk-_ZZNs-0107: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13132s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (795000 in chips)
+Seat 2: PHILLIP L (835000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Jc Th]
+KYLE M: raises 65000 to 65000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Jc Th]
+Seat 2: PHILLIP L
+
+PokerStars Hand #BIFYk-_ZZNs-0108: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13178s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (805000 in chips)
+Seat 2: KYLE M (825000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [7d 3c]
+Dealt to KYLE M [Jc 4d]
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [7d 3c]
+Seat 2: KYLE M showed [Jc 4d]
+
+PokerStars Hand #BIFYk-_ZZNs-0109: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13249s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (835000 in chips)
+Seat 2: PHILLIP L (795000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Qc 4c]
+Dealt to PHILLIP L [Tc 5d]
+KYLE M: raises 50000 to 50000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Qc 4c]
+Seat 2: PHILLIP L showed [Tc 5d]
+
+PokerStars Hand #BIFYk-_ZZNs-0110: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13278s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (765000 in chips)
+Seat 2: KYLE M (865000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [9c 2h]
+Dealt to KYLE M [5h 2d]
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [9c 2h]
+Seat 2: KYLE M showed [5h 2d]
+
+PokerStars Hand #BIFYk-_ZZNs-0111: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13307s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (875000 in chips)
+Seat 2: PHILLIP L (755000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ad Jc]
+Dealt to PHILLIP L [Kd 3c]
+KYLE M: raises 55000 to 55000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: KYLE M showed [Ad Jc]
+Seat 2: PHILLIP L showed [Kd 3c]
+
+PokerStars Hand #BIFYk-_ZZNs-0112: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13355s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (725000 in chips)
+Seat 2: KYLE M (905000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [4c 2s]
+Dealt to KYLE M [7d 6c]
+PHILLIP L: calls 5000
+KYLE M: checks
+*** FLOP *** [Jh 2h Kc]
+KYLE M: checks
+PHILLIP L: bets 15000
+KYLE M: folds
+*** SUMMARY ***
+Board [Jh 2h Kc]
+Seat 1: PHILLIP L showed [4c 2s]
+Seat 2: KYLE M showed [7d 6c]
+
+PokerStars Hand #BIFYk-_ZZNs-0113: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13397s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (875000 in chips)
+Seat 2: PHILLIP L (755000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Js 4d]
+Dealt to PHILLIP L [3c 2c]
+KYLE M: raises 55000 to 55000
+PHILLIP L: calls 40000
+*** FLOP *** [6h Ah 8c]
+PHILLIP L: checks
+KYLE M: bets 85000
+PHILLIP L: raises 170000 to 170000
+KYLE M: folds
+*** SUMMARY ***
+Board [6h Ah 8c]
+Seat 1: KYLE M showed [Js 4d]
+Seat 2: PHILLIP L showed [3c 2c]
+
+PokerStars Hand #BIFYk-_ZZNs-0114: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13551s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (775000 in chips)
+Seat 2: PHILLIP L (855000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Tc 6d]
+Dealt to PHILLIP L [9d 3d]
+KYLE M: calls 5000
+PHILLIP L: checks
+*** FLOP *** [7h Kd Qc]
+PHILLIP L: checks
+KYLE M: checks
+PHILLIP L: bets 25000
+KYLE M: calls 25000
+*** TURN *** [7h Kd Qc] [Ad]
+PHILLIP L: checks
+KYLE M: checks
+*** RIVER *** [7h Kd Qc Ad] [Ks]
+PHILLIP L: bets 55000
+KYLE M: folds
+*** SUMMARY ***
+Board [7h Kd Qc Ad Ks]
+Seat 1: KYLE M showed [Tc 6d]
+Seat 2: PHILLIP L showed [9d 3d]
+
+PokerStars Hand #BIFYk-_ZZNs-0115: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13624s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (895000 in chips)
+Seat 2: KYLE M (735000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Td 3d]
+Dealt to KYLE M [4d 4c]
+PHILLIP L: raises 40000 to 40000
+KYLE M: raises 120000 to 120000
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Td 3d]
+Seat 2: KYLE M showed [4d 4c]
+
+PokerStars Hand #BIFYk-_ZZNs-0116: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13665s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (775000 in chips)
+Seat 2: PHILLIP L (855000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Kc 5d]
+Dealt to PHILLIP L [Ad 3s]
+KYLE M: raises 30000 to 30000
+PHILLIP L: calls 15000
+*** FLOP *** [4d Jh Qc]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [4d Jh Qc] [7h]
+PHILLIP L: checks
+KYLE M: bets 50000
+PHILLIP L: calls 50000
+*** RIVER *** [4d Jh Qc 7h] [7s]
+PHILLIP L: checks
+KYLE M: bets 85000
+PHILLIP L: calls 85000
+*** SUMMARY ***
+Board [4d Jh Qc 7h 7s]
+Seat 1: KYLE M showed [Kc 5d]
+Seat 2: PHILLIP L showed [Ad 3s]
+
+PokerStars Hand #BIFYk-_ZZNs-0117: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13748s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1020000 in chips)
+Seat 2: KYLE M (610000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Td 5c]
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Td 5c]
+Seat 2: KYLE M
+
+PokerStars Hand #BIFYk-_ZZNs-0118: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13779s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (620000 in chips)
+Seat 2: PHILLIP L (1010000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [Jc 7d]
+Dealt to PHILLIP L [Ks 7h]
+KYLE M: calls 5000
+PHILLIP L: checks
+*** FLOP *** [5c 6d Qh]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [5c 6d Qh] [2c]
+PHILLIP L: checks
+KYLE M: checks
+*** RIVER *** [5c 6d Qh 2c] [3h]
+PHILLIP L: checks
+KYLE M: checks
+*** SUMMARY ***
+Board [5c 6d Qh 2c 3h]
+Seat 1: KYLE M showed [Jc 7d]
+Seat 2: PHILLIP L showed [Ks 7h]
+
+PokerStars Hand #BIFYk-_ZZNs-0119: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13838s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1030000 in chips)
+Seat 2: KYLE M (605000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [As 6d]
+Dealt to KYLE M [6h 3d]
+PHILLIP L: raises 40000 to 40000
+KYLE M: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [As 6d]
+Seat 2: KYLE M showed [6h 3d]
+
+PokerStars Hand #BIFYk-_ZZNs-0120: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13874s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (575000 in chips)
+Seat 2: PHILLIP L (1060000 in chips)
+PHILLIP L: posts the ante 15000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to KYLE M [9h 5s]
+Dealt to PHILLIP L [7s 5d]
+KYLE M: calls 5000
+PHILLIP L: checks
+*** FLOP *** [8d 3s 7h]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [8d 3s 7h] [5c]
+PHILLIP L: bets 25000
+KYLE M: calls 25000
+*** RIVER *** [8d 3s 7h 5c] [Ac]
+PHILLIP L: bets 125000
+KYLE M: calls 125000
+*** SUMMARY ***
+Board [8d 3s 7h 5c Ac]
+Seat 1: KYLE M showed [9h 5s]
+Seat 2: PHILLIP L showed [7s 5d]
+
+PokerStars Hand #BIFYk-_ZZNs-0121: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/15000) - video 13978s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1220000 in chips)
+Seat 2: KYLE M (410000 in chips)
+KYLE M: posts the ante 15000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 15000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Qc Js]
+Dealt to KYLE M [Jd 3d]
+PHILLIP L: raises 40000 to 40000
+KYLE M: raises 395000 to 395000 and is all-in
+PHILLIP L: folds
+*** SUMMARY ***
+Seat 1: PHILLIP L showed [Qc Js]
+Seat 2: KYLE M showed [Jd 3d]
+
+PokerStars Hand #BIFYk-_ZZNs-0122: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/20000) - video 14135s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: PHILLIP L (1150000 in chips)
 Seat 2: KYLE M (485000 in chips)
@@ -442,4 +3173,78 @@ PHILLIP L: folds
 *** SUMMARY ***
 Seat 1: PHILLIP L showed [Td 3s]
 Seat 2: KYLE M showed [9h 9c]
+
+PokerStars Hand #BIFYk-_ZZNs-0123: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/20000) - video 14174s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (495000 in chips)
+Seat 2: PHILLIP L (1140000 in chips)
+PHILLIP L: posts the ante 20000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to KYLE M [Qh 5c]
+Dealt to PHILLIP L [Th 5s]
+KYLE M: calls 10000
+PHILLIP L: checks
+*** FLOP *** [6c 3c Qs]
+PHILLIP L: checks
+KYLE M: checks
+*** TURN *** [6c 3c Qs] [3s]
+PHILLIP L: checks
+KYLE M: checks
+PHILLIP L: checks
+KYLE M: bets 100000
+PHILLIP L: folds
+*** SUMMARY ***
+Board [6c 3c Qs 3s]
+Seat 1: KYLE M showed [Qh 5c]
+Seat 2: PHILLIP L showed [Th 5s]
+
+PokerStars Hand #BIFYk-_ZZNs-0124: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/20000) - video 14225s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: PHILLIP L (1100000 in chips)
+Seat 2: KYLE M (535000 in chips)
+KYLE M: posts the ante 20000
+PHILLIP L: posts small blind 10000
+KYLE M: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PHILLIP L [Th 9c]
+Dealt to KYLE M [Ad 5h]
+PHILLIP L: raises 50000 to 50000
+KYLE M: calls 30000
+*** FLOP *** [Jc Ks Js]
+KYLE M: checks
+PHILLIP L: bets 20000
+KYLE M: folds
+*** SUMMARY ***
+Board [Jc Ks Js]
+Seat 1: PHILLIP L showed [Th 9c]
+Seat 2: KYLE M showed [Ad 5h]
+
+PokerStars Hand #BIFYk-_ZZNs-0125: Tournament #1, $25,000GTD Summer Series High Roller Final Table | TCH Social Austin - Level I (10000/20000) - video 14279s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: KYLE M (465000 in chips)
+Seat 2: PHILLIP L (1170000 in chips)
+PHILLIP L: posts the ante 20000
+KYLE M: posts small blind 10000
+PHILLIP L: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to KYLE M [Ad 9h]
+Dealt to PHILLIP L [6s 4s]
+KYLE M: raises 50000 to 50000
+PHILLIP L: calls 30000
+*** FLOP *** [2d 5h Jc]
+PHILLIP L: checks
+KYLE M: bets 75000
+PHILLIP L: calls 75000
+*** TURN *** [2d 5h Jc] [3d]
+PHILLIP L: checks
+KYLE M: bets 340000 and is all-in
+PHILLIP L: calls 340000
+*** RIVER *** [2d 5h Jc 3d] [Js]
+PHILLIP L: checks
+*** SUMMARY ***
+Board [2d 5h Jc 3d Js]
+Seat 1: KYLE M showed [Ad 9h]
+Seat 2: PHILLIP L showed [6s 4s]
 

@@ -2088,27 +2088,3 @@ PARTNER: folds
 Seat 1: PARTNER showed [9c 4h]
 Seat 2: SENO showed [Kd Jc]
 
-PokerStars Hand #6ov0_e4y5Fk-0066: Tournament #1, $50,000GTD March Deepstack Final Table | TCH LIVE Rio Grande Valley - Level I (75000/150000) - video 11875s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: PARTNER (3830000 in chips)
-Seat 2: SENO (3700000 in chips)
-SENO: posts the ante 150000
-PARTNER: posts small blind 75000
-SENO: posts big blind 150000
-*** HOLE CARDS ***
-Dealt to PARTNER [Ad Qd]
-Dealt to SENO [Ac 5c]
-PARTNER: raises 300000 to 300000
-SENO: raises 3550000 to 3550000 and is all-in
-PARTNER: calls 3250000
-*** FLOP *** [2c 8s 3h]
-PARTNER: checks
-*** TURN *** [2c 8s 3h] [Jc]
-PARTNER: checks
-*** RIVER *** [2c 8s 3h Jc] [Qc]
-PARTNER: checks
-*** SUMMARY ***
-Board [2c 8s 3h Jc Qc]
-Seat 1: PARTNER showed [Ad Qd]
-Seat 2: SENO showed [Ac 5c]
-

@@ -4206,9 +4206,17 @@ DAVID: posts small blind 300000
 NARAYAN: posts big blind 600000
 *** HOLE CARDS ***
 Dealt to DAVID [5d 5c]
+Dealt to NARAYAN [Qh Qc]
 DAVID: raises 12950000 to 12950000 and is all-in
-NARAYAN: folds
+NARAYAN: calls 12350000
+*** FLOP *** [Ah Ac Jc]
+NARAYAN: checks
+*** TURN *** [Ah Ac Jc] [9s]
+NARAYAN: checks
+*** RIVER *** [Ah Ac Jc 9s] [Ad]
+NARAYAN: checks
 *** SUMMARY ***
+Board [Ah Ac Jc 9s Ad]
 Seat 1: DAVID showed [5d 5c]
-Seat 2: NARAYAN
+Seat 2: NARAYAN showed [Qh Qc]
 

@@ -4032,7 +4032,35 @@ Seat 3: RALPH P showed [5h 2s]
 Seat 4: ESSA showed [Kd 8d]
 Seat 5: GRACE S showed [Ah 5s]
 
-PokerStars Hand #c6mEIWyffQ8-0099: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11048s
+PokerStars Hand #c6mEIWyffQ8-0099: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 10934s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: ESSA (18500000 in chips)
+Seat 2: GRACE S (10100000 in chips)
+Seat 3: DAVID (5780000 in chips)
+Seat 4: RALPH P (1700000 in chips)
+RALPH P: posts the ante 300000
+DAVID: posts small blind 150000
+RALPH P: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ESSA [8d 3d]
+Dealt to GRACE S [Js 9s]
+Dealt to DAVID [Jd 9c]
+Dealt to RALPH P [Qs 6s]
+ESSA: folds
+GRACE S: raises 600000 to 600000
+DAVID: folds
+RALPH P: calls 300000
+*** FLOP *** [Ah Ac 5c]
+RALPH P: bets 800000 and is all-in
+GRACE S: folds
+*** SUMMARY ***
+Board [Ah Ac 5c]
+Seat 1: ESSA showed [8d 3d]
+Seat 2: GRACE S showed [Js 9s]
+Seat 3: DAVID showed [Jd 9c]
+Seat 4: RALPH P showed [Qs 6s]
+
+PokerStars Hand #c6mEIWyffQ8-0100: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11048s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: GRACE S (9500000 in chips)
 Seat 2: DAVID (5630000 in chips)
@@ -4055,7 +4083,7 @@ Seat 2: DAVID showed [Jd 9h]
 Seat 3: RALPH P
 Seat 4: ESSA showed [Ts 6s]
 
-PokerStars Hand #c6mEIWyffQ8-0100: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11168s
+PokerStars Hand #c6mEIWyffQ8-0101: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11168s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID (5630000 in chips)
 Seat 2: RALPH P (3050000 in chips)
@@ -4083,7 +4111,7 @@ Seat 2: RALPH P showed [9s 9c]
 Seat 3: ESSA showed [As 2h]
 Seat 4: GRACE S showed [Js 4c]
 
-PokerStars Hand #c6mEIWyffQ8-0101: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11274s
+PokerStars Hand #c6mEIWyffQ8-0102: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11274s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RALPH P (3050000 in chips)
 Seat 2: ESSA (18830000 in chips)
@@ -4107,7 +4135,7 @@ Seat 2: ESSA showed [Qh 9c]
 Seat 3: GRACE S
 Seat 4: DAVID showed [Ac 6h]
 
-PokerStars Hand #c6mEIWyffQ8-0102: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11374s
+PokerStars Hand #c6mEIWyffQ8-0103: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11374s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: ESSA (18830000 in chips)
 Seat 2: GRACE S (10080000 in chips)
@@ -4130,7 +4158,7 @@ Seat 2: GRACE S showed [Ac 8d]
 Seat 3: DAVID showed [Qd 5c]
 Seat 4: RALPH P
 
-PokerStars Hand #c6mEIWyffQ8-0103: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11437s
+PokerStars Hand #c6mEIWyffQ8-0104: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11437s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: GRACE S (10830000 in chips)
 Seat 2: DAVID (4880000 in chips)
@@ -4161,7 +4189,7 @@ Seat 2: DAVID showed [Qs 5h]
 Seat 3: RALPH P showed [Qd 6d]
 Seat 4: ESSA showed [Kd Jh]
 
-PokerStars Hand #c6mEIWyffQ8-0104: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11531s
+PokerStars Hand #c6mEIWyffQ8-0105: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11531s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID (4880000 in chips)
 Seat 2: RALPH P (3400000 in chips)
@@ -4192,7 +4220,7 @@ Seat 2: RALPH P showed [9h 2h]
 Seat 3: ESSA showed [5h 3c]
 Seat 4: GRACE S showed [Kh 2c]
 
-PokerStars Hand #c6mEIWyffQ8-0105: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11613s
+PokerStars Hand #c6mEIWyffQ8-0106: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11613s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RALPH P (3400000 in chips)
 Seat 2: ESSA (17580000 in chips)
@@ -4215,7 +4243,7 @@ Seat 2: ESSA showed [6d 3h]
 Seat 3: GRACE S showed [4c 2d]
 Seat 4: DAVID showed [Kd 3s]
 
-PokerStars Hand #c6mEIWyffQ8-0106: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11650s
+PokerStars Hand #c6mEIWyffQ8-0107: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11650s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: ESSA (17580000 in chips)
 Seat 2: GRACE S (10080000 in chips)
@@ -4239,7 +4267,7 @@ Seat 2: GRACE S showed [6s 4s]
 Seat 3: DAVID showed [Qc 5h]
 Seat 4: RALPH P showed [9s 3d]
 
-PokerStars Hand #c6mEIWyffQ8-0107: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11698s
+PokerStars Hand #c6mEIWyffQ8-0108: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11698s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: GRACE S (10080000 in chips)
 Seat 2: DAVID (4880000 in chips)
@@ -4262,7 +4290,7 @@ Seat 2: DAVID showed [6s 2s]
 Seat 3: RALPH P showed [6h 2c]
 Seat 4: ESSA showed [Qh 4c]
 
-PokerStars Hand #c6mEIWyffQ8-0108: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11736s
+PokerStars Hand #c6mEIWyffQ8-0109: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11736s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID (4880000 in chips)
 Seat 2: RALPH P (2650000 in chips)
@@ -4297,7 +4325,7 @@ Seat 2: RALPH P showed [Qs 5h]
 Seat 3: ESSA showed [Qd Tc]
 Seat 4: GRACE S showed [Qc 6c]
 
-PokerStars Hand #c6mEIWyffQ8-0109: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11912s
+PokerStars Hand #c6mEIWyffQ8-0110: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 11912s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RALPH P (2650000 in chips)
 Seat 2: ESSA (20900000 in chips)
@@ -4323,7 +4351,7 @@ Seat 2: ESSA showed [Qd 7s]
 Seat 3: GRACE S showed [7c 6c]
 Seat 4: DAVID showed [Ks Tc]
 
-PokerStars Hand #c6mEIWyffQ8-0110: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12159s
+PokerStars Hand #c6mEIWyffQ8-0111: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12159s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: GRACE S (6000000 in chips)
 Seat 2: DAVID (5330000 in chips)
@@ -4357,7 +4385,7 @@ Seat 2: DAVID showed [As 5c]
 Seat 3: RALPH P
 Seat 4: ESSA showed [Td 9c]
 
-PokerStars Hand #c6mEIWyffQ8-0111: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12372s
+PokerStars Hand #c6mEIWyffQ8-0112: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12372s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID (5330000 in chips)
 Seat 2: RALPH P (4000000 in chips)
@@ -4381,7 +4409,7 @@ Seat 2: RALPH P showed [Td 4c]
 Seat 3: ESSA showed [Jc Th]
 Seat 4: GRACE S showed [Kd 7h]
 
-PokerStars Hand #c6mEIWyffQ8-0112: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12463s
+PokerStars Hand #c6mEIWyffQ8-0113: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12463s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RALPH P (4000000 in chips)
 Seat 2: ESSA (23650000 in chips)
@@ -4405,7 +4433,7 @@ Seat 2: ESSA showed [8h 2h]
 Seat 3: GRACE S showed [Jh 8d]
 Seat 4: DAVID showed [5h 2d]
 
-PokerStars Hand #c6mEIWyffQ8-0113: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12535s
+PokerStars Hand #c6mEIWyffQ8-0114: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12535s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: ESSA (23650000 in chips)
 Seat 2: GRACE S (3700000 in chips)
@@ -4428,7 +4456,7 @@ Seat 2: GRACE S showed [9c 6c]
 Seat 3: DAVID showed [Tc 7c]
 Seat 4: RALPH P
 
-PokerStars Hand #c6mEIWyffQ8-0114: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12593s
+PokerStars Hand #c6mEIWyffQ8-0115: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12593s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: GRACE S (3700000 in chips)
 Seat 2: DAVID (4580000 in chips)
@@ -4452,7 +4480,7 @@ Seat 2: DAVID showed [Ks 3h]
 Seat 3: RALPH P showed [7d 4h]
 Seat 4: ESSA showed [Qd 5d]
 
-PokerStars Hand #c6mEIWyffQ8-0115: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12656s
+PokerStars Hand #c6mEIWyffQ8-0116: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12656s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID (4580000 in chips)
 Seat 2: RALPH P (3250000 in chips)
@@ -4476,7 +4504,7 @@ Seat 2: RALPH P showed [8s 4s]
 Seat 3: ESSA showed [As 5h]
 Seat 4: GRACE S showed [Qh 6c]
 
-PokerStars Hand #c6mEIWyffQ8-0116: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12696s
+PokerStars Hand #c6mEIWyffQ8-0117: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12696s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RALPH P (3250000 in chips)
 Seat 2: ESSA (24400000 in chips)
@@ -4509,7 +4537,7 @@ Seat 2: ESSA showed [6s 6h]
 Seat 3: GRACE S showed [As 7d]
 Seat 4: DAVID showed [Kc Qc]
 
-PokerStars Hand #c6mEIWyffQ8-0117: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12817s
+PokerStars Hand #c6mEIWyffQ8-0118: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12817s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: ESSA (20130000 in chips)
 Seat 2: GRACE S (3150000 in chips)
@@ -4532,7 +4560,7 @@ Seat 2: GRACE S showed [Kd 7s]
 Seat 3: DAVID showed [6d 4c]
 Seat 4: RALPH P showed [Qd 4h]
 
-PokerStars Hand #c6mEIWyffQ8-0118: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12866s
+PokerStars Hand #c6mEIWyffQ8-0119: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 12866s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: GRACE S (3150000 in chips)
 Seat 2: DAVID (9400000 in chips)
@@ -4567,7 +4595,7 @@ Seat 2: DAVID showed [Kc Td]
 Seat 3: RALPH P showed [Th 7c]
 Seat 4: ESSA showed [Jd 2h]
 
-PokerStars Hand #c6mEIWyffQ8-0119: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13483s
+PokerStars Hand #c6mEIWyffQ8-0120: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13483s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RALPH P (3250000 in chips)
 Seat 2: ESSA (20030000 in chips)
@@ -4599,7 +4627,7 @@ Seat 2: ESSA showed [As 5h]
 Seat 3: GRACE S showed [Ac 9h]
 Seat 4: DAVID showed [6c 4c]
 
-PokerStars Hand #c6mEIWyffQ8-0120: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13584s
+PokerStars Hand #c6mEIWyffQ8-0121: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13584s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ESSA (23180000 in chips)
 Seat 2: DAVID (9650000 in chips)
@@ -4618,7 +4646,7 @@ Seat 1: ESSA showed [9d 2s]
 Seat 2: DAVID showed [Js 5c]
 Seat 3: RALPH P showed [Jc 6c]
 
-PokerStars Hand #c6mEIWyffQ8-0121: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13612s
+PokerStars Hand #c6mEIWyffQ8-0122: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13612s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID (9450000 in chips)
 Seat 2: RALPH P (3450000 in chips)
@@ -4637,7 +4665,7 @@ Seat 1: DAVID showed [Js 4h]
 Seat 2: RALPH P showed [8d 3s]
 Seat 3: ESSA showed [8h 4c]
 
-PokerStars Hand #c6mEIWyffQ8-0122: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13646s
+PokerStars Hand #c6mEIWyffQ8-0123: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13646s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: RALPH P (3250000 in chips)
 Seat 2: ESSA (23380000 in chips)
@@ -4658,7 +4686,7 @@ Seat 1: RALPH P showed [Th 5s]
 Seat 2: ESSA showed [Ac 3d]
 Seat 3: DAVID showed [5d 4d]
 
-PokerStars Hand #c6mEIWyffQ8-0123: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13721s
+PokerStars Hand #c6mEIWyffQ8-0124: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13721s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ESSA (22280000 in chips)
 Seat 2: DAVID (10550000 in chips)
@@ -4683,7 +4711,7 @@ Seat 1: ESSA showed [Jd 7d]
 Seat 2: DAVID showed [7s 4c]
 Seat 3: RALPH P showed [9h 3d]
 
-PokerStars Hand #c6mEIWyffQ8-0124: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13797s
+PokerStars Hand #c6mEIWyffQ8-0125: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13797s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID (10350000 in chips)
 Seat 2: RALPH P (1950000 in chips)
@@ -4702,7 +4730,7 @@ Seat 1: DAVID showed [Qc 8s]
 Seat 2: RALPH P showed [6d 3c]
 Seat 3: ESSA showed [Kc 4h]
 
-PokerStars Hand #c6mEIWyffQ8-0125: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13835s
+PokerStars Hand #c6mEIWyffQ8-0126: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13835s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: RALPH P (1750000 in chips)
 Seat 2: ESSA (23980000 in chips)
@@ -4729,7 +4757,7 @@ Seat 1: RALPH P showed [2s 2d]
 Seat 2: ESSA showed [Ks 9d]
 Seat 3: DAVID showed [9h 5d]
 
-PokerStars Hand #c6mEIWyffQ8-0126: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13926s
+PokerStars Hand #c6mEIWyffQ8-0127: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13926s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID (9550000 in chips)
 Seat 2: ESSA (26530000 in chips)
@@ -4744,7 +4772,7 @@ DAVID: folds
 Seat 1: DAVID showed [Jh 3c]
 Seat 2: ESSA showed [9s 7s]
 
-PokerStars Hand #c6mEIWyffQ8-0127: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13960s
+PokerStars Hand #c6mEIWyffQ8-0128: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13960s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ESSA (26730000 in chips)
 Seat 2: DAVID (9350000 in chips)
@@ -4765,7 +4793,7 @@ Board [4d Jd As]
 Seat 1: ESSA showed [Kc 3c]
 Seat 2: DAVID showed [Th 7d]
 
-PokerStars Hand #c6mEIWyffQ8-0128: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14035s
+PokerStars Hand #c6mEIWyffQ8-0129: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14035s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID (7850000 in chips)
 Seat 2: ESSA (28230000 in chips)
@@ -4779,7 +4807,7 @@ DAVID: folds
 Seat 1: DAVID
 Seat 2: ESSA showed [Ac 5c]
 
-PokerStars Hand #c6mEIWyffQ8-0129: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14066s
+PokerStars Hand #c6mEIWyffQ8-0130: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14066s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ESSA (28430000 in chips)
 Seat 2: DAVID (7650000 in chips)
@@ -4806,7 +4834,7 @@ Board [3s Qs Qh Jc 5h]
 Seat 1: ESSA showed [Qd 4s]
 Seat 2: DAVID showed [9s 7d]
 
-PokerStars Hand #c6mEIWyffQ8-0130: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14128s
+PokerStars Hand #c6mEIWyffQ8-0131: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14128s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID (6850000 in chips)
 Seat 2: ESSA (29230000 in chips)
@@ -4821,7 +4849,7 @@ ESSA: folds
 Seat 1: DAVID
 Seat 2: ESSA showed [9h 7c]
 
-PokerStars Hand #c6mEIWyffQ8-0131: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14188s
+PokerStars Hand #c6mEIWyffQ8-0132: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14188s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: ESSA (28430000 in chips)
 Seat 2: DAVID (7650000 in chips)
@@ -4837,7 +4865,7 @@ DAVID: folds
 Seat 1: ESSA showed [Kh 5s]
 Seat 2: DAVID showed [7s 3s]
 
-PokerStars Hand #c6mEIWyffQ8-0132: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14225s
+PokerStars Hand #c6mEIWyffQ8-0133: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14225s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID (6850000 in chips)
 Seat 2: ESSA (29230000 in chips)

@@ -3538,6 +3538,7 @@ DAVID M: checks
 THOMAS B: checks
 *** RIVER *** [8s Kc 2c 5h] [8c]
 THOMAS B: bets 5000000
+DAVID M: calls 5000000
 *** SUMMARY ***
 Board [8s Kc 2c 5h 8c]
 Seat 1: DAVID M showed [Ks 3d]
@@ -3816,8 +3817,12 @@ Dealt to DAVID M [Kh Qh]
 THOMAS B: calls 300000
 DAVID M: raises 2200000 to 2200000
 THOMAS B: raises 50700000 to 50700000 and is all-in
-DAVID M: folds
+DAVID M: calls 14900000 and is all-in
+*** FLOP *** [8d 6d 8s]
+*** TURN *** [8d 6d 8s] [9h]
+*** RIVER *** [8d 6d 8s 9h] [2s]
 *** SUMMARY ***
+Board [8d 6d 8s 9h 2s]
 Seat 1: THOMAS B showed [Ac Js]
 Seat 2: DAVID M showed [Kh Qh]
 

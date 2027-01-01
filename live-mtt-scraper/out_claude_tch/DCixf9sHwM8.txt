@@ -268,46 +268,7 @@ Seat 7: Z
 Seat 8: BART showed [6c 5s]
 Seat 9: RICHARD P showed [3s 2h]
 
-PokerStars Hand #DCixf9sHwM8-0007: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 3791s
-Table 'tch' 9-max Seat #6 is the button
-Seat 1: Z (19500 in chips)
-Seat 2: BART (19500 in chips)
-Seat 3: RICHARD P (71000 in chips)
-Seat 4: JOHN M (50000 in chips)
-Seat 5: SUPER (44000 in chips)
-Seat 6: DONALD H (45000 in chips)
-Seat 7: TCH (46500 in chips)
-Seat 8: KINGPN (21000 in chips)
-KINGPN: posts the ante 2000
-TCH: posts small blind 1000
-KINGPN: posts big blind 2000
-*** HOLE CARDS ***
-Dealt to BART [Ks 3d]
-Dealt to RICHARD P [Jh 9d]
-Dealt to JOHN M [Td 2c]
-Dealt to SUPER [6c 3s]
-Dealt to DONALD H [Ts 8s]
-Dealt to TCH [Js 3c]
-Dealt to KINGPN [Kh 4h]
-Z: folds
-BART: folds
-RICHARD P: folds
-JOHN M: folds
-SUPER: folds
-DONALD H: raises 6000 to 6000
-TCH: folds
-KINGPN: folds
-*** SUMMARY ***
-Seat 1: Z
-Seat 2: BART showed [Ks 3d]
-Seat 3: RICHARD P showed [Jh 9d]
-Seat 4: JOHN M showed [Td 2c]
-Seat 5: SUPER showed [6c 3s]
-Seat 6: DONALD H showed [Ts 8s]
-Seat 7: TCH showed [Js 3c]
-Seat 8: KINGPN showed [Kh 4h]
-
-PokerStars Hand #DCixf9sHwM8-0008: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 3839s
+PokerStars Hand #DCixf9sHwM8-0007: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 3839s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: RICHARD P (71000 in chips)
 Seat 2: JOHN M (50000 in chips)
@@ -354,7 +315,7 @@ Seat 5: TCH showed [9c 4s]
 Seat 6: KINGPN showed [Td 4c]
 Seat 7: BART showed [Qh 9s]
 
-PokerStars Hand #DCixf9sHwM8-0009: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 3935s
+PokerStars Hand #DCixf9sHwM8-0008: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 3935s
 Table 'tch' 9-max Seat #5 is the button
 Seat 1: JOHN M (57500 in chips)
 Seat 2: SUPER (44000 in chips)
@@ -397,7 +358,7 @@ Seat 5: KINGPN showed [Qc 7d]
 Seat 6: BART showed [Th 8d]
 Seat 7: RICHARD P showed [Qh 9s]
 
-PokerStars Hand #DCixf9sHwM8-0010: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 4150s
+PokerStars Hand #DCixf9sHwM8-0009: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 4150s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: TCH (61500 in chips)
 Seat 2: KINGPN (16000 in chips)
@@ -434,7 +395,7 @@ Seat 4: JOHN M showed [Jh 7h]
 Seat 5: SUPER showed [8h 4d]
 Seat 6: DONALD H showed [Kd 9s]
 
-PokerStars Hand #DCixf9sHwM8-0011: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 4220s
+PokerStars Hand #DCixf9sHwM8-0010: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1000/2000) - video 4220s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: KINGPN (16000 in chips)
 Seat 2: RICHARD P (77000 in chips)
@@ -466,7 +427,7 @@ Seat 4: SUPER showed [Ah Qh]
 Seat 5: DONALD H showed [Jd 5s]
 Seat 6: TCH showed [8d 4h]
 
-PokerStars Hand #DCixf9sHwM8-0012: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4267s
+PokerStars Hand #DCixf9sHwM8-0011: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4267s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: RICHARD P (77000 in chips)
 Seat 2: JOHN M (61500 in chips)
@@ -503,7 +464,7 @@ Seat 4: DONALD H showed [5d 2s]
 Seat 5: TCH showed [9s 8d]
 Seat 6: KINGPN showed [Qd 9h]
 
-PokerStars Hand #DCixf9sHwM8-0013: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4325s
+PokerStars Hand #DCixf9sHwM8-0012: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4325s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: JOHN M (61500 in chips)
 Seat 2: SUPER (44000 in chips)
@@ -535,7 +496,7 @@ Seat 4: TCH showed [Ah 8s]
 Seat 5: KINGPN showed [Qs 6d]
 Seat 6: RICHARD P showed [Td 6c]
 
-PokerStars Hand #DCixf9sHwM8-0014: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4390s
+PokerStars Hand #DCixf9sHwM8-0013: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4390s
 Table 'tch' 9-max Seat #4 is the button
 Seat 1: SUPER (44000 in chips)
 Seat 2: DONALD H (48500 in chips)
@@ -566,7 +527,7 @@ Seat 4: KINGPN showed [4c 2s]
 Seat 5: RICHARD P showed [8d 2d]
 Seat 6: JOHN M showed [7c 5d]
 
-PokerStars Hand #DCixf9sHwM8-0015: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4684s
+PokerStars Hand #DCixf9sHwM8-0014: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 4684s
 Table 'tch' 9-max Seat #3 is the button
 Seat 1: KINGPN (17500 in chips)
 Seat 2: RICHARD P (69500 in chips)
@@ -594,7 +555,7 @@ Seat 3: JOHN M showed [Qc 6c]
 Seat 4: DONALD H showed [Kd Td]
 Seat 5: TCH showed [9s 5d]
 
-PokerStars Hand #DCixf9sHwM8-0016: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5025s
+PokerStars Hand #DCixf9sHwM8-0015: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5025s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: TCH (67000 in chips)
 Seat 2: RICHARD P (93000 in chips)
@@ -625,7 +586,7 @@ Seat 2: RICHARD P showed [Kd Qh]
 Seat 3: JOHN M showed [8d 5d]
 Seat 4: DONALD H showed [Kh 9d]
 
-PokerStars Hand #DCixf9sHwM8-0017: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5098s
+PokerStars Hand #DCixf9sHwM8-0016: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5098s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RICHARD P (93000 in chips)
 Seat 2: JOHN M (44500 in chips)
@@ -658,7 +619,7 @@ Seat 2: JOHN M showed [Qd 9s]
 Seat 3: DONALD H showed [Qc 3c]
 Seat 4: TCH showed [Ts 6s]
 
-PokerStars Hand #DCixf9sHwM8-0018: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5229s
+PokerStars Hand #DCixf9sHwM8-0017: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5229s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DONALD H (74000 in chips)
 Seat 2: TCH (89000 in chips)
@@ -682,7 +643,7 @@ Seat 2: TCH showed [9d 2c]
 Seat 3: RICHARD P showed [Kd 6s]
 Seat 4: JOHN M showed [Qs 2s]
 
-PokerStars Hand #DCixf9sHwM8-0019: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5273s
+PokerStars Hand #DCixf9sHwM8-0018: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5273s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: TCH (89000 in chips)
 Seat 2: RICHARD P (94500 in chips)
@@ -717,7 +678,7 @@ Seat 2: RICHARD P showed [Qs Td]
 Seat 3: JOHN M showed [7c 2d]
 Seat 4: DONALD H showed [Kc 2s]
 
-PokerStars Hand #DCixf9sHwM8-0020: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5354s
+PokerStars Hand #DCixf9sHwM8-0019: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5354s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RICHARD P (81000 in chips)
 Seat 2: JOHN M (30500 in chips)
@@ -742,7 +703,7 @@ Seat 2: JOHN M showed [6h 5c]
 Seat 3: DONALD H showed [8h 3s]
 Seat 4: TCH showed [Kc Tc]
 
-PokerStars Hand #DCixf9sHwM8-0021: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5420s
+PokerStars Hand #DCixf9sHwM8-0020: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (1500/3000) - video 5420s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: JOHN M (30500 in chips)
 Seat 2: DONALD H (95000 in chips)
@@ -766,7 +727,7 @@ Seat 2: DONALD H showed [3d 2d]
 Seat 3: TCH showed [Kh 4c]
 Seat 4: RICHARD P showed [Qh 5s]
 
-PokerStars Hand #DCixf9sHwM8-0022: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5463s
+PokerStars Hand #DCixf9sHwM8-0021: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5463s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DONALD H (95000 in chips)
 Seat 2: TCH (103000 in chips)
@@ -789,7 +750,7 @@ Seat 2: TCH showed [Kc 6s]
 Seat 3: RICHARD P showed [8d 3c]
 Seat 4: JOHN M showed [Ac 2s]
 
-PokerStars Hand #DCixf9sHwM8-0023: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5504s
+PokerStars Hand #DCixf9sHwM8-0022: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5504s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: TCH (103000 in chips)
 Seat 2: RICHARD P (66500 in chips)
@@ -823,7 +784,7 @@ Seat 2: RICHARD P
 Seat 3: JOHN M showed [Jd 5c]
 Seat 4: DONALD H showed [Th 9s]
 
-PokerStars Hand #DCixf9sHwM8-0024: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5673s
+PokerStars Hand #DCixf9sHwM8-0023: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5673s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: JOHN M (52500 in chips)
 Seat 2: DONALD H (53000 in chips)
@@ -858,7 +819,7 @@ Seat 2: DONALD H showed [Th 8s]
 Seat 3: TCH showed [3s 2c]
 Seat 4: RICHARD P showed [As 2d]
 
-PokerStars Hand #DCixf9sHwM8-0025: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5754s
+PokerStars Hand #DCixf9sHwM8-0024: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5754s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DONALD H (53000 in chips)
 Seat 2: TCH (123000 in chips)
@@ -892,7 +853,7 @@ Seat 2: TCH showed [Kd 2d]
 Seat 3: RICHARD P showed [6d 4h]
 Seat 4: JOHN M showed [5h 4c]
 
-PokerStars Hand #DCixf9sHwM8-0026: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5895s
+PokerStars Hand #DCixf9sHwM8-0025: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5895s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RICHARD P (41500 in chips)
 Seat 2: JOHN M (76500 in chips)
@@ -923,7 +884,7 @@ Seat 2: JOHN M showed [Jd 3c]
 Seat 3: DONALD H showed [Th 6h]
 Seat 4: TCH showed [Qh 8c]
 
-PokerStars Hand #DCixf9sHwM8-0027: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5957s
+PokerStars Hand #DCixf9sHwM8-0026: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 5957s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: JOHN M (76500 in chips)
 Seat 2: DONALD H (79000 in chips)
@@ -957,7 +918,7 @@ Seat 2: DONALD H showed [Jd 2s]
 Seat 3: TCH showed [Jh 4h]
 Seat 4: RICHARD P showed [7d 5c]
 
-PokerStars Hand #DCixf9sHwM8-0028: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6022s
+PokerStars Hand #DCixf9sHwM8-0027: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6022s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DONALD H (79000 in chips)
 Seat 2: TCH (96000 in chips)
@@ -991,7 +952,7 @@ Seat 2: TCH showed [9c 2c]
 Seat 3: RICHARD P showed [Ad Kd]
 Seat 4: JOHN M showed [Ah 9s]
 
-PokerStars Hand #DCixf9sHwM8-0029: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6127s
+PokerStars Hand #DCixf9sHwM8-0028: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6127s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (96000 in chips)
 Seat 2: JOHN M (123000 in chips)
@@ -1018,7 +979,7 @@ Seat 1: TCH showed [Jc 8c]
 Seat 2: JOHN M showed [Kd 2d]
 Seat 3: DONALD H showed [Th 2c]
 
-PokerStars Hand #DCixf9sHwM8-0030: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6188s
+PokerStars Hand #DCixf9sHwM8-0029: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6188s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (115000 in chips)
 Seat 2: DONALD H (67000 in chips)
@@ -1043,7 +1004,7 @@ Seat 1: JOHN M showed [Ks Qc]
 Seat 2: DONALD H showed [Kd Td]
 Seat 3: TCH showed [9h 2d]
 
-PokerStars Hand #DCixf9sHwM8-0031: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6257s
+PokerStars Hand #DCixf9sHwM8-0030: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6257s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DONALD H (57000 in chips)
 Seat 2: TCH (108000 in chips)
@@ -1063,7 +1024,7 @@ Seat 1: DONALD H showed [2s 2h]
 Seat 2: TCH showed [6h 3d]
 Seat 3: JOHN M showed [Qd 6d]
 
-PokerStars Hand #DCixf9sHwM8-0032: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6306s
+PokerStars Hand #DCixf9sHwM8-0031: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6306s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (106000 in chips)
 Seat 2: JOHN M (125000 in chips)
@@ -1096,7 +1057,7 @@ Seat 1: TCH showed [Kh 5s]
 Seat 2: JOHN M showed [Ac 3s]
 Seat 3: DONALD H showed [Kd 6d]
 
-PokerStars Hand #DCixf9sHwM8-0033: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6421s
+PokerStars Hand #DCixf9sHwM8-0032: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6421s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (189000 in chips)
 Seat 2: DONALD H (52000 in chips)
@@ -1120,7 +1081,7 @@ Seat 1: JOHN M showed [Kh 9s]
 Seat 2: DONALD H showed [Qd 7s]
 Seat 3: TCH showed [6h 5s]
 
-PokerStars Hand #DCixf9sHwM8-0034: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6491s
+PokerStars Hand #DCixf9sHwM8-0033: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6491s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DONALD H (50000 in chips)
 Seat 2: TCH (70000 in chips)
@@ -1147,7 +1108,7 @@ Seat 1: DONALD H showed [Ac 5c]
 Seat 2: TCH showed [Qh 8c]
 Seat 3: JOHN M showed [Kd Th]
 
-PokerStars Hand #DCixf9sHwM8-0035: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6570s
+PokerStars Hand #DCixf9sHwM8-0034: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (2000/4000) - video 6570s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (68000 in chips)
 Seat 2: JOHN M (124000 in chips)
@@ -1174,7 +1135,7 @@ Seat 1: TCH showed [Ks 7h]
 Seat 2: JOHN M showed [Kd 4c]
 Seat 3: DONALD H showed [Ac 2h]
 
-PokerStars Hand #DCixf9sHwM8-0036: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6662s
+PokerStars Hand #DCixf9sHwM8-0035: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6662s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (153000 in chips)
 Seat 2: DONALD H (77000 in chips)
@@ -1203,7 +1164,7 @@ Seat 1: JOHN M showed [Ks 7h]
 Seat 2: DONALD H showed [Tc 3d]
 Seat 3: TCH showed [Kd Th]
 
-PokerStars Hand #DCixf9sHwM8-0037: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6780s
+PokerStars Hand #DCixf9sHwM8-0036: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6780s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DONALD H (74000 in chips)
 Seat 2: TCH (129000 in chips)
@@ -1224,7 +1185,7 @@ Seat 1: DONALD H showed [9c 5s]
 Seat 2: TCH showed [6d 5c]
 Seat 3: JOHN M showed [Kc Ts]
 
-PokerStars Hand #DCixf9sHwM8-0038: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6825s
+PokerStars Hand #DCixf9sHwM8-0037: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6825s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (123000 in chips)
 Seat 2: JOHN M (97000 in chips)
@@ -1243,7 +1204,7 @@ Seat 1: TCH showed [8h 6c]
 Seat 2: JOHN M showed [7c 2h]
 Seat 3: DONALD H showed [Jh 3c]
 
-PokerStars Hand #DCixf9sHwM8-0039: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6858s
+PokerStars Hand #DCixf9sHwM8-0038: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6858s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (94000 in chips)
 Seat 2: DONALD H (77000 in chips)
@@ -1263,7 +1224,7 @@ Seat 1: JOHN M showed [4h 4c]
 Seat 2: DONALD H showed [Jd 4s]
 Seat 3: TCH showed [Ts 6d]
 
-PokerStars Hand #DCixf9sHwM8-0040: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6898s
+PokerStars Hand #DCixf9sHwM8-0039: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6898s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DONALD H (74000 in chips)
 Seat 2: TCH (111000 in chips)
@@ -1288,7 +1249,7 @@ Seat 1: DONALD H showed [Ad 4d]
 Seat 2: TCH showed [6c 2c]
 Seat 3: JOHN M showed [Kd Td]
 
-PokerStars Hand #DCixf9sHwM8-0041: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6980s
+PokerStars Hand #DCixf9sHwM8-0040: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 6980s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (108000 in chips)
 Seat 2: JOHN M (143000 in chips)
@@ -1308,7 +1269,7 @@ Seat 1: TCH showed [3d 2s]
 Seat 2: JOHN M showed [8h 2h]
 Seat 3: DONALD H showed [9h 7c]
 
-PokerStars Hand #DCixf9sHwM8-0042: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7021s
+PokerStars Hand #DCixf9sHwM8-0041: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7021s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (155000 in chips)
 Seat 2: DONALD H (31000 in chips)
@@ -1336,7 +1297,7 @@ Seat 1: JOHN M showed [As 3d]
 Seat 2: DONALD H showed [Ad Td]
 Seat 3: TCH showed [8s 7d]
 
-PokerStars Hand #DCixf9sHwM8-0043: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7109s
+PokerStars Hand #DCixf9sHwM8-0042: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7109s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DONALD H (37000 in chips)
 Seat 2: TCH (96000 in chips)
@@ -1357,7 +1318,7 @@ Seat 1: DONALD H showed [6c 5h]
 Seat 2: TCH showed [Qh 3h]
 Seat 3: JOHN M showed [Ah Qc]
 
-PokerStars Hand #DCixf9sHwM8-0044: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7164s
+PokerStars Hand #DCixf9sHwM8-0043: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7164s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (84000 in chips)
 Seat 2: JOHN M (173000 in chips)
@@ -1381,7 +1342,7 @@ Seat 1: TCH showed [Th 2s]
 Seat 2: JOHN M showed [Ad Tc]
 Seat 3: DONALD H showed [Kd Ts]
 
-PokerStars Hand #DCixf9sHwM8-0045: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7280s
+PokerStars Hand #DCixf9sHwM8-0044: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7280s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (210000 in chips)
 Seat 2: TCH (84000 in chips)
@@ -1397,7 +1358,7 @@ TCH: folds
 Seat 1: JOHN M showed [6s 3c]
 Seat 2: TCH showed [Kh 4c]
 
-PokerStars Hand #DCixf9sHwM8-0046: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7323s
+PokerStars Hand #DCixf9sHwM8-0045: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7323s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (72000 in chips)
 Seat 2: JOHN M (222000 in chips)
@@ -1414,7 +1375,7 @@ TCH: folds
 Seat 1: TCH showed [Th 6d]
 Seat 2: JOHN M showed [Kd Jd]
 
-PokerStars Hand #DCixf9sHwM8-0047: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7364s
+PokerStars Hand #DCixf9sHwM8-0046: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7364s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (228000 in chips)
 Seat 2: TCH (66000 in chips)
@@ -1430,7 +1391,7 @@ TCH: folds
 Seat 1: JOHN M showed [2h 2c]
 Seat 2: TCH showed [7h 2d]
 
-PokerStars Hand #DCixf9sHwM8-0048: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7397s
+PokerStars Hand #DCixf9sHwM8-0047: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7397s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: TCH (54000 in chips)
 Seat 2: JOHN M (240000 in chips)
@@ -1445,7 +1406,7 @@ TCH: folds
 Seat 1: TCH showed [Ts 2h]
 Seat 2: JOHN M showed [7h 2d]
 
-PokerStars Hand #DCixf9sHwM8-0049: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7425s
+PokerStars Hand #DCixf9sHwM8-0048: Tournament #1, $15,000GTD Triple Crown Freeroll Final Table | TCH Dallas - Level I (3000/6000) - video 7425s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOHN M (243000 in chips)
 Seat 2: TCH (51000 in chips)

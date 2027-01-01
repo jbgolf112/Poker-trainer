@@ -5246,8 +5246,11 @@ Dealt to SLICK RIC [Js Jc]
 Dealt to ANIL [3h 3d]
 KALYA: folds
 SLICK RIC: calls 200000
-ANIL: checks
+ANIL: raises 52100000 to 52100000 and is all-in
+SLICK RIC: calls 13100000 and is all-in
+*** FLOP *** [2d As 8d]
 *** SUMMARY ***
+Board [2d As 8d]
 Seat 1: KALYA showed [Qh 4c]
 Seat 2: SLICK RIC showed [Js Jc]
 Seat 3: ANIL showed [3h 3d]
@@ -5362,8 +5365,12 @@ ANIL: calls 1800000
 *** TURN *** [7h 5c 3s] [Tc]
 ANIL: checks
 SLICK RIC: bets 5600000
+ANIL: calls 5600000
+*** RIVER *** [7h 5c 3s Tc] [4s]
+ANIL: checks
+SLICK RIC: checks
 *** SUMMARY ***
-Board [7h 5c 3s Tc]
+Board [7h 5c 3s Tc 4s]
 Seat 1: SLICK RIC showed [Kh 4c]
 Seat 2: ANIL showed [6s 6h]
 
@@ -5720,8 +5727,8 @@ SLICK RIC: calls 2100000
 ANIL: bets 4000000
 SLICK RIC: calls 4000000
 *** TURN *** [4d 6s As] [4c]
-ANIL: checks
-SLICK RIC: checks
+ANIL: bets 10000000
+SLICK RIC: folds
 *** SUMMARY ***
 Board [4d 6s As 4c]
 Seat 1: SLICK RIC showed [Qs Js]
@@ -6052,21 +6059,4 @@ SLICK RIC: checks
 Board [9d 7s 8s 8d 8h]
 Seat 1: SLICK RIC showed [Qh Jh]
 Seat 2: ANIL showed [Jd 5c]
-
-PokerStars Hand #oxYnJjrqImM-0182: Tournament #1, $2,000,000GTD Main Event FinalTable | WSOPC | TCH Social Austin - Level I (400000/800000) - video 31743s
-Table 'tch' 9-max Seat #1 is the button
-Seat 1: SLICK RIC (56500000 in chips)
-Seat 2: ANIL (27100000 in chips)
-ANIL: posts the ante 800000
-SLICK RIC: posts small blind 400000
-ANIL: posts big blind 800000
-*** HOLE CARDS ***
-Dealt to SLICK RIC [Ad 9c]
-Dealt to ANIL [As 5d]
-SLICK RIC: raises 2000000 to 2000000
-ANIL: raises 26300000 to 26300000 and is all-in
-SLICK RIC: folds
-*** SUMMARY ***
-Seat 1: SLICK RIC showed [Ad 9c]
-Seat 2: ANIL showed [As 5d]
 

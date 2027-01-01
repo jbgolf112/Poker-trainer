@@ -1111,13 +1111,136 @@ Seat 2: TJ showed [Ks 8c]
 Seat 3: DARREN W showed [9s 4h]
 Seat 4: JOSHUA B showed [3d 3c]
 
-PokerStars Hand #EuEXMB36V8g-0027: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (153/300) - video 4997s
+PokerStars Hand #EuEXMB36V8g-0027: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/25000) - video 3689s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: TJ (570000 in chips)
+Seat 2: DARREN W (1800000 in chips)
+Seat 3: JOSHUA B (955000 in chips)
+Seat 4: MADHU (170000 in chips)
+MADHU: posts the ante 25000
+JOSHUA B: posts small blind 15000
+MADHU: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to TJ [Ad Kc]
+Dealt to DARREN W [As 9h]
+Dealt to MADHU [Kh 5h]
+TJ: raises 85000 to 85000
+DARREN W: folds
+JOSHUA B: folds
+MADHU: folds
+*** SUMMARY ***
+Seat 1: TJ showed [Ad Kc]
+Seat 2: DARREN W showed [As 9h]
+Seat 3: JOSHUA B
+Seat 4: MADHU showed [Kh 5h]
+
+PokerStars Hand #EuEXMB36V8g-0028: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/25000) - video 3874s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: JOSHUA B (940000 in chips)
+Seat 2: MADHU (125000 in chips)
+Seat 3: TJ (620000 in chips)
+Seat 4: DARREN W (1800000 in chips)
+DARREN W: posts the ante 25000
+TJ: posts small blind 15000
+DARREN W: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to JOSHUA B [Ks 5c]
+Dealt to MADHU [8d 7h]
+Dealt to TJ [Jh 3d]
+Dealt to DARREN W [Qh Qd]
+JOSHUA B: folds
+MADHU: folds
+TJ: folds
+*** SUMMARY ***
+Seat 1: JOSHUA B showed [Ks 5c]
+Seat 2: MADHU showed [8d 7h]
+Seat 3: TJ showed [Jh 3d]
+Seat 4: DARREN W showed [Qh Qd]
+
+PokerStars Hand #EuEXMB36V8g-0029: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/25000) - video 4344s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: DARREN W (1740000 in chips)
+Seat 2: JOSHUA B (945000 in chips)
+Seat 3: TJ (800000 in chips)
+TJ: posts the ante 25000
+JOSHUA B: posts small blind 15000
+TJ: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to DARREN W [Kc 3c]
+Dealt to JOSHUA B [Qd 7s]
+Dealt to TJ [Kd Th]
+DARREN W: raises 75000 to 75000
+JOSHUA B: folds
+TJ: calls 50000
+*** FLOP *** [8h Ts 2s]
+TJ: bets 90000
+DARREN W: folds
+*** SUMMARY ***
+Board [8h Ts 2s]
+Seat 1: DARREN W showed [Kc 3c]
+Seat 2: JOSHUA B showed [Qd 7s]
+Seat 3: TJ showed [Kd Th]
+
+PokerStars Hand #EuEXMB36V8g-0030: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/25000) - video 4456s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JOSHUA B (930000 in chips)
+Seat 2: TJ (890000 in chips)
+Seat 3: DARREN W (1665000 in chips)
+DARREN W: posts the ante 25000
+TJ: posts small blind 15000
+DARREN W: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to JOSHUA B [Qs Th]
+Dealt to TJ [Kc 7d]
+Dealt to DARREN W [5s 2d]
+JOSHUA B: raises 60000 to 60000
+TJ: folds
+DARREN W: calls 35000
+*** FLOP *** [2h 3c Jd]
+DARREN W: bets 75000
+JOSHUA B: folds
+*** SUMMARY ***
+Board [2h 3c Jd]
+Seat 1: JOSHUA B showed [Qs Th]
+Seat 2: TJ showed [Kc 7d]
+Seat 3: DARREN W showed [5s 2d]
+
+PokerStars Hand #EuEXMB36V8g-0031: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/25000) - video 4514s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: TJ (875000 in chips)
+Seat 2: DARREN W (1740000 in chips)
+Seat 3: JOSHUA B (870000 in chips)
+JOSHUA B: posts the ante 25000
+DARREN W: posts small blind 15000
+JOSHUA B: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to TJ [Jh 9s]
+Dealt to DARREN W [Kc Th]
+Dealt to JOSHUA B [Ac 5d]
+TJ: folds
+DARREN W: raises 90000 to 90000
+JOSHUA B: raises 200000 to 200000
+DARREN W: calls 110000
+*** FLOP *** [4h Td 2d]
+DARREN W: checks
+JOSHUA B: bets 150000
+DARREN W: raises 1540000 to 1540000 and is all-in
+JOSHUA B: calls 490000 and is all-in
+*** TURN *** [4h Td 2d] [9d]
+*** RIVER *** [4h Td 2d 9d] [Ad]
+*** SUMMARY ***
+Board [4h Td 2d 9d Ad]
+Seat 1: TJ showed [Jh 9s]
+Seat 2: DARREN W showed [Kc Th]
+Seat 3: JOSHUA B showed [Ac 5d]
+
+PokerStars Hand #EuEXMB36V8g-0032: Tournament #1, $30,000GTD Showdown at the Capitol | TCH Social Austin - Level I (15000/25000) - video 4997s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: JOSHUA B (2510000 in chips)
 Seat 2: DARREN W (975000 in chips)
-DARREN W: posts the ante 300
-JOSHUA B: posts small blind 153
-DARREN W: posts big blind 300
+DARREN W: posts the ante 25000
+JOSHUA B: posts small blind 15000
+DARREN W: posts big blind 25000
 *** HOLE CARDS ***
 Dealt to JOSHUA B [Qd Td]
 Dealt to DARREN W [9h 9d]

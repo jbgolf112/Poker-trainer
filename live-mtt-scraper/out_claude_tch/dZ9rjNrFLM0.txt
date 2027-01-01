@@ -2795,7 +2795,45 @@ Seat 3: CHUI FOONG showed [Jc Td]
 Seat 4: DAVID B showed [7h 7c]
 Seat 5: RORO showed [5h 3h]
 
-PokerStars Hand #dZ9rjNrFLM0-0073: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8386s
+PokerStars Hand #dZ9rjNrFLM0-0073: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8262s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: CHUI FOONG (1850000 in chips)
+Seat 2: DAVID B (24250000 in chips)
+Seat 3: RORO (6080000 in chips)
+Seat 4: DAVID C (5150000 in chips)
+DAVID C: posts the ante 300000
+RORO: posts small blind 150000
+DAVID C: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CHUI FOONG [4h 2s]
+Dealt to DAVID B [Ah 2c]
+Dealt to RORO [Kc 8c]
+Dealt to DAVID C [7s 5c]
+CHUI FOONG: folds
+DAVID B: calls 300000
+RORO: calls 150000
+DAVID C: checks
+*** FLOP *** [6c 7h 4c]
+RORO: checks
+DAVID C: bets 350000
+DAVID B: calls 350000
+RORO: calls 350000
+*** TURN *** [6c 7h 4c] [2d]
+RORO: checks
+DAVID C: checks
+DAVID B: checks
+*** RIVER *** [6c 7h 4c 2d] [9s]
+RORO: checks
+DAVID C: checks
+DAVID B: checks
+*** SUMMARY ***
+Board [6c 7h 4c 2d 9s]
+Seat 1: CHUI FOONG showed [4h 2s]
+Seat 2: DAVID B showed [Ah 2c]
+Seat 3: RORO showed [Kc 8c]
+Seat 4: DAVID C showed [7s 5c]
+
+PokerStars Hand #dZ9rjNrFLM0-0074: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8386s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID B (23600000 in chips)
 Seat 2: RORO (5430000 in chips)
@@ -2823,7 +2861,7 @@ Seat 2: RORO showed [Tc 8s]
 Seat 3: DAVID C showed [Jh 9c]
 Seat 4: CHUI FOONG showed [Ks 2h]
 
-PokerStars Hand #dZ9rjNrFLM0-0074: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8488s
+PokerStars Hand #dZ9rjNrFLM0-0075: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8488s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RORO (5430000 in chips)
 Seat 2: DAVID C (4900000 in chips)
@@ -2848,7 +2886,7 @@ Seat 2: DAVID C showed [Ac Ks]
 Seat 3: CHUI FOONG showed [5d 2s]
 Seat 4: DAVID B showed [8d 8c]
 
-PokerStars Hand #dZ9rjNrFLM0-0075: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8601s
+PokerStars Hand #dZ9rjNrFLM0-0076: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8601s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID C (6330000 in chips)
 Seat 2: CHUI FOONG (3250000 in chips)
@@ -2881,7 +2919,7 @@ Seat 2: CHUI FOONG showed [Td 6h]
 Seat 3: DAVID B showed [Ad 9c]
 Seat 4: RORO showed [7s 3c]
 
-PokerStars Hand #dZ9rjNrFLM0-0076: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8704s
+PokerStars Hand #dZ9rjNrFLM0-0077: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8704s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: CHUI FOONG (3250000 in chips)
 Seat 2: DAVID B (24500000 in chips)
@@ -2905,7 +2943,7 @@ Seat 2: DAVID B showed [6c 2d]
 Seat 3: RORO showed [6h 4c]
 Seat 4: DAVID C showed [Qh Ts]
 
-PokerStars Hand #dZ9rjNrFLM0-0077: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8769s
+PokerStars Hand #dZ9rjNrFLM0-0078: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8769s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID B (24500000 in chips)
 Seat 2: RORO (3650000 in chips)
@@ -2929,7 +2967,7 @@ Seat 2: RORO showed [Kh 4d]
 Seat 3: DAVID C showed [9c 7c]
 Seat 4: CHUI FOONG showed [5c 4h]
 
-PokerStars Hand #dZ9rjNrFLM0-0078: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8833s
+PokerStars Hand #dZ9rjNrFLM0-0079: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8833s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RORO (4400000 in chips)
 Seat 2: DAVID C (4980000 in chips)
@@ -2953,7 +2991,7 @@ Seat 2: DAVID C showed [6h 5c]
 Seat 3: CHUI FOONG showed [Kh 4c]
 Seat 4: DAVID B showed [Qc 6d]
 
-PokerStars Hand #dZ9rjNrFLM0-0079: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8879s
+PokerStars Hand #dZ9rjNrFLM0-0080: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8879s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID C (4980000 in chips)
 Seat 2: CHUI FOONG (3250000 in chips)
@@ -2978,7 +3016,7 @@ Seat 2: CHUI FOONG showed [5s 2c]
 Seat 3: DAVID B showed [Tc 8d]
 Seat 4: RORO showed [Kd Td]
 
-PokerStars Hand #dZ9rjNrFLM0-0080: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8966s
+PokerStars Hand #dZ9rjNrFLM0-0081: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 8966s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: CHUI FOONG (3250000 in chips)
 Seat 2: DAVID B (23600000 in chips)
@@ -3002,7 +3040,7 @@ Seat 2: DAVID B showed [Ts 2c]
 Seat 3: RORO showed [6s 6h]
 Seat 4: DAVID C showed [9h 7c]
 
-PokerStars Hand #dZ9rjNrFLM0-0081: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9014s
+PokerStars Hand #dZ9rjNrFLM0-0082: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9014s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID B (23600000 in chips)
 Seat 2: RORO (5300000 in chips)
@@ -3034,7 +3072,7 @@ Seat 2: RORO
 Seat 3: DAVID C showed [As 7c]
 Seat 4: CHUI FOONG showed [Td 2h]
 
-PokerStars Hand #dZ9rjNrFLM0-0082: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9113s
+PokerStars Hand #dZ9rjNrFLM0-0083: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9113s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RORO (5000000 in chips)
 Seat 2: DAVID C (4230000 in chips)
@@ -3059,7 +3097,7 @@ Seat 2: DAVID C showed [Jc 2c]
 Seat 3: CHUI FOONG showed [Ah Ad]
 Seat 4: DAVID B showed [Jh 3h]
 
-PokerStars Hand #dZ9rjNrFLM0-0083: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9195s
+PokerStars Hand #dZ9rjNrFLM0-0084: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9195s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID C (4230000 in chips)
 Seat 2: CHUI FOONG (5650000 in chips)
@@ -3084,7 +3122,7 @@ Seat 2: CHUI FOONG showed [4h 3h]
 Seat 3: DAVID B showed [Jc 4s]
 Seat 4: RORO showed [Jh Jd]
 
-PokerStars Hand #dZ9rjNrFLM0-0084: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9244s
+PokerStars Hand #dZ9rjNrFLM0-0085: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9244s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: CHUI FOONG (5650000 in chips)
 Seat 2: DAVID B (22400000 in chips)
@@ -3116,7 +3154,7 @@ Seat 2: DAVID B showed [Ks 6c]
 Seat 3: RORO showed [Kc Jh]
 Seat 4: DAVID C showed [Ad Jd]
 
-PokerStars Hand #dZ9rjNrFLM0-0085: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9396s
+PokerStars Hand #dZ9rjNrFLM0-0086: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9396s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: DAVID B (22400000 in chips)
 Seat 2: RORO (1080000 in chips)
@@ -3140,7 +3178,7 @@ Seat 2: RORO showed [9d 8c]
 Seat 3: DAVID C showed [Td 5c]
 Seat 4: CHUI FOONG showed [Qd 9s]
 
-PokerStars Hand #dZ9rjNrFLM0-0086: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9483s
+PokerStars Hand #dZ9rjNrFLM0-0087: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9483s
 Table 'tch' 9-max Seat #2 is the button
 Seat 1: RORO (1830000 in chips)
 Seat 2: DAVID C (8000000 in chips)
@@ -3171,23 +3209,27 @@ Seat 2: DAVID C showed [Jd 6s]
 Seat 3: CHUI FOONG showed [Qc 8c]
 Seat 4: DAVID B showed [As 8d]
 
-PokerStars Hand #dZ9rjNrFLM0-0087: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9569s
+PokerStars Hand #dZ9rjNrFLM0-0088: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9565s
 Table 'tch' 9-max Seat #1 is the button
-Seat 1: DAVID B (24380000 in chips)
-Seat 2: DAVID C (8000000 in chips)
+Seat 1: CHUI FOONG (4900000 in chips)
+Seat 2: DAVID B (24380000 in chips)
+Seat 3: DAVID C (8000000 in chips)
 DAVID C: posts the ante 300000
 DAVID B: posts small blind 150000
 DAVID C: posts big blind 300000
 *** HOLE CARDS ***
+Dealt to CHUI FOONG [Jd 6c]
 Dealt to DAVID B [Ad Jc]
 Dealt to DAVID C [6d 3d]
+CHUI FOONG: folds
 DAVID B: raises 800000 to 800000
 DAVID C: folds
 *** SUMMARY ***
-Seat 1: DAVID B showed [Ad Jc]
-Seat 2: DAVID C showed [6d 3d]
+Seat 1: CHUI FOONG showed [Jd 6c]
+Seat 2: DAVID B showed [Ad Jc]
+Seat 3: DAVID C showed [6d 3d]
 
-PokerStars Hand #dZ9rjNrFLM0-0088: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9614s
+PokerStars Hand #dZ9rjNrFLM0-0089: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9614s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (24980000 in chips)
 Seat 2: DAVID C (7400000 in chips)
@@ -3208,7 +3250,7 @@ Seat 1: DAVID B showed [8c 5d]
 Seat 2: DAVID C showed [Ts 9h]
 Seat 3: CHUI FOONG showed [Ad 2h]
 
-PokerStars Hand #dZ9rjNrFLM0-0089: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9687s
+PokerStars Hand #dZ9rjNrFLM0-0090: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9687s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (7100000 in chips)
 Seat 2: CHUI FOONG (5200000 in chips)
@@ -3226,7 +3268,7 @@ Seat 1: DAVID C showed [7c 5h]
 Seat 2: CHUI FOONG showed [Td 2h]
 Seat 3: DAVID B showed [Kh 6d]
 
-PokerStars Hand #dZ9rjNrFLM0-0090: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9718s
+PokerStars Hand #dZ9rjNrFLM0-0091: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9718s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (5050000 in chips)
 Seat 2: DAVID B (25130000 in chips)
@@ -3256,7 +3298,7 @@ Seat 1: CHUI FOONG showed [Qd 8c]
 Seat 2: DAVID B showed [Tc 6c]
 Seat 3: DAVID C showed [Kd 4h]
 
-PokerStars Hand #dZ9rjNrFLM0-0091: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9792s
+PokerStars Hand #dZ9rjNrFLM0-0092: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (150000/300000) - video 9792s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (24230000 in chips)
 Seat 2: DAVID C (8000000 in chips)
@@ -3276,7 +3318,7 @@ Seat 1: DAVID B
 Seat 2: DAVID C showed [7h 6d]
 Seat 3: CHUI FOONG showed [Ad Ts]
 
-PokerStars Hand #dZ9rjNrFLM0-0092: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10271s
+PokerStars Hand #dZ9rjNrFLM0-0093: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10271s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (7700000 in chips)
 Seat 2: CHUI FOONG (5350000 in chips)
@@ -3306,7 +3348,7 @@ Seat 1: DAVID C showed [Jh Tc]
 Seat 2: CHUI FOONG showed [Jc 8d]
 Seat 3: DAVID B showed [Ks 7d]
 
-PokerStars Hand #dZ9rjNrFLM0-0093: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10446s
+PokerStars Hand #dZ9rjNrFLM0-0094: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10446s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (5180000 in chips)
 Seat 2: DAVID B (26700000 in chips)
@@ -3336,7 +3378,7 @@ Seat 1: CHUI FOONG showed [Kh 3c]
 Seat 2: DAVID B showed [7c 5d]
 Seat 3: DAVID C showed [Kc 8h]
 
-PokerStars Hand #dZ9rjNrFLM0-0094: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10529s
+PokerStars Hand #dZ9rjNrFLM0-0095: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10529s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (26350000 in chips)
 Seat 2: DAVID C (5750000 in chips)
@@ -3353,7 +3395,7 @@ Seat 1: DAVID B showed [Jc 6h]
 Seat 2: DAVID C showed [Qc 2d]
 Seat 3: CHUI FOONG
 
-PokerStars Hand #dZ9rjNrFLM0-0095: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10570s
+PokerStars Hand #dZ9rjNrFLM0-0096: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10570s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (5580000 in chips)
 Seat 2: CHUI FOONG (5350000 in chips)
@@ -3371,7 +3413,7 @@ Seat 1: DAVID C showed [Th 4c]
 Seat 2: CHUI FOONG
 Seat 3: DAVID B showed [Kh 9d]
 
-PokerStars Hand #dZ9rjNrFLM0-0096: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10592s
+PokerStars Hand #dZ9rjNrFLM0-0097: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10592s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (5180000 in chips)
 Seat 2: DAVID B (26530000 in chips)
@@ -3402,7 +3444,32 @@ Seat 1: CHUI FOONG showed [Ad Qs]
 Seat 2: DAVID B showed [Kd Qc]
 Seat 3: DAVID C showed [8s 7c]
 
-PokerStars Hand #dZ9rjNrFLM0-0097: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10828s
+PokerStars Hand #dZ9rjNrFLM0-0098: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10743s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: DAVID B (24430000 in chips)
+Seat 2: DAVID C (4880000 in chips)
+Seat 3: CHUI FOONG (7980000 in chips)
+CHUI FOONG: posts the ante 350000
+DAVID C: posts small blind 175000
+CHUI FOONG: posts big blind 350000
+*** HOLE CARDS ***
+Dealt to DAVID B [4c 2c]
+Dealt to DAVID C [Jd 8h]
+Dealt to CHUI FOONG [Qd 5s]
+DAVID B: folds
+DAVID C: calls 175000
+CHUI FOONG: checks
+*** FLOP *** [9c 3d 6h]
+DAVID C: checks
+CHUI FOONG: bets 400000
+DAVID C: folds
+*** SUMMARY ***
+Board [9c 3d 6h]
+Seat 1: DAVID B showed [4c 2c]
+Seat 2: DAVID C showed [Jd 8h]
+Seat 3: CHUI FOONG showed [Qd 5s]
+
+PokerStars Hand #dZ9rjNrFLM0-0099: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10828s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (4530000 in chips)
 Seat 2: CHUI FOONG (8330000 in chips)
@@ -3421,7 +3488,7 @@ Seat 1: DAVID C showed [Jc Td]
 Seat 2: CHUI FOONG
 Seat 3: DAVID B showed [5d 3c]
 
-PokerStars Hand #dZ9rjNrFLM0-0098: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10860s
+PokerStars Hand #dZ9rjNrFLM0-0100: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10860s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (8150000 in chips)
 Seat 2: DAVID B (23730000 in chips)
@@ -3441,7 +3508,7 @@ Seat 1: CHUI FOONG showed [Qs Jc]
 Seat 2: DAVID B showed [Td 3d]
 Seat 3: DAVID C showed [7d 2c]
 
-PokerStars Hand #dZ9rjNrFLM0-0099: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10912s
+PokerStars Hand #dZ9rjNrFLM0-0101: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10912s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (23550000 in chips)
 Seat 2: DAVID C (4700000 in chips)
@@ -3461,7 +3528,7 @@ Seat 1: DAVID B showed [5c 3s]
 Seat 2: DAVID C showed [Kc 8h]
 Seat 3: CHUI FOONG showed [Ad 4d]
 
-PokerStars Hand #dZ9rjNrFLM0-0100: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10978s
+PokerStars Hand #dZ9rjNrFLM0-0102: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 10978s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (5400000 in chips)
 Seat 2: CHUIFOOI (8330000 in chips)
@@ -3486,7 +3553,7 @@ Seat 1: DAVID C showed [Ks Kh]
 Seat 2: CHUIFOOI showed [6h 2h]
 Seat 3: DAVID B showed [8h 4c]
 
-PokerStars Hand #dZ9rjNrFLM0-0101: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11027s
+PokerStars Hand #dZ9rjNrFLM0-0103: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11027s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (8150000 in chips)
 Seat 2: DAVID B (22500000 in chips)
@@ -3504,7 +3571,7 @@ Seat 1: CHUI FOONG showed [7c 6d]
 Seat 2: DAVID B
 Seat 3: DAVID C showed [7s 7d]
 
-PokerStars Hand #dZ9rjNrFLM0-0102: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11055s
+PokerStars Hand #dZ9rjNrFLM0-0104: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11055s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (22330000 in chips)
 Seat 2: DAVID C (6800000 in chips)
@@ -3531,7 +3598,7 @@ Seat 1: DAVID B showed [Qs 8d]
 Seat 2: DAVID C showed [Ac 2d]
 Seat 3: CHUI FOONG showed [Jh 3c]
 
-PokerStars Hand #dZ9rjNrFLM0-0103: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11146s
+PokerStars Hand #dZ9rjNrFLM0-0105: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11146s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (7500000 in chips)
 Seat 2: CHUI FOONG (7450000 in chips)
@@ -3562,7 +3629,7 @@ Seat 1: DAVID C showed [Kc 4c]
 Seat 2: CHUI FOONG showed [7d 2d]
 Seat 3: DAVID B showed [Ts 9c]
 
-PokerStars Hand #dZ9rjNrFLM0-0104: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11278s
+PokerStars Hand #dZ9rjNrFLM0-0106: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11278s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (21280000 in chips)
 Seat 2: DAVID C (8730000 in chips)
@@ -3583,7 +3650,7 @@ Seat 1: DAVID B showed [Kc 5c]
 Seat 2: DAVID C showed [8h 7h]
 Seat 3: CHUI FOONG showed [7d 5d]
 
-PokerStars Hand #dZ9rjNrFLM0-0105: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11336s
+PokerStars Hand #dZ9rjNrFLM0-0107: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11336s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (10130000 in chips)
 Seat 2: CHUI FOONG (6580000 in chips)
@@ -3600,7 +3667,7 @@ Seat 1: DAVID C showed [5s 2s]
 Seat 2: CHUI FOONG
 Seat 3: DAVID B showed [Ah Jh]
 
-PokerStars Hand #dZ9rjNrFLM0-0106: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11406s
+PokerStars Hand #dZ9rjNrFLM0-0108: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11406s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (20580000 in chips)
 Seat 2: DAVID C (10300000 in chips)
@@ -3618,7 +3685,7 @@ Seat 1: DAVID B showed [Jh 6c]
 Seat 2: DAVID C showed [Qc 6s]
 Seat 3: CHUI FOONG
 
-PokerStars Hand #dZ9rjNrFLM0-0107: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11691s
+PokerStars Hand #dZ9rjNrFLM0-0109: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11691s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (10130000 in chips)
 Seat 2: CHUI FOONG (6580000 in chips)
@@ -3638,7 +3705,7 @@ Seat 1: DAVID C showed [6h 2d]
 Seat 2: CHUI FOONG showed [Ad 3d]
 Seat 3: DAVID B showed [Kh 5d]
 
-PokerStars Hand #dZ9rjNrFLM0-0108: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11772s
+PokerStars Hand #dZ9rjNrFLM0-0110: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11772s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (7280000 in chips)
 Seat 2: DAVID B (19900000 in chips)
@@ -3658,7 +3725,7 @@ Seat 1: CHUI FOONG showed [Jd 2c]
 Seat 2: DAVID B showed [Jc Tc]
 Seat 3: DAVID C showed [9h 4s]
 
-PokerStars Hand #dZ9rjNrFLM0-0109: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11805s
+PokerStars Hand #dZ9rjNrFLM0-0111: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11805s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (20600000 in chips)
 Seat 2: DAVID C (9430000 in chips)
@@ -3678,7 +3745,7 @@ Seat 1: DAVID B showed [Kd Tc]
 Seat 2: DAVID C showed [Jd 5d]
 Seat 3: CHUI FOONG showed [Kh 8s]
 
-PokerStars Hand #dZ9rjNrFLM0-0110: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11849s
+PokerStars Hand #dZ9rjNrFLM0-0112: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11849s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (9250000 in chips)
 Seat 2: CHUI FOONG (6580000 in chips)
@@ -3704,7 +3771,7 @@ Seat 1: DAVID C showed [6s 4d]
 Seat 2: CHUI FOONG showed [Ad Jd]
 Seat 3: DAVID B showed [Kh 8s]
 
-PokerStars Hand #dZ9rjNrFLM0-0111: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11925s
+PokerStars Hand #dZ9rjNrFLM0-0113: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11925s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (8730000 in chips)
 Seat 2: DAVID B (19330000 in chips)
@@ -3724,7 +3791,7 @@ Seat 1: CHUI FOONG showed [Kd 7h]
 Seat 2: DAVID B showed [Th 8c]
 Seat 3: DAVID C showed [Js 6s]
 
-PokerStars Hand #dZ9rjNrFLM0-0112: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11982s
+PokerStars Hand #dZ9rjNrFLM0-0114: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 11982s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (19150000 in chips)
 Seat 2: DAVID C (8550000 in chips)
@@ -3748,7 +3815,7 @@ Seat 1: DAVID B showed [Jc 3s]
 Seat 2: DAVID C showed [4d 3d]
 Seat 3: CHUI FOONG showed [7s 2h]
 
-PokerStars Hand #dZ9rjNrFLM0-0113: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12035s
+PokerStars Hand #dZ9rjNrFLM0-0115: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12035s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (9250000 in chips)
 Seat 2: CHUIFOC (8900000 in chips)
@@ -3766,7 +3833,7 @@ Seat 1: DAVID C showed [6h 2h]
 Seat 2: CHUIFOC
 Seat 3: DAVID B showed [9s 5h]
 
-PokerStars Hand #dZ9rjNrFLM0-0114: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12062s
+PokerStars Hand #dZ9rjNrFLM0-0116: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12062s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (8730000 in chips)
 Seat 2: DAVID B (19330000 in chips)
@@ -3791,7 +3858,7 @@ Seat 1: CHUI FOONG showed [9d 2h]
 Seat 2: DAVID B showed [Jd 3h]
 Seat 3: DAVID C showed [9c 5h]
 
-PokerStars Hand #dZ9rjNrFLM0-0115: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12122s
+PokerStars Hand #dZ9rjNrFLM0-0117: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12122s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (18980000 in chips)
 Seat 2: DAVID C (9600000 in chips)
@@ -3812,7 +3879,7 @@ Seat 1: DAVID B showed [Kh 4c]
 Seat 2: DAVID C showed [Th 3d]
 Seat 3: CHUI FOONG showed [As Kd]
 
-PokerStars Hand #dZ9rjNrFLM0-0116: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12182s
+PokerStars Hand #dZ9rjNrFLM0-0118: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12182s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (9430000 in chips)
 Seat 2: CHUI FOONG (9600000 in chips)
@@ -3841,7 +3908,7 @@ Seat 1: DAVID C showed [Td 2d]
 Seat 2: CHUI FOONG showed [Qh Jc]
 Seat 3: DAVID B showed [Kh 4s]
 
-PokerStars Hand #dZ9rjNrFLM0-0117: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12270s
+PokerStars Hand #dZ9rjNrFLM0-0119: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12270s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (7200000 in chips)
 Seat 2: DAVID B (20680000 in chips)
@@ -3865,7 +3932,7 @@ Seat 1: CHUI FOONG showed [Th 3d]
 Seat 2: DAVID B showed [Tc 6c]
 Seat 3: DAVID C showed [7d 6h]
 
-PokerStars Hand #dZ9rjNrFLM0-0118: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12330s
+PokerStars Hand #dZ9rjNrFLM0-0120: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12330s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (21380000 in chips)
 Seat 2: DAVID C (8730000 in chips)
@@ -3885,7 +3952,7 @@ Seat 1: DAVID B showed [7d 6h]
 Seat 2: DAVID C showed [3h 3d]
 Seat 3: CHUI FOONG showed [Th 5d]
 
-PokerStars Hand #dZ9rjNrFLM0-0119: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12369s
+PokerStars Hand #dZ9rjNrFLM0-0121: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12369s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (9430000 in chips)
 Seat 2: CHUI FOONG (6500000 in chips)
@@ -3905,7 +3972,7 @@ Seat 1: DAVID C showed [Kd Qd]
 Seat 2: CHUI FOONG showed [Qs Jd]
 Seat 3: DAVID B showed [Td 2c]
 
-PokerStars Hand #dZ9rjNrFLM0-0120: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12401s
+PokerStars Hand #dZ9rjNrFLM0-0122: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12401s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: CHUI FOONG (6330000 in chips)
 Seat 2: DAVID B (20680000 in chips)
@@ -3925,7 +3992,7 @@ Seat 1: CHUI FOONG showed [5d 2c]
 Seat 2: DAVID B showed [Th 6h]
 Seat 3: DAVID C showed [7c 2s]
 
-PokerStars Hand #dZ9rjNrFLM0-0121: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12443s
+PokerStars Hand #dZ9rjNrFLM0-0123: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12443s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (21380000 in chips)
 Seat 2: DAVID C (9600000 in chips)
@@ -3956,7 +4023,7 @@ Seat 1: DAVID B
 Seat 2: DAVID C showed [Kc 2c]
 Seat 3: CHUI FOONG showed [Qs 4c]
 
-PokerStars Hand #dZ9rjNrFLM0-0122: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12663s
+PokerStars Hand #dZ9rjNrFLM0-0124: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12663s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (15930000 in chips)
 Seat 2: DAVID B (21380000 in chips)
@@ -3976,7 +4043,7 @@ Board [2c 2d Ad]
 Seat 1: DAVID C showed [Qd Jc]
 Seat 2: DAVID B showed [Kd 5d]
 
-PokerStars Hand #dZ9rjNrFLM0-0123: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12733s
+PokerStars Hand #dZ9rjNrFLM0-0125: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12733s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (21730000 in chips)
 Seat 2: DAVID C (15580000 in chips)
@@ -4006,7 +4073,7 @@ Board [9c 2h Th 3h 6s]
 Seat 1: DAVID B showed [Qh 9s]
 Seat 2: DAVID C showed [Jc 2d]
 
-PokerStars Hand #dZ9rjNrFLM0-0124: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12840s
+PokerStars Hand #dZ9rjNrFLM0-0126: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (175000/350000) - video 12840s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (18780000 in chips)
 Seat 2: DAVID B (18530000 in chips)
@@ -4032,7 +4099,7 @@ Board [7c Ah Tc 8h 4d]
 Seat 1: DAVID C showed [Kd 3d]
 Seat 2: DAVID B showed [6d 5d]
 
-PokerStars Hand #dZ9rjNrFLM0-0125: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12929s
+PokerStars Hand #dZ9rjNrFLM0-0127: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12929s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (19730000 in chips)
 Seat 2: DAVID C (17580000 in chips)
@@ -4052,7 +4119,7 @@ Board [2s 5d 5c]
 Seat 1: DAVID B showed [Tc 6d]
 Seat 2: DAVID C showed [8h 3d]
 
-PokerStars Hand #dZ9rjNrFLM0-0126: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12977s
+PokerStars Hand #dZ9rjNrFLM0-0128: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12977s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (17980000 in chips)
 Seat 2: DAVID B (19330000 in chips)
@@ -4068,7 +4135,7 @@ DAVID B: folds
 Seat 1: DAVID C showed [9s 3d]
 Seat 2: DAVID B showed [7c 5d]
 
-PokerStars Hand #dZ9rjNrFLM0-0127: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13005s
+PokerStars Hand #dZ9rjNrFLM0-0129: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13005s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (18530000 in chips)
 Seat 2: DAVID C (18780000 in chips)
@@ -4096,7 +4163,7 @@ Board [Th 4d Ac 8d 2c]
 Seat 1: DAVID B showed [Ad 7c]
 Seat 2: DAVID C showed [Kc Jc]
 
-PokerStars Hand #dZ9rjNrFLM0-0128: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13119s
+PokerStars Hand #dZ9rjNrFLM0-0130: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13119s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (14380000 in chips)
 Seat 2: DAVID B (22930000 in chips)
@@ -4121,7 +4188,7 @@ Board [2c 8c Qc Qd 3c]
 Seat 1: DAVID C showed [7h 7c]
 Seat 2: DAVID B showed [Ah 8h]
 
-PokerStars Hand #dZ9rjNrFLM0-0129: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13314s
+PokerStars Hand #dZ9rjNrFLM0-0131: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13314s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (8150000 in chips)
 Seat 2: DAVID C (29150000 in chips)
@@ -4136,7 +4203,7 @@ DAVID B: folds
 Seat 1: DAVID B showed [9d 6s]
 Seat 2: DAVID C showed [Kd 3s]
 
-PokerStars Hand #dZ9rjNrFLM0-0130: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13339s
+PokerStars Hand #dZ9rjNrFLM0-0132: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13339s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (29350000 in chips)
 Seat 2: DAVID B (7950000 in chips)
@@ -4156,7 +4223,7 @@ Board [Qh 8d 2s]
 Seat 1: DAVID C showed [Kc 5h]
 Seat 2: DAVID B showed [8s 6d]
 
-PokerStars Hand #dZ9rjNrFLM0-0131: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13384s
+PokerStars Hand #dZ9rjNrFLM0-0133: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13384s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (8350000 in chips)
 Seat 2: DAVID C (28950000 in chips)
@@ -4173,7 +4240,7 @@ DAVID B: folds
 Seat 1: DAVID B showed [Qs 5h]
 Seat 2: DAVID C showed [Ad 7h]
 
-PokerStars Hand #dZ9rjNrFLM0-0132: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13417s
+PokerStars Hand #dZ9rjNrFLM0-0134: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13417s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (29350000 in chips)
 Seat 2: DAVID B (7950000 in chips)
@@ -4194,7 +4261,7 @@ Board [9d 9s Kh]
 Seat 1: DAVID C showed [8c 6s]
 Seat 2: DAVID B showed [Td 3d]
 
-PokerStars Hand #dZ9rjNrFLM0-0133: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13462s
+PokerStars Hand #dZ9rjNrFLM0-0135: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13462s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (6750000 in chips)
 Seat 2: DAVID C (30550000 in chips)
@@ -4215,7 +4282,7 @@ Board [Kd 9c 2h]
 Seat 1: DAVID B showed [Qs 3h]
 Seat 2: DAVID C showed [Ts 6d]
 
-PokerStars Hand #dZ9rjNrFLM0-0134: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13507s
+PokerStars Hand #dZ9rjNrFLM0-0136: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13507s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (29750000 in chips)
 Seat 2: DAVID B (7550000 in chips)
@@ -4243,7 +4310,7 @@ Board [3d Jh 2s As 9s]
 Seat 1: DAVID C showed [Jc 8d]
 Seat 2: DAVID B showed [4c 2d]
 
-PokerStars Hand #dZ9rjNrFLM0-0135: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13579s
+PokerStars Hand #dZ9rjNrFLM0-0137: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13579s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (5750000 in chips)
 Seat 2: DAVID C (31550000 in chips)
@@ -4264,7 +4331,7 @@ Board [6s 7c Jh 2c 9c]
 Seat 1: DAVID B showed [Ad Qs]
 Seat 2: DAVID C showed [Kd Qc]
 
-PokerStars Hand #dZ9rjNrFLM0-0136: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13687s
+PokerStars Hand #dZ9rjNrFLM0-0138: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13687s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (25400000 in chips)
 Seat 2: DAVID B (11900000 in chips)
@@ -4285,7 +4352,7 @@ Board [Th 6s Qh]
 Seat 1: DAVID C showed [8h 6d]
 Seat 2: DAVID B showed [9d 2s]
 
-PokerStars Hand #dZ9rjNrFLM0-0137: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13745s
+PokerStars Hand #dZ9rjNrFLM0-0139: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13745s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (10700000 in chips)
 Seat 2: DAVID C (26600000 in chips)
@@ -4302,7 +4369,7 @@ DAVID B: folds
 Seat 1: DAVID B showed [Qd 2d]
 Seat 2: DAVID C showed [Qh Qc]
 
-PokerStars Hand #dZ9rjNrFLM0-0138: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13788s
+PokerStars Hand #dZ9rjNrFLM0-0140: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13788s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (27400000 in chips)
 Seat 2: DAVID B (9900000 in chips)
@@ -4326,7 +4393,7 @@ Board [5h 4d Qs Ad]
 Seat 1: DAVID C showed [6c 4h]
 Seat 2: DAVID B showed [Jc 9s]
 
-PokerStars Hand #dZ9rjNrFLM0-0139: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13843s
+PokerStars Hand #dZ9rjNrFLM0-0141: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13843s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (8500000 in chips)
 Seat 2: DAVID C (28800000 in chips)
@@ -4343,7 +4410,7 @@ DAVID B: folds
 Seat 1: DAVID B showed [Jd 5d]
 Seat 2: DAVID C showed [Jh 3d]
 
-PokerStars Hand #dZ9rjNrFLM0-0140: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13897s
+PokerStars Hand #dZ9rjNrFLM0-0142: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13897s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (29200000 in chips)
 Seat 2: DAVID B (8100000 in chips)
@@ -4358,7 +4425,7 @@ DAVID B: folds
 Seat 1: DAVID C
 Seat 2: DAVID B showed [8h 2d]
 
-PokerStars Hand #dZ9rjNrFLM0-0141: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13930s
+PokerStars Hand #dZ9rjNrFLM0-0143: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13930s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID B (7300000 in chips)
 Seat 2: DAVID C (30000000 in chips)
@@ -4374,7 +4441,7 @@ DAVID C: folds
 Seat 1: DAVID B showed [Ad 7d]
 Seat 2: DAVID C showed [9s 2c]
 
-PokerStars Hand #dZ9rjNrFLM0-0142: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13958s
+PokerStars Hand #dZ9rjNrFLM0-0144: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13958s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DAVID C (29200000 in chips)
 Seat 2: DAVID B (8100000 in chips)

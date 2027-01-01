@@ -3141,7 +3141,30 @@ Board [Th 2h Kd 3h Qd]
 Seat 1: NICK showed [Jc 8d]
 Seat 2: DARIUS C showed [7d 2d]
 
-PokerStars Hand #3HhxbRkZXvw-0090: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12947s
+PokerStars Hand #3HhxbRkZXvw-0090: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12851s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: DARIUS C (25525000 in chips)
+Seat 2: NICK (9550000 in chips)
+NICK: posts the ante 400000
+DARIUS C: posts small blind 200000
+NICK: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to DARIUS C [Ks Ts]
+Dealt to NICK [4d 2d]
+DARIUS C: raises 1000000 to 1000000
+NICK: calls 600000
+*** FLOP *** [7h Jd 8d]
+NICK: checks
+DARIUS C: checks
+*** TURN *** [7h Jd 8d] [5d]
+NICK: bets 2000000
+DARIUS C: folds
+*** SUMMARY ***
+Board [7h Jd 8d 5d]
+Seat 1: DARIUS C showed [Ks Ts]
+Seat 2: NICK showed [4d 2d]
+
+PokerStars Hand #3HhxbRkZXvw-0091: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12947s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (10550000 in chips)
 Seat 2: DARIUS C (24525000 in chips)
@@ -3157,7 +3180,7 @@ DARIUS C: folds
 Seat 1: NICK showed [7s 5d]
 Seat 2: DARIUS C showed [9d 3c]
 
-PokerStars Hand #3HhxbRkZXvw-0091: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12990s
+PokerStars Hand #3HhxbRkZXvw-0092: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 12990s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (23725000 in chips)
 Seat 2: NICK (11350000 in chips)
@@ -3185,7 +3208,7 @@ Board [Kh Qs Ks Kd 3c]
 Seat 1: DARIUS C showed [5c 2c]
 Seat 2: NICK showed [Ts 3h]
 
-PokerStars Hand #3HhxbRkZXvw-0092: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13058s
+PokerStars Hand #3HhxbRkZXvw-0093: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13058s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (11750000 in chips)
 Seat 2: DARIUS C (23325000 in chips)
@@ -3212,7 +3235,7 @@ Board [Kc 3d 7d 9d 5d]
 Seat 1: NICK showed [Jc 5s]
 Seat 2: DARIUS C showed [Qh Jd]
 
-PokerStars Hand #3HhxbRkZXvw-0093: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13153s
+PokerStars Hand #3HhxbRkZXvw-0094: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13153s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (24725000 in chips)
 Seat 2: NICK (10350000 in chips)
@@ -3234,7 +3257,7 @@ Board [3s Ts Kd Qh 2d]
 Seat 1: DARIUS C showed [Ad Qc]
 Seat 2: NICK showed [Th Td]
 
-PokerStars Hand #3HhxbRkZXvw-0094: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13309s
+PokerStars Hand #3HhxbRkZXvw-0095: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13309s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (20300000 in chips)
 Seat 2: DARIUS C (14775000 in chips)
@@ -3259,7 +3282,7 @@ Board [4c Ad 3c 6d]
 Seat 1: NICK showed [Qd 5s]
 Seat 2: DARIUS C showed [Qc 4h]
 
-PokerStars Hand #3HhxbRkZXvw-0095: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13391s
+PokerStars Hand #3HhxbRkZXvw-0096: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13391s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (13075000 in chips)
 Seat 2: NICK (22000000 in chips)
@@ -3276,7 +3299,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [Th 9c]
 Seat 2: NICK showed [Qh 8d]
 
-PokerStars Hand #3HhxbRkZXvw-0096: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13459s
+PokerStars Hand #3HhxbRkZXvw-0097: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13459s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (22800000 in chips)
 Seat 2: DARIUS C (12275000 in chips)
@@ -3292,7 +3315,7 @@ DARIUS C: folds
 Seat 1: NICK showed [Ad 8s]
 Seat 2: DARIUS C showed [8d 3d]
 
-PokerStars Hand #3HhxbRkZXvw-0097: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13495s
+PokerStars Hand #3HhxbRkZXvw-0098: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13495s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (11475000 in chips)
 Seat 2: NICK (23600000 in chips)
@@ -3313,7 +3336,7 @@ Board [Ks 4h 5h]
 Seat 1: DARIUS C showed [Jh Ts]
 Seat 2: NICK showed [9s 8d]
 
-PokerStars Hand #3HhxbRkZXvw-0098: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13578s
+PokerStars Hand #3HhxbRkZXvw-0099: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13578s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (22400000 in chips)
 Seat 2: DARIUS C (12675000 in chips)
@@ -3340,7 +3363,7 @@ Board [Kh 9s 8d 8h 2h]
 Seat 1: NICK showed [9d 5d]
 Seat 2: DARIUS C showed [Jd 6d]
 
-PokerStars Hand #3HhxbRkZXvw-0099: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13670s
+PokerStars Hand #3HhxbRkZXvw-0100: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13670s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (10975000 in chips)
 Seat 2: NICK (24100000 in chips)
@@ -3355,7 +3378,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [Jh 4d]
 Seat 2: NICK showed [Th 8d]
 
-PokerStars Hand #3HhxbRkZXvw-0100: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13696s
+PokerStars Hand #3HhxbRkZXvw-0101: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13696s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (24300000 in chips)
 Seat 2: DARIUS C (10775000 in chips)
@@ -3381,7 +3404,7 @@ Board [5s 7s 9c Th 3c]
 Seat 1: NICK showed [Ad 4d]
 Seat 2: DARIUS C showed [Td 6s]
 
-PokerStars Hand #3HhxbRkZXvw-0101: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13780s
+PokerStars Hand #3HhxbRkZXvw-0102: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13780s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (11575000 in chips)
 Seat 2: NICK (23500000 in chips)
@@ -3396,7 +3419,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [Td 5h]
 Seat 2: NICK showed [3c 2c]
 
-PokerStars Hand #3HhxbRkZXvw-0102: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13810s
+PokerStars Hand #3HhxbRkZXvw-0103: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13810s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (23700000 in chips)
 Seat 2: DARIUS C (11375000 in chips)
@@ -3413,7 +3436,7 @@ NICK: folds
 Seat 1: NICK showed [Ad Td]
 Seat 2: DARIUS C showed [Qs 3d]
 
-PokerStars Hand #3HhxbRkZXvw-0103: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13895s
+PokerStars Hand #3HhxbRkZXvw-0104: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13895s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (12175000 in chips)
 Seat 2: NICK (22900000 in chips)
@@ -3433,7 +3456,7 @@ Board [9s Jd Ad]
 Seat 1: DARIUS C showed [Ks 4d]
 Seat 2: NICK showed [3d 2d]
 
-PokerStars Hand #3HhxbRkZXvw-0104: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13950s
+PokerStars Hand #3HhxbRkZXvw-0105: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 13950s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (23300000 in chips)
 Seat 2: DARIUS C (11775000 in chips)
@@ -3450,7 +3473,7 @@ NICK: folds
 Seat 1: NICK showed [9d 3s]
 Seat 2: DARIUS C showed [As Ad]
 
-PokerStars Hand #3HhxbRkZXvw-0105: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14000s
+PokerStars Hand #3HhxbRkZXvw-0106: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14000s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (12575000 in chips)
 Seat 2: NICK (22500000 in chips)
@@ -3466,7 +3489,7 @@ NICK: folds
 Seat 1: DARIUS C showed [Ah Kc]
 Seat 2: NICK showed [7h 4c]
 
-PokerStars Hand #3HhxbRkZXvw-0106: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14035s
+PokerStars Hand #3HhxbRkZXvw-0107: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14035s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (21700000 in chips)
 Seat 2: DARIUS C (13375000 in chips)
@@ -3494,7 +3517,7 @@ Board [Kd 5s 6s 2d 7s]
 Seat 1: NICK showed [Ah 9h]
 Seat 2: DARIUS C showed [Ac 9s]
 
-PokerStars Hand #3HhxbRkZXvw-0107: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14132s
+PokerStars Hand #3HhxbRkZXvw-0108: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14132s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (13175000 in chips)
 Seat 2: NICK (21900000 in chips)
@@ -3510,7 +3533,7 @@ NICK: folds
 Seat 1: DARIUS C showed [Qd Jc]
 Seat 2: NICK showed [Ks 5c]
 
-PokerStars Hand #3HhxbRkZXvw-0108: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14164s
+PokerStars Hand #3HhxbRkZXvw-0109: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14164s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (21100000 in chips)
 Seat 2: DARIUS C (13975000 in chips)
@@ -3539,7 +3562,7 @@ Board [5c Jc Ad 7h Ts]
 Seat 1: NICK showed [Jd 5h]
 Seat 2: DARIUS C showed [8c 5d]
 
-PokerStars Hand #3HhxbRkZXvw-0109: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14285s
+PokerStars Hand #3HhxbRkZXvw-0110: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14285s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (10475000 in chips)
 Seat 2: NICK (24600000 in chips)
@@ -3560,7 +3583,7 @@ Board [4c 5h Kh]
 Seat 1: DARIUS C showed [Qh Qd]
 Seat 2: NICK showed [Jd 6d]
 
-PokerStars Hand #3HhxbRkZXvw-0110: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14346s
+PokerStars Hand #3HhxbRkZXvw-0111: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14346s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (23800000 in chips)
 Seat 2: DARIUS C (11275000 in chips)
@@ -3576,7 +3599,7 @@ DARIUS C: folds
 Seat 1: NICK showed [Ac 3c]
 Seat 2: DARIUS C showed [7h 2c]
 
-PokerStars Hand #3HhxbRkZXvw-0111: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14383s
+PokerStars Hand #3HhxbRkZXvw-0112: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14383s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (10475000 in chips)
 Seat 2: NICK (24600000 in chips)
@@ -3600,7 +3623,7 @@ Board [2d Qd Jc 3d]
 Seat 1: DARIUS C showed [As Th]
 Seat 2: NICK showed [Ah 4d]
 
-PokerStars Hand #3HhxbRkZXvw-0112: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14558s
+PokerStars Hand #3HhxbRkZXvw-0113: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/400000) - video 14558s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (29100000 in chips)
 Seat 2: DARIUS C (5975000 in chips)
@@ -3615,7 +3638,7 @@ NICK: folds
 Seat 1: NICK showed [Qc 2s]
 Seat 2: DARIUS C showed [Tc 4h]
 
-PokerStars Hand #3HhxbRkZXvw-0113: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15027s
+PokerStars Hand #3HhxbRkZXvw-0114: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15027s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (29100000 in chips)
 Seat 2: DARIUS C (5975000 in chips)
@@ -3631,7 +3654,7 @@ DARIUS C: folds
 Seat 1: NICK showed [Qc 2h]
 Seat 2: DARIUS C showed [Jd 4h]
 
-PokerStars Hand #3HhxbRkZXvw-0114: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15062s
+PokerStars Hand #3HhxbRkZXvw-0115: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15062s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (4975000 in chips)
 Seat 2: NICK (30100000 in chips)
@@ -3646,7 +3669,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [Js 4d]
 Seat 2: NICK showed [Ks Qd]
 
-PokerStars Hand #3HhxbRkZXvw-0115: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15087s
+PokerStars Hand #3HhxbRkZXvw-0116: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15087s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (30300000 in chips)
 Seat 2: DARIUS C (4775000 in chips)
@@ -3661,7 +3684,7 @@ NICK: folds
 Seat 1: NICK showed [Th 4c]
 Seat 2: DARIUS C showed [6d 5s]
 
-PokerStars Hand #3HhxbRkZXvw-0116: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15120s
+PokerStars Hand #3HhxbRkZXvw-0117: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15120s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (4975000 in chips)
 Seat 2: NICK (30100000 in chips)
@@ -3676,7 +3699,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [Ts 3h]
 Seat 2: NICK showed [9d 5h]
 
-PokerStars Hand #3HhxbRkZXvw-0117: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15151s
+PokerStars Hand #3HhxbRkZXvw-0118: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15151s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (30300000 in chips)
 Seat 2: DARIUS C (4775000 in chips)
@@ -3692,7 +3715,7 @@ DARIUS C: folds
 Seat 1: NICK showed [Kc 3c]
 Seat 2: DARIUS C showed [Qc 4s]
 
-PokerStars Hand #3HhxbRkZXvw-0118: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15189s
+PokerStars Hand #3HhxbRkZXvw-0119: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15189s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (3775000 in chips)
 Seat 2: NICK (31300000 in chips)
@@ -3707,7 +3730,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [7h 5d]
 Seat 2: NICK showed [6s 2d]
 
-PokerStars Hand #3HhxbRkZXvw-0119: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15222s
+PokerStars Hand #3HhxbRkZXvw-0120: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15222s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (31500000 in chips)
 Seat 2: DARIUS C (3600000 in chips)
@@ -3727,7 +3750,7 @@ Board [4d Kd Ks 5s 9s]
 Seat 1: NICK showed [6h 2h]
 Seat 2: DARIUS C showed [Qc Jd]
 
-PokerStars Hand #3HhxbRkZXvw-0120: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15311s
+PokerStars Hand #3HhxbRkZXvw-0121: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15311s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (6700000 in chips)
 Seat 2: NICK (28400000 in chips)
@@ -3743,7 +3766,7 @@ NICK: folds
 Seat 1: DARIUS C showed [Kc 3h]
 Seat 2: NICK showed [9c 7c]
 
-PokerStars Hand #3HhxbRkZXvw-0121: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15346s
+PokerStars Hand #3HhxbRkZXvw-0122: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15346s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (7700000 in chips)
 Seat 2: NICK (27400000 in chips)
@@ -3760,7 +3783,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [Qc 7c]
 Seat 2: NICK showed [Kc 6d]
 
-PokerStars Hand #3HhxbRkZXvw-0122: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15412s
+PokerStars Hand #3HhxbRkZXvw-0123: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15412s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (7200000 in chips)
 Seat 2: NICK (27900000 in chips)
@@ -3776,7 +3799,7 @@ NICK: folds
 Seat 1: DARIUS C showed [Kh 8d]
 Seat 2: NICK showed [Kd 6h]
 
-PokerStars Hand #3HhxbRkZXvw-0123: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15444s
+PokerStars Hand #3HhxbRkZXvw-0124: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15444s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (26900000 in chips)
 Seat 2: DARIUS C (8200000 in chips)
@@ -3792,7 +3815,7 @@ DARIUS C: folds
 Seat 1: NICK showed [Ah 9s]
 Seat 2: DARIUS C showed [6h 4d]
 
-PokerStars Hand #3HhxbRkZXvw-0124: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15473s
+PokerStars Hand #3HhxbRkZXvw-0125: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15473s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (7200000 in chips)
 Seat 2: NICK (27900000 in chips)
@@ -3807,7 +3830,7 @@ DARIUS C: folds
 Seat 1: DARIUS C showed [9d 6h]
 Seat 2: NICK showed [Jh Jc]
 
-PokerStars Hand #3HhxbRkZXvw-0125: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15506s
+PokerStars Hand #3HhxbRkZXvw-0126: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15506s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: NICK (28100000 in chips)
 Seat 2: DARIUS C (7000000 in chips)
@@ -3823,7 +3846,7 @@ DARIUS C: folds
 Seat 1: NICK showed [Kh 2s]
 Seat 2: DARIUS C showed [5s 4c]
 
-PokerStars Hand #3HhxbRkZXvw-0126: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15551s
+PokerStars Hand #3HhxbRkZXvw-0127: Tournament #1, $250,000GTD EVEN BIGGER ONE Poker Tournament Final Table | TCH LIVE Dallas - Level I (200000/500000) - video 15551s
 Table 'tch' 9-max Seat #1 is the button
 Seat 1: DARIUS C (6000000 in chips)
 Seat 2: NICK (29100000 in chips)
