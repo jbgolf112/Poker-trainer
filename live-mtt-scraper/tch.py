@@ -127,6 +127,14 @@ def _dark_box(im, x0, x1, y):
     return (x0 + int(xs[0]), x0 + int(xs[-1])) if len(xs) > 60 and xs[-1] - xs[0] < 140 else None
 
 
+def _stack(txt):
+    """Panel stack: '8,470,000', or '8.47M' / '660K' on events that round it. '847M' has lost its point."""
+    m = re.fullmatch(r"(\d{1,2}[.,]\d{1,2}|\d{1,2})M|(\d{1,3}(?:[.,]\d)?)K", txt.strip().upper().replace(" ", ""))
+    if not m:
+        return _chips(txt)
+    return round(float((m.group(1) or m.group(2)).replace(",", ".")) * (1_000_000 if m.group(1) else 1_000))
+
+
 def read_counts(im, rd):
     """The chip-count panel: (hand number, one [seat, name, stack] per cell) or None. Long names
     scroll inside their cell, so a single frame may show only part of one."""
@@ -141,7 +149,7 @@ def read_counts(im, rd):
             out.append(None)  # past the last seat, or hidden behind a wipe
             continue
         m = re.match(r"\s*(\d{1,2})(?!\d)[\s.]*(.*)$", rd(("cc_name", i), im, (x + 4, 990, x + 188, 1028)))
-        stack = _chips(rd.until(_chips, ("cc_stack", i), im, (x + 6, 1036, x + 184, 1070)))
+        stack = _stack(rd.until(_stack, ("cc_stack", i), im, (x + 6, 1036, x + 184, 1070)))
         out.append([int(m.group(1)) if m else None, _name(m.group(2)) if m else "", stack])
     return no, out
 
@@ -260,9 +268,14 @@ def _drop_stale_labels(g):
 
 
 def _corrected(g):
-    """True when the pot went down mid-hand: the operator took back an action that was entered wrong."""
+    """True when the pot went down mid-hand: the operator took back an action that was entered wrong.
+    One last drop with a player all in is only the chips nobody could match going back."""
     pots = [p for p in _settled_pots(g) if p]
-    return any(b < a for a, b in zip(pots, pots[1:]))
+    drops = [k for k in range(1, len(pots)) if pots[k] < pots[k - 1]]
+    if not drops:
+        return False
+    allin = any(p["text"] and p["text"][1].startswith("ALL IN") for r in g for p in r["pods"])
+    return len(drops) > 1 or not allin or max(pots[drops[0]:]) > pots[drops[0]]
 
 
 def _orders(n):
