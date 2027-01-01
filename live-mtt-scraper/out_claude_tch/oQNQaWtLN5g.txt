@@ -1,0 +1,1274 @@
+PokerStars Hand #oQNQaWtLN5g-0001: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (25000/50000) - video 54s
+Table 'tch' 9-max Seat #7 is the button
+Seat 1: SIMON (930000 in chips)
+Seat 2: CHASE B (965000 in chips)
+Seat 3: JESSE J (955000 in chips)
+Seat 4: BRUCE (1360000 in chips)
+Seat 5: DANNY BOY (435000 in chips)
+Seat 6: KEITH (1885000 in chips)
+Seat 7: BJ (935000 in chips)
+Seat 8: ABRAHAM (1080000 in chips)
+Seat 9: NATALIA (1865000 in chips)
+NATALIA: posts the ante 50000
+ABRAHAM: posts small blind 25000
+NATALIA: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SIMON [8c 3d]
+Dealt to CHASE B [Jh Jd]
+Dealt to JESSE J [9d 4s]
+Dealt to DANNY BOY [Qc 8s]
+Dealt to KEITH [Td Tc]
+Dealt to BJ [9c 2h]
+Dealt to ABRAHAM [7c 5c]
+Dealt to NATALIA [Ts 2d]
+SIMON: folds
+CHASE B: raises 100000 to 100000
+JESSE J: folds
+BRUCE: calls 100000
+DANNY BOY: folds
+KEITH: folds
+BJ: folds
+ABRAHAM: folds
+NATALIA: folds
+*** FLOP *** [6c 6d 3c]
+CHASE B: checks
+BRUCE: checks
+*** TURN *** [6c 6d 3c] [Th]
+CHASE B: bets 175000
+BRUCE: calls 175000
+*** RIVER *** [6c 6d 3c Th] [Kh]
+CHASE B: bets 275000
+BRUCE: folds
+*** SUMMARY ***
+Board [6c 6d 3c Th Kh]
+Seat 1: SIMON showed [8c 3d]
+Seat 2: CHASE B showed [Jh Jd]
+Seat 3: JESSE J showed [9d 4s]
+Seat 4: BRUCE
+Seat 5: DANNY BOY showed [Qc 8s]
+Seat 6: KEITH showed [Td Tc]
+Seat 7: BJ showed [9c 2h]
+Seat 8: ABRAHAM showed [7c 5c]
+Seat 9: NATALIA showed [Ts 2d]
+
+PokerStars Hand #oQNQaWtLN5g-0002: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (25000/50000) - video 331s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JESSE J (955000 in chips)
+Seat 2: BRUCE (1085000 in chips)
+Seat 3: KEITH (1885000 in chips)
+Seat 4: BJ (1495000 in chips)
+Seat 5: ABRAHAM (1055000 in chips)
+Seat 6: NATALIA (1740000 in chips)
+Seat 7: SIMON (830000 in chips)
+Seat 8: CHASE B (1365000 in chips)
+CHASE B: posts the ante 50000
+SIMON: posts small blind 25000
+CHASE B: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JESSE J [Ac 3d]
+Dealt to BRUCE [Jd 8d]
+Dealt to KEITH [8h 5d]
+Dealt to BJ [Qc 7s]
+Dealt to NATALIA [Ad 9d]
+JESSE J: folds
+BRUCE: folds
+KEITH: raises 100000 to 100000
+BJ: folds
+ABRAHAM: folds
+NATALIA: folds
+SIMON: calls 75000
+CHASE B: folds
+*** FLOP *** [4s Td 6c]
+SIMON: checks
+KEITH: bets 100000
+SIMON: calls 100000
+*** TURN *** [4s Td 6c] [Qh]
+SIMON: checks
+KEITH: checks
+*** RIVER *** [4s Td 6c Qh] [Qd]
+SIMON: checks
+KEITH: checks
+SIMON: bets 630000 and is all-in
+KEITH: calls 630000
+*** SUMMARY ***
+Board [4s Td 6c Qh Qd]
+Seat 1: JESSE J showed [Ac 3d]
+Seat 2: BRUCE showed [Jd 8d]
+Seat 3: KEITH showed [8h 5d]
+Seat 4: BJ showed [Qc 7s]
+Seat 5: ABRAHAM
+Seat 6: NATALIA showed [Ad 9d]
+Seat 7: SIMON
+Seat 8: CHASE B
+
+PokerStars Hand #oQNQaWtLN5g-0003: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (25000/50000) - video 556s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BRUCE (1085000 in chips)
+Seat 2: KEITH (1935000 in chips)
+Seat 3: BJ (1495000 in chips)
+Seat 4: ABRAHAM (1055000 in chips)
+Seat 5: NATALIA (1740000 in chips)
+Seat 6: SIMON (880000 in chips)
+Seat 7: CHASE B (1265000 in chips)
+Seat 8: JESSE J (955000 in chips)
+JESSE J: posts the ante 50000
+CHASE B: posts small blind 25000
+JESSE J: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRUCE [6d 4c]
+Dealt to KEITH [Kh 7d]
+Dealt to BJ [8h 7c]
+Dealt to ABRAHAM [Th 9h]
+Dealt to NATALIA [As 8c]
+Dealt to SIMON [Ks 5s]
+Dealt to CHASE B [5d 2d]
+Dealt to JESSE J [Qd Js]
+BRUCE: folds
+KEITH: folds
+BJ: folds
+ABRAHAM: raises 100000 to 100000
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: calls 50000
+*** FLOP *** [Jd Qh 9s]
+JESSE J: checks
+ABRAHAM: bets 100000
+JESSE J: calls 100000
+*** TURN *** [Jd Qh 9s] [2s]
+JESSE J: bets 175000
+ABRAHAM: calls 175000
+*** RIVER *** [Jd Qh 9s 2s] [3c]
+JESSE J: bets 250000
+ABRAHAM: folds
+*** SUMMARY ***
+Board [Jd Qh 9s 2s 3c]
+Seat 1: BRUCE showed [6d 4c]
+Seat 2: KEITH showed [Kh 7d]
+Seat 3: BJ showed [8h 7c]
+Seat 4: ABRAHAM showed [Th 9h]
+Seat 5: NATALIA showed [As 8c]
+Seat 6: SIMON showed [Ks 5s]
+Seat 7: CHASE B showed [5d 2d]
+Seat 8: JESSE J showed [Qd Js]
+
+PokerStars Hand #oQNQaWtLN5g-0004: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (25000/50000) - video 767s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KEITH (1935000 in chips)
+Seat 2: BJ (1495000 in chips)
+Seat 3: ABRAHAM (680000 in chips)
+Seat 4: NATALIA (1740000 in chips)
+Seat 5: SIMON (880000 in chips)
+Seat 6: CHASE B (1240000 in chips)
+Seat 7: JESSE J (1355000 in chips)
+Seat 8: BRUCE (1085000 in chips)
+BRUCE: posts the ante 50000
+JESSE J: posts small blind 25000
+BRUCE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KEITH [Ts 9d]
+Dealt to BJ [Jc 3h]
+Dealt to NATALIA [Ks 2d]
+Dealt to SIMON [Ad Kd]
+Dealt to JESSE J [7s 7d]
+Dealt to BRUCE [9s 4h]
+KEITH: folds
+BJ: folds
+ABRAHAM: folds
+NATALIA: folds
+SIMON: raises 100000 to 100000
+CHASE B: calls 100000
+JESSE J: folds
+BRUCE: folds
+*** FLOP *** [3s Td 6s]
+SIMON: bets 75000
+CHASE B: raises 225000 to 225000
+SIMON: folds
+*** SUMMARY ***
+Board [3s Td 6s]
+Seat 1: KEITH showed [Ts 9d]
+Seat 2: BJ showed [Jc 3h]
+Seat 3: ABRAHAM
+Seat 4: NATALIA showed [Ks 2d]
+Seat 5: SIMON showed [Ad Kd]
+Seat 6: CHASE B
+Seat 7: JESSE J showed [7s 7d]
+Seat 8: BRUCE showed [9s 4h]
+
+PokerStars Hand #oQNQaWtLN5g-0005: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (25000/50000) - video 908s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BJ (1495000 in chips)
+Seat 2: ABRAHAM (680000 in chips)
+Seat 3: NATALIA (1740000 in chips)
+Seat 4: SIMON (705000 in chips)
+Seat 5: CHASE B (1540000 in chips)
+Seat 6: JESSE J (1330000 in chips)
+Seat 7: BRUCE (985000 in chips)
+Seat 8: KEITH (1935000 in chips)
+KEITH: posts the ante 50000
+BRUCE: posts small blind 25000
+KEITH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ABRAHAM [6h 3h]
+Dealt to SIMON [5d 2h]
+Dealt to JESSE J [9d 6d]
+Dealt to BRUCE [Jc Td]
+Dealt to KEITH [Jd 7h]
+BJ: folds
+ABRAHAM: folds
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: raises 125000 to 125000
+BRUCE: folds
+KEITH: folds
+*** SUMMARY ***
+Seat 1: BJ
+Seat 2: ABRAHAM showed [6h 3h]
+Seat 3: NATALIA
+Seat 4: SIMON showed [5d 2h]
+Seat 5: CHASE B
+Seat 6: JESSE J showed [9d 6d]
+Seat 7: BRUCE showed [Jc Td]
+Seat 8: KEITH showed [Jd 7h]
+
+PokerStars Hand #oQNQaWtLN5g-0006: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (25000/50000) - video 988s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: ABRAHAM (680000 in chips)
+Seat 2: NATALIA (1740000 in chips)
+Seat 3: SIMON (705000 in chips)
+Seat 4: CHASE B (1540000 in chips)
+Seat 5: JESSE J (1455000 in chips)
+Seat 6: BRUCE (960000 in chips)
+Seat 7: KEITH (1835000 in chips)
+Seat 8: BJ (1495000 in chips)
+BJ: posts the ante 50000
+KEITH: posts small blind 25000
+BJ: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ABRAHAM [As 7c]
+Dealt to NATALIA [5c 2d]
+Dealt to CHASE B [Ts 2c]
+Dealt to BRUCE [5s 3s]
+Dealt to KEITH [Qd 7s]
+Dealt to BJ [Kh 8c]
+ABRAHAM: raises 100000 to 100000
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: folds
+BRUCE: calls 100000
+KEITH: folds
+BJ: folds
+*** FLOP *** [Ks 4h 6c]
+ABRAHAM: checks
+BRUCE: bets 100000
+ABRAHAM: folds
+*** SUMMARY ***
+Board [Ks 4h 6c]
+Seat 1: ABRAHAM showed [As 7c]
+Seat 2: NATALIA showed [5c 2d]
+Seat 3: SIMON
+Seat 4: CHASE B showed [Ts 2c]
+Seat 5: JESSE J
+Seat 6: BRUCE showed [5s 3s]
+Seat 7: KEITH showed [Qd 7s]
+Seat 8: BJ showed [Kh 8c]
+
+PokerStars Hand #oQNQaWtLN5g-0007: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (25000/50000) - video 1065s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: NATALIA (1740000 in chips)
+Seat 2: SIMON (705000 in chips)
+Seat 3: CHASE B (1540000 in chips)
+Seat 4: JESSE J (1455000 in chips)
+Seat 5: BRUCE (1185000 in chips)
+Seat 6: KEITH (1810000 in chips)
+Seat 7: BJ (1395000 in chips)
+Seat 8: ABRAHAM (580000 in chips)
+ABRAHAM: posts the ante 50000
+BJ: posts small blind 25000
+ABRAHAM: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to NATALIA [8d 4h]
+Dealt to SIMON [Ah 3s]
+Dealt to CHASE B [Ac 6s]
+Dealt to JESSE J [6d 5s]
+Dealt to BRUCE [8h 7s]
+Dealt to KEITH [5h 5c]
+Dealt to BJ [As 9h]
+Dealt to ABRAHAM [4s 2h]
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: folds
+BRUCE: folds
+KEITH: raises 100000 to 100000
+BJ: raises 275000 to 275000
+ABRAHAM: folds
+KEITH: folds
+*** SUMMARY ***
+Seat 1: NATALIA showed [8d 4h]
+Seat 2: SIMON showed [Ah 3s]
+Seat 3: CHASE B showed [Ac 6s]
+Seat 4: JESSE J showed [6d 5s]
+Seat 5: BRUCE showed [8h 7s]
+Seat 6: KEITH showed [5h 5c]
+Seat 7: BJ showed [As 9h]
+Seat 8: ABRAHAM showed [4s 2h]
+
+PokerStars Hand #oQNQaWtLN5g-0008: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 1546s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: SIMON (705000 in chips)
+Seat 2: CHASE B (1540000 in chips)
+Seat 3: JESSE J (1455000 in chips)
+Seat 4: BRUCE (1185000 in chips)
+Seat 5: KEITH (1710000 in chips)
+Seat 6: BJ (1595000 in chips)
+Seat 7: ABRAHAM (480000 in chips)
+Seat 8: NATALIA (1740000 in chips)
+NATALIA: posts the ante 60000
+ABRAHAM: posts small blind 30000
+NATALIA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMON [9d 9c]
+Dealt to CHASE B [Tc 6d]
+Dealt to BRUCE [As Qc]
+Dealt to KEITH [Qd 5h]
+Dealt to BJ [Th 4c]
+Dealt to ABRAHAM [4h 2s]
+Dealt to NATALIA [Qh 7h]
+SIMON: raises 125000 to 125000
+CHASE B: folds
+JESSE J: folds
+BRUCE: raises 300000 to 300000
+KEITH: folds
+BJ: folds
+ABRAHAM: folds
+NATALIA: folds
+SIMON: raises 705000 to 705000 and is all-in
+BRUCE: calls 405000
+*** FLOP *** [5c Kd 5d]
+BRUCE: checks
+*** TURN *** [5c Kd 5d] [Jc]
+BRUCE: checks
+*** RIVER *** [5c Kd 5d Jc] [8s]
+BRUCE: checks
+*** SUMMARY ***
+Board [5c Kd 5d Jc 8s]
+Seat 1: SIMON showed [9d 9c]
+Seat 2: CHASE B showed [Tc 6d]
+Seat 3: JESSE J
+Seat 4: BRUCE showed [As Qc]
+Seat 5: KEITH showed [Qd 5h]
+Seat 6: BJ showed [Th 4c]
+Seat 7: ABRAHAM showed [4h 2s]
+Seat 8: NATALIA showed [Qh 7h]
+
+PokerStars Hand #oQNQaWtLN5g-0009: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 1850s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: JESSE J (1455000 in chips)
+Seat 2: BRUCE (1080000 in chips)
+Seat 3: KEITH (1710000 in chips)
+Seat 4: BJ (1595000 in chips)
+Seat 5: ABRAHAM (450000 in chips)
+Seat 6: NATALIA (1140000 in chips)
+Seat 7: SIMON (1440000 in chips)
+Seat 8: CHASE B (1540000 in chips)
+CHASE B: posts the ante 60000
+SIMON: posts small blind 30000
+CHASE B: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCE [Ah 4s]
+Dealt to KEITH [Tc 3d]
+Dealt to BJ [5s 3h]
+Dealt to ABRAHAM [Qc 5c]
+Dealt to NATALIA [9h 9d]
+Dealt to SIMON [Qd 5h]
+Dealt to CHASE B [Jh 8c]
+JESSE J: folds
+BRUCE: raises 120000 to 120000
+KEITH: folds
+BJ: folds
+ABRAHAM: folds
+NATALIA: raises 325000 to 325000
+SIMON: folds
+CHASE B: folds
+BRUCE: calls 205000
+*** FLOP *** [Jd Ts 3c]
+BRUCE: checks
+NATALIA: checks
+*** TURN *** [Jd Ts 3c] [7c]
+BRUCE: bets 755000 and is all-in
+NATALIA: folds
+*** SUMMARY ***
+Board [Jd Ts 3c 7c]
+Seat 1: JESSE J
+Seat 2: BRUCE showed [Ah 4s]
+Seat 3: KEITH showed [Tc 3d]
+Seat 4: BJ showed [5s 3h]
+Seat 5: ABRAHAM showed [Qc 5c]
+Seat 6: NATALIA showed [9h 9d]
+Seat 7: SIMON showed [Qd 5h]
+Seat 8: CHASE B showed [Jh 8c]
+
+PokerStars Hand #oQNQaWtLN5g-0010: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 2111s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: BRUCE (1555000 in chips)
+Seat 2: KEITH (1710000 in chips)
+Seat 3: BJ (1595000 in chips)
+Seat 4: ABRAHAM (450000 in chips)
+Seat 5: NATALIA (815000 in chips)
+Seat 6: SIMON (1410000 in chips)
+Seat 7: CHASE B (1420000 in chips)
+Seat 8: JESSE J (1455000 in chips)
+JESSE J: posts the ante 60000
+CHASE B: posts small blind 30000
+JESSE J: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRUCE [Jc Tc]
+Dealt to KEITH [9h 6s]
+Dealt to BJ [Ac 5c]
+Dealt to ABRAHAM [7h 4d]
+Dealt to NATALIA [9d 5d]
+Dealt to SIMON [Qh 5s]
+Dealt to CHASE B [Qc 8d]
+Dealt to JESSE J [Th Td]
+BRUCE: calls 60000
+KEITH: folds
+BJ: raises 160000 to 160000
+ABRAHAM: folds
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: calls 100000
+BRUCE: raises 560000 to 560000
+BJ: folds
+JESSE J: raises 1395000 to 1395000 and is all-in
+BRUCE: calls 835000
+*** FLOP *** [3c 4s 2d]
+BRUCE: checks
+*** TURN *** [3c 4s 2d] [3s]
+BRUCE: checks
+*** RIVER *** [3c 4s 2d 3s] [4c]
+BRUCE: checks
+*** SUMMARY ***
+Board [3c 4s 2d 3s 4c]
+Seat 1: BRUCE showed [Jc Tc]
+Seat 2: KEITH showed [9h 6s]
+Seat 3: BJ showed [Ac 5c]
+Seat 4: ABRAHAM showed [7h 4d]
+Seat 5: NATALIA showed [9d 5d]
+Seat 6: SIMON showed [Qh 5s]
+Seat 7: CHASE B showed [Qc 8d]
+Seat 8: JESSE J showed [Th Td]
+
+PokerStars Hand #oQNQaWtLN5g-0011: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 2468s
+Table 'tch' 9-max Seat #6 is the button
+Seat 1: KEITH (1710000 in chips)
+Seat 2: BJ (1435000 in chips)
+Seat 3: ABRAHAM (450000 in chips)
+Seat 4: NATALIA (815000 in chips)
+Seat 5: SIMON (1410000 in chips)
+Seat 6: CHASE B (1390000 in chips)
+Seat 7: JESSE J (3040000 in chips)
+Seat 8: BRUCE (160000 in chips)
+BRUCE: posts the ante 60000
+JESSE J: posts small blind 30000
+BRUCE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to KEITH [Th 7s]
+Dealt to BJ [6c 2s]
+Dealt to ABRAHAM [8h 8d]
+Dealt to NATALIA [4h 3d]
+Dealt to SIMON [Jh Td]
+Dealt to CHASE B [9s 4d]
+Dealt to JESSE J [Ad Jd]
+Dealt to BRUCE [Ks Kh]
+KEITH: folds
+BJ: folds
+ABRAHAM: raises 450000 to 450000 and is all-in
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: calls 420000
+BRUCE: calls 40000 and is all-in
+*** FLOP *** [3c As 9c]
+JESSE J: checks
+*** TURN *** [3c As 9c] [5h]
+JESSE J: checks
+*** RIVER *** [3c As 9c 5h] [7d]
+JESSE J: checks
+*** SUMMARY ***
+Board [3c As 9c 5h 7d]
+Seat 1: KEITH showed [Th 7s]
+Seat 2: BJ showed [6c 2s]
+Seat 3: ABRAHAM showed [8h 8d]
+Seat 4: NATALIA showed [4h 3d]
+Seat 5: SIMON showed [Jh Td]
+Seat 6: CHASE B showed [9s 4d]
+Seat 7: JESSE J showed [Ad Jd]
+Seat 8: BRUCE showed [Ks Kh]
+
+PokerStars Hand #oQNQaWtLN5g-0012: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 2662s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: NATALIA (815000 in chips)
+Seat 2: SIMON (1530000 in chips)
+Seat 3: CHASE B (1390000 in chips)
+Seat 4: JESSE J (3650000 in chips)
+Seat 5: KEITH (1590000 in chips)
+Seat 6: BJ (1435000 in chips)
+BJ: posts the ante 60000
+KEITH: posts small blind 30000
+BJ: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to NATALIA [9s 2c]
+Dealt to SIMON [Jd 7s]
+Dealt to CHASE B [7c 3h]
+Dealt to JESSE J [9d 9c]
+Dealt to KEITH [4s 2d]
+Dealt to BJ [Qc Ts]
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: raises 130000 to 130000
+KEITH: folds
+BJ: calls 70000
+*** FLOP *** [Kd 6s Ks]
+BJ: checks
+JESSE J: bets 100000
+BJ: calls 100000
+*** TURN *** [Kd 6s Ks] [Qd]
+BJ: checks
+JESSE J: checks
+*** RIVER *** [Kd 6s Ks Qd] [3d]
+BJ: bets 300000
+JESSE J: calls 300000
+*** SUMMARY ***
+Board [Kd 6s Ks Qd 3d]
+Seat 1: NATALIA showed [9s 2c]
+Seat 2: SIMON showed [Jd 7s]
+Seat 3: CHASE B showed [7c 3h]
+Seat 4: JESSE J showed [9d 9c]
+Seat 5: KEITH showed [4s 2d]
+Seat 6: BJ showed [Qc Ts]
+
+PokerStars Hand #oQNQaWtLN5g-0013: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 2842s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: SIMON (1530000 in chips)
+Seat 2: CHASE B (1390000 in chips)
+Seat 3: JESSE J (3120000 in chips)
+Seat 4: KEITH (1560000 in chips)
+Seat 5: BJ (1995000 in chips)
+Seat 6: NATALIA (815000 in chips)
+NATALIA: posts the ante 60000
+BJ: posts small blind 30000
+NATALIA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SIMON [8s 6h]
+Dealt to CHASE B [Kd 9c]
+Dealt to KEITH [3h 3c]
+Dealt to BJ [Jc 2d]
+Dealt to NATALIA [8h 8c]
+SIMON: folds
+JESSE J: folds
+NATALIA: checks
+CHASE B: raises 125000 to 125000
+KEITH: folds
+BJ: folds
+NATALIA: raises 755000 to 755000 and is all-in
+CHASE B: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [8s 6h]
+Seat 2: CHASE B showed [Kd 9c]
+Seat 3: JESSE J
+Seat 4: KEITH showed [3h 3c]
+Seat 5: BJ showed [Jc 2d]
+Seat 6: NATALIA showed [8h 8c]
+
+PokerStars Hand #oQNQaWtLN5g-0014: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 2921s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: CHASE B (1265000 in chips)
+Seat 2: JESSE J (3120000 in chips)
+Seat 3: KEITH (1560000 in chips)
+Seat 4: BJ (1965000 in chips)
+Seat 5: NATALIA (970000 in chips)
+Seat 6: SIMON (1530000 in chips)
+SIMON: posts the ante 60000
+NATALIA: posts small blind 30000
+SIMON: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to CHASE B [Ts 7c]
+Dealt to JESSE J [3h 3d]
+Dealt to KEITH [8s 6h]
+Dealt to BJ [6c 5d]
+Dealt to NATALIA [Qd 9h]
+Dealt to SIMON [Kc 4c]
+CHASE B: folds
+JESSE J: raises 135000 to 135000
+KEITH: folds
+BJ: folds
+NATALIA: folds
+SIMON: calls 75000
+*** FLOP *** [Qc 9c Jd]
+SIMON: checks
+JESSE J: bets 115000
+SIMON: raises 1335000 to 1335000 and is all-in
+JESSE J: folds
+*** SUMMARY ***
+Board [Qc 9c Jd]
+Seat 1: CHASE B showed [Ts 7c]
+Seat 2: JESSE J showed [3h 3d]
+Seat 3: KEITH showed [8s 6h]
+Seat 4: BJ showed [6c 5d]
+Seat 5: NATALIA showed [Qd 9h]
+Seat 6: SIMON showed [Kc 4c]
+
+PokerStars Hand #oQNQaWtLN5g-0015: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 3080s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JESSE J (2870000 in chips)
+Seat 2: KEITH (1560000 in chips)
+Seat 3: BJ (1965000 in chips)
+Seat 4: NATALIA (940000 in chips)
+Seat 5: SIMON (1810000 in chips)
+Seat 6: CHASE B (1265000 in chips)
+CHASE B: posts the ante 60000
+SIMON: posts small blind 30000
+CHASE B: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JESSE J [Kc 7c]
+Dealt to KEITH [6s 2s]
+Dealt to BJ [6h 3d]
+Dealt to NATALIA [7h 6c]
+Dealt to SIMON [Qs Qh]
+Dealt to CHASE B [Jc 9h]
+JESSE J: folds
+KEITH: folds
+BJ: folds
+NATALIA: folds
+SIMON: calls 30000
+CHASE B: checks
+*** FLOP *** [2d Ah 5d]
+SIMON: checks
+CHASE B: bets 125000
+SIMON: raises 375000 to 375000
+CHASE B: raises 1145000 to 1145000 and is all-in
+SIMON: folds
+*** SUMMARY ***
+Board [2d Ah 5d]
+Seat 1: JESSE J showed [Kc 7c]
+Seat 2: KEITH showed [6s 2s]
+Seat 3: BJ showed [6h 3d]
+Seat 4: NATALIA showed [7h 6c]
+Seat 5: SIMON showed [Qs Qh]
+Seat 6: CHASE B showed [Jc 9h]
+
+PokerStars Hand #oQNQaWtLN5g-0016: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (30000/60000) - video 3251s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: KEITH (1560000 in chips)
+Seat 2: BJ (1965000 in chips)
+Seat 3: NATALIA (940000 in chips)
+Seat 4: SIMON (1375000 in chips)
+Seat 5: CHASE B (1700000 in chips)
+Seat 6: JESSE J (2870000 in chips)
+JESSE J: posts the ante 60000
+CHASE B: posts small blind 30000
+JESSE J: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BJ [Kd 4h]
+Dealt to CHASE B [2h 2d]
+Dealt to JESSE J [Jc 6s]
+KEITH: folds
+BJ: folds
+NATALIA: folds
+SIMON: folds
+CHASE B: calls 30000
+JESSE J: checks
+*** FLOP *** [8h 4s Ac]
+CHASE B: checks
+JESSE J: checks
+*** TURN *** [8h 4s Ac] [3h]
+CHASE B: checks
+JESSE J: checks
+*** RIVER *** [8h 4s Ac 3h] [9c]
+CHASE B: checks
+JESSE J: checks
+*** SUMMARY ***
+Board [8h 4s Ac 3h 9c]
+Seat 1: KEITH
+Seat 2: BJ showed [Kd 4h]
+Seat 3: NATALIA
+Seat 4: SIMON
+Seat 5: CHASE B showed [2h 2d]
+Seat 6: JESSE J showed [Jc 6s]
+
+PokerStars Hand #oQNQaWtLN5g-0017: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3417s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: NATALIA (940000 in chips)
+Seat 2: SIMON (1575000 in chips)
+Seat 3: CHASE B (1820000 in chips)
+Seat 4: JESSE J (2710000 in chips)
+Seat 5: KEITH (1400000 in chips)
+Seat 6: BJ (1965000 in chips)
+BJ: posts the ante 80000
+KEITH: posts small blind 40000
+BJ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NATALIA [5s 5h]
+Dealt to SIMON [Ah 7h]
+Dealt to CHASE B [Td 7s]
+Dealt to KEITH [Ks Qc]
+Dealt to BJ [As 2c]
+NATALIA: raises 940000 to 940000 and is all-in
+SIMON: folds
+CHASE B: folds
+JESSE J: folds
+KEITH: folds
+BJ: folds
+*** SUMMARY ***
+Seat 1: NATALIA showed [5s 5h]
+Seat 2: SIMON showed [Ah 7h]
+Seat 3: CHASE B showed [Td 7s]
+Seat 4: JESSE J
+Seat 5: KEITH showed [Ks Qc]
+Seat 6: BJ showed [As 2c]
+
+PokerStars Hand #oQNQaWtLN5g-0018: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3532s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: SIMON (1575000 in chips)
+Seat 2: CHASE B (1820000 in chips)
+Seat 3: JESSE J (2710000 in chips)
+Seat 4: KEITH (1360000 in chips)
+Seat 5: BJ (1805000 in chips)
+Seat 6: NATALIA (1125000 in chips)
+NATALIA: posts the ante 80000
+BJ: posts small blind 40000
+NATALIA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMON [9d 2h]
+Dealt to CHASE B [Qs 6s]
+Dealt to KEITH [Ts 9c]
+Dealt to BJ [Qc 9h]
+Dealt to NATALIA [9s 4d]
+SIMON: folds
+CHASE B: folds
+JESSE J: folds
+KEITH: folds
+BJ: raises 1050000 to 1050000
+NATALIA: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [9d 2h]
+Seat 2: CHASE B showed [Qs 6s]
+Seat 3: JESSE J
+Seat 4: KEITH showed [Ts 9c]
+Seat 5: BJ showed [Qc 9h]
+Seat 6: NATALIA showed [9s 4d]
+
+PokerStars Hand #oQNQaWtLN5g-0019: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3603s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: CHASE B (1820000 in chips)
+Seat 2: JESSE J (2710000 in chips)
+Seat 3: KEITH (1360000 in chips)
+Seat 4: BJ (1955000 in chips)
+Seat 5: NATALIA (965000 in chips)
+Seat 6: SIMON (1575000 in chips)
+SIMON: posts the ante 80000
+NATALIA: posts small blind 40000
+SIMON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to CHASE B [Jh 4d]
+Dealt to JESSE J [9d 6c]
+Dealt to KEITH [Kh Kd]
+Dealt to BJ [Qs 8c]
+Dealt to NATALIA [5d 2h]
+Dealt to SIMON [8s 4h]
+CHASE B: folds
+JESSE J: folds
+KEITH: raises 175000 to 175000
+BJ: folds
+NATALIA: folds
+SIMON: folds
+*** SUMMARY ***
+Seat 1: CHASE B showed [Jh 4d]
+Seat 2: JESSE J showed [9d 6c]
+Seat 3: KEITH showed [Kh Kd]
+Seat 4: BJ showed [Qs 8c]
+Seat 5: NATALIA showed [5d 2h]
+Seat 6: SIMON showed [8s 4h]
+
+PokerStars Hand #oQNQaWtLN5g-0020: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 3671s
+Table 'tch' 9-max Seat #4 is the button
+Seat 1: JESSE J (2710000 in chips)
+Seat 2: KEITH (1560000 in chips)
+Seat 3: BJ (1955000 in chips)
+Seat 4: NATALIA (925000 in chips)
+Seat 5: SIMON (1415000 in chips)
+Seat 6: CHASE B (1820000 in chips)
+CHASE B: posts the ante 80000
+SIMON: posts small blind 40000
+CHASE B: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JESSE J [4h 3c]
+Dealt to KEITH [8s 5s]
+Dealt to BJ [Jc 3h]
+Dealt to NATALIA [Kh 7h]
+Dealt to SIMON [Kd Qd]
+Dealt to CHASE B [Qc 2c]
+JESSE J: folds
+KEITH: folds
+BJ: folds
+NATALIA: raises 925000 to 925000 and is all-in
+SIMON: raises 1415000 to 1415000 and is all-in
+CHASE B: folds
+*** FLOP *** [8h 7c Tc]
+*** TURN *** [8h 7c Tc] [2h]
+*** RIVER *** [8h 7c Tc 2h] [2d]
+*** SUMMARY ***
+Board [8h 7c Tc 2h 2d]
+Seat 1: JESSE J showed [4h 3c]
+Seat 2: KEITH showed [8s 5s]
+Seat 3: BJ showed [Jc 3h]
+Seat 4: NATALIA showed [Kh 7h]
+Seat 5: SIMON showed [Kd Qd]
+Seat 6: CHASE B showed [Qc 2c]
+
+PokerStars Hand #oQNQaWtLN5g-0021: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4047s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: NATALIA (2000000 in chips)
+Seat 2: SIMON (475000 in chips)
+Seat 3: CHASE B (1620000 in chips)
+Seat 4: JESSE J (4280000 in chips)
+Seat 5: BJ (1955000 in chips)
+BJ: posts the ante 80000
+JESSE J: posts small blind 40000
+BJ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NATALIA [Jd 2c]
+Dealt to SIMON [Ah Ac]
+Dealt to CHASE B [Kd 4d]
+Dealt to JESSE J [Kc 8s]
+Dealt to BJ [5d 3s]
+NATALIA: folds
+SIMON: raises 475000 to 475000 and is all-in
+CHASE B: folds
+JESSE J: folds
+BJ: folds
+*** SUMMARY ***
+Seat 1: NATALIA showed [Jd 2c]
+Seat 2: SIMON showed [Ah Ac]
+Seat 3: CHASE B showed [Kd 4d]
+Seat 4: JESSE J showed [Kc 8s]
+Seat 5: BJ showed [5d 3s]
+
+PokerStars Hand #oQNQaWtLN5g-0022: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4103s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SIMON (675000 in chips)
+Seat 2: CHASE B (1620000 in chips)
+Seat 3: JESSE J (4240000 in chips)
+Seat 4: BJ (1795000 in chips)
+Seat 5: NATALIA (2000000 in chips)
+NATALIA: posts the ante 80000
+BJ: posts small blind 40000
+NATALIA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMON [Th 2c]
+Dealt to CHASE B [Kc Jd]
+Dealt to JESSE J [Qs 3s]
+Dealt to BJ [8s 4c]
+Dealt to NATALIA [As 7h]
+SIMON: folds
+CHASE B: raises 175000 to 175000
+JESSE J: folds
+BJ: folds
+NATALIA: calls 95000
+*** FLOP *** [Ts 6c Jc]
+NATALIA: checks
+CHASE B: bets 175000
+NATALIA: folds
+*** SUMMARY ***
+Board [Ts 6c Jc]
+Seat 1: SIMON showed [Th 2c]
+Seat 2: CHASE B showed [Kc Jd]
+Seat 3: JESSE J showed [Qs 3s]
+Seat 4: BJ showed [8s 4c]
+Seat 5: NATALIA showed [As 7h]
+
+PokerStars Hand #oQNQaWtLN5g-0023: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4243s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JESSE J (4240000 in chips)
+Seat 2: BJ (1755000 in chips)
+Seat 3: NATALIA (1705000 in chips)
+Seat 4: SIMON (715000 in chips)
+Seat 5: CHASE B (1895000 in chips)
+CHASE B: posts the ante 80000
+SIMON: posts small blind 40000
+CHASE B: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JESSE J [Ks 5h]
+Dealt to BJ [8h 3h]
+Dealt to NATALIA [9c 6h]
+JESSE J: folds
+BJ: folds
+NATALIA: folds
+SIMON: folds
+*** SUMMARY ***
+Seat 1: JESSE J showed [Ks 5h]
+Seat 2: BJ showed [8h 3h]
+Seat 3: NATALIA showed [9c 6h]
+Seat 4: SIMON
+Seat 5: CHASE B
+
+PokerStars Hand #oQNQaWtLN5g-0024: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4280s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: BJ (1755000 in chips)
+Seat 2: NATALIA (1705000 in chips)
+Seat 3: SIMON (675000 in chips)
+Seat 4: CHASE B (1935000 in chips)
+Seat 5: JESSE J (4240000 in chips)
+JESSE J: posts the ante 80000
+CHASE B: posts small blind 40000
+JESSE J: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BJ [Qc 2c]
+Dealt to NATALIA [Jh 2d]
+Dealt to SIMON [Ad 3h]
+Dealt to CHASE B [Kc 5c]
+Dealt to JESSE J [Qh 9h]
+BJ: folds
+NATALIA: folds
+SIMON: raises 675000 to 675000 and is all-in
+CHASE B: folds
+JESSE J: folds
+*** SUMMARY ***
+Seat 1: BJ showed [Qc 2c]
+Seat 2: NATALIA showed [Jh 2d]
+Seat 3: SIMON showed [Ad 3h]
+Seat 4: CHASE B showed [Kc 5c]
+Seat 5: JESSE J showed [Qh 9h]
+
+PokerStars Hand #oQNQaWtLN5g-0025: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4339s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: NATALIA (1705000 in chips)
+Seat 2: SIMON (875000 in chips)
+Seat 3: CHASE B (1895000 in chips)
+Seat 4: JESSE J (4080000 in chips)
+Seat 5: BJ (1755000 in chips)
+BJ: posts the ante 80000
+JESSE J: posts small blind 40000
+BJ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NATALIA [7c 3h]
+Dealt to SIMON [4h 2h]
+Dealt to CHASE B [5d 3s]
+Dealt to BJ [7h 6h]
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: folds
+*** SUMMARY ***
+Seat 1: NATALIA showed [7c 3h]
+Seat 2: SIMON showed [4h 2h]
+Seat 3: CHASE B showed [5d 3s]
+Seat 4: JESSE J
+Seat 5: BJ showed [7h 6h]
+
+PokerStars Hand #oQNQaWtLN5g-0026: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4385s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SIMON (875000 in chips)
+Seat 2: CHASE B (1895000 in chips)
+Seat 3: JESSE J (4040000 in chips)
+Seat 4: BJ (1795000 in chips)
+Seat 5: NATALIA (1705000 in chips)
+NATALIA: posts the ante 80000
+BJ: posts small blind 40000
+NATALIA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMON [8c 3h]
+Dealt to CHASE B [7c 6s]
+Dealt to JESSE J [6c 4h]
+Dealt to BJ [Jd 5c]
+Dealt to NATALIA [Ac 6d]
+SIMON: folds
+CHASE B: folds
+JESSE J: folds
+BJ: calls 40000
+NATALIA: checks
+*** FLOP *** [6h 2d 8d]
+BJ: checks
+NATALIA: bets 100000
+BJ: folds
+*** SUMMARY ***
+Board [6h 2d 8d]
+Seat 1: SIMON showed [8c 3h]
+Seat 2: CHASE B showed [7c 6s]
+Seat 3: JESSE J showed [6c 4h]
+Seat 4: BJ showed [Jd 5c]
+Seat 5: NATALIA showed [Ac 6d]
+
+PokerStars Hand #oQNQaWtLN5g-0027: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4471s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: CHASE B (1895000 in chips)
+Seat 2: JESSE J (4040000 in chips)
+Seat 3: BJ (1715000 in chips)
+Seat 4: NATALIA (1785000 in chips)
+Seat 5: SIMON (875000 in chips)
+SIMON: posts the ante 80000
+NATALIA: posts small blind 40000
+SIMON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to CHASE B [Ah Jh]
+Dealt to JESSE J [7d 5h]
+Dealt to BJ [6h 2s]
+Dealt to NATALIA [5s 3c]
+Dealt to SIMON [Th 4c]
+CHASE B: raises 160000 to 160000
+JESSE J: folds
+BJ: folds
+NATALIA: folds
+SIMON: calls 80000
+*** FLOP *** [3d 9h 4s]
+SIMON: bets 635000 and is all-in
+CHASE B: calls 635000
+*** TURN *** [3d 9h 4s] [2h]
+CHASE B: checks
+*** RIVER *** [3d 9h 4s 2h] [Qc]
+CHASE B: checks
+*** SUMMARY ***
+Board [3d 9h 4s 2h Qc]
+Seat 1: CHASE B showed [Ah Jh]
+Seat 2: JESSE J showed [7d 5h]
+Seat 3: BJ showed [6h 2s]
+Seat 4: NATALIA showed [5s 3c]
+Seat 5: SIMON showed [Th 4c]
+
+PokerStars Hand #oQNQaWtLN5g-0028: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4646s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: JESSE J (4040000 in chips)
+Seat 2: BJ (1715000 in chips)
+Seat 3: NATALIA (1745000 in chips)
+Seat 4: SIMON (1710000 in chips)
+Seat 5: CHASE B (1100000 in chips)
+CHASE B: posts the ante 80000
+SIMON: posts small blind 40000
+CHASE B: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BJ [7d 6h]
+Dealt to SIMON [Jh Ts]
+Dealt to CHASE B [Js Jc]
+JESSE J: folds
+BJ: folds
+NATALIA: folds
+SIMON: raises 200000 to 200000
+CHASE B: raises 1020000 to 1020000 and is all-in
+SIMON: folds
+*** SUMMARY ***
+Seat 1: JESSE J
+Seat 2: BJ showed [7d 6h]
+Seat 3: NATALIA
+Seat 4: SIMON showed [Jh Ts]
+Seat 5: CHASE B showed [Js Jc]
+
+PokerStars Hand #oQNQaWtLN5g-0029: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4707s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: BJ (1715000 in chips)
+Seat 2: NATALIA (1745000 in chips)
+Seat 3: SIMON (1510000 in chips)
+Seat 4: CHASE B (1300000 in chips)
+Seat 5: JESSE J (4040000 in chips)
+JESSE J: posts the ante 80000
+CHASE B: posts small blind 40000
+JESSE J: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NATALIA [As 5d]
+Dealt to SIMON [7h 3d]
+Dealt to CHASE B [Jc 3c]
+Dealt to JESSE J [Th 8c]
+BJ: folds
+NATALIA: raises 180000 to 180000
+SIMON: folds
+CHASE B: folds
+JESSE J: calls 100000
+*** FLOP *** [4s Ks 2h]
+JESSE J: checks
+NATALIA: bets 100000
+JESSE J: raises 250000 to 250000
+NATALIA: folds
+*** SUMMARY ***
+Board [4s Ks 2h]
+Seat 1: BJ
+Seat 2: NATALIA showed [As 5d]
+Seat 3: SIMON showed [7h 3d]
+Seat 4: CHASE B showed [Jc 3c]
+Seat 5: JESSE J showed [Th 8c]
+
+PokerStars Hand #oQNQaWtLN5g-0030: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4889s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: NATALIA (1465000 in chips)
+Seat 2: SIMON (1510000 in chips)
+Seat 3: CHASE B (1260000 in chips)
+Seat 4: JESSE J (4360000 in chips)
+Seat 5: BJ (1715000 in chips)
+BJ: posts the ante 80000
+JESSE J: posts small blind 40000
+BJ: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to NATALIA [Qh 8h]
+Dealt to SIMON [7s 3s]
+Dealt to CHASE B [5h 4s]
+Dealt to BJ [Ac Th]
+NATALIA: folds
+SIMON: folds
+CHASE B: folds
+JESSE J: folds
+*** SUMMARY ***
+Seat 1: NATALIA showed [Qh 8h]
+Seat 2: SIMON showed [7s 3s]
+Seat 3: CHASE B showed [5h 4s]
+Seat 4: JESSE J
+Seat 5: BJ showed [Ac Th]
+
+PokerStars Hand #oQNQaWtLN5g-0031: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4930s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: SIMON (1510000 in chips)
+Seat 2: CHASE B (1260000 in chips)
+Seat 3: JESSE J (4320000 in chips)
+Seat 4: BJ (1755000 in chips)
+Seat 5: NATALIA (1465000 in chips)
+NATALIA: posts the ante 80000
+BJ: posts small blind 40000
+NATALIA: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SIMON [Kh 6d]
+Dealt to CHASE B [Qs Tc]
+Dealt to JESSE J [Ks 6c]
+Dealt to BJ [Kd 7c]
+Dealt to NATALIA [4c 3h]
+SIMON: folds
+CHASE B: raises 180000 to 180000
+JESSE J: folds
+BJ: folds
+NATALIA: folds
+*** SUMMARY ***
+Seat 1: SIMON showed [Kh 6d]
+Seat 2: CHASE B showed [Qs Tc]
+Seat 3: JESSE J showed [Ks 6c]
+Seat 4: BJ showed [Kd 7c]
+Seat 5: NATALIA showed [4c 3h]
+
+PokerStars Hand #oQNQaWtLN5g-0032: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (40000/80000) - video 4983s
+Table 'tch' 9-max Seat #3 is the button
+Seat 1: CHASE B (1460000 in chips)
+Seat 2: JESSE J (4320000 in chips)
+Seat 3: BJ (1715000 in chips)
+Seat 4: NATALIA (1305000 in chips)
+Seat 5: SIMON (1510000 in chips)
+SIMON: posts the ante 80000
+NATALIA: posts small blind 40000
+SIMON: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to CHASE B [8s 7h]
+Dealt to JESSE J [Ks Ts]
+Dealt to BJ [6s 3c]
+Dealt to NATALIA [9d 7d]
+Dealt to SIMON [Kh 6c]
+CHASE B: folds
+JESSE J: raises 200000 to 200000
+BJ: folds
+NATALIA: folds
+SIMON: calls 120000
+*** FLOP *** [9s Kd 7c]
+SIMON: checks
+JESSE J: checks
+*** TURN *** [9s Kd 7c] [Kc]
+SIMON: checks
+JESSE J: bets 135000
+SIMON: raises 500000 to 500000
+JESSE J: raises 1230000 to 1230000 and is all-in
+SIMON: calls 730000 and is all-in
+*** RIVER *** [9s Kd 7c Kc] [2d]
+*** SUMMARY ***
+Board [9s Kd 7c Kc 2d]
+Seat 1: CHASE B showed [8s 7h]
+Seat 2: JESSE J showed [Ks Ts]
+Seat 3: BJ showed [6s 3c]
+Seat 4: NATALIA showed [9d 7d]
+Seat 5: SIMON showed [Kh 6c]
+
+PokerStars Hand #oQNQaWtLN5g-0033: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (50000/100000) - video 5216s
+Table 'tch' 9-max Seat #2 is the button
+Seat 1: BJ (1715000 in chips)
+Seat 2: NATALIA (1465000 in chips)
+Seat 3: CHASE B (1260000 in chips)
+Seat 4: JESSE J (5870000 in chips)
+JESSE J: posts the ante 100000
+CHASE B: posts small blind 50000
+JESSE J: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BJ [Th 7s]
+Dealt to NATALIA [Ah Kd]
+Dealt to CHASE B [Ac 5d]
+Dealt to JESSE J [Qc 2h]
+BJ: folds
+NATALIA: raises 250000 to 250000
+CHASE B: raises 1260000 to 1260000 and is all-in
+JESSE J: folds
+NATALIA: calls 1010000
+NATALIA: raises 1465000 to 1465000 and is all-in
+*** FLOP *** [9c As 3h]
+*** TURN *** [9c As 3h] [Ks]
+*** RIVER *** [9c As 3h Ks] [5h]
+*** SUMMARY ***
+Board [9c As 3h Ks 5h]
+Seat 1: BJ showed [Th 7s]
+Seat 2: NATALIA showed [Ah Kd]
+Seat 3: CHASE B showed [Ac 5d]
+Seat 4: JESSE J showed [Qc 2h]
+
+PokerStars Hand #oQNQaWtLN5g-0034: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (50000/100000) - video 5386s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: NATALIA (2930000 in chips)
+Seat 2: JESSE J (5670000 in chips)
+Seat 3: BJ (1715000 in chips)
+BJ: posts the ante 100000
+JESSE J: posts small blind 50000
+BJ: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to NATALIA [Th 7s]
+Dealt to JESSE J [6d 5d]
+Dealt to BJ [4h 2d]
+NATALIA: folds
+JESSE J: raises 250000 to 250000
+BJ: folds
+*** SUMMARY ***
+Seat 1: NATALIA showed [Th 7s]
+Seat 2: JESSE J showed [6d 5d]
+Seat 3: BJ showed [4h 2d]
+
+PokerStars Hand #oQNQaWtLN5g-0035: Tournament #1, $100,000GTD Trailblazer Warm-Up Final Table | TCH LIVE Dallas - Level I (50000/100000) - video 5428s
+Table 'tch' 9-max Seat #1 is the button
+Seat 1: JESSE J (5870000 in chips)
+Seat 2: BJ (1515000 in chips)
+Seat 3: NATALIA (2930000 in chips)
+NATALIA: posts the ante 100000
+BJ: posts small blind 50000
+NATALIA: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JESSE J [Kd 7h]
+Dealt to BJ [Ac 6d]
+Dealt to NATALIA [As Jc]
+JESSE J: folds
+BJ: calls 50000
+NATALIA: raises 325000 to 325000
+BJ: raises 1515000 to 1515000 and is all-in
+NATALIA: calls 1190000
+*** FLOP *** [Js 8c 4d]
+NATALIA: checks
+*** TURN *** [Js 8c 4d] [Th]
+NATALIA: checks
+*** RIVER *** [Js 8c 4d Th] [Qc]
+NATALIA: checks
+*** SUMMARY ***
+Board [Js 8c 4d Th Qc]
+Seat 1: JESSE J showed [Kd 7h]
+Seat 2: BJ showed [Ac 6d]
+Seat 3: NATALIA showed [As Jc]
+
