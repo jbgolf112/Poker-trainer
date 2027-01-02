@@ -1,18 +1,17 @@
 {
- "updated": "2027-01-02T02:38:26-07:00",
+ "updated": "2027-01-02T02:49:49-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 34,
+  "done": 35,
   "extracting": 1,
-  "downloaded": 1,
-  "downloading": 1,
-  "pending": 10
+  "downloaded": 2,
+  "pending": 9
  },
  "overall": {
-  "streams_done": 34,
-  "hours_scraped": 152.44,
+  "streams_done": 35,
+  "hours_scraped": 156.3,
   "hands_exported": 2989,
   "hands_parsed_ok": 2989,
   "headers_ok": 2989,
@@ -20,7 +19,7 @@
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.61,
+  "hands_per_video_hour": 19.12,
   "streets": {
    "flop": 1508,
    "turn": 1010,
@@ -50,8 +49,8 @@
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 30,
-   "hours_scraped": 131.22,
+   "streams_done": 31,
+   "hours_scraped": 135.08,
    "hands_exported": 2450,
    "hands_parsed_ok": 2450,
    "headers_ok": 2450,
@@ -59,7 +58,7 @@
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.67,
+   "hands_per_video_hour": 18.14,
    "streets": {
     "flop": 1262,
     "turn": 854,
@@ -280,8 +279,8 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 11,
-   "hours_scraped": 58.44,
+   "streams_done": 12,
+   "hours_scraped": 62.31,
    "hands_exported": 1070,
    "hands_parsed_ok": 1070,
    "headers_ok": 1070,
@@ -289,7 +288,7 @@
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.31,
+   "hands_per_video_hour": 17.17,
    "streets": {
     "preflop_only": 530,
     "flop": 540,
@@ -1120,6 +1119,24 @@
    "tch_rank_check": null
   },
   {
+   "seq": 26,
+   "video_id": "G6zrWJSUBsw",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "Ladies International Poker Series Florida Championship | August 2, 2026",
+   "hours": 3.87,
+   "hands_exported": 0,
+   "hands_parsed_ok": 0,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": null,
+   "rfi_pct": null,
+   "threebet_pct": null,
+   "flop_cbet_pct": null,
+   "card_rank_counts": {},
+   "tch_rank_check": null
+  },
+  {
    "seq": 27,
    "video_id": "XbYxuz6Hw88",
    "channel": "bestbetLIVE",
@@ -1409,8 +1426,8 @@
   }
  ],
  "failed": [],
- "total_streams_done": 34,
- "hours_scraped": 152.44,
+ "total_streams_done": 35,
+ "hours_scraped": 156.3,
  "hands_exported": 2989,
  "hands_parsed": 2989,
  "duplicate_card_count": 0
