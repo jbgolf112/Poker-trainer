@@ -1,90 +1,89 @@
 {
- "updated": "2027-01-02T05:35:37-07:00",
+ "updated": "2027-01-02T06:23:08-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 38,
+  "done": 39,
   "extracting": 1,
-  "downloaded": 1,
-  "downloading": 1,
-  "pending": 6
+  "downloaded": 2,
+  "pending": 5
  },
  "overall": {
-  "streams_done": 38,
-  "hours_scraped": 177.22,
-  "hands_exported": 3394,
-  "hands_parsed_ok": 3394,
-  "headers_ok": 3394,
+  "streams_done": 39,
+  "hours_scraped": 185.0,
+  "hands_exported": 3545,
+  "hands_parsed_ok": 3545,
+  "headers_ok": 3545,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.15,
+  "hands_per_video_hour": 19.16,
   "streets": {
-   "flop": 1741,
-   "turn": 1158,
-   "river": 752,
-   "preflop_only": 1653
+   "flop": 1791,
+   "turn": 1184,
+   "river": 765,
+   "preflop_only": 1754
   },
   "vpip": {
-   "player_hands": 18161,
-   "vpip": 5357,
+   "player_hands": 19020,
+   "vpip": 5602,
    "pct": 29.5
   },
   "rfi": {
-   "opps": 10802,
-   "raises": 4144,
+   "opps": 11262,
+   "raises": 4328,
    "pct": 38.4
   },
   "threebet_vs_rfi": {
-   "opps": 7035,
-   "threebets": 542,
-   "pct": 7.7
+   "opps": 7408,
+   "threebets": 564,
+   "pct": 7.6
   },
   "flop_cbet": {
-   "opps": 1441,
-   "cbets": 1016,
-   "pct": 70.5
+   "opps": 1470,
+   "cbets": 1041,
+   "pct": 70.8
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 31,
-   "hours_scraped": 135.08,
-   "hands_exported": 2450,
-   "hands_parsed_ok": 2450,
-   "headers_ok": 2450,
+   "streams_done": 32,
+   "hours_scraped": 142.86,
+   "hands_exported": 2601,
+   "hands_parsed_ok": 2601,
+   "headers_ok": 2601,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.14,
+   "hands_per_video_hour": 18.21,
    "streets": {
-    "flop": 1262,
-    "turn": 854,
-    "river": 579,
-    "preflop_only": 1188
+    "flop": 1312,
+    "turn": 880,
+    "river": 592,
+    "preflop_only": 1289
    },
    "vpip": {
-    "player_hands": 13811,
-    "vpip": 3926,
+    "player_hands": 14670,
+    "vpip": 4171,
     "pct": 28.4
    },
    "rfi": {
-    "opps": 8162,
-    "raises": 3044,
-    "pct": 37.3
+    "opps": 8622,
+    "raises": 3228,
+    "pct": 37.4
    },
    "threebet_vs_rfi": {
-    "opps": 5453,
-    "threebets": 410,
-    "pct": 7.5
+    "opps": 5826,
+    "threebets": 432,
+    "pct": 7.4
    },
    "flop_cbet": {
-    "opps": 1003,
-    "cbets": 706,
-    "pct": 70.4
+    "opps": 1032,
+    "cbets": 731,
+    "pct": 70.8
    }
   },
   "live_mtt_main": {
@@ -280,41 +279,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 15,
-   "hours_scraped": 83.23,
-   "hands_exported": 1475,
-   "hands_parsed_ok": 1475,
-   "headers_ok": 1475,
+   "streams_done": 16,
+   "hours_scraped": 91.0,
+   "hands_exported": 1626,
+   "hands_parsed_ok": 1626,
+   "headers_ok": 1626,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 17.72,
+   "hands_per_video_hour": 17.87,
    "streets": {
-    "preflop_only": 702,
-    "flop": 773,
-    "turn": 490,
-    "river": 259
+    "preflop_only": 803,
+    "flop": 823,
+    "turn": 516,
+    "river": 272
    },
    "vpip": {
-    "player_hands": 8174,
-    "vpip": 2346,
+    "player_hands": 9033,
+    "vpip": 2591,
     "pct": 28.7
    },
    "rfi": {
-    "opps": 4689,
-    "raises": 1698,
-    "pct": 36.2
+    "opps": 5149,
+    "raises": 1882,
+    "pct": 36.6
    },
    "threebet_vs_rfi": {
-    "opps": 3100,
-    "threebets": 210,
-    "pct": 6.8
+    "opps": 3473,
+    "threebets": 232,
+    "pct": 6.7
    },
    "flop_cbet": {
-    "opps": 645,
-    "cbets": 469,
-    "pct": 72.7
+    "opps": 674,
+    "cbets": 494,
+    "pct": 73.3
    }
   }
  },
@@ -1298,6 +1297,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 32,
+   "video_id": "V-Nl2aweTbs",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "RunGood Event #1 Ladies Only Tournament | October 21, 2026",
+   "hours": 7.78,
+   "hands_exported": 151,
+   "hands_parsed_ok": 151,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 28.5,
+   "rfi_pct": 40.0,
+   "threebet_pct": 5.9,
+   "flop_cbet_pct": 86.2,
+   "card_rank_counts": {
+    "2": 3193,
+    "3": 3311,
+    "4": 3735,
+    "5": 4247,
+    "6": 4919,
+    "7": 4577,
+    "8": 5083,
+    "9": 6332,
+    "A": 8055,
+    "J": 7250,
+    "K": 7902,
+    "Q": 7444,
+    "T": 5748
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 33,
    "video_id": "jFlh6-Oca4M",
    "channel": "bestbetLIVE",
@@ -1523,9 +1554,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 38,
- "hours_scraped": 177.22,
- "hands_exported": 3394,
- "hands_parsed": 3394,
+ "total_streams_done": 39,
+ "hours_scraped": 185.0,
+ "hands_exported": 3545,
+ "hands_parsed": 3545,
  "duplicate_card_count": 0
 }
