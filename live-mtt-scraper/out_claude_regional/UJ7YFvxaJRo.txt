@@ -1,0 +1,991 @@
+PokerStars Hand #UJ7YFvxaJRo-0001: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (20000/40000) - video 709s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: BRIAN (1965000 in chips)
+Seat 2: BLAKE (910000 in chips)
+Seat 3: DEUCE (1950000 in chips)
+Seat 4: DALLAS 1OO (1640000 in chips)
+Seat 5: DAVID (640000 in chips)
+Seat 6: SAFIK (1485000 in chips)
+Seat 7: ANDREW (3425000 in chips)
+Seat 8: KAT (2550000 in chips)
+Seat 9: AJA (930000 in chips)
+AJA: posts the ante 40000
+KAT: posts small blind 20000
+AJA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BRIAN [2h 2c]
+Dealt to BLAKE [As 9c]
+Dealt to DEUCE [Ad 9d]
+Dealt to DALLAS 1OO [9s 2s]
+Dealt to DAVID [Ah 3s]
+Dealt to SAFIK [Kd Td]
+Dealt to ANDREW [Th 5c]
+Dealt to KAT [Js 7s]
+Dealt to AJA [6d 5s]
+BRIAN: folds
+BLAKE: raises 80000 to 80000
+DEUCE: calls 80000
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 80000
+ANDREW: folds
+KAT: folds
+AJA: calls 40000
+*** FLOP *** [6c Tc Qd]
+AJA: checks
+BLAKE: checks
+DEUCE: checks
+SAFIK: bets 160000
+AJA: folds
+BLAKE: folds
+DEUCE: folds
+*** SUMMARY ***
+Board [6c Tc Qd]
+Seat 1: BRIAN showed [2h 2c]
+Seat 2: BLAKE showed [As 9c]
+Seat 3: DEUCE showed [Ad 9d]
+Seat 4: DALLAS 1OO showed [9s 2s]
+Seat 5: DAVID showed [Ah 3s]
+Seat 6: SAFIK showed [Kd Td]
+Seat 7: ANDREW showed [Th 5c]
+Seat 8: KAT showed [Js 7s]
+Seat 9: AJA showed [6d 5s]
+
+PokerStars Hand #UJ7YFvxaJRo-0002: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (20000/40000) - video 874s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: BLAKE (830000 in chips)
+Seat 2: DEUCE (1870000 in chips)
+Seat 3: DALLAS 1OO (1640000 in chips)
+Seat 4: DAVID (640000 in chips)
+Seat 5: SAFIK (1785000 in chips)
+Seat 6: ANDREW (3425000 in chips)
+Seat 7: KAT (2530000 in chips)
+Seat 8: AJA (810000 in chips)
+Seat 9: BRIAN (1965000 in chips)
+BRIAN: posts the ante 40000
+AJA: posts small blind 20000
+BRIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qc 9d]
+Dealt to DEUCE [As Kc]
+Dealt to DALLAS 1OO [Ac 9c]
+Dealt to DAVID [Ah 4d]
+Dealt to SAFIK [Ts 5s]
+Dealt to ANDREW [Kh 6h]
+Dealt to KAT [Ks 5c]
+Dealt to AJA [Jh 7h]
+Dealt to BRIAN [8d 2c]
+BLAKE: folds
+DEUCE: raises 100000 to 100000
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 100000
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: folds
+*** FLOP *** [4h Qs 7s]
+DEUCE: bets 80000
+SAFIK: calls 80000
+*** TURN *** [4h Qs 7s] [9h]
+DEUCE: checks
+SAFIK: checks
+*** SUMMARY ***
+Board [4h Qs 7s 9h]
+Seat 1: BLAKE showed [Qc 9d]
+Seat 2: DEUCE showed [As Kc]
+Seat 3: DALLAS 1OO showed [Ac 9c]
+Seat 4: DAVID showed [Ah 4d]
+Seat 5: SAFIK showed [Ts 5s]
+Seat 6: ANDREW showed [Kh 6h]
+Seat 7: KAT showed [Ks 5c]
+Seat 8: AJA showed [Jh 7h]
+Seat 9: BRIAN showed [8d 2c]
+
+PokerStars Hand #UJ7YFvxaJRo-0003: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 1108s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: DEUCE (2150000 in chips)
+Seat 2: DALLAS 1OO (1640000 in chips)
+Seat 3: DAVID (640000 in chips)
+Seat 4: SAFIK (1605000 in chips)
+Seat 5: ANDREW (3425000 in chips)
+Seat 6: KAT (2530000 in chips)
+Seat 7: AJA (790000 in chips)
+Seat 8: BRIAN (1885000 in chips)
+Seat 9: BLAKE (830000 in chips)
+BLAKE: posts the ante 50000
+BRIAN: posts small blind 25000
+BLAKE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DEUCE [Js 5c]
+Dealt to DALLAS 1OO [3h 2h]
+Dealt to DAVID [Jc 2d]
+Dealt to SAFIK [Qc 2s]
+Dealt to ANDREW [8h 3d]
+Dealt to KAT [5d 3s]
+Dealt to AJA [9h 7c]
+Dealt to BRIAN [Qh 6h]
+Dealt to BLAKE [Kh Jd]
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: folds
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: raises 150000 to 150000
+BLAKE: raises 780000 to 780000 and is all-in
+BRIAN: folds
+*** SUMMARY ***
+Seat 1: DEUCE showed [Js 5c]
+Seat 2: DALLAS 1OO showed [3h 2h]
+Seat 3: DAVID showed [Jc 2d]
+Seat 4: SAFIK showed [Qc 2s]
+Seat 5: ANDREW showed [8h 3d]
+Seat 6: KAT showed [5d 3s]
+Seat 7: AJA showed [9h 7c]
+Seat 8: BRIAN showed [Qh 6h]
+Seat 9: BLAKE showed [Kh Jd]
+
+PokerStars Hand #UJ7YFvxaJRo-0004: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 1196s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: DALLAS 1OO (1640000 in chips)
+Seat 2: DAVID (640000 in chips)
+Seat 3: SAFIK (1605000 in chips)
+Seat 4: ANDREW (3425000 in chips)
+Seat 5: KAT (2530000 in chips)
+Seat 6: AJA (790000 in chips)
+Seat 7: BRIAN (1735000 in chips)
+Seat 8: BLAKE (980000 in chips)
+Seat 9: DEUCE (2150000 in chips)
+DEUCE: posts the ante 50000
+BLAKE: posts small blind 25000
+DEUCE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DALLAS 1OO [Qs 2s]
+Dealt to DAVID [8s 2h]
+Dealt to SAFIK [Tc 5d]
+Dealt to ANDREW [6d 6c]
+Dealt to KAT [Ah 5h]
+Dealt to AJA [As 9d]
+Dealt to BRIAN [7d 3s]
+Dealt to BLAKE [6h 3d]
+Dealt to DEUCE [Jd 8h]
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: folds
+ANDREW: raises 100000 to 100000
+KAT: raises 280000 to 280000
+AJA: folds
+BRIAN: folds
+BLAKE: folds
+DEUCE: folds
+ANDREW: calls 180000
+*** FLOP *** [Ks Ts Kd]
+ANDREW: checks
+KAT: bets 180000
+ANDREW: folds
+*** SUMMARY ***
+Board [Ks Ts Kd]
+Seat 1: DALLAS 1OO showed [Qs 2s]
+Seat 2: DAVID showed [8s 2h]
+Seat 3: SAFIK showed [Tc 5d]
+Seat 4: ANDREW showed [6d 6c]
+Seat 5: KAT showed [Ah 5h]
+Seat 6: AJA showed [As 9d]
+Seat 7: BRIAN showed [7d 3s]
+Seat 8: BLAKE showed [6h 3d]
+Seat 9: DEUCE showed [Jd 8h]
+
+PokerStars Hand #UJ7YFvxaJRo-0005: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 1394s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: DAVID (640000 in chips)
+Seat 2: SAFIK (1605000 in chips)
+Seat 3: ANDREW (3145000 in chips)
+Seat 4: KAT (2935000 in chips)
+Seat 5: AJA (790000 in chips)
+Seat 6: BRIAN (1735000 in chips)
+Seat 7: BLAKE (955000 in chips)
+Seat 8: DEUCE (2050000 in chips)
+Seat 9: DALLAS 1OO (1640000 in chips)
+DALLAS 1OO: posts the ante 50000
+DEUCE: posts small blind 25000
+DALLAS 1OO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DAVID [Jc 7s]
+Dealt to SAFIK [Kd 9d]
+Dealt to ANDREW [Ad 9s]
+Dealt to KAT [3s 2d]
+Dealt to AJA [5h 4h]
+Dealt to BRIAN [8c 5d]
+Dealt to BLAKE [4s 2c]
+Dealt to DEUCE [Kh 5c]
+Dealt to DALLAS 1OO [Ts 6d]
+DAVID: folds
+SAFIK: calls 50000
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: folds
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: checks
+*** FLOP *** [7c 8h 3c]
+DALLAS 1OO: bets 50000
+SAFIK: calls 50000
+*** TURN *** [7c 8h 3c] [Ah]
+DALLAS 1OO: checks
+SAFIK: bets 160000
+DALLAS 1OO: folds
+*** SUMMARY ***
+Board [7c 8h 3c Ah]
+Seat 1: DAVID showed [Jc 7s]
+Seat 2: SAFIK showed [Kd 9d]
+Seat 3: ANDREW showed [Ad 9s]
+Seat 4: KAT showed [3s 2d]
+Seat 5: AJA showed [5h 4h]
+Seat 6: BRIAN showed [8c 5d]
+Seat 7: BLAKE showed [4s 2c]
+Seat 8: DEUCE showed [Kh 5c]
+Seat 9: DALLAS 1OO showed [Ts 6d]
+
+PokerStars Hand #UJ7YFvxaJRo-0006: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 1535s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: SAFIK (1780000 in chips)
+Seat 2: ANDREW (3145000 in chips)
+Seat 3: KAT (2935000 in chips)
+Seat 4: AJA (790000 in chips)
+Seat 5: BRIAN (1735000 in chips)
+Seat 6: BLAKE (955000 in chips)
+Seat 7: DEUCE (2025000 in chips)
+Seat 8: DALLAS 1OO (1490000 in chips)
+Seat 9: DAVID (640000 in chips)
+DAVID: posts the ante 50000
+DALLAS 1OO: posts small blind 25000
+DAVID: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SAFIK [Kh 9s]
+Dealt to ANDREW [Ks 3d]
+Dealt to KAT [Jh 2s]
+Dealt to AJA [Ad 9d]
+Dealt to BRIAN [Ah 5h]
+Dealt to BLAKE [Qs 3h]
+Dealt to DEUCE [8c 3c]
+Dealt to DALLAS 1OO [Kd 2c]
+Dealt to DAVID [Qc 5c]
+SAFIK: calls 50000
+ANDREW: folds
+KAT: folds
+AJA: raises 150000 to 150000
+BRIAN: folds
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: folds
+*** SUMMARY ***
+Seat 1: SAFIK showed [Kh 9s]
+Seat 2: ANDREW showed [Ks 3d]
+Seat 3: KAT showed [Jh 2s]
+Seat 4: AJA showed [Ad 9d]
+Seat 5: BRIAN showed [Ah 5h]
+Seat 6: BLAKE showed [Qs 3h]
+Seat 7: DEUCE showed [8c 3c]
+Seat 8: DALLAS 1OO showed [Kd 2c]
+Seat 9: DAVID showed [Qc 5c]
+
+PokerStars Hand #UJ7YFvxaJRo-0007: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 1649s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: ANDREW (3145000 in chips)
+Seat 2: KAT (2935000 in chips)
+Seat 3: AJA (965000 in chips)
+Seat 4: BRIAN (1735000 in chips)
+Seat 5: BLAKE (955000 in chips)
+Seat 6: DEUCE (2025000 in chips)
+Seat 7: DALLAS 1OO (1465000 in chips)
+Seat 8: DAVID (540000 in chips)
+Seat 9: SAFIK (1730000 in chips)
+SAFIK: posts the ante 50000
+DAVID: posts small blind 25000
+SAFIK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ANDREW [Ac 3h]
+Dealt to KAT [Kd Jh]
+Dealt to AJA [7d 3s]
+Dealt to BRIAN [Qh 8c]
+Dealt to BLAKE [6h 4c]
+Dealt to DEUCE [Jd 4s]
+Dealt to DALLAS 1OO [Ah 4d]
+Dealt to DAVID [5h 3d]
+Dealt to SAFIK [Ks 8s]
+ANDREW: folds
+KAT: raises 100000 to 100000
+AJA: folds
+BRIAN: folds
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 50000
+*** FLOP *** [6c 9d 9h]
+SAFIK: checks
+KAT: bets 75000
+SAFIK: calls 75000
+*** TURN *** [6c 9d 9h] [Tc]
+SAFIK: checks
+KAT: bets 175000
+SAFIK: folds
+*** SUMMARY ***
+Board [6c 9d 9h Tc]
+Seat 1: ANDREW showed [Ac 3h]
+Seat 2: KAT showed [Kd Jh]
+Seat 3: AJA showed [7d 3s]
+Seat 4: BRIAN showed [Qh 8c]
+Seat 5: BLAKE showed [6h 4c]
+Seat 6: DEUCE showed [Jd 4s]
+Seat 7: DALLAS 1OO showed [Ah 4d]
+Seat 8: DAVID showed [5h 3d]
+Seat 9: SAFIK showed [Ks 8s]
+
+PokerStars Hand #UJ7YFvxaJRo-0008: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 1814s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: KAT (3185000 in chips)
+Seat 2: AJA (965000 in chips)
+Seat 3: BRIAN (1735000 in chips)
+Seat 4: BLAKE (955000 in chips)
+Seat 5: DEUCE (2025000 in chips)
+Seat 6: DALLAS 1OO (1465000 in chips)
+Seat 7: DAVID (515000 in chips)
+Seat 8: SAFIK (1505000 in chips)
+Seat 9: ANDREW (3145000 in chips)
+ANDREW: posts the ante 50000
+SAFIK: posts small blind 25000
+ANDREW: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to KAT [Ks 3d]
+Dealt to AJA [9h 5s]
+Dealt to BRIAN [Kh 9d]
+Dealt to BLAKE [Ad 4h]
+Dealt to DEUCE [5c 3c]
+Dealt to DALLAS 1OO [Kc 9c]
+Dealt to DAVID [Qc 7h]
+Dealt to SAFIK [As 2d]
+Dealt to ANDREW [Qs Tc]
+KAT: folds
+AJA: folds
+BRIAN: folds
+BLAKE: raises 100000 to 100000
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 75000
+ANDREW: calls 50000
+*** FLOP *** [3s 4c 7c]
+SAFIK: checks
+ANDREW: checks
+BLAKE: bets 140000
+SAFIK: calls 140000
+ANDREW: folds
+*** TURN *** [3s 4c 7c] [7d]
+SAFIK: checks
+BLAKE: bets 250000
+SAFIK: folds
+*** SUMMARY ***
+Board [3s 4c 7c 7d]
+Seat 1: KAT showed [Ks 3d]
+Seat 2: AJA showed [9h 5s]
+Seat 3: BRIAN showed [Kh 9d]
+Seat 4: BLAKE showed [Ad 4h]
+Seat 5: DEUCE showed [5c 3c]
+Seat 6: DALLAS 1OO showed [Kc 9c]
+Seat 7: DAVID showed [Qc 7h]
+Seat 8: SAFIK showed [As 2d]
+Seat 9: ANDREW showed [Qs Tc]
+
+PokerStars Hand #UJ7YFvxaJRo-0009: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 2264s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: BRIAN (1735000 in chips)
+Seat 2: BLAKE (1025000 in chips)
+Seat 3: DEUCE (2025000 in chips)
+Seat 4: DALLAS 1OO (1465000 in chips)
+Seat 5: DAVID (515000 in chips)
+Seat 6: SAFIK (1710000 in chips)
+Seat 7: ANDREW (2970000 in chips)
+Seat 8: KAT (3085000 in chips)
+Seat 9: AJA (965000 in chips)
+AJA: posts the ante 50000
+KAT: posts small blind 25000
+AJA: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRIAN [Kh 9d]
+Dealt to BLAKE [4s 4d]
+Dealt to DEUCE [Qd 7h]
+Dealt to DALLAS 1OO [Jh 4h]
+Dealt to DAVID [Ts 5h]
+Dealt to SAFIK [Js Tc]
+Dealt to ANDREW [6d 5c]
+Dealt to KAT [8s 3d]
+Dealt to AJA [8h 2h]
+BRIAN: folds
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 50000
+ANDREW: folds
+KAT: folds
+AJA: checks
+*** FLOP *** [3c 7s 2s]
+AJA: bets 50000
+SAFIK: folds
+*** SUMMARY ***
+Board [3c 7s 2s]
+Seat 1: BRIAN showed [Kh 9d]
+Seat 2: BLAKE showed [4s 4d]
+Seat 3: DEUCE showed [Qd 7h]
+Seat 4: DALLAS 1OO showed [Jh 4h]
+Seat 5: DAVID showed [Ts 5h]
+Seat 6: SAFIK showed [Js Tc]
+Seat 7: ANDREW showed [6d 5c]
+Seat 8: KAT showed [8s 3d]
+Seat 9: AJA showed [8h 2h]
+
+PokerStars Hand #UJ7YFvxaJRo-0010: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 2364s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: BLAKE (1025000 in chips)
+Seat 2: DEUCE (2025000 in chips)
+Seat 3: DALLAS 1OO (1465000 in chips)
+Seat 4: DAVID (515000 in chips)
+Seat 5: SAFIK (1660000 in chips)
+Seat 6: ANDREW (2970000 in chips)
+Seat 7: KAT (3060000 in chips)
+Seat 8: AJA (1040000 in chips)
+Seat 9: BRIAN (1735000 in chips)
+BRIAN: posts the ante 50000
+AJA: posts small blind 25000
+BRIAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BLAKE [4s 3d]
+Dealt to DEUCE [6s 6d]
+Dealt to DALLAS 1OO [Kc 9d]
+Dealt to DAVID [Js 8s]
+Dealt to SAFIK [Jh Th]
+Dealt to ANDREW [Tc 8d]
+Dealt to KAT [3h 2d]
+Dealt to AJA [6h 5c]
+Dealt to BRIAN [Qs 4d]
+BLAKE: folds
+DEUCE: raises 120000 to 120000
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 120000
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: folds
+*** FLOP *** [5s Ah 9h]
+DEUCE: bets 100000
+SAFIK: calls 100000
+*** TURN *** [5s Ah 9h] [7d]
+DEUCE: checks
+SAFIK: bets 225000
+DEUCE: calls 225000
+DEUCE: checks
+SAFIK: checks
+*** RIVER *** [5s Ah 9h 7d] [Ad]
+*** SUMMARY ***
+Board [5s Ah 9h 7d Ad]
+Seat 1: BLAKE showed [4s 3d]
+Seat 2: DEUCE showed [6s 6d]
+Seat 3: DALLAS 1OO showed [Kc 9d]
+Seat 4: DAVID showed [Js 8s]
+Seat 5: SAFIK showed [Jh Th]
+Seat 6: ANDREW showed [Tc 8d]
+Seat 7: KAT showed [3h 2d]
+Seat 8: AJA showed [6h 5c]
+Seat 9: BRIAN showed [Qs 4d]
+
+PokerStars Hand #UJ7YFvxaJRo-0011: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 2588s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: DEUCE (2595000 in chips)
+Seat 2: DALLAS 1OO (1465000 in chips)
+Seat 3: DAVID (515000 in chips)
+Seat 4: SAFIK (1215000 in chips)
+Seat 5: ANDREW (2970000 in chips)
+Seat 6: KAT (3060000 in chips)
+Seat 7: AJA (1015000 in chips)
+Seat 8: BRIAN (1635000 in chips)
+Seat 9: BLAKE (1025000 in chips)
+BLAKE: posts the ante 50000
+BRIAN: posts small blind 25000
+BLAKE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DALLAS 1OO [Ad 3d]
+Dealt to DAVID [Kc Ts]
+Dealt to SAFIK [Qh 9s]
+Dealt to ANDREW [7c 2c]
+Dealt to KAT [Qc 8c]
+Dealt to AJA [8s 4h]
+Dealt to BRIAN [Kh 9d]
+Dealt to BLAKE [Js 7s]
+DEUCE: folds
+DALLAS 1OO: raises 115000 to 115000
+DAVID: folds
+SAFIK: folds
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: folds
+BLAKE: calls 65000
+*** FLOP *** [Jc 6d 2s]
+BLAKE: checks
+DALLAS 1OO: bets 60000
+BLAKE: calls 60000
+*** TURN *** [Jc 6d 2s] [Jd]
+BLAKE: checks
+DALLAS 1OO: checks
+BLAKE: bets 250000
+DALLAS 1OO: folds
+*** RIVER *** [Jc 6d 2s Jd] [2h]
+*** SUMMARY ***
+Board [Jc 6d 2s Jd 2h]
+Seat 1: DEUCE
+Seat 2: DALLAS 1OO showed [Ad 3d]
+Seat 3: DAVID showed [Kc Ts]
+Seat 4: SAFIK showed [Qh 9s]
+Seat 5: ANDREW showed [7c 2c]
+Seat 6: KAT showed [Qc 8c]
+Seat 7: AJA showed [8s 4h]
+Seat 8: BRIAN showed [Kh 9d]
+Seat 9: BLAKE showed [Js 7s]
+
+PokerStars Hand #UJ7YFvxaJRo-0012: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 2796s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: DALLAS 1OO (1290000 in chips)
+Seat 2: DAVID (515000 in chips)
+Seat 3: SAFIK (1215000 in chips)
+Seat 4: ANDREW (2970000 in chips)
+Seat 5: KAT (3060000 in chips)
+Seat 6: AJA (1015000 in chips)
+Seat 7: BRIAN (1610000 in chips)
+Seat 8: BLAKE (1225000 in chips)
+Seat 9: DEUCE (2595000 in chips)
+DEUCE: posts the ante 50000
+BLAKE: posts small blind 25000
+DEUCE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DALLAS 1OO [Th 3s]
+Dealt to DAVID [7d 6h]
+Dealt to SAFIK [8d 3d]
+Dealt to ANDREW [9h 3c]
+Dealt to KAT [7h 3h]
+Dealt to AJA [6d 4s]
+Dealt to BRIAN [Jh 8h]
+Dealt to BLAKE [Qs Jc]
+Dealt to DEUCE [Kh 6c]
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 50000
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: raises 225000 to 225000
+BLAKE: folds
+DEUCE: folds
+SAFIK: folds
+*** SUMMARY ***
+Seat 1: DALLAS 1OO showed [Th 3s]
+Seat 2: DAVID showed [7d 6h]
+Seat 3: SAFIK showed [8d 3d]
+Seat 4: ANDREW showed [9h 3c]
+Seat 5: KAT showed [7h 3h]
+Seat 6: AJA showed [6d 4s]
+Seat 7: BRIAN showed [Jh 8h]
+Seat 8: BLAKE showed [Qs Jc]
+Seat 9: DEUCE showed [Kh 6c]
+
+PokerStars Hand #UJ7YFvxaJRo-0013: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 2882s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: DAVID (515000 in chips)
+Seat 2: SAFIK (1165000 in chips)
+Seat 3: ANDREW (2970000 in chips)
+Seat 4: KAT (3060000 in chips)
+Seat 5: AJA (1015000 in chips)
+Seat 6: BRIAN (1785000 in chips)
+Seat 7: BLAKE (1200000 in chips)
+Seat 8: DEUCE (2495000 in chips)
+Seat 9: DALLAS 1OO (1290000 in chips)
+DALLAS 1OO: posts the ante 50000
+DEUCE: posts small blind 25000
+DALLAS 1OO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DAVID [Qd 3c]
+Dealt to SAFIK [6d 5d]
+Dealt to ANDREW [Kd 2h]
+Dealt to KAT [Jc 4c]
+Dealt to AJA [6h 6c]
+Dealt to BRIAN [Jd 3h]
+Dealt to BLAKE [Qs 3d]
+Dealt to DEUCE [Tc 2d]
+Dealt to DALLAS 1OO [9c 7d]
+DAVID: folds
+SAFIK: calls 50000
+ANDREW: folds
+KAT: folds
+AJA: raises 150000 to 150000
+BRIAN: folds
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+SAFIK: calls 100000
+*** FLOP *** [Kh 8h Jh]
+SAFIK: checks
+AJA: bets 100000
+SAFIK: folds
+*** SUMMARY ***
+Board [Kh 8h Jh]
+Seat 1: DAVID showed [Qd 3c]
+Seat 2: SAFIK showed [6d 5d]
+Seat 3: ANDREW showed [Kd 2h]
+Seat 4: KAT showed [Jc 4c]
+Seat 5: AJA showed [6h 6c]
+Seat 6: BRIAN showed [Jd 3h]
+Seat 7: BLAKE showed [Qs 3d]
+Seat 8: DEUCE showed [Tc 2d]
+Seat 9: DALLAS 1OO showed [9c 7d]
+
+PokerStars Hand #UJ7YFvxaJRo-0014: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 3031s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: SAFIK (1015000 in chips)
+Seat 2: ANDREW (2970000 in chips)
+Seat 3: KAT (3060000 in chips)
+Seat 4: AJA (1290000 in chips)
+Seat 5: BRIAN (1785000 in chips)
+Seat 6: BLAKE (1200000 in chips)
+Seat 7: DEUCE (2470000 in chips)
+Seat 8: DALLAS 1OO (1190000 in chips)
+Seat 9: DAVID (515000 in chips)
+DAVID: posts the ante 50000
+DALLAS 1OO: posts small blind 25000
+DAVID: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SAFIK [Kd 7d]
+Dealt to ANDREW [Jc 9d]
+Dealt to KAT [Qd Jh]
+Dealt to AJA [5c 4d]
+Dealt to BRIAN [Kc Ts]
+Dealt to BLAKE [Qh Jd]
+Dealt to DEUCE [3s 2c]
+Dealt to DALLAS 1OO [6d 3c]
+Dealt to DAVID [Qc 6h]
+SAFIK: calls 50000
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: raises 225000 to 225000
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: calls 175000
+*** FLOP *** [Ks Kh 8d]
+SAFIK: checks
+BRIAN: checks
+*** TURN *** [Ks Kh 8d] [7h]
+SAFIK: bets 400000
+BRIAN: raises 1560000 to 1560000 and is all-in
+SAFIK: calls 390000 and is all-in
+*** SUMMARY ***
+Board [Ks Kh 8d 7h]
+Seat 1: SAFIK showed [Kd 7d]
+Seat 2: ANDREW showed [Jc 9d]
+Seat 3: KAT showed [Qd Jh]
+Seat 4: AJA showed [5c 4d]
+Seat 5: BRIAN showed [Kc Ts]
+Seat 6: BLAKE showed [Qh Jd]
+Seat 7: DEUCE showed [3s 2c]
+Seat 8: DALLAS 1OO showed [6d 3c]
+Seat 9: DAVID showed [Qc 6h]
+
+PokerStars Hand #UJ7YFvxaJRo-0015: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (25000/50000) - video 3256s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: ANDREW (2970000 in chips)
+Seat 2: KAT (3060000 in chips)
+Seat 3: AJA (1290000 in chips)
+Seat 4: BRIAN (770000 in chips)
+Seat 5: BLAKE (1200000 in chips)
+Seat 6: DEUCE (2470000 in chips)
+Seat 7: DALLAS 1OO (1165000 in chips)
+Seat 8: DAVID (415000 in chips)
+Seat 9: SAFIK (2155000 in chips)
+SAFIK: posts the ante 50000
+DAVID: posts small blind 25000
+SAFIK: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ANDREW [6c 4h]
+Dealt to KAT [Jh 3h]
+Dealt to AJA [8s 2h]
+Dealt to BRIAN [Tc 7c]
+Dealt to BLAKE [Th 5s]
+Dealt to DEUCE [Qs Jd]
+Dealt to DALLAS 1OO [Ah 4s]
+Dealt to DAVID [Ad Qh]
+Dealt to SAFIK [Qd 5h]
+ANDREW: folds
+KAT: folds
+AJA: folds
+BRIAN: folds
+BLAKE: folds
+DEUCE: raises 120000 to 120000
+DALLAS 1OO: folds
+DAVID: raises 415000 to 415000 and is all-in
+SAFIK: folds
+DEUCE: calls 295000
+*** FLOP *** [Js 6d Kh]
+*** TURN *** [Js 6d Kh] [Kc]
+*** RIVER *** [Js 6d Kh Kc] [As]
+*** SUMMARY ***
+Board [Js 6d Kh Kc As]
+Seat 1: ANDREW showed [6c 4h]
+Seat 2: KAT showed [Jh 3h]
+Seat 3: AJA showed [8s 2h]
+Seat 4: BRIAN showed [Tc 7c]
+Seat 5: BLAKE showed [Th 5s]
+Seat 6: DEUCE showed [Qs Jd]
+Seat 7: DALLAS 1OO showed [Ah 4s]
+Seat 8: DAVID showed [Ad Qh]
+Seat 9: SAFIK showed [Qd 5h]
+
+PokerStars Hand #UJ7YFvxaJRo-0016: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (30000/60000) - video 3428s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: KAT (3060000 in chips)
+Seat 2: AJA (1290000 in chips)
+Seat 3: BRIAN (770000 in chips)
+Seat 4: BLAKE (1200000 in chips)
+Seat 5: DEUCE (2055000 in chips)
+Seat 6: DALLAS 1OO (1165000 in chips)
+Seat 7: DAVID (930000 in chips)
+Seat 8: SAFIK (2055000 in chips)
+Seat 9: ANDREW (2970000 in chips)
+ANDREW: posts the ante 60000
+SAFIK: posts small blind 30000
+ANDREW: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to KAT [Kh 8s]
+Dealt to AJA [Ah 6c]
+Dealt to BRIAN [Ts 5d]
+Dealt to BLAKE [Ad Qs]
+Dealt to DEUCE [4s 4h]
+Dealt to DALLAS 1OO [Kd 7c]
+Dealt to DAVID [5c 2h]
+Dealt to SAFIK [7h 4c]
+Dealt to ANDREW [Jh 5s]
+KAT: folds
+AJA: folds
+BRIAN: folds
+BLAKE: raises 120000 to 120000
+DEUCE: calls 120000
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: folds
+ANDREW: folds
+*** FLOP *** [8c 3s 8h]
+BLAKE: checks
+DEUCE: bets 110000
+BLAKE: raises 280000 to 280000
+DEUCE: raises 450000 to 450000
+BLAKE: raises 1080000 to 1080000 and is all-in
+DEUCE: folds
+*** SUMMARY ***
+Board [8c 3s 8h]
+Seat 1: KAT showed [Kh 8s]
+Seat 2: AJA showed [Ah 6c]
+Seat 3: BRIAN showed [Ts 5d]
+Seat 4: BLAKE showed [Ad Qs]
+Seat 5: DEUCE showed [4s 4h]
+Seat 6: DALLAS 1OO showed [Kd 7c]
+Seat 7: DAVID showed [5c 2h]
+Seat 8: SAFIK showed [7h 4c]
+Seat 9: ANDREW showed [Jh 5s]
+
+PokerStars Hand #UJ7YFvxaJRo-0017: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (30000/60000) - video 3811s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: AJA (1290000 in chips)
+Seat 2: BRIAN (770000 in chips)
+Seat 3: BLAKE (1920000 in chips)
+Seat 4: DEUCE (1485000 in chips)
+Seat 5: DALLAS 1OO (1165000 in chips)
+Seat 6: DAVID (930000 in chips)
+Seat 7: SAFIK (2025000 in chips)
+Seat 8: ANDREW (2850000 in chips)
+Seat 9: KAT (3060000 in chips)
+KAT: posts the ante 60000
+ANDREW: posts small blind 30000
+KAT: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to AJA [Jc 2s]
+Dealt to BRIAN [Jh 9s]
+Dealt to BLAKE [7h 3c]
+Dealt to DEUCE [Tc 5c]
+Dealt to DALLAS 1OO [6s 4c]
+Dealt to DAVID [Ac 5d]
+Dealt to SAFIK [6d 5h]
+Dealt to ANDREW [8s 6c]
+Dealt to KAT [Ah 2h]
+AJA: folds
+BRIAN: folds
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: folds
+ANDREW: raises 180000 to 180000
+KAT: calls 120000
+*** FLOP *** [9d 7c Kd]
+ANDREW: bets 200000
+KAT: folds
+*** SUMMARY ***
+Board [9d 7c Kd]
+Seat 1: AJA showed [Jc 2s]
+Seat 2: BRIAN showed [Jh 9s]
+Seat 3: BLAKE showed [7h 3c]
+Seat 4: DEUCE showed [Tc 5c]
+Seat 5: DALLAS 1OO showed [6s 4c]
+Seat 6: DAVID showed [Ac 5d]
+Seat 7: SAFIK showed [6d 5h]
+Seat 8: ANDREW showed [8s 6c]
+Seat 9: KAT showed [Ah 2h]
+
+PokerStars Hand #UJ7YFvxaJRo-0018: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (30000/60000) - video 3958s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: BRIAN (770000 in chips)
+Seat 2: BLAKE (1920000 in chips)
+Seat 3: DEUCE (1485000 in chips)
+Seat 4: DALLAS 1OO (1165000 in chips)
+Seat 5: DAVID (930000 in chips)
+Seat 6: SAFIK (2025000 in chips)
+Seat 7: ANDREW (3090000 in chips)
+Seat 8: KAT (2820000 in chips)
+Seat 9: AJA (1290000 in chips)
+AJA: posts the ante 60000
+KAT: posts small blind 30000
+AJA: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRIAN [Ah Kc]
+Dealt to BLAKE [7h 5s]
+Dealt to DEUCE [Ad 8s]
+Dealt to DALLAS 1OO [Tc 7s]
+Dealt to DAVID [Js 4s]
+Dealt to SAFIK [5d 3s]
+Dealt to ANDREW [Ts 5c]
+Dealt to KAT [Qd 8c]
+Dealt to AJA [9c 2h]
+BRIAN: raises 770000 to 770000 and is all-in
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: folds
+SAFIK: folds
+ANDREW: folds
+KAT: folds
+AJA: folds
+*** SUMMARY ***
+Seat 1: BRIAN showed [Ah Kc]
+Seat 2: BLAKE showed [7h 5s]
+Seat 3: DEUCE showed [Ad 8s]
+Seat 4: DALLAS 1OO showed [Tc 7s]
+Seat 5: DAVID showed [Js 4s]
+Seat 6: SAFIK showed [5d 3s]
+Seat 7: ANDREW showed [Ts 5c]
+Seat 8: KAT showed [Qd 8c]
+Seat 9: AJA showed [9c 2h]
+
+PokerStars Hand #UJ7YFvxaJRo-0019: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (30000/60000) - video 4028s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: BLAKE (1920000 in chips)
+Seat 2: DEUCE (1485000 in chips)
+Seat 3: DALLAS 1OO (1165000 in chips)
+Seat 4: DAVID (930000 in chips)
+Seat 5: SAFIK (2025000 in chips)
+Seat 6: ANDREW (3090000 in chips)
+Seat 7: KAT (2790000 in chips)
+Seat 8: AJA (1170000 in chips)
+Seat 9: BRIAN (920000 in chips)
+BRIAN: posts the ante 60000
+AJA: posts small blind 30000
+BRIAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ad 8s]
+Dealt to DEUCE [9c 2h]
+Dealt to DALLAS 1OO [Qc 3h]
+Dealt to DAVID [Ah Tc]
+Dealt to SAFIK [Qs 5h]
+Dealt to ANDREW [Td 9s]
+Dealt to KAT [Js 4c]
+Dealt to AJA [Kc Jc]
+Dealt to BRIAN [7c 5s]
+BLAKE: folds
+DEUCE: folds
+DALLAS 1OO: folds
+DAVID: raises 150000 to 150000
+SAFIK: folds
+ANDREW: folds
+KAT: folds
+AJA: calls 120000
+BRIAN: calls 90000
+*** FLOP *** [4d Ts Jh]
+AJA: checks
+BRIAN: checks
+DAVID: bets 500000
+AJA: folds
+BRIAN: folds
+*** SUMMARY ***
+Board [4d Ts Jh]
+Seat 1: BLAKE showed [Ad 8s]
+Seat 2: DEUCE showed [9c 2h]
+Seat 3: DALLAS 1OO showed [Qc 3h]
+Seat 4: DAVID showed [Ah Tc]
+Seat 5: SAFIK showed [Qs 5h]
+Seat 6: ANDREW showed [Td 9s]
+Seat 7: KAT showed [Js 4c]
+Seat 8: AJA showed [Kc Jc]
+Seat 9: BRIAN showed [7c 5s]
+
+PokerStars Hand #UJ7YFvxaJRo-0023: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (175000/350000) - video 22496s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: KAT (10075000 in chips)
+Seat 2: SAFIK (4700000 in chips)
+SAFIK: posts the ante 350000
+KAT: posts small blind 175000
+SAFIK: posts big blind 350000
+*** HOLE CARDS ***
+Dealt to KAT [9d 4s]
+Dealt to SAFIK [Jh Jd]
+KAT: raises 700000 to 700000
+SAFIK: raises 4350000 to 4350000 and is all-in
+KAT: folds
+*** SUMMARY ***
+Seat 1: KAT showed [9d 4s]
+Seat 2: SAFIK showed [Jh Jd]
+
+PokerStars Hand #UJ7YFvxaJRo-0026: Tournament #1, bestbet 100K Final Table | April 12, 2026 - Level I (175000/350000) - video 23950s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: SAFIK (9875000 in chips)
+Seat 2: KAT (4350000 in chips)
+KAT: posts the ante 350000
+SAFIK: posts small blind 175000
+KAT: posts big blind 350000
+*** HOLE CARDS ***
+Dealt to SAFIK [Ac 2h]
+Dealt to KAT [Kh 9d]
+SAFIK: raises 800000 to 800000
+KAT: calls 450000
+*** FLOP *** [2d Qh 6d]
+KAT: checks
+SAFIK: bets 1100000
+KAT: folds
+*** SUMMARY ***
+Board [2d Qh 6d]
+Seat 1: SAFIK showed [Ac 2h]
+Seat 2: KAT showed [Kh 9d]
+
