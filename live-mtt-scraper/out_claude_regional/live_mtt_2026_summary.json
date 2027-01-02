@@ -1,88 +1,89 @@
 {
- "updated": "2027-01-02T06:23:08-07:00",
+ "updated": "2027-01-02T07:00:28-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 39,
+  "done": 40,
   "extracting": 1,
-  "downloaded": 2,
-  "pending": 5
+  "downloaded": 1,
+  "downloading": 1,
+  "pending": 4
  },
  "overall": {
-  "streams_done": 39,
-  "hours_scraped": 185.0,
-  "hands_exported": 3545,
-  "hands_parsed_ok": 3545,
-  "headers_ok": 3545,
+  "streams_done": 40,
+  "hours_scraped": 191.68,
+  "hands_exported": 3676,
+  "hands_parsed_ok": 3676,
+  "headers_ok": 3676,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.16,
+  "hands_per_video_hour": 19.18,
   "streets": {
-   "flop": 1791,
-   "turn": 1184,
-   "river": 765,
-   "preflop_only": 1754
+   "flop": 1836,
+   "turn": 1218,
+   "river": 786,
+   "preflop_only": 1840
   },
   "vpip": {
-   "player_hands": 19020,
-   "vpip": 5602,
-   "pct": 29.5
+   "player_hands": 19984,
+   "vpip": 5795,
+   "pct": 29.0
   },
   "rfi": {
-   "opps": 11262,
-   "raises": 4328,
-   "pct": 38.4
+   "opps": 11730,
+   "raises": 4442,
+   "pct": 37.9
   },
   "threebet_vs_rfi": {
-   "opps": 7408,
-   "threebets": 564,
-   "pct": 7.6
+   "opps": 7846,
+   "threebets": 578,
+   "pct": 7.4
   },
   "flop_cbet": {
-   "opps": 1470,
-   "cbets": 1041,
+   "opps": 1482,
+   "cbets": 1049,
    "pct": 70.8
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 32,
-   "hours_scraped": 142.86,
-   "hands_exported": 2601,
-   "hands_parsed_ok": 2601,
-   "headers_ok": 2601,
+   "streams_done": 33,
+   "hours_scraped": 149.54,
+   "hands_exported": 2732,
+   "hands_parsed_ok": 2732,
+   "headers_ok": 2732,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.21,
+   "hands_per_video_hour": 18.27,
    "streets": {
-    "flop": 1312,
-    "turn": 880,
-    "river": 592,
-    "preflop_only": 1289
+    "flop": 1357,
+    "turn": 914,
+    "river": 613,
+    "preflop_only": 1375
    },
    "vpip": {
-    "player_hands": 14670,
-    "vpip": 4171,
-    "pct": 28.4
+    "player_hands": 15634,
+    "vpip": 4364,
+    "pct": 27.9
    },
    "rfi": {
-    "opps": 8622,
-    "raises": 3228,
-    "pct": 37.4
+    "opps": 9090,
+    "raises": 3342,
+    "pct": 36.8
    },
    "threebet_vs_rfi": {
-    "opps": 5826,
-    "threebets": 432,
-    "pct": 7.4
+    "opps": 6264,
+    "threebets": 446,
+    "pct": 7.1
    },
    "flop_cbet": {
-    "opps": 1032,
-    "cbets": 731,
+    "opps": 1044,
+    "cbets": 739,
     "pct": 70.8
    }
   },
@@ -279,41 +280,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 16,
-   "hours_scraped": 91.0,
-   "hands_exported": 1626,
-   "hands_parsed_ok": 1626,
-   "headers_ok": 1626,
+   "streams_done": 17,
+   "hours_scraped": 97.69,
+   "hands_exported": 1757,
+   "hands_parsed_ok": 1757,
+   "headers_ok": 1757,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 17.87,
+   "hands_per_video_hour": 17.99,
    "streets": {
-    "preflop_only": 803,
-    "flop": 823,
-    "turn": 516,
-    "river": 272
+    "preflop_only": 889,
+    "flop": 868,
+    "turn": 550,
+    "river": 293
    },
    "vpip": {
-    "player_hands": 9033,
-    "vpip": 2591,
-    "pct": 28.7
+    "player_hands": 9997,
+    "vpip": 2784,
+    "pct": 27.8
    },
    "rfi": {
-    "opps": 5149,
-    "raises": 1882,
-    "pct": 36.6
+    "opps": 5617,
+    "raises": 1996,
+    "pct": 35.5
    },
    "threebet_vs_rfi": {
-    "opps": 3473,
-    "threebets": 232,
-    "pct": 6.7
+    "opps": 3911,
+    "threebets": 246,
+    "pct": 6.3
    },
    "flop_cbet": {
-    "opps": 674,
-    "cbets": 494,
-    "pct": 73.3
+    "opps": 686,
+    "cbets": 502,
+    "pct": 73.2
    }
   }
  },
@@ -1361,6 +1362,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 34,
+   "video_id": "TO1-N8TQO4s",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "RunGood NLH Tag Team Event Final Table | October 27, 2026",
+   "hours": 6.68,
+   "hands_exported": 131,
+   "hands_parsed_ok": 131,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 20.0,
+   "rfi_pct": 24.4,
+   "threebet_pct": 3.2,
+   "flop_cbet_pct": 66.7,
+   "card_rank_counts": {
+    "2": 2852,
+    "3": 2580,
+    "4": 3009,
+    "5": 2800,
+    "6": 2694,
+    "7": 3777,
+    "8": 3610,
+    "9": 3781,
+    "A": 7650,
+    "J": 5355,
+    "K": 6900,
+    "Q": 5145,
+    "T": 5041
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 37,
    "video_id": "yD6qEGBDLys",
    "channel": "VenetianPokerLive",
@@ -1554,9 +1587,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 39,
- "hours_scraped": 185.0,
- "hands_exported": 3545,
- "hands_parsed": 3545,
+ "total_streams_done": 40,
+ "hours_scraped": 191.68,
+ "hands_exported": 3676,
+ "hands_parsed": 3676,
  "duplicate_card_count": 0
 }
