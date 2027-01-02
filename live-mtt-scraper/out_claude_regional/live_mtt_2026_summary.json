@@ -1,50 +1,50 @@
 {
- "updated": "2027-01-01T18:18:18-07:00",
+ "updated": "2027-01-01T18:49:55-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 12,
+  "done": 13,
   "pending": 30,
   "extracting": 1,
-  "downloaded": 4
+  "downloaded": 3
  },
  "overall": {
-  "streams_done": 12,
-  "hours_scraped": 49.23,
-  "hands_exported": 1044,
-  "hands_parsed_ok": 1044,
-  "headers_ok": 1044,
+  "streams_done": 13,
+  "hours_scraped": 56.02,
+  "hands_exported": 1252,
+  "hands_parsed_ok": 1252,
+  "headers_ok": 1252,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 21.21,
+  "hands_per_video_hour": 22.35,
   "streets": {
-   "flop": 467,
-   "turn": 341,
-   "river": 240,
-   "preflop_only": 577
+   "flop": 569,
+   "turn": 402,
+   "river": 282,
+   "preflop_only": 683
   },
   "vpip": {
-   "player_hands": 5414,
-   "vpip": 1549,
-   "pct": 28.6
+   "player_hands": 6196,
+   "vpip": 1853,
+   "pct": 29.9
   },
   "rfi": {
-   "opps": 3335,
-   "raises": 1284,
-   "pct": 38.5
+   "opps": 3865,
+   "raises": 1536,
+   "pct": 39.7
   },
   "threebet_vs_rfi": {
-   "opps": 2194,
-   "threebets": 169,
-   "pct": 7.7
+   "opps": 2485,
+   "threebets": 194,
+   "pct": 7.8
   },
   "flop_cbet": {
-   "opps": 420,
-   "cbets": 298,
-   "pct": 71.0
+   "opps": 515,
+   "cbets": 366,
+   "pct": 71.1
   }
  },
  "by_tier": {
@@ -87,41 +87,41 @@
    }
   },
   "live_mtt_main": {
-   "streams_done": 1,
-   "hours_scraped": 4.04,
-   "hands_exported": 95,
-   "hands_parsed_ok": 95,
-   "headers_ok": 95,
+   "streams_done": 2,
+   "hours_scraped": 10.83,
+   "hands_exported": 303,
+   "hands_parsed_ok": 303,
+   "headers_ok": 303,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.51,
+   "hands_per_video_hour": 27.98,
    "streets": {
-    "preflop_only": 49,
-    "flop": 46,
-    "turn": 30,
-    "river": 20
+    "preflop_only": 155,
+    "flop": 148,
+    "turn": 91,
+    "river": 62
    },
    "vpip": {
-    "player_hands": 268,
-    "vpip": 136,
-    "pct": 50.7
+    "player_hands": 1050,
+    "vpip": 440,
+    "pct": 41.9
    },
    "rfi": {
-    "opps": 198,
-    "raises": 126,
-    "pct": 63.6
+    "opps": 728,
+    "raises": 378,
+    "pct": 51.9
    },
    "threebet_vs_rfi": {
-    "opps": 98,
-    "threebets": 9,
-    "pct": 9.2
+    "opps": 389,
+    "threebets": 34,
+    "pct": 8.7
    },
    "flop_cbet": {
-    "opps": 45,
-    "cbets": 28,
-    "pct": 62.2
+    "opps": 140,
+    "cbets": 96,
+    "pct": 68.6
    }
   },
   "unknown_buyin": {
@@ -203,41 +203,41 @@
    }
   },
   "VenetianPokerLive": {
-   "streams_done": 1,
-   "hours_scraped": 4.04,
-   "hands_exported": 95,
-   "hands_parsed_ok": 95,
-   "headers_ok": 95,
+   "streams_done": 2,
+   "hours_scraped": 10.83,
+   "hands_exported": 303,
+   "hands_parsed_ok": 303,
+   "headers_ok": 303,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.51,
+   "hands_per_video_hour": 27.98,
    "streets": {
-    "preflop_only": 49,
-    "flop": 46,
-    "turn": 30,
-    "river": 20
+    "preflop_only": 155,
+    "flop": 148,
+    "turn": 91,
+    "river": 62
    },
    "vpip": {
-    "player_hands": 268,
-    "vpip": 136,
-    "pct": 50.7
+    "player_hands": 1050,
+    "vpip": 440,
+    "pct": 41.9
    },
    "rfi": {
-    "opps": 198,
-    "raises": 126,
-    "pct": 63.6
+    "opps": 728,
+    "raises": 378,
+    "pct": 51.9
    },
    "threebet_vs_rfi": {
-    "opps": 98,
-    "threebets": 9,
-    "pct": 9.2
+    "opps": 389,
+    "threebets": 34,
+    "pct": 8.7
    },
    "flop_cbet": {
-    "opps": 45,
-    "cbets": 28,
-    "pct": 62.2
+    "opps": 140,
+    "cbets": 96,
+    "pct": 68.6
    }
   },
   "bestbetLIVE": {
@@ -663,12 +663,44 @@
     "T": 2629
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 38,
+   "video_id": "fJt_Ebicq0c",
+   "channel": "VenetianPokerLive",
+   "tier": "live_mtt_main",
+   "title": "Venetian DeepStack Championship 2026 | Ladies Event High Roller Final Table",
+   "hours": 6.79,
+   "hands_exported": 208,
+   "hands_parsed_ok": 208,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 38.9,
+   "rfi_pct": 47.5,
+   "threebet_pct": 8.6,
+   "flop_cbet_pct": 71.6,
+   "card_rank_counts": {
+    "2": 3538,
+    "3": 3653,
+    "4": 3984,
+    "5": 4429,
+    "6": 4342,
+    "7": 3949,
+    "8": 4078,
+    "9": 3547,
+    "A": 6967,
+    "J": 6023,
+    "K": 5194,
+    "Q": 5738,
+    "T": 5751
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 12,
- "hours_scraped": 49.23,
- "hands_exported": 1044,
- "hands_parsed": 1044,
+ "total_streams_done": 13,
+ "hours_scraped": 56.02,
+ "hands_exported": 1252,
+ "hands_parsed": 1252,
  "duplicate_card_count": 0
 }
