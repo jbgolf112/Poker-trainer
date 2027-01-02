@@ -1,0 +1,4036 @@
+PokerStars Hand #sJYf5Q6DGck-0001: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 133s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: MAD HATTER (70500 in chips)
+Seat 2: WHIP (18000 in chips)
+Seat 3: JIMMY (60000 in chips)
+Seat 4: JB (37700 in chips)
+Seat 5: OMG VARIANCE (148200 in chips)
+Seat 6: DAVID (64300 in chips)
+Seat 7: JOHN (59500 in chips)
+MAD HATTER: posts the ante 600
+WHIP: posts the ante 600
+JIMMY: posts the ante 600
+JB: posts the ante 600
+OMG VARIANCE: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+DAVID: posts small blind 300
+JOHN: posts big blind 600
+*** HOLE CARDS ***
+Dealt to MAD HATTER [Qd 9d]
+Dealt to JIMMY [As 5s]
+Dealt to OMG VARIANCE [6s 3c]
+Dealt to JOHN [9h 7c]
+MAD HATTER: raises 1500 to 1500
+WHIP: folds
+JIMMY: calls 1500
+JB: folds
+OMG VARIANCE: folds
+DAVID: folds
+JOHN: calls 900
+*** FLOP *** [Jc 4d 2s]
+JOHN: checks
+MAD HATTER: checks
+JIMMY: checks
+*** TURN *** [Jc 4d 2s] [4h]
+JOHN: checks
+MAD HATTER: checks
+JIMMY: bets 2500
+JOHN: folds
+MAD HATTER: folds
+*** SUMMARY ***
+Board [Jc 4d 2s 4h]
+Seat 1: MAD HATTER showed [Qd 9d]
+Seat 2: WHIP
+Seat 3: JIMMY showed [As 5s]
+Seat 4: JB
+Seat 5: OMG VARIANCE showed [6s 3c]
+Seat 6: DAVID
+Seat 7: JOHN showed [9h 7c]
+
+PokerStars Hand #sJYf5Q6DGck-0002: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 264s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: WHIP (17400 in chips)
+Seat 2: JIMMY (66900 in chips)
+Seat 3: JB (37100 in chips)
+Seat 4: OMG VARIANCE (147600 in chips)
+Seat 5: DAVID (63400 in chips)
+Seat 6: JOHN (57400 in chips)
+Seat 7: MAD HATTER (68400 in chips)
+WHIP: posts the ante 600
+JIMMY: posts the ante 600
+JB: posts the ante 600
+OMG VARIANCE: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+MAD HATTER: posts the ante 600
+JOHN: posts small blind 300
+MAD HATTER: posts big blind 600
+*** HOLE CARDS ***
+Dealt to WHIP [6s 5s]
+Dealt to JIMMY [7h 3s]
+Dealt to JB [8d 2h]
+Dealt to OMG VARIANCE [Ac 2s]
+Dealt to DAVID [Kh 8c]
+Dealt to JOHN [As Jc]
+Dealt to MAD HATTER [Ah Tc]
+WHIP: folds
+JIMMY: folds
+JB: folds
+OMG VARIANCE: raises 1500 to 1500
+DAVID: folds
+JOHN: calls 1200
+MAD HATTER: calls 900
+*** FLOP *** [4h 4s 4c]
+JOHN: checks
+MAD HATTER: checks
+OMG VARIANCE: bets 1000
+JOHN: raises 4000 to 4000
+MAD HATTER: folds
+OMG VARIANCE: calls 3000
+*** TURN *** [4h 4s 4c] [5h]
+JOHN: checks
+OMG VARIANCE: bets 6000
+JOHN: calls 6000
+*** RIVER *** [4h 4s 4c 5h] [Qs]
+JOHN: checks
+OMG VARIANCE: bets 25000
+JOHN: folds
+*** SUMMARY ***
+Board [4h 4s 4c 5h Qs]
+Seat 1: WHIP showed [6s 5s]
+Seat 2: JIMMY showed [7h 3s]
+Seat 3: JB showed [8d 2h]
+Seat 4: OMG VARIANCE showed [Ac 2s]
+Seat 5: DAVID showed [Kh 8c]
+Seat 6: JOHN showed [As Jc]
+Seat 7: MAD HATTER showed [Ah Tc]
+
+PokerStars Hand #sJYf5Q6DGck-0003: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 460s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: JIMMY (66300 in chips)
+Seat 2: JB (36500 in chips)
+Seat 3: OMG VARIANCE (164200 in chips)
+Seat 4: DAVID (62800 in chips)
+Seat 5: JOHN (45300 in chips)
+Seat 6: MAD HATTER (66300 in chips)
+Seat 7: WHIP (16800 in chips)
+JIMMY: posts the ante 600
+JB: posts the ante 600
+OMG VARIANCE: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+MAD HATTER: posts the ante 600
+WHIP: posts the ante 600
+MAD HATTER: posts small blind 300
+WHIP: posts big blind 600
+*** HOLE CARDS ***
+Dealt to JIMMY [7h 3d]
+Dealt to JB [Qd 6d]
+Dealt to OMG VARIANCE [Ac Ts]
+Dealt to JOHN [Js 7d]
+Dealt to MAD HATTER [Qc 3c]
+Dealt to WHIP [6s 3h]
+JIMMY: folds
+JB: folds
+OMG VARIANCE: raises 1500 to 1500
+DAVID: folds
+JOHN: folds
+MAD HATTER: calls 1200
+WHIP: calls 900
+*** FLOP *** [2c Kd 2h]
+MAD HATTER: checks
+WHIP: checks
+OMG VARIANCE: bets 1500
+MAD HATTER: calls 1500
+WHIP: folds
+*** TURN *** [2c Kd 2h] [Td]
+MAD HATTER: checks
+OMG VARIANCE: checks
+*** RIVER *** [2c Kd 2h Td] [2s]
+MAD HATTER: bets 4500
+OMG VARIANCE: calls 4500
+*** SUMMARY ***
+Board [2c Kd 2h Td 2s]
+Seat 1: JIMMY showed [7h 3d]
+Seat 2: JB showed [Qd 6d]
+Seat 3: OMG VARIANCE showed [Ac Ts]
+Seat 4: DAVID
+Seat 5: JOHN showed [Js 7d]
+Seat 6: MAD HATTER showed [Qc 3c]
+Seat 7: WHIP showed [6s 3h]
+
+PokerStars Hand #sJYf5Q6DGck-0004: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 613s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: JB (35900 in chips)
+Seat 2: OMG VARIANCE (176800 in chips)
+Seat 3: DAVID (62200 in chips)
+Seat 4: JOHN (44700 in chips)
+Seat 5: MAD HATTER (58200 in chips)
+Seat 6: WHIP (14700 in chips)
+Seat 7: JIMMY (65700 in chips)
+JB: posts the ante 600
+OMG VARIANCE: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+MAD HATTER: posts the ante 600
+WHIP: posts the ante 600
+JIMMY: posts the ante 600
+WHIP: posts small blind 300
+JIMMY: posts big blind 600
+*** HOLE CARDS ***
+Dealt to JB [Jd 7d]
+Dealt to OMG VARIANCE [6c 5h]
+Dealt to DAVID [Jc 7c]
+Dealt to JOHN [Td 5s]
+Dealt to MAD HATTER [8c 2c]
+Dealt to WHIP [Kc Qd]
+Dealt to JIMMY [3c 2s]
+JB: folds
+OMG VARIANCE: raises 1200 to 1200
+DAVID: folds
+JOHN: folds
+MAD HATTER: folds
+WHIP: calls 900
+JIMMY: calls 600
+*** FLOP *** [9s 7s 2d]
+WHIP: checks
+JIMMY: bets 2500
+OMG VARIANCE: folds
+WHIP: folds
+*** SUMMARY ***
+Board [9s 7s 2d]
+Seat 1: JB showed [Jd 7d]
+Seat 2: OMG VARIANCE showed [6c 5h]
+Seat 3: DAVID showed [Jc 7c]
+Seat 4: JOHN showed [Td 5s]
+Seat 5: MAD HATTER showed [8c 2c]
+Seat 6: WHIP showed [Kc Qd]
+Seat 7: JIMMY showed [3c 2s]
+
+PokerStars Hand #sJYf5Q6DGck-0005: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 728s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: OMG VARIANCE (175000 in chips)
+Seat 2: DAVID (61600 in chips)
+Seat 3: JOHN (44100 in chips)
+Seat 4: MAD HATTER (57600 in chips)
+Seat 5: WILL (60000 in chips)
+Seat 6: WHIP (12900 in chips)
+Seat 7: JIMMY (71700 in chips)
+Seat 8: JB (35300 in chips)
+OMG VARIANCE: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+MAD HATTER: posts the ante 600
+WILL: posts the ante 600
+WHIP: posts the ante 600
+JIMMY: posts the ante 600
+JB: posts the ante 600
+JIMMY: posts small blind 300
+JB: posts big blind 600
+*** HOLE CARDS ***
+Dealt to OMG VARIANCE [3h 3c]
+Dealt to DAVID [Qs 3d]
+Dealt to MAD HATTER [8s 3s]
+Dealt to WILL [Qh 8d]
+Dealt to WHIP [9d 5h]
+Dealt to JIMMY [Qc 8h]
+Dealt to JB [Ad 9h]
+OMG VARIANCE: raises 1200 to 1200
+DAVID: folds
+JOHN: folds
+MAD HATTER: folds
+WILL: folds
+WHIP: folds
+JIMMY: calls 900
+JB: raises 4200 to 4200
+OMG VARIANCE: calls 3000
+JIMMY: folds
+*** FLOP *** [6d 2s 8c]
+JB: bets 3000
+OMG VARIANCE: calls 3000
+*** TURN *** [6d 2s 8c] [7s]
+JB: bets 6000
+OMG VARIANCE: calls 6000
+*** RIVER *** [6d 2s 8c 7s] [5s]
+JB: bets 13000
+OMG VARIANCE: calls 13000
+*** SUMMARY ***
+Board [6d 2s 8c 7s 5s]
+Seat 1: OMG VARIANCE showed [3h 3c]
+Seat 2: DAVID showed [Qs 3d]
+Seat 3: JOHN
+Seat 4: MAD HATTER showed [8s 3s]
+Seat 5: WILL showed [Qh 8d]
+Seat 6: WHIP showed [9d 5h]
+Seat 7: JIMMY showed [Qc 8h]
+Seat 8: JB showed [Ad 9h]
+
+PokerStars Hand #sJYf5Q6DGck-0006: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 897s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: DAVID (61000 in chips)
+Seat 2: JOHN (43500 in chips)
+Seat 3: MAD HATTER (57000 in chips)
+Seat 4: WILL (59400 in chips)
+Seat 5: WHIP (12300 in chips)
+Seat 6: JIMMY (69900 in chips)
+Seat 7: JB (66900 in chips)
+Seat 8: OMG VARIANCE (148200 in chips)
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+MAD HATTER: posts the ante 600
+WILL: posts the ante 600
+WHIP: posts the ante 600
+JIMMY: posts the ante 600
+JB: posts the ante 600
+OMG VARIANCE: posts the ante 600
+JB: posts small blind 300
+OMG VARIANCE: posts big blind 600
+*** HOLE CARDS ***
+Dealt to DAVID [Td 8c]
+Dealt to MAD HATTER [9h 7c]
+Dealt to WILL [Kh 7h]
+Dealt to WHIP [Th 8s]
+Dealt to JB [Ah Qc]
+Dealt to OMG VARIANCE [Ts 3h]
+DAVID: folds
+JOHN: folds
+MAD HATTER: folds
+WILL: raises 1500 to 1500
+WHIP: folds
+JIMMY: folds
+JB: calls 1200
+OMG VARIANCE: folds
+*** FLOP *** [3s 5d Tc]
+JB: checks
+WILL: checks
+*** TURN *** [3s 5d Tc] [6c]
+JB: bets 2000
+WILL: folds
+*** SUMMARY ***
+Board [3s 5d Tc 6c]
+Seat 1: DAVID showed [Td 8c]
+Seat 2: JOHN
+Seat 3: MAD HATTER showed [9h 7c]
+Seat 4: WILL showed [Kh 7h]
+Seat 5: WHIP showed [Th 8s]
+Seat 6: JIMMY
+Seat 7: JB showed [Ah Qc]
+Seat 8: OMG VARIANCE showed [Ts 3h]
+
+PokerStars Hand #sJYf5Q6DGck-0007: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 1008s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: DAVID (60400 in chips)
+Seat 2: JOHN (42900 in chips)
+Seat 3: MAD HATTER (56400 in chips)
+Seat 4: WILL (57300 in chips)
+Seat 5: WHIP (15700 in chips)
+Seat 6: JIMMY (69300 in chips)
+Seat 7: JB (73200 in chips)
+Seat 8: OMG VARIANCE (147000 in chips)
+Seat 9: YOUN (60000 in chips)
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+MAD HATTER: posts the ante 600
+WILL: posts the ante 600
+WHIP: posts the ante 600
+JIMMY: posts the ante 600
+JB: posts the ante 600
+OMG VARIANCE: posts the ante 600
+YOUN: posts the ante 600
+OMG VARIANCE: posts small blind 300
+YOUN: posts big blind 600
+*** HOLE CARDS ***
+Dealt to DAVID [Jd 4c]
+Dealt to JOHN [Ks Td]
+Dealt to MAD HATTER [Js 6d]
+Dealt to WILL [Kh Jc]
+Dealt to WHIP [4s 4h]
+Dealt to JIMMY [Kd 2c]
+Dealt to JB [3d 2d]
+Dealt to YOUN [Th 2h]
+DAVID: folds
+JOHN: folds
+MAD HATTER: folds
+WILL: raises 1500 to 1500
+WHIP: calls 1500
+JIMMY: folds
+JB: folds
+OMG VARIANCE: folds
+YOUN: folds
+*** FLOP *** [8d 8h 9c]
+WILL: bets 1500
+WHIP: calls 1500
+*** TURN *** [8d 8h 9c] [Tc]
+WILL: bets 4000
+WHIP: raises 12100 to 12100 and is all-in
+WILL: folds
+*** SUMMARY ***
+Board [8d 8h 9c Tc]
+Seat 1: DAVID showed [Jd 4c]
+Seat 2: JOHN showed [Ks Td]
+Seat 3: MAD HATTER showed [Js 6d]
+Seat 4: WILL showed [Kh Jc]
+Seat 5: WHIP showed [4s 4h]
+Seat 6: JIMMY showed [Kd 2c]
+Seat 7: JB showed [3d 2d]
+Seat 8: OMG VARIANCE
+Seat 9: YOUN showed [Th 2h]
+
+PokerStars Hand #sJYf5Q6DGck-0008: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 1251s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: JOHN (42300 in chips)
+Seat 2: WILL (49700 in chips)
+Seat 3: WHIP (28400 in chips)
+Seat 4: JIMMY (68700 in chips)
+Seat 5: JB (72600 in chips)
+Seat 6: OMG VARIANCE (146100 in chips)
+Seat 7: YOUN (58800 in chips)
+Seat 8: DAVID (59800 in chips)
+JOHN: posts the ante 600
+WILL: posts the ante 600
+WHIP: posts the ante 600
+JIMMY: posts the ante 600
+JB: posts the ante 600
+OMG VARIANCE: posts the ante 600
+YOUN: posts the ante 600
+DAVID: posts the ante 600
+YOUN: posts small blind 300
+DAVID: posts big blind 600
+*** HOLE CARDS ***
+Dealt to WILL [Qh 2d]
+Dealt to WHIP [9s 5h]
+Dealt to JIMMY [Kc 2s]
+Dealt to JB [Jc 9c]
+Dealt to OMG VARIANCE [4c 3h]
+Dealt to YOUN [Tc 5c]
+Dealt to DAVID [Kh Js]
+JOHN: folds
+WILL: folds
+WHIP: folds
+JIMMY: folds
+JB: raises 1200 to 1200
+OMG VARIANCE: folds
+YOUN: folds
+DAVID: calls 600
+*** FLOP *** [2h 4d Ah]
+DAVID: checks
+JB: bets 1000
+DAVID: calls 1000
+*** TURN *** [2h 4d Ah] [Qc]
+DAVID: checks
+JB: bets 2500
+DAVID: folds
+*** SUMMARY ***
+Board [2h 4d Ah Qc]
+Seat 1: JOHN
+Seat 2: WILL showed [Qh 2d]
+Seat 3: WHIP showed [9s 5h]
+Seat 4: JIMMY showed [Kc 2s]
+Seat 5: JB showed [Jc 9c]
+Seat 6: OMG VARIANCE showed [4c 3h]
+Seat 7: YOUN showed [Tc 5c]
+Seat 8: DAVID showed [Kh Js]
+
+PokerStars Hand #sJYf5Q6DGck-0009: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 1386s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: WILL (49100 in chips)
+Seat 2: MITCHELL (27800 in chips)
+Seat 3: JIMMY (68100 in chips)
+Seat 4: JASON (79300 in chips)
+Seat 5: WAYNE (145500 in chips)
+Seat 6: YOUN (57900 in chips)
+Seat 7: DAVID (57000 in chips)
+Seat 8: JOHN (41700 in chips)
+WILL: posts the ante 600
+MITCHELL: posts the ante 600
+JIMMY: posts the ante 600
+JASON: posts the ante 600
+WAYNE: posts the ante 600
+YOUN: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+DAVID: posts small blind 300
+JOHN: posts big blind 600
+*** HOLE CARDS ***
+Dealt to WILL [8c 3d]
+Dealt to MITCHELL [Jh 5d]
+Dealt to JIMMY [Ad 7c]
+Dealt to JASON [Ks 6s]
+Dealt to WAYNE [Td 9s]
+Dealt to YOUN [6d 2h]
+Dealt to DAVID [Ac 9h]
+Dealt to JOHN [7h 6h]
+WILL: folds
+MITCHELL: folds
+JIMMY: calls 600
+JASON: folds
+WAYNE: raises 2000 to 2000
+YOUN: folds
+DAVID: folds
+JOHN: calls 1400
+JIMMY: calls 1400
+*** FLOP *** [Tc 4c 3h]
+JOHN: checks
+JIMMY: checks
+WAYNE: bets 2500
+JOHN: calls 2500
+JIMMY: folds
+*** TURN *** [Tc 4c 3h] [Kh]
+JOHN: checks
+WAYNE: bets 5000
+JOHN: calls 5000
+*** RIVER *** [Tc 4c 3h Kh] [5c]
+JOHN: checks
+WAYNE: checks
+*** SUMMARY ***
+Board [Tc 4c 3h Kh 5c]
+Seat 1: WILL showed [8c 3d]
+Seat 2: MITCHELL showed [Jh 5d]
+Seat 3: JIMMY showed [Ad 7c]
+Seat 4: JASON showed [Ks 6s]
+Seat 5: WAYNE showed [Td 9s]
+Seat 6: YOUN showed [6d 2h]
+Seat 7: DAVID showed [Ac 9h]
+Seat 8: JOHN showed [7h 6h]
+
+PokerStars Hand #sJYf5Q6DGck-0010: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 1557s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: MITCHELL (27200 in chips)
+Seat 2: JIMMY (65500 in chips)
+Seat 3: JASON (78700 in chips)
+Seat 4: WAYNE (135400 in chips)
+Seat 5: YOUN (57300 in chips)
+Seat 6: DAVID (56100 in chips)
+Seat 7: JOHN (57700 in chips)
+Seat 8: WILL (48500 in chips)
+MITCHELL: posts the ante 600
+JIMMY: posts the ante 600
+JASON: posts the ante 600
+WAYNE: posts the ante 600
+YOUN: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+WILL: posts the ante 600
+JOHN: posts small blind 300
+WILL: posts big blind 600
+*** HOLE CARDS ***
+Dealt to MITCHELL [Th 4c]
+Dealt to JIMMY [6h 5d]
+Dealt to JASON [8d 5c]
+Dealt to WAYNE [Kh Kc]
+Dealt to DAVID [Jh 3d]
+Dealt to WILL [As 2s]
+MITCHELL: folds
+JIMMY: folds
+JASON: folds
+WAYNE: raises 1500 to 1500
+YOUN: folds
+DAVID: folds
+JOHN: folds
+WILL: calls 900
+*** FLOP *** [5h Jd 7d]
+WILL: checks
+WAYNE: checks
+*** SUMMARY ***
+Board [5h Jd 7d]
+Seat 1: MITCHELL showed [Th 4c]
+Seat 2: JIMMY showed [6h 5d]
+Seat 3: JASON showed [8d 5c]
+Seat 4: WAYNE showed [Kh Kc]
+Seat 5: YOUN
+Seat 6: DAVID showed [Jh 3d]
+Seat 7: JOHN
+Seat 8: WILL showed [As 2s]
+
+PokerStars Hand #sJYf5Q6DGck-0011: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 1647s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: JIMMY (64900 in chips)
+Seat 2: JASON (78100 in chips)
+Seat 3: WAYNE (141400 in chips)
+Seat 4: YOUN (56700 in chips)
+Seat 5: DAVID (55500 in chips)
+Seat 6: JOHN (56800 in chips)
+Seat 7: WILL (46400 in chips)
+Seat 8: MITCHELL (26600 in chips)
+JIMMY: posts the ante 600
+JASON: posts the ante 600
+WAYNE: posts the ante 600
+YOUN: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+WILL: posts the ante 600
+MITCHELL: posts the ante 600
+WILL: posts small blind 300
+MITCHELL: posts big blind 600
+*** HOLE CARDS ***
+Dealt to JIMMY [Td 3h]
+Dealt to WAYNE [Kd 7d]
+Dealt to YOUN [8s 3s]
+Dealt to DAVID [Ac 8d]
+Dealt to JOHN [As 4d]
+Dealt to WILL [Kc 5h]
+Dealt to MITCHELL [Kh Qd]
+JIMMY: folds
+JASON: folds
+WAYNE: raises 1500 to 1500
+YOUN: folds
+DAVID: folds
+JOHN: calls 1500
+WILL: folds
+MITCHELL: calls 900
+*** FLOP *** [5s Jc 4h]
+MITCHELL: checks
+WAYNE: bets 1500
+JOHN: calls 1500
+MITCHELL: calls 1500
+*** TURN *** [5s Jc 4h] [Ah]
+MITCHELL: checks
+WAYNE: bets 4500
+JOHN: calls 4500
+MITCHELL: folds
+*** RIVER *** [5s Jc 4h Ah] [9c]
+WAYNE: bets 16000
+JOHN: calls 16000
+*** SUMMARY ***
+Board [5s Jc 4h Ah 9c]
+Seat 1: JIMMY showed [Td 3h]
+Seat 2: JASON
+Seat 3: WAYNE showed [Kd 7d]
+Seat 4: YOUN showed [8s 3s]
+Seat 5: DAVID showed [Ac 8d]
+Seat 6: JOHN showed [As 4d]
+Seat 7: WILL showed [Kc 5h]
+Seat 8: MITCHELL showed [Kh Qd]
+
+PokerStars Hand #sJYf5Q6DGck-0012: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (300/600) - video 1828s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: JASON (77500 in chips)
+Seat 2: WAYNE (117300 in chips)
+Seat 3: YOUN (56100 in chips)
+Seat 4: DAVID (54900 in chips)
+Seat 5: JOHN (87800 in chips)
+Seat 6: WILL (45500 in chips)
+Seat 7: MITCHELL (23000 in chips)
+Seat 8: JIMMY (64300 in chips)
+JASON: posts the ante 600
+WAYNE: posts the ante 600
+YOUN: posts the ante 600
+DAVID: posts the ante 600
+JOHN: posts the ante 600
+WILL: posts the ante 600
+MITCHELL: posts the ante 600
+JIMMY: posts the ante 600
+MITCHELL: posts small blind 300
+JIMMY: posts big blind 600
+*** HOLE CARDS ***
+Dealt to JASON [5c 2h]
+Dealt to WAYNE [Qh Jh]
+Dealt to YOUN [Kh 8h]
+Dealt to DAVID [9d 4h]
+Dealt to JOHN [8d 3d]
+Dealt to WILL [Js 5h]
+Dealt to MITCHELL [Kc Qs]
+Dealt to JIMMY [6s 3h]
+JASON: folds
+WAYNE: raises 1500 to 1500
+YOUN: calls 1500
+DAVID: folds
+JOHN: folds
+WILL: folds
+MITCHELL: calls 1200
+JIMMY: folds
+*** FLOP *** [Td 5d As]
+MITCHELL: checks
+WAYNE: checks
+YOUN: checks
+*** TURN *** [Td 5d As] [7c]
+MITCHELL: checks
+WAYNE: bets 4000
+YOUN: folds
+MITCHELL: folds
+*** SUMMARY ***
+Board [Td 5d As 7c]
+Seat 1: JASON showed [5c 2h]
+Seat 2: WAYNE showed [Qh Jh]
+Seat 3: YOUN showed [Kh 8h]
+Seat 4: DAVID showed [9d 4h]
+Seat 5: JOHN showed [8d 3d]
+Seat 6: WILL showed [Js 5h]
+Seat 7: MITCHELL showed [Kc Qs]
+Seat 8: JIMMY showed [6s 3h]
+
+PokerStars Hand #sJYf5Q6DGck-0013: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 1949s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: WAYNE (125100 in chips)
+Seat 2: YOUN (54000 in chips)
+Seat 3: DAVID (54300 in chips)
+Seat 4: JOHN (87200 in chips)
+Seat 5: WILL (44900 in chips)
+Seat 6: MITCHELL (20900 in chips)
+Seat 7: JIMMY (63100 in chips)
+Seat 8: JASON (76900 in chips)
+WAYNE: posts the ante 800
+YOUN: posts the ante 800
+DAVID: posts the ante 800
+JOHN: posts the ante 800
+WILL: posts the ante 800
+MITCHELL: posts the ante 800
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+JIMMY: posts small blind 400
+JASON: posts big blind 800
+*** HOLE CARDS ***
+Dealt to WAYNE [Qd Ts]
+Dealt to YOUN [Qs 6h]
+Dealt to DAVID [Ac 4d]
+Dealt to JOHN [Td 9d]
+Dealt to WILL [Th 2h]
+Dealt to MITCHELL [Ks 8c]
+Dealt to JIMMY [Ah 9c]
+Dealt to JASON [7h 7c]
+WAYNE: raises 1600 to 1600
+YOUN: folds
+DAVID: folds
+JOHN: calls 1600
+WILL: folds
+MITCHELL: folds
+JIMMY: calls 1200
+JASON: calls 800
+*** FLOP *** [6s 6c Tc]
+JIMMY: bets 800
+WAYNE: calls 800
+JOHN: calls 800
+JIMMY: raises 2500 to 2500
+JASON: folds
+WAYNE: calls 1700
+JOHN: calls 1700
+*** TURN *** [6s 6c Tc] [Jd]
+JIMMY: checks
+WAYNE: bets 7000
+JOHN: calls 7000
+JIMMY: folds
+*** RIVER *** [6s 6c Tc Jd] [Kc]
+WAYNE: checks
+JOHN: checks
+*** SUMMARY ***
+Board [6s 6c Tc Jd Kc]
+Seat 1: WAYNE showed [Qd Ts]
+Seat 2: YOUN showed [Qs 6h]
+Seat 3: DAVID showed [Ac 4d]
+Seat 4: JOHN showed [Td 9d]
+Seat 5: WILL showed [Th 2h]
+Seat 6: MITCHELL showed [Ks 8c]
+Seat 7: JIMMY showed [Ah 9c]
+Seat 8: JASON showed [7h 7c]
+
+PokerStars Hand #sJYf5Q6DGck-0014: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 2202s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: YOUN (53200 in chips)
+Seat 2: DAVID (53500 in chips)
+Seat 3: JOHN (92450 in chips)
+Seat 4: KIM (60000 in chips)
+Seat 5: WILL (44100 in chips)
+Seat 6: MITCHELL (20100 in chips)
+Seat 7: JIMMY (58200 in chips)
+Seat 8: JASON (74500 in chips)
+Seat 9: WAYNE (130350 in chips)
+YOUN: posts the ante 800
+DAVID: posts the ante 800
+JOHN: posts the ante 800
+KIM: posts the ante 800
+WILL: posts the ante 800
+MITCHELL: posts the ante 800
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+WAYNE: posts the ante 800
+JASON: posts small blind 400
+WAYNE: posts big blind 800
+*** HOLE CARDS ***
+Dealt to YOUN [Ah 4s]
+Dealt to DAVID [9d 7s]
+Dealt to WILL [Ad 8d]
+Dealt to MITCHELL [Qc 4c]
+Dealt to JIMMY [Js 2d]
+Dealt to JASON [9c 7c]
+Dealt to WAYNE [7h 4h]
+YOUN: folds
+DAVID: folds
+JOHN: folds
+KIM: folds
+WILL: raises 2000 to 2000
+MITCHELL: folds
+JIMMY: folds
+JASON: folds
+WAYNE: calls 1200
+*** FLOP *** [3h Tc 8c]
+WAYNE: checks
+WILL: bets 2000
+WAYNE: raises 7000 to 7000
+WILL: calls 5000
+*** TURN *** [3h Tc 8c] [Jc]
+WAYNE: bets 6000
+WILL: folds
+*** SUMMARY ***
+Board [3h Tc 8c Jc]
+Seat 1: YOUN showed [Ah 4s]
+Seat 2: DAVID showed [9d 7s]
+Seat 3: JOHN
+Seat 4: KIM
+Seat 5: WILL showed [Ad 8d]
+Seat 6: MITCHELL showed [Qc 4c]
+Seat 7: JIMMY showed [Js 2d]
+Seat 8: JASON showed [9c 7c]
+Seat 9: WAYNE showed [7h 4h]
+
+PokerStars Hand #sJYf5Q6DGck-0015: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 2357s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: DAVID (52700 in chips)
+Seat 2: JOHN (91650 in chips)
+Seat 3: KIM (59200 in chips)
+Seat 4: WILL (34300 in chips)
+Seat 5: MITCHELL (19300 in chips)
+Seat 6: JIMMY (57400 in chips)
+Seat 7: JASON (73300 in chips)
+Seat 8: WAYNE (146150 in chips)
+Seat 9: YOUN (52400 in chips)
+DAVID: posts the ante 800
+JOHN: posts the ante 800
+KIM: posts the ante 800
+WILL: posts the ante 800
+MITCHELL: posts the ante 800
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+WAYNE: posts the ante 800
+YOUN: posts the ante 800
+WAYNE: posts small blind 400
+YOUN: posts big blind 800
+*** HOLE CARDS ***
+Dealt to DAVID [8h 5s]
+Dealt to JOHN [Ts 2h]
+Dealt to KIM [Ad Kh]
+Dealt to WILL [Ah 9h]
+Dealt to MITCHELL [Qs 6c]
+Dealt to JIMMY [9c 4c]
+Dealt to JASON [Jd Tc]
+Dealt to WAYNE [Kd 9s]
+Dealt to YOUN [6s 6d]
+DAVID: folds
+JOHN: folds
+KIM: raises 2000 to 2000
+WILL: calls 2000
+MITCHELL: folds
+JIMMY: folds
+JASON: calls 2000
+WAYNE: folds
+YOUN: calls 1200
+*** FLOP *** [7d Qh 5d]
+YOUN: checks
+KIM: bets 3000
+WILL: folds
+JASON: folds
+YOUN: calls 3000
+*** TURN *** [7d Qh 5d] [7s]
+YOUN: checks
+KIM: checks
+*** RIVER *** [7d Qh 5d 7s] [Qd]
+YOUN: checks
+KIM: checks
+*** SUMMARY ***
+Board [7d Qh 5d 7s Qd]
+Seat 1: DAVID showed [8h 5s]
+Seat 2: JOHN showed [Ts 2h]
+Seat 3: KIM showed [Ad Kh]
+Seat 4: WILL showed [Ah 9h]
+Seat 5: MITCHELL showed [Qs 6c]
+Seat 6: JIMMY showed [9c 4c]
+Seat 7: JASON showed [Jd Tc]
+Seat 8: WAYNE showed [Kd 9s]
+Seat 9: YOUN showed [6s 6d]
+
+PokerStars Hand #sJYf5Q6DGck-0016: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 2523s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: JOHN (90850 in chips)
+Seat 2: KIM (75000 in chips)
+Seat 3: WILL (31500 in chips)
+Seat 4: MITCHELL (18500 in chips)
+Seat 5: JIMMY (56600 in chips)
+Seat 6: JASON (70500 in chips)
+Seat 7: WAYNE (144950 in chips)
+Seat 8: YOUN (46600 in chips)
+Seat 9: DAVID (51900 in chips)
+JOHN: posts the ante 800
+KIM: posts the ante 800
+WILL: posts the ante 800
+MITCHELL: posts the ante 800
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+WAYNE: posts the ante 800
+YOUN: posts the ante 800
+DAVID: posts the ante 800
+YOUN: posts small blind 400
+DAVID: posts big blind 800
+*** HOLE CARDS ***
+Dealt to JOHN [Qh Td]
+Dealt to KIM [Ad 8h]
+Dealt to WILL [Qd 6c]
+Dealt to MITCHELL [5d 3d]
+Dealt to JIMMY [Qs 6d]
+Dealt to JASON [Kd 7c]
+Dealt to WAYNE [Qc 9s]
+Dealt to DAVID [Ts Th]
+JOHN: folds
+KIM: folds
+WILL: folds
+MITCHELL: folds
+JIMMY: folds
+JASON: folds
+WAYNE: raises 1600 to 1600
+YOUN: folds
+DAVID: raises 5300 to 5300
+WAYNE: folds
+*** SUMMARY ***
+Seat 1: JOHN showed [Qh Td]
+Seat 2: KIM showed [Ad 8h]
+Seat 3: WILL showed [Qd 6c]
+Seat 4: MITCHELL showed [5d 3d]
+Seat 5: JIMMY showed [Qs 6d]
+Seat 6: JASON showed [Kd 7c]
+Seat 7: WAYNE showed [Qc 9s]
+Seat 8: YOUN
+Seat 9: DAVID showed [Ts Th]
+
+PokerStars Hand #sJYf5Q6DGck-0017: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 2631s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: KIM (74200 in chips)
+Seat 2: WILL (30700 in chips)
+Seat 3: MITCHELL (17700 in chips)
+Seat 4: JIMMY (55800 in chips)
+Seat 5: JASON (69700 in chips)
+Seat 6: WAYNE (142550 in chips)
+Seat 7: YOUN (45400 in chips)
+Seat 8: DAVID (60300 in chips)
+Seat 9: JOHN (90050 in chips)
+KIM: posts the ante 800
+WILL: posts the ante 800
+MITCHELL: posts the ante 800
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+WAYNE: posts the ante 800
+YOUN: posts the ante 800
+DAVID: posts the ante 800
+JOHN: posts the ante 800
+DAVID: posts small blind 400
+JOHN: posts big blind 800
+*** HOLE CARDS ***
+Dealt to KIM [Td 4d]
+Dealt to WILL [Ts 4c]
+Dealt to MITCHELL [9d 6h]
+Dealt to JIMMY [Js Jh]
+Dealt to WAYNE [7h 2h]
+Dealt to YOUN [9h 4h]
+Dealt to DAVID [Th 8c]
+Dealt to JOHN [5h 2s]
+KIM: folds
+WILL: folds
+MITCHELL: folds
+JIMMY: raises 2500 to 2500
+JASON: folds
+WAYNE: folds
+YOUN: folds
+DAVID: folds
+JOHN: folds
+*** SUMMARY ***
+Seat 1: KIM showed [Td 4d]
+Seat 2: WILL showed [Ts 4c]
+Seat 3: MITCHELL showed [9d 6h]
+Seat 4: JIMMY showed [Js Jh]
+Seat 5: JASON
+Seat 6: WAYNE showed [7h 2h]
+Seat 7: YOUN showed [9h 4h]
+Seat 8: DAVID showed [Th 8c]
+Seat 9: JOHN showed [5h 2s]
+
+PokerStars Hand #sJYf5Q6DGck-0018: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 2698s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: WILL (29900 in chips)
+Seat 2: MITCHELL (16900 in chips)
+Seat 3: JIMMY (63400 in chips)
+Seat 4: JASON (68900 in chips)
+Seat 5: WAYNE (141750 in chips)
+Seat 6: YOUN (44600 in chips)
+Seat 7: DAVID (59100 in chips)
+Seat 8: JOHN (88450 in chips)
+Seat 9: KIM (73400 in chips)
+WILL: posts the ante 800
+MITCHELL: posts the ante 800
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+WAYNE: posts the ante 800
+YOUN: posts the ante 800
+DAVID: posts the ante 800
+JOHN: posts the ante 800
+KIM: posts the ante 800
+JOHN: posts small blind 400
+KIM: posts big blind 800
+*** HOLE CARDS ***
+Dealt to WILL [Ts 7h]
+Dealt to MITCHELL [Kc Qc]
+Dealt to JIMMY [6h 2s]
+Dealt to JASON [8s 3c]
+Dealt to WAYNE [Ad 5s]
+Dealt to YOUN [8h 4d]
+Dealt to DAVID [9d 4c]
+Dealt to JOHN [Kh Tc]
+Dealt to KIM [Ah Ac]
+WILL: folds
+MITCHELL: raises 2000 to 2000
+JIMMY: folds
+JASON: folds
+WAYNE: folds
+YOUN: folds
+DAVID: folds
+JOHN: calls 1600
+KIM: raises 7500 to 7500
+MITCHELL: calls 5500
+JOHN: calls 5500
+*** FLOP *** [9c 6s 3s]
+JOHN: checks
+KIM: bets 11000
+MITCHELL: folds
+JOHN: folds
+*** SUMMARY ***
+Board [9c 6s 3s]
+Seat 1: WILL showed [Ts 7h]
+Seat 2: MITCHELL showed [Kc Qc]
+Seat 3: JIMMY showed [6h 2s]
+Seat 4: JASON showed [8s 3c]
+Seat 5: WAYNE showed [Ad 5s]
+Seat 6: YOUN showed [8h 4d]
+Seat 7: DAVID showed [9d 4c]
+Seat 8: JOHN showed [Kh Tc]
+Seat 9: KIM showed [Ah Ac]
+
+PokerStars Hand #sJYf5Q6DGck-0019: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 2875s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: MITCHELL (8600 in chips)
+Seat 2: JIMMY (62600 in chips)
+Seat 3: JASON (68100 in chips)
+Seat 4: WAYNE (140950 in chips)
+Seat 5: YOUN (43800 in chips)
+Seat 6: DAVID (58300 in chips)
+Seat 7: JOHN (80150 in chips)
+Seat 8: KIM (94800 in chips)
+Seat 9: WILL (29100 in chips)
+MITCHELL: posts the ante 800
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+WAYNE: posts the ante 800
+YOUN: posts the ante 800
+DAVID: posts the ante 800
+JOHN: posts the ante 800
+KIM: posts the ante 800
+WILL: posts the ante 800
+KIM: posts small blind 400
+WILL: posts big blind 800
+*** HOLE CARDS ***
+Dealt to MITCHELL [Qd 7h]
+Dealt to JIMMY [Ah 9h]
+Dealt to JASON [Qh 2c]
+Dealt to WAYNE [Ts 9d]
+Dealt to YOUN [Qc 4d]
+Dealt to JOHN [7s 3h]
+Dealt to KIM [Kh Qs]
+Dealt to WILL [Ac 9c]
+MITCHELL: folds
+JIMMY: calls 800
+JASON: folds
+WAYNE: folds
+YOUN: folds
+DAVID: folds
+JOHN: folds
+KIM: raises 3000 to 3000
+WILL: calls 2200
+JIMMY: calls 2200
+*** FLOP *** [Jd Jh 6c]
+KIM: bets 4500
+WILL: folds
+JIMMY: calls 4500
+*** TURN *** [Jd Jh 6c] [8d]
+KIM: bets 7000
+JIMMY: folds
+*** SUMMARY ***
+Board [Jd Jh 6c 8d]
+Seat 1: MITCHELL showed [Qd 7h]
+Seat 2: JIMMY showed [Ah 9h]
+Seat 3: JASON showed [Qh 2c]
+Seat 4: WAYNE showed [Ts 9d]
+Seat 5: YOUN showed [Qc 4d]
+Seat 6: DAVID
+Seat 7: JOHN showed [7s 3h]
+Seat 8: KIM showed [Kh Qs]
+Seat 9: WILL showed [Ac 9c]
+
+PokerStars Hand #sJYf5Q6DGck-0020: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 3055s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: JIMMY (54300 in chips)
+Seat 2: JASON (67300 in chips)
+Seat 3: WAYNE (140150 in chips)
+Seat 4: YOUN (43000 in chips)
+Seat 5: DAVID (57500 in chips)
+Seat 6: JOHN (79350 in chips)
+Seat 7: KIM (111700 in chips)
+Seat 8: WILL (25300 in chips)
+Seat 9: MITCHELL (7800 in chips)
+JIMMY: posts the ante 800
+JASON: posts the ante 800
+WAYNE: posts the ante 800
+YOUN: posts the ante 800
+DAVID: posts the ante 800
+JOHN: posts the ante 800
+KIM: posts the ante 800
+WILL: posts the ante 800
+MITCHELL: posts the ante 800
+WILL: posts small blind 400
+MITCHELL: posts big blind 800
+*** HOLE CARDS ***
+Dealt to JIMMY [Kc 5c]
+Dealt to JASON [8h 4s]
+Dealt to WAYNE [Jc 9d]
+Dealt to YOUN [As 6s]
+Dealt to JOHN [3s 3c]
+Dealt to KIM [5h 2c]
+Dealt to WILL [7c 5s]
+Dealt to MITCHELL [Kd 7h]
+JIMMY: folds
+JASON: folds
+WAYNE: raises 1600 to 1600
+YOUN: calls 1600
+DAVID: folds
+JOHN: calls 1600
+KIM: folds
+WILL: calls 1200
+MITCHELL: calls 800
+*** FLOP *** [Qh Ac 4h]
+WILL: checks
+MITCHELL: checks
+WAYNE: checks
+YOUN: checks
+JOHN: checks
+WILL: checks
+JOHN: checks
+*** TURN *** [Qh Ac 4h] [8s]
+WILL: checks
+MITCHELL: checks
+WAYNE: bets 2500
+YOUN: calls 2500
+JOHN: folds
+WILL: folds
+MITCHELL: folds
+*** RIVER *** [Qh Ac 4h 8s] [Ah]
+WAYNE: checks
+YOUN: checks
+*** SUMMARY ***
+Board [Qh Ac 4h 8s Ah]
+Seat 1: JIMMY showed [Kc 5c]
+Seat 2: JASON showed [8h 4s]
+Seat 3: WAYNE showed [Jc 9d]
+Seat 4: YOUN showed [As 6s]
+Seat 5: DAVID
+Seat 6: JOHN showed [3s 3c]
+Seat 7: KIM showed [5h 2c]
+Seat 8: WILL showed [7c 5s]
+Seat 9: MITCHELL showed [Kd 7h]
+
+PokerStars Hand #sJYf5Q6DGck-0021: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (400/800) - video 3486s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: WAYNE (132850 in chips)
+Seat 2: YOUN (55900 in chips)
+Seat 3: DAVID (55900 in chips)
+Seat 4: JOHN (76150 in chips)
+Seat 5: KIM (94500 in chips)
+Seat 6: WILL (22100 in chips)
+Seat 7: JIMMY (87300 in chips)
+Seat 8: JASON (65700 in chips)
+JASON: posts the ante 800
+JIMMY: posts small blind 400
+JASON: posts big blind 800
+*** HOLE CARDS ***
+Dealt to YOUN [Jc 4c]
+Dealt to DAVID [As Qc]
+Dealt to JOHN [Ks Td]
+Dealt to KIM [Ad 9h]
+Dealt to WILL [Jd Ts]
+Dealt to JIMMY [9c 8d]
+Dealt to JASON [7s 6s]
+WAYNE: folds
+YOUN: folds
+DAVID: raises 1800 to 1800
+JOHN: folds
+KIM: folds
+WILL: calls 1800
+JIMMY: calls 1400
+JASON: calls 1000
+*** FLOP *** [2d 6d 2s]
+JIMMY: checks
+JASON: checks
+DAVID: bets 2700
+WILL: folds
+JIMMY: folds
+JASON: calls 2700
+*** TURN *** [2d 6d 2s] [Kh]
+JASON: checks
+DAVID: bets 4500
+JASON: calls 4500
+*** RIVER *** [2d 6d 2s Kh] [3h]
+JASON: checks
+DAVID: bets 14000
+JASON: folds
+*** SUMMARY ***
+Board [2d 6d 2s Kh 3h]
+Seat 1: WAYNE
+Seat 2: YOUN showed [Jc 4c]
+Seat 3: DAVID showed [As Qc]
+Seat 4: JOHN showed [Ks Td]
+Seat 5: KIM showed [Ad 9h]
+Seat 6: WILL showed [Jd Ts]
+Seat 7: JIMMY showed [9c 8d]
+Seat 8: JASON showed [7s 6s]
+
+PokerStars Hand #sJYf5Q6DGck-0022: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (500/1000) - video 3787s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: YOUN (55900 in chips)
+Seat 2: DAVID (69300 in chips)
+Seat 3: JOHN (76150 in chips)
+Seat 4: KIM (94500 in chips)
+Seat 5: WILL (20300 in chips)
+Seat 6: JIMMY (85500 in chips)
+Seat 7: JASON (55900 in chips)
+Seat 8: WAYNE (132850 in chips)
+WAYNE: posts the ante 1000
+JASON: posts small blind 500
+WAYNE: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to YOUN [Kh 7c]
+Dealt to DAVID [Qs 2d]
+Dealt to JOHN [6c 2h]
+Dealt to KIM [Jd 9h]
+Dealt to WILL [9d 7d]
+Dealt to JIMMY [Ah 5s]
+Dealt to JASON [Ad Kd]
+Dealt to WAYNE [Qh Th]
+YOUN: folds
+DAVID: folds
+JOHN: folds
+KIM: folds
+WILL: raises 2000 to 2000
+JIMMY: calls 2000
+JASON: raises 7500 to 7500
+WAYNE: folds
+WILL: calls 5500
+JIMMY: calls 5500
+*** FLOP *** [Qd 6s 3h]
+JASON: bets 6000
+WILL: folds
+JIMMY: calls 6000
+*** TURN *** [Qd 6s 3h] [Ac]
+JASON: bets 11000
+JIMMY: raises 25000 to 25000
+JASON: calls 14000
+*** RIVER *** [Qd 6s 3h Ac] [8d]
+JASON: checks
+JIMMY: bets 17400
+JASON: calls 17400 and is all-in
+*** SUMMARY ***
+Board [Qd 6s 3h Ac 8d]
+Seat 1: YOUN showed [Kh 7c]
+Seat 2: DAVID showed [Qs 2d]
+Seat 3: JOHN showed [6c 2h]
+Seat 4: KIM showed [Jd 9h]
+Seat 5: WILL showed [9d 7d]
+Seat 6: JIMMY showed [Ah 5s]
+Seat 7: JASON showed [Ad Kd]
+Seat 8: WAYNE showed [Qh Th]
+
+PokerStars Hand #sJYf5Q6DGck-0023: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (500/1000) - video 4072s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: DAVID (69300 in chips)
+Seat 2: JOHN (76150 in chips)
+Seat 3: KIM (94500 in chips)
+Seat 4: WILL (12800 in chips)
+Seat 5: JIMMY (29600 in chips)
+Seat 6: JASON (121300 in chips)
+Seat 7: WAYNE (130850 in chips)
+Seat 8: YOUN (55900 in chips)
+YOUN: posts the ante 1000
+WAYNE: posts small blind 500
+YOUN: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to DAVID [9s 6d]
+Dealt to JOHN [As 2s]
+Dealt to KIM [7s 4d]
+Dealt to JIMMY [8s 6c]
+Dealt to JASON [5s 2h]
+Dealt to WAYNE [Ac Qd]
+Dealt to YOUN [Kh Tc]
+DAVID: folds
+JOHN: raises 2500 to 2500
+KIM: folds
+WILL: folds
+JIMMY: folds
+JASON: folds
+WAYNE: raises 10000 to 10000
+YOUN: folds
+JOHN: calls 7500
+*** FLOP *** [9h Jh 8c]
+WAYNE: checks
+JOHN: checks
+*** TURN *** [9h Jh 8c] [Ts]
+WAYNE: checks
+JOHN: checks
+WAYNE: bets 30000
+JOHN: folds
+*** SUMMARY ***
+Board [9h Jh 8c Ts]
+Seat 1: DAVID showed [9s 6d]
+Seat 2: JOHN showed [As 2s]
+Seat 3: KIM showed [7s 4d]
+Seat 4: WILL
+Seat 5: JIMMY showed [8s 6c]
+Seat 6: JASON showed [5s 2h]
+Seat 7: WAYNE showed [Ac Qd]
+Seat 8: YOUN showed [Kh Tc]
+
+PokerStars Hand #sJYf5Q6DGck-0024: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (500/1000) - video 4221s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: JOHN (66150 in chips)
+Seat 2: KIM (94500 in chips)
+Seat 3: WILL (12800 in chips)
+Seat 4: JIMMY (29600 in chips)
+Seat 5: JASON (121300 in chips)
+Seat 6: WAYNE (142850 in chips)
+Seat 7: YOUN (53900 in chips)
+Seat 8: DAVID (69300 in chips)
+DAVID: posts the ante 1000
+YOUN: posts small blind 500
+DAVID: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to JOHN [7d 3c]
+Dealt to KIM [Th 2s]
+Dealt to JIMMY [Qd 2d]
+Dealt to JASON [9d 8d]
+Dealt to WAYNE [7h 2h]
+Dealt to YOUN [Jc 4c]
+Dealt to DAVID [Qc 4h]
+JOHN: folds
+KIM: folds
+WILL: folds
+JIMMY: folds
+JASON: raises 2000 to 2000
+WAYNE: folds
+YOUN: folds
+DAVID: folds
+*** SUMMARY ***
+Seat 1: JOHN showed [7d 3c]
+Seat 2: KIM showed [Th 2s]
+Seat 3: WILL
+Seat 4: JIMMY showed [Qd 2d]
+Seat 5: JASON showed [9d 8d]
+Seat 6: WAYNE showed [7h 2h]
+Seat 7: YOUN showed [Jc 4c]
+Seat 8: DAVID showed [Qc 4h]
+
+PokerStars Hand #sJYf5Q6DGck-0025: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (500/1000) - video 4318s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: KIM (94500 in chips)
+Seat 2: WILL (12800 in chips)
+Seat 3: FLORIAN (60000 in chips)
+Seat 4: JIMMY (29600 in chips)
+Seat 5: JASON (123800 in chips)
+Seat 6: WAYNE (142850 in chips)
+Seat 7: YOUN (53400 in chips)
+Seat 8: DAVID (67300 in chips)
+Seat 9: JOHN (66150 in chips)
+JOHN: posts the ante 1000
+DAVID: posts small blind 500
+JOHN: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to JIMMY [9s 2d]
+Dealt to JASON [9d 4s]
+Dealt to WAYNE [Qh Th]
+Dealt to YOUN [Tc 2s]
+Dealt to JOHN [Qs 2h]
+KIM: folds
+WILL: folds
+FLORIAN: folds
+JIMMY: folds
+JASON: folds
+WAYNE: raises 2500 to 2500
+YOUN: folds
+DAVID: folds
+JOHN: folds
+*** SUMMARY ***
+Seat 1: KIM
+Seat 2: WILL
+Seat 3: FLORIAN
+Seat 4: JIMMY showed [9s 2d]
+Seat 5: JASON showed [9d 4s]
+Seat 6: WAYNE showed [Qh Th]
+Seat 7: YOUN showed [Tc 2s]
+Seat 8: DAVID
+Seat 9: JOHN showed [Qs 2h]
+
+PokerStars Hand #sJYf5Q6DGck-0026: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (500/1000) - video 4372s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: WILL (12800 in chips)
+Seat 2: FLORIAN (60000 in chips)
+Seat 3: JIMMY (29600 in chips)
+Seat 4: JASON (123800 in chips)
+Seat 5: WAYNE (145350 in chips)
+Seat 6: YOUN (53400 in chips)
+Seat 7: DAVID (66800 in chips)
+Seat 8: JOHN (64150 in chips)
+Seat 9: KIM (94500 in chips)
+KIM: posts the ante 1000
+JOHN: posts small blind 500
+KIM: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to WILL [8h 3s]
+Dealt to JIMMY [Ts 2h]
+Dealt to WAYNE [Kc 3c]
+Dealt to YOUN [As Kd]
+Dealt to DAVID [Qh 6c]
+Dealt to JOHN [Ad 4c]
+WILL: folds
+FLORIAN: folds
+JIMMY: folds
+JASON: folds
+WAYNE: raises 2500 to 2500
+YOUN: raises 8000 to 8000
+DAVID: folds
+JOHN: folds
+KIM: folds
+WAYNE: folds
+*** SUMMARY ***
+Seat 1: WILL showed [8h 3s]
+Seat 2: FLORIAN
+Seat 3: JIMMY showed [Ts 2h]
+Seat 4: JASON
+Seat 5: WAYNE showed [Kc 3c]
+Seat 6: YOUN showed [As Kd]
+Seat 7: DAVID showed [Qh 6c]
+Seat 8: JOHN showed [Ad 4c]
+Seat 9: KIM
+
+PokerStars Hand #sJYf5Q6DGck-0028: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (500/1000) - video 4656s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: JIMMY (29600 in chips)
+Seat 2: JASON (123800 in chips)
+Seat 3: WAYNE (139450 in chips)
+Seat 4: YOUN (1400 in chips)
+Seat 5: DAVID (66800 in chips)
+Seat 6: JOHN (63650 in chips)
+Seat 7: KIM (92000 in chips)
+Seat 8: WILL (10800 in chips)
+Seat 9: FLORIAN (124300 in chips)
+FLORIAN: posts the ante 1000
+WILL: posts small blind 500
+FLORIAN: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to JIMMY [6h 5c]
+Dealt to JASON [Qs 8d]
+Dealt to WAYNE [7s 4d]
+Dealt to YOUN [Jc 3c]
+Dealt to DAVID [Qd Td]
+Dealt to JOHN [As Th]
+Dealt to KIM [Ad 3h]
+Dealt to WILL [Ac 3d]
+Dealt to FLORIAN [8h 2h]
+JIMMY: folds
+JASON: folds
+WAYNE: folds
+YOUN: raises 1400 to 1400 and is all-in
+DAVID: raises 3400 to 3400
+JOHN: calls 3400
+KIM: folds
+WILL: folds
+FLORIAN: folds
+*** FLOP *** [4c Kc 8s]
+DAVID: checks
+JOHN: bets 5000
+DAVID: folds
+*** TURN *** [4c Kc 8s] [Ah]
+*** RIVER *** [4c Kc 8s Ah] [8c]
+*** SUMMARY ***
+Board [4c Kc 8s Ah 8c]
+Seat 1: JIMMY showed [6h 5c]
+Seat 2: JASON showed [Qs 8d]
+Seat 3: WAYNE showed [7s 4d]
+Seat 4: YOUN showed [Jc 3c]
+Seat 5: DAVID showed [Qd Td]
+Seat 6: JOHN showed [As Th]
+Seat 7: KIM showed [Ad 3h]
+Seat 8: WILL showed [Ac 3d]
+Seat 9: FLORIAN showed [8h 2h]
+
+PokerStars Hand #sJYf5Q6DGck-0029: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (500/1000) - video 5148s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: WAYNE (188350 in chips)
+Seat 2: DAVID (63400 in chips)
+Seat 3: JOHN (64250 in chips)
+Seat 4: KIM (92000 in chips)
+Seat 5: WILL (10300 in chips)
+Seat 6: FLORIAN (103300 in chips)
+Seat 7: JASON (123800 in chips)
+JASON: posts the ante 1000
+JASON: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to WAYNE [Ah 9h]
+Dealt to JOHN [6d 4d]
+Dealt to KIM [2s 2d]
+Dealt to WILL [Tc 6s]
+Dealt to FLORIAN [Th Td]
+Dealt to JASON [Qc 8c]
+WAYNE: raises 2500 to 2500
+DAVID: folds
+JOHN: folds
+KIM: calls 2500
+WILL: folds
+FLORIAN: raises 10500 to 10500
+JASON: folds
+WAYNE: raises 27000 to 27000
+KIM: folds
+FLORIAN: calls 16500
+*** FLOP *** [Ac Kh Ts]
+WAYNE: checks
+FLORIAN: bets 12500
+WAYNE: calls 12500
+*** TURN *** [Ac Kh Ts] [7s]
+WAYNE: checks
+FLORIAN: bets 24000
+WAYNE: calls 24000
+*** RIVER *** [Ac Kh Ts 7s] [Kc]
+WAYNE: checks
+FLORIAN: bets 39800 and is all-in
+WAYNE: calls 39800
+*** SUMMARY ***
+Board [Ac Kh Ts 7s Kc]
+Seat 1: WAYNE showed [Ah 9h]
+Seat 2: DAVID
+Seat 3: JOHN showed [6d 4d]
+Seat 4: KIM showed [2s 2d]
+Seat 5: WILL showed [Tc 6s]
+Seat 6: FLORIAN showed [Th Td]
+Seat 7: JASON showed [Qc 8c]
+
+PokerStars Hand #sJYf5Q6DGck-0030: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 5571s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: DAVID (63400 in chips)
+Seat 2: JOHN (64250 in chips)
+Seat 3: KIM (89500 in chips)
+Seat 4: WILL (10300 in chips)
+Seat 5: FLORIAN (211100 in chips)
+Seat 6: YOUN (60000 in chips)
+Seat 7: JASON (121800 in chips)
+Seat 8: WAYNE (85050 in chips)
+WAYNE: posts the ante 1200
+JASON: posts small blind 600
+WAYNE: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to DAVID [Jd 8d]
+Dealt to JOHN [As Qd]
+Dealt to KIM [Kh Qh]
+Dealt to WILL [Ks 8h]
+Dealt to WAYNE [7d 2c]
+DAVID: raises 2700 to 2700
+JOHN: calls 2700
+KIM: raises 10000 to 10000
+WILL: folds
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+WAYNE: folds
+DAVID: folds
+JOHN: calls 7300
+*** FLOP *** [2d 4c 3h]
+JOHN: checks
+KIM: bets 7000
+JOHN: calls 7000
+*** TURN *** [2d 4c 3h] [9h]
+JOHN: checks
+KIM: bets 21000
+JOHN: folds
+*** SUMMARY ***
+Board [2d 4c 3h 9h]
+Seat 1: DAVID showed [Jd 8d]
+Seat 2: JOHN showed [As Qd]
+Seat 3: KIM showed [Kh Qh]
+Seat 4: WILL showed [Ks 8h]
+Seat 5: FLORIAN
+Seat 6: YOUN
+Seat 7: JASON
+Seat 8: WAYNE showed [7d 2c]
+
+PokerStars Hand #sJYf5Q6DGck-0032: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 5961s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: KIM (112200 in chips)
+Seat 2: WILL (10300 in chips)
+Seat 3: FLORIAN (211100 in chips)
+Seat 4: YOUN (64500 in chips)
+Seat 5: JASON (121200 in chips)
+Seat 6: WAYNE (82650 in chips)
+Seat 7: DAVID (56800 in chips)
+Seat 8: JOHN (49600 in chips)
+JOHN: posts the ante 1200
+DAVID: posts small blind 600
+JOHN: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to WILL [Kd Qs]
+Dealt to JASON [6d 2d]
+Dealt to WAYNE [Kh 4h]
+Dealt to DAVID [Ac 9c]
+Dealt to JOHN [Ad Qc]
+KIM: folds
+WILL: raises 2500 to 2500
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+WAYNE: folds
+DAVID: calls 1900
+JOHN: raises 48400 to 48400 and is all-in
+WILL: folds
+DAVID: folds
+*** SUMMARY ***
+Seat 1: KIM
+Seat 2: WILL showed [Kd Qs]
+Seat 3: FLORIAN
+Seat 4: YOUN
+Seat 5: JASON showed [6d 2d]
+Seat 6: WAYNE showed [Kh 4h]
+Seat 7: DAVID showed [Ac 9c]
+Seat 8: JOHN showed [Ad Qc]
+
+PokerStars Hand #sJYf5Q6DGck-0033: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 6055s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: WILL (7800 in chips)
+Seat 2: FLORIAN (211100 in chips)
+Seat 3: YOUN (64500 in chips)
+Seat 4: JASON (121200 in chips)
+Seat 5: WAYNE (82050 in chips)
+Seat 6: DAVID (54300 in chips)
+Seat 7: JOHN (54600 in chips)
+Seat 8: KIM (112200 in chips)
+KIM: posts the ante 1200
+JOHN: posts small blind 600
+KIM: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to YOUN [8s 5c]
+Dealt to JASON [Ah 7s]
+Dealt to WAYNE [Td 9h]
+Dealt to DAVID [Js 4c]
+Dealt to JOHN [Qd 8h]
+Dealt to KIM [5d 4d]
+WILL: folds
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+WAYNE: raises 2500 to 2500
+DAVID: folds
+JOHN: folds
+KIM: calls 1300
+*** FLOP *** [Kh Kc 2c]
+KIM: checks
+WAYNE: checks
+*** TURN *** [Kh Kc 2c] [Qh]
+KIM: checks
+WAYNE: bets 2500
+KIM: folds
+*** SUMMARY ***
+Board [Kh Kc 2c Qh]
+Seat 1: WILL
+Seat 2: FLORIAN
+Seat 3: YOUN showed [8s 5c]
+Seat 4: JASON showed [Ah 7s]
+Seat 5: WAYNE showed [Td 9h]
+Seat 6: DAVID showed [Js 4c]
+Seat 7: JOHN showed [Qd 8h]
+Seat 8: KIM showed [5d 4d]
+
+PokerStars Hand #sJYf5Q6DGck-0034: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 6161s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: FLORIAN (211100 in chips)
+Seat 2: YOUN (64500 in chips)
+Seat 3: JASON (121200 in chips)
+Seat 4: WAYNE (86350 in chips)
+Seat 5: DAVID (54300 in chips)
+Seat 6: JOHN (54000 in chips)
+Seat 7: KIM (108500 in chips)
+Seat 8: WILL (7800 in chips)
+WILL: posts the ante 1200
+KIM: posts small blind 600
+WILL: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to FLORIAN [Ah 7c]
+Dealt to YOUN [5h 2d]
+Dealt to JASON [7h 5s]
+Dealt to WAYNE [8c 6h]
+Dealt to DAVID [Ks Jd]
+Dealt to JOHN [Kh 9h]
+Dealt to KIM [7d 3d]
+Dealt to WILL [Qd 6s]
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+WAYNE: folds
+DAVID: raises 2800 to 2800
+JOHN: folds
+KIM: folds
+WILL: calls 1600
+*** FLOP *** [Ts Td 7s]
+WILL: checks
+DAVID: checks
+*** TURN *** [Ts Td 7s] [Jc]
+WILL: checks
+DAVID: bets 2500
+WILL: folds
+*** SUMMARY ***
+Board [Ts Td 7s Jc]
+Seat 1: FLORIAN showed [Ah 7c]
+Seat 2: YOUN showed [5h 2d]
+Seat 3: JASON showed [7h 5s]
+Seat 4: WAYNE showed [8c 6h]
+Seat 5: DAVID showed [Ks Jd]
+Seat 6: JOHN showed [Kh 9h]
+Seat 7: KIM showed [7d 3d]
+Seat 8: WILL showed [Qd 6s]
+
+PokerStars Hand #sJYf5Q6DGck-0035: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 6325s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: YOUN (64500 in chips)
+Seat 2: JASON (121200 in chips)
+Seat 3: WAYNE (86350 in chips)
+Seat 4: DAVID (58900 in chips)
+Seat 5: JOHN (54000 in chips)
+Seat 6: KIM (107900 in chips)
+Seat 7: WILL (3800 in chips)
+Seat 8: FLORIAN (211100 in chips)
+FLORIAN: posts the ante 1200
+WILL: posts small blind 600
+FLORIAN: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to YOUN [Ts 5h]
+Dealt to JASON [Ks Jd]
+Dealt to JOHN [9d 5s]
+Dealt to KIM [9s 3h]
+Dealt to WILL [6d 5d]
+Dealt to FLORIAN [Td 2d]
+YOUN: folds
+JASON: raises 2500 to 2500
+WAYNE: folds
+DAVID: folds
+JOHN: folds
+KIM: folds
+WILL: calls 1900
+FLORIAN: calls 1300
+*** FLOP *** [Jh Jc Kc]
+WILL: checks
+FLORIAN: checks
+JASON: checks
+*** TURN *** [Jh Jc Kc] [9c]
+WILL: checks
+FLORIAN: checks
+JASON: bets 2500
+WILL: folds
+FLORIAN: folds
+*** SUMMARY ***
+Board [Jh Jc Kc 9c]
+Seat 1: YOUN showed [Ts 5h]
+Seat 2: JASON showed [Ks Jd]
+Seat 3: WAYNE
+Seat 4: DAVID
+Seat 5: JOHN showed [9d 5s]
+Seat 6: KIM showed [9s 3h]
+Seat 7: WILL showed [6d 5d]
+Seat 8: FLORIAN showed [Td 2d]
+
+PokerStars Hand #sJYf5Q6DGck-0036: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 6552s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: WAYNE (86350 in chips)
+Seat 2: DAVID (58900 in chips)
+Seat 3: JOHN (54000 in chips)
+Seat 4: KIM (107900 in chips)
+Seat 5: WILL (1300 in chips)
+Seat 6: FLORIAN (206200 in chips)
+Seat 7: YOUN (65700 in chips)
+Seat 8: JASON (127400 in chips)
+JASON: posts the ante 1200
+YOUN: posts small blind 600
+JASON: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to WAYNE [Tc 9d]
+Dealt to DAVID [Ah Th]
+Dealt to JOHN [8h 7h]
+Dealt to KIM [Kc 3c]
+Dealt to WILL [Jh 3d]
+Dealt to FLORIAN [Qd Ts]
+Dealt to YOUN [Jd 5c]
+Dealt to JASON [8d 3s]
+WAYNE: folds
+DAVID: raises 2600 to 2600
+JOHN: folds
+KIM: folds
+WILL: folds
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+*** SUMMARY ***
+Seat 1: WAYNE showed [Tc 9d]
+Seat 2: DAVID showed [Ah Th]
+Seat 3: JOHN showed [8h 7h]
+Seat 4: KIM showed [Kc 3c]
+Seat 5: WILL showed [Jh 3d]
+Seat 6: FLORIAN showed [Qd Ts]
+Seat 7: YOUN showed [Jd 5c]
+Seat 8: JASON showed [8d 3s]
+
+PokerStars Hand #sJYf5Q6DGck-0037: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 6645s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: DAVID (61900 in chips)
+Seat 2: JOHN (54000 in chips)
+Seat 3: KIM (107900 in chips)
+Seat 4: WILL (1300 in chips)
+Seat 5: FLORIAN (206200 in chips)
+Seat 6: YOUN (65100 in chips)
+Seat 7: JASON (125000 in chips)
+Seat 8: WAYNE (86350 in chips)
+WAYNE: posts the ante 1200
+JASON: posts small blind 600
+WAYNE: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to JOHN [Kh Th]
+Dealt to KIM [Ad 4d]
+Dealt to WILL [Js 9c]
+Dealt to JASON [Tc 6d]
+Dealt to WAYNE [Qc 6s]
+DAVID: folds
+JOHN: calls 1200
+KIM: raises 3000 to 3000
+WILL: folds
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+WAYNE: folds
+JOHN: calls 1800
+*** FLOP *** [3s 8d 8c]
+JOHN: checks
+KIM: checks
+*** TURN *** [3s 8d 8c] [8s]
+JOHN: checks
+KIM: bets 2500
+JOHN: folds
+*** SUMMARY ***
+Board [3s 8d 8c 8s]
+Seat 1: DAVID
+Seat 2: JOHN showed [Kh Th]
+Seat 3: KIM showed [Ad 4d]
+Seat 4: WILL showed [Js 9c]
+Seat 5: FLORIAN
+Seat 6: YOUN
+Seat 7: JASON showed [Tc 6d]
+Seat 8: WAYNE showed [Qc 6s]
+
+PokerStars Hand #sJYf5Q6DGck-0038: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 6782s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: JOHN (51000 in chips)
+Seat 2: KIM (113900 in chips)
+Seat 3: WILL (1300 in chips)
+Seat 4: FLORIAN (206200 in chips)
+Seat 5: YOUN (65100 in chips)
+Seat 6: JASON (124400 in chips)
+Seat 7: WAYNE (83950 in chips)
+Seat 8: DAVID (61900 in chips)
+DAVID: posts the ante 1200
+WAYNE: posts small blind 600
+DAVID: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to JOHN [Qd Jh]
+Dealt to KIM [Ac 2d]
+Dealt to FLORIAN [Js 9h]
+Dealt to YOUN [Jd 9c]
+Dealt to JASON [6h 2c]
+Dealt to WAYNE [Qh Jc]
+Dealt to DAVID [4c 2h]
+JOHN: folds
+KIM: folds
+WILL: folds
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+WAYNE: raises 4600 to 4600
+DAVID: folds
+*** SUMMARY ***
+Seat 1: JOHN showed [Qd Jh]
+Seat 2: KIM showed [Ac 2d]
+Seat 3: WILL
+Seat 4: FLORIAN showed [Js 9h]
+Seat 5: YOUN showed [Jd 9c]
+Seat 6: JASON showed [6h 2c]
+Seat 7: WAYNE showed [Qh Jc]
+Seat 8: DAVID showed [4c 2h]
+
+PokerStars Hand #sJYf5Q6DGck-0040: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 7026s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: WILL (11900 in chips)
+Seat 2: FLORIAN (206200 in chips)
+Seat 3: YOUN (77600 in chips)
+Seat 4: JASON (114900 in chips)
+Seat 5: WAYNE (86350 in chips)
+Seat 6: DAVID (58900 in chips)
+Seat 7: JOHN (48600 in chips)
+Seat 8: KIM (113900 in chips)
+KIM: posts the ante 1200
+JOHN: posts small blind 600
+KIM: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to WILL [Qd Jh]
+Dealt to WAYNE [7s 3s]
+Dealt to DAVID [As 9c]
+Dealt to JOHN [Ad Qh]
+Dealt to KIM [6d 5c]
+WILL: raises 11900 to 11900 and is all-in
+FLORIAN: folds
+YOUN: folds
+JASON: folds
+WAYNE: folds
+DAVID: folds
+JOHN: calls 11300
+KIM: folds
+*** FLOP *** [7h Ac 4s]
+*** TURN *** [7h Ac 4s] [Kc]
+*** RIVER *** [7h Ac 4s Kc] [Js]
+*** SUMMARY ***
+Board [7h Ac 4s Kc Js]
+Seat 1: WILL showed [Qd Jh]
+Seat 2: FLORIAN
+Seat 3: YOUN
+Seat 4: JASON
+Seat 5: WAYNE showed [7s 3s]
+Seat 6: DAVID showed [As 9c]
+Seat 7: JOHN showed [Ad Qh]
+Seat 8: KIM showed [6d 5c]
+
+PokerStars Hand #sJYf5Q6DGck-0041: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 7156s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: YOUN (77600 in chips)
+Seat 2: JASON (114900 in chips)
+Seat 3: WAYNE (86350 in chips)
+Seat 4: DAVID (58900 in chips)
+Seat 5: JOHN (62900 in chips)
+Seat 6: KIM (111500 in chips)
+Seat 7: FLORIAN (206200 in chips)
+FLORIAN: posts the ante 1200
+KIM: posts small blind 600
+FLORIAN: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to YOUN [Qd Jc]
+Dealt to JASON [As Kd]
+Dealt to WAYNE [Ac Ts]
+Dealt to DAVID [8d 5h]
+Dealt to KIM [Qc 3s]
+Dealt to FLORIAN [7c 6s]
+YOUN: raises 2500 to 2500
+JASON: raises 6500 to 6500
+WAYNE: folds
+DAVID: folds
+JOHN: folds
+KIM: folds
+FLORIAN: folds
+YOUN: calls 4000
+*** FLOP *** [9d 4d 5c]
+YOUN: checks
+JASON: bets 3500
+YOUN: calls 3500
+*** TURN *** [9d 4d 5c] [6h]
+YOUN: checks
+JASON: bets 7000
+YOUN: folds
+*** SUMMARY ***
+Board [9d 4d 5c 6h]
+Seat 1: YOUN showed [Qd Jc]
+Seat 2: JASON showed [As Kd]
+Seat 3: WAYNE showed [Ac Ts]
+Seat 4: DAVID showed [8d 5h]
+Seat 5: JOHN
+Seat 6: KIM showed [Qc 3s]
+Seat 7: FLORIAN showed [7c 6s]
+
+PokerStars Hand #sJYf5Q6DGck-0042: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (600/1200) - video 7301s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: JASON (127900 in chips)
+Seat 2: WAYNE (86350 in chips)
+Seat 3: DAVID (58900 in chips)
+Seat 4: JOHN (62900 in chips)
+Seat 5: KIM (110900 in chips)
+Seat 6: FLORIAN (203800 in chips)
+Seat 7: YOUN (67600 in chips)
+YOUN: posts the ante 1200
+FLORIAN: posts small blind 600
+YOUN: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to JOHN [As 9h]
+Dealt to KIM [Kd Td]
+Dealt to FLORIAN [Tc 8s]
+Dealt to YOUN [9d 6h]
+JASON: folds
+WAYNE: folds
+DAVID: folds
+JOHN: raises 3500 to 3500
+KIM: calls 3500
+FLORIAN: folds
+YOUN: calls 2300
+*** FLOP *** [7c Jd 7s]
+YOUN: checks
+JOHN: bets 4500
+KIM: folds
+YOUN: folds
+*** SUMMARY ***
+Board [7c Jd 7s]
+Seat 1: JASON
+Seat 2: WAYNE
+Seat 3: DAVID
+Seat 4: JOHN showed [As 9h]
+Seat 5: KIM showed [Kd Td]
+Seat 6: FLORIAN showed [Tc 8s]
+Seat 7: YOUN showed [9d 6h]
+
+PokerStars Hand #sJYf5Q6DGck-0043: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 7702s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: VO (57500 in chips)
+Seat 2: SEIDEL (174500 in chips)
+Seat 3: PUPILLO (52000 in chips)
+Seat 4: NGO (110500 in chips)
+Seat 5: ANDRADE (75500 in chips)
+Seat 6: VEGAS VIET (22000 in chips)
+Seat 7: THOMASON (147500 in chips)
+Seat 8: CHIVUKULA (111000 in chips)
+CHIVUKULA: posts the ante 1500
+THOMASON: posts small blind 1000
+CHIVUKULA: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to SEIDEL [Th 5c]
+Dealt to PUPILLO [3s 3c]
+Dealt to VEGAS VIET [6s 6h]
+Dealt to THOMASON [5s 4c]
+VO: folds
+SEIDEL: folds
+PUPILLO: raises 4000 to 4000
+NGO: folds
+ANDRADE: folds
+VEGAS VIET: raises 22000 to 22000 and is all-in
+THOMASON: folds
+CHIVUKULA: folds
+PUPILLO: folds
+*** SUMMARY ***
+Seat 1: VO
+Seat 2: SEIDEL showed [Th 5c]
+Seat 3: PUPILLO showed [3s 3c]
+Seat 4: NGO
+Seat 5: ANDRADE
+Seat 6: VEGAS VIET showed [6s 6h]
+Seat 7: THOMASON showed [5s 4c]
+Seat 8: CHIVUKULA
+
+PokerStars Hand #sJYf5Q6DGck-0044: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 7801s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: SEIDEL (174500 in chips)
+Seat 2: PUPILLO (48000 in chips)
+Seat 3: NGO (110500 in chips)
+Seat 4: ANDRADE (75500 in chips)
+Seat 5: VEGAS VIET (30000 in chips)
+Seat 6: THOMASON (146500 in chips)
+Seat 7: CHIVUKULA (108000 in chips)
+Seat 8: VO (57500 in chips)
+VO: posts the ante 1500
+CHIVUKULA: posts small blind 1000
+VO: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to SEIDEL [7d 5s]
+Dealt to PUPILLO [Ks 3d]
+Dealt to NGO [Tc 5h]
+Dealt to VEGAS VIET [Qs 6c]
+Dealt to CHIVUKULA [Td 8h]
+SEIDEL: folds
+PUPILLO: folds
+NGO: folds
+ANDRADE: folds
+VEGAS VIET: raises 3500 to 3500
+THOMASON: folds
+CHIVUKULA: calls 2500
+VO: folds
+*** FLOP *** [Jd Th 2c]
+CHIVUKULA: checks
+VEGAS VIET: bets 3000
+CHIVUKULA: calls 3000
+*** TURN *** [Jd Th 2c] [9h]
+CHIVUKULA: checks
+VEGAS VIET: bets 23500 and is all-in
+CHIVUKULA: calls 23500
+*** RIVER *** [Jd Th 2c 9h] [8s]
+*** SUMMARY ***
+Board [Jd Th 2c 9h 8s]
+Seat 1: SEIDEL showed [7d 5s]
+Seat 2: PUPILLO showed [Ks 3d]
+Seat 3: NGO showed [Tc 5h]
+Seat 4: ANDRADE
+Seat 5: VEGAS VIET showed [Qs 6c]
+Seat 6: THOMASON
+Seat 7: CHIVUKULA showed [Td 8h]
+Seat 8: VO
+
+PokerStars Hand #sJYf5Q6DGck-0045: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 7979s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: PUPILLO (48000 in chips)
+Seat 2: NGO (110500 in chips)
+Seat 3: ANDRADE (75500 in chips)
+Seat 4: VEGAS VIET (63000 in chips)
+Seat 5: THOMASON (146500 in chips)
+Seat 6: CHIVUKULA (78000 in chips)
+Seat 7: VO (54500 in chips)
+Seat 8: SEIDEL (174500 in chips)
+SEIDEL: posts the ante 1500
+VO: posts small blind 1000
+SEIDEL: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to PUPILLO [Jc 4s]
+Dealt to NGO [6d 4c]
+Dealt to ANDRADE [Qh Js]
+Dealt to VEGAS VIET [7d 2s]
+Dealt to THOMASON [As 9d]
+Dealt to CHIVUKULA [5d 4d]
+Dealt to VO [Ts 4h]
+Dealt to SEIDEL [7s 7c]
+PUPILLO: folds
+NGO: folds
+ANDRADE: raises 3000 to 3000
+VEGAS VIET: folds
+THOMASON: calls 3000
+CHIVUKULA: calls 3000
+VO: folds
+SEIDEL: raises 26500 to 26500
+ANDRADE: folds
+THOMASON: folds
+CHIVUKULA: folds
+*** SUMMARY ***
+Seat 1: PUPILLO showed [Jc 4s]
+Seat 2: NGO showed [6d 4c]
+Seat 3: ANDRADE showed [Qh Js]
+Seat 4: VEGAS VIET showed [7d 2s]
+Seat 5: THOMASON showed [As 9d]
+Seat 6: CHIVUKULA showed [5d 4d]
+Seat 7: VO showed [Ts 4h]
+Seat 8: SEIDEL showed [7s 7c]
+
+PokerStars Hand #sJYf5Q6DGck-0046: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 8071s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: NGO (110500 in chips)
+Seat 2: ANDRADE (72500 in chips)
+Seat 3: VEGAS VIET (63000 in chips)
+Seat 4: THOMASON (143500 in chips)
+Seat 5: CHIVUKULA (75000 in chips)
+Seat 6: VO (53500 in chips)
+Seat 7: SEIDEL (184500 in chips)
+Seat 8: PUPILLO (48000 in chips)
+PUPILLO: posts the ante 1500
+SEIDEL: posts small blind 1000
+PUPILLO: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to NGO [6h 4h]
+Dealt to ANDRADE [Qh 7s]
+Dealt to VEGAS VIET [Jh 5d]
+Dealt to THOMASON [8c 5s]
+Dealt to CHIVUKULA [Kc Qc]
+Dealt to VO [6c 2d]
+Dealt to SEIDEL [7d 3c]
+Dealt to PUPILLO [Qs 2s]
+NGO: calls 1500
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: raises 3500 to 3500
+VO: folds
+SEIDEL: folds
+PUPILLO: folds
+NGO: calls 2000
+*** FLOP *** [8h Ad 6s]
+NGO: checks
+CHIVUKULA: bets 5500
+NGO: folds
+*** SUMMARY ***
+Board [8h Ad 6s]
+Seat 1: NGO showed [6h 4h]
+Seat 2: ANDRADE showed [Qh 7s]
+Seat 3: VEGAS VIET showed [Jh 5d]
+Seat 4: THOMASON showed [8c 5s]
+Seat 5: CHIVUKULA showed [Kc Qc]
+Seat 6: VO showed [6c 2d]
+Seat 7: SEIDEL showed [7d 3c]
+Seat 8: PUPILLO showed [Qs 2s]
+
+PokerStars Hand #sJYf5Q6DGck-0047: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 8171s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: ANDRADE (72500 in chips)
+Seat 2: VEGAS VIET (63000 in chips)
+Seat 3: THOMASON (143500 in chips)
+Seat 4: CHIVUKULA (82500 in chips)
+Seat 5: VO (53500 in chips)
+Seat 6: SEIDEL (183500 in chips)
+Seat 7: PUPILLO (45000 in chips)
+Seat 8: NGO (107000 in chips)
+NGO: posts the ante 1500
+PUPILLO: posts small blind 1000
+NGO: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to ANDRADE [Ah 9s]
+Dealt to THOMASON [6d 2h]
+Dealt to CHIVUKULA [Th 6s]
+Dealt to VO [9c 8c]
+Dealt to SEIDEL [6c 5h]
+Dealt to NGO [Ac Qd]
+ANDRADE: raises 3000 to 3000
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: calls 3000
+VO: calls 3000
+SEIDEL: folds
+PUPILLO: folds
+NGO: calls 1500
+*** FLOP *** [3c Jc 7d]
+NGO: checks
+ANDRADE: checks
+CHIVUKULA: checks
+VO: bets 5500
+NGO: folds
+ANDRADE: raises 16500 to 16500
+CHIVUKULA: folds
+VO: raises 50500 to 50500 and is all-in
+ANDRADE: folds
+*** SUMMARY ***
+Board [3c Jc 7d]
+Seat 1: ANDRADE showed [Ah 9s]
+Seat 2: VEGAS VIET
+Seat 3: THOMASON showed [6d 2h]
+Seat 4: CHIVUKULA showed [Th 6s]
+Seat 5: VO showed [9c 8c]
+Seat 6: SEIDEL showed [6c 5h]
+Seat 7: PUPILLO
+Seat 8: NGO showed [Ac Qd]
+
+PokerStars Hand #sJYf5Q6DGck-0048: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 8603s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: CHIVUKULA (91500 in chips)
+Seat 2: VO (81500 in chips)
+Seat 3: SEIDEL (183500 in chips)
+Seat 4: PUPILLO (40500 in chips)
+Seat 5: NGO (101500 in chips)
+Seat 6: ANDRADE (49000 in chips)
+Seat 7: VEGAS VIET (77500 in chips)
+Seat 8: THOMASON (125500 in chips)
+THOMASON: posts the ante 1500
+VEGAS VIET: posts small blind 1000
+THOMASON: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to CHIVUKULA [Kc 8d]
+Dealt to VO [9s 9c]
+Dealt to PUPILLO [Th 4c]
+Dealt to NGO [Kd 5h]
+Dealt to ANDRADE [Ks Td]
+Dealt to THOMASON [3c 2d]
+CHIVUKULA: folds
+VO: raises 3000 to 3000
+SEIDEL: folds
+PUPILLO: folds
+NGO: folds
+ANDRADE: calls 3000
+VEGAS VIET: folds
+THOMASON: folds
+*** FLOP *** [Ts 4d Kh]
+VO: bets 3000
+ANDRADE: raises 7000 to 7000
+VO: folds
+*** SUMMARY ***
+Board [Ts 4d Kh]
+Seat 1: CHIVUKULA showed [Kc 8d]
+Seat 2: VO showed [9s 9c]
+Seat 3: SEIDEL
+Seat 4: PUPILLO showed [Th 4c]
+Seat 5: NGO showed [Kd 5h]
+Seat 6: ANDRADE showed [Ks Td]
+Seat 7: VEGAS VIET
+Seat 8: THOMASON showed [3c 2d]
+
+PokerStars Hand #sJYf5Q6DGck-0049: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 8717s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: VO (75500 in chips)
+Seat 2: SEIDEL (183500 in chips)
+Seat 3: PUPILLO (40500 in chips)
+Seat 4: NGO (101500 in chips)
+Seat 5: ANDRADE (59000 in chips)
+Seat 6: VEGAS VIET (76500 in chips)
+Seat 7: THOMASON (122500 in chips)
+Seat 8: CHIVUKULA (91500 in chips)
+CHIVUKULA: posts the ante 1500
+THOMASON: posts small blind 1000
+CHIVUKULA: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to VO [6s 5c]
+Dealt to SEIDEL [Kc Tc]
+Dealt to PUPILLO [Jh Jd]
+Dealt to NGO [3d 2d]
+Dealt to ANDRADE [Ah 4c]
+Dealt to VEGAS VIET [Ad Ks]
+Dealt to THOMASON [Qc Jc]
+Dealt to CHIVUKULA [9c 2s]
+VO: folds
+SEIDEL: raises 3500 to 3500
+PUPILLO: raises 11500 to 11500
+NGO: folds
+ANDRADE: folds
+VEGAS VIET: raises 22000 to 22000
+THOMASON: folds
+CHIVUKULA: folds
+SEIDEL: folds
+PUPILLO: raises 40500 to 40500 and is all-in
+VEGAS VIET: calls 18500
+*** FLOP *** [Kd 7c 6h]
+*** TURN *** [Kd 7c 6h] [8c]
+*** RIVER *** [Kd 7c 6h 8c] [Qh]
+*** SUMMARY ***
+Board [Kd 7c 6h 8c Qh]
+Seat 1: VO showed [6s 5c]
+Seat 2: SEIDEL showed [Kc Tc]
+Seat 3: PUPILLO showed [Jh Jd]
+Seat 4: NGO showed [3d 2d]
+Seat 5: ANDRADE showed [Ah 4c]
+Seat 6: VEGAS VIET showed [Ad Ks]
+Seat 7: THOMASON showed [Qc Jc]
+Seat 8: CHIVUKULA showed [9c 2s]
+
+PokerStars Hand #sJYf5Q6DGck-0050: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 8872s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: SEIDEL (180000 in chips)
+Seat 2: NGO (101500 in chips)
+Seat 3: ANDRADE (59000 in chips)
+Seat 4: VEGAS VIET (124500 in chips)
+Seat 5: THOMASON (121500 in chips)
+Seat 6: CHIVUKULA (88500 in chips)
+Seat 7: VO (75500 in chips)
+VO: posts the ante 1500
+CHIVUKULA: posts small blind 1000
+VO: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to SEIDEL [4d 3d]
+Dealt to NGO [6s 6h]
+Dealt to ANDRADE [9s 2c]
+Dealt to VEGAS VIET [Ah Kh]
+Dealt to THOMASON [7h 5h]
+Dealt to CHIVUKULA [Qh 8c]
+Dealt to VO [5c 4h]
+SEIDEL: folds
+NGO: calls 1500
+ANDRADE: folds
+VEGAS VIET: raises 4000 to 4000
+THOMASON: folds
+CHIVUKULA: folds
+VO: folds
+NGO: calls 2500
+*** FLOP *** [9h Js 7c]
+NGO: checks
+VEGAS VIET: bets 3000
+NGO: folds
+*** SUMMARY ***
+Board [9h Js 7c]
+Seat 1: SEIDEL showed [4d 3d]
+Seat 2: NGO showed [6s 6h]
+Seat 3: ANDRADE showed [9s 2c]
+Seat 4: VEGAS VIET showed [Ah Kh]
+Seat 5: THOMASON showed [7h 5h]
+Seat 6: CHIVUKULA showed [Qh 8c]
+Seat 7: VO showed [5c 4h]
+
+PokerStars Hand #sJYf5Q6DGck-0051: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 8971s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: NGO (97500 in chips)
+Seat 2: ANDRADE (59000 in chips)
+Seat 3: VEGAS VIET (132500 in chips)
+Seat 4: THOMASON (121500 in chips)
+Seat 5: CHIVUKULA (87500 in chips)
+Seat 6: VO (72500 in chips)
+Seat 7: SEIDEL (180000 in chips)
+SEIDEL: posts the ante 1500
+VO: posts small blind 1000
+SEIDEL: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to NGO [7d 6d]
+Dealt to VEGAS VIET [Tc 2h]
+Dealt to THOMASON [Td 3d]
+Dealt to VO [9h 8d]
+Dealt to SEIDEL [6s 6c]
+NGO: calls 1500
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: folds
+VO: calls 500
+SEIDEL: checks
+*** FLOP *** [Ad Qs Qd]
+VO: checks
+SEIDEL: checks
+NGO: bets 5000
+VO: folds
+SEIDEL: folds
+*** SUMMARY ***
+Board [Ad Qs Qd]
+Seat 1: NGO showed [7d 6d]
+Seat 2: ANDRADE
+Seat 3: VEGAS VIET showed [Tc 2h]
+Seat 4: THOMASON showed [Td 3d]
+Seat 5: CHIVUKULA
+Seat 6: VO showed [9h 8d]
+Seat 7: SEIDEL showed [6s 6c]
+
+PokerStars Hand #sJYf5Q6DGck-0052: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 9059s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: ANDRADE (59000 in chips)
+Seat 2: VEGAS VIET (132500 in chips)
+Seat 3: THOMASON (121500 in chips)
+Seat 4: CHIVUKULA (87500 in chips)
+Seat 5: VO (71000 in chips)
+Seat 6: SEIDEL (177000 in chips)
+Seat 7: NGO (102000 in chips)
+NGO: posts the ante 1500
+SEIDEL: posts small blind 1000
+NGO: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to ANDRADE [Jd Tc]
+Dealt to VEGAS VIET [7s 2h]
+Dealt to THOMASON [5d 4s]
+Dealt to CHIVUKULA [Ac 3s]
+Dealt to VO [Jc 9h]
+Dealt to SEIDEL [Qc 6s]
+Dealt to NGO [Ts 8c]
+ANDRADE: raises 3000 to 3000
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: calls 3000
+VO: folds
+SEIDEL: folds
+NGO: calls 1500
+*** FLOP *** [Td 5h 3h]
+NGO: checks
+ANDRADE: bets 7000
+CHIVUKULA: calls 7000
+NGO: folds
+*** TURN *** [Td 5h 3h] [Kh]
+ANDRADE: checks
+CHIVUKULA: checks
+*** RIVER *** [Td 5h 3h Kh] [Qs]
+ANDRADE: bets 5000
+*** SUMMARY ***
+Board [Td 5h 3h Kh Qs]
+Seat 1: ANDRADE showed [Jd Tc]
+Seat 2: VEGAS VIET showed [7s 2h]
+Seat 3: THOMASON showed [5d 4s]
+Seat 4: CHIVUKULA showed [Ac 3s]
+Seat 5: VO showed [Jc 9h]
+Seat 6: SEIDEL showed [Qc 6s]
+Seat 7: NGO showed [Ts 8c]
+
+PokerStars Hand #sJYf5Q6DGck-0053: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 9245s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VEGAS VIET (132500 in chips)
+Seat 2: THOMASON (121500 in chips)
+Seat 3: CHIVUKULA (77500 in chips)
+Seat 4: VO (71000 in chips)
+Seat 5: SEIDEL (176000 in chips)
+Seat 6: NGO (97500 in chips)
+Seat 7: ANDRADE (74500 in chips)
+ANDRADE: posts the ante 1500
+NGO: posts small blind 1000
+ANDRADE: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to VEGAS VIET [9d 2c]
+Dealt to THOMASON [Qd 3c]
+Dealt to CHIVUKULA [7c 6d]
+Dealt to SEIDEL [Jd Td]
+Dealt to NGO [Kh 8d]
+Dealt to ANDRADE [5c 3h]
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: raises 3500 to 3500
+VO: folds
+SEIDEL: calls 3500
+NGO: folds
+ANDRADE: calls 2000
+*** FLOP *** [7s Kd 6c]
+ANDRADE: checks
+CHIVUKULA: checks
+SEIDEL: checks
+*** TURN *** [7s Kd 6c] [6h]
+ANDRADE: checks
+CHIVUKULA: bets 4500
+SEIDEL: folds
+ANDRADE: folds
+*** SUMMARY ***
+Board [7s Kd 6c 6h]
+Seat 1: VEGAS VIET showed [9d 2c]
+Seat 2: THOMASON showed [Qd 3c]
+Seat 3: CHIVUKULA showed [7c 6d]
+Seat 4: VO
+Seat 5: SEIDEL showed [Jd Td]
+Seat 6: NGO showed [Kh 8d]
+Seat 7: ANDRADE showed [5c 3h]
+
+PokerStars Hand #sJYf5Q6DGck-0054: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/1500) - video 9364s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: THOMASON (121500 in chips)
+Seat 2: CHIVUKULA (87000 in chips)
+Seat 3: VO (71000 in chips)
+Seat 4: SEIDEL (172500 in chips)
+Seat 5: NGO (96500 in chips)
+Seat 6: ANDRADE (69500 in chips)
+Seat 7: VEGAS VIET (132500 in chips)
+VEGAS VIET: posts the ante 1500
+ANDRADE: posts small blind 1000
+VEGAS VIET: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to THOMASON [4c 2d]
+Dealt to CHIVUKULA [Qs Js]
+Dealt to VO [6c 3c]
+Dealt to NGO [Kd 5h]
+Dealt to ANDRADE [7s 4d]
+Dealt to VEGAS VIET [Ad 3s]
+THOMASON: folds
+CHIVUKULA: raises 3500 to 3500
+VO: folds
+SEIDEL: folds
+NGO: folds
+ANDRADE: folds
+VEGAS VIET: calls 2000
+*** FLOP *** [Kc 6d 9s]
+VEGAS VIET: checks
+CHIVUKULA: bets 4500
+VEGAS VIET: folds
+*** SUMMARY ***
+Board [Kc 6d 9s]
+Seat 1: THOMASON showed [4c 2d]
+Seat 2: CHIVUKULA showed [Qs Js]
+Seat 3: VO showed [6c 3c]
+Seat 4: SEIDEL
+Seat 5: NGO showed [Kd 5h]
+Seat 6: ANDRADE showed [7s 4d]
+Seat 7: VEGAS VIET showed [Ad 3s]
+
+PokerStars Hand #sJYf5Q6DGck-0055: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 9681s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: SEIDEL (172500 in chips)
+Seat 2: NGO (104000 in chips)
+Seat 3: ANDRADE (68500 in chips)
+Seat 4: VEGAS VIET (126500 in chips)
+Seat 5: THOMASON (162500 in chips)
+Seat 6: CHIVUKULA (45500 in chips)
+Seat 7: VO (71000 in chips)
+VO: posts the ante 2000
+CHIVUKULA: posts small blind 1000
+VO: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to SEIDEL [Jc 2h]
+Dealt to ANDRADE [7d 4d]
+Dealt to VEGAS VIET [9h 7h]
+Dealt to THOMASON [3s 3h]
+Dealt to CHIVUKULA [7c 2c]
+Dealt to VO [Kh 3c]
+SEIDEL: folds
+NGO: folds
+ANDRADE: raises 4000 to 4000
+VEGAS VIET: folds
+THOMASON: calls 4000
+CHIVUKULA: calls 3000
+VO: folds
+*** FLOP *** [8d 8h Ks]
+CHIVUKULA: checks
+ANDRADE: bets 5000
+THOMASON: folds
+CHIVUKULA: folds
+*** SUMMARY ***
+Board [8d 8h Ks]
+Seat 1: SEIDEL showed [Jc 2h]
+Seat 2: NGO
+Seat 3: ANDRADE showed [7d 4d]
+Seat 4: VEGAS VIET showed [9h 7h]
+Seat 5: THOMASON showed [3s 3h]
+Seat 6: CHIVUKULA showed [7c 2c]
+Seat 7: VO showed [Kh 3c]
+
+PokerStars Hand #sJYf5Q6DGck-0056: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 9953s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VEGAS VIET (126500 in chips)
+Seat 2: THOMASON (158500 in chips)
+Seat 3: CHIVUKULA (59500 in chips)
+Seat 4: VO (61000 in chips)
+Seat 5: SEIDEL (167500 in chips)
+Seat 6: NGO (97000 in chips)
+Seat 7: ANDRADE (80500 in chips)
+ANDRADE: posts the ante 2000
+NGO: posts small blind 1000
+ANDRADE: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to VEGAS VIET [5d 2c]
+Dealt to CHIVUKULA [Ts 5h]
+Dealt to VO [Kd 6d]
+Dealt to SEIDEL [As 3d]
+Dealt to ANDRADE [Jh 7c]
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: folds
+VO: raises 5000 to 5000
+SEIDEL: folds
+NGO: folds
+ANDRADE: folds
+*** SUMMARY ***
+Seat 1: VEGAS VIET showed [5d 2c]
+Seat 2: THOMASON
+Seat 3: CHIVUKULA showed [Ts 5h]
+Seat 4: VO showed [Kd 6d]
+Seat 5: SEIDEL showed [As 3d]
+Seat 6: NGO
+Seat 7: ANDRADE showed [Jh 7c]
+
+PokerStars Hand #sJYf5Q6DGck-0057: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 10029s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: THOMASON (158500 in chips)
+Seat 2: CHIVUKULA (59500 in chips)
+Seat 3: VO (66000 in chips)
+Seat 4: SEIDEL (167500 in chips)
+Seat 5: NGO (96000 in chips)
+Seat 6: ANDRADE (76500 in chips)
+Seat 7: VEGAS VIET (126500 in chips)
+VEGAS VIET: posts the ante 2000
+ANDRADE: posts small blind 1000
+VEGAS VIET: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to THOMASON [As 5d]
+Dealt to CHIVUKULA [7h 6c]
+Dealt to VO [Kc Js]
+Dealt to SEIDEL [Td 7d]
+Dealt to ANDRADE [5s 3h]
+Dealt to VEGAS VIET [Qh 6d]
+THOMASON: folds
+CHIVUKULA: folds
+VO: raises 5000 to 5000
+SEIDEL: folds
+NGO: folds
+ANDRADE: folds
+VEGAS VIET: folds
+*** SUMMARY ***
+Seat 1: THOMASON showed [As 5d]
+Seat 2: CHIVUKULA showed [7h 6c]
+Seat 3: VO showed [Kc Js]
+Seat 4: SEIDEL showed [Td 7d]
+Seat 5: NGO
+Seat 6: ANDRADE showed [5s 3h]
+Seat 7: VEGAS VIET showed [Qh 6d]
+
+PokerStars Hand #sJYf5Q6DGck-0058: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 10097s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: CHIVUKULA (59500 in chips)
+Seat 2: VO (71000 in chips)
+Seat 3: SEIDEL (167500 in chips)
+Seat 4: NGO (96000 in chips)
+Seat 5: ANDRADE (75500 in chips)
+Seat 6: VEGAS VIET (122500 in chips)
+Seat 7: THOMASON (158500 in chips)
+THOMASON: posts the ante 2000
+VEGAS VIET: posts small blind 1000
+THOMASON: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to VO [5h 4d]
+Dealt to ANDRADE [Tc 3c]
+Dealt to VEGAS VIET [Ts 6d]
+Dealt to THOMASON [Ah 6c]
+CHIVUKULA: folds
+VO: folds
+SEIDEL: folds
+NGO: folds
+ANDRADE: raises 4000 to 4000
+VEGAS VIET: folds
+THOMASON: calls 2000
+*** FLOP *** [9d 2h Td]
+THOMASON: checks
+ANDRADE: bets 6000
+THOMASON: folds
+*** SUMMARY ***
+Board [9d 2h Td]
+Seat 1: CHIVUKULA
+Seat 2: VO showed [5h 4d]
+Seat 3: SEIDEL
+Seat 4: NGO
+Seat 5: ANDRADE showed [Tc 3c]
+Seat 6: VEGAS VIET showed [Ts 6d]
+Seat 7: THOMASON showed [Ah 6c]
+
+PokerStars Hand #sJYf5Q6DGck-0059: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 10196s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VO (71000 in chips)
+Seat 2: SEIDEL (167500 in chips)
+Seat 3: NGO (96000 in chips)
+Seat 4: ANDRADE (82500 in chips)
+Seat 5: VEGAS VIET (121500 in chips)
+Seat 6: THOMASON (152500 in chips)
+Seat 7: CHIVUKULA (59500 in chips)
+CHIVUKULA: posts the ante 2000
+THOMASON: posts small blind 1000
+CHIVUKULA: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to VO [Ah 9c]
+Dealt to NGO [5d 5c]
+Dealt to VEGAS VIET [Ad 9s]
+Dealt to THOMASON [9d 2c]
+Dealt to CHIVUKULA [Kc 4h]
+VO: folds
+SEIDEL: folds
+NGO: calls 2000
+ANDRADE: folds
+VEGAS VIET: calls 2000
+THOMASON: folds
+CHIVUKULA: checks
+*** FLOP *** [2s 8s As]
+CHIVUKULA: checks
+NGO: checks
+VEGAS VIET: checks
+*** TURN *** [2s 8s As] [5s]
+CHIVUKULA: checks
+NGO: bets 3000
+VEGAS VIET: calls 3000
+CHIVUKULA: folds
+*** RIVER *** [2s 8s As 5s] [Td]
+NGO: checks
+VEGAS VIET: checks
+*** SUMMARY ***
+Board [2s 8s As 5s Td]
+Seat 1: VO showed [Ah 9c]
+Seat 2: SEIDEL
+Seat 3: NGO showed [5d 5c]
+Seat 4: ANDRADE
+Seat 5: VEGAS VIET showed [Ad 9s]
+Seat 6: THOMASON showed [9d 2c]
+Seat 7: CHIVUKULA showed [Kc 4h]
+
+PokerStars Hand #sJYf5Q6DGck-0060: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 10477s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: NGO (8500 in chips)
+Seat 2: ANDRADE (170000 in chips)
+Seat 3: VEGAS VIET (131500 in chips)
+Seat 4: THOMASON (151500 in chips)
+Seat 5: CHIVUKULA (54500 in chips)
+Seat 6: VO (67000 in chips)
+Seat 7: SEIDEL (167500 in chips)
+SEIDEL: posts the ante 2000
+VO: posts small blind 1000
+SEIDEL: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to NGO [Ac 5h]
+Dealt to VEGAS VIET [9h 3c]
+Dealt to THOMASON [Ad Jh]
+Dealt to CHIVUKULA [7h 5c]
+Dealt to VO [Qc 5d]
+Dealt to SEIDEL [6c 3s]
+NGO: raises 8500 to 8500 and is all-in
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: raises 25000 to 25000
+CHIVUKULA: folds
+VO: folds
+SEIDEL: folds
+*** FLOP *** [Qh 2d 6h]
+*** TURN *** [Qh 2d 6h] [Jc]
+*** RIVER *** [Qh 2d 6h Jc] [Kd]
+*** SUMMARY ***
+Board [Qh 2d 6h Jc Kd]
+Seat 1: NGO showed [Ac 5h]
+Seat 2: ANDRADE
+Seat 3: VEGAS VIET showed [9h 3c]
+Seat 4: THOMASON showed [Ad Jh]
+Seat 5: CHIVUKULA showed [7h 5c]
+Seat 6: VO showed [Qc 5d]
+Seat 7: SEIDEL showed [6c 3s]
+
+PokerStars Hand #sJYf5Q6DGck-0061: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 10692s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: ANDRADE (170000 in chips)
+Seat 2: VEGAS VIET (131500 in chips)
+Seat 3: THOMASON (165000 in chips)
+Seat 4: CHIVUKULA (54500 in chips)
+Seat 5: VO (66000 in chips)
+Seat 6: SEIDEL (163500 in chips)
+Seat 7: MERIT (106000 in chips)
+MERIT: posts the ante 2000
+SEIDEL: posts small blind 1000
+MERIT: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to THOMASON [Qs 2d]
+Dealt to CHIVUKULA [9d 5d]
+Dealt to VO [4c 2s]
+Dealt to SEIDEL [Kc 9s]
+Dealt to MERIT [6h 2h]
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: raises 5500 to 5500
+VO: folds
+SEIDEL: folds
+MERIT: calls 3500
+*** FLOP *** [5s Qd 4h]
+MERIT: checks
+CHIVUKULA: bets 11500
+MERIT: calls 11500
+*** TURN *** [5s Qd 4h] [Qh]
+MERIT: checks
+CHIVUKULA: bets 11500
+MERIT: raises 37500 to 37500
+CHIVUKULA: folds
+*** SUMMARY ***
+Board [5s Qd 4h Qh]
+Seat 1: ANDRADE
+Seat 2: VEGAS VIET
+Seat 3: THOMASON showed [Qs 2d]
+Seat 4: CHIVUKULA showed [9d 5d]
+Seat 5: VO showed [4c 2s]
+Seat 6: SEIDEL showed [Kc 9s]
+Seat 7: MERIT showed [6h 2h]
+
+PokerStars Hand #sJYf5Q6DGck-0062: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 10861s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VEGAS VIET (131500 in chips)
+Seat 2: THOMASON (165000 in chips)
+Seat 3: CHIVUKULA (26000 in chips)
+Seat 4: VO (66000 in chips)
+Seat 5: SEIDEL (162500 in chips)
+Seat 6: MERRITT (135500 in chips)
+Seat 7: ANDRADE (170000 in chips)
+ANDRADE: posts the ante 2000
+MERRITT: posts small blind 1000
+ANDRADE: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to VEGAS VIET [Jh 8d]
+Dealt to VO [9s 5s]
+Dealt to SEIDEL [6d 3h]
+Dealt to MERRITT [Qc 4d]
+Dealt to ANDRADE [6c 2c]
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: folds
+VO: folds
+SEIDEL: folds
+MERRITT: calls 1000
+ANDRADE: checks
+*** FLOP *** [Ac Jc 8c]
+MERRITT: checks
+ANDRADE: bets 3000
+MERRITT: calls 3000
+*** TURN *** [Ac Jc 8c] [Kd]
+MERRITT: checks
+ANDRADE: bets 7500
+MERRITT: calls 7500
+*** RIVER *** [Ac Jc 8c Kd] [7s]
+MERRITT: checks
+ANDRADE: bets 21500
+MERRITT: folds
+*** SUMMARY ***
+Board [Ac Jc 8c Kd 7s]
+Seat 1: VEGAS VIET showed [Jh 8d]
+Seat 2: THOMASON
+Seat 3: CHIVUKULA
+Seat 4: VO showed [9s 5s]
+Seat 5: SEIDEL showed [6d 3h]
+Seat 6: MERRITT showed [Qc 4d]
+Seat 7: ANDRADE showed [6c 2c]
+
+PokerStars Hand #sJYf5Q6DGck-0063: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 11029s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: THOMASON (165000 in chips)
+Seat 2: CHIVUKULA (26000 in chips)
+Seat 3: VO (66000 in chips)
+Seat 4: SEIDEL (162500 in chips)
+Seat 5: MERRITT (123000 in chips)
+Seat 6: ANDRADE (182500 in chips)
+Seat 7: VEGAS VIET (131500 in chips)
+VEGAS VIET: posts the ante 2000
+ANDRADE: posts small blind 1000
+VEGAS VIET: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to THOMASON [Qs 8c]
+Dealt to CHIVUKULA [Kd 6d]
+Dealt to SEIDEL [Kc 7d]
+Dealt to MERRITT [Jc 4h]
+Dealt to ANDRADE [Tc 4s]
+Dealt to VEGAS VIET [Ad 7c]
+THOMASON: folds
+CHIVUKULA: calls 2000
+VO: folds
+SEIDEL: folds
+MERRITT: folds
+ANDRADE: calls 1000
+VEGAS VIET: checks
+*** FLOP *** [Ks Ah Qc]
+ANDRADE: checks
+VEGAS VIET: checks
+CHIVUKULA: bets 3000
+ANDRADE: folds
+VEGAS VIET: calls 3000
+*** TURN *** [Ks Ah Qc] [4d]
+VEGAS VIET: checks
+CHIVUKULA: checks
+*** RIVER *** [Ks Ah Qc 4d] [6s]
+VEGAS VIET: bets 10000
+CHIVUKULA: calls 10000
+*** SUMMARY ***
+Board [Ks Ah Qc 4d 6s]
+Seat 1: THOMASON showed [Qs 8c]
+Seat 2: CHIVUKULA showed [Kd 6d]
+Seat 3: VO
+Seat 4: SEIDEL showed [Kc 7d]
+Seat 5: MERRITT showed [Jc 4h]
+Seat 6: ANDRADE showed [Tc 4s]
+Seat 7: VEGAS VIET showed [Ad 7c]
+
+PokerStars Hand #sJYf5Q6DGck-0064: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 11186s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: CHIVUKULA (45000 in chips)
+Seat 2: VO (66000 in chips)
+Seat 3: SEIDEL (162500 in chips)
+Seat 4: MERRITT (123000 in chips)
+Seat 5: ANDRADE (180500 in chips)
+Seat 6: VEGAS VIET (114500 in chips)
+Seat 7: THOMASON (165000 in chips)
+THOMASON: posts the ante 2000
+VEGAS VIET: posts small blind 1000
+THOMASON: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to CHIVUKULA [8c 3s]
+Dealt to VO [Ac Jh]
+Dealt to SEIDEL [Qs 8s]
+Dealt to ANDRADE [Kc 7d]
+Dealt to VEGAS VIET [Js 7c]
+Dealt to THOMASON [5h 2d]
+CHIVUKULA: folds
+VO: raises 4000 to 4000
+SEIDEL: folds
+MERRITT: folds
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+*** SUMMARY ***
+Seat 1: CHIVUKULA showed [8c 3s]
+Seat 2: VO showed [Ac Jh]
+Seat 3: SEIDEL showed [Qs 8s]
+Seat 4: MERRITT
+Seat 5: ANDRADE showed [Kc 7d]
+Seat 6: VEGAS VIET showed [Js 7c]
+Seat 7: THOMASON showed [5h 2d]
+
+PokerStars Hand #sJYf5Q6DGck-0065: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1000/2000) - video 11256s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VO (71000 in chips)
+Seat 2: SEIDEL (162500 in chips)
+Seat 3: MERRITT (123000 in chips)
+Seat 4: ANDRADE (180500 in chips)
+Seat 5: VEGAS VIET (113500 in chips)
+Seat 6: THOMASON (161000 in chips)
+Seat 7: CHIVUKULA (45000 in chips)
+CHIVUKULA: posts the ante 2000
+THOMASON: posts small blind 1000
+CHIVUKULA: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to VO [Th 4d]
+Dealt to SEIDEL [Ah 8s]
+Dealt to ANDRADE [9d 8d]
+Dealt to VEGAS VIET [5c 3s]
+Dealt to CHIVUKULA [7h 2c]
+VO: folds
+SEIDEL: raises 4000 to 4000
+MERRITT: folds
+ANDRADE: calls 4000
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: calls 2000
+*** FLOP *** [2h 3d 5h]
+CHIVUKULA: checks
+SEIDEL: checks
+ANDRADE: checks
+*** TURN *** [2h 3d 5h] [Qd]
+CHIVUKULA: checks
+SEIDEL: bets 7000
+ANDRADE: calls 7000
+CHIVUKULA: folds
+*** RIVER *** [2h 3d 5h Qd] [Ks]
+SEIDEL: bets 16000
+ANDRADE: folds
+*** SUMMARY ***
+Board [2h 3d 5h Qd Ks]
+Seat 1: VO showed [Th 4d]
+Seat 2: SEIDEL showed [Ah 8s]
+Seat 3: MERRITT
+Seat 4: ANDRADE showed [9d 8d]
+Seat 5: VEGAS VIET showed [5c 3s]
+Seat 6: THOMASON
+Seat 7: CHIVUKULA showed [7h 2c]
+
+PokerStars Hand #sJYf5Q6DGck-0066: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 11398s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: SEIDEL (180500 in chips)
+Seat 2: MERRITT (123000 in chips)
+Seat 3: ANDRADE (169500 in chips)
+Seat 4: VEGAS VIET (113500 in chips)
+Seat 5: THOMASON (160000 in chips)
+Seat 6: CHIVUKULA (39000 in chips)
+Seat 7: VO (71000 in chips)
+VO: posts the ante 2500
+CHIVUKULA: posts small blind 1500
+VO: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to SEIDEL [Ks Tc]
+Dealt to VEGAS VIET [Js 3s]
+Dealt to THOMASON [Ac 8h]
+Dealt to CHIVUKULA [As Td]
+SEIDEL: folds
+MERRITT: folds
+ANDRADE: folds
+VEGAS VIET: raises 5000 to 5000
+THOMASON: calls 5000
+CHIVUKULA: raises 39000 to 39000 and is all-in
+VO: folds
+VEGAS VIET: folds
+THOMASON: folds
+*** SUMMARY ***
+Seat 1: SEIDEL showed [Ks Tc]
+Seat 2: MERRITT
+Seat 3: ANDRADE
+Seat 4: VEGAS VIET showed [Js 3s]
+Seat 5: THOMASON showed [Ac 8h]
+Seat 6: CHIVUKULA showed [As Td]
+Seat 7: VO
+
+PokerStars Hand #sJYf5Q6DGck-0067: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 11495s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: MERRITT (123000 in chips)
+Seat 2: ANDRADE (169500 in chips)
+Seat 3: VEGAS VIET (108500 in chips)
+Seat 4: THOMASON (155000 in chips)
+Seat 5: CHIVUKULA (54000 in chips)
+Seat 6: VO (66000 in chips)
+Seat 7: SEIDEL (180500 in chips)
+SEIDEL: posts the ante 2500
+VO: posts small blind 1500
+SEIDEL: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to MERRITT [7s 3d]
+Dealt to ANDRADE [Ac 4c]
+Dealt to VEGAS VIET [Kd 4h]
+Dealt to THOMASON [6c 5c]
+Dealt to CHIVUKULA [6h 2h]
+Dealt to VO [As Qc]
+Dealt to SEIDEL [Th Tc]
+MERRITT: folds
+ANDRADE: folds
+THOMASON: raises 7000 to 7000
+CHIVUKULA: calls 7000
+VO: raises 66000 to 66000 and is all-in
+SEIDEL: folds
+THOMASON: folds
+CHIVUKULA: folds
+VEGAS VIET: folds
+*** SUMMARY ***
+Seat 1: MERRITT showed [7s 3d]
+Seat 2: ANDRADE showed [Ac 4c]
+Seat 3: VEGAS VIET showed [Kd 4h]
+Seat 4: THOMASON showed [6c 5c]
+Seat 5: CHIVUKULA showed [6h 2h]
+Seat 6: VO showed [As Qc]
+Seat 7: SEIDEL showed [Th Tc]
+
+PokerStars Hand #sJYf5Q6DGck-0068: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 11675s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VEGAS VIET (108500 in chips)
+Seat 2: THOMASON (148000 in chips)
+Seat 3: CHIVUKULA (47000 in chips)
+Seat 4: VO (85000 in chips)
+Seat 5: SEIDEL (174000 in chips)
+Seat 6: MERRITT (118000 in chips)
+Seat 7: ANDRADE (176000 in chips)
+ANDRADE: posts the ante 2500
+MERRITT: posts small blind 1500
+ANDRADE: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to VEGAS VIET [2d 2c]
+Dealt to THOMASON [Tc 5d]
+Dealt to CHIVUKULA [5c 4s]
+Dealt to VO [Qh 5s]
+Dealt to SEIDEL [Qs 3c]
+Dealt to MERRITT [8s 4c]
+Dealt to ANDRADE [9s 8h]
+VEGAS VIET: raises 5000 to 5000
+THOMASON: folds
+CHIVUKULA: calls 5000
+VO: folds
+SEIDEL: folds
+MERRITT: folds
+ANDRADE: calls 2500
+*** FLOP *** [Ts 7d Jh]
+ANDRADE: checks
+VEGAS VIET: checks
+CHIVUKULA: checks
+*** TURN *** [Ts 7d Jh] [7h]
+ANDRADE: checks
+VEGAS VIET: checks
+CHIVUKULA: checks
+*** RIVER *** [Ts 7d Jh 7h] [Ah]
+ANDRADE: bets 11000
+VEGAS VIET: folds
+CHIVUKULA: folds
+*** SUMMARY ***
+Board [Ts 7d Jh 7h Ah]
+Seat 1: VEGAS VIET showed [2d 2c]
+Seat 2: THOMASON showed [Tc 5d]
+Seat 3: CHIVUKULA showed [5c 4s]
+Seat 4: VO showed [Qh 5s]
+Seat 5: SEIDEL showed [Qs 3c]
+Seat 6: MERRITT showed [8s 4c]
+Seat 7: ANDRADE showed [9s 8h]
+
+PokerStars Hand #sJYf5Q6DGck-0069: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 11785s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: THOMASON (148000 in chips)
+Seat 2: CHIVUKULA (42000 in chips)
+Seat 3: VO (85000 in chips)
+Seat 4: SEIDEL (174000 in chips)
+Seat 5: MERRITT (116500 in chips)
+Seat 6: ANDRADE (187500 in chips)
+Seat 7: VEGAS VIET (103500 in chips)
+VEGAS VIET: posts the ante 2500
+ANDRADE: posts small blind 1500
+VEGAS VIET: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to VO [9s 3h]
+Dealt to SEIDEL [8d 8c]
+Dealt to MERRITT [4c 3c]
+Dealt to ANDRADE [Ad Kc]
+Dealt to VEGAS VIET [Kd Jc]
+THOMASON: folds
+CHIVUKULA: folds
+VO: folds
+SEIDEL: raises 5000 to 5000
+MERRITT: folds
+ANDRADE: raises 15000 to 15000
+VEGAS VIET: folds
+SEIDEL: calls 10000
+*** FLOP *** [7c 9d 2s]
+ANDRADE: bets 11500
+SEIDEL: raises 31500 to 31500
+ANDRADE: folds
+*** SUMMARY ***
+Board [7c 9d 2s]
+Seat 1: THOMASON
+Seat 2: CHIVUKULA
+Seat 3: VO showed [9s 3h]
+Seat 4: SEIDEL showed [8d 8c]
+Seat 5: MERRITT showed [4c 3c]
+Seat 6: ANDRADE showed [Ad Kc]
+Seat 7: VEGAS VIET showed [Kd Jc]
+
+PokerStars Hand #sJYf5Q6DGck-0070: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 11900s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: CHIVUKULA (42000 in chips)
+Seat 2: VO (85000 in chips)
+Seat 3: SEIDEL (205500 in chips)
+Seat 4: MERRITT (116500 in chips)
+Seat 5: ANDRADE (161000 in chips)
+Seat 6: VEGAS VIET (98500 in chips)
+Seat 7: THOMASON (148000 in chips)
+THOMASON: posts the ante 2500
+VEGAS VIET: posts small blind 1500
+THOMASON: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to CHIVUKULA [8c 4d]
+Dealt to VO [Ac Ts]
+Dealt to SEIDEL [Ad 7d]
+Dealt to ANDRADE [Th 8s]
+Dealt to THOMASON [4s 2c]
+CHIVUKULA: folds
+VO: raises 5000 to 5000
+SEIDEL: calls 5000
+MERRITT: folds
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+*** FLOP *** [Kc 6s Tc]
+VO: bets 7500
+SEIDEL: folds
+*** SUMMARY ***
+Board [Kc 6s Tc]
+Seat 1: CHIVUKULA showed [8c 4d]
+Seat 2: VO showed [Ac Ts]
+Seat 3: SEIDEL showed [Ad 7d]
+Seat 4: MERRITT
+Seat 5: ANDRADE showed [Th 8s]
+Seat 6: VEGAS VIET
+Seat 7: THOMASON showed [4s 2c]
+
+PokerStars Hand #sJYf5Q6DGck-0071: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 12121s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: DALY (53500 in chips)
+Seat 2: SEIDEL (200500 in chips)
+Seat 3: MERRITT (116500 in chips)
+Seat 4: DUAN (373000 in chips)
+Seat 5: ANDRADE (170000 in chips)
+Seat 6: VEGAS VIET (97000 in chips)
+Seat 7: THOMASON (141500 in chips)
+Seat 8: CHIVUKULA (34500 in chips)
+Seat 9: VO (96500 in chips)
+VO: posts the ante 2500
+CHIVUKULA: posts small blind 1500
+VO: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to SEIDEL [6s 4d]
+Dealt to DUAN [Jh 5h]
+Dealt to ANDRADE [7h 3s]
+Dealt to VEGAS VIET [Ac Th]
+Dealt to THOMASON [Ks 4h]
+Dealt to CHIVUKULA [Ts Td]
+DALY: folds
+SEIDEL: folds
+MERRITT: folds
+DUAN: folds
+ANDRADE: folds
+VEGAS VIET: raises 5500 to 5500
+THOMASON: folds
+CHIVUKULA: raises 11500 to 11500
+VO: folds
+VEGAS VIET: calls 6000
+*** FLOP *** [Js 7d Jc]
+CHIVUKULA: bets 3000
+VEGAS VIET: calls 3000
+*** TURN *** [Js 7d Jc] [6d]
+CHIVUKULA: bets 6000
+VEGAS VIET: folds
+*** SUMMARY ***
+Board [Js 7d Jc 6d]
+Seat 1: DALY
+Seat 2: SEIDEL showed [6s 4d]
+Seat 3: MERRITT
+Seat 4: DUAN showed [Jh 5h]
+Seat 5: ANDRADE showed [7h 3s]
+Seat 6: VEGAS VIET showed [Ac Th]
+Seat 7: THOMASON showed [Ks 4h]
+Seat 8: CHIVUKULA showed [Ts Td]
+Seat 9: VO
+
+PokerStars Hand #sJYf5Q6DGck-0072: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 12243s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: SEIDEL (200500 in chips)
+Seat 2: MERRITT (116500 in chips)
+Seat 3: DUAN (373000 in chips)
+Seat 4: ANDRADE (170000 in chips)
+Seat 5: VEGAS VIET (82500 in chips)
+Seat 6: THOMASON (141500 in chips)
+Seat 7: CHIVUKULA (54000 in chips)
+Seat 8: VO (91500 in chips)
+Seat 9: DALY (53500 in chips)
+DALY: posts the ante 2500
+VO: posts small blind 1500
+DALY: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to MERRITT [Js 5s]
+Dealt to DUAN [Ts 7s]
+Dealt to ANDRADE [8d 7d]
+Dealt to VEGAS VIET [6s 4s]
+Dealt to THOMASON [6h 6d]
+Dealt to CHIVUKULA [3h 2h]
+Dealt to VO [Kh 4c]
+Dealt to DALY [Ac 5d]
+SEIDEL: folds
+MERRITT: folds
+DUAN: raises 5500 to 5500
+ANDRADE: calls 5500
+VEGAS VIET: folds
+THOMASON: calls 5500
+CHIVUKULA: calls 5500
+VO: folds
+DALY: raises 51000 to 51000 and is all-in
+DUAN: folds
+ANDRADE: folds
+THOMASON: folds
+CHIVUKULA: folds
+*** SUMMARY ***
+Seat 1: SEIDEL
+Seat 2: MERRITT showed [Js 5s]
+Seat 3: DUAN showed [Ts 7s]
+Seat 4: ANDRADE showed [8d 7d]
+Seat 5: VEGAS VIET showed [6s 4s]
+Seat 6: THOMASON showed [6h 6d]
+Seat 7: CHIVUKULA showed [3h 2h]
+Seat 8: VO showed [Kh 4c]
+Seat 9: DALY showed [Ac 5d]
+
+PokerStars Hand #sJYf5Q6DGck-0073: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 12399s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: MERRITT (116500 in chips)
+Seat 2: DUAN (367500 in chips)
+Seat 3: ANDRADE (164500 in chips)
+Seat 4: VEGAS VIET (82500 in chips)
+Seat 5: THOMASON (136000 in chips)
+Seat 6: CHIVUKULA (48500 in chips)
+Seat 7: VO (90000 in chips)
+Seat 8: DALY (77000 in chips)
+Seat 9: SEIDEL (200500 in chips)
+SEIDEL: posts the ante 2500
+DALY: posts small blind 1500
+SEIDEL: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to MERRITT [Ah 4s]
+Dealt to DUAN [Ts 5h]
+Dealt to ANDRADE [Qs 6s]
+Dealt to VEGAS VIET [9s 3h]
+Dealt to THOMASON [3s 2d]
+Dealt to CHIVUKULA [7c 6h]
+Dealt to VO [Kc 8s]
+Dealt to DALY [7h 2h]
+Dealt to SEIDEL [Ks 2s]
+MERRITT: folds
+DUAN: folds
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: raises 5500 to 5500
+VO: folds
+DALY: folds
+SEIDEL: calls 3000
+*** FLOP *** [Qh 6c 5c]
+SEIDEL: checks
+CHIVUKULA: bets 6500
+SEIDEL: folds
+*** SUMMARY ***
+Board [Qh 6c 5c]
+Seat 1: MERRITT showed [Ah 4s]
+Seat 2: DUAN showed [Ts 5h]
+Seat 3: ANDRADE showed [Qs 6s]
+Seat 4: VEGAS VIET showed [9s 3h]
+Seat 5: THOMASON showed [3s 2d]
+Seat 6: CHIVUKULA showed [7c 6h]
+Seat 7: VO showed [Kc 8s]
+Seat 8: DALY showed [7h 2h]
+Seat 9: SEIDEL showed [Ks 2s]
+
+PokerStars Hand #sJYf5Q6DGck-0074: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 12504s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: DUAN (367500 in chips)
+Seat 2: ANDRADE (164500 in chips)
+Seat 3: VEGAS VIET (82500 in chips)
+Seat 4: THOMASON (136000 in chips)
+Seat 5: CHIVUKULA (58000 in chips)
+Seat 6: VO (90000 in chips)
+Seat 7: DALY (75500 in chips)
+Seat 8: SEIDEL (192500 in chips)
+Seat 9: MERRITT (116500 in chips)
+MERRITT: posts the ante 2500
+SEIDEL: posts small blind 1500
+MERRITT: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to DUAN [Ah 5s]
+Dealt to ANDRADE [Qh 8c]
+Dealt to VEGAS VIET [As 4d]
+Dealt to THOMASON [4h 3d]
+Dealt to CHIVUKULA [Ac 6d]
+Dealt to VO [Ks Jh]
+Dealt to DALY [8h 6s]
+Dealt to MERRITT [9h 3s]
+DUAN: calls 2500
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: raises 6500 to 6500
+VO: folds
+DALY: folds
+SEIDEL: folds
+MERRITT: folds
+DUAN: calls 4000
+*** FLOP *** [3c Qc 9c]
+DUAN: checks
+CHIVUKULA: checks
+*** TURN *** [3c Qc 9c] [Th]
+DUAN: checks
+CHIVUKULA: checks
+*** RIVER *** [3c Qc 9c Th] [7h]
+DUAN: checks
+CHIVUKULA: checks
+*** SUMMARY ***
+Board [3c Qc 9c Th 7h]
+Seat 1: DUAN showed [Ah 5s]
+Seat 2: ANDRADE showed [Qh 8c]
+Seat 3: VEGAS VIET showed [As 4d]
+Seat 4: THOMASON showed [4h 3d]
+Seat 5: CHIVUKULA showed [Ac 6d]
+Seat 6: VO showed [Ks Jh]
+Seat 7: DALY showed [8h 6s]
+Seat 8: SEIDEL
+Seat 9: MERRITT showed [9h 3s]
+
+PokerStars Hand #sJYf5Q6DGck-0075: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 12686s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: ANDRADE (164500 in chips)
+Seat 2: VEGAS VIET (82500 in chips)
+Seat 3: THOMASON (136000 in chips)
+Seat 4: CHIVUKULA (61250 in chips)
+Seat 5: VO (90000 in chips)
+Seat 6: DALY (75500 in chips)
+Seat 7: SEIDEL (191000 in chips)
+Seat 8: MERRITT (111500 in chips)
+Seat 9: DUAN (370750 in chips)
+DUAN: posts the ante 2500
+MERRITT: posts small blind 1500
+DUAN: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to ANDRADE [8d 4h]
+Dealt to CHIVUKULA [Th 7h]
+Dealt to VO [As Js]
+Dealt to DALY [Jd 3d]
+Dealt to SEIDEL [9s 8s]
+Dealt to MERRITT [Kh Qd]
+Dealt to DUAN [Qh 5d]
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: calls 2500
+VO: raises 7000 to 7000
+DALY: folds
+SEIDEL: folds
+MERRITT: calls 5500
+DUAN: folds
+CHIVUKULA: calls 4500
+*** FLOP *** [Kc 2d Ts]
+MERRITT: checks
+CHIVUKULA: checks
+VO: bets 8500
+MERRITT: raises 22500 to 22500
+CHIVUKULA: folds
+VO: calls 14000
+*** TURN *** [Kc 2d Ts] [Qs]
+MERRITT: checks
+VO: bets 60500 and is all-in
+MERRITT: calls 60500
+*** RIVER *** [Kc 2d Ts Qs] [2s]
+*** SUMMARY ***
+Board [Kc 2d Ts Qs 2s]
+Seat 1: ANDRADE showed [8d 4h]
+Seat 2: VEGAS VIET
+Seat 3: THOMASON
+Seat 4: CHIVUKULA showed [Th 7h]
+Seat 5: VO showed [As Js]
+Seat 6: DALY showed [Jd 3d]
+Seat 7: SEIDEL showed [9s 8s]
+Seat 8: MERRITT showed [Kh Qd]
+Seat 9: DUAN showed [Qh 5d]
+
+PokerStars Hand #sJYf5Q6DGck-0076: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/2500) - video 12936s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: VEGAS VIET (82500 in chips)
+Seat 2: THOMASON (136000 in chips)
+Seat 3: CHIVUKULA (54250 in chips)
+Seat 4: VO (192000 in chips)
+Seat 5: DALY (75500 in chips)
+Seat 6: SEIDEL (191000 in chips)
+Seat 7: MERRITT (21500 in chips)
+Seat 8: DUAN (365750 in chips)
+Seat 9: ANDRADE (164500 in chips)
+ANDRADE: posts the ante 2500
+DUAN: posts small blind 1500
+ANDRADE: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to VEGAS VIET [9s 8c]
+Dealt to THOMASON [8s 2d]
+Dealt to VO [Ts 4h]
+Dealt to DALY [Kd 3c]
+Dealt to SEIDEL [Kc 7h]
+Dealt to MERRITT [6h 3s]
+Dealt to DUAN [5s 2c]
+Dealt to ANDRADE [7c 2s]
+VEGAS VIET: folds
+THOMASON: folds
+CHIVUKULA: folds
+VO: folds
+DALY: folds
+SEIDEL: folds
+MERRITT: folds
+DUAN: raises 7500 to 7500
+ANDRADE: folds
+*** SUMMARY ***
+Seat 1: VEGAS VIET showed [9s 8c]
+Seat 2: THOMASON showed [8s 2d]
+Seat 3: CHIVUKULA
+Seat 4: VO showed [Ts 4h]
+Seat 5: DALY showed [Kd 3c]
+Seat 6: SEIDEL showed [Kc 7h]
+Seat 7: MERRITT showed [6h 3s]
+Seat 8: DUAN showed [5s 2c]
+Seat 9: ANDRADE showed [7c 2s]
+
+PokerStars Hand #sJYf5Q6DGck-0077: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 13147s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: VO (192000 in chips)
+Seat 2: DALY (75500 in chips)
+Seat 3: SEIDEL (255750 in chips)
+Seat 4: MERRITT (21500 in chips)
+Seat 5: DUAN (370750 in chips)
+Seat 6: ANDRADE (158000 in chips)
+Seat 7: VEGAS VIET (73500 in chips)
+Seat 8: THOMASON (136000 in chips)
+THOMASON: posts the ante 3000
+VEGAS VIET: posts small blind 1500
+THOMASON: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to VO [Ks 7s]
+Dealt to DALY [Ac Jd]
+Dealt to SEIDEL [Qs 3c]
+Dealt to MERRITT [8d 2c]
+Dealt to DUAN [Jc 3h]
+Dealt to ANDRADE [Js 7c]
+Dealt to VEGAS VIET [Qh 4h]
+Dealt to THOMASON [Jh 6s]
+VO: folds
+DALY: raises 6000 to 6000
+SEIDEL: folds
+MERRITT: folds
+DUAN: folds
+ANDRADE: folds
+VEGAS VIET: calls 4500
+THOMASON: folds
+*** FLOP *** [7d 3d 6d]
+VEGAS VIET: checks
+DALY: bets 6000
+VEGAS VIET: folds
+*** SUMMARY ***
+Board [7d 3d 6d]
+Seat 1: VO showed [Ks 7s]
+Seat 2: DALY showed [Ac Jd]
+Seat 3: SEIDEL showed [Qs 3c]
+Seat 4: MERRITT showed [8d 2c]
+Seat 5: DUAN showed [Jc 3h]
+Seat 6: ANDRADE showed [Js 7c]
+Seat 7: VEGAS VIET showed [Qh 4h]
+Seat 8: THOMASON showed [Jh 6s]
+
+PokerStars Hand #sJYf5Q6DGck-0078: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 13341s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: SEIDEL (255750 in chips)
+Seat 2: MERRITT (21500 in chips)
+Seat 3: DUAN (370750 in chips)
+Seat 4: ANDRADE (158000 in chips)
+Seat 5: VEGAS VIET (67500 in chips)
+Seat 6: THOMASON (128500 in chips)
+Seat 7: VO (183000 in chips)
+Seat 8: DALY (98000 in chips)
+DALY: posts the ante 3000
+VO: posts small blind 1500
+DALY: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to SEIDEL [Qs Qc]
+Dealt to THOMASON [Kc 4c]
+Dealt to DALY [Ac 3c]
+SEIDEL: raises 6000 to 6000
+MERRITT: folds
+DUAN: folds
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+VO: folds
+DALY: calls 3000
+*** FLOP *** [Jc Td 3s]
+DALY: checks
+SEIDEL: bets 5000
+DALY: calls 5000
+*** TURN *** [Jc Td 3s] [Th]
+DALY: checks
+SEIDEL: bets 16000
+DALY: calls 16000
+DALY: checks
+*** RIVER *** [Jc Td 3s Th] [Ks]
+*** SUMMARY ***
+Board [Jc Td 3s Th Ks]
+Seat 1: SEIDEL showed [Qs Qc]
+Seat 2: MERRITT
+Seat 3: DUAN
+Seat 4: ANDRADE
+Seat 5: VEGAS VIET
+Seat 6: THOMASON showed [Kc 4c]
+Seat 7: VO
+Seat 8: DALY showed [Ac 3c]
+
+PokerStars Hand #sJYf5Q6DGck-0079: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 13490s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: MERRITT (21500 in chips)
+Seat 2: DUAN (370750 in chips)
+Seat 3: ANDRADE (158000 in chips)
+Seat 4: VEGAS VIET (67500 in chips)
+Seat 5: THOMASON (128500 in chips)
+Seat 6: VO (181500 in chips)
+Seat 7: DALY (98000 in chips)
+Seat 8: SEIDEL (287250 in chips)
+SEIDEL: posts the ante 3000
+DALY: posts small blind 1500
+SEIDEL: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to MERRITT [8h 8c]
+Dealt to DUAN [Jc 5c]
+Dealt to THOMASON [Js 8d]
+Dealt to VO [Qs 2h]
+Dealt to DALY [Kc Qh]
+Dealt to SEIDEL [Qc 2c]
+MERRITT: raises 21500 to 21500 and is all-in
+DUAN: folds
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+VO: folds
+DALY: calls 20000
+SEIDEL: folds
+*** FLOP *** [Qd 9d 9c]
+*** TURN *** [Qd 9d 9c] [6s]
+*** RIVER *** [Qd 9d 9c 6s] [4d]
+*** SUMMARY ***
+Board [Qd 9d 9c 6s 4d]
+Seat 1: MERRITT showed [8h 8c]
+Seat 2: DUAN showed [Jc 5c]
+Seat 3: ANDRADE
+Seat 4: VEGAS VIET
+Seat 5: THOMASON showed [Js 8d]
+Seat 6: VO showed [Qs 2h]
+Seat 7: DALY showed [Kc Qh]
+Seat 8: SEIDEL showed [Qc 2c]
+
+PokerStars Hand #sJYf5Q6DGck-0080: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 13624s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: ANDRADE (158000 in chips)
+Seat 2: VEGAS VIET (67500 in chips)
+Seat 3: THOMASON (128500 in chips)
+Seat 4: VO (181500 in chips)
+Seat 5: DALY (95500 in chips)
+Seat 6: SEIDEL (281250 in chips)
+Seat 7: DUAN (370750 in chips)
+DUAN: posts the ante 3000
+SEIDEL: posts small blind 1500
+DUAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to VEGAS VIET [3s 2h]
+Dealt to THOMASON [9c 6c]
+Dealt to VO [8d 2s]
+Dealt to DALY [5h 4c]
+Dealt to SEIDEL [5c 4d]
+Dealt to DUAN [Kh Js]
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+VO: folds
+DALY: raises 7000 to 7000
+SEIDEL: folds
+DUAN: calls 4000
+*** FLOP *** [7s Ah Th]
+DUAN: checks
+DALY: bets 8000
+DUAN: calls 8000
+*** TURN *** [7s Ah Th] [Tc]
+DUAN: checks
+DALY: bets 15000
+DUAN: folds
+*** SUMMARY ***
+Board [7s Ah Th Tc]
+Seat 1: ANDRADE
+Seat 2: VEGAS VIET showed [3s 2h]
+Seat 3: THOMASON showed [9c 6c]
+Seat 4: VO showed [8d 2s]
+Seat 5: DALY showed [5h 4c]
+Seat 6: SEIDEL showed [5c 4d]
+Seat 7: DUAN showed [Kh Js]
+
+PokerStars Hand #sJYf5Q6DGck-0081: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 13756s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VEGAS VIET (67500 in chips)
+Seat 2: THOMASON (128500 in chips)
+Seat 3: VO (181500 in chips)
+Seat 4: DALY (115000 in chips)
+Seat 5: SEIDEL (279750 in chips)
+Seat 6: DUAN (352750 in chips)
+Seat 7: ANDRADE (158000 in chips)
+ANDRADE: posts the ante 3000
+DUAN: posts small blind 1500
+ANDRADE: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to VEGAS VIET [Qs 6d]
+Dealt to THOMASON [8s 3h]
+Dealt to VO [Qc 5h]
+Dealt to SEIDEL [Qh 6s]
+Dealt to ANDRADE [Ts 4d]
+VEGAS VIET: folds
+THOMASON: folds
+VO: folds
+DALY: raises 7000 to 7000
+SEIDEL: folds
+DUAN: folds
+ANDRADE: folds
+*** SUMMARY ***
+Seat 1: VEGAS VIET showed [Qs 6d]
+Seat 2: THOMASON showed [8s 3h]
+Seat 3: VO showed [Qc 5h]
+Seat 4: DALY
+Seat 5: SEIDEL showed [Qh 6s]
+Seat 6: DUAN
+Seat 7: ANDRADE showed [Ts 4d]
+
+PokerStars Hand #sJYf5Q6DGck-0082: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 13832s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: THOMASON (128500 in chips)
+Seat 2: VO (181500 in chips)
+Seat 3: DALY (122500 in chips)
+Seat 4: SEIDEL (279750 in chips)
+Seat 5: DUAN (351250 in chips)
+Seat 6: ANDRADE (152000 in chips)
+Seat 7: VEGAS VIET (67500 in chips)
+VEGAS VIET: posts the ante 3000
+ANDRADE: posts small blind 1500
+VEGAS VIET: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to THOMASON [Tc 7c]
+Dealt to VO [Qc 7h]
+Dealt to DALY [Jh 7d]
+Dealt to DUAN [8h 5d]
+Dealt to ANDRADE [8c 4h]
+Dealt to VEGAS VIET [Td 5h]
+THOMASON: folds
+VO: folds
+DALY: folds
+SEIDEL: folds
+DUAN: raises 8500 to 8500
+ANDRADE: folds
+VEGAS VIET: folds
+*** SUMMARY ***
+Seat 1: THOMASON showed [Tc 7c]
+Seat 2: VO showed [Qc 7h]
+Seat 3: DALY showed [Jh 7d]
+Seat 4: SEIDEL
+Seat 5: DUAN showed [8h 5d]
+Seat 6: ANDRADE showed [8c 4h]
+Seat 7: VEGAS VIET showed [Td 5h]
+
+PokerStars Hand #sJYf5Q6DGck-0083: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 13899s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VO (181500 in chips)
+Seat 2: DALY (122500 in chips)
+Seat 3: SEIDEL (279750 in chips)
+Seat 4: DUAN (358750 in chips)
+Seat 5: ANDRADE (150500 in chips)
+Seat 6: VEGAS VIET (61500 in chips)
+Seat 7: THOMASON (128500 in chips)
+THOMASON: posts the ante 3000
+VEGAS VIET: posts small blind 1500
+THOMASON: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to VO [Ks Qh]
+Dealt to DALY [8h 7s]
+Dealt to SEIDEL [Qc 6h]
+Dealt to DUAN [9c 8s]
+Dealt to ANDRADE [Kc 5s]
+Dealt to THOMASON [Th 2d]
+VO: raises 6000 to 6000
+DALY: folds
+SEIDEL: folds
+DUAN: calls 6000
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+*** FLOP *** [Kd 4h 4c]
+VO: bets 5500
+DUAN: folds
+*** SUMMARY ***
+Board [Kd 4h 4c]
+Seat 1: VO showed [Ks Qh]
+Seat 2: DALY showed [8h 7s]
+Seat 3: SEIDEL showed [Qc 6h]
+Seat 4: DUAN showed [9c 8s]
+Seat 5: ANDRADE showed [Kc 5s]
+Seat 6: VEGAS VIET
+Seat 7: THOMASON showed [Th 2d]
+
+PokerStars Hand #sJYf5Q6DGck-0084: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 14002s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: DALY (122500 in chips)
+Seat 2: SEIDEL (279750 in chips)
+Seat 3: DUAN (352750 in chips)
+Seat 4: ANDRADE (150500 in chips)
+Seat 5: VEGAS VIET (60000 in chips)
+Seat 6: THOMASON (122500 in chips)
+Seat 7: VO (195000 in chips)
+VO: posts the ante 3000
+THOMASON: posts small blind 1500
+VO: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to DALY [Td 4h]
+Dealt to SEIDEL [Jd 7d]
+Dealt to ANDRADE [Ah Ks]
+Dealt to VEGAS VIET [Js 2s]
+Dealt to THOMASON [5c 2h]
+Dealt to VO [Ts 9c]
+DALY: folds
+SEIDEL: folds
+DUAN: folds
+ANDRADE: raises 6000 to 6000
+VEGAS VIET: folds
+THOMASON: folds
+VO: calls 3000
+*** FLOP *** [7c 8d 3s]
+VO: checks
+ANDRADE: checks
+*** TURN *** [7c 8d 3s] [Kh]
+VO: checks
+ANDRADE: bets 6000
+VO: calls 6000
+*** RIVER *** [7c 8d 3s Kh] [9d]
+VO: checks
+ANDRADE: bets 13000
+VO: raises 40000 to 40000
+ANDRADE: folds
+*** SUMMARY ***
+Board [7c 8d 3s Kh 9d]
+Seat 1: DALY showed [Td 4h]
+Seat 2: SEIDEL showed [Jd 7d]
+Seat 3: DUAN
+Seat 4: ANDRADE showed [Ah Ks]
+Seat 5: VEGAS VIET showed [Js 2s]
+Seat 6: THOMASON showed [5c 2h]
+Seat 7: VO showed [Ts 9c]
+
+PokerStars Hand #sJYf5Q6DGck-0085: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 14185s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: SEIDEL (279750 in chips)
+Seat 2: DUAN (352750 in chips)
+Seat 3: ANDRADE (125500 in chips)
+Seat 4: VEGAS VIET (60000 in chips)
+Seat 5: THOMASON (121000 in chips)
+Seat 6: VO (221500 in chips)
+Seat 7: DALY (122500 in chips)
+DALY: posts the ante 3000
+VO: posts small blind 1500
+DALY: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to DUAN [Kh Ts]
+Dealt to ANDRADE [Tc 3d]
+Dealt to VEGAS VIET [5c 3c]
+Dealt to THOMASON [7s 4d]
+Dealt to VO [Ah 6h]
+Dealt to DALY [9s 8h]
+SEIDEL: folds
+DUAN: calls 3000
+ANDRADE: folds
+VEGAS VIET: calls 3000
+THOMASON: folds
+VO: calls 1500
+DALY: checks
+*** FLOP *** [5h 3h Kc]
+VO: checks
+DALY: checks
+DUAN: bets 4500
+VEGAS VIET: raises 13000 to 13000
+VO: calls 13000
+DALY: folds
+DUAN: calls 8500
+*** TURN *** [5h 3h Kc] [Th]
+VO: checks
+DUAN: checks
+VEGAS VIET: checks
+VO: bets 25000
+DUAN: folds
+VEGAS VIET: folds
+*** SUMMARY ***
+Board [5h 3h Kc Th]
+Seat 1: SEIDEL
+Seat 2: DUAN showed [Kh Ts]
+Seat 3: ANDRADE showed [Tc 3d]
+Seat 4: VEGAS VIET showed [5c 3c]
+Seat 5: THOMASON showed [7s 4d]
+Seat 6: VO showed [Ah 6h]
+Seat 7: DALY showed [9s 8h]
+
+PokerStars Hand #sJYf5Q6DGck-0086: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 14463s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: DUAN (336750 in chips)
+Seat 2: ANDRADE (125500 in chips)
+Seat 3: VEGAS VIET (44000 in chips)
+Seat 4: THOMASON (121000 in chips)
+Seat 5: VO (259500 in chips)
+Seat 6: DALY (116500 in chips)
+Seat 7: SEIDEL (279750 in chips)
+SEIDEL: posts the ante 3000
+DALY: posts small blind 1500
+SEIDEL: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to DUAN [Th 9h]
+Dealt to ANDRADE [8d 6c]
+Dealt to VEGAS VIET [Qc 5c]
+Dealt to THOMASON [9c 8s]
+Dealt to VO [Js 8c]
+Dealt to SEIDEL [8h 7s]
+DUAN: raises 6500 to 6500
+ANDRADE: folds
+VEGAS VIET: folds
+THOMASON: folds
+VO: folds
+DALY: folds
+SEIDEL: calls 3500
+*** FLOP *** [As Jc 9s]
+SEIDEL: checks
+DUAN: bets 7000
+SEIDEL: folds
+*** SUMMARY ***
+Board [As Jc 9s]
+Seat 1: DUAN showed [Th 9h]
+Seat 2: ANDRADE showed [8d 6c]
+Seat 3: VEGAS VIET showed [Qc 5c]
+Seat 4: THOMASON showed [9c 8s]
+Seat 5: VO showed [Js 8c]
+Seat 6: DALY
+Seat 7: SEIDEL showed [8h 7s]
+
+PokerStars Hand #sJYf5Q6DGck-0087: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 14567s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: ANDRADE (125500 in chips)
+Seat 2: VEGAS VIET (44000 in chips)
+Seat 3: THOMASON (121000 in chips)
+Seat 4: VO (259500 in chips)
+Seat 5: DALY (115000 in chips)
+Seat 6: SEIDEL (270250 in chips)
+Seat 7: DUAN (347750 in chips)
+DUAN: posts the ante 3000
+SEIDEL: posts small blind 1500
+DUAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to ANDRADE [Kh Jh]
+Dealt to VEGAS VIET [Qs Td]
+Dealt to THOMASON [8h 7c]
+Dealt to VO [Th 4h]
+Dealt to DALY [5s 5h]
+Dealt to DUAN [Ac Ks]
+ANDRADE: raises 6000 to 6000
+VEGAS VIET: folds
+THOMASON: folds
+VO: folds
+DALY: calls 6000
+SEIDEL: folds
+DUAN: raises 30000 to 30000
+ANDRADE: folds
+DALY: calls 24000
+*** FLOP *** [Qd Ad Kc]
+DUAN: bets 75000
+DALY: folds
+*** SUMMARY ***
+Board [Qd Ad Kc]
+Seat 1: ANDRADE showed [Kh Jh]
+Seat 2: VEGAS VIET showed [Qs Td]
+Seat 3: THOMASON showed [8h 7c]
+Seat 4: VO showed [Th 4h]
+Seat 5: DALY showed [5s 5h]
+Seat 6: SEIDEL
+Seat 7: DUAN showed [Ac Ks]
+
+PokerStars Hand #sJYf5Q6DGck-0088: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 14697s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VEGAS VIET (44000 in chips)
+Seat 2: THOMASON (121000 in chips)
+Seat 3: VO (259500 in chips)
+Seat 4: DALY (85000 in chips)
+Seat 5: SEIDEL (268750 in chips)
+Seat 6: DUAN (385250 in chips)
+Seat 7: ANDRADE (119500 in chips)
+ANDRADE: posts the ante 3000
+DUAN: posts small blind 1500
+ANDRADE: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to THOMASON [Qs 4c]
+Dealt to VO [Qh 7c]
+Dealt to DALY [Jh 6h]
+Dealt to SEIDEL [9c 2c]
+Dealt to DUAN [Ah Td]
+Dealt to ANDRADE [As 7s]
+VEGAS VIET: folds
+THOMASON: folds
+VO: folds
+DALY: folds
+SEIDEL: folds
+DUAN: raises 9000 to 9000
+ANDRADE: calls 6000
+*** FLOP *** [Th 2h 9s]
+DUAN: bets 18000
+ANDRADE: calls 18000
+*** TURN *** [Th 2h 9s] [3h]
+DUAN: bets 20000
+ANDRADE: folds
+*** SUMMARY ***
+Board [Th 2h 9s 3h]
+Seat 1: VEGAS VIET
+Seat 2: THOMASON showed [Qs 4c]
+Seat 3: VO showed [Qh 7c]
+Seat 4: DALY showed [Jh 6h]
+Seat 5: SEIDEL showed [9c 2c]
+Seat 6: DUAN showed [Ah Td]
+Seat 7: ANDRADE showed [As 7s]
+
+PokerStars Hand #sJYf5Q6DGck-0089: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1B | Champions Club Texas - Level I (1500/3000) - video 14879s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: THOMASON (121000 in chips)
+Seat 2: VO (259500 in chips)
+Seat 3: DALY (85000 in chips)
+Seat 4: SEIDEL (268750 in chips)
+Seat 5: DUAN (415250 in chips)
+Seat 6: ANDRADE (89500 in chips)
+Seat 7: VEGAS VIET (44000 in chips)
+VEGAS VIET: posts the ante 3000
+ANDRADE: posts small blind 1500
+VEGAS VIET: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to VO [Ac Kh]
+Dealt to DALY [Qs 9d]
+Dealt to SEIDEL [Tc 8s]
+Dealt to DUAN [9h 2s]
+Dealt to ANDRADE [6h 5h]
+Dealt to VEGAS VIET [8c 2c]
+THOMASON: folds
+VO: raises 7000 to 7000
+DALY: folds
+SEIDEL: folds
+DUAN: folds
+ANDRADE: calls 5500
+VEGAS VIET: folds
+*** FLOP *** [Jc 2d 3d]
+ANDRADE: checks
+VO: bets 3000
+ANDRADE: raises 15000 to 15000
+VO: calls 12000
+*** TURN *** [Jc 2d 3d] [7c]
+ANDRADE: bets 17500
+VO: folds
+*** SUMMARY ***
+Board [Jc 2d 3d 7c]
+Seat 1: THOMASON
+Seat 2: VO showed [Ac Kh]
+Seat 3: DALY showed [Qs 9d]
+Seat 4: SEIDEL showed [Tc 8s]
+Seat 5: DUAN showed [9h 2s]
+Seat 6: ANDRADE showed [6h 5h]
+Seat 7: VEGAS VIET showed [8c 2c]
+
