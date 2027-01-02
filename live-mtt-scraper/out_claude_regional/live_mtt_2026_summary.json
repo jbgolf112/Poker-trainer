@@ -1,89 +1,90 @@
 {
- "updated": "2027-01-01T21:44:50-07:00",
+ "updated": "2027-01-01T21:56:59-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 20,
+  "done": 21,
   "extracting": 1,
-  "downloaded": 2,
-  "pending": 24
+  "downloading": 1,
+  "pending": 23,
+  "downloaded": 1
  },
  "overall": {
-  "streams_done": 20,
-  "hours_scraped": 90.68,
-  "hands_exported": 1970,
-  "hands_parsed_ok": 1970,
-  "headers_ok": 1970,
+  "streams_done": 21,
+  "hours_scraped": 94.28,
+  "hands_exported": 2013,
+  "hands_parsed_ok": 2013,
+  "headers_ok": 2013,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 21.72,
+  "hands_per_video_hour": 21.35,
   "streets": {
-   "flop": 972,
-   "turn": 681,
-   "river": 479,
-   "preflop_only": 998
+   "flop": 992,
+   "turn": 692,
+   "river": 488,
+   "preflop_only": 1021
   },
   "vpip": {
-   "player_hands": 10104,
-   "vpip": 3082,
-   "pct": 30.5
+   "player_hands": 10396,
+   "vpip": 3148,
+   "pct": 30.3
   },
   "rfi": {
-   "opps": 6231,
-   "raises": 2524,
-   "pct": 40.5
+   "opps": 6398,
+   "raises": 2570,
+   "pct": 40.2
   },
   "threebet_vs_rfi": {
-   "opps": 4023,
-   "threebets": 338,
+   "opps": 4116,
+   "threebets": 344,
    "pct": 8.4
   },
   "flop_cbet": {
-   "opps": 851,
-   "cbets": 599,
-   "pct": 70.4
+   "opps": 860,
+   "cbets": 604,
+   "pct": 70.2
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 16,
-   "hours_scraped": 69.46,
-   "hands_exported": 1431,
-   "hands_parsed_ok": 1431,
-   "headers_ok": 1431,
+   "streams_done": 17,
+   "hours_scraped": 73.06,
+   "hands_exported": 1474,
+   "hands_parsed_ok": 1474,
+   "headers_ok": 1474,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.6,
+   "hands_per_video_hour": 20.17,
    "streets": {
-    "flop": 726,
-    "turn": 525,
-    "river": 378,
-    "preflop_only": 705
+    "flop": 746,
+    "turn": 536,
+    "river": 387,
+    "preflop_only": 728
    },
    "vpip": {
-    "player_hands": 7970,
-    "vpip": 2303,
-    "pct": 28.9
+    "player_hands": 8262,
+    "vpip": 2369,
+    "pct": 28.7
    },
    "rfi": {
-    "opps": 4812,
-    "raises": 1860,
-    "pct": 38.7
+    "opps": 4979,
+    "raises": 1906,
+    "pct": 38.3
    },
    "threebet_vs_rfi": {
-    "opps": 3192,
-    "threebets": 265,
-    "pct": 8.3
+    "opps": 3285,
+    "threebets": 271,
+    "pct": 8.2
    },
    "flop_cbet": {
-    "opps": 613,
-    "cbets": 421,
-    "pct": 68.7
+    "opps": 622,
+    "cbets": 426,
+    "pct": 68.5
    }
   },
   "live_mtt_main": {
@@ -165,41 +166,41 @@
  },
  "by_channel": {
   "ChampionsClubLive": {
-   "streams_done": 11,
-   "hours_scraped": 43.66,
-   "hands_exported": 873,
-   "hands_parsed_ok": 873,
-   "headers_ok": 873,
+   "streams_done": 12,
+   "hours_scraped": 47.26,
+   "hands_exported": 916,
+   "hands_parsed_ok": 916,
+   "headers_ok": 916,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 19.99,
+   "hands_per_video_hour": 19.38,
    "streets": {
-    "flop": 469,
-    "turn": 333,
-    "river": 254,
-    "preflop_only": 404
+    "flop": 489,
+    "turn": 344,
+    "river": 263,
+    "preflop_only": 427
    },
    "vpip": {
-    "player_hands": 5403,
-    "vpip": 1519,
-    "pct": 28.1
+    "player_hands": 5695,
+    "vpip": 1585,
+    "pct": 27.8
    },
    "rfi": {
-    "opps": 3168,
-    "raises": 1232,
-    "pct": 38.9
+    "opps": 3335,
+    "raises": 1278,
+    "pct": 38.3
    },
    "threebet_vs_rfi": {
-    "opps": 2231,
-    "threebets": 195,
-    "pct": 8.7
+    "opps": 2324,
+    "threebets": 201,
+    "pct": 8.6
    },
    "flop_cbet": {
-    "opps": 391,
-    "cbets": 272,
-    "pct": 69.6
+    "opps": 400,
+    "cbets": 277,
+    "pct": 69.2
    }
   },
   "VenetianPokerLive": {
@@ -501,6 +502,38 @@
     "K": 2062,
     "Q": 2519,
     "T": 2369
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 8,
+   "video_id": "H8NOtCyevqg",
+   "channel": "ChampionsClubLive",
+   "tier": "live_mtt_low_mid",
+   "title": "$10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas",
+   "hours": 3.6,
+   "hands_exported": 43,
+   "hands_parsed_ok": 43,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 22.6,
+   "rfi_pct": 27.5,
+   "threebet_pct": 6.5,
+   "flop_cbet_pct": 55.6,
+   "card_rank_counts": {
+    "2": 1487,
+    "3": 1661,
+    "4": 2387,
+    "5": 1826,
+    "6": 1595,
+    "7": 2261,
+    "8": 2419,
+    "9": 3072,
+    "A": 5157,
+    "J": 3779,
+    "K": 3579,
+    "Q": 2485,
+    "T": 3553
    },
    "tch_rank_check": null
   },
@@ -922,9 +955,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 20,
- "hours_scraped": 90.68,
- "hands_exported": 1970,
- "hands_parsed": 1970,
+ "total_streams_done": 21,
+ "hours_scraped": 94.28,
+ "hands_exported": 2013,
+ "hands_parsed": 2013,
  "duplicate_card_count": 0
 }
