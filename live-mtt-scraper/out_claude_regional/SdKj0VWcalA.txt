@@ -1,0 +1,2574 @@
+PokerStars Hand #SdKj0VWcalA-0001: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (10000/20000) - video 446s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: HUANG (1026000 in chips)
+Seat 2: SCHUCHASKIE (1155000 in chips)
+Seat 3: YAN (364000 in chips)
+Seat 4: PLUARD (270000 in chips)
+Seat 5: HEGEDUS (1325000 in chips)
+Seat 6: MURAISHI (222000 in chips)
+Seat 7: BARBER (281000 in chips)
+BARBER: posts the ante 20000
+MURAISHI: posts small blind 10000
+BARBER: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to HUANG [Qd 3s]
+Dealt to SCHUCHASKIE [Kc 8h]
+Dealt to YAN [9s 2d]
+Dealt to PLUARD [Js 5s]
+Dealt to HEGEDUS [6s 3d]
+Dealt to MURAISHI [Jd 2c]
+Dealt to BARBER [Ad 9h]
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+MURAISHI: calls 10000
+BARBER: raises 60000 to 60000
+MURAISHI: folds
+*** SUMMARY ***
+Seat 1: HUANG showed [Qd 3s]
+Seat 2: SCHUCHASKIE showed [Kc 8h]
+Seat 3: YAN showed [9s 2d]
+Seat 4: PLUARD showed [Js 5s]
+Seat 5: HEGEDUS showed [6s 3d]
+Seat 6: MURAISHI showed [Jd 2c]
+Seat 7: BARBER showed [Ad 9h]
+
+PokerStars Hand #SdKj0VWcalA-0002: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (10000/20000) - video 532s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: SCHUCHASKIE (1155000 in chips)
+Seat 2: YAN (364000 in chips)
+Seat 3: PLUARD (270000 in chips)
+Seat 4: HEGEDUS (1325000 in chips)
+Seat 5: MURAISHI (202000 in chips)
+Seat 6: BARBER (301000 in chips)
+Seat 7: HUANG (1026000 in chips)
+HUANG: posts the ante 20000
+BARBER: posts small blind 10000
+HUANG: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [7h 4c]
+Dealt to YAN [Th Td]
+Dealt to PLUARD [Ts 6c]
+Dealt to MURAISHI [7d 5h]
+Dealt to BARBER [Ah 8h]
+Dealt to HUANG [Kc 5c]
+SCHUCHASKIE: folds
+YAN: raises 50000 to 50000
+PLUARD: folds
+HEGEDUS: folds
+MURAISHI: folds
+BARBER: calls 40000
+HUANG: calls 30000
+*** FLOP *** [3d As 5s]
+BARBER: checks
+HUANG: checks
+YAN: bets 55000
+BARBER: calls 55000
+*** TURN *** [3d As 5s] [3h]
+BARBER: checks
+HUANG: checks
+YAN: checks
+*** RIVER *** [3d As 5s 3h] [7c]
+BARBER: checks
+YAN: checks
+*** SUMMARY ***
+Board [3d As 5s 3h 7c]
+Seat 1: SCHUCHASKIE showed [7h 4c]
+Seat 2: YAN showed [Th Td]
+Seat 3: PLUARD showed [Ts 6c]
+Seat 4: HEGEDUS
+Seat 5: MURAISHI showed [7d 5h]
+Seat 6: BARBER showed [Ah 8h]
+Seat 7: HUANG showed [Kc 5c]
+
+PokerStars Hand #SdKj0VWcalA-0003: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (10000/20000) - video 711s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: YAN (259000 in chips)
+Seat 2: PLUARD (270000 in chips)
+Seat 3: HEGEDUS (1325000 in chips)
+Seat 4: MURAISHI (202000 in chips)
+Seat 5: BARBER (476000 in chips)
+Seat 6: HUANG (956000 in chips)
+Seat 7: SCHUCHASKIE (1155000 in chips)
+SCHUCHASKIE: posts the ante 20000
+HUANG: posts small blind 10000
+SCHUCHASKIE: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PLUARD [9s 7d]
+Dealt to HEGEDUS [5s 3s]
+Dealt to MURAISHI [Js 2h]
+Dealt to BARBER [Ks 5h]
+Dealt to HUANG [4d 4c]
+Dealt to SCHUCHASKIE [Jc 5d]
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+MURAISHI: folds
+BARBER: folds
+HUANG: raises 75000 to 75000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: YAN
+Seat 2: PLUARD showed [9s 7d]
+Seat 3: HEGEDUS showed [5s 3s]
+Seat 4: MURAISHI showed [Js 2h]
+Seat 5: BARBER showed [Ks 5h]
+Seat 6: HUANG showed [4d 4c]
+Seat 7: SCHUCHASKIE showed [Jc 5d]
+
+PokerStars Hand #SdKj0VWcalA-0004: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (10000/20000) - video 806s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: PLUARD (270000 in chips)
+Seat 2: HEGEDUS (1325000 in chips)
+Seat 3: MURAISHI (202000 in chips)
+Seat 4: BARBER (476000 in chips)
+Seat 5: HUANG (996000 in chips)
+Seat 6: SCHUCHASKIE (1115000 in chips)
+Seat 7: YAN (259000 in chips)
+YAN: posts the ante 20000
+SCHUCHASKIE: posts small blind 10000
+YAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PLUARD [Kd Qh]
+Dealt to HEGEDUS [Ks 8c]
+Dealt to BARBER [Ah 3d]
+Dealt to HUANG [Qc 3h]
+Dealt to SCHUCHASKIE [Jc 3c]
+Dealt to YAN [8h 6d]
+PLUARD: raises 40000 to 40000
+HEGEDUS: folds
+MURAISHI: folds
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: calls 20000
+*** FLOP *** [2d Jh Ac]
+YAN: checks
+PLUARD: checks
+*** TURN *** [2d Jh Ac] [4s]
+YAN: checks
+PLUARD: checks
+*** RIVER *** [2d Jh Ac 4s] [7c]
+YAN: checks
+PLUARD: checks
+*** SUMMARY ***
+Board [2d Jh Ac 4s 7c]
+Seat 1: PLUARD showed [Kd Qh]
+Seat 2: HEGEDUS showed [Ks 8c]
+Seat 3: MURAISHI
+Seat 4: BARBER showed [Ah 3d]
+Seat 5: HUANG showed [Qc 3h]
+Seat 6: SCHUCHASKIE showed [Jc 3c]
+Seat 7: YAN showed [8h 6d]
+
+PokerStars Hand #SdKj0VWcalA-0005: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (10000/20000) - video 934s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: HEGEDUS (1325000 in chips)
+Seat 2: MURAISHI (202000 in chips)
+Seat 3: BARBER (476000 in chips)
+Seat 4: HUANG (996000 in chips)
+Seat 5: SCHUCHASKIE (1105000 in chips)
+Seat 6: YAN (199000 in chips)
+Seat 7: PLUARD (340000 in chips)
+PLUARD: posts the ante 20000
+YAN: posts small blind 10000
+PLUARD: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Kc Jc]
+Dealt to MURAISHI [Tc 2h]
+Dealt to BARBER [4d 2s]
+Dealt to HUANG [Js Ts]
+Dealt to SCHUCHASKIE [Jd 3s]
+Dealt to YAN [9c 7h]
+Dealt to PLUARD [4s 3d]
+HEGEDUS: raises 50000 to 50000
+MURAISHI: folds
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Kc Jc]
+Seat 2: MURAISHI showed [Tc 2h]
+Seat 3: BARBER showed [4d 2s]
+Seat 4: HUANG showed [Js Ts]
+Seat 5: SCHUCHASKIE showed [Jd 3s]
+Seat 6: YAN showed [9c 7h]
+Seat 7: PLUARD showed [4s 3d]
+
+PokerStars Hand #SdKj0VWcalA-0006: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (10000/20000) - video 1037s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: MURAISHI (202000 in chips)
+Seat 2: BARBER (476000 in chips)
+Seat 3: HUANG (996000 in chips)
+Seat 4: SCHUCHASKIE (1105000 in chips)
+Seat 5: YAN (189000 in chips)
+Seat 6: PLUARD (300000 in chips)
+Seat 7: HEGEDUS (1375000 in chips)
+HEGEDUS: posts the ante 20000
+PLUARD: posts small blind 10000
+HEGEDUS: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MURAISHI [Js 2c]
+Dealt to BARBER [Ac 9h]
+Dealt to HUANG [7d 5c]
+Dealt to SCHUCHASKIE [6d 5d]
+Dealt to YAN [Jh 9c]
+Dealt to PLUARD [Qc 2d]
+Dealt to HEGEDUS [Kh 8d]
+MURAISHI: folds
+BARBER: raises 50000 to 50000
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+HEGEDUS: calls 30000
+*** FLOP *** [As 2h Ts]
+HEGEDUS: checks
+BARBER: bets 100000
+HEGEDUS: folds
+*** SUMMARY ***
+Board [As 2h Ts]
+Seat 1: MURAISHI showed [Js 2c]
+Seat 2: BARBER showed [Ac 9h]
+Seat 3: HUANG showed [7d 5c]
+Seat 4: SCHUCHASKIE showed [6d 5d]
+Seat 5: YAN showed [Jh 9c]
+Seat 6: PLUARD showed [Qc 2d]
+Seat 7: HEGEDUS showed [Kh 8d]
+
+PokerStars Hand #SdKj0VWcalA-0007: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (10000/20000) - video 1141s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: BARBER (556000 in chips)
+Seat 2: HUANG (996000 in chips)
+Seat 3: SCHUCHASKIE (1105000 in chips)
+Seat 4: YAN (189000 in chips)
+Seat 5: PLUARD (290000 in chips)
+Seat 6: HEGEDUS (1305000 in chips)
+Seat 7: MURAISHI (202000 in chips)
+MURAISHI: posts the ante 20000
+HEGEDUS: posts small blind 10000
+MURAISHI: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BARBER [Jc 2s]
+Dealt to HUANG [Tc 6h]
+Dealt to SCHUCHASKIE [9c 8c]
+Dealt to YAN [Qc 7c]
+Dealt to PLUARD [7d 4h]
+Dealt to HEGEDUS [Td 3d]
+Dealt to MURAISHI [Qs 8s]
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: raises 40000 to 40000
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+MURAISHI: calls 20000
+*** FLOP *** [5d 3h 6s]
+MURAISHI: checks
+SCHUCHASKIE: checks
+*** TURN *** [5d 3h 6s] [Ac]
+MURAISHI: checks
+SCHUCHASKIE: bets 35000
+MURAISHI: folds
+*** SUMMARY ***
+Board [5d 3h 6s Ac]
+Seat 1: BARBER showed [Jc 2s]
+Seat 2: HUANG showed [Tc 6h]
+Seat 3: SCHUCHASKIE showed [9c 8c]
+Seat 4: YAN showed [Qc 7c]
+Seat 5: PLUARD showed [7d 4h]
+Seat 6: HEGEDUS showed [Td 3d]
+Seat 7: MURAISHI showed [Qs 8s]
+
+PokerStars Hand #SdKj0VWcalA-0008: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 1274s
+Table 'venetian' 9-max Seat #5 is the button
+Seat 1: HUANG (996000 in chips)
+Seat 2: SCHUCHASKIE (1175000 in chips)
+Seat 3: YAN (189000 in chips)
+Seat 4: PLUARD (290000 in chips)
+Seat 5: HEGEDUS (1295000 in chips)
+Seat 6: MURAISHI (142000 in chips)
+Seat 7: BARBER (556000 in chips)
+BARBER: posts the ante 25000
+MURAISHI: posts small blind 15000
+BARBER: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to HUANG [Qc 7c]
+Dealt to SCHUCHASKIE [9c 2h]
+Dealt to YAN [Jh Ts]
+Dealt to PLUARD [4s 4h]
+Dealt to HEGEDUS [Kc 3s]
+Dealt to MURAISHI [Ah Jd]
+Dealt to BARBER [Qs 3d]
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: raises 189000 to 189000 and is all-in
+PLUARD: folds
+HEGEDUS: folds
+MURAISHI: calls 127000
+BARBER: folds
+*** FLOP *** [7d Tc 5h]
+*** TURN *** [7d Tc 5h] [2s]
+*** RIVER *** [7d Tc 5h 2s] [Qh]
+*** SUMMARY ***
+Board [7d Tc 5h 2s Qh]
+Seat 1: HUANG showed [Qc 7c]
+Seat 2: SCHUCHASKIE showed [9c 2h]
+Seat 3: YAN showed [Jh Ts]
+Seat 4: PLUARD showed [4s 4h]
+Seat 5: HEGEDUS showed [Kc 3s]
+Seat 6: MURAISHI showed [Ah Jd]
+Seat 7: BARBER showed [Qs 3d]
+
+PokerStars Hand #SdKj0VWcalA-0009: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 1452s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: SCHUCHASKIE (1175000 in chips)
+Seat 2: YAN (381000 in chips)
+Seat 3: PLUARD (290000 in chips)
+Seat 4: HEGEDUS (1295000 in chips)
+Seat 5: BARBER (506000 in chips)
+Seat 6: HUANG (996000 in chips)
+HUANG: posts the ante 25000
+BARBER: posts small blind 15000
+HUANG: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Ah Jh]
+Dealt to YAN [8d 4s]
+Dealt to PLUARD [5s 4d]
+Dealt to HEGEDUS [Ks Kc]
+Dealt to BARBER [Ac 6c]
+Dealt to HUANG [9h 4h]
+SCHUCHASKIE: raises 50000 to 50000
+YAN: folds
+PLUARD: folds
+HEGEDUS: raises 150000 to 150000
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: calls 100000
+*** FLOP *** [Jc 9d Kd]
+SCHUCHASKIE: checks
+HEGEDUS: bets 100000
+SCHUCHASKIE: calls 100000
+*** TURN *** [Jc 9d Kd] [Td]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+*** RIVER *** [Jc 9d Kd Td] [Ts]
+SCHUCHASKIE: checks
+HEGEDUS: bets 300000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Board [Jc 9d Kd Td Ts]
+Seat 1: SCHUCHASKIE showed [Ah Jh]
+Seat 2: YAN showed [8d 4s]
+Seat 3: PLUARD showed [5s 4d]
+Seat 4: HEGEDUS showed [Ks Kc]
+Seat 5: BARBER showed [Ac 6c]
+Seat 6: HUANG showed [9h 4h]
+
+PokerStars Hand #SdKj0VWcalA-0010: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 1772s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: YAN (381000 in chips)
+Seat 2: PLUARD (290000 in chips)
+Seat 3: HEGEDUS (1610000 in chips)
+Seat 4: BARBER (491000 in chips)
+Seat 5: HUANG (946000 in chips)
+Seat 6: SCHUCHASKIE (925000 in chips)
+SCHUCHASKIE: posts the ante 25000
+HUANG: posts small blind 15000
+SCHUCHASKIE: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to YAN [7d 7c]
+Dealt to PLUARD [Ad Qh]
+Dealt to BARBER [Kc Qd]
+Dealt to HUANG [9c 5s]
+Dealt to SCHUCHASKIE [8h 7s]
+YAN: raises 55000 to 55000
+PLUARD: raises 290000 to 290000 and is all-in
+HEGEDUS: folds
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+*** SUMMARY ***
+Seat 1: YAN showed [7d 7c]
+Seat 2: PLUARD showed [Ad Qh]
+Seat 3: HEGEDUS
+Seat 4: BARBER showed [Kc Qd]
+Seat 5: HUANG showed [9c 5s]
+Seat 6: SCHUCHASKIE showed [8h 7s]
+
+PokerStars Hand #SdKj0VWcalA-0011: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2159s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: HEGEDUS (1610000 in chips)
+Seat 2: BARBER (391000 in chips)
+Seat 3: HUANG (931000 in chips)
+Seat 4: SCHUCHASKIE (825000 in chips)
+Seat 5: YAN (476000 in chips)
+Seat 6: PLUARD (410000 in chips)
+PLUARD: posts the ante 25000
+YAN: posts small blind 15000
+PLUARD: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [7d 6s]
+Dealt to BARBER [Js 7s]
+Dealt to HUANG [9h 4c]
+Dealt to SCHUCHASKIE [As 7h]
+Dealt to YAN [Kd Jd]
+Dealt to PLUARD [Kc 5h]
+HEGEDUS: folds
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: raises 60000 to 60000
+YAN: raises 476000 to 476000 and is all-in
+PLUARD: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [7d 6s]
+Seat 2: BARBER showed [Js 7s]
+Seat 3: HUANG showed [9h 4c]
+Seat 4: SCHUCHASKIE showed [As 7h]
+Seat 5: YAN showed [Kd Jd]
+Seat 6: PLUARD showed [Kc 5h]
+
+PokerStars Hand #SdKj0VWcalA-0012: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2292s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: BARBER (391000 in chips)
+Seat 2: HUANG (931000 in chips)
+Seat 3: SCHUCHASKIE (765000 in chips)
+Seat 4: YAN (586000 in chips)
+Seat 5: PLUARD (360000 in chips)
+Seat 6: HEGEDUS (1610000 in chips)
+HEGEDUS: posts the ante 25000
+PLUARD: posts small blind 15000
+HEGEDUS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to BARBER [Ad 4h]
+Dealt to HUANG [6c 2h]
+Dealt to SCHUCHASKIE [Ks 6h]
+Dealt to YAN [9h 4c]
+Dealt to PLUARD [9c 5c]
+Dealt to HEGEDUS [9d 8d]
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Ad 4h]
+Seat 2: HUANG showed [6c 2h]
+Seat 3: SCHUCHASKIE showed [Ks 6h]
+Seat 4: YAN showed [9h 4c]
+Seat 5: PLUARD showed [9c 5c]
+Seat 6: HEGEDUS showed [9d 8d]
+
+PokerStars Hand #SdKj0VWcalA-0013: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2361s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: HUANG (931000 in chips)
+Seat 2: SCHUCHASKIE (765000 in chips)
+Seat 3: YAN (586000 in chips)
+Seat 4: PLUARD (345000 in chips)
+Seat 5: HEGEDUS (1625000 in chips)
+Seat 6: BARBER (391000 in chips)
+BARBER: posts the ante 25000
+HEGEDUS: posts small blind 15000
+BARBER: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to HUANG [Js 4d]
+Dealt to SCHUCHASKIE [Ac 8d]
+Dealt to YAN [6d 2d]
+Dealt to PLUARD [Ah 2c]
+Dealt to HEGEDUS [Kd 6h]
+Dealt to BARBER [Qh 3d]
+HUANG: folds
+SCHUCHASKIE: raises 50000 to 50000
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+BARBER: folds
+*** SUMMARY ***
+Seat 1: HUANG showed [Js 4d]
+Seat 2: SCHUCHASKIE showed [Ac 8d]
+Seat 3: YAN showed [6d 2d]
+Seat 4: PLUARD showed [Ah 2c]
+Seat 5: HEGEDUS showed [Kd 6h]
+Seat 6: BARBER showed [Qh 3d]
+
+PokerStars Hand #SdKj0VWcalA-0014: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2440s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: SCHUCHASKIE (830000 in chips)
+Seat 2: YAN (586000 in chips)
+Seat 3: PLUARD (345000 in chips)
+Seat 4: HEGEDUS (1610000 in chips)
+Seat 5: BARBER (341000 in chips)
+Seat 6: HUANG (931000 in chips)
+HUANG: posts the ante 25000
+BARBER: posts small blind 15000
+HUANG: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Jh 9h]
+Dealt to YAN [9d 7h]
+Dealt to PLUARD [6h 3d]
+Dealt to HEGEDUS [6c 5s]
+Dealt to BARBER [Jd 5d]
+Dealt to HUANG [Kc 2d]
+SCHUCHASKIE: raises 50000 to 50000
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+BARBER: folds
+HUANG: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Jh 9h]
+Seat 2: YAN showed [9d 7h]
+Seat 3: PLUARD showed [6h 3d]
+Seat 4: HEGEDUS showed [6c 5s]
+Seat 5: BARBER showed [Jd 5d]
+Seat 6: HUANG showed [Kc 2d]
+
+PokerStars Hand #SdKj0VWcalA-0015: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2526s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: YAN (586000 in chips)
+Seat 2: PLUARD (345000 in chips)
+Seat 3: HEGEDUS (1610000 in chips)
+Seat 4: BARBER (326000 in chips)
+Seat 5: HUANG (881000 in chips)
+Seat 6: SCHUCHASKIE (895000 in chips)
+SCHUCHASKIE: posts the ante 25000
+HUANG: posts small blind 15000
+SCHUCHASKIE: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to YAN [9c 2h]
+Dealt to PLUARD [Ah 9d]
+Dealt to HEGEDUS [4c 2c]
+Dealt to BARBER [Jc 9h]
+Dealt to HUANG [Qh 8h]
+Dealt to SCHUCHASKIE [8c 7s]
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+BARBER: folds
+HUANG: raises 80000 to 80000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: YAN showed [9c 2h]
+Seat 2: PLUARD showed [Ah 9d]
+Seat 3: HEGEDUS showed [4c 2c]
+Seat 4: BARBER showed [Jc 9h]
+Seat 5: HUANG showed [Qh 8h]
+Seat 6: SCHUCHASKIE showed [8c 7s]
+
+PokerStars Hand #SdKj0VWcalA-0016: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2608s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: PLUARD (345000 in chips)
+Seat 2: HEGEDUS (1610000 in chips)
+Seat 3: BARBER (326000 in chips)
+Seat 4: HUANG (931000 in chips)
+Seat 5: SCHUCHASKIE (845000 in chips)
+Seat 6: YAN (586000 in chips)
+YAN: posts the ante 25000
+SCHUCHASKIE: posts small blind 15000
+YAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PLUARD [Tc 7s]
+Dealt to HEGEDUS [Kh 3d]
+Dealt to BARBER [8h 8c]
+Dealt to HUANG [7c 2h]
+Dealt to SCHUCHASKIE [Ac 5c]
+Dealt to YAN [5h 4c]
+PLUARD: folds
+HEGEDUS: folds
+BARBER: raises 50000 to 50000
+HUANG: folds
+SCHUCHASKIE: raises 150000 to 150000
+YAN: folds
+BARBER: raises 326000 to 326000 and is all-in
+SCHUCHASKIE: calls 176000
+*** FLOP *** [Td 8s 9s]
+*** TURN *** [Td 8s 9s] [2c]
+*** RIVER *** [Td 8s 9s 2c] [Js]
+*** SUMMARY ***
+Board [Td 8s 9s 2c Js]
+Seat 1: PLUARD showed [Tc 7s]
+Seat 2: HEGEDUS showed [Kh 3d]
+Seat 3: BARBER showed [8h 8c]
+Seat 4: HUANG showed [7c 2h]
+Seat 5: SCHUCHASKIE showed [Ac 5c]
+Seat 6: YAN showed [5h 4c]
+
+PokerStars Hand #SdKj0VWcalA-0017: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2830s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: HEGEDUS (1610000 in chips)
+Seat 2: BARBER (702000 in chips)
+Seat 3: HUANG (931000 in chips)
+Seat 4: SCHUCHASKIE (519000 in chips)
+Seat 5: YAN (536000 in chips)
+Seat 6: PLUARD (345000 in chips)
+PLUARD: posts the ante 25000
+YAN: posts small blind 15000
+PLUARD: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [8c 7h]
+Dealt to BARBER [Ks 6h]
+Dealt to HUANG [5s 5d]
+Dealt to SCHUCHASKIE [Td 7s]
+Dealt to YAN [6c 2h]
+Dealt to PLUARD [Jh 9h]
+HEGEDUS: folds
+BARBER: folds
+HUANG: raises 50000 to 50000
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: calls 25000
+*** FLOP *** [6d 2d Kd]
+PLUARD: checks
+HUANG: bets 40000
+PLUARD: folds
+*** SUMMARY ***
+Board [6d 2d Kd]
+Seat 1: HEGEDUS showed [8c 7h]
+Seat 2: BARBER showed [Ks 6h]
+Seat 3: HUANG showed [5s 5d]
+Seat 4: SCHUCHASKIE showed [Td 7s]
+Seat 5: YAN showed [6c 2h]
+Seat 6: PLUARD showed [Jh 9h]
+
+PokerStars Hand #SdKj0VWcalA-0018: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 2942s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: BARBER (702000 in chips)
+Seat 2: HUANG (1021000 in chips)
+Seat 3: SCHUCHASKIE (519000 in chips)
+Seat 4: YAN (521000 in chips)
+Seat 5: PLUARD (270000 in chips)
+Seat 6: HEGEDUS (1610000 in chips)
+HEGEDUS: posts the ante 25000
+PLUARD: posts small blind 15000
+HEGEDUS: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to BARBER [7c 3c]
+Dealt to HUANG [8s 5d]
+Dealt to SCHUCHASKIE [Ts Td]
+Dealt to YAN [9c 4c]
+Dealt to PLUARD [5c 4d]
+Dealt to HEGEDUS [8c 6d]
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: raises 50000 to 50000
+YAN: folds
+PLUARD: folds
+HEGEDUS: calls 25000
+*** FLOP *** [Kc 7h 4s]
+HEGEDUS: checks
+SCHUCHASKIE: bets 40000
+HEGEDUS: raises 140000 to 140000
+SCHUCHASKIE: calls 100000
+*** TURN *** [Kc 7h 4s] [Jc]
+HEGEDUS: checks
+SCHUCHASKIE: checks
+*** RIVER *** [Kc 7h 4s Jc] [Tc]
+HEGEDUS: checks
+SCHUCHASKIE: bets 150000
+HEGEDUS: folds
+*** SUMMARY ***
+Board [Kc 7h 4s Jc Tc]
+Seat 1: BARBER showed [7c 3c]
+Seat 2: HUANG showed [8s 5d]
+Seat 3: SCHUCHASKIE showed [Ts Td]
+Seat 4: YAN showed [9c 4c]
+Seat 5: PLUARD showed [5c 4d]
+Seat 6: HEGEDUS showed [8c 6d]
+
+PokerStars Hand #SdKj0VWcalA-0019: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 3249s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: HUANG (1021000 in chips)
+Seat 2: SCHUCHASKIE (749000 in chips)
+Seat 3: YAN (521000 in chips)
+Seat 4: PLUARD (255000 in chips)
+Seat 5: HEGEDUS (1395000 in chips)
+Seat 6: BARBER (702000 in chips)
+BARBER: posts the ante 25000
+HEGEDUS: posts small blind 15000
+BARBER: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to HUANG [4h 2c]
+Dealt to SCHUCHASKIE [5d 5c]
+Dealt to PLUARD [7s 5s]
+Dealt to HEGEDUS [8h 4d]
+Dealt to BARBER [Ad Ac]
+HUANG: folds
+SCHUCHASKIE: raises 50000 to 50000
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+BARBER: calls 25000
+*** FLOP *** [Js Jd 9c]
+BARBER: checks
+SCHUCHASKIE: bets 35000
+BARBER: calls 35000
+*** TURN *** [Js Jd 9c] [6s]
+BARBER: checks
+SCHUCHASKIE: checks
+*** RIVER *** [Js Jd 9c 6s] [Kh]
+BARBER: bets 200000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Board [Js Jd 9c 6s Kh]
+Seat 1: HUANG showed [4h 2c]
+Seat 2: SCHUCHASKIE showed [5d 5c]
+Seat 3: YAN
+Seat 4: PLUARD showed [7s 5s]
+Seat 5: HEGEDUS showed [8h 4d]
+Seat 6: BARBER showed [Ad Ac]
+
+PokerStars Hand #SdKj0VWcalA-0021: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 3499s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: YAN (521000 in chips)
+Seat 2: PLUARD (320000 in chips)
+Seat 3: HEGEDUS (1380000 in chips)
+Seat 4: BARBER (787000 in chips)
+Seat 5: HUANG (971000 in chips)
+Seat 6: SCHUCHASKIE (664000 in chips)
+SCHUCHASKIE: posts the ante 25000
+HUANG: posts small blind 15000
+SCHUCHASKIE: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PLUARD [Qh Td]
+Dealt to HEGEDUS [5d 2d]
+Dealt to BARBER [Ad 5c]
+Dealt to HUANG [5h 3c]
+Dealt to SCHUCHASKIE [4c 2s]
+YAN: folds
+PLUARD: folds
+HEGEDUS: folds
+BARBER: raises 50000 to 50000
+HUANG: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: YAN
+Seat 2: PLUARD showed [Qh Td]
+Seat 3: HEGEDUS showed [5d 2d]
+Seat 4: BARBER showed [Ad 5c]
+Seat 5: HUANG showed [5h 3c]
+Seat 6: SCHUCHASKIE showed [4c 2s]
+
+PokerStars Hand #SdKj0VWcalA-0022: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/25000) - video 3565s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: PLUARD (320000 in chips)
+Seat 2: HEGEDUS (1380000 in chips)
+Seat 3: BARBER (852000 in chips)
+Seat 4: HUANG (956000 in chips)
+Seat 5: SCHUCHASKIE (614000 in chips)
+Seat 6: YAN (521000 in chips)
+YAN: posts the ante 25000
+SCHUCHASKIE: posts small blind 15000
+YAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PLUARD [5c 3s]
+Dealt to HEGEDUS [Ah Ac]
+Dealt to BARBER [Ad 4h]
+Dealt to HUANG [6d 2c]
+Dealt to SCHUCHASKIE [Kc Th]
+Dealt to YAN [Qs 4d]
+PLUARD: folds
+HEGEDUS: raises 60000 to 60000
+BARBER: calls 60000
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+*** FLOP *** [2h 8c 5d]
+HEGEDUS: checks
+BARBER: checks
+*** TURN *** [2h 8c 5d] [9s]
+HEGEDUS: bets 100000
+BARBER: calls 100000
+*** RIVER *** [2h 8c 5d 9s] [5s]
+HEGEDUS: bets 350000
+BARBER: folds
+*** SUMMARY ***
+Board [2h 8c 5d 9s 5s]
+Seat 1: PLUARD showed [5c 3s]
+Seat 2: HEGEDUS showed [Ah Ac]
+Seat 3: BARBER showed [Ad 4h]
+Seat 4: HUANG showed [6d 2c]
+Seat 5: SCHUCHASKIE showed [Kc Th]
+Seat 6: YAN showed [Qs 4d]
+
+PokerStars Hand #SdKj0VWcalA-0023: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 4590s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: HEGEDUS (1605000 in chips)
+Seat 2: BARBER (695000 in chips)
+Seat 3: HUANG (955000 in chips)
+Seat 4: SCHUCHASKIE (595000 in chips)
+Seat 5: YAN (475000 in chips)
+Seat 6: PLUARD (320000 in chips)
+PLUARD: posts the ante 30000
+YAN: posts small blind 15000
+PLUARD: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Ks 9h]
+Dealt to BARBER [8d 7s]
+Dealt to HUANG [Ac Qc]
+Dealt to SCHUCHASKIE [Kc 6d]
+Dealt to PLUARD [Td 4s]
+HEGEDUS: raises 70000 to 70000
+BARBER: folds
+HUANG: calls 70000
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+*** FLOP *** [3h 3d 5h]
+HEGEDUS: bets 60000
+HUANG: calls 60000
+*** TURN *** [3h 3d 5h] [Jh]
+HEGEDUS: bets 135000
+HUANG: folds
+*** SUMMARY ***
+Board [3h 3d 5h Jh]
+Seat 1: HEGEDUS showed [Ks 9h]
+Seat 2: BARBER showed [8d 7s]
+Seat 3: HUANG showed [Ac Qc]
+Seat 4: SCHUCHASKIE showed [Kc 6d]
+Seat 5: YAN
+Seat 6: PLUARD showed [Td 4s]
+
+PokerStars Hand #SdKj0VWcalA-0024: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 4778s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: BARBER (695000 in chips)
+Seat 2: HUANG (825000 in chips)
+Seat 3: SCHUCHASKIE (595000 in chips)
+Seat 4: YAN (460000 in chips)
+Seat 5: PLUARD (260000 in chips)
+Seat 6: HEGEDUS (1810000 in chips)
+HEGEDUS: posts the ante 30000
+PLUARD: posts small blind 15000
+HEGEDUS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to BARBER [Js 2c]
+Dealt to HUANG [8d 5h]
+Dealt to SCHUCHASKIE [Th 3d]
+Dealt to YAN [4s 3s]
+Dealt to PLUARD [Qc 6d]
+Dealt to HEGEDUS [Jc 7d]
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Js 2c]
+Seat 2: HUANG showed [8d 5h]
+Seat 3: SCHUCHASKIE showed [Th 3d]
+Seat 4: YAN showed [4s 3s]
+Seat 5: PLUARD showed [Qc 6d]
+Seat 6: HEGEDUS showed [Jc 7d]
+
+PokerStars Hand #SdKj0VWcalA-0025: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 4840s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: HUANG (825000 in chips)
+Seat 2: SCHUCHASKIE (595000 in chips)
+Seat 3: YAN (460000 in chips)
+Seat 4: PLUARD (245000 in chips)
+Seat 5: HEGEDUS (1825000 in chips)
+Seat 6: BARBER (695000 in chips)
+BARBER: posts the ante 30000
+HEGEDUS: posts small blind 15000
+BARBER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HUANG [Jd 6c]
+Dealt to SCHUCHASKIE [Ts 9h]
+Dealt to YAN [Qc 3d]
+Dealt to PLUARD [9d 5d]
+Dealt to HEGEDUS [Kc Th]
+Dealt to BARBER [Qd Td]
+HUANG: folds
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+HEGEDUS: calls 15000
+BARBER: checks
+*** FLOP *** [3s 2d Ks]
+HEGEDUS: bets 50000
+BARBER: calls 50000
+*** TURN *** [3s 2d Ks] [7d]
+HEGEDUS: checks
+BARBER: bets 100000
+HEGEDUS: calls 100000
+*** RIVER *** [3s 2d Ks 7d] [Js]
+HEGEDUS: checks
+BARBER: bets 100000
+HEGEDUS: calls 100000
+*** SUMMARY ***
+Board [3s 2d Ks 7d Js]
+Seat 1: HUANG showed [Jd 6c]
+Seat 2: SCHUCHASKIE showed [Ts 9h]
+Seat 3: YAN showed [Qc 3d]
+Seat 4: PLUARD showed [9d 5d]
+Seat 5: HEGEDUS showed [Kc Th]
+Seat 6: BARBER showed [Qd Td]
+
+PokerStars Hand #SdKj0VWcalA-0026: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5012s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: SCHUCHASKIE (595000 in chips)
+Seat 2: YAN (460000 in chips)
+Seat 3: PLUARD (245000 in chips)
+Seat 4: HEGEDUS (2135000 in chips)
+Seat 5: BARBER (385000 in chips)
+Seat 6: HUANG (825000 in chips)
+HUANG: posts the ante 30000
+BARBER: posts small blind 15000
+HUANG: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Jd Th]
+Dealt to YAN [4h 3s]
+Dealt to PLUARD [Ah 2s]
+Dealt to HEGEDUS [Qs 9c]
+Dealt to BARBER [Qd Js]
+Dealt to HUANG [9d 6d]
+SCHUCHASKIE: folds
+YAN: folds
+PLUARD: folds
+HEGEDUS: raises 70000 to 70000
+BARBER: raises 385000 to 385000 and is all-in
+HUANG: folds
+HEGEDUS: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Jd Th]
+Seat 2: YAN showed [4h 3s]
+Seat 3: PLUARD showed [Ah 2s]
+Seat 4: HEGEDUS showed [Qs 9c]
+Seat 5: BARBER showed [Qd Js]
+Seat 6: HUANG showed [9d 6d]
+
+PokerStars Hand #SdKj0VWcalA-0027: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5090s
+Table 'venetian' 9-max Seat #4 is the button
+Seat 1: YAN (460000 in chips)
+Seat 2: PLUARD (245000 in chips)
+Seat 3: HEGEDUS (2065000 in chips)
+Seat 4: BARBER (515000 in chips)
+Seat 5: HUANG (765000 in chips)
+Seat 6: SCHUCHASKIE (595000 in chips)
+SCHUCHASKIE: posts the ante 30000
+HUANG: posts small blind 15000
+SCHUCHASKIE: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to YAN [Kh Kc]
+Dealt to PLUARD [3d 2d]
+Dealt to HEGEDUS [Ks Ts]
+Dealt to BARBER [6h 3s]
+Dealt to HUANG [As 8h]
+Dealt to SCHUCHASKIE [Ac 5s]
+YAN: raises 70000 to 70000
+PLUARD: folds
+HEGEDUS: calls 70000
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: calls 40000
+*** FLOP *** [3c 5c 4c]
+SCHUCHASKIE: checks
+YAN: bets 65000
+HEGEDUS: folds
+SCHUCHASKIE: raises 390000 to 390000
+YAN: calls 325000
+*** TURN *** [3c 5c 4c] [6c]
+SCHUCHASKIE: checks
+YAN: checks
+*** SUMMARY ***
+Board [3c 5c 4c 6c]
+Seat 1: YAN showed [Kh Kc]
+Seat 2: PLUARD showed [3d 2d]
+Seat 3: HEGEDUS showed [Ks Ts]
+Seat 4: BARBER showed [6h 3s]
+Seat 5: HUANG showed [As 8h]
+Seat 6: SCHUCHASKIE showed [Ac 5s]
+
+PokerStars Hand #SdKj0VWcalA-0028: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5327s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: HEGEDUS (1995000 in chips)
+Seat 2: BARBER (515000 in chips)
+Seat 3: HUANG (750000 in chips)
+Seat 4: SCHUCHASKIE (1140000 in chips)
+Seat 5: PLUARD (245000 in chips)
+PLUARD: posts the ante 30000
+SCHUCHASKIE: posts small blind 15000
+PLUARD: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Ad 2s]
+Dealt to BARBER [Ac 8h]
+Dealt to HUANG [8c 3c]
+Dealt to SCHUCHASKIE [Kd 7d]
+Dealt to PLUARD [Kh 3h]
+HEGEDUS: folds
+BARBER: raises 100000 to 100000
+HUANG: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Ad 2s]
+Seat 2: BARBER showed [Ac 8h]
+Seat 3: HUANG showed [8c 3c]
+Seat 4: SCHUCHASKIE showed [Kd 7d]
+Seat 5: PLUARD showed [Kh 3h]
+
+PokerStars Hand #SdKj0VWcalA-0029: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5420s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: BARBER (590000 in chips)
+Seat 2: HUANG (750000 in chips)
+Seat 3: SCHUCHASKIE (1125000 in chips)
+Seat 4: PLUARD (185000 in chips)
+Seat 5: HEGEDUS (1995000 in chips)
+HEGEDUS: posts the ante 30000
+PLUARD: posts small blind 15000
+HEGEDUS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to BARBER [Td 7d]
+Dealt to HUANG [6d 5h]
+Dealt to SCHUCHASKIE [Jh 2s]
+Dealt to PLUARD [Kc 2h]
+Dealt to HEGEDUS [Kh Th]
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Td 7d]
+Seat 2: HUANG showed [6d 5h]
+Seat 3: SCHUCHASKIE showed [Jh 2s]
+Seat 4: PLUARD showed [Kc 2h]
+Seat 5: HEGEDUS showed [Kh Th]
+
+PokerStars Hand #SdKj0VWcalA-0030: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5477s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: HUANG (750000 in chips)
+Seat 2: SCHUCHASKIE (1125000 in chips)
+Seat 3: PLUARD (170000 in chips)
+Seat 4: HEGEDUS (2010000 in chips)
+Seat 5: BARBER (590000 in chips)
+BARBER: posts the ante 30000
+HEGEDUS: posts small blind 15000
+BARBER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HUANG [Tc 7c]
+Dealt to SCHUCHASKIE [5d 4d]
+Dealt to PLUARD [Jd 3s]
+Dealt to HEGEDUS [Js 9h]
+Dealt to BARBER [6d 5s]
+HUANG: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: calls 15000
+BARBER: checks
+*** FLOP *** [Ts 3d 7s]
+HEGEDUS: checks
+BARBER: checks
+*** TURN *** [Ts 3d 7s] [7h]
+HEGEDUS: bets 60000
+BARBER: folds
+*** SUMMARY ***
+Board [Ts 3d 7s 7h]
+Seat 1: HUANG showed [Tc 7c]
+Seat 2: SCHUCHASKIE showed [5d 4d]
+Seat 3: PLUARD showed [Jd 3s]
+Seat 4: HEGEDUS showed [Js 9h]
+Seat 5: BARBER showed [6d 5s]
+
+PokerStars Hand #SdKj0VWcalA-0031: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5589s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: SCHUCHASKIE (1125000 in chips)
+Seat 2: PLUARD (170000 in chips)
+Seat 3: HEGEDUS (2070000 in chips)
+Seat 4: BARBER (530000 in chips)
+Seat 5: HUANG (750000 in chips)
+HUANG: posts the ante 30000
+BARBER: posts small blind 15000
+HUANG: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Ks 5s]
+Dealt to PLUARD [6h 2h]
+Dealt to HEGEDUS [4d 2c]
+Dealt to BARBER [Qd 8h]
+Dealt to HUANG [Kh Th]
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: folds
+BARBER: raises 70000 to 70000
+HUANG: raises 530000 to 530000
+BARBER: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Ks 5s]
+Seat 2: PLUARD showed [6h 2h]
+Seat 3: HEGEDUS showed [4d 2c]
+Seat 4: BARBER showed [Qd 8h]
+Seat 5: HUANG showed [Kh Th]
+
+PokerStars Hand #SdKj0VWcalA-0032: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5692s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: PLUARD (170000 in chips)
+Seat 2: HEGEDUS (2070000 in chips)
+Seat 3: BARBER (460000 in chips)
+Seat 4: HUANG (820000 in chips)
+Seat 5: SCHUCHASKIE (1125000 in chips)
+SCHUCHASKIE: posts the ante 30000
+HUANG: posts small blind 15000
+SCHUCHASKIE: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PLUARD [Th 7s]
+Dealt to HEGEDUS [Ac Js]
+Dealt to BARBER [Kh 2d]
+Dealt to HUANG [Ad 2h]
+Dealt to SCHUCHASKIE [9d 5c]
+PLUARD: folds
+HEGEDUS: raises 75000 to 75000
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: PLUARD showed [Th 7s]
+Seat 2: HEGEDUS showed [Ac Js]
+Seat 3: BARBER showed [Kh 2d]
+Seat 4: HUANG showed [Ad 2h]
+Seat 5: SCHUCHASKIE showed [9d 5c]
+
+PokerStars Hand #SdKj0VWcalA-0033: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5767s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: HEGEDUS (2145000 in chips)
+Seat 2: BARBER (460000 in chips)
+Seat 3: HUANG (805000 in chips)
+Seat 4: SCHUCHASKIE (1065000 in chips)
+Seat 5: PLUARD (170000 in chips)
+PLUARD: posts the ante 30000
+SCHUCHASKIE: posts small blind 15000
+PLUARD: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Ts 5c]
+Dealt to BARBER [Kd 5h]
+Dealt to HUANG [2s 2d]
+Dealt to SCHUCHASKIE [Tc 8d]
+Dealt to PLUARD [9h 3d]
+HEGEDUS: folds
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Ts 5c]
+Seat 2: BARBER showed [Kd 5h]
+Seat 3: HUANG showed [2s 2d]
+Seat 4: SCHUCHASKIE showed [Tc 8d]
+Seat 5: PLUARD showed [9h 3d]
+
+PokerStars Hand #SdKj0VWcalA-0034: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 5836s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: BARBER (460000 in chips)
+Seat 2: HUANG (805000 in chips)
+Seat 3: SCHUCHASKIE (1050000 in chips)
+Seat 4: PLUARD (185000 in chips)
+Seat 5: HEGEDUS (2145000 in chips)
+HEGEDUS: posts the ante 30000
+PLUARD: posts small blind 15000
+HEGEDUS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to BARBER [Js 2c]
+Dealt to HUANG [Ah 8s]
+Dealt to SCHUCHASKIE [Kc 6d]
+Dealt to PLUARD [Td 8c]
+Dealt to HEGEDUS [9c 7c]
+BARBER: folds
+HUANG: raises 60000 to 60000
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: calls 30000
+*** FLOP *** [Kh 6s Ks]
+HEGEDUS: checks
+HUANG: bets 45000
+HEGEDUS: calls 45000
+*** TURN *** [Kh 6s Ks] [Qh]
+HEGEDUS: checks
+HUANG: bets 130000
+HEGEDUS: folds
+*** SUMMARY ***
+Board [Kh 6s Ks Qh]
+Seat 1: BARBER showed [Js 2c]
+Seat 2: HUANG showed [Ah 8s]
+Seat 3: SCHUCHASKIE showed [Kc 6d]
+Seat 4: PLUARD showed [Td 8c]
+Seat 5: HEGEDUS showed [9c 7c]
+
+PokerStars Hand #SdKj0VWcalA-0035: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 6013s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: HUANG (955000 in chips)
+Seat 2: SCHUCHASKIE (1050000 in chips)
+Seat 3: PLUARD (170000 in chips)
+Seat 4: HEGEDUS (2010000 in chips)
+Seat 5: BARBER (460000 in chips)
+BARBER: posts the ante 30000
+HEGEDUS: posts small blind 15000
+BARBER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HUANG [Js 4d]
+Dealt to SCHUCHASKIE [Jh 7h]
+Dealt to PLUARD [Kd 9d]
+Dealt to HEGEDUS [3s 2h]
+Dealt to BARBER [Jc 6s]
+HUANG: folds
+SCHUCHASKIE: folds
+PLUARD: raises 170000 to 170000 and is all-in
+HEGEDUS: folds
+BARBER: folds
+*** SUMMARY ***
+Seat 1: HUANG showed [Js 4d]
+Seat 2: SCHUCHASKIE showed [Jh 7h]
+Seat 3: PLUARD showed [Kd 9d]
+Seat 4: HEGEDUS showed [3s 2h]
+Seat 5: BARBER showed [Jc 6s]
+
+PokerStars Hand #SdKj0VWcalA-0036: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 6087s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: SCHUCHASKIE (1050000 in chips)
+Seat 2: PLUARD (245000 in chips)
+Seat 3: HEGEDUS (1995000 in chips)
+Seat 4: BARBER (400000 in chips)
+Seat 5: HUANG (955000 in chips)
+HUANG: posts the ante 30000
+BARBER: posts small blind 15000
+HUANG: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [9c 3d]
+Dealt to PLUARD [Ad Qh]
+Dealt to HEGEDUS [8c 4s]
+Dealt to BARBER [Kd Js]
+Dealt to HUANG [As Qc]
+SCHUCHASKIE: folds
+PLUARD: raises 245000 to 245000 and is all-in
+HEGEDUS: folds
+BARBER: folds
+HUANG: calls 215000
+*** FLOP *** [9d 5d 2d]
+*** TURN *** [9d 5d 2d] [5c]
+*** RIVER *** [9d 5d 2d 5c] [Jh]
+*** SUMMARY ***
+Board [9d 5d 2d 5c Jh]
+Seat 1: SCHUCHASKIE showed [9c 3d]
+Seat 2: PLUARD showed [Ad Qh]
+Seat 3: HEGEDUS showed [8c 4s]
+Seat 4: BARBER showed [Kd Js]
+Seat 5: HUANG showed [As Qc]
+
+PokerStars Hand #SdKj0VWcalA-0037: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 6234s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: PLUARD (265000 in chips)
+Seat 2: HEGEDUS (1995000 in chips)
+Seat 3: BARBER (385000 in chips)
+Seat 4: HUANG (950000 in chips)
+Seat 5: SCHUCHASKIE (1050000 in chips)
+SCHUCHASKIE: posts the ante 30000
+HUANG: posts small blind 15000
+SCHUCHASKIE: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PLUARD [9s 7c]
+Dealt to HEGEDUS [Jc 5s]
+Dealt to BARBER [As Kh]
+Dealt to HUANG [9d 9c]
+Dealt to SCHUCHASKIE [Qc 3c]
+PLUARD: folds
+HEGEDUS: folds
+BARBER: raises 100000 to 100000
+HUANG: raises 300000 to 300000
+SCHUCHASKIE: folds
+BARBER: raises 385000 to 385000 and is all-in
+HUANG: calls 85000
+*** FLOP *** [8d 7d Ac]
+*** TURN *** [8d 7d Ac] [7h]
+*** RIVER *** [8d 7d Ac 7h] [Ad]
+*** SUMMARY ***
+Board [8d 7d Ac 7h Ad]
+Seat 1: PLUARD showed [9s 7c]
+Seat 2: HEGEDUS showed [Jc 5s]
+Seat 3: BARBER showed [As Kh]
+Seat 4: HUANG showed [9d 9c]
+Seat 5: SCHUCHASKIE showed [Qc 3c]
+
+PokerStars Hand #SdKj0VWcalA-0038: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 6417s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: HEGEDUS (1995000 in chips)
+Seat 2: BARBER (830000 in chips)
+Seat 3: HUANG (565000 in chips)
+Seat 4: SCHUCHASKIE (990000 in chips)
+Seat 5: PLUARD (265000 in chips)
+PLUARD: posts the ante 30000
+SCHUCHASKIE: posts small blind 15000
+PLUARD: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Kh 2d]
+Dealt to BARBER [Ad 4h]
+Dealt to HUANG [7h 4d]
+Dealt to SCHUCHASKIE [Qs 7c]
+Dealt to PLUARD [6c 3s]
+HEGEDUS: folds
+BARBER: raises 100000 to 100000
+HUANG: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Kh 2d]
+Seat 2: BARBER showed [Ad 4h]
+Seat 3: HUANG showed [7h 4d]
+Seat 4: SCHUCHASKIE showed [Qs 7c]
+Seat 5: PLUARD showed [6c 3s]
+
+PokerStars Hand #SdKj0VWcalA-0039: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 6484s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: BARBER (905000 in chips)
+Seat 2: HUANG (565000 in chips)
+Seat 3: SCHUCHASKIE (975000 in chips)
+Seat 4: PLUARD (205000 in chips)
+Seat 5: HEGEDUS (1995000 in chips)
+HEGEDUS: posts the ante 30000
+PLUARD: posts small blind 15000
+HEGEDUS: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to BARBER [Jh 4h]
+Dealt to HUANG [Th 5d]
+Dealt to SCHUCHASKIE [Kd Jc]
+Dealt to PLUARD [9d 4d]
+Dealt to HEGEDUS [Ac Ks]
+BARBER: folds
+HUANG: folds
+SCHUCHASKIE: raises 65000 to 65000
+PLUARD: folds
+HEGEDUS: raises 350000 to 350000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Jh 4h]
+Seat 2: HUANG showed [Th 5d]
+Seat 3: SCHUCHASKIE showed [Kd Jc]
+Seat 4: PLUARD showed [9d 4d]
+Seat 5: HEGEDUS showed [Ac Ks]
+
+PokerStars Hand #SdKj0VWcalA-0040: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (15000/30000) - video 6627s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: HUANG (565000 in chips)
+Seat 2: SCHUCHASKIE (910000 in chips)
+Seat 3: PLUARD (190000 in chips)
+Seat 4: HEGEDUS (2075000 in chips)
+Seat 5: BARBER (905000 in chips)
+BARBER: posts the ante 30000
+HEGEDUS: posts small blind 15000
+BARBER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HUANG [Ts 4c]
+Dealt to SCHUCHASKIE [9c 6h]
+Dealt to PLUARD [Qs 4h]
+Dealt to HEGEDUS [Jc 3s]
+Dealt to BARBER [Ah 8s]
+HUANG: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: raises 90000 to 90000
+BARBER: calls 60000
+*** FLOP *** [Th 3h 6d]
+HEGEDUS: bets 125000
+BARBER: calls 125000
+*** TURN *** [Th 3h 6d] [9s]
+HEGEDUS: checks
+BARBER: checks
+*** RIVER *** [Th 3h 6d 9s] [Td]
+HEGEDUS: bets 660000
+BARBER: folds
+*** SUMMARY ***
+Board [Th 3h 6d 9s Td]
+Seat 1: HUANG showed [Ts 4c]
+Seat 2: SCHUCHASKIE showed [9c 6h]
+Seat 3: PLUARD showed [Qs 4h]
+Seat 4: HEGEDUS showed [Jc 3s]
+Seat 5: BARBER showed [Ah 8s]
+
+PokerStars Hand #SdKj0VWcalA-0041: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7058s
+Table 'venetian' 9-max Seat #3 is the button
+Seat 1: PLUARD (190000 in chips)
+Seat 2: HEGEDUS (2320000 in chips)
+Seat 3: BARBER (595000 in chips)
+Seat 4: SCHUCHASKIE (1540000 in chips)
+SCHUCHASKIE: posts the ante 40000
+SCHUCHASKIE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PLUARD [Ac 9s]
+Dealt to HEGEDUS [Kd 9d]
+Dealt to BARBER [Qs 8d]
+Dealt to SCHUCHASKIE [Qh 2d]
+PLUARD: folds
+HEGEDUS: raises 80000 to 80000
+BARBER: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: PLUARD showed [Ac 9s]
+Seat 2: HEGEDUS showed [Kd 9d]
+Seat 3: BARBER showed [Qs 8d]
+Seat 4: SCHUCHASKIE showed [Qh 2d]
+
+PokerStars Hand #SdKj0VWcalA-0042: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7119s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: HEGEDUS (2400000 in chips)
+Seat 2: BARBER (595000 in chips)
+Seat 3: SCHUCHASKIE (1460000 in chips)
+Seat 4: PLUARD (190000 in chips)
+PLUARD: posts the ante 40000
+SCHUCHASKIE: posts small blind 20000
+PLUARD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Qc 7c]
+Dealt to BARBER [5c 3d]
+Dealt to SCHUCHASKIE [Jd 9d]
+Dealt to PLUARD [8d 3c]
+HEGEDUS: folds
+BARBER: folds
+SCHUCHASKIE: raises 150000 to 150000
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Qc 7c]
+Seat 2: BARBER showed [5c 3d]
+Seat 3: SCHUCHASKIE showed [Jd 9d]
+Seat 4: PLUARD showed [8d 3c]
+
+PokerStars Hand #SdKj0VWcalA-0043: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7182s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: BARBER (595000 in chips)
+Seat 2: SCHUCHASKIE (1540000 in chips)
+Seat 3: PLUARD (110000 in chips)
+Seat 4: HEGEDUS (2400000 in chips)
+HEGEDUS: posts the ante 40000
+PLUARD: posts small blind 20000
+HEGEDUS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BARBER [4c 3d]
+Dealt to SCHUCHASKIE [5h 3s]
+Dealt to PLUARD [Qc 9c]
+Dealt to HEGEDUS [Kc 7d]
+BARBER: folds
+SCHUCHASKIE: folds
+PLUARD: raises 110000 to 110000 and is all-in
+HEGEDUS: calls 70000
+*** FLOP *** [Js 3h Qh]
+*** TURN *** [Js 3h Qh] [Jc]
+*** SUMMARY ***
+Board [Js 3h Qh Jc]
+Seat 1: BARBER showed [4c 3d]
+Seat 2: SCHUCHASKIE showed [5h 3s]
+Seat 3: PLUARD showed [Qc 9c]
+Seat 4: HEGEDUS showed [Kc 7d]
+
+PokerStars Hand #SdKj0VWcalA-0044: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7334s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: SCHUCHASKIE (1540000 in chips)
+Seat 2: PLUARD (260000 in chips)
+Seat 3: HEGEDUS (2250000 in chips)
+Seat 4: BARBER (595000 in chips)
+BARBER: posts the ante 40000
+HEGEDUS: posts small blind 20000
+BARBER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [8d 3h]
+Dealt to PLUARD [Td 5d]
+Dealt to HEGEDUS [Jh Jc]
+Dealt to BARBER [Qc 6s]
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: raises 120000 to 120000
+BARBER: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [8d 3h]
+Seat 2: PLUARD showed [Td 5d]
+Seat 3: HEGEDUS showed [Jh Jc]
+Seat 4: BARBER showed [Qc 6s]
+
+PokerStars Hand #SdKj0VWcalA-0045: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7410s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: PLUARD (260000 in chips)
+Seat 2: HEGEDUS (2330000 in chips)
+Seat 3: BARBER (515000 in chips)
+Seat 4: SCHUCHASKIE (1540000 in chips)
+SCHUCHASKIE: posts the ante 40000
+BARBER: posts small blind 20000
+SCHUCHASKIE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PLUARD [8h 6h]
+Dealt to HEGEDUS [9d 3d]
+Dealt to BARBER [Kd 9c]
+Dealt to SCHUCHASKIE [Qc 4c]
+PLUARD: folds
+HEGEDUS: folds
+BARBER: raises 515000 to 515000 and is all-in
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: PLUARD showed [8h 6h]
+Seat 2: HEGEDUS showed [9d 3d]
+Seat 3: BARBER showed [Kd 9c]
+Seat 4: SCHUCHASKIE showed [Qc 4c]
+
+PokerStars Hand #SdKj0VWcalA-0046: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7470s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: HEGEDUS (2330000 in chips)
+Seat 2: BARBER (595000 in chips)
+Seat 3: SCHUCHASKIE (1460000 in chips)
+Seat 4: PLUARD (260000 in chips)
+PLUARD: posts the ante 40000
+SCHUCHASKIE: posts small blind 20000
+PLUARD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Qd 5c]
+Dealt to BARBER [9s 7h]
+Dealt to SCHUCHASKIE [Td 8h]
+Dealt to PLUARD [Tc 7d]
+HEGEDUS: folds
+BARBER: folds
+SCHUCHASKIE: calls 20000
+PLUARD: checks
+*** FLOP *** [Jd Kh Kc]
+SCHUCHASKIE: bets 40000
+PLUARD: folds
+*** SUMMARY ***
+Board [Jd Kh Kc]
+Seat 1: HEGEDUS showed [Qd 5c]
+Seat 2: BARBER showed [9s 7h]
+Seat 3: SCHUCHASKIE showed [Td 8h]
+Seat 4: PLUARD showed [Tc 7d]
+
+PokerStars Hand #SdKj0VWcalA-0047: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7568s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: BARBER (595000 in chips)
+Seat 2: SCHUCHASKIE (1540000 in chips)
+Seat 3: PLUARD (180000 in chips)
+Seat 4: HEGEDUS (2330000 in chips)
+HEGEDUS: posts the ante 40000
+PLUARD: posts small blind 20000
+HEGEDUS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BARBER [Kh 8c]
+Dealt to SCHUCHASKIE [Jh 8d]
+Dealt to PLUARD [7c 2c]
+Dealt to HEGEDUS [Qh 5c]
+BARBER: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Kh 8c]
+Seat 2: SCHUCHASKIE showed [Jh 8d]
+Seat 3: PLUARD showed [7c 2c]
+Seat 4: HEGEDUS showed [Qh 5c]
+
+PokerStars Hand #SdKj0VWcalA-0048: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7627s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: SCHUCHASKIE (1540000 in chips)
+Seat 2: PLUARD (160000 in chips)
+Seat 3: HEGEDUS (2350000 in chips)
+Seat 4: BARBER (595000 in chips)
+BARBER: posts the ante 40000
+HEGEDUS: posts small blind 20000
+BARBER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [5h 3d]
+Dealt to PLUARD [Qh 8s]
+Dealt to HEGEDUS [8d 8c]
+Dealt to BARBER [9d 7h]
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: raises 555000 to 555000
+BARBER: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [5h 3d]
+Seat 2: PLUARD showed [Qh 8s]
+Seat 3: HEGEDUS showed [8d 8c]
+Seat 4: BARBER showed [9d 7h]
+
+PokerStars Hand #SdKj0VWcalA-0049: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7693s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: PLUARD (160000 in chips)
+Seat 2: HEGEDUS (2430000 in chips)
+Seat 3: BARBER (515000 in chips)
+Seat 4: SCHUCHASKIE (1540000 in chips)
+SCHUCHASKIE: posts the ante 40000
+BARBER: posts small blind 20000
+SCHUCHASKIE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PLUARD [Ah 7c]
+Dealt to HEGEDUS [Ac 6d]
+Dealt to BARBER [Kc Jh]
+Dealt to SCHUCHASKIE [Js 2d]
+PLUARD: raises 160000 to 160000 and is all-in
+HEGEDUS: raises 350000 to 350000
+BARBER: folds
+SCHUCHASKIE: folds
+*** FLOP *** [5h Jc 2c]
+*** TURN *** [5h Jc 2c] [Kd]
+*** SUMMARY ***
+Board [5h Jc 2c Kd]
+Seat 1: PLUARD showed [Ah 7c]
+Seat 2: HEGEDUS showed [Ac 6d]
+Seat 3: BARBER showed [Kc Jh]
+Seat 4: SCHUCHASKIE showed [Js 2d]
+
+PokerStars Hand #SdKj0VWcalA-0050: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7848s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: HEGEDUS (2270000 in chips)
+Seat 2: BARBER (495000 in chips)
+Seat 3: SCHUCHASKIE (1460000 in chips)
+Seat 4: PLUARD (420000 in chips)
+PLUARD: posts the ante 40000
+SCHUCHASKIE: posts small blind 20000
+PLUARD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Td 9s]
+Dealt to BARBER [9c 2s]
+Dealt to SCHUCHASKIE [Th 3c]
+Dealt to PLUARD [9h 6c]
+HEGEDUS: folds
+BARBER: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Td 9s]
+Seat 2: BARBER showed [9c 2s]
+Seat 3: SCHUCHASKIE showed [Th 3c]
+Seat 4: PLUARD showed [9h 6c]
+
+PokerStars Hand #SdKj0VWcalA-0051: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7898s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: BARBER (495000 in chips)
+Seat 2: SCHUCHASKIE (1440000 in chips)
+Seat 3: PLUARD (440000 in chips)
+Seat 4: HEGEDUS (2270000 in chips)
+HEGEDUS: posts the ante 40000
+PLUARD: posts small blind 20000
+HEGEDUS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BARBER [Ac Jc]
+Dealt to SCHUCHASKIE [Ad 6d]
+Dealt to PLUARD [4s 3c]
+Dealt to HEGEDUS [7h 3d]
+BARBER: raises 100000 to 100000
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Ac Jc]
+Seat 2: SCHUCHASKIE showed [Ad 6d]
+Seat 3: PLUARD showed [4s 3c]
+Seat 4: HEGEDUS showed [7h 3d]
+
+PokerStars Hand #SdKj0VWcalA-0052: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 7970s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: SCHUCHASKIE (1440000 in chips)
+Seat 2: PLUARD (420000 in chips)
+Seat 3: HEGEDUS (2190000 in chips)
+Seat 4: BARBER (595000 in chips)
+BARBER: posts the ante 40000
+HEGEDUS: posts small blind 20000
+BARBER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Qc Jh]
+Dealt to PLUARD [2d 2c]
+Dealt to HEGEDUS [Ah Td]
+Dealt to BARBER [Th 5c]
+SCHUCHASKIE: raises 90000 to 90000
+PLUARD: folds
+HEGEDUS: calls 70000
+*** FLOP *** [3d Kh 4h]
+HEGEDUS: checks
+BARBER: checks
+SCHUCHASKIE: checks
+*** TURN *** [3d Kh 4h] [7h]
+HEGEDUS: bets 125000
+BARBER: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Board [3d Kh 4h 7h]
+Seat 1: SCHUCHASKIE showed [Qc Jh]
+Seat 2: PLUARD showed [2d 2c]
+Seat 3: HEGEDUS showed [Ah Td]
+Seat 4: BARBER showed [Th 5c]
+
+PokerStars Hand #SdKj0VWcalA-0053: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8134s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: PLUARD (420000 in chips)
+Seat 2: HEGEDUS (2360000 in chips)
+Seat 3: BARBER (515000 in chips)
+Seat 4: SCHUCHASKIE (1350000 in chips)
+SCHUCHASKIE: posts the ante 40000
+BARBER: posts small blind 20000
+SCHUCHASKIE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PLUARD [7d 4c]
+Dealt to HEGEDUS [Js 2d]
+Dealt to BARBER [4h 4d]
+Dealt to SCHUCHASKIE [Tc 9d]
+PLUARD: folds
+HEGEDUS: folds
+BARBER: raises 100000 to 100000
+SCHUCHASKIE: calls 60000
+*** FLOP *** [Td 9c As]
+BARBER: checks
+SCHUCHASKIE: bets 145000
+BARBER: folds
+*** SUMMARY ***
+Board [Td 9c As]
+Seat 1: PLUARD showed [7d 4c]
+Seat 2: HEGEDUS showed [Js 2d]
+Seat 3: BARBER showed [4h 4d]
+Seat 4: SCHUCHASKIE showed [Tc 9d]
+
+PokerStars Hand #SdKj0VWcalA-0054: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8254s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: HEGEDUS (2360000 in chips)
+Seat 2: BARBER (415000 in chips)
+Seat 3: SCHUCHASKIE (1450000 in chips)
+Seat 4: PLUARD (420000 in chips)
+PLUARD: posts the ante 40000
+SCHUCHASKIE: posts small blind 20000
+PLUARD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Ac 9c]
+Dealt to BARBER [9d 5h]
+Dealt to SCHUCHASKIE [Ks 6d]
+Dealt to PLUARD [Jc 8h]
+HEGEDUS: raises 100000 to 100000
+BARBER: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Ac 9c]
+Seat 2: BARBER showed [9d 5h]
+Seat 3: SCHUCHASKIE showed [Ks 6d]
+Seat 4: PLUARD showed [Jc 8h]
+
+PokerStars Hand #SdKj0VWcalA-0055: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8318s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: BARBER (415000 in chips)
+Seat 2: SCHUCHASKIE (1430000 in chips)
+Seat 3: PLUARD (340000 in chips)
+Seat 4: HEGEDUS (2460000 in chips)
+HEGEDUS: posts the ante 40000
+PLUARD: posts small blind 20000
+HEGEDUS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BARBER [Js Td]
+Dealt to SCHUCHASKIE [5d 4s]
+Dealt to PLUARD [8d 3c]
+Dealt to HEGEDUS [Ks 9s]
+BARBER: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Js Td]
+Seat 2: SCHUCHASKIE showed [5d 4s]
+Seat 3: PLUARD showed [8d 3c]
+Seat 4: HEGEDUS showed [Ks 9s]
+
+PokerStars Hand #SdKj0VWcalA-0056: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8378s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: SCHUCHASKIE (1430000 in chips)
+Seat 2: PLUARD (320000 in chips)
+Seat 3: HEGEDUS (2480000 in chips)
+Seat 4: BARBER (415000 in chips)
+BARBER: posts the ante 40000
+HEGEDUS: posts small blind 20000
+BARBER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [5c 4h]
+Dealt to PLUARD [8s 6d]
+Dealt to HEGEDUS [Jd Jc]
+Dealt to BARBER [8d 7d]
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: calls 20000
+BARBER: checks
+*** FLOP *** [Kh Ah Ad]
+HEGEDUS: checks
+BARBER: checks
+*** TURN *** [Kh Ah Ad] [Jh]
+HEGEDUS: bets 40000
+BARBER: folds
+*** SUMMARY ***
+Board [Kh Ah Ad Jh]
+Seat 1: SCHUCHASKIE showed [5c 4h]
+Seat 2: PLUARD showed [8s 6d]
+Seat 3: HEGEDUS showed [Jd Jc]
+Seat 4: BARBER showed [8d 7d]
+
+PokerStars Hand #SdKj0VWcalA-0057: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8485s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: PLUARD (320000 in chips)
+Seat 2: HEGEDUS (2560000 in chips)
+Seat 3: BARBER (335000 in chips)
+Seat 4: SCHUCHASKIE (1430000 in chips)
+SCHUCHASKIE: posts the ante 40000
+BARBER: posts small blind 20000
+SCHUCHASKIE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PLUARD [Ks 6c]
+Dealt to HEGEDUS [9s 8h]
+Dealt to BARBER [Qc 7c]
+Dealt to SCHUCHASKIE [Ac 8d]
+PLUARD: folds
+HEGEDUS: raises 100000 to 100000
+BARBER: folds
+SCHUCHASKIE: calls 60000
+*** FLOP *** [3s Tc As]
+SCHUCHASKIE: checks
+HEGEDUS: bets 65000
+SCHUCHASKIE: calls 65000
+*** TURN *** [3s Tc As] [9c]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+*** RIVER *** [3s Tc As 9c] [7d]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+*** SUMMARY ***
+Board [3s Tc As 9c 7d]
+Seat 1: PLUARD showed [Ks 6c]
+Seat 2: HEGEDUS showed [9s 8h]
+Seat 3: BARBER showed [Qc 7c]
+Seat 4: SCHUCHASKIE showed [Ac 8d]
+
+PokerStars Hand #SdKj0VWcalA-0058: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8650s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: HEGEDUS (2395000 in chips)
+Seat 2: BARBER (315000 in chips)
+Seat 3: SCHUCHASKIE (1615000 in chips)
+Seat 4: PLUARD (320000 in chips)
+PLUARD: posts the ante 40000
+SCHUCHASKIE: posts small blind 20000
+PLUARD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [2d 2c]
+Dealt to BARBER [As 6d]
+Dealt to SCHUCHASKIE [Jh Tc]
+Dealt to PLUARD [Qh 4h]
+HEGEDUS: raises 100000 to 100000
+BARBER: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [2d 2c]
+Seat 2: BARBER showed [As 6d]
+Seat 3: SCHUCHASKIE showed [Jh Tc]
+Seat 4: PLUARD showed [Qh 4h]
+
+PokerStars Hand #SdKj0VWcalA-0059: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8718s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: BARBER (315000 in chips)
+Seat 2: SCHUCHASKIE (1595000 in chips)
+Seat 3: PLUARD (240000 in chips)
+Seat 4: HEGEDUS (2495000 in chips)
+HEGEDUS: posts the ante 40000
+PLUARD: posts small blind 20000
+HEGEDUS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BARBER [Ah 6h]
+Dealt to SCHUCHASKIE [6d 2h]
+Dealt to PLUARD [Kd 9h]
+Dealt to HEGEDUS [Jc 2c]
+BARBER: raises 315000 to 315000 and is all-in
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Ah 6h]
+Seat 2: SCHUCHASKIE showed [6d 2h]
+Seat 3: PLUARD showed [Kd 9h]
+Seat 4: HEGEDUS showed [Jc 2c]
+
+PokerStars Hand #SdKj0VWcalA-0060: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8775s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: SCHUCHASKIE (1595000 in chips)
+Seat 2: PLUARD (220000 in chips)
+Seat 3: HEGEDUS (2415000 in chips)
+Seat 4: BARBER (415000 in chips)
+BARBER: posts the ante 40000
+HEGEDUS: posts small blind 20000
+BARBER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Jd 2h]
+Dealt to PLUARD [5c 2s]
+Dealt to HEGEDUS [4h 3d]
+Dealt to BARBER [6h 3h]
+SCHUCHASKIE: folds
+PLUARD: folds
+HEGEDUS: calls 20000
+BARBER: checks
+*** FLOP *** [5d 5s Ah]
+HEGEDUS: checks
+BARBER: checks
+*** TURN *** [5d 5s Ah] [8c]
+HEGEDUS: bets 65000
+BARBER: folds
+*** SUMMARY ***
+Board [5d 5s Ah 8c]
+Seat 1: SCHUCHASKIE showed [Jd 2h]
+Seat 2: PLUARD showed [5c 2s]
+Seat 3: HEGEDUS showed [4h 3d]
+Seat 4: BARBER showed [6h 3h]
+
+PokerStars Hand #SdKj0VWcalA-0061: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 8869s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: PLUARD (220000 in chips)
+Seat 2: HEGEDUS (2495000 in chips)
+Seat 3: BARBER (335000 in chips)
+Seat 4: SCHUCHASKIE (1595000 in chips)
+SCHUCHASKIE: posts the ante 40000
+BARBER: posts small blind 20000
+SCHUCHASKIE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PLUARD [8s 5c]
+Dealt to HEGEDUS [Ac 7h]
+Dealt to BARBER [3d 3c]
+Dealt to SCHUCHASKIE [Ts 5h]
+PLUARD: folds
+HEGEDUS: raises 100000 to 100000
+BARBER: calls 80000
+SCHUCHASKIE: folds
+*** FLOP *** [2c 8d 2d]
+BARBER: bets 235000 and is all-in
+HEGEDUS: folds
+*** SUMMARY ***
+Board [2c 8d 2d]
+Seat 1: PLUARD showed [8s 5c]
+Seat 2: HEGEDUS showed [Ac 7h]
+Seat 3: BARBER showed [3d 3c]
+Seat 4: SCHUCHASKIE showed [Ts 5h]
+
+PokerStars Hand #SdKj0VWcalA-0062: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (20000/40000) - video 9147s
+Table 'venetian' 9-max Seat #2 is the button
+Seat 1: BARBER (335000 in chips)
+Seat 2: SCHUCHASKIE (1495000 in chips)
+Seat 3: PLUARD (420000 in chips)
+Seat 4: HEGEDUS (2395000 in chips)
+HEGEDUS: posts the ante 40000
+PLUARD: posts small blind 20000
+HEGEDUS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to BARBER [5c 4s]
+Dealt to SCHUCHASKIE [Qc 3d]
+Dealt to PLUARD [8c 7c]
+Dealt to HEGEDUS [6d 4c]
+BARBER: folds
+SCHUCHASKIE: folds
+PLUARD: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [5c 4s]
+Seat 2: SCHUCHASKIE showed [Qc 3d]
+Seat 3: PLUARD showed [8c 7c]
+Seat 4: HEGEDUS showed [6d 4c]
+
+PokerStars Hand #SdKj0VWcalA-0063: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 9620s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: BARBER (845000 in chips)
+Seat 2: SCHUCHASKIE (1015000 in chips)
+Seat 3: HEGEDUS (2785000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BARBER [7c 2h]
+Dealt to SCHUCHASKIE [8s 7h]
+Dealt to HEGEDUS [Qd Td]
+BARBER: folds
+SCHUCHASKIE: calls 25000
+HEGEDUS: checks
+*** FLOP *** [Jd 3c 5h]
+SCHUCHASKIE: checks
+HEGEDUS: bets 65000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Board [Jd 3c 5h]
+Seat 1: BARBER showed [7c 2h]
+Seat 2: SCHUCHASKIE showed [8s 7h]
+Seat 3: HEGEDUS showed [Qd Td]
+
+PokerStars Hand #SdKj0VWcalA-0064: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 9729s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (965000 in chips)
+Seat 2: HEGEDUS (2835000 in chips)
+Seat 3: BARBER (845000 in chips)
+BARBER: posts the ante 50000
+HEGEDUS: posts small blind 25000
+BARBER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Qc 2c]
+Dealt to HEGEDUS [Kd 6c]
+Dealt to BARBER [Jc 3d]
+SCHUCHASKIE: raises 125000 to 125000
+HEGEDUS: folds
+BARBER: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Qc 2c]
+Seat 2: HEGEDUS showed [Kd 6c]
+Seat 3: BARBER showed [Jc 3d]
+
+PokerStars Hand #SdKj0VWcalA-0065: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 9808s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (2810000 in chips)
+Seat 2: BARBER (745000 in chips)
+Seat 3: SCHUCHASKIE (1090000 in chips)
+SCHUCHASKIE: posts the ante 50000
+BARBER: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [7c 5h]
+Dealt to BARBER [6h 6c]
+Dealt to SCHUCHASKIE [Jc 2h]
+HEGEDUS: folds
+BARBER: raises 745000 to 745000 and is all-in
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [7c 5h]
+Seat 2: BARBER showed [6h 6c]
+Seat 3: SCHUCHASKIE showed [Jc 2h]
+
+PokerStars Hand #SdKj0VWcalA-0066: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 9931s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (965000 in chips)
+Seat 2: HEGEDUS (2710000 in chips)
+Seat 3: BARBER (970000 in chips)
+BARBER: posts the ante 50000
+HEGEDUS: posts small blind 25000
+BARBER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Js 5d]
+Dealt to HEGEDUS [9s 3h]
+Dealt to BARBER [Qd 8s]
+SCHUCHASKIE: folds
+HEGEDUS: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Js 5d]
+Seat 2: HEGEDUS showed [9s 3h]
+Seat 3: BARBER showed [Qd 8s]
+
+PokerStars Hand #SdKj0VWcalA-0067: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 9988s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (2685000 in chips)
+Seat 2: BARBER (995000 in chips)
+Seat 3: SCHUCHASKIE (965000 in chips)
+SCHUCHASKIE: posts the ante 50000
+BARBER: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Ac 9h]
+Dealt to BARBER [Th 8d]
+Dealt to SCHUCHASKIE [8s 3d]
+HEGEDUS: raises 125000 to 125000
+BARBER: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Ac 9h]
+Seat 2: BARBER showed [Th 8d]
+Seat 3: SCHUCHASKIE showed [8s 3d]
+
+PokerStars Hand #SdKj0VWcalA-0068: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10053s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: BARBER (970000 in chips)
+Seat 2: SCHUCHASKIE (865000 in chips)
+Seat 3: HEGEDUS (2810000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BARBER [Ks 2c]
+Dealt to SCHUCHASKIE [Kd Tc]
+Dealt to HEGEDUS [Jc 5d]
+BARBER: folds
+SCHUCHASKIE: calls 25000
+HEGEDUS: raises 150000 to 150000
+SCHUCHASKIE: raises 865000 to 865000 and is all-in
+HEGEDUS: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Ks 2c]
+Seat 2: SCHUCHASKIE showed [Kd Tc]
+Seat 3: HEGEDUS showed [Jc 5d]
+
+PokerStars Hand #SdKj0VWcalA-0069: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10158s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (1065000 in chips)
+Seat 2: HEGEDUS (2610000 in chips)
+Seat 3: BARBER (970000 in chips)
+BARBER: posts the ante 50000
+HEGEDUS: posts small blind 25000
+BARBER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Ac 7h]
+Dealt to HEGEDUS [Ad 8s]
+Dealt to BARBER [Td 3s]
+SCHUCHASKIE: raises 125000 to 125000
+HEGEDUS: raises 1065000 to 1065000
+BARBER: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Ac 7h]
+Seat 2: HEGEDUS showed [Ad 8s]
+Seat 3: BARBER showed [Td 3s]
+
+PokerStars Hand #SdKj0VWcalA-0070: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10252s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (2835000 in chips)
+Seat 2: BARBER (870000 in chips)
+Seat 3: SCHUCHASKIE (940000 in chips)
+SCHUCHASKIE: posts the ante 50000
+BARBER: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [7s 6c]
+Dealt to BARBER [Qh 7c]
+Dealt to SCHUCHASKIE [Ad 7h]
+HEGEDUS: folds
+BARBER: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [7s 6c]
+Seat 2: BARBER showed [Qh 7c]
+Seat 3: SCHUCHASKIE showed [Ad 7h]
+
+PokerStars Hand #SdKj0VWcalA-0071: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10300s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: BARBER (845000 in chips)
+Seat 2: SCHUCHASKIE (965000 in chips)
+Seat 3: HEGEDUS (2835000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BARBER [As Jd]
+Dealt to SCHUCHASKIE [8h 7c]
+Dealt to HEGEDUS [4c 2h]
+BARBER: raises 845000 to 845000 and is all-in
+SCHUCHASKIE: folds
+HEGEDUS: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [As Jd]
+Seat 2: SCHUCHASKIE showed [8h 7c]
+Seat 3: HEGEDUS showed [4c 2h]
+
+PokerStars Hand #SdKj0VWcalA-0072: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10359s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (940000 in chips)
+Seat 2: HEGEDUS (2735000 in chips)
+Seat 3: BARBER (970000 in chips)
+BARBER: posts the ante 50000
+HEGEDUS: posts small blind 25000
+BARBER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [5h 2h]
+Dealt to HEGEDUS [Ks 2c]
+Dealt to BARBER [6h 3c]
+SCHUCHASKIE: folds
+HEGEDUS: raises 175000 to 175000
+BARBER: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [5h 2h]
+Seat 2: HEGEDUS showed [Ks 2c]
+Seat 3: BARBER showed [6h 3c]
+
+PokerStars Hand #SdKj0VWcalA-0073: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10424s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (2835000 in chips)
+Seat 2: BARBER (870000 in chips)
+Seat 3: SCHUCHASKIE (940000 in chips)
+SCHUCHASKIE: posts the ante 50000
+BARBER: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Jc Td]
+Dealt to BARBER [Qs 5d]
+Dealt to SCHUCHASKIE [As Th]
+HEGEDUS: raises 125000 to 125000
+BARBER: folds
+SCHUCHASKIE: calls 75000
+*** FLOP *** [6s 7d Ks]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+*** TURN *** [6s 7d Ks] [4c]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+*** RIVER *** [6s 7d Ks 4c] [7s]
+SCHUCHASKIE: bets 200000
+HEGEDUS: folds
+*** SUMMARY ***
+Board [6s 7d Ks 4c 7s]
+Seat 1: HEGEDUS showed [Jc Td]
+Seat 2: BARBER showed [Qs 5d]
+Seat 3: SCHUCHASKIE showed [As Th]
+
+PokerStars Hand #SdKj0VWcalA-0074: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10553s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: BARBER (845000 in chips)
+Seat 2: SCHUCHASKIE (1090000 in chips)
+Seat 3: HEGEDUS (2710000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BARBER [Ac 4s]
+Dealt to SCHUCHASKIE [Jc 5s]
+Dealt to HEGEDUS [Kh 7c]
+BARBER: folds
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: BARBER showed [Ac 4s]
+Seat 2: SCHUCHASKIE showed [Jc 5s]
+Seat 3: HEGEDUS showed [Kh 7c]
+
+PokerStars Hand #SdKj0VWcalA-0075: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10608s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (1065000 in chips)
+Seat 2: HEGEDUS (2735000 in chips)
+Seat 3: BARBER (845000 in chips)
+BARBER: posts the ante 50000
+HEGEDUS: posts small blind 25000
+BARBER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Ts 3h]
+Dealt to HEGEDUS [Kd 6s]
+Dealt to BARBER [Td 6h]
+SCHUCHASKIE: folds
+HEGEDUS: calls 25000
+BARBER: checks
+*** FLOP *** [6d Tc Qc]
+HEGEDUS: bets 75000
+BARBER: raises 250000 to 250000
+HEGEDUS: folds
+*** SUMMARY ***
+Board [6d Tc Qc]
+Seat 1: SCHUCHASKIE showed [Ts 3h]
+Seat 2: HEGEDUS showed [Kd 6s]
+Seat 3: BARBER showed [Td 6h]
+
+PokerStars Hand #SdKj0VWcalA-0076: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10708s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (2610000 in chips)
+Seat 2: BARBER (970000 in chips)
+Seat 3: SCHUCHASKIE (1065000 in chips)
+SCHUCHASKIE: posts the ante 50000
+BARBER: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [6h 5s]
+Dealt to BARBER [Kc Td]
+Dealt to SCHUCHASKIE [Kd 6d]
+HEGEDUS: folds
+BARBER: raises 100000 to 100000
+SCHUCHASKIE: calls 50000
+*** FLOP *** [Kh Qs Qd]
+BARBER: checks
+SCHUCHASKIE: checks
+*** TURN *** [Kh Qs Qd] [Ac]
+BARBER: bets 870000 and is all-in
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Board [Kh Qs Qd Ac]
+Seat 1: HEGEDUS showed [6h 5s]
+Seat 2: BARBER showed [Kc Td]
+Seat 3: SCHUCHASKIE showed [Kd 6d]
+
+PokerStars Hand #SdKj0VWcalA-0077: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10815s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: BARBER (1120000 in chips)
+Seat 2: SCHUCHASKIE (915000 in chips)
+Seat 3: HEGEDUS (2610000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BARBER [Kd Js]
+Dealt to SCHUCHASKIE [8c 2c]
+Dealt to HEGEDUS [Ad 3d]
+BARBER: raises 100000 to 100000
+SCHUCHASKIE: folds
+HEGEDUS: calls 50000
+*** FLOP *** [4c 9d 8s]
+HEGEDUS: checks
+BARBER: checks
+*** TURN *** [4c 9d 8s] [Qs]
+HEGEDUS: checks
+BARBER: checks
+*** RIVER *** [4c 9d 8s Qs] [5h]
+HEGEDUS: checks
+BARBER: checks
+*** SUMMARY ***
+Board [4c 9d 8s Qs 5h]
+Seat 1: BARBER showed [Kd Js]
+Seat 2: SCHUCHASKIE showed [8c 2c]
+Seat 3: HEGEDUS showed [Ad 3d]
+
+PokerStars Hand #SdKj0VWcalA-0078: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 10931s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (890000 in chips)
+Seat 2: HEGEDUS (2735000 in chips)
+Seat 3: BARBER (1020000 in chips)
+BARBER: posts the ante 50000
+HEGEDUS: posts small blind 25000
+BARBER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Td 5d]
+Dealt to HEGEDUS [As Tc]
+Dealt to BARBER [5s 4d]
+SCHUCHASKIE: folds
+HEGEDUS: calls 25000
+BARBER: checks
+*** FLOP *** [3d Ad Kh]
+HEGEDUS: bets 100000
+BARBER: calls 100000
+*** TURN *** [3d Ad Kh] [6h]
+HEGEDUS: bets 250000
+BARBER: calls 250000
+*** RIVER *** [3d Ad Kh 6h] [Kc]
+HEGEDUS: checks
+BARBER: bets 570000 and is all-in
+HEGEDUS: calls 570000
+*** SUMMARY ***
+Board [3d Ad Kh 6h Kc]
+Seat 1: SCHUCHASKIE showed [Td 5d]
+Seat 2: HEGEDUS showed [As Tc]
+Seat 3: BARBER showed [5s 4d]
+
+PokerStars Hand #SdKj0VWcalA-0079: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 11424s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (3755000 in chips)
+Seat 2: SCHUCHASKIE (890000 in chips)
+SCHUCHASKIE: posts the ante 50000
+HEGEDUS: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [5c 3d]
+Dealt to SCHUCHASKIE [Kc 9s]
+HEGEDUS: calls 25000
+SCHUCHASKIE: checks
+*** FLOP *** [8h 6h Jd]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+SCHUCHASKIE: bets 60000
+*** SUMMARY ***
+Board [8h 6h Jd]
+Seat 1: HEGEDUS showed [5c 3d]
+Seat 2: SCHUCHASKIE showed [Kc 9s]
+
+PokerStars Hand #SdKj0VWcalA-0080: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 11487s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (790000 in chips)
+Seat 2: HEGEDUS (3855000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Tc 7h]
+Dealt to HEGEDUS [Ac Kd]
+SCHUCHASKIE: raises 125000 to 125000
+HEGEDUS: raises 790000 to 790000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Tc 7h]
+Seat 2: HEGEDUS showed [Ac Kd]
+
+PokerStars Hand #SdKj0VWcalA-0081: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 11555s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (3980000 in chips)
+Seat 2: SCHUCHASKIE (665000 in chips)
+SCHUCHASKIE: posts the ante 50000
+HEGEDUS: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Tc 4d]
+Dealt to SCHUCHASKIE [9h 4c]
+HEGEDUS: raises 125000 to 125000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Tc 4d]
+Seat 2: SCHUCHASKIE showed [9h 4c]
+
+PokerStars Hand #SdKj0VWcalA-0082: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 11615s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (565000 in chips)
+Seat 2: HEGEDUS (4080000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [9d 7h]
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE
+Seat 2: HEGEDUS showed [9d 7h]
+
+PokerStars Hand #SdKj0VWcalA-0084: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 11693s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (665000 in chips)
+Seat 2: HEGEDUS (3980000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [6s 5d]
+Dealt to HEGEDUS [Jd 7d]
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [6s 5d]
+Seat 2: HEGEDUS showed [Jd 7d]
+
+PokerStars Hand #SdKj0VWcalA-0085: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 11741s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (4005000 in chips)
+Seat 2: SCHUCHASKIE (640000 in chips)
+SCHUCHASKIE: posts the ante 50000
+HEGEDUS: posts small blind 25000
+SCHUCHASKIE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Ac 4h]
+Dealt to SCHUCHASKIE [Tc 3h]
+HEGEDUS: raises 590000 to 590000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [Ac 4h]
+Seat 2: SCHUCHASKIE showed [Tc 3h]
+
+PokerStars Hand #SdKj0VWcalA-0086: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (25000/50000) - video 11778s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (540000 in chips)
+Seat 2: HEGEDUS (4105000 in chips)
+HEGEDUS: posts the ante 50000
+SCHUCHASKIE: posts small blind 25000
+HEGEDUS: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Jd 7s]
+Dealt to HEGEDUS [Kh 7c]
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Jd 7s]
+Seat 2: HEGEDUS showed [Kh 7c]
+
+PokerStars Hand #SdKj0VWcalA-0087: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (30000/60000) - video 12641s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (4130000 in chips)
+Seat 2: SCHUCHASKIE (515000 in chips)
+SCHUCHASKIE: posts the ante 60000
+HEGEDUS: posts small blind 30000
+SCHUCHASKIE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [9d 5c]
+Dealt to SCHUCHASKIE [Qd Tc]
+HEGEDUS: calls 30000
+SCHUCHASKIE: checks
+HEGEDUS: raises 455000 to 455000
+*** SUMMARY ***
+Seat 1: HEGEDUS showed [9d 5c]
+Seat 2: SCHUCHASKIE showed [Qd Tc]
+
+PokerStars Hand #SdKj0VWcalA-0088: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (30000/60000) - video 12702s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (575000 in chips)
+Seat 2: HEGEDUS (4070000 in chips)
+HEGEDUS: posts the ante 60000
+SCHUCHASKIE: posts small blind 30000
+HEGEDUS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Jd Td]
+Dealt to HEGEDUS [Qd 4c]
+SCHUCHASKIE: raises 575000 to 575000 and is all-in
+HEGEDUS: folds
+*** SUMMARY ***
+Seat 1: SCHUCHASKIE showed [Jd Td]
+Seat 2: HEGEDUS showed [Qd 4c]
+
+PokerStars Hand #SdKj0VWcalA-0089: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (30000/60000) - video 12781s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (3950000 in chips)
+Seat 2: SCHUCHASKIE (695000 in chips)
+SCHUCHASKIE: posts the ante 60000
+HEGEDUS: posts small blind 30000
+SCHUCHASKIE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Qh 4h]
+Dealt to SCHUCHASKIE [Ad Ks]
+HEGEDUS: raises 635000 to 635000
+SCHUCHASKIE: calls 575000 and is all-in
+*** FLOP *** [Ah 4d Jd]
+*** TURN *** [Ah 4d Jd] [Tc]
+*** SUMMARY ***
+Board [Ah 4d Jd Tc]
+Seat 1: HEGEDUS showed [Qh 4h]
+Seat 2: SCHUCHASKIE showed [Ad Ks]
+
+PokerStars Hand #SdKj0VWcalA-0090: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (30000/60000) - video 12936s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (1330000 in chips)
+Seat 2: HEGEDUS (3315000 in chips)
+HEGEDUS: posts the ante 60000
+SCHUCHASKIE: posts small blind 30000
+HEGEDUS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Ah 4s]
+Dealt to HEGEDUS [Td 9c]
+SCHUCHASKIE: raises 150000 to 150000
+HEGEDUS: calls 90000
+*** FLOP *** [2h 5s 6s]
+HEGEDUS: checks
+SCHUCHASKIE: checks
+*** TURN *** [2h 5s 6s] [Qd]
+HEGEDUS: bets 175000
+SCHUCHASKIE: calls 175000
+*** RIVER *** [2h 5s 6s Qd] [Js]
+HEGEDUS: bets 550000
+SCHUCHASKIE: folds
+*** SUMMARY ***
+Board [2h 5s 6s Qd Js]
+Seat 1: SCHUCHASKIE showed [Ah 4s]
+Seat 2: HEGEDUS showed [Td 9c]
+
+PokerStars Hand #SdKj0VWcalA-0091: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (30000/60000) - video 13126s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: HEGEDUS (3640000 in chips)
+Seat 2: SCHUCHASKIE (1005000 in chips)
+SCHUCHASKIE: posts the ante 60000
+HEGEDUS: posts small blind 30000
+SCHUCHASKIE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HEGEDUS [Qh 3h]
+Dealt to SCHUCHASKIE [Ac 9c]
+HEGEDUS: raises 150000 to 150000
+SCHUCHASKIE: calls 90000
+*** FLOP *** [Ts 5c Th]
+SCHUCHASKIE: checks
+HEGEDUS: bets 150000
+SCHUCHASKIE: calls 150000
+*** TURN *** [Ts 5c Th] [2c]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+*** RIVER *** [Ts 5c Th 2c] [3d]
+SCHUCHASKIE: checks
+HEGEDUS: checks
+*** SUMMARY ***
+Board [Ts 5c Th 2c 3d]
+Seat 1: HEGEDUS showed [Qh 3h]
+Seat 2: SCHUCHASKIE showed [Ac 9c]
+
+PokerStars Hand #SdKj0VWcalA-0092: Tournament #1, Ladies International Poker Series - $800 NLH Final Table - Level I (30000/60000) - video 13319s
+Table 'venetian' 9-max Seat #1 is the button
+Seat 1: SCHUCHASKIE (645000 in chips)
+Seat 2: HEGEDUS (4000000 in chips)
+HEGEDUS: posts the ante 60000
+SCHUCHASKIE: posts small blind 30000
+HEGEDUS: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SCHUCHASKIE [Qd Th]
+Dealt to HEGEDUS [Jc 8h]
+SCHUCHASKIE: raises 150000 to 150000
+HEGEDUS: calls 90000
+*** FLOP *** [Js 5s Ts]
+HEGEDUS: checks
+SCHUCHASKIE: checks
+*** TURN *** [Js 5s Ts] [4d]
+HEGEDUS: checks
+SCHUCHASKIE: checks
+*** RIVER *** [Js 5s Ts 4d] [9h]
+HEGEDUS: bets 495000
+SCHUCHASKIE: calls 495000 and is all-in
+*** SUMMARY ***
+Board [Js 5s Ts 4d 9h]
+Seat 1: SCHUCHASKIE showed [Qd Th]
+Seat 2: HEGEDUS showed [Jc 8h]
+
