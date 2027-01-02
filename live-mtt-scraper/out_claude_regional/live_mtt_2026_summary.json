@@ -1,89 +1,89 @@
 {
- "updated": "2027-01-02T07:00:28-07:00",
+ "updated": "2027-01-02T07:38:00-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 40,
+  "done": 41,
   "extracting": 1,
   "downloaded": 1,
   "downloading": 1,
-  "pending": 4
+  "pending": 3
  },
  "overall": {
-  "streams_done": 40,
-  "hours_scraped": 191.68,
-  "hands_exported": 3676,
-  "hands_parsed_ok": 3676,
-  "headers_ok": 3676,
+  "streams_done": 41,
+  "hours_scraped": 198.82,
+  "hands_exported": 3840,
+  "hands_parsed_ok": 3840,
+  "headers_ok": 3840,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.18,
+  "hands_per_video_hour": 19.31,
   "streets": {
-   "flop": 1836,
-   "turn": 1218,
-   "river": 786,
-   "preflop_only": 1840
+   "flop": 1906,
+   "turn": 1257,
+   "river": 801,
+   "preflop_only": 1934
   },
   "vpip": {
-   "player_hands": 19984,
-   "vpip": 5795,
-   "pct": 29.0
+   "player_hands": 20790,
+   "vpip": 6016,
+   "pct": 28.9
   },
   "rfi": {
-   "opps": 11730,
-   "raises": 4442,
-   "pct": 37.9
+   "opps": 12230,
+   "raises": 4600,
+   "pct": 37.6
   },
   "threebet_vs_rfi": {
-   "opps": 7846,
-   "threebets": 578,
-   "pct": 7.4
+   "opps": 8123,
+   "threebets": 594,
+   "pct": 7.3
   },
   "flop_cbet": {
-   "opps": 1482,
-   "cbets": 1049,
+   "opps": 1529,
+   "cbets": 1082,
    "pct": 70.8
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 33,
-   "hours_scraped": 149.54,
-   "hands_exported": 2732,
-   "hands_parsed_ok": 2732,
-   "headers_ok": 2732,
+   "streams_done": 34,
+   "hours_scraped": 156.68,
+   "hands_exported": 2896,
+   "hands_parsed_ok": 2896,
+   "headers_ok": 2896,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.27,
+   "hands_per_video_hour": 18.48,
    "streets": {
-    "flop": 1357,
-    "turn": 914,
-    "river": 613,
-    "preflop_only": 1375
+    "flop": 1427,
+    "turn": 953,
+    "river": 628,
+    "preflop_only": 1469
    },
    "vpip": {
-    "player_hands": 15634,
-    "vpip": 4364,
+    "player_hands": 16440,
+    "vpip": 4585,
     "pct": 27.9
    },
    "rfi": {
-    "opps": 9090,
-    "raises": 3342,
-    "pct": 36.8
+    "opps": 9590,
+    "raises": 3500,
+    "pct": 36.5
    },
    "threebet_vs_rfi": {
-    "opps": 6264,
-    "threebets": 446,
+    "opps": 6541,
+    "threebets": 462,
     "pct": 7.1
    },
    "flop_cbet": {
-    "opps": 1044,
-    "cbets": 739,
+    "opps": 1091,
+    "cbets": 772,
     "pct": 70.8
    }
   },
@@ -280,41 +280,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 17,
-   "hours_scraped": 97.69,
-   "hands_exported": 1757,
-   "hands_parsed_ok": 1757,
-   "headers_ok": 1757,
+   "streams_done": 18,
+   "hours_scraped": 104.82,
+   "hands_exported": 1921,
+   "hands_parsed_ok": 1921,
+   "headers_ok": 1921,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 17.99,
+   "hands_per_video_hour": 18.33,
    "streets": {
-    "preflop_only": 889,
-    "flop": 868,
-    "turn": 550,
-    "river": 293
+    "preflop_only": 983,
+    "flop": 938,
+    "turn": 589,
+    "river": 308
    },
    "vpip": {
-    "player_hands": 9997,
-    "vpip": 2784,
+    "player_hands": 10803,
+    "vpip": 3005,
     "pct": 27.8
    },
    "rfi": {
-    "opps": 5617,
-    "raises": 1996,
-    "pct": 35.5
+    "opps": 6117,
+    "raises": 2154,
+    "pct": 35.2
    },
    "threebet_vs_rfi": {
-    "opps": 3911,
-    "threebets": 246,
+    "opps": 4188,
+    "threebets": 262,
     "pct": 6.3
    },
    "flop_cbet": {
-    "opps": 686,
-    "cbets": 502,
-    "pct": 73.2
+    "opps": 733,
+    "cbets": 535,
+    "pct": 73.0
    }
   }
  },
@@ -1394,6 +1394,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 35,
+   "video_id": "o25of7kjaXc",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026",
+   "hours": 7.14,
+   "hands_exported": 164,
+   "hands_parsed_ok": 164,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 27.4,
+   "rfi_pct": 31.6,
+   "threebet_pct": 5.8,
+   "flop_cbet_pct": 70.2,
+   "card_rank_counts": {
+    "2": 4808,
+    "3": 3802,
+    "4": 3968,
+    "5": 3723,
+    "6": 3979,
+    "7": 4666,
+    "8": 4826,
+    "9": 5769,
+    "A": 9432,
+    "J": 6929,
+    "K": 7068,
+    "Q": 6648,
+    "T": 6440
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 37,
    "video_id": "yD6qEGBDLys",
    "channel": "VenetianPokerLive",
@@ -1587,9 +1619,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 40,
- "hours_scraped": 191.68,
- "hands_exported": 3676,
- "hands_parsed": 3676,
+ "total_streams_done": 41,
+ "hours_scraped": 198.82,
+ "hands_exported": 3840,
+ "hands_parsed": 3840,
  "duplicate_card_count": 0
 }

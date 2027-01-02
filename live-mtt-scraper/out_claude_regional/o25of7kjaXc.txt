@@ -1,0 +1,4937 @@
+PokerStars Hand #o25of7kjaXc-0001: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (15000/30000) - video 1828s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: DUSTIN (840000 in chips)
+Seat 2: AFNAN (845000 in chips)
+Seat 3: SANDRO (1240000 in chips)
+Seat 4: ANTWAN (1950000 in chips)
+Seat 5: SOKOL (1115000 in chips)
+Seat 6: MAJOR (1805000 in chips)
+Seat 7: PHUONG (1835000 in chips)
+Seat 8: MARY (680000 in chips)
+Seat 9: GRANT (1510000 in chips)
+GRANT: posts the ante 30000
+MARY: posts small blind 15000
+GRANT: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Ah 4d]
+Dealt to AFNAN [Ts 5c]
+Dealt to SANDRO [Qc 4h]
+Dealt to ANTWAN [Th 9h]
+Dealt to SOKOL [Js 8s]
+Dealt to MAJOR [Kh 7d]
+Dealt to PHUONG [Kc 2c]
+Dealt to MARY [9d 3c]
+Dealt to GRANT [Ac 6c]
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: raises 60000 to 60000
+SOKOL: calls 60000
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+*** FLOP *** [7h Ad 3d]
+ANTWAN: bets 35000
+SOKOL: raises 105000 to 105000
+*** SUMMARY ***
+Board [7h Ad 3d]
+Seat 1: DUSTIN showed [Ah 4d]
+Seat 2: AFNAN showed [Ts 5c]
+Seat 3: SANDRO showed [Qc 4h]
+Seat 4: ANTWAN showed [Th 9h]
+Seat 5: SOKOL showed [Js 8s]
+Seat 6: MAJOR showed [Kh 7d]
+Seat 7: PHUONG showed [Kc 2c]
+Seat 8: MARY showed [9d 3c]
+Seat 9: GRANT showed [Ac 6c]
+
+PokerStars Hand #o25of7kjaXc-0002: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (15000/30000) - video 1962s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: AFNAN (845000 in chips)
+Seat 2: SANDRO (1240000 in chips)
+Seat 3: ANTWAN (1855000 in chips)
+Seat 4: SOKOL (1285000 in chips)
+Seat 5: MAJOR (1805000 in chips)
+Seat 6: PHUONG (1835000 in chips)
+Seat 7: MARY (665000 in chips)
+Seat 8: GRANT (1450000 in chips)
+Seat 9: DUSTIN (840000 in chips)
+DUSTIN: posts the ante 30000
+GRANT: posts small blind 15000
+DUSTIN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to AFNAN [Ac Tc]
+Dealt to SANDRO [Jh 8h]
+Dealt to ANTWAN [9s 8c]
+Dealt to SOKOL [Jc Td]
+Dealt to MAJOR [Ah Ks]
+Dealt to PHUONG [9h 3h]
+Dealt to MARY [As 6d]
+Dealt to GRANT [2d 2c]
+Dealt to DUSTIN [Qs 6s]
+AFNAN: raises 70000 to 70000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: calls 70000
+MAJOR: raises 300000 to 300000
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+*** SUMMARY ***
+Seat 1: AFNAN showed [Ac Tc]
+Seat 2: SANDRO showed [Jh 8h]
+Seat 3: ANTWAN showed [9s 8c]
+Seat 4: SOKOL showed [Jc Td]
+Seat 5: MAJOR showed [Ah Ks]
+Seat 6: PHUONG showed [9h 3h]
+Seat 7: MARY showed [As 6d]
+Seat 8: GRANT showed [2d 2c]
+Seat 9: DUSTIN showed [Qs 6s]
+
+PokerStars Hand #o25of7kjaXc-0003: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (15000/30000) - video 2090s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: SANDRO (1240000 in chips)
+Seat 2: ANTWAN (1855000 in chips)
+Seat 3: SOKOL (1215000 in chips)
+Seat 4: MAJOR (2020000 in chips)
+Seat 5: PHUONG (1835000 in chips)
+Seat 6: MARY (665000 in chips)
+Seat 7: GRANT (1435000 in chips)
+Seat 8: DUSTIN (780000 in chips)
+Seat 9: AFNAN (775000 in chips)
+AFNAN: posts the ante 30000
+DUSTIN: posts small blind 15000
+AFNAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SANDRO [Ks 9d]
+Dealt to ANTWAN [Kh Js]
+Dealt to SOKOL [Ac 8s]
+Dealt to MAJOR [7s 6d]
+Dealt to PHUONG [7c 4c]
+Dealt to MARY [3s 3c]
+Dealt to GRANT [Qs 2s]
+Dealt to DUSTIN [Kc 4d]
+Dealt to AFNAN [Kd 6c]
+SANDRO: folds
+ANTWAN: raises 60000 to 60000
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: calls 30000
+*** FLOP *** [5c 2d 3h]
+AFNAN: checks
+ANTWAN: checks
+*** TURN *** [5c 2d 3h] [4h]
+AFNAN: checks
+ANTWAN: bets 75000
+AFNAN: raises 325000 to 325000
+ANTWAN: folds
+*** SUMMARY ***
+Board [5c 2d 3h 4h]
+Seat 1: SANDRO showed [Ks 9d]
+Seat 2: ANTWAN showed [Kh Js]
+Seat 3: SOKOL showed [Ac 8s]
+Seat 4: MAJOR showed [7s 6d]
+Seat 5: PHUONG showed [7c 4c]
+Seat 6: MARY showed [3s 3c]
+Seat 7: GRANT showed [Qs 2s]
+Seat 8: DUSTIN showed [Kc 4d]
+Seat 9: AFNAN showed [Kd 6c]
+
+PokerStars Hand #o25of7kjaXc-0004: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (15000/30000) - video 2552s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: SOKOL (1215000 in chips)
+Seat 2: MAJOR (2020000 in chips)
+Seat 3: PHUONG (2700000 in chips)
+Seat 4: MARY (665000 in chips)
+Seat 5: GRANT (1435000 in chips)
+Seat 6: DUSTIN (765000 in chips)
+Seat 7: AFNAN (910000 in chips)
+Seat 8: SANDRO (1150000 in chips)
+Seat 9: ANTWAN (960000 in chips)
+ANTWAN: posts the ante 30000
+SANDRO: posts small blind 15000
+ANTWAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to SOKOL [8s 6h]
+Dealt to MAJOR [Ah 5d]
+Dealt to PHUONG [6d 6c]
+Dealt to MARY [Kd Js]
+Dealt to GRANT [7d 5h]
+Dealt to DUSTIN [Qh 4d]
+Dealt to AFNAN [Jh 8c]
+Dealt to SANDRO [Kh 5c]
+Dealt to ANTWAN [Th 4c]
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 60000 to 60000
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+*** SUMMARY ***
+Seat 1: SOKOL showed [8s 6h]
+Seat 2: MAJOR showed [Ah 5d]
+Seat 3: PHUONG showed [6d 6c]
+Seat 4: MARY showed [Kd Js]
+Seat 5: GRANT showed [7d 5h]
+Seat 6: DUSTIN showed [Qh 4d]
+Seat 7: AFNAN showed [Jh 8c]
+Seat 8: SANDRO showed [Kh 5c]
+Seat 9: ANTWAN showed [Th 4c]
+
+PokerStars Hand #o25of7kjaXc-0005: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (15000/30000) - video 2657s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: MAJOR (2020000 in chips)
+Seat 2: PHUONG (2775000 in chips)
+Seat 3: MARY (665000 in chips)
+Seat 4: GRANT (1435000 in chips)
+Seat 5: DUSTIN (765000 in chips)
+Seat 6: AFNAN (910000 in chips)
+Seat 7: SANDRO (1135000 in chips)
+Seat 8: ANTWAN (900000 in chips)
+Seat 9: SOKOL (1215000 in chips)
+SOKOL: posts the ante 30000
+ANTWAN: posts small blind 15000
+SOKOL: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MAJOR [Qs 6c]
+Dealt to PHUONG [7h 3h]
+Dealt to MARY [Jh 6d]
+Dealt to GRANT [Th 7s]
+Dealt to DUSTIN [Ks 7d]
+Dealt to AFNAN [Js Td]
+Dealt to SANDRO [7c 6s]
+Dealt to ANTWAN [8h 5d]
+Dealt to SOKOL [Ad 4h]
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: raises 70000 to 70000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: calls 40000
+*** FLOP *** [9c Ah Ac]
+SOKOL: checks
+AFNAN: bets 40000
+SOKOL: raises 100000 to 100000
+AFNAN: folds
+*** SUMMARY ***
+Board [9c Ah Ac]
+Seat 1: MAJOR showed [Qs 6c]
+Seat 2: PHUONG showed [7h 3h]
+Seat 3: MARY showed [Jh 6d]
+Seat 4: GRANT showed [Th 7s]
+Seat 5: DUSTIN showed [Ks 7d]
+Seat 6: AFNAN showed [Js Td]
+Seat 7: SANDRO showed [7c 6s]
+Seat 8: ANTWAN showed [8h 5d]
+Seat 9: SOKOL showed [Ad 4h]
+
+PokerStars Hand #o25of7kjaXc-0006: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (15000/30000) - video 2757s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: PHUONG (2775000 in chips)
+Seat 2: MARY (665000 in chips)
+Seat 3: GRANT (1435000 in chips)
+Seat 4: DUSTIN (765000 in chips)
+Seat 5: AFNAN (800000 in chips)
+Seat 6: SANDRO (1135000 in chips)
+Seat 7: ANTWAN (885000 in chips)
+Seat 8: SOKOL (1340000 in chips)
+Seat 9: MAJOR (2020000 in chips)
+MAJOR: posts the ante 30000
+SOKOL: posts small blind 15000
+MAJOR: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PHUONG [Ah Qd]
+Dealt to MARY [9c 4c]
+Dealt to GRANT [4s 3h]
+Dealt to DUSTIN [Js Jh]
+Dealt to AFNAN [Jc 6d]
+Dealt to SANDRO [Ad 5s]
+Dealt to ANTWAN [9h 5d]
+Dealt to MAJOR [Td 5h]
+PHUONG: raises 65000 to 65000
+MARY: folds
+GRANT: folds
+DUSTIN: raises 140000 to 140000
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: calls 75000
+*** FLOP *** [2h 8h 4h]
+PHUONG: bets 160000
+DUSTIN: raises 625000 to 625000 and is all-in
+PHUONG: calls 465000
+*** TURN *** [2h 8h 4h] [Jd]
+*** RIVER *** [2h 8h 4h Jd] [8s]
+*** SUMMARY ***
+Board [2h 8h 4h Jd 8s]
+Seat 1: PHUONG showed [Ah Qd]
+Seat 2: MARY showed [9c 4c]
+Seat 3: GRANT showed [4s 3h]
+Seat 4: DUSTIN showed [Js Jh]
+Seat 5: AFNAN showed [Jc 6d]
+Seat 6: SANDRO showed [Ad 5s]
+Seat 7: ANTWAN showed [9h 5d]
+Seat 8: SOKOL
+Seat 9: MAJOR showed [Td 5h]
+
+PokerStars Hand #o25of7kjaXc-0007: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (15000/30000) - video 2967s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: MARY (665000 in chips)
+Seat 2: GRANT (1435000 in chips)
+Seat 3: DUSTIN (1605000 in chips)
+Seat 4: AFNAN (800000 in chips)
+Seat 5: SANDRO (1135000 in chips)
+Seat 6: ANTWAN (885000 in chips)
+Seat 7: SOKOL (1325000 in chips)
+Seat 8: MAJOR (1960000 in chips)
+Seat 9: PHUONG (2010000 in chips)
+PHUONG: posts the ante 30000
+MAJOR: posts small blind 15000
+PHUONG: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MARY [Kd 6c]
+Dealt to GRANT [Qh 5d]
+Dealt to DUSTIN [Kh 7h]
+Dealt to AFNAN [Ad Jd]
+Dealt to SANDRO [4h 3h]
+Dealt to ANTWAN [6d 5s]
+Dealt to SOKOL [8h 7s]
+Dealt to MAJOR [Jh 4d]
+Dealt to PHUONG [8c 6h]
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: raises 65000 to 65000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: calls 35000
+*** FLOP *** [6s 7d 8d]
+PHUONG: checks
+AFNAN: checks
+*** TURN *** [6s 7d 8d] [Ks]
+PHUONG: checks
+AFNAN: bets 90000
+PHUONG: raises 360000 to 360000
+AFNAN: folds
+*** SUMMARY ***
+Board [6s 7d 8d Ks]
+Seat 1: MARY showed [Kd 6c]
+Seat 2: GRANT showed [Qh 5d]
+Seat 3: DUSTIN showed [Kh 7h]
+Seat 4: AFNAN showed [Ad Jd]
+Seat 5: SANDRO showed [4h 3h]
+Seat 6: ANTWAN showed [6d 5s]
+Seat 7: SOKOL showed [8h 7s]
+Seat 8: MAJOR showed [Jh 4d]
+Seat 9: PHUONG showed [8c 6h]
+
+PokerStars Hand #o25of7kjaXc-0008: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 3187s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: GRANT (1435000 in chips)
+Seat 2: DUSTIN (1605000 in chips)
+Seat 3: AFNAN (645000 in chips)
+Seat 4: SANDRO (1135000 in chips)
+Seat 5: ANTWAN (885000 in chips)
+Seat 6: SOKOL (1325000 in chips)
+Seat 7: MAJOR (1945000 in chips)
+Seat 8: PHUONG (2180000 in chips)
+Seat 9: MARY (665000 in chips)
+MARY: posts the ante 40000
+PHUONG: posts small blind 20000
+MARY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GRANT [Js 6d]
+Dealt to DUSTIN [Ks 9c]
+Dealt to AFNAN [6h 2d]
+Dealt to SANDRO [Jh 8c]
+Dealt to ANTWAN [Ah 4c]
+Dealt to SOKOL [Td 2h]
+Dealt to MAJOR [9h 2s]
+Dealt to PHUONG [3s 3h]
+Dealt to MARY [Jc 4h]
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 85000 to 85000
+MARY: folds
+*** SUMMARY ***
+Seat 1: GRANT showed [Js 6d]
+Seat 2: DUSTIN showed [Ks 9c]
+Seat 3: AFNAN showed [6h 2d]
+Seat 4: SANDRO showed [Jh 8c]
+Seat 5: ANTWAN showed [Ah 4c]
+Seat 6: SOKOL showed [Td 2h]
+Seat 7: MAJOR showed [9h 2s]
+Seat 8: PHUONG showed [3s 3h]
+Seat 9: MARY showed [Jc 4h]
+
+PokerStars Hand #o25of7kjaXc-0009: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 3265s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: DUSTIN (1605000 in chips)
+Seat 2: AFNAN (645000 in chips)
+Seat 3: SANDRO (1135000 in chips)
+Seat 4: ANTWAN (885000 in chips)
+Seat 5: SOKOL (1325000 in chips)
+Seat 6: MAJOR (1945000 in chips)
+Seat 7: PHUONG (2260000 in chips)
+Seat 8: MARY (585000 in chips)
+Seat 9: GRANT (1435000 in chips)
+GRANT: posts the ante 40000
+MARY: posts small blind 20000
+GRANT: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Ts 6s]
+Dealt to AFNAN [8c 4c]
+Dealt to SANDRO [Ah Tc]
+Dealt to ANTWAN [Jc Th]
+Dealt to SOKOL [8s 3c]
+Dealt to MAJOR [Kh 3d]
+Dealt to PHUONG [7d 3h]
+Dealt to MARY [7c 6c]
+Dealt to GRANT [As 9d]
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: calls 20000
+GRANT: raises 90000 to 90000
+MARY: calls 50000
+*** FLOP *** [7h 2d 2h]
+MARY: checks
+GRANT: bets 90000
+MARY: raises 200000 to 200000
+GRANT: folds
+*** SUMMARY ***
+Board [7h 2d 2h]
+Seat 1: DUSTIN showed [Ts 6s]
+Seat 2: AFNAN showed [8c 4c]
+Seat 3: SANDRO showed [Ah Tc]
+Seat 4: ANTWAN showed [Jc Th]
+Seat 5: SOKOL showed [8s 3c]
+Seat 6: MAJOR showed [Kh 3d]
+Seat 7: PHUONG showed [7d 3h]
+Seat 8: MARY showed [7c 6c]
+Seat 9: GRANT showed [As 9d]
+
+PokerStars Hand #o25of7kjaXc-0010: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 3415s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: AFNAN (645000 in chips)
+Seat 2: SANDRO (1135000 in chips)
+Seat 3: ANTWAN (885000 in chips)
+Seat 4: SOKOL (1325000 in chips)
+Seat 5: MAJOR (1945000 in chips)
+Seat 6: PHUONG (2260000 in chips)
+Seat 7: MARY (805000 in chips)
+Seat 8: GRANT (1215000 in chips)
+Seat 9: DUSTIN (1605000 in chips)
+DUSTIN: posts the ante 40000
+GRANT: posts small blind 20000
+DUSTIN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to AFNAN [8s 8d]
+Dealt to SANDRO [Jh Ts]
+Dealt to ANTWAN [7s 4d]
+Dealt to SOKOL [Ac 6h]
+Dealt to MAJOR [6c 3h]
+Dealt to PHUONG [Tc 9s]
+Dealt to MARY [Kc Jc]
+Dealt to GRANT [Ah 7c]
+Dealt to DUSTIN [5s 5d]
+AFNAN: raises 125000 to 125000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: calls 85000
+*** FLOP *** [4c 9h 7d]
+DUSTIN: checks
+AFNAN: bets 520000 and is all-in
+DUSTIN: folds
+*** SUMMARY ***
+Board [4c 9h 7d]
+Seat 1: AFNAN showed [8s 8d]
+Seat 2: SANDRO showed [Jh Ts]
+Seat 3: ANTWAN showed [7s 4d]
+Seat 4: SOKOL showed [Ac 6h]
+Seat 5: MAJOR showed [6c 3h]
+Seat 6: PHUONG showed [Tc 9s]
+Seat 7: MARY showed [Kc Jc]
+Seat 8: GRANT showed [Ah 7c]
+Seat 9: DUSTIN showed [5s 5d]
+
+PokerStars Hand #o25of7kjaXc-0011: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 3535s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: SANDRO (1135000 in chips)
+Seat 2: ANTWAN (885000 in chips)
+Seat 3: SOKOL (1325000 in chips)
+Seat 4: MAJOR (1945000 in chips)
+Seat 5: PHUONG (2260000 in chips)
+Seat 6: MARY (805000 in chips)
+Seat 7: GRANT (1195000 in chips)
+Seat 8: DUSTIN (1440000 in chips)
+Seat 9: AFNAN (830000 in chips)
+AFNAN: posts the ante 40000
+DUSTIN: posts small blind 20000
+AFNAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SANDRO [9c 5h]
+Dealt to ANTWAN [Ks 3h]
+Dealt to SOKOL [9d 5d]
+Dealt to MAJOR [Qh 8s]
+Dealt to PHUONG [As Kd]
+Dealt to MARY [Kc 4d]
+Dealt to GRANT [8d 2d]
+Dealt to DUSTIN [8h 6d]
+Dealt to AFNAN [Qc 5c]
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 80000 to 80000
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: calls 40000
+*** FLOP *** [2s 9s 6s]
+AFNAN: checks
+PHUONG: bets 75000
+AFNAN: raises 205000 to 205000
+PHUONG: raises 2180000 to 2180000 and is all-in
+AFNAN: folds
+*** SUMMARY ***
+Board [2s 9s 6s]
+Seat 1: SANDRO showed [9c 5h]
+Seat 2: ANTWAN showed [Ks 3h]
+Seat 3: SOKOL showed [9d 5d]
+Seat 4: MAJOR showed [Qh 8s]
+Seat 5: PHUONG showed [As Kd]
+Seat 6: MARY showed [Kc 4d]
+Seat 7: GRANT showed [8d 2d]
+Seat 8: DUSTIN showed [8h 6d]
+Seat 9: AFNAN showed [Qc 5c]
+
+PokerStars Hand #o25of7kjaXc-0012: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 3713s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: ANTWAN (885000 in chips)
+Seat 2: SOKOL (1325000 in chips)
+Seat 3: MAJOR (1945000 in chips)
+Seat 4: PHUONG (2605000 in chips)
+Seat 5: MARY (805000 in chips)
+Seat 6: GRANT (1195000 in chips)
+Seat 7: DUSTIN (1420000 in chips)
+Seat 8: AFNAN (505000 in chips)
+Seat 9: SANDRO (1135000 in chips)
+SANDRO: posts the ante 40000
+AFNAN: posts small blind 20000
+SANDRO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ANTWAN [6c 5d]
+Dealt to SOKOL [5h 3c]
+Dealt to PHUONG [Ks Js]
+Dealt to MARY [9h 4s]
+Dealt to GRANT [9c 7s]
+Dealt to DUSTIN [As Ah]
+Dealt to AFNAN [Kc Jd]
+Dealt to SANDRO [Ac 8c]
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 85000 to 85000
+MARY: folds
+GRANT: folds
+DUSTIN: raises 215000 to 215000
+AFNAN: folds
+SANDRO: folds
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: ANTWAN showed [6c 5d]
+Seat 2: SOKOL showed [5h 3c]
+Seat 3: MAJOR
+Seat 4: PHUONG showed [Ks Js]
+Seat 5: MARY showed [9h 4s]
+Seat 6: GRANT showed [9c 7s]
+Seat 7: DUSTIN showed [As Ah]
+Seat 8: AFNAN showed [Kc Jd]
+Seat 9: SANDRO showed [Ac 8c]
+
+PokerStars Hand #o25of7kjaXc-0013: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4066s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: PHUONG (2665000 in chips)
+Seat 2: MARY (805000 in chips)
+Seat 3: GRANT (1195000 in chips)
+Seat 4: DUSTIN (1605000 in chips)
+Seat 5: AFNAN (485000 in chips)
+Seat 6: SANDRO (1035000 in chips)
+Seat 7: ANTWAN (720000 in chips)
+Seat 8: SOKOL (1365000 in chips)
+Seat 9: MAJOR (1945000 in chips)
+MAJOR: posts the ante 40000
+SOKOL: posts small blind 20000
+MAJOR: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PHUONG [Qd 2c]
+Dealt to MARY [6h 6d]
+Dealt to GRANT [Kd 2h]
+Dealt to DUSTIN [Qc 3d]
+Dealt to AFNAN [Kh Ts]
+Dealt to SANDRO [9h 3c]
+Dealt to ANTWAN [6c 4s]
+Dealt to SOKOL [7d 3h]
+Dealt to MAJOR [Qs 2s]
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: calls 40000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: checks
+*** FLOP *** [Jc Ac 5d]
+MAJOR: checks
+AFNAN: bets 40000
+MAJOR: folds
+*** SUMMARY ***
+Board [Jc Ac 5d]
+Seat 1: PHUONG showed [Qd 2c]
+Seat 2: MARY showed [6h 6d]
+Seat 3: GRANT showed [Kd 2h]
+Seat 4: DUSTIN showed [Qc 3d]
+Seat 5: AFNAN showed [Kh Ts]
+Seat 6: SANDRO showed [9h 3c]
+Seat 7: ANTWAN showed [6c 4s]
+Seat 8: SOKOL showed [7d 3h]
+Seat 9: MAJOR showed [Qs 2s]
+
+PokerStars Hand #o25of7kjaXc-0014: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4153s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: MARY (805000 in chips)
+Seat 2: GRANT (1195000 in chips)
+Seat 3: DUSTIN (1605000 in chips)
+Seat 4: AFNAN (585000 in chips)
+Seat 5: SANDRO (1035000 in chips)
+Seat 6: ANTWAN (720000 in chips)
+Seat 7: SOKOL (1345000 in chips)
+Seat 8: MAJOR (1865000 in chips)
+Seat 9: PHUONG (2665000 in chips)
+PHUONG: posts the ante 40000
+MAJOR: posts small blind 20000
+PHUONG: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MARY [Qs Jd]
+Dealt to GRANT [7s 4c]
+Dealt to DUSTIN [Ac Tc]
+Dealt to AFNAN [Kh Qh]
+Dealt to ANTWAN [Ah 5d]
+Dealt to SOKOL [Kc Jc]
+Dealt to MAJOR [Jh 6c]
+Dealt to PHUONG [Js 2s]
+MARY: folds
+GRANT: folds
+DUSTIN: raises 85000 to 85000
+AFNAN: calls 85000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: calls 85000
+MAJOR: folds
+PHUONG: calls 45000
+*** FLOP *** [3d 2d 8h]
+PHUONG: checks
+DUSTIN: checks
+AFNAN: checks
+SOKOL: checks
+*** TURN *** [3d 2d 8h] [8s]
+PHUONG: bets 150000
+DUSTIN: folds
+AFNAN: folds
+SOKOL: folds
+*** SUMMARY ***
+Board [3d 2d 8h 8s]
+Seat 1: MARY showed [Qs Jd]
+Seat 2: GRANT showed [7s 4c]
+Seat 3: DUSTIN showed [Ac Tc]
+Seat 4: AFNAN showed [Kh Qh]
+Seat 5: SANDRO
+Seat 6: ANTWAN showed [Ah 5d]
+Seat 7: SOKOL showed [Kc Jc]
+Seat 8: MAJOR showed [Jh 6c]
+Seat 9: PHUONG showed [Js 2s]
+
+PokerStars Hand #o25of7kjaXc-0015: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4310s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: GRANT (1195000 in chips)
+Seat 2: DUSTIN (1520000 in chips)
+Seat 3: AFNAN (500000 in chips)
+Seat 4: SANDRO (1035000 in chips)
+Seat 5: ANTWAN (720000 in chips)
+Seat 6: SOKOL (1260000 in chips)
+Seat 7: MAJOR (1845000 in chips)
+Seat 8: PHUONG (2940000 in chips)
+Seat 9: MARY (805000 in chips)
+MARY: posts the ante 40000
+PHUONG: posts small blind 20000
+MARY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GRANT [Jh Td]
+Dealt to DUSTIN [Ad 2c]
+Dealt to AFNAN [7s 4h]
+Dealt to SANDRO [Kd 9h]
+Dealt to ANTWAN [Th Tc]
+Dealt to SOKOL [9d 3d]
+Dealt to MAJOR [Ac 8s]
+Dealt to MARY [Ts 3c]
+GRANT: raises 95000 to 95000
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: raises 350000 to 350000
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+*** SUMMARY ***
+Seat 1: GRANT showed [Jh Td]
+Seat 2: DUSTIN showed [Ad 2c]
+Seat 3: AFNAN showed [7s 4h]
+Seat 4: SANDRO showed [Kd 9h]
+Seat 5: ANTWAN showed [Th Tc]
+Seat 6: SOKOL showed [9d 3d]
+Seat 7: MAJOR showed [Ac 8s]
+Seat 8: PHUONG
+Seat 9: MARY showed [Ts 3c]
+
+PokerStars Hand #o25of7kjaXc-0016: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4420s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: DUSTIN (1520000 in chips)
+Seat 2: AFNAN (500000 in chips)
+Seat 3: SANDRO (1035000 in chips)
+Seat 4: ANTWAN (915000 in chips)
+Seat 5: SOKOL (1260000 in chips)
+Seat 6: MAJOR (1845000 in chips)
+Seat 7: PHUONG (2920000 in chips)
+Seat 8: MARY (725000 in chips)
+Seat 9: GRANT (1100000 in chips)
+GRANT: posts the ante 40000
+MARY: posts small blind 20000
+GRANT: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to DUSTIN [4c 2h]
+Dealt to AFNAN [Qh Jd]
+Dealt to SANDRO [8d 4d]
+Dealt to ANTWAN [9c 8h]
+Dealt to SOKOL [Ts 3s]
+Dealt to MAJOR [5d 3c]
+Dealt to PHUONG [Ks 6h]
+Dealt to MARY [Js 7c]
+Dealt to GRANT [2d 2c]
+DUSTIN: folds
+AFNAN: raises 110000 to 110000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: calls 70000
+*** FLOP *** [9h 7h 5h]
+GRANT: bets 115000
+AFNAN: calls 115000
+*** TURN *** [9h 7h 5h] [5c]
+GRANT: bets 130000
+AFNAN: folds
+*** SUMMARY ***
+Board [9h 7h 5h 5c]
+Seat 1: DUSTIN showed [4c 2h]
+Seat 2: AFNAN showed [Qh Jd]
+Seat 3: SANDRO showed [8d 4d]
+Seat 4: ANTWAN showed [9c 8h]
+Seat 5: SOKOL showed [Ts 3s]
+Seat 6: MAJOR showed [5d 3c]
+Seat 7: PHUONG showed [Ks 6h]
+Seat 8: MARY showed [Js 7c]
+Seat 9: GRANT showed [2d 2c]
+
+PokerStars Hand #o25of7kjaXc-0017: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4598s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: AFNAN (275000 in chips)
+Seat 2: SANDRO (1035000 in chips)
+Seat 3: ANTWAN (915000 in chips)
+Seat 4: SOKOL (1260000 in chips)
+Seat 5: MAJOR (1845000 in chips)
+Seat 6: PHUONG (2920000 in chips)
+Seat 7: MARY (705000 in chips)
+Seat 8: GRANT (1345000 in chips)
+Seat 9: DUSTIN (1520000 in chips)
+DUSTIN: posts the ante 40000
+GRANT: posts small blind 20000
+DUSTIN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to AFNAN [Qd Jd]
+Dealt to SANDRO [9h 7s]
+Dealt to ANTWAN [Kh 9s]
+Dealt to SOKOL [Qc 6h]
+Dealt to MAJOR [Ks 5h]
+Dealt to PHUONG [Qh Th]
+Dealt to MARY [Ah Ts]
+Dealt to GRANT [Jc 5s]
+Dealt to DUSTIN [Td 4s]
+AFNAN: raises 275000 to 275000 and is all-in
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: calls 275000
+GRANT: folds
+DUSTIN: folds
+*** FLOP *** [2s 6d 6c]
+*** TURN *** [2s 6d 6c] [Js]
+*** SUMMARY ***
+Board [2s 6d 6c Js]
+Seat 1: AFNAN showed [Qd Jd]
+Seat 2: SANDRO showed [9h 7s]
+Seat 3: ANTWAN showed [Kh 9s]
+Seat 4: SOKOL showed [Qc 6h]
+Seat 5: MAJOR showed [Ks 5h]
+Seat 6: PHUONG showed [Qh Th]
+Seat 7: MARY showed [Ah Ts]
+Seat 8: GRANT showed [Jc 5s]
+Seat 9: DUSTIN showed [Td 4s]
+
+PokerStars Hand #o25of7kjaXc-0018: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4733s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: SANDRO (1035000 in chips)
+Seat 2: ANTWAN (915000 in chips)
+Seat 3: SOKOL (1260000 in chips)
+Seat 4: MAJOR (1845000 in chips)
+Seat 5: PHUONG (2920000 in chips)
+Seat 6: MARY (430000 in chips)
+Seat 7: GRANT (1325000 in chips)
+Seat 8: DUSTIN (1440000 in chips)
+Seat 9: AFNAN (650000 in chips)
+AFNAN: posts the ante 40000
+DUSTIN: posts small blind 20000
+AFNAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SANDRO [As Ac]
+Dealt to ANTWAN [4h 2d]
+Dealt to SOKOL [Qs 3d]
+Dealt to MAJOR [9d 3c]
+Dealt to PHUONG [Kd 4s]
+Dealt to MARY [Ad Qh]
+Dealt to GRANT [Kc Ts]
+Dealt to DUSTIN [Qc Jc]
+Dealt to AFNAN [Th 7h]
+SANDRO: raises 100000 to 100000
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: calls 100000
+GRANT: folds
+DUSTIN: folds
+AFNAN: calls 60000
+*** FLOP *** [3s Jd 4d]
+AFNAN: checks
+SANDRO: bets 935000 and is all-in
+MARY: folds
+AFNAN: folds
+*** SUMMARY ***
+Board [3s Jd 4d]
+Seat 1: SANDRO showed [As Ac]
+Seat 2: ANTWAN showed [4h 2d]
+Seat 3: SOKOL showed [Qs 3d]
+Seat 4: MAJOR showed [9d 3c]
+Seat 5: PHUONG showed [Kd 4s]
+Seat 6: MARY showed [Ad Qh]
+Seat 7: GRANT showed [Kc Ts]
+Seat 8: DUSTIN showed [Qc Jc]
+Seat 9: AFNAN showed [Th 7h]
+
+PokerStars Hand #o25of7kjaXc-0019: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4881s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: ANTWAN (915000 in chips)
+Seat 2: SOKOL (1260000 in chips)
+Seat 3: MAJOR (1845000 in chips)
+Seat 4: PHUONG (2920000 in chips)
+Seat 5: MARY (330000 in chips)
+Seat 6: GRANT (1325000 in chips)
+Seat 7: DUSTIN (1420000 in chips)
+Seat 8: AFNAN (510000 in chips)
+Seat 9: SANDRO (1295000 in chips)
+SANDRO: posts the ante 40000
+AFNAN: posts small blind 20000
+SANDRO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to ANTWAN [9h 5s]
+Dealt to SOKOL [Ac Qs]
+Dealt to MAJOR [Kd 6d]
+Dealt to PHUONG [8h 6c]
+Dealt to MARY [Ad 4d]
+Dealt to GRANT [Kc 4s]
+Dealt to DUSTIN [Qh Jh]
+Dealt to AFNAN [Td 3d]
+Dealt to SANDRO [Ts 7s]
+ANTWAN: folds
+SOKOL: raises 125000 to 125000
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: ANTWAN showed [9h 5s]
+Seat 2: SOKOL showed [Ac Qs]
+Seat 3: MAJOR showed [Kd 6d]
+Seat 4: PHUONG showed [8h 6c]
+Seat 5: MARY showed [Ad 4d]
+Seat 6: GRANT showed [Kc 4s]
+Seat 7: DUSTIN showed [Qh Jh]
+Seat 8: AFNAN showed [Td 3d]
+Seat 9: SANDRO showed [Ts 7s]
+
+PokerStars Hand #o25of7kjaXc-0020: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 4970s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: SOKOL (1360000 in chips)
+Seat 2: MAJOR (1845000 in chips)
+Seat 3: PHUONG (2920000 in chips)
+Seat 4: MARY (330000 in chips)
+Seat 5: GRANT (1325000 in chips)
+Seat 6: DUSTIN (1420000 in chips)
+Seat 7: AFNAN (490000 in chips)
+Seat 8: SANDRO (1215000 in chips)
+Seat 9: ANTWAN (915000 in chips)
+ANTWAN: posts the ante 40000
+SANDRO: posts small blind 20000
+ANTWAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to SOKOL [8d 3s]
+Dealt to MAJOR [Ts 9s]
+Dealt to PHUONG [Kd 8c]
+Dealt to MARY [9h 5d]
+Dealt to GRANT [5c 3c]
+Dealt to DUSTIN [Kc Qs]
+Dealt to AFNAN [6h 2s]
+Dealt to SANDRO [9c 7s]
+Dealt to ANTWAN [Jc 7c]
+SOKOL: folds
+MAJOR: raises 85000 to 85000
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: calls 85000
+AFNAN: folds
+SANDRO: folds
+ANTWAN: calls 45000
+*** FLOP *** [5s 2d 4c]
+ANTWAN: checks
+MAJOR: bets 75000
+DUSTIN: folds
+ANTWAN: folds
+*** SUMMARY ***
+Board [5s 2d 4c]
+Seat 1: SOKOL showed [8d 3s]
+Seat 2: MAJOR showed [Ts 9s]
+Seat 3: PHUONG showed [Kd 8c]
+Seat 4: MARY showed [9h 5d]
+Seat 5: GRANT showed [5c 3c]
+Seat 6: DUSTIN showed [Kc Qs]
+Seat 7: AFNAN showed [6h 2s]
+Seat 8: SANDRO showed [9c 7s]
+Seat 9: ANTWAN showed [Jc 7c]
+
+PokerStars Hand #o25of7kjaXc-0021: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 5109s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: MAJOR (2075000 in chips)
+Seat 2: PHUONG (2920000 in chips)
+Seat 3: MARY (330000 in chips)
+Seat 4: GRANT (1325000 in chips)
+Seat 5: DUSTIN (1335000 in chips)
+Seat 6: AFNAN (490000 in chips)
+Seat 7: SANDRO (1195000 in chips)
+Seat 8: ANTWAN (790000 in chips)
+Seat 9: SOKOL (1360000 in chips)
+SOKOL: posts the ante 40000
+ANTWAN: posts small blind 20000
+SOKOL: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MAJOR [8s 3c]
+Dealt to PHUONG [As 5c]
+Dealt to MARY [6h 4h]
+Dealt to GRANT [Qh 2d]
+Dealt to DUSTIN [Kd Kc]
+Dealt to AFNAN [6s 5s]
+Dealt to SANDRO [9s 7s]
+Dealt to ANTWAN [Ks 8h]
+Dealt to SOKOL [Ad Jd]
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: raises 175000 to 175000
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+SOKOL: calls 135000
+*** FLOP *** [3h 2h Jh]
+SOKOL: bets 1145000 and is all-in
+DUSTIN: folds
+*** SUMMARY ***
+Board [3h 2h Jh]
+Seat 1: MAJOR showed [8s 3c]
+Seat 2: PHUONG showed [As 5c]
+Seat 3: MARY showed [6h 4h]
+Seat 4: GRANT showed [Qh 2d]
+Seat 5: DUSTIN showed [Kd Kc]
+Seat 6: AFNAN showed [6s 5s]
+Seat 7: SANDRO showed [9s 7s]
+Seat 8: ANTWAN showed [Ks 8h]
+Seat 9: SOKOL showed [Ad Jd]
+
+PokerStars Hand #o25of7kjaXc-0022: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 5277s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: PHUONG (2920000 in chips)
+Seat 2: MARY (330000 in chips)
+Seat 3: GRANT (1325000 in chips)
+Seat 4: DUSTIN (1160000 in chips)
+Seat 5: AFNAN (490000 in chips)
+Seat 6: SANDRO (1195000 in chips)
+Seat 7: ANTWAN (770000 in chips)
+Seat 8: SOKOL (1555000 in chips)
+Seat 9: MAJOR (2075000 in chips)
+MAJOR: posts the ante 40000
+SOKOL: posts small blind 20000
+MAJOR: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PHUONG [7s 3s]
+Dealt to MARY [Kc 2h]
+Dealt to GRANT [9d 4h]
+Dealt to DUSTIN [Kd Js]
+Dealt to AFNAN [Qc Th]
+Dealt to SANDRO [8c 7h]
+Dealt to SOKOL [9s 5d]
+Dealt to MAJOR [6c 4d]
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: raises 100000 to 100000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [7s 3s]
+Seat 2: MARY showed [Kc 2h]
+Seat 3: GRANT showed [9d 4h]
+Seat 4: DUSTIN showed [Kd Js]
+Seat 5: AFNAN showed [Qc Th]
+Seat 6: SANDRO showed [8c 7h]
+Seat 7: ANTWAN
+Seat 8: SOKOL showed [9s 5d]
+Seat 9: MAJOR showed [6c 4d]
+
+PokerStars Hand #o25of7kjaXc-0023: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 5355s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: MARY (330000 in chips)
+Seat 2: GRANT (1325000 in chips)
+Seat 3: DUSTIN (1160000 in chips)
+Seat 4: AFNAN (590000 in chips)
+Seat 5: SANDRO (1195000 in chips)
+Seat 6: ANTWAN (770000 in chips)
+Seat 7: SOKOL (1535000 in chips)
+Seat 8: MAJOR (1995000 in chips)
+Seat 9: PHUONG (2920000 in chips)
+PHUONG: posts the ante 40000
+MAJOR: posts small blind 20000
+PHUONG: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MARY [4s 3h]
+Dealt to GRANT [7h 5s]
+Dealt to DUSTIN [Ad Tc]
+Dealt to AFNAN [3c 2s]
+Dealt to SANDRO [Jd 8h]
+Dealt to ANTWAN [Kc 8c]
+Dealt to SOKOL [Ac 9c]
+Dealt to MAJOR [7c 2c]
+Dealt to PHUONG [Qc 4c]
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: raises 80000 to 80000
+SOKOL: calls 80000
+MAJOR: folds
+PHUONG: calls 40000
+*** FLOP *** [Td Ah 3s]
+PHUONG: checks
+ANTWAN: checks
+SOKOL: bets 75000
+PHUONG: folds
+ANTWAN: folds
+*** SUMMARY ***
+Board [Td Ah 3s]
+Seat 1: MARY showed [4s 3h]
+Seat 2: GRANT showed [7h 5s]
+Seat 3: DUSTIN showed [Ad Tc]
+Seat 4: AFNAN showed [3c 2s]
+Seat 5: SANDRO showed [Jd 8h]
+Seat 6: ANTWAN showed [Kc 8c]
+Seat 7: SOKOL showed [Ac 9c]
+Seat 8: MAJOR showed [7c 2c]
+Seat 9: PHUONG showed [Qc 4c]
+
+PokerStars Hand #o25of7kjaXc-0024: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (20000/40000) - video 5482s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: GRANT (1325000 in chips)
+Seat 2: DUSTIN (1160000 in chips)
+Seat 3: AFNAN (590000 in chips)
+Seat 4: SANDRO (1195000 in chips)
+Seat 5: ANTWAN (690000 in chips)
+Seat 6: SOKOL (1755000 in chips)
+Seat 7: MAJOR (1975000 in chips)
+Seat 8: PHUONG (2800000 in chips)
+Seat 9: MARY (330000 in chips)
+MARY: posts the ante 40000
+PHUONG: posts small blind 20000
+MARY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to GRANT [Ah 4c]
+Dealt to DUSTIN [8d 4s]
+Dealt to AFNAN [Jh 6c]
+Dealt to SANDRO [Td 7c]
+Dealt to ANTWAN [Qh 4d]
+Dealt to SOKOL [Ks 8c]
+Dealt to MAJOR [3c 2s]
+Dealt to PHUONG [Th 5d]
+Dealt to MARY [9h 8s]
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: calls 20000
+MARY: checks
+*** FLOP *** [9s Jd Ac]
+PHUONG: bets 65000
+MARY: calls 65000
+*** TURN *** [9s Jd Ac] [Qs]
+PHUONG: checks
+MARY: checks
+*** SUMMARY ***
+Board [9s Jd Ac Qs]
+Seat 1: GRANT showed [Ah 4c]
+Seat 2: DUSTIN showed [8d 4s]
+Seat 3: AFNAN showed [Jh 6c]
+Seat 4: SANDRO showed [Td 7c]
+Seat 5: ANTWAN showed [Qh 4d]
+Seat 6: SOKOL showed [Ks 8c]
+Seat 7: MAJOR showed [3c 2s]
+Seat 8: PHUONG showed [Th 5d]
+Seat 9: MARY showed [9h 8s]
+
+PokerStars Hand #o25of7kjaXc-0025: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 5690s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: DUSTIN (1160000 in chips)
+Seat 2: AFNAN (590000 in chips)
+Seat 3: SANDRO (1195000 in chips)
+Seat 4: ANTWAN (690000 in chips)
+Seat 5: SOKOL (1755000 in chips)
+Seat 6: MAJOR (1975000 in chips)
+Seat 7: PHUONG (2695000 in chips)
+Seat 8: MARY (435000 in chips)
+Seat 9: GRANT (1325000 in chips)
+GRANT: posts the ante 50000
+MARY: posts small blind 25000
+GRANT: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Qc 7s]
+Dealt to AFNAN [4s 3s]
+Dealt to SANDRO [6c 3d]
+Dealt to ANTWAN [Ac 5s]
+Dealt to SOKOL [Kc 2h]
+Dealt to MAJOR [Jh Tc]
+Dealt to PHUONG [7h 2c]
+Dealt to MARY [Jc 9h]
+Dealt to GRANT [Ad 3h]
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: calls 25000
+GRANT: raises 150000 to 150000
+MARY: folds
+*** SUMMARY ***
+Seat 1: DUSTIN showed [Qc 7s]
+Seat 2: AFNAN showed [4s 3s]
+Seat 3: SANDRO showed [6c 3d]
+Seat 4: ANTWAN showed [Ac 5s]
+Seat 5: SOKOL showed [Kc 2h]
+Seat 6: MAJOR showed [Jh Tc]
+Seat 7: PHUONG showed [7h 2c]
+Seat 8: MARY showed [Jc 9h]
+Seat 9: GRANT showed [Ad 3h]
+
+PokerStars Hand #o25of7kjaXc-0026: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 5784s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: AFNAN (590000 in chips)
+Seat 2: SANDRO (1195000 in chips)
+Seat 3: ANTWAN (690000 in chips)
+Seat 4: SOKOL (1755000 in chips)
+Seat 5: MAJOR (1975000 in chips)
+Seat 6: PHUONG (2695000 in chips)
+Seat 7: MARY (385000 in chips)
+Seat 8: GRANT (1375000 in chips)
+Seat 9: DUSTIN (1160000 in chips)
+DUSTIN: posts the ante 50000
+GRANT: posts small blind 25000
+DUSTIN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to AFNAN [Ac Qd]
+Dealt to SANDRO [4d 3c]
+Dealt to ANTWAN [2s 2d]
+Dealt to SOKOL [Js 3d]
+Dealt to MAJOR [Ad 5s]
+Dealt to PHUONG [5h 4h]
+Dealt to MARY [Ks 6c]
+Dealt to GRANT [9h 4c]
+Dealt to DUSTIN [Jh 7s]
+AFNAN: calls 50000
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: checks
+*** FLOP *** [6d Jd Tc]
+DUSTIN: checks
+AFNAN: bets 100000
+DUSTIN: raises 300000 to 300000
+AFNAN: folds
+*** SUMMARY ***
+Board [6d Jd Tc]
+Seat 1: AFNAN showed [Ac Qd]
+Seat 2: SANDRO showed [4d 3c]
+Seat 3: ANTWAN showed [2s 2d]
+Seat 4: SOKOL showed [Js 3d]
+Seat 5: MAJOR showed [Ad 5s]
+Seat 6: PHUONG showed [5h 4h]
+Seat 7: MARY showed [Ks 6c]
+Seat 8: GRANT showed [9h 4c]
+Seat 9: DUSTIN showed [Jh 7s]
+
+PokerStars Hand #o25of7kjaXc-0027: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 5925s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: SANDRO (1195000 in chips)
+Seat 2: ANTWAN (690000 in chips)
+Seat 3: SOKOL (1755000 in chips)
+Seat 4: MAJOR (1975000 in chips)
+Seat 5: PHUONG (2695000 in chips)
+Seat 6: MARY (385000 in chips)
+Seat 7: GRANT (1350000 in chips)
+Seat 8: DUSTIN (1335000 in chips)
+Seat 9: AFNAN (440000 in chips)
+AFNAN: posts the ante 50000
+DUSTIN: posts small blind 25000
+AFNAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SANDRO [Jd 8c]
+Dealt to ANTWAN [Kd 3h]
+Dealt to SOKOL [9d 5h]
+Dealt to MAJOR [Kc 6d]
+Dealt to PHUONG [Qd Tc]
+Dealt to MARY [Ac Ks]
+Dealt to GRANT [Jc 4c]
+Dealt to DUSTIN [7d 3d]
+Dealt to AFNAN [Ad 2c]
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: raises 385000 to 385000 and is all-in
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [Jd 8c]
+Seat 2: ANTWAN showed [Kd 3h]
+Seat 3: SOKOL showed [9d 5h]
+Seat 4: MAJOR showed [Kc 6d]
+Seat 5: PHUONG showed [Qd Tc]
+Seat 6: MARY showed [Ac Ks]
+Seat 7: GRANT showed [Jc 4c]
+Seat 8: DUSTIN showed [7d 3d]
+Seat 9: AFNAN showed [Ad 2c]
+
+PokerStars Hand #o25of7kjaXc-0028: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 5996s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: ANTWAN (690000 in chips)
+Seat 2: SOKOL (1755000 in chips)
+Seat 3: MAJOR (1975000 in chips)
+Seat 4: PHUONG (2695000 in chips)
+Seat 5: MARY (510000 in chips)
+Seat 6: GRANT (1350000 in chips)
+Seat 7: DUSTIN (1310000 in chips)
+Seat 8: AFNAN (340000 in chips)
+Seat 9: SANDRO (1195000 in chips)
+SANDRO: posts the ante 50000
+AFNAN: posts small blind 25000
+SANDRO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to ANTWAN [8s 2h]
+Dealt to SOKOL [3s 2s]
+Dealt to MAJOR [Kh 7s]
+Dealt to PHUONG [Ad 4d]
+Dealt to MARY [Qs 4h]
+Dealt to GRANT [8d 3c]
+Dealt to DUSTIN [Ts 6d]
+Dealt to AFNAN [Qh 7d]
+Dealt to SANDRO [6c 2c]
+ANTWAN: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: raises 340000 to 340000 and is all-in
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: ANTWAN showed [8s 2h]
+Seat 2: SOKOL showed [3s 2s]
+Seat 3: MAJOR showed [Kh 7s]
+Seat 4: PHUONG showed [Ad 4d]
+Seat 5: MARY showed [Qs 4h]
+Seat 6: GRANT showed [8d 3c]
+Seat 7: DUSTIN showed [Ts 6d]
+Seat 8: AFNAN showed [Qh 7d]
+Seat 9: SANDRO showed [6c 2c]
+
+PokerStars Hand #o25of7kjaXc-0029: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6086s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: SOKOL (1755000 in chips)
+Seat 2: MAJOR (1975000 in chips)
+Seat 3: PHUONG (2695000 in chips)
+Seat 4: MARY (510000 in chips)
+Seat 5: GRANT (1350000 in chips)
+Seat 6: DUSTIN (1310000 in chips)
+Seat 7: AFNAN (440000 in chips)
+Seat 8: SANDRO (1095000 in chips)
+Seat 9: ANTWAN (690000 in chips)
+ANTWAN: posts the ante 50000
+SANDRO: posts small blind 25000
+ANTWAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SOKOL [Qh 8d]
+Dealt to MAJOR [Jh 4d]
+Dealt to PHUONG [8c 3s]
+Dealt to MARY [Kh 2s]
+Dealt to GRANT [Jd 7c]
+Dealt to DUSTIN [Kd 7s]
+Dealt to AFNAN [Ah 5d]
+Dealt to SANDRO [9c 2d]
+Dealt to ANTWAN [6c 3d]
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: raises 440000 to 440000 and is all-in
+SANDRO: folds
+ANTWAN: folds
+*** SUMMARY ***
+Seat 1: SOKOL showed [Qh 8d]
+Seat 2: MAJOR showed [Jh 4d]
+Seat 3: PHUONG showed [8c 3s]
+Seat 4: MARY showed [Kh 2s]
+Seat 5: GRANT showed [Jd 7c]
+Seat 6: DUSTIN showed [Kd 7s]
+Seat 7: AFNAN showed [Ah 5d]
+Seat 8: SANDRO showed [9c 2d]
+Seat 9: ANTWAN showed [6c 3d]
+
+PokerStars Hand #o25of7kjaXc-0030: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6146s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: MAJOR (1975000 in chips)
+Seat 2: PHUONG (2695000 in chips)
+Seat 3: MARY (510000 in chips)
+Seat 4: GRANT (1350000 in chips)
+Seat 5: DUSTIN (1310000 in chips)
+Seat 6: AFNAN (565000 in chips)
+Seat 7: SANDRO (1070000 in chips)
+Seat 8: ANTWAN (590000 in chips)
+Seat 9: SOKOL (1755000 in chips)
+SOKOL: posts the ante 50000
+ANTWAN: posts small blind 25000
+SOKOL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MAJOR [5h 4h]
+Dealt to PHUONG [Ah Js]
+Dealt to MARY [Jd 4s]
+Dealt to GRANT [6c 3d]
+Dealt to DUSTIN [Ad Kc]
+Dealt to AFNAN [8d 2c]
+Dealt to SANDRO [Kd 6s]
+Dealt to ANTWAN [7h 7d]
+Dealt to SOKOL [As 4c]
+MAJOR: folds
+PHUONG: raises 110000 to 110000
+MARY: folds
+GRANT: folds
+DUSTIN: raises 250000 to 250000
+AFNAN: folds
+SANDRO: folds
+ANTWAN: folds
+SOKOL: folds
+PHUONG: calls 140000
+*** FLOP *** [9c 7c Kh]
+PHUONG: checks
+DUSTIN: bets 275000
+PHUONG: folds
+*** SUMMARY ***
+Board [9c 7c Kh]
+Seat 1: MAJOR showed [5h 4h]
+Seat 2: PHUONG showed [Ah Js]
+Seat 3: MARY showed [Jd 4s]
+Seat 4: GRANT showed [6c 3d]
+Seat 5: DUSTIN showed [Ad Kc]
+Seat 6: AFNAN showed [8d 2c]
+Seat 7: SANDRO showed [Kd 6s]
+Seat 8: ANTWAN showed [7h 7d]
+Seat 9: SOKOL showed [As 4c]
+
+PokerStars Hand #o25of7kjaXc-0031: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6347s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: PHUONG (2445000 in chips)
+Seat 2: MARY (510000 in chips)
+Seat 3: GRANT (1350000 in chips)
+Seat 4: DUSTIN (1685000 in chips)
+Seat 5: AFNAN (565000 in chips)
+Seat 6: SANDRO (1070000 in chips)
+Seat 7: ANTWAN (565000 in chips)
+Seat 8: SOKOL (1655000 in chips)
+Seat 9: MAJOR (1975000 in chips)
+MAJOR: posts the ante 50000
+SOKOL: posts small blind 25000
+MAJOR: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PHUONG [7s 6h]
+Dealt to MARY [Ts 7c]
+Dealt to DUSTIN [Kh Td]
+Dealt to AFNAN [Th 9h]
+Dealt to SANDRO [Ah 5h]
+Dealt to ANTWAN [Js 2h]
+Dealt to SOKOL [Jd 9c]
+Dealt to MAJOR [3c 2c]
+PHUONG: folds
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: raises 100000 to 100000
+ANTWAN: folds
+SOKOL: folds
+MAJOR: calls 50000
+*** FLOP *** [Ks As 4d]
+MAJOR: checks
+SANDRO: bets 150000
+MAJOR: folds
+*** SUMMARY ***
+Board [Ks As 4d]
+Seat 1: PHUONG showed [7s 6h]
+Seat 2: MARY showed [Ts 7c]
+Seat 3: GRANT
+Seat 4: DUSTIN showed [Kh Td]
+Seat 5: AFNAN showed [Th 9h]
+Seat 6: SANDRO showed [Ah 5h]
+Seat 7: ANTWAN showed [Js 2h]
+Seat 8: SOKOL showed [Jd 9c]
+Seat 9: MAJOR showed [3c 2c]
+
+PokerStars Hand #o25of7kjaXc-0032: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6480s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: MARY (510000 in chips)
+Seat 2: GRANT (1350000 in chips)
+Seat 3: DUSTIN (1685000 in chips)
+Seat 4: AFNAN (565000 in chips)
+Seat 5: SANDRO (1245000 in chips)
+Seat 6: ANTWAN (565000 in chips)
+Seat 7: SOKOL (1630000 in chips)
+Seat 8: MAJOR (1825000 in chips)
+Seat 9: PHUONG (2445000 in chips)
+PHUONG: posts the ante 50000
+MAJOR: posts small blind 25000
+PHUONG: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MARY [4s 3c]
+Dealt to GRANT [Js 4h]
+Dealt to DUSTIN [Ac 8d]
+Dealt to AFNAN [6h 2d]
+Dealt to SANDRO [Qd 7s]
+Dealt to ANTWAN [As 5h]
+Dealt to SOKOL [Qh 7d]
+Dealt to MAJOR [8h 8c]
+Dealt to PHUONG [5s 2c]
+MARY: folds
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+ANTWAN: raises 565000 to 565000 and is all-in
+SOKOL: folds
+MAJOR: calls 540000
+PHUONG: folds
+*** FLOP *** [Qs 5c Jh]
+*** TURN *** [Qs 5c Jh] [4d]
+*** SUMMARY ***
+Board [Qs 5c Jh 4d]
+Seat 1: MARY showed [4s 3c]
+Seat 2: GRANT showed [Js 4h]
+Seat 3: DUSTIN showed [Ac 8d]
+Seat 4: AFNAN showed [6h 2d]
+Seat 5: SANDRO showed [Qd 7s]
+Seat 6: ANTWAN showed [As 5h]
+Seat 7: SOKOL showed [Qh 7d]
+Seat 8: MAJOR showed [8h 8c]
+Seat 9: PHUONG showed [5s 2c]
+
+PokerStars Hand #o25of7kjaXc-0033: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6656s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: MARY (510000 in chips)
+Seat 2: GRANT (1350000 in chips)
+Seat 3: DUSTIN (1685000 in chips)
+Seat 4: AFNAN (565000 in chips)
+Seat 5: SANDRO (1245000 in chips)
+Seat 6: SOKOL (1630000 in chips)
+Seat 7: MAJOR (2490000 in chips)
+Seat 8: PHUONG (2345000 in chips)
+PHUONG: posts the ante 50000
+MAJOR: posts small blind 25000
+PHUONG: posts big blind 50000
+*** HOLE CARDS ***
+MARY: folds
+*** SUMMARY ***
+Seat 1: MARY
+Seat 2: GRANT
+Seat 3: DUSTIN
+Seat 4: AFNAN
+Seat 5: SANDRO
+Seat 6: SOKOL
+Seat 7: MAJOR
+Seat 8: PHUONG
+
+PokerStars Hand #o25of7kjaXc-0034: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6657s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: GRANT (1350000 in chips)
+Seat 2: DUSTIN (1685000 in chips)
+Seat 3: AFNAN (565000 in chips)
+Seat 4: SANDRO (1245000 in chips)
+Seat 5: SOKOL (1630000 in chips)
+Seat 6: MAJOR (2490000 in chips)
+Seat 7: PHUONG (2345000 in chips)
+Seat 8: MARY (510000 in chips)
+MARY: posts the ante 50000
+PHUONG: posts small blind 25000
+MARY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to GRANT [9c 4d]
+Dealt to DUSTIN [Ts 7c]
+Dealt to AFNAN [9s 8d]
+Dealt to SANDRO [8h 3d]
+Dealt to SOKOL [8c 6c]
+Dealt to MAJOR [Ah 3c]
+Dealt to PHUONG [Kc 9h]
+Dealt to MARY [As 4s]
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+SOKOL: raises 120000 to 120000
+MAJOR: folds
+PHUONG: folds
+MARY: calls 70000
+*** FLOP *** [Ac 6h Tc]
+MARY: bets 340000 and is all-in
+SOKOL: calls 340000
+*** TURN *** [Ac 6h Tc] [2c]
+*** SUMMARY ***
+Board [Ac 6h Tc 2c]
+Seat 1: GRANT showed [9c 4d]
+Seat 2: DUSTIN showed [Ts 7c]
+Seat 3: AFNAN showed [9s 8d]
+Seat 4: SANDRO showed [8h 3d]
+Seat 5: SOKOL showed [8c 6c]
+Seat 6: MAJOR showed [Ah 3c]
+Seat 7: PHUONG showed [Kc 9h]
+Seat 8: MARY showed [As 4s]
+
+PokerStars Hand #o25of7kjaXc-0035: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6797s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DUSTIN (1685000 in chips)
+Seat 2: AFNAN (565000 in chips)
+Seat 3: SANDRO (1245000 in chips)
+Seat 4: SOKOL (2165000 in chips)
+Seat 5: MAJOR (2490000 in chips)
+Seat 6: PHUONG (2320000 in chips)
+Seat 7: GRANT (1350000 in chips)
+GRANT: posts the ante 50000
+GRANT: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Kh 5c]
+Dealt to AFNAN [Jc 3h]
+Dealt to SANDRO [Ad Ts]
+Dealt to MAJOR [5d 3s]
+Dealt to PHUONG [Ac 5s]
+Dealt to GRANT [Jh 9c]
+DUSTIN: folds
+AFNAN: folds
+SANDRO: raises 110000 to 110000
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+GRANT: calls 60000
+*** FLOP *** [2d 6s 8d]
+GRANT: checks
+SANDRO: checks
+*** TURN *** [2d 6s 8d] [2h]
+GRANT: bets 110000
+SANDRO: calls 110000
+GRANT: checks
+*** RIVER *** [2d 6s 8d 2h] [8c]
+*** SUMMARY ***
+Board [2d 6s 8d 2h 8c]
+Seat 1: DUSTIN showed [Kh 5c]
+Seat 2: AFNAN showed [Jc 3h]
+Seat 3: SANDRO showed [Ad Ts]
+Seat 4: SOKOL
+Seat 5: MAJOR showed [5d 3s]
+Seat 6: PHUONG showed [Ac 5s]
+Seat 7: GRANT showed [Jh 9c]
+
+PokerStars Hand #o25of7kjaXc-0036: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 6934s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: AFNAN (565000 in chips)
+Seat 2: SANDRO (1515000 in chips)
+Seat 3: SOKOL (2165000 in chips)
+Seat 4: MAJOR (2490000 in chips)
+Seat 5: PHUONG (2320000 in chips)
+Seat 6: GRANT (1080000 in chips)
+Seat 7: DUSTIN (1685000 in chips)
+DUSTIN: posts the ante 50000
+GRANT: posts small blind 25000
+DUSTIN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to AFNAN [5c 2s]
+Dealt to SOKOL [6s 4c]
+Dealt to MAJOR [Qs Ts]
+Dealt to PHUONG [9s 3d]
+Dealt to GRANT [Kc 8s]
+Dealt to DUSTIN [Ah 3h]
+AFNAN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: raises 110000 to 110000
+PHUONG: folds
+GRANT: folds
+DUSTIN: calls 60000
+*** FLOP *** [Jh Qd 2h]
+DUSTIN: checks
+MAJOR: bets 100000
+DUSTIN: calls 100000
+*** TURN *** [Jh Qd 2h] [Ks]
+DUSTIN: checks
+MAJOR: checks
+DUSTIN: bets 225000
+MAJOR: calls 225000
+*** SUMMARY ***
+Board [Jh Qd 2h Ks]
+Seat 1: AFNAN showed [5c 2s]
+Seat 2: SANDRO
+Seat 3: SOKOL showed [6s 4c]
+Seat 4: MAJOR showed [Qs Ts]
+Seat 5: PHUONG showed [9s 3d]
+Seat 6: GRANT showed [Kc 8s]
+Seat 7: DUSTIN showed [Ah 3h]
+
+PokerStars Hand #o25of7kjaXc-0037: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 7062s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: SANDRO (1515000 in chips)
+Seat 2: SOKOL (2165000 in chips)
+Seat 3: MAJOR (3000000 in chips)
+Seat 4: PHUONG (2320000 in chips)
+Seat 5: GRANT (1055000 in chips)
+Seat 6: DUSTIN (1200000 in chips)
+Seat 7: AFNAN (565000 in chips)
+AFNAN: posts the ante 50000
+DUSTIN: posts small blind 25000
+AFNAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SANDRO [6h 4d]
+Dealt to MAJOR [Ah 8s]
+Dealt to PHUONG [4s 4c]
+Dealt to GRANT [Td 6s]
+Dealt to DUSTIN [Ks 9h]
+Dealt to AFNAN [Jh 5h]
+SANDRO: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 125000 to 125000
+GRANT: folds
+DUSTIN: folds
+AFNAN: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [6h 4d]
+Seat 2: SOKOL
+Seat 3: MAJOR showed [Ah 8s]
+Seat 4: PHUONG showed [4s 4c]
+Seat 5: GRANT showed [Td 6s]
+Seat 6: DUSTIN showed [Ks 9h]
+Seat 7: AFNAN showed [Jh 5h]
+
+PokerStars Hand #o25of7kjaXc-0038: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 7362s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: MAJOR (3000000 in chips)
+Seat 2: PHUONG (2445000 in chips)
+Seat 3: GRANT (945000 in chips)
+Seat 4: DUSTIN (1175000 in chips)
+Seat 5: AFNAN (440000 in chips)
+Seat 6: SANDRO (2090000 in chips)
+Seat 7: SOKOL (1725000 in chips)
+SOKOL: posts the ante 50000
+SANDRO: posts small blind 25000
+SOKOL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ad Th]
+Dealt to PHUONG [5d 2h]
+Dealt to GRANT [As Ah]
+Dealt to DUSTIN [8h 3s]
+Dealt to AFNAN [Kc Td]
+Dealt to SANDRO [7d 6s]
+Dealt to SOKOL [Jh 8s]
+MAJOR: raises 110000 to 110000
+PHUONG: folds
+GRANT: calls 110000
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+SOKOL: calls 60000
+*** FLOP *** [Qc Kh 2c]
+SOKOL: checks
+MAJOR: checks
+GRANT: bets 125000
+SOKOL: folds
+MAJOR: calls 125000
+*** TURN *** [Qc Kh 2c] [Jd]
+MAJOR: bets 110000
+MAJOR: checks
+GRANT: raises 710000 to 710000 and is all-in
+MAJOR: calls 600000
+*** SUMMARY ***
+Board [Qc Kh 2c Jd]
+Seat 1: MAJOR showed [Ad Th]
+Seat 2: PHUONG showed [5d 2h]
+Seat 3: GRANT showed [As Ah]
+Seat 4: DUSTIN showed [8h 3s]
+Seat 5: AFNAN showed [Kc Td]
+Seat 6: SANDRO showed [7d 6s]
+Seat 7: SOKOL showed [Jh 8s]
+
+PokerStars Hand #o25of7kjaXc-0039: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (25000/50000) - video 7582s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: PHUONG (2445000 in chips)
+Seat 2: DUSTIN (1175000 in chips)
+Seat 3: AFNAN (440000 in chips)
+Seat 4: SANDRO (2065000 in chips)
+Seat 5: SOKOL (1565000 in chips)
+Seat 6: MAJOR (4130000 in chips)
+MAJOR: posts the ante 50000
+SOKOL: posts small blind 25000
+MAJOR: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PHUONG [Ts 3s]
+Dealt to DUSTIN [Td 8s]
+Dealt to AFNAN [Qs 7d]
+Dealt to SANDRO [As Th]
+Dealt to SOKOL [5d 2h]
+Dealt to MAJOR [Jc 3h]
+PHUONG: folds
+DUSTIN: folds
+AFNAN: folds
+SANDRO: raises 130000 to 130000
+SOKOL: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Ts 3s]
+Seat 2: DUSTIN showed [Td 8s]
+Seat 3: AFNAN showed [Qs 7d]
+Seat 4: SANDRO showed [As Th]
+Seat 5: SOKOL showed [5d 2h]
+Seat 6: MAJOR showed [Jc 3h]
+
+PokerStars Hand #o25of7kjaXc-0040: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 8820s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: AFNAN (440000 in chips)
+Seat 2: SANDRO (2190000 in chips)
+Seat 3: SOKOL (1010000 in chips)
+Seat 4: MAJOR (4890000 in chips)
+Seat 5: PHUONG (2115000 in chips)
+Seat 6: DUSTIN (1175000 in chips)
+DUSTIN: posts the ante 60000
+PHUONG: posts small blind 30000
+DUSTIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to AFNAN [8s 7s]
+Dealt to SANDRO [Jc 4d]
+Dealt to SOKOL [4c 2s]
+Dealt to MAJOR [Ac 9s]
+Dealt to PHUONG [Qs 5s]
+Dealt to DUSTIN [Ah Qh]
+AFNAN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: raises 125000 to 125000
+PHUONG: folds
+DUSTIN: raises 375000 to 375000
+MAJOR: calls 250000
+*** FLOP *** [4s 2d Jd]
+DUSTIN: bets 740000 and is all-in
+MAJOR: folds
+*** SUMMARY ***
+Board [4s 2d Jd]
+Seat 1: AFNAN showed [8s 7s]
+Seat 2: SANDRO showed [Jc 4d]
+Seat 3: SOKOL showed [4c 2s]
+Seat 4: MAJOR showed [Ac 9s]
+Seat 5: PHUONG showed [Qs 5s]
+Seat 6: DUSTIN showed [Ah Qh]
+
+PokerStars Hand #o25of7kjaXc-0041: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 8941s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: AFNAN (440000 in chips)
+Seat 2: SANDRO (2190000 in chips)
+Seat 3: SOKOL (1010000 in chips)
+Seat 4: MAJOR (4515000 in chips)
+Seat 5: PHUONG (2085000 in chips)
+Seat 6: DUSTIN (1580000 in chips)
+DUSTIN: posts the ante 60000
+PHUONG: posts small blind 30000
+DUSTIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SANDRO [8s 3s]
+AFNAN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: AFNAN
+Seat 2: SANDRO showed [8s 3s]
+Seat 3: SOKOL
+Seat 4: MAJOR
+Seat 5: PHUONG
+Seat 6: DUSTIN
+
+PokerStars Hand #o25of7kjaXc-0042: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 8946s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: SANDRO (2190000 in chips)
+Seat 2: SOKOL (1010000 in chips)
+Seat 3: MAJOR (4515000 in chips)
+Seat 4: PHUONG (2085000 in chips)
+Seat 5: DUSTIN (1580000 in chips)
+Seat 6: AFNAN (440000 in chips)
+AFNAN: posts the ante 60000
+DUSTIN: posts small blind 30000
+AFNAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOKOL [Ad Td]
+Dealt to MAJOR [Qs 6h]
+Dealt to PHUONG [2h 2c]
+Dealt to DUSTIN [8h 3c]
+Dealt to AFNAN [Ah 3d]
+SANDRO: folds
+SOKOL: raises 1010000 to 1010000 and is all-in
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+AFNAN: folds
+*** SUMMARY ***
+Seat 1: SANDRO
+Seat 2: SOKOL showed [Ad Td]
+Seat 3: MAJOR showed [Qs 6h]
+Seat 4: PHUONG showed [2h 2c]
+Seat 5: DUSTIN showed [8h 3c]
+Seat 6: AFNAN showed [Ah 3d]
+
+PokerStars Hand #o25of7kjaXc-0043: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 9006s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: SOKOL (1160000 in chips)
+Seat 2: MAJOR (4515000 in chips)
+Seat 3: PHUONG (2085000 in chips)
+Seat 4: DUSTIN (1550000 in chips)
+Seat 5: AFNAN (320000 in chips)
+Seat 6: SANDRO (2190000 in chips)
+SANDRO: posts the ante 60000
+AFNAN: posts small blind 30000
+SANDRO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOKOL [Js 3c]
+Dealt to MAJOR [4c 3h]
+Dealt to PHUONG [Qc 8d]
+Dealt to DUSTIN [6d 5h]
+Dealt to AFNAN [Jh Jc]
+Dealt to SANDRO [4h 2d]
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+AFNAN: raises 320000 to 320000 and is all-in
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: SOKOL showed [Js 3c]
+Seat 2: MAJOR showed [4c 3h]
+Seat 3: PHUONG showed [Qc 8d]
+Seat 4: DUSTIN showed [6d 5h]
+Seat 5: AFNAN showed [Jh Jc]
+Seat 6: SANDRO showed [4h 2d]
+
+PokerStars Hand #o25of7kjaXc-0044: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 9076s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: MAJOR (4515000 in chips)
+Seat 2: PHUONG (2085000 in chips)
+Seat 3: DUSTIN (1550000 in chips)
+Seat 4: AFNAN (440000 in chips)
+Seat 5: SANDRO (2070000 in chips)
+Seat 6: SOKOL (1160000 in chips)
+SOKOL: posts the ante 60000
+SANDRO: posts small blind 30000
+SOKOL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MAJOR [Jd 7c]
+Dealt to PHUONG [As Kd]
+Dealt to DUSTIN [6d 2h]
+Dealt to AFNAN [6c 3h]
+Dealt to SANDRO [Ah Js]
+Dealt to SOKOL [9s 9c]
+MAJOR: folds
+PHUONG: raises 130000 to 130000
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+SOKOL: raises 1100000 to 1100000 and is all-in
+PHUONG: calls 970000
+*** FLOP *** [4c 8c 3c]
+*** TURN *** [4c 8c 3c] [4h]
+*** RIVER *** [4c 8c 3c 4h] [8d]
+*** SUMMARY ***
+Board [4c 8c 3c 4h 8d]
+Seat 1: MAJOR showed [Jd 7c]
+Seat 2: PHUONG showed [As Kd]
+Seat 3: DUSTIN showed [6d 2h]
+Seat 4: AFNAN showed [6c 3h]
+Seat 5: SANDRO showed [Ah Js]
+Seat 6: SOKOL showed [9s 9c]
+
+PokerStars Hand #o25of7kjaXc-0045: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 9273s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: PHUONG (985000 in chips)
+Seat 2: DUSTIN (1550000 in chips)
+Seat 3: AFNAN (440000 in chips)
+Seat 4: SANDRO (2040000 in chips)
+Seat 5: SOKOL (2290000 in chips)
+Seat 6: MAJOR (4515000 in chips)
+MAJOR: posts the ante 60000
+SOKOL: posts small blind 30000
+MAJOR: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PHUONG [8s 8d]
+Dealt to DUSTIN [Ac 9h]
+Dealt to AFNAN [Ad 8c]
+Dealt to SANDRO [Qd 7h]
+Dealt to SOKOL [Kc 4c]
+Dealt to MAJOR [Ks Js]
+PHUONG: raises 140000 to 140000
+DUSTIN: folds
+AFNAN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: calls 80000
+*** FLOP *** [3s 6s Kh]
+MAJOR: checks
+PHUONG: checks
+*** TURN *** [3s 6s Kh] [5c]
+MAJOR: bets 200000
+PHUONG: folds
+*** SUMMARY ***
+Board [3s 6s Kh 5c]
+Seat 1: PHUONG showed [8s 8d]
+Seat 2: DUSTIN showed [Ac 9h]
+Seat 3: AFNAN showed [Ad 8c]
+Seat 4: SANDRO showed [Qd 7h]
+Seat 5: SOKOL showed [Kc 4c]
+Seat 6: MAJOR showed [Ks Js]
+
+PokerStars Hand #o25of7kjaXc-0046: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 9467s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: DUSTIN (1550000 in chips)
+Seat 2: AFNAN (440000 in chips)
+Seat 3: SANDRO (2040000 in chips)
+Seat 4: SOKOL (2260000 in chips)
+Seat 5: MAJOR (4685000 in chips)
+Seat 6: PHUONG (845000 in chips)
+PHUONG: posts the ante 60000
+MAJOR: posts small blind 30000
+PHUONG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Jh 3d]
+Dealt to AFNAN [Qc Th]
+Dealt to SANDRO [8d 2c]
+Dealt to SOKOL [9d 4c]
+Dealt to MAJOR [Ad Td]
+Dealt to PHUONG [Qs 8c]
+DUSTIN: folds
+AFNAN: raises 440000 to 440000 and is all-in
+SANDRO: folds
+SOKOL: folds
+MAJOR: calls 410000
+PHUONG: folds
+*** FLOP *** [7c Kh 5h]
+*** TURN *** [7c Kh 5h] [6h]
+*** RIVER *** [7c Kh 5h 6h] [Ks]
+*** SUMMARY ***
+Board [7c Kh 5h 6h Ks]
+Seat 1: DUSTIN showed [Jh 3d]
+Seat 2: AFNAN showed [Qc Th]
+Seat 3: SANDRO showed [8d 2c]
+Seat 4: SOKOL showed [9d 4c]
+Seat 5: MAJOR showed [Ad Td]
+Seat 6: PHUONG showed [Qs 8c]
+
+PokerStars Hand #o25of7kjaXc-0047: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 9599s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: DUSTIN (1550000 in chips)
+Seat 2: SANDRO (2040000 in chips)
+Seat 3: SOKOL (2260000 in chips)
+Seat 4: MAJOR (5245000 in chips)
+Seat 5: PHUONG (725000 in chips)
+PHUONG: posts the ante 60000
+MAJOR: posts small blind 30000
+PHUONG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SANDRO [Ks Qh]
+Dealt to SOKOL [Th 6h]
+Dealt to MAJOR [Ts 3d]
+Dealt to PHUONG [9h 9d]
+DUSTIN: folds
+SANDRO: raises 130000 to 130000
+SOKOL: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: DUSTIN
+Seat 2: SANDRO showed [Ks Qh]
+Seat 3: SOKOL showed [Th 6h]
+Seat 4: MAJOR showed [Ts 3d]
+Seat 5: PHUONG showed [9h 9d]
+
+PokerStars Hand #o25of7kjaXc-0048: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 9618s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SANDRO (2040000 in chips)
+Seat 2: SOKOL (2260000 in chips)
+Seat 3: MAJOR (5245000 in chips)
+Seat 4: PHUONG (725000 in chips)
+Seat 5: DUSTIN (1550000 in chips)
+DUSTIN: posts the ante 60000
+PHUONG: posts small blind 30000
+DUSTIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SANDRO [Ks Qh]
+Dealt to PHUONG [9h 9d]
+Dealt to DUSTIN [Qs 6c]
+SANDRO: raises 130000 to 130000
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 725000 to 725000 and is all-in
+DUSTIN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [Ks Qh]
+Seat 2: SOKOL
+Seat 3: MAJOR
+Seat 4: PHUONG showed [9h 9d]
+Seat 5: DUSTIN showed [Qs 6c]
+
+PokerStars Hand #o25of7kjaXc-0049: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 9814s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SOKOL (2260000 in chips)
+Seat 2: MAJOR (5245000 in chips)
+Seat 3: PHUONG (975000 in chips)
+Seat 4: DUSTIN (1430000 in chips)
+Seat 5: SANDRO (1910000 in chips)
+SANDRO: posts the ante 60000
+DUSTIN: posts small blind 30000
+SANDRO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOKOL [4c 3s]
+Dealt to MAJOR [Jd 9s]
+Dealt to PHUONG [Ts 8s]
+Dealt to DUSTIN [Jh 2h]
+Dealt to SANDRO [Kd 4d]
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 140000 to 140000
+DUSTIN: folds
+SANDRO: calls 80000
+*** FLOP *** [Qs 3d Qh]
+SANDRO: checks
+PHUONG: bets 105000
+SANDRO: calls 105000
+*** TURN *** [Qs 3d Qh] [8d]
+SANDRO: checks
+PHUONG: checks
+SANDRO: bets 325000
+PHUONG: calls 325000
+*** RIVER *** [Qs 3d Qh 8d] [8c]
+*** SUMMARY ***
+Board [Qs 3d Qh 8d 8c]
+Seat 1: SOKOL showed [4c 3s]
+Seat 2: MAJOR showed [Jd 9s]
+Seat 3: PHUONG showed [Ts 8s]
+Seat 4: DUSTIN showed [Jh 2h]
+Seat 5: SANDRO showed [Kd 4d]
+
+PokerStars Hand #o25of7kjaXc-0050: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10036s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: MAJOR (5245000 in chips)
+Seat 2: PHUONG (1635000 in chips)
+Seat 3: DUSTIN (1400000 in chips)
+Seat 4: SANDRO (1280000 in chips)
+Seat 5: SOKOL (2260000 in chips)
+SOKOL: posts the ante 60000
+SANDRO: posts small blind 30000
+SOKOL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ac 6s]
+Dealt to PHUONG [Ah 5h]
+Dealt to DUSTIN [Ks Qh]
+Dealt to SANDRO [Jc 7s]
+Dealt to SOKOL [Qd 9d]
+MAJOR: folds
+PHUONG: raises 140000 to 140000
+DUSTIN: calls 140000
+SANDRO: folds
+SOKOL: calls 80000
+*** FLOP *** [4s 4d 3d]
+SOKOL: checks
+PHUONG: bets 120000
+DUSTIN: folds
+SOKOL: calls 120000
+*** TURN *** [4s 4d 3d] [8s]
+SOKOL: checks
+PHUONG: checks
+*** RIVER *** [4s 4d 3d 8s] [7c]
+*** SUMMARY ***
+Board [4s 4d 3d 8s 7c]
+Seat 1: MAJOR showed [Ac 6s]
+Seat 2: PHUONG showed [Ah 5h]
+Seat 3: DUSTIN showed [Ks Qh]
+Seat 4: SANDRO showed [Jc 7s]
+Seat 5: SOKOL showed [Qd 9d]
+
+PokerStars Hand #o25of7kjaXc-0051: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10231s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: PHUONG (2125000 in chips)
+Seat 2: DUSTIN (1260000 in chips)
+Seat 3: SANDRO (1250000 in chips)
+Seat 4: SOKOL (1940000 in chips)
+Seat 5: MAJOR (5245000 in chips)
+MAJOR: posts the ante 60000
+SOKOL: posts small blind 30000
+MAJOR: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PHUONG [Jc 3h]
+Dealt to DUSTIN [Tc 3d]
+Dealt to SANDRO [Ts 7h]
+Dealt to SOKOL [6s 5c]
+Dealt to MAJOR [Kd Js]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+SOKOL: calls 30000
+MAJOR: raises 260000 to 260000
+SOKOL: calls 200000
+*** FLOP *** [9c Ah 9s]
+SOKOL: checks
+MAJOR: bets 200000
+SOKOL: folds
+*** SUMMARY ***
+Board [9c Ah 9s]
+Seat 1: PHUONG showed [Jc 3h]
+Seat 2: DUSTIN showed [Tc 3d]
+Seat 3: SANDRO showed [Ts 7h]
+Seat 4: SOKOL showed [6s 5c]
+Seat 5: MAJOR showed [Kd Js]
+
+PokerStars Hand #o25of7kjaXc-0052: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10339s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: DUSTIN (1260000 in chips)
+Seat 2: SANDRO (1250000 in chips)
+Seat 3: SOKOL (1680000 in chips)
+Seat 4: MAJOR (5505000 in chips)
+Seat 5: PHUONG (2125000 in chips)
+PHUONG: posts the ante 60000
+MAJOR: posts small blind 30000
+PHUONG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Kd 5c]
+Dealt to SANDRO [Ts 7h]
+Dealt to SOKOL [8s 3d]
+Dealt to MAJOR [7c 2h]
+Dealt to PHUONG [9s 4d]
+DUSTIN: folds
+SANDRO: folds
+SOKOL: raises 150000 to 150000
+MAJOR: folds
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: DUSTIN showed [Kd 5c]
+Seat 2: SANDRO showed [Ts 7h]
+Seat 3: SOKOL showed [8s 3d]
+Seat 4: MAJOR showed [7c 2h]
+Seat 5: PHUONG showed [9s 4d]
+
+PokerStars Hand #o25of7kjaXc-0053: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10412s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: DUSTIN (1260000 in chips)
+Seat 2: SANDRO (1250000 in chips)
+Seat 3: SOKOL (1830000 in chips)
+Seat 4: MAJOR (5475000 in chips)
+Seat 5: PHUONG (2005000 in chips)
+PHUONG: posts the ante 60000
+MAJOR: posts small blind 30000
+PHUONG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SANDRO [Jd 8s]
+Dealt to SOKOL [8h 5s]
+DUSTIN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: DUSTIN
+Seat 2: SANDRO showed [Jd 8s]
+Seat 3: SOKOL showed [8h 5s]
+Seat 4: MAJOR
+Seat 5: PHUONG
+
+PokerStars Hand #o25of7kjaXc-0054: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10418s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SANDRO (1250000 in chips)
+Seat 2: SOKOL (1830000 in chips)
+Seat 3: MAJOR (5475000 in chips)
+Seat 4: PHUONG (2005000 in chips)
+Seat 5: DUSTIN (1260000 in chips)
+DUSTIN: posts the ante 60000
+PHUONG: posts small blind 30000
+DUSTIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MAJOR [As 7c]
+Dealt to PHUONG [3h 2d]
+Dealt to DUSTIN [6s 5h]
+SANDRO: folds
+SOKOL: folds
+MAJOR: raises 150000 to 150000
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: SANDRO
+Seat 2: SOKOL
+Seat 3: MAJOR showed [As 7c]
+Seat 4: PHUONG showed [3h 2d]
+Seat 5: DUSTIN showed [6s 5h]
+
+PokerStars Hand #o25of7kjaXc-0055: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10491s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SOKOL (1830000 in chips)
+Seat 2: MAJOR (5625000 in chips)
+Seat 3: PHUONG (1975000 in chips)
+Seat 4: DUSTIN (1140000 in chips)
+Seat 5: SANDRO (1250000 in chips)
+SANDRO: posts the ante 60000
+DUSTIN: posts small blind 30000
+SANDRO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOKOL [Qd 6h]
+Dealt to MAJOR [5c 4c]
+Dealt to PHUONG [Kd Td]
+Dealt to DUSTIN [Ad 5h]
+Dealt to SANDRO [Qc 3c]
+SOKOL: folds
+MAJOR: raises 125000 to 125000
+PHUONG: calls 125000
+DUSTIN: folds
+SANDRO: calls 65000
+*** FLOP *** [9d 9h 6d]
+SANDRO: checks
+MAJOR: checks
+PHUONG: checks
+*** TURN *** [9d 9h 6d] [Js]
+SANDRO: checks
+MAJOR: checks
+PHUONG: bets 210000
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Board [9d 9h 6d Js]
+Seat 1: SOKOL showed [Qd 6h]
+Seat 2: MAJOR showed [5c 4c]
+Seat 3: PHUONG showed [Kd Td]
+Seat 4: DUSTIN showed [Ad 5h]
+Seat 5: SANDRO showed [Qc 3c]
+
+PokerStars Hand #o25of7kjaXc-0056: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10656s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: MAJOR (5500000 in chips)
+Seat 2: PHUONG (2315000 in chips)
+Seat 3: DUSTIN (1110000 in chips)
+Seat 4: SANDRO (1065000 in chips)
+Seat 5: SOKOL (1830000 in chips)
+SOKOL: posts the ante 60000
+SANDRO: posts small blind 30000
+SOKOL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MAJOR [Jd 3d]
+Dealt to PHUONG [Js 8h]
+Dealt to DUSTIN [7h 6c]
+Dealt to SANDRO [7d 4c]
+Dealt to SOKOL [5c 2d]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Jd 3d]
+Seat 2: PHUONG showed [Js 8h]
+Seat 3: DUSTIN showed [7h 6c]
+Seat 4: SANDRO showed [7d 4c]
+Seat 5: SOKOL showed [5c 2d]
+
+PokerStars Hand #o25of7kjaXc-0057: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10712s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: PHUONG (2315000 in chips)
+Seat 2: DUSTIN (1110000 in chips)
+Seat 3: SANDRO (1035000 in chips)
+Seat 4: SOKOL (1860000 in chips)
+Seat 5: MAJOR (5500000 in chips)
+MAJOR: posts the ante 60000
+SOKOL: posts small blind 30000
+MAJOR: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PHUONG [8d 2d]
+Dealt to DUSTIN [Qc 6h]
+Dealt to SANDRO [7h 3c]
+Dealt to SOKOL [9d 7s]
+Dealt to MAJOR [Th Td]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+SOKOL: calls 30000
+MAJOR: raises 260000 to 260000
+SOKOL: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [8d 2d]
+Seat 2: DUSTIN showed [Qc 6h]
+Seat 3: SANDRO showed [7h 3c]
+Seat 4: SOKOL showed [9d 7s]
+Seat 5: MAJOR showed [Th Td]
+
+PokerStars Hand #o25of7kjaXc-0058: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10796s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: DUSTIN (1110000 in chips)
+Seat 2: SANDRO (1035000 in chips)
+Seat 3: SOKOL (1800000 in chips)
+Seat 4: MAJOR (5560000 in chips)
+Seat 5: PHUONG (2315000 in chips)
+PHUONG: posts the ante 60000
+MAJOR: posts small blind 30000
+PHUONG: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Kd 5d]
+Dealt to SANDRO [Ah 7c]
+Dealt to SOKOL [Qc 9d]
+Dealt to MAJOR [3c 2h]
+Dealt to PHUONG [Ad Td]
+DUSTIN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: calls 30000
+PHUONG: raises 190000 to 190000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: DUSTIN showed [Kd 5d]
+Seat 2: SANDRO showed [Ah 7c]
+Seat 3: SOKOL showed [Qc 9d]
+Seat 4: MAJOR showed [3c 2h]
+Seat 5: PHUONG showed [Ad Td]
+
+PokerStars Hand #o25of7kjaXc-0059: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10893s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SANDRO (1035000 in chips)
+Seat 2: SOKOL (1800000 in chips)
+Seat 3: MAJOR (5500000 in chips)
+Seat 4: PHUONG (2375000 in chips)
+Seat 5: DUSTIN (1110000 in chips)
+DUSTIN: posts the ante 60000
+PHUONG: posts small blind 30000
+DUSTIN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MAJOR [Qh 6d]
+Dealt to PHUONG [Ad 2d]
+Dealt to DUSTIN [Qd 9d]
+SANDRO: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: calls 30000
+DUSTIN: raises 250000 to 250000
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: SANDRO
+Seat 2: SOKOL
+Seat 3: MAJOR showed [Qh 6d]
+Seat 4: PHUONG showed [Ad 2d]
+Seat 5: DUSTIN showed [Qd 9d]
+
+PokerStars Hand #o25of7kjaXc-0060: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 10994s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SOKOL (1800000 in chips)
+Seat 2: MAJOR (5500000 in chips)
+Seat 3: PHUONG (2315000 in chips)
+Seat 4: DUSTIN (1170000 in chips)
+Seat 5: SANDRO (1035000 in chips)
+SANDRO: posts the ante 60000
+DUSTIN: posts small blind 30000
+SANDRO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SOKOL [8s 4c]
+Dealt to MAJOR [9s 5s]
+Dealt to PHUONG [6h 4h]
+Dealt to DUSTIN [3d 3c]
+Dealt to SANDRO [Jd 5h]
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+DUSTIN: raises 225000 to 225000
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: SOKOL showed [8s 4c]
+Seat 2: MAJOR showed [9s 5s]
+Seat 3: PHUONG showed [6h 4h]
+Seat 4: DUSTIN showed [3d 3c]
+Seat 5: SANDRO showed [Jd 5h]
+
+PokerStars Hand #o25of7kjaXc-0061: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 11077s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: MAJOR (5500000 in chips)
+Seat 2: PHUONG (2315000 in chips)
+Seat 3: DUSTIN (1290000 in chips)
+Seat 4: SANDRO (915000 in chips)
+Seat 5: SOKOL (1800000 in chips)
+SOKOL: posts the ante 60000
+SANDRO: posts small blind 30000
+SOKOL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MAJOR [8c 4d]
+Dealt to PHUONG [8d 6d]
+Dealt to DUSTIN [Ad 6c]
+Dealt to SANDRO [Kc 7d]
+Dealt to SOKOL [9c 7c]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+SANDRO: calls 30000
+SOKOL: checks
+*** FLOP *** [Ts Qh Ac]
+SANDRO: checks
+SOKOL: checks
+*** TURN *** [Ts Qh Ac] [Qc]
+SANDRO: checks
+SOKOL: checks
+*** SUMMARY ***
+Board [Ts Qh Ac Qc]
+Seat 1: MAJOR showed [8c 4d]
+Seat 2: PHUONG showed [8d 6d]
+Seat 3: DUSTIN showed [Ad 6c]
+Seat 4: SANDRO showed [Kc 7d]
+Seat 5: SOKOL showed [9c 7c]
+
+PokerStars Hand #o25of7kjaXc-0062: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (30000/60000) - video 11175s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: PHUONG (2315000 in chips)
+Seat 2: DUSTIN (1290000 in chips)
+Seat 3: SANDRO (1035000 in chips)
+Seat 4: SOKOL (1680000 in chips)
+Seat 5: MAJOR (5500000 in chips)
+MAJOR: posts the ante 60000
+SOKOL: posts small blind 30000
+MAJOR: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PHUONG [Kd 6c]
+Dealt to DUSTIN [8c 5d]
+Dealt to SANDRO [3h 3d]
+Dealt to SOKOL [7h 4c]
+Dealt to MAJOR [Ah 5c]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+SOKOL: raises 140000 to 140000
+MAJOR: calls 80000
+*** FLOP *** [8s Th 6s]
+SOKOL: bets 150000
+MAJOR: folds
+*** SUMMARY ***
+Board [8s Th 6s]
+Seat 1: PHUONG showed [Kd 6c]
+Seat 2: DUSTIN showed [8c 5d]
+Seat 3: SANDRO showed [3h 3d]
+Seat 4: SOKOL showed [7h 4c]
+Seat 5: MAJOR showed [Ah 5c]
+
+PokerStars Hand #o25of7kjaXc-0063: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 11290s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: DUSTIN (1290000 in chips)
+Seat 2: SANDRO (1035000 in chips)
+Seat 3: SOKOL (1880000 in chips)
+Seat 4: MAJOR (5300000 in chips)
+Seat 5: PHUONG (2315000 in chips)
+PHUONG: posts the ante 80000
+MAJOR: posts small blind 40000
+PHUONG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Ah 5d]
+Dealt to SANDRO [Kh 8d]
+Dealt to SOKOL [Th 4h]
+Dealt to MAJOR [3d 3c]
+Dealt to PHUONG [5c 3h]
+DUSTIN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: raises 240000 to 240000
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: DUSTIN showed [Ah 5d]
+Seat 2: SANDRO showed [Kh 8d]
+Seat 3: SOKOL showed [Th 4h]
+Seat 4: MAJOR showed [3d 3c]
+Seat 5: PHUONG showed [5c 3h]
+
+PokerStars Hand #o25of7kjaXc-0064: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 11362s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SANDRO (1035000 in chips)
+Seat 2: SOKOL (1880000 in chips)
+Seat 3: MAJOR (5460000 in chips)
+Seat 4: PHUONG (2155000 in chips)
+Seat 5: DUSTIN (1290000 in chips)
+DUSTIN: posts the ante 80000
+PHUONG: posts small blind 40000
+DUSTIN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOKOL [Th 6d]
+Dealt to MAJOR [Kd 7h]
+Dealt to PHUONG [As Jc]
+Dealt to DUSTIN [Qh 5h]
+SANDRO: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: raises 225000 to 225000
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: SANDRO
+Seat 2: SOKOL showed [Th 6d]
+Seat 3: MAJOR showed [Kd 7h]
+Seat 4: PHUONG showed [As Jc]
+Seat 5: DUSTIN showed [Qh 5h]
+
+PokerStars Hand #o25of7kjaXc-0065: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 11432s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SOKOL (1880000 in chips)
+Seat 2: MAJOR (5460000 in chips)
+Seat 3: PHUONG (2315000 in chips)
+Seat 4: DUSTIN (1130000 in chips)
+Seat 5: SANDRO (1035000 in chips)
+SANDRO: posts the ante 80000
+DUSTIN: posts small blind 40000
+SANDRO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SOKOL [Qs 6c]
+Dealt to MAJOR [Js 6d]
+Dealt to PHUONG [Kd 7h]
+Dealt to DUSTIN [Qh 2h]
+Dealt to SANDRO [Jc 8h]
+SOKOL: folds
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: SOKOL showed [Qs 6c]
+Seat 2: MAJOR showed [Js 6d]
+Seat 3: PHUONG showed [Kd 7h]
+Seat 4: DUSTIN showed [Qh 2h]
+Seat 5: SANDRO showed [Jc 8h]
+
+PokerStars Hand #o25of7kjaXc-0066: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 11515s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: MAJOR (5460000 in chips)
+Seat 2: PHUONG (2315000 in chips)
+Seat 3: DUSTIN (1090000 in chips)
+Seat 4: SANDRO (1075000 in chips)
+Seat 5: SOKOL (1880000 in chips)
+SOKOL: posts the ante 80000
+SANDRO: posts small blind 40000
+SOKOL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MAJOR [4s 3c]
+Dealt to PHUONG [9c 3s]
+Dealt to DUSTIN [6c 4c]
+Dealt to SANDRO [Ah 7s]
+Dealt to SOKOL [9d 7c]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+SANDRO: raises 1075000 to 1075000 and is all-in
+SOKOL: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [4s 3c]
+Seat 2: PHUONG showed [9c 3s]
+Seat 3: DUSTIN showed [6c 4c]
+Seat 4: SANDRO showed [Ah 7s]
+Seat 5: SOKOL showed [9d 7c]
+
+PokerStars Hand #o25of7kjaXc-0067: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 11585s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: PHUONG (2315000 in chips)
+Seat 2: DUSTIN (1090000 in chips)
+Seat 3: SANDRO (1235000 in chips)
+Seat 4: SOKOL (1720000 in chips)
+Seat 5: MAJOR (5460000 in chips)
+MAJOR: posts the ante 80000
+SOKOL: posts small blind 40000
+MAJOR: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PHUONG [Ah Qs]
+Dealt to DUSTIN [8c 6s]
+Dealt to SANDRO [7s 5s]
+Dealt to SOKOL [Td 2d]
+Dealt to MAJOR [As 2h]
+PHUONG: raises 205000 to 205000
+DUSTIN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: calls 125000
+*** FLOP *** [Ks Tc Ts]
+MAJOR: bets 125000
+PHUONG: calls 125000
+*** TURN *** [Ks Tc Ts] [Kd]
+MAJOR: bets 225000
+PHUONG: folds
+*** SUMMARY ***
+Board [Ks Tc Ts Kd]
+Seat 1: PHUONG showed [Ah Qs]
+Seat 2: DUSTIN showed [8c 6s]
+Seat 3: SANDRO showed [7s 5s]
+Seat 4: SOKOL showed [Td 2d]
+Seat 5: MAJOR showed [As 2h]
+
+PokerStars Hand #o25of7kjaXc-0068: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 11780s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: DUSTIN (1090000 in chips)
+Seat 2: SANDRO (1235000 in chips)
+Seat 3: SOKOL (1680000 in chips)
+Seat 4: MAJOR (5830000 in chips)
+Seat 5: PHUONG (1985000 in chips)
+PHUONG: posts the ante 80000
+MAJOR: posts small blind 40000
+PHUONG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DUSTIN [4h 2d]
+Dealt to SANDRO [Kc 3s]
+Dealt to SOKOL [Jh 6d]
+Dealt to MAJOR [Td 9c]
+Dealt to PHUONG [Ac 3h]
+DUSTIN: folds
+SANDRO: folds
+SOKOL: folds
+MAJOR: calls 40000
+PHUONG: checks
+*** FLOP *** [8s 5c 3c]
+MAJOR: checks
+PHUONG: bets 105000
+MAJOR: folds
+*** SUMMARY ***
+Board [8s 5c 3c]
+Seat 1: DUSTIN showed [4h 2d]
+Seat 2: SANDRO showed [Kc 3s]
+Seat 3: SOKOL showed [Jh 6d]
+Seat 4: MAJOR showed [Td 9c]
+Seat 5: PHUONG showed [Ac 3h]
+
+PokerStars Hand #o25of7kjaXc-0069: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 11862s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: SANDRO (1235000 in chips)
+Seat 2: SOKOL (1680000 in chips)
+Seat 3: MAJOR (5750000 in chips)
+Seat 4: PHUONG (2065000 in chips)
+Seat 5: DUSTIN (1090000 in chips)
+DUSTIN: posts the ante 80000
+PHUONG: posts small blind 40000
+DUSTIN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SANDRO [5c 3d]
+Dealt to SOKOL [6c 3s]
+Dealt to MAJOR [3h 2c]
+Dealt to PHUONG [Jh Td]
+Dealt to DUSTIN [2h 2d]
+SANDRO: folds
+SOKOL: folds
+MAJOR: folds
+PHUONG: calls 40000
+DUSTIN: raises 1010000 to 1010000 and is all-in
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [5c 3d]
+Seat 2: SOKOL showed [6c 3s]
+Seat 3: MAJOR showed [3h 2c]
+Seat 4: PHUONG showed [Jh Td]
+Seat 5: DUSTIN showed [2h 2d]
+
+PokerStars Hand #o25of7kjaXc-0071: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12053s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: MAJOR (5750000 in chips)
+Seat 2: PHUONG (2185000 in chips)
+Seat 3: DUSTIN (1130000 in chips)
+Seat 4: SANDRO (1075000 in chips)
+Seat 5: SOKOL (1680000 in chips)
+SOKOL: posts the ante 80000
+SANDRO: posts small blind 40000
+SOKOL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MAJOR [As Qd]
+Dealt to PHUONG [9h 3s]
+Dealt to DUSTIN [5c 4s]
+Dealt to SANDRO [Js 3d]
+Dealt to SOKOL [Ah Ts]
+MAJOR: raises 225000 to 225000
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+SOKOL: raises 1600000 to 1600000 and is all-in
+MAJOR: calls 1375000
+*** FLOP *** [9s 7d 6s]
+*** TURN *** [9s 7d 6s] [Ad]
+*** SUMMARY ***
+Board [9s 7d 6s Ad]
+Seat 1: MAJOR showed [As Qd]
+Seat 2: PHUONG showed [9h 3s]
+Seat 3: DUSTIN showed [5c 4s]
+Seat 4: SANDRO showed [Js 3d]
+Seat 5: SOKOL showed [Ah Ts]
+
+PokerStars Hand #o25of7kjaXc-0072: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12202s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: PHUONG (2185000 in chips)
+Seat 2: DUSTIN (1130000 in chips)
+Seat 3: SANDRO (1035000 in chips)
+Seat 4: MAJOR (7470000 in chips)
+MAJOR: posts the ante 80000
+MAJOR: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PHUONG [7d 4d]
+Dealt to DUSTIN [Ac 6h]
+Dealt to SANDRO [Ah 2h]
+Dealt to MAJOR [6d 5d]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: raises 1035000 to 1035000 and is all-in
+*** SUMMARY ***
+Seat 1: PHUONG showed [7d 4d]
+Seat 2: DUSTIN showed [Ac 6h]
+Seat 3: SANDRO showed [Ah 2h]
+Seat 4: MAJOR showed [6d 5d]
+
+PokerStars Hand #o25of7kjaXc-0073: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12287s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1130000 in chips)
+Seat 2: SANDRO (1195000 in chips)
+Seat 3: MAJOR (7310000 in chips)
+Seat 4: PHUONG (2185000 in chips)
+PHUONG: posts the ante 80000
+MAJOR: posts small blind 40000
+PHUONG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Jh Th]
+Dealt to SANDRO [Qc 2d]
+Dealt to MAJOR [8d 3h]
+Dealt to PHUONG [Kd 8h]
+DUSTIN: raises 225000 to 225000
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: DUSTIN showed [Jh Th]
+Seat 2: SANDRO showed [Qc 2d]
+Seat 3: MAJOR showed [8d 3h]
+Seat 4: PHUONG showed [Kd 8h]
+
+PokerStars Hand #o25of7kjaXc-0074: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12366s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (1195000 in chips)
+Seat 2: MAJOR (7270000 in chips)
+Seat 3: PHUONG (2025000 in chips)
+Seat 4: DUSTIN (1330000 in chips)
+DUSTIN: posts the ante 80000
+PHUONG: posts small blind 40000
+DUSTIN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SANDRO [8h 8d]
+Dealt to MAJOR [Th 6s]
+Dealt to PHUONG [Ac 5c]
+Dealt to DUSTIN [6c 3h]
+SANDRO: raises 1195000 to 1195000 and is all-in
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [8h 8d]
+Seat 2: MAJOR showed [Th 6s]
+Seat 3: PHUONG showed [Ac 5c]
+Seat 4: DUSTIN showed [6c 3h]
+
+PokerStars Hand #o25of7kjaXc-0075: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12451s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (7270000 in chips)
+Seat 2: PHUONG (1985000 in chips)
+Seat 3: DUSTIN (1170000 in chips)
+Seat 4: SANDRO (1395000 in chips)
+SANDRO: posts the ante 80000
+DUSTIN: posts small blind 40000
+SANDRO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ad 9d]
+Dealt to PHUONG [5d 4h]
+Dealt to DUSTIN [8c 6c]
+Dealt to SANDRO [Kd 3c]
+MAJOR: raises 225000 to 225000
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ad 9d]
+Seat 2: PHUONG showed [5d 4h]
+Seat 3: DUSTIN showed [8c 6c]
+Seat 4: SANDRO showed [Kd 3c]
+
+PokerStars Hand #o25of7kjaXc-0076: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12518s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (1985000 in chips)
+Seat 2: DUSTIN (1130000 in chips)
+Seat 3: SANDRO (1235000 in chips)
+Seat 4: MAJOR (7470000 in chips)
+MAJOR: posts the ante 80000
+SANDRO: posts small blind 40000
+MAJOR: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PHUONG [Jc 3c]
+Dealt to DUSTIN [Qh 4h]
+Dealt to SANDRO [Kc 8c]
+Dealt to MAJOR [3d 2d]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: calls 40000
+MAJOR: checks
+*** FLOP *** [Tc Ad Jd]
+SANDRO: checks
+MAJOR: bets 100000
+SANDRO: calls 100000
+*** TURN *** [Tc Ad Jd] [5h]
+SANDRO: checks
+MAJOR: bets 300000
+SANDRO: folds
+*** SUMMARY ***
+Board [Tc Ad Jd 5h]
+Seat 1: PHUONG showed [Jc 3c]
+Seat 2: DUSTIN showed [Qh 4h]
+Seat 3: SANDRO showed [Kc 8c]
+Seat 4: MAJOR showed [3d 2d]
+
+PokerStars Hand #o25of7kjaXc-0077: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12628s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1130000 in chips)
+Seat 2: SANDRO (1055000 in chips)
+Seat 3: MAJOR (7650000 in chips)
+Seat 4: PHUONG (1985000 in chips)
+PHUONG: posts the ante 80000
+MAJOR: posts small blind 40000
+PHUONG: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Qh 3s]
+Dealt to SANDRO [9h 4h]
+Dealt to MAJOR [6d 2d]
+Dealt to PHUONG [8h 5d]
+DUSTIN: folds
+SANDRO: folds
+MAJOR: calls 40000
+PHUONG: checks
+*** FLOP *** [Ac 4d 7s]
+MAJOR: checks
+PHUONG: bets 80000
+MAJOR: folds
+*** SUMMARY ***
+Board [Ac 4d 7s]
+Seat 1: DUSTIN showed [Qh 3s]
+Seat 2: SANDRO showed [9h 4h]
+Seat 3: MAJOR showed [6d 2d]
+Seat 4: PHUONG showed [8h 5d]
+
+PokerStars Hand #o25of7kjaXc-0078: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12749s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (1055000 in chips)
+Seat 2: MAJOR (7570000 in chips)
+Seat 3: PHUONG (2065000 in chips)
+Seat 4: DUSTIN (1130000 in chips)
+DUSTIN: posts the ante 80000
+PHUONG: posts small blind 40000
+DUSTIN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SANDRO [8c 6s]
+Dealt to MAJOR [5d 4c]
+Dealt to PHUONG [Js 7c]
+Dealt to DUSTIN [Kh Jh]
+SANDRO: folds
+MAJOR: folds
+PHUONG: calls 40000
+DUSTIN: raises 280000 to 280000
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [8c 6s]
+Seat 2: MAJOR showed [5d 4c]
+Seat 3: PHUONG showed [Js 7c]
+Seat 4: DUSTIN showed [Kh Jh]
+
+PokerStars Hand #o25of7kjaXc-0079: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12832s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (7570000 in chips)
+Seat 2: PHUONG (1985000 in chips)
+Seat 3: DUSTIN (1210000 in chips)
+Seat 4: SANDRO (1055000 in chips)
+SANDRO: posts the ante 80000
+DUSTIN: posts small blind 40000
+SANDRO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MAJOR [8s 3h]
+Dealt to PHUONG [Tc 5h]
+Dealt to DUSTIN [Qc 9c]
+Dealt to SANDRO [Kh Ts]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: calls 40000
+SANDRO: raises 975000 to 975000 and is all-in
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [8s 3h]
+Seat 2: PHUONG showed [Tc 5h]
+Seat 3: DUSTIN showed [Qc 9c]
+Seat 4: SANDRO showed [Kh Ts]
+
+PokerStars Hand #o25of7kjaXc-0080: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 12928s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (1985000 in chips)
+Seat 2: DUSTIN (1130000 in chips)
+Seat 3: SANDRO (1135000 in chips)
+Seat 4: MAJOR (7570000 in chips)
+MAJOR: posts the ante 80000
+SANDRO: posts small blind 40000
+MAJOR: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PHUONG [Jh 9s]
+Dealt to DUSTIN [Kh 2s]
+Dealt to SANDRO [7d 5d]
+Dealt to MAJOR [Th 4c]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: calls 40000
+MAJOR: checks
+*** FLOP *** [Qh 3h 8d]
+SANDRO: checks
+MAJOR: checks
+*** TURN *** [Qh 3h 8d] [6d]
+SANDRO: checks
+MAJOR: checks
+SANDRO: bets 250000
+MAJOR: folds
+*** RIVER *** [Qh 3h 8d 6d] [Qd]
+*** SUMMARY ***
+Board [Qh 3h 8d 6d Qd]
+Seat 1: PHUONG showed [Jh 9s]
+Seat 2: DUSTIN showed [Kh 2s]
+Seat 3: SANDRO showed [7d 5d]
+Seat 4: MAJOR showed [Th 4c]
+
+PokerStars Hand #o25of7kjaXc-0081: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (40000/80000) - video 13160s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (1295000 in chips)
+Seat 2: MAJOR (7250000 in chips)
+Seat 3: PHUONG (2145000 in chips)
+Seat 4: DUSTIN (1130000 in chips)
+DUSTIN: posts the ante 80000
+PHUONG: posts small blind 40000
+DUSTIN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SANDRO [8d 6s]
+Dealt to MAJOR [Ah 4d]
+Dealt to PHUONG [Ts Td]
+Dealt to DUSTIN [Kc Jc]
+SANDRO: folds
+MAJOR: raises 215000 to 215000
+PHUONG: calls 175000
+DUSTIN: calls 135000
+*** FLOP *** [Js Kh 9d]
+PHUONG: checks
+DUSTIN: bets 835000 and is all-in
+MAJOR: folds
+PHUONG: folds
+*** SUMMARY ***
+Board [Js Kh 9d]
+Seat 1: SANDRO showed [8d 6s]
+Seat 2: MAJOR showed [Ah 4d]
+Seat 3: PHUONG showed [Ts Td]
+Seat 4: DUSTIN showed [Kc Jc]
+
+PokerStars Hand #o25of7kjaXc-0082: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 13674s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (1930000 in chips)
+Seat 2: DUSTIN (1480000 in chips)
+Seat 3: SANDRO (2590000 in chips)
+Seat 4: MAJOR (5820000 in chips)
+MAJOR: posts the ante 100000
+SANDRO: posts small blind 50000
+MAJOR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PHUONG [8h 6s]
+Dealt to DUSTIN [As 2c]
+Dealt to SANDRO [Jd 9d]
+Dealt to MAJOR [Qh 8s]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: calls 50000
+MAJOR: raises 350000 to 350000
+SANDRO: calls 250000
+*** FLOP *** [Qd 9c 3h]
+SANDRO: checks
+MAJOR: bets 400000
+SANDRO: calls 400000
+*** TURN *** [Qd 9c 3h] [6d]
+SANDRO: checks
+MAJOR: checks
+SANDRO: bets 700000
+MAJOR: calls 700000
+*** RIVER *** [Qd 9c 3h 6d] [9s]
+*** SUMMARY ***
+Board [Qd 9c 3h 6d 9s]
+Seat 1: PHUONG showed [8h 6s]
+Seat 2: DUSTIN showed [As 2c]
+Seat 3: SANDRO showed [Jd 9d]
+Seat 4: MAJOR showed [Qh 8s]
+
+PokerStars Hand #o25of7kjaXc-0083: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 13893s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1480000 in chips)
+Seat 2: SANDRO (4140000 in chips)
+Seat 3: MAJOR (4270000 in chips)
+Seat 4: PHUONG (1930000 in chips)
+PHUONG: posts the ante 100000
+MAJOR: posts small blind 50000
+PHUONG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Qc 6d]
+Dealt to SANDRO [Tc 2d]
+Dealt to MAJOR [7c 4c]
+Dealt to PHUONG [6c 3h]
+DUSTIN: folds
+SANDRO: folds
+MAJOR: calls 50000
+PHUONG: checks
+*** FLOP *** [Kc Ts 5d]
+MAJOR: checks
+PHUONG: bets 125000
+MAJOR: folds
+*** SUMMARY ***
+Board [Kc Ts 5d]
+Seat 1: DUSTIN showed [Qc 6d]
+Seat 2: SANDRO showed [Tc 2d]
+Seat 3: MAJOR showed [7c 4c]
+Seat 4: PHUONG showed [6c 3h]
+
+PokerStars Hand #o25of7kjaXc-0084: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 13969s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (4140000 in chips)
+Seat 2: MAJOR (4170000 in chips)
+Seat 3: PHUONG (2030000 in chips)
+Seat 4: DUSTIN (1480000 in chips)
+DUSTIN: posts the ante 100000
+PHUONG: posts small blind 50000
+DUSTIN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SANDRO [Jc Th]
+Dealt to MAJOR [Ks Qs]
+Dealt to PHUONG [9h 2h]
+Dealt to DUSTIN [Jd 3d]
+SANDRO: folds
+MAJOR: raises 300000 to 300000
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [Jc Th]
+Seat 2: MAJOR showed [Ks Qs]
+Seat 3: PHUONG showed [9h 2h]
+Seat 4: DUSTIN showed [Jd 3d]
+
+PokerStars Hand #o25of7kjaXc-0085: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14030s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (4420000 in chips)
+Seat 2: PHUONG (1980000 in chips)
+Seat 3: DUSTIN (1280000 in chips)
+Seat 4: SANDRO (4140000 in chips)
+SANDRO: posts the ante 100000
+DUSTIN: posts small blind 50000
+SANDRO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MAJOR [Jc 8d]
+Dealt to PHUONG [Ad 6h]
+Dealt to DUSTIN [9c 2d]
+Dealt to SANDRO [Jh 6d]
+MAJOR: folds
+PHUONG: raises 260000 to 260000
+DUSTIN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Jc 8d]
+Seat 2: PHUONG showed [Ad 6h]
+Seat 3: DUSTIN showed [9c 2d]
+Seat 4: SANDRO showed [Jh 6d]
+
+PokerStars Hand #o25of7kjaXc-0086: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14094s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (2230000 in chips)
+Seat 2: DUSTIN (1230000 in chips)
+Seat 3: SANDRO (3940000 in chips)
+Seat 4: MAJOR (4420000 in chips)
+MAJOR: posts the ante 100000
+SANDRO: posts small blind 50000
+MAJOR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PHUONG [Qh 5s]
+Dealt to DUSTIN [Ad 7h]
+Dealt to SANDRO [Qc Td]
+Dealt to MAJOR [Jh 2c]
+PHUONG: folds
+DUSTIN: raises 325000 to 325000
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Qh 5s]
+Seat 2: DUSTIN showed [Ad 7h]
+Seat 3: SANDRO showed [Qc Td]
+Seat 4: MAJOR showed [Jh 2c]
+
+PokerStars Hand #o25of7kjaXc-0087: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14175s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1480000 in chips)
+Seat 2: SANDRO (3890000 in chips)
+Seat 3: MAJOR (4220000 in chips)
+Seat 4: PHUONG (2230000 in chips)
+PHUONG: posts the ante 100000
+MAJOR: posts small blind 50000
+PHUONG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DUSTIN [7h 4h]
+Dealt to SANDRO [9h 6c]
+Dealt to MAJOR [8h 4s]
+Dealt to PHUONG [Tc 2h]
+DUSTIN: folds
+SANDRO: folds
+MAJOR: calls 50000
+PHUONG: checks
+*** FLOP *** [2d 2c 8d]
+MAJOR: bets 150000
+PHUONG: calls 150000
+*** TURN *** [2d 2c 8d] [Jc]
+MAJOR: checks
+PHUONG: bets 325000
+MAJOR: folds
+*** SUMMARY ***
+Board [2d 2c 8d Jc]
+Seat 1: DUSTIN showed [7h 4h]
+Seat 2: SANDRO showed [9h 6c]
+Seat 3: MAJOR showed [8h 4s]
+Seat 4: PHUONG showed [Tc 2h]
+
+PokerStars Hand #o25of7kjaXc-0088: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14371s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (3890000 in chips)
+Seat 2: MAJOR (3970000 in chips)
+Seat 3: PHUONG (2480000 in chips)
+Seat 4: DUSTIN (1480000 in chips)
+DUSTIN: posts the ante 100000
+PHUONG: posts small blind 50000
+DUSTIN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SANDRO [Ks 9c]
+Dealt to MAJOR [6c 4h]
+Dealt to PHUONG [7h 3h]
+Dealt to DUSTIN [As Kh]
+SANDRO: folds
+MAJOR: folds
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [Ks 9c]
+Seat 2: MAJOR showed [6c 4h]
+Seat 3: PHUONG showed [7h 3h]
+Seat 4: DUSTIN showed [As Kh]
+
+PokerStars Hand #o25of7kjaXc-0089: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14456s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (3970000 in chips)
+Seat 2: PHUONG (2430000 in chips)
+Seat 3: DUSTIN (1530000 in chips)
+Seat 4: SANDRO (3890000 in chips)
+SANDRO: posts the ante 100000
+DUSTIN: posts small blind 50000
+SANDRO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MAJOR [5d 4d]
+Dealt to PHUONG [Th Td]
+Dealt to DUSTIN [9s 7c]
+Dealt to SANDRO [4c 3h]
+MAJOR: raises 325000 to 325000
+PHUONG: calls 325000
+DUSTIN: folds
+SANDRO: folds
+*** FLOP *** [Qs Kc 7d]
+MAJOR: checks
+PHUONG: checks
+*** TURN *** [Qs Kc 7d] [Ac]
+*** SUMMARY ***
+Board [Qs Kc 7d Ac]
+Seat 1: MAJOR showed [5d 4d]
+Seat 2: PHUONG showed [Th Td]
+Seat 3: DUSTIN showed [9s 7c]
+Seat 4: SANDRO showed [4c 3h]
+
+PokerStars Hand #o25of7kjaXc-0090: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14570s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (3005000 in chips)
+Seat 2: DUSTIN (1480000 in chips)
+Seat 3: SANDRO (3690000 in chips)
+Seat 4: MAJOR (3645000 in chips)
+MAJOR: posts the ante 100000
+SANDRO: posts small blind 50000
+MAJOR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PHUONG [Js 5s]
+Dealt to DUSTIN [9s 3s]
+Dealt to SANDRO [Qs Tc]
+Dealt to MAJOR [4c 3d]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: raises 250000 to 250000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Js 5s]
+Seat 2: DUSTIN showed [9s 3s]
+Seat 3: SANDRO showed [Qs Tc]
+Seat 4: MAJOR showed [4c 3d]
+
+PokerStars Hand #o25of7kjaXc-0091: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14627s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (3005000 in chips)
+Seat 2: DUSTIN (1480000 in chips)
+Seat 3: SANDRO (3890000 in chips)
+Seat 4: MAJOR (3445000 in chips)
+MAJOR: posts the ante 100000
+SANDRO: posts small blind 50000
+MAJOR: posts big blind 100000
+*** HOLE CARDS ***
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: PHUONG
+Seat 2: DUSTIN
+Seat 3: SANDRO
+Seat 4: MAJOR
+
+PokerStars Hand #o25of7kjaXc-0092: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14628s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1480000 in chips)
+Seat 2: SANDRO (3890000 in chips)
+Seat 3: MAJOR (3445000 in chips)
+Seat 4: PHUONG (3005000 in chips)
+PHUONG: posts the ante 100000
+MAJOR: posts small blind 50000
+PHUONG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Td 8s]
+Dealt to SANDRO [8d 3c]
+Dealt to MAJOR [8c 4h]
+Dealt to PHUONG [Jc 7s]
+DUSTIN: folds
+SANDRO: folds
+MAJOR: calls 50000
+PHUONG: checks
+*** FLOP *** [Th 3h 9h]
+MAJOR: checks
+PHUONG: bets 125000
+MAJOR: folds
+*** SUMMARY ***
+Board [Th 3h 9h]
+Seat 1: DUSTIN showed [Td 8s]
+Seat 2: SANDRO showed [8d 3c]
+Seat 3: MAJOR showed [8c 4h]
+Seat 4: PHUONG showed [Jc 7s]
+
+PokerStars Hand #o25of7kjaXc-0093: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14703s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (3890000 in chips)
+Seat 2: MAJOR (3345000 in chips)
+Seat 3: PHUONG (3105000 in chips)
+Seat 4: DUSTIN (1480000 in chips)
+DUSTIN: posts the ante 100000
+PHUONG: posts small blind 50000
+DUSTIN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SANDRO [6d 4c]
+Dealt to MAJOR [Jh 4s]
+Dealt to PHUONG [8h 7d]
+Dealt to DUSTIN [As 3d]
+SANDRO: folds
+MAJOR: folds
+PHUONG: calls 50000
+DUSTIN: checks
+*** FLOP *** [9h Js 4d]
+PHUONG: bets 110000
+DUSTIN: folds
+*** SUMMARY ***
+Board [9h Js 4d]
+Seat 1: SANDRO showed [6d 4c]
+Seat 2: MAJOR showed [Jh 4s]
+Seat 3: PHUONG showed [8h 7d]
+Seat 4: DUSTIN showed [As 3d]
+
+PokerStars Hand #o25of7kjaXc-0094: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14784s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (3345000 in chips)
+Seat 2: PHUONG (3305000 in chips)
+Seat 3: DUSTIN (1280000 in chips)
+Seat 4: SANDRO (3890000 in chips)
+SANDRO: posts the ante 100000
+DUSTIN: posts small blind 50000
+SANDRO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ac Th]
+Dealt to PHUONG [Td 7s]
+Dealt to DUSTIN [8c 3h]
+Dealt to SANDRO [Kd 7d]
+MAJOR: raises 325000 to 325000
+PHUONG: folds
+DUSTIN: folds
+SANDRO: calls 225000
+*** FLOP *** [4h 2c Qd]
+SANDRO: checks
+MAJOR: checks
+*** TURN *** [4h 2c Qd] [2h]
+SANDRO: checks
+MAJOR: bets 200000
+SANDRO: folds
+*** RIVER *** [4h 2c Qd 2h] [Qh]
+*** SUMMARY ***
+Board [4h 2c Qd 2h Qh]
+Seat 1: MAJOR showed [Ac Th]
+Seat 2: PHUONG showed [Td 7s]
+Seat 3: DUSTIN showed [8c 3h]
+Seat 4: SANDRO showed [Kd 7d]
+
+PokerStars Hand #o25of7kjaXc-0095: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 14899s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (3305000 in chips)
+Seat 2: DUSTIN (1230000 in chips)
+Seat 3: SANDRO (3465000 in chips)
+Seat 4: MAJOR (3820000 in chips)
+MAJOR: posts the ante 100000
+SANDRO: posts small blind 50000
+MAJOR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PHUONG [Tc 4c]
+Dealt to DUSTIN [Jc 5s]
+Dealt to SANDRO [5d 5c]
+Dealt to MAJOR [6d 2s]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: calls 50000
+MAJOR: checks
+*** FLOP *** [4s Jd Th]
+SANDRO: checks
+MAJOR: checks
+*** TURN *** [4s Jd Th] [3h]
+SANDRO: checks
+MAJOR: checks
+*** RIVER *** [4s Jd Th 3h] [Kh]
+*** SUMMARY ***
+Board [4s Jd Th 3h Kh]
+Seat 1: PHUONG showed [Tc 4c]
+Seat 2: DUSTIN showed [Jc 5s]
+Seat 3: SANDRO showed [5d 5c]
+Seat 4: MAJOR showed [6d 2s]
+
+PokerStars Hand #o25of7kjaXc-0096: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15012s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1230000 in chips)
+Seat 2: SANDRO (3665000 in chips)
+Seat 3: MAJOR (3620000 in chips)
+Seat 4: PHUONG (3305000 in chips)
+PHUONG: posts the ante 100000
+MAJOR: posts small blind 50000
+PHUONG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Kc Tc]
+Dealt to SANDRO [Qd 8d]
+Dealt to MAJOR [9c 6h]
+Dealt to PHUONG [Td 4d]
+DUSTIN: raises 350000 to 350000
+SANDRO: folds
+MAJOR: folds
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: DUSTIN showed [Kc Tc]
+Seat 2: SANDRO showed [Qd 8d]
+Seat 3: MAJOR showed [9c 6h]
+Seat 4: PHUONG showed [Td 4d]
+
+PokerStars Hand #o25of7kjaXc-0097: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15204s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (3570000 in chips)
+Seat 2: PHUONG (3005000 in chips)
+Seat 3: DUSTIN (1580000 in chips)
+Seat 4: SANDRO (3665000 in chips)
+SANDRO: posts the ante 100000
+DUSTIN: posts small blind 50000
+SANDRO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MAJOR [5c 2h]
+Dealt to PHUONG [6h 5s]
+Dealt to DUSTIN [Js 6d]
+Dealt to SANDRO [Jh 4s]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [5c 2h]
+Seat 2: PHUONG showed [6h 5s]
+Seat 3: DUSTIN showed [Js 6d]
+Seat 4: SANDRO showed [Jh 4s]
+
+PokerStars Hand #o25of7kjaXc-0098: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15264s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (3005000 in chips)
+Seat 2: DUSTIN (1530000 in chips)
+Seat 3: SANDRO (3715000 in chips)
+Seat 4: MAJOR (3570000 in chips)
+MAJOR: posts the ante 100000
+SANDRO: posts small blind 50000
+MAJOR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PHUONG [Jh 9d]
+Dealt to DUSTIN [Th 5c]
+Dealt to SANDRO [7c 3c]
+Dealt to MAJOR [Kh 9h]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Jh 9d]
+Seat 2: DUSTIN showed [Th 5c]
+Seat 3: SANDRO showed [7c 3c]
+Seat 4: MAJOR showed [Kh 9h]
+
+PokerStars Hand #o25of7kjaXc-0100: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15379s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (3915000 in chips)
+Seat 2: MAJOR (3570000 in chips)
+Seat 3: PHUONG (2805000 in chips)
+Seat 4: DUSTIN (1530000 in chips)
+DUSTIN: posts the ante 100000
+PHUONG: posts small blind 50000
+DUSTIN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SANDRO [As Qd]
+Dealt to MAJOR [7h 7d]
+Dealt to PHUONG [Ah 9d]
+Dealt to DUSTIN [8h 7c]
+SANDRO: raises 300000 to 300000
+MAJOR: raises 900000 to 900000
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [As Qd]
+Seat 2: MAJOR showed [7h 7d]
+Seat 3: PHUONG showed [Ah 9d]
+Seat 4: DUSTIN showed [8h 7c]
+
+PokerStars Hand #o25of7kjaXc-0101: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15571s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (4120000 in chips)
+Seat 2: PHUONG (2755000 in chips)
+Seat 3: DUSTIN (1330000 in chips)
+Seat 4: SANDRO (3615000 in chips)
+SANDRO: posts the ante 100000
+DUSTIN: posts small blind 50000
+SANDRO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to MAJOR [3h 2h]
+Dealt to PHUONG [Qc 6d]
+Dealt to DUSTIN [Td 9c]
+Dealt to SANDRO [Ac 2s]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [3h 2h]
+Seat 2: PHUONG showed [Qc 6d]
+Seat 3: DUSTIN showed [Td 9c]
+Seat 4: SANDRO showed [Ac 2s]
+
+PokerStars Hand #o25of7kjaXc-0102: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15639s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (2755000 in chips)
+Seat 2: DUSTIN (1280000 in chips)
+Seat 3: SANDRO (3665000 in chips)
+Seat 4: MAJOR (4120000 in chips)
+MAJOR: posts the ante 100000
+SANDRO: posts small blind 50000
+MAJOR: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PHUONG [5c 3h]
+Dealt to DUSTIN [7h 3s]
+Dealt to SANDRO [7d 3c]
+Dealt to MAJOR [Kc 2s]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [5c 3h]
+Seat 2: DUSTIN showed [7h 3s]
+Seat 3: SANDRO showed [7d 3c]
+Seat 4: MAJOR showed [Kc 2s]
+
+PokerStars Hand #o25of7kjaXc-0103: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15693s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1280000 in chips)
+Seat 2: SANDRO (3615000 in chips)
+Seat 3: MAJOR (4170000 in chips)
+Seat 4: PHUONG (2755000 in chips)
+PHUONG: posts the ante 100000
+MAJOR: posts small blind 50000
+PHUONG: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DUSTIN [9s 2s]
+Dealt to SANDRO [Ks 5h]
+Dealt to MAJOR [3h 3c]
+Dealt to PHUONG [Qh 2h]
+DUSTIN: folds
+SANDRO: folds
+MAJOR: calls 50000
+PHUONG: checks
+*** FLOP *** [8s Tc Kh]
+MAJOR: checks
+PHUONG: bets 125000
+MAJOR: calls 125000
+*** TURN *** [8s Tc Kh] [6h]
+MAJOR: checks
+PHUONG: checks
+MAJOR: bets 150
+PHUONG: folds
+*** SUMMARY ***
+Board [8s Tc Kh 6h]
+Seat 1: DUSTIN showed [9s 2s]
+Seat 2: SANDRO showed [Ks 5h]
+Seat 3: MAJOR showed [3h 3c]
+Seat 4: PHUONG showed [Qh 2h]
+
+PokerStars Hand #o25of7kjaXc-0104: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (50000/100000) - video 15904s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (3615000 in chips)
+Seat 2: MAJOR (4495000 in chips)
+Seat 3: PHUONG (2430000 in chips)
+Seat 4: DUSTIN (1280000 in chips)
+DUSTIN: posts the ante 100000
+PHUONG: posts small blind 50000
+DUSTIN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SANDRO [8c 7c]
+Dealt to MAJOR [Kc 3c]
+Dealt to PHUONG [Ad Qc]
+Dealt to DUSTIN [Ac Tc]
+SANDRO: folds
+MAJOR: raises 250000 to 250000
+PHUONG: raises 775000 to 775000
+DUSTIN: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [8c 7c]
+Seat 2: MAJOR showed [Kc 3c]
+Seat 3: PHUONG showed [Ad Qc]
+Seat 4: DUSTIN showed [Ac Tc]
+
+PokerStars Hand #o25of7kjaXc-0105: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 16929s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (4250000 in chips)
+Seat 2: PHUONG (2900000 in chips)
+Seat 3: DUSTIN (1075000 in chips)
+Seat 4: SANDRO (3600000 in chips)
+SANDRO: posts the ante 125000
+DUSTIN: posts small blind 75000
+SANDRO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MAJOR [9s 2c]
+Dealt to PHUONG [9c 2s]
+Dealt to DUSTIN [8s 7c]
+Dealt to SANDRO [Ts 7s]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [9s 2c]
+Seat 2: PHUONG showed [9c 2s]
+Seat 3: DUSTIN showed [8s 7c]
+Seat 4: SANDRO showed [Ts 7s]
+
+PokerStars Hand #o25of7kjaXc-0106: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 16983s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (2900000 in chips)
+Seat 2: DUSTIN (1000000 in chips)
+Seat 3: SANDRO (3675000 in chips)
+Seat 4: MAJOR (4250000 in chips)
+MAJOR: posts the ante 125000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PHUONG [Qd Th]
+Dealt to DUSTIN [9h 5h]
+Dealt to SANDRO [7h 3s]
+Dealt to MAJOR [4h 2s]
+PHUONG: raises 275000 to 275000
+DUSTIN: folds
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Qd Th]
+Seat 2: DUSTIN showed [9h 5h]
+Seat 3: SANDRO showed [7h 3s]
+Seat 4: MAJOR showed [4h 2s]
+
+PokerStars Hand #o25of7kjaXc-0107: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17045s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1000000 in chips)
+Seat 2: SANDRO (3600000 in chips)
+Seat 3: MAJOR (4000000 in chips)
+Seat 4: PHUONG (3225000 in chips)
+PHUONG: posts the ante 125000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to DUSTIN [As 5c]
+Dealt to SANDRO [Jc 4c]
+Dealt to MAJOR [7d 3s]
+Dealt to PHUONG [9d 6d]
+DUSTIN: raises 1000000 to 1000000 and is all-in
+SANDRO: folds
+MAJOR: folds
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: DUSTIN showed [As 5c]
+Seat 2: SANDRO showed [Jc 4c]
+Seat 3: MAJOR showed [7d 3s]
+Seat 4: PHUONG showed [9d 6d]
+
+PokerStars Hand #o25of7kjaXc-0108: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17111s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (3600000 in chips)
+Seat 2: MAJOR (3925000 in chips)
+Seat 3: PHUONG (2975000 in chips)
+Seat 4: DUSTIN (1325000 in chips)
+DUSTIN: posts the ante 125000
+PHUONG: posts small blind 75000
+DUSTIN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SANDRO [Kc 4c]
+Dealt to MAJOR [Jc 7h]
+Dealt to PHUONG [5c 2d]
+Dealt to DUSTIN [Qh 4d]
+SANDRO: folds
+MAJOR: folds
+PHUONG: calls 50000
+DUSTIN: checks
+*** FLOP *** [As Ad 7s]
+PHUONG: checks
+DUSTIN: checks
+*** TURN *** [As Ad 7s] [9s]
+PHUONG: bets 175000
+DUSTIN: folds
+*** SUMMARY ***
+Board [As Ad 7s 9s]
+Seat 1: SANDRO showed [Kc 4c]
+Seat 2: MAJOR showed [Jc 7h]
+Seat 3: PHUONG showed [5c 2d]
+Seat 4: DUSTIN showed [Qh 4d]
+
+PokerStars Hand #o25of7kjaXc-0109: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17204s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (3925000 in chips)
+Seat 2: PHUONG (3225000 in chips)
+Seat 3: DUSTIN (1075000 in chips)
+Seat 4: SANDRO (3600000 in chips)
+SANDRO: posts the ante 125000
+DUSTIN: posts small blind 75000
+SANDRO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MAJOR [As 2c]
+Dealt to PHUONG [7s 5h]
+Dealt to DUSTIN [Ad Th]
+Dealt to SANDRO [Ts 5s]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: raises 475000 to 475000
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [As 2c]
+Seat 2: PHUONG showed [7s 5h]
+Seat 3: DUSTIN showed [Ad Th]
+Seat 4: SANDRO showed [Ts 5s]
+
+PokerStars Hand #o25of7kjaXc-0110: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17284s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (3225000 in chips)
+Seat 2: DUSTIN (1325000 in chips)
+Seat 3: SANDRO (3350000 in chips)
+Seat 4: MAJOR (3925000 in chips)
+MAJOR: posts the ante 125000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PHUONG [Kh Kc]
+Dealt to DUSTIN [Ah 6d]
+Dealt to SANDRO [9d 3h]
+Dealt to MAJOR [9h 8h]
+PHUONG: raises 275000 to 275000
+DUSTIN: folds
+SANDRO: folds
+MAJOR: calls 150000
+*** FLOP *** [2s 4h Qd]
+MAJOR: checks
+PHUONG: bets 200000
+MAJOR: folds
+*** SUMMARY ***
+Board [2s 4h Qd]
+Seat 1: PHUONG showed [Kh Kc]
+Seat 2: DUSTIN showed [Ah 6d]
+Seat 3: SANDRO showed [9d 3h]
+Seat 4: MAJOR showed [9h 8h]
+
+PokerStars Hand #o25of7kjaXc-0111: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17379s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1325000 in chips)
+Seat 2: SANDRO (3275000 in chips)
+Seat 3: MAJOR (3525000 in chips)
+Seat 4: PHUONG (3700000 in chips)
+PHUONG: posts the ante 125000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Kh 2d]
+Dealt to SANDRO [Th 9d]
+Dealt to MAJOR [Td 5h]
+Dealt to PHUONG [Qh 8h]
+DUSTIN: folds
+SANDRO: raises 250000 to 250000
+MAJOR: folds
+PHUONG: calls 125000
+*** FLOP *** [4s 7s Ts]
+PHUONG: checks
+SANDRO: checks
+*** TURN *** [4s 7s Ts] [As]
+PHUONG: bets 275000
+SANDRO: folds
+*** SUMMARY ***
+Board [4s 7s Ts As]
+Seat 1: DUSTIN showed [Kh 2d]
+Seat 2: SANDRO showed [Th 9d]
+Seat 3: MAJOR showed [Td 5h]
+Seat 4: PHUONG showed [Qh 8h]
+
+PokerStars Hand #o25of7kjaXc-0112: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17522s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: SANDRO (3025000 in chips)
+Seat 2: MAJOR (3450000 in chips)
+Seat 3: PHUONG (4025000 in chips)
+Seat 4: DUSTIN (1325000 in chips)
+DUSTIN: posts the ante 125000
+PHUONG: posts small blind 75000
+DUSTIN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SANDRO [9h 3s]
+Dealt to MAJOR [Ac 2s]
+Dealt to PHUONG [Jh 4c]
+Dealt to DUSTIN [Qs 7h]
+SANDRO: folds
+MAJOR: folds
+PHUONG: calls 50000
+DUSTIN: checks
+*** FLOP *** [3h Qd 5h]
+PHUONG: checks
+DUSTIN: bets 150000
+PHUONG: folds
+*** SUMMARY ***
+Board [3h Qd 5h]
+Seat 1: SANDRO showed [9h 3s]
+Seat 2: MAJOR showed [Ac 2s]
+Seat 3: PHUONG showed [Jh 4c]
+Seat 4: DUSTIN showed [Qs 7h]
+
+PokerStars Hand #o25of7kjaXc-0113: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17628s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (3450000 in chips)
+Seat 2: PHUONG (3900000 in chips)
+Seat 3: DUSTIN (1450000 in chips)
+Seat 4: SANDRO (3025000 in chips)
+SANDRO: posts the ante 125000
+DUSTIN: posts small blind 75000
+SANDRO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MAJOR [9c 4c]
+Dealt to PHUONG [Kc 2s]
+Dealt to DUSTIN [8s 4h]
+Dealt to SANDRO [Ad Ts]
+MAJOR: folds
+PHUONG: folds
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [9c 4c]
+Seat 2: PHUONG showed [Kc 2s]
+Seat 3: DUSTIN showed [8s 4h]
+Seat 4: SANDRO showed [Ad Ts]
+
+PokerStars Hand #o25of7kjaXc-0114: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17681s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: PHUONG (3900000 in chips)
+Seat 2: DUSTIN (1375000 in chips)
+Seat 3: SANDRO (3100000 in chips)
+Seat 4: MAJOR (3450000 in chips)
+MAJOR: posts the ante 125000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PHUONG [Js 4h]
+Dealt to DUSTIN [Qs 2d]
+Dealt to SANDRO [Kc 8c]
+Dealt to MAJOR [5h 2s]
+PHUONG: folds
+DUSTIN: folds
+SANDRO: raises 275000 to 275000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Js 4h]
+Seat 2: DUSTIN showed [Qs 2d]
+Seat 3: SANDRO showed [Kc 8c]
+Seat 4: MAJOR showed [5h 2s]
+
+PokerStars Hand #o25of7kjaXc-0115: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 17749s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DUSTIN (1375000 in chips)
+Seat 2: SANDRO (3350000 in chips)
+Seat 3: MAJOR (3200000 in chips)
+Seat 4: PHUONG (3900000 in chips)
+PHUONG: posts the ante 125000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to DUSTIN [9s 9h]
+Dealt to SANDRO [Jd 2c]
+Dealt to MAJOR [Ks 2s]
+Dealt to PHUONG [Js Ts]
+DUSTIN: raises 500000 to 500000
+SANDRO: folds
+MAJOR: folds
+PHUONG: calls 375000
+*** FLOP *** [Jc 6d 6c]
+PHUONG: checks
+DUSTIN: bets 300000
+PHUONG: raises 3275000 to 3275000 and is all-in
+DUSTIN: folds
+*** SUMMARY ***
+Board [Jc 6d 6c]
+Seat 1: DUSTIN showed [9s 9h]
+Seat 2: SANDRO showed [Jd 2c]
+Seat 3: MAJOR showed [Ks 2s]
+Seat 4: PHUONG showed [Js Ts]
+
+PokerStars Hand #o25of7kjaXc-0116: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 18064s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: MAJOR (3125000 in chips)
+Seat 2: PHUONG (4700000 in chips)
+Seat 3: DUSTIN (200000 in chips)
+Seat 4: SANDRO (3800000 in chips)
+SANDRO: posts the ante 125000
+DUSTIN: posts small blind 75000
+SANDRO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MAJOR [Qh 4s]
+Dealt to PHUONG [As 8d]
+Dealt to DUSTIN [Td 9s]
+Dealt to SANDRO [Ks 3h]
+MAJOR: folds
+PHUONG: raises 350000 to 350000
+DUSTIN: calls 125000 and is all-in
+SANDRO: folds
+*** FLOP *** [8s 3d 5c]
+*** TURN *** [8s 3d 5c] [Ac]
+*** RIVER *** [8s 3d 5c Ac] [Qc]
+*** SUMMARY ***
+Board [8s 3d 5c Ac Qc]
+Seat 1: MAJOR showed [Qh 4s]
+Seat 2: PHUONG showed [As 8d]
+Seat 3: DUSTIN showed [Td 9s]
+Seat 4: SANDRO showed [Ks 3h]
+
+PokerStars Hand #o25of7kjaXc-0117: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 18534s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2450000 in chips)
+Seat 2: PHUONG (3900000 in chips)
+Seat 3: SANDRO (5475000 in chips)
+SANDRO: posts the ante 125000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to MAJOR [Qh 4c]
+Dealt to PHUONG [7h 7c]
+Dealt to SANDRO [8s 3h]
+MAJOR: folds
+PHUONG: raises 375000 to 375000
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Qh 4c]
+Seat 2: PHUONG showed [7h 7c]
+Seat 3: SANDRO showed [8s 3h]
+
+PokerStars Hand #o25of7kjaXc-0118: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 18752s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (4800000 in chips)
+Seat 2: MAJOR (2875000 in chips)
+Seat 3: PHUONG (4150000 in chips)
+PHUONG: posts the ante 125000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SANDRO [6d 2c]
+Dealt to MAJOR [Qd 9h]
+Dealt to PHUONG [Tc 2d]
+SANDRO: folds
+MAJOR: calls 50000
+PHUONG: checks
+*** FLOP *** [Ah Jc 7c]
+MAJOR: checks
+PHUONG: bets 150000
+MAJOR: folds
+*** SUMMARY ***
+Board [Ah Jc 7c]
+Seat 1: SANDRO showed [6d 2c]
+Seat 2: MAJOR showed [Qd 9h]
+Seat 3: PHUONG showed [Tc 2d]
+
+PokerStars Hand #o25of7kjaXc-0120: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 19170s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (4800000 in chips)
+Seat 2: SANDRO (3950000 in chips)
+Seat 3: MAJOR (3075000 in chips)
+MAJOR: posts the ante 125000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to PHUONG [Tc 3d]
+Dealt to SANDRO [Qd 7d]
+Dealt to MAJOR [Td 7s]
+PHUONG: folds
+SANDRO: calls 50000
+MAJOR: checks
+*** FLOP *** [7c Jd 2c]
+SANDRO: checks
+MAJOR: bets 250000
+SANDRO: calls 250000
+*** TURN *** [7c Jd 2c] [2d]
+SANDRO: checks
+MAJOR: checks
+SANDRO: bets 550000
+MAJOR: folds
+*** RIVER *** [7c Jd 2c 2d] [Ad]
+*** SUMMARY ***
+Board [7c Jd 2c 2d Ad]
+Seat 1: PHUONG showed [Tc 3d]
+Seat 2: SANDRO showed [Qd 7d]
+Seat 3: MAJOR showed [Td 7s]
+
+PokerStars Hand #o25of7kjaXc-0121: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/125000) - video 19322s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (4450000 in chips)
+Seat 2: MAJOR (2575000 in chips)
+Seat 3: PHUONG (4800000 in chips)
+PHUONG: posts the ante 125000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SANDRO [5h 4d]
+Dealt to MAJOR [Jc 9s]
+Dealt to PHUONG [Qc 9d]
+SANDRO: folds
+MAJOR: calls 50000
+PHUONG: checks
+*** FLOP *** [6s 8h Js]
+MAJOR: bets 200000
+PHUONG: calls 200000
+*** TURN *** [6s 8h Js] [8c]
+MAJOR: bets 500000
+PHUONG: folds
+*** SUMMARY ***
+Board [6s 8h Js 8c]
+Seat 1: SANDRO showed [5h 4d]
+Seat 2: MAJOR showed [Jc 9s]
+Seat 3: PHUONG showed [Qc 9d]
+
+PokerStars Hand #o25of7kjaXc-0122: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 19443s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (3025000 in chips)
+Seat 2: PHUONG (4350000 in chips)
+Seat 3: SANDRO (4450000 in chips)
+SANDRO: posts the ante 150000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ah 3d]
+Dealt to PHUONG [9s 9h]
+Dealt to SANDRO [Kd 7h]
+MAJOR: raises 475000 to 475000
+PHUONG: raises 4350000 to 4350000 and is all-in
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ah 3d]
+Seat 2: PHUONG showed [9s 9h]
+Seat 3: SANDRO showed [Kd 7h]
+
+PokerStars Hand #o25of7kjaXc-0123: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 19624s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (5125000 in chips)
+Seat 2: SANDRO (4150000 in chips)
+Seat 3: MAJOR (2550000 in chips)
+MAJOR: posts the ante 150000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHUONG [Ks 8c]
+Dealt to SANDRO [6h 6d]
+Dealt to MAJOR [Ac 9s]
+PHUONG: raises 350000 to 350000
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Ks 8c]
+Seat 2: SANDRO showed [6h 6d]
+Seat 3: MAJOR showed [Ac 9s]
+
+PokerStars Hand #o25of7kjaXc-0124: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 19740s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (4075000 in chips)
+Seat 2: MAJOR (2250000 in chips)
+Seat 3: PHUONG (5500000 in chips)
+PHUONG: posts the ante 150000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SANDRO [Tc 8s]
+Dealt to MAJOR [7s 4s]
+Dealt to PHUONG [Kc 4h]
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [Tc 8s]
+Seat 2: MAJOR showed [7s 4s]
+Seat 3: PHUONG showed [Kc 4h]
+
+PokerStars Hand #o25of7kjaXc-0125: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 19780s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2175000 in chips)
+Seat 2: PHUONG (5575000 in chips)
+Seat 3: SANDRO (4075000 in chips)
+SANDRO: posts the ante 150000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ac Ks]
+Dealt to PHUONG [7d 6d]
+Dealt to SANDRO [5h 3d]
+MAJOR: raises 2175000 to 2175000 and is all-in
+PHUONG: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ac Ks]
+Seat 2: PHUONG showed [7d 6d]
+Seat 3: SANDRO showed [5h 3d]
+
+PokerStars Hand #o25of7kjaXc-0126: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 19839s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (5500000 in chips)
+Seat 2: SANDRO (3775000 in chips)
+Seat 3: MAJOR (2550000 in chips)
+MAJOR: posts the ante 150000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHUONG [9s 6h]
+Dealt to SANDRO [5h 5d]
+Dealt to MAJOR [Ks 7d]
+PHUONG: folds
+SANDRO: calls 75000
+MAJOR: checks
+*** FLOP *** [9c 7c Js]
+SANDRO: checks
+MAJOR: checks
+*** TURN *** [9c 7c Js] [9h]
+SANDRO: checks
+MAJOR: checks
+*** SUMMARY ***
+Board [9c 7c Js 9h]
+Seat 1: PHUONG showed [9s 6h]
+Seat 2: SANDRO showed [5h 5d]
+Seat 3: MAJOR showed [Ks 7d]
+
+PokerStars Hand #o25of7kjaXc-0127: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 20106s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2625000 in chips)
+Seat 2: PHUONG (6325000 in chips)
+Seat 3: SANDRO (2875000 in chips)
+SANDRO: posts the ante 150000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ac 4s]
+Dealt to PHUONG [Ad 9d]
+Dealt to SANDRO [7c 2h]
+MAJOR: folds
+PHUONG: raises 375000 to 375000
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ac 4s]
+Seat 2: PHUONG showed [Ad 9d]
+Seat 3: SANDRO showed [7c 2h]
+
+PokerStars Hand #o25of7kjaXc-0128: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 20160s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (6625000 in chips)
+Seat 2: SANDRO (2575000 in chips)
+Seat 3: MAJOR (2625000 in chips)
+MAJOR: posts the ante 150000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHUONG [Qs Jc]
+Dealt to SANDRO [Tc 4d]
+Dealt to MAJOR [Kd 6c]
+PHUONG: raises 300000 to 300000
+SANDRO: folds
+MAJOR: calls 150000
+*** FLOP *** [Ah 4h 9d]
+MAJOR: checks
+PHUONG: bets 250000
+MAJOR: folds
+*** SUMMARY ***
+Board [Ah 4h 9d]
+Seat 1: PHUONG showed [Qs Jc]
+Seat 2: SANDRO showed [Tc 4d]
+Seat 3: MAJOR showed [Kd 6c]
+
+PokerStars Hand #o25of7kjaXc-0129: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 20261s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (2500000 in chips)
+Seat 2: MAJOR (2175000 in chips)
+Seat 3: PHUONG (7150000 in chips)
+PHUONG: posts the ante 150000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SANDRO [Qs 3c]
+Dealt to MAJOR [Th 3h]
+Dealt to PHUONG [Jc 2d]
+SANDRO: folds
+MAJOR: calls 75000
+PHUONG: checks
+*** FLOP *** [Ts Qd 7h]
+MAJOR: bets 2025000 and is all-in
+PHUONG: folds
+*** SUMMARY ***
+Board [Ts Qd 7h]
+Seat 1: SANDRO showed [Qs 3c]
+Seat 2: MAJOR showed [Th 3h]
+Seat 3: PHUONG showed [Jc 2d]
+
+PokerStars Hand #o25of7kjaXc-0130: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 20329s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2475000 in chips)
+Seat 2: PHUONG (6850000 in chips)
+Seat 3: SANDRO (2500000 in chips)
+SANDRO: posts the ante 150000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ac Qd]
+Dealt to PHUONG [Kd 4h]
+Dealt to SANDRO [Kc 9c]
+MAJOR: raises 2475000 to 2475000 and is all-in
+PHUONG: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ac Qd]
+Seat 2: PHUONG showed [Kd 4h]
+Seat 3: SANDRO showed [Kc 9c]
+
+PokerStars Hand #o25of7kjaXc-0131: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 20430s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (6775000 in chips)
+Seat 2: SANDRO (2200000 in chips)
+Seat 3: MAJOR (2850000 in chips)
+MAJOR: posts the ante 150000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHUONG [4h 2c]
+Dealt to SANDRO [Jh 3c]
+Dealt to MAJOR [Jc 7c]
+PHUONG: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [4h 2c]
+Seat 2: SANDRO showed [Jh 3c]
+Seat 3: MAJOR showed [Jc 7c]
+
+PokerStars Hand #o25of7kjaXc-0132: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 20478s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (2125000 in chips)
+Seat 2: MAJOR (2925000 in chips)
+Seat 3: PHUONG (6775000 in chips)
+PHUONG: posts the ante 150000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SANDRO [As Ad]
+Dealt to MAJOR [Jh Jc]
+Dealt to PHUONG [Th 3c]
+SANDRO: raises 400000 to 400000
+MAJOR: calls 325000
+PHUONG: folds
+SANDRO: raises 2125000 to 2125000 and is all-in
+MAJOR: calls 1725000
+*** FLOP *** [7c 8d 5h]
+*** TURN *** [7c 8d 5h] [5s]
+*** RIVER *** [7c 8d 5h 5s] [Ts]
+*** SUMMARY ***
+Board [7c 8d 5h 5s Ts]
+Seat 1: SANDRO showed [As Ad]
+Seat 2: MAJOR showed [Jh Jc]
+Seat 3: PHUONG showed [Th 3c]
+
+PokerStars Hand #o25of7kjaXc-0133: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 20653s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (800000 in chips)
+Seat 2: PHUONG (6475000 in chips)
+Seat 3: SANDRO (4550000 in chips)
+SANDRO: posts the ante 150000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ts 2h]
+Dealt to PHUONG [Jh 5s]
+Dealt to SANDRO [7c 4c]
+MAJOR: folds
+PHUONG: calls 75000
+SANDRO: checks
+PHUONG: checks
+PHUONG: raises 450000 to 450000
+SANDRO: raises 1000000 to 1000000
+PHUONG: calls 550000
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ts 2h]
+Seat 2: PHUONG showed [Jh 5s]
+Seat 3: SANDRO showed [7c 4c]
+
+PokerStars Hand #o25of7kjaXc-0134: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 21015s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (5775000 in chips)
+Seat 2: MAJOR (1525000 in chips)
+Seat 3: PHUONG (4525000 in chips)
+PHUONG: posts the ante 150000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SANDRO [9d 9c]
+Dealt to MAJOR [9s 3h]
+Dealt to PHUONG [5d 4s]
+SANDRO: raises 350000 to 350000
+MAJOR: folds
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [9d 9c]
+Seat 2: MAJOR showed [9s 3h]
+Seat 3: PHUONG showed [5d 4s]
+
+PokerStars Hand #o25of7kjaXc-0135: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 21160s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (4525000 in chips)
+Seat 2: SANDRO (5850000 in chips)
+Seat 3: MAJOR (1450000 in chips)
+MAJOR: posts the ante 150000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHUONG [Jd 2c]
+Dealt to SANDRO [8h 4s]
+Dealt to MAJOR [6d 4h]
+PHUONG: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Jd 2c]
+Seat 2: SANDRO showed [8h 4s]
+Seat 3: MAJOR showed [6d 4h]
+
+PokerStars Hand #o25of7kjaXc-0136: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 21212s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (5775000 in chips)
+Seat 2: MAJOR (1525000 in chips)
+Seat 3: PHUONG (4525000 in chips)
+PHUONG: posts the ante 150000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SANDRO [As Jh]
+Dealt to MAJOR [Ah 9s]
+Dealt to PHUONG [Ac Kd]
+SANDRO: raises 400000 to 400000
+MAJOR: folds
+PHUONG: raises 1150000 to 1150000
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [As Jh]
+Seat 2: MAJOR showed [Ah 9s]
+Seat 3: PHUONG showed [Ac Kd]
+
+PokerStars Hand #o25of7kjaXc-0137: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 21351s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (1450000 in chips)
+Seat 2: PHUONG (5000000 in chips)
+Seat 3: SANDRO (5375000 in chips)
+SANDRO: posts the ante 150000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ac 8h]
+Dealt to PHUONG [Qc Th]
+Dealt to SANDRO [7d 2d]
+MAJOR: raises 1450000 to 1450000 and is all-in
+PHUONG: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ac 8h]
+Seat 2: PHUONG showed [Qc Th]
+Seat 3: SANDRO showed [7d 2d]
+
+PokerStars Hand #o25of7kjaXc-0138: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 21422s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (4925000 in chips)
+Seat 2: SANDRO (5075000 in chips)
+Seat 3: MAJOR (1825000 in chips)
+MAJOR: posts the ante 150000
+SANDRO: posts small blind 75000
+MAJOR: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PHUONG [7s 7d]
+Dealt to SANDRO [Kh 3h]
+Dealt to MAJOR [Ah 2h]
+PHUONG: raises 375000 to 375000
+SANDRO: folds
+MAJOR: raises 1675000 to 1675000 and is all-in
+PHUONG: calls 1300000
+*** FLOP *** [5s Th 9h]
+*** TURN *** [5s Th 9h] [Ts]
+*** RIVER *** [5s Th 9h Ts] [5h]
+*** SUMMARY ***
+Board [5s Th 9h Ts 5h]
+Seat 1: PHUONG showed [7s 7d]
+Seat 2: SANDRO showed [Kh 3h]
+Seat 3: MAJOR showed [Ah 2h]
+
+PokerStars Hand #o25of7kjaXc-0139: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 21566s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (5000000 in chips)
+Seat 2: MAJOR (3575000 in chips)
+Seat 3: PHUONG (3250000 in chips)
+PHUONG: posts the ante 150000
+MAJOR: posts small blind 75000
+PHUONG: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SANDRO [6d 6c]
+Dealt to MAJOR [9d 8c]
+Dealt to PHUONG [Ad Kd]
+SANDRO: raises 5000000 to 5000000 and is all-in
+MAJOR: folds
+PHUONG: calls 2950000 and is all-in
+*** FLOP *** [3d Tc Qd]
+*** TURN *** [3d Tc Qd] [Qs]
+*** RIVER *** [3d Tc Qd Qs] [4d]
+*** SUMMARY ***
+Board [3d Tc Qd Qs 4d]
+Seat 1: SANDRO showed [6d 6c]
+Seat 2: MAJOR showed [9d 8c]
+Seat 3: PHUONG showed [Ad Kd]
+
+PokerStars Hand #o25of7kjaXc-0140: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (75000/150000) - video 21715s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (3500000 in chips)
+Seat 2: PHUONG (6425000 in chips)
+Seat 3: SANDRO (1900000 in chips)
+SANDRO: posts the ante 150000
+PHUONG: posts small blind 75000
+SANDRO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ad 7h]
+Dealt to PHUONG [Ac Jd]
+Dealt to SANDRO [8d 4s]
+MAJOR: raises 400000 to 400000
+PHUONG: raises 1325000 to 1325000
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ad 7h]
+Seat 2: PHUONG showed [Ac Jd]
+Seat 3: SANDRO showed [8d 4s]
+
+PokerStars Hand #o25of7kjaXc-0141: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 21967s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (3400000 in chips)
+Seat 2: MAJOR (1300000 in chips)
+Seat 3: PHUONG (7125000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SANDRO [7s 4c]
+Dealt to MAJOR [7c 3h]
+Dealt to PHUONG [5s 5d]
+SANDRO: folds
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [7s 4c]
+Seat 2: MAJOR showed [7c 3h]
+Seat 3: PHUONG showed [5s 5d]
+
+PokerStars Hand #o25of7kjaXc-0142: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 22010s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (1200000 in chips)
+Seat 2: PHUONG (7225000 in chips)
+Seat 3: SANDRO (3400000 in chips)
+SANDRO: posts the ante 200000
+PHUONG: posts small blind 100000
+SANDRO: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [Kh 9c]
+Dealt to PHUONG [4d 2h]
+Dealt to SANDRO [Ts 8c]
+MAJOR: raises 1200000 to 1200000 and is all-in
+PHUONG: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Kh 9c]
+Seat 2: PHUONG showed [4d 2h]
+Seat 3: SANDRO showed [Ts 8c]
+
+PokerStars Hand #o25of7kjaXc-0144: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 22188s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (2800000 in chips)
+Seat 2: MAJOR (1900000 in chips)
+Seat 3: PHUONG (7125000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SANDRO [Qc Th]
+Dealt to MAJOR [Qd 9h]
+Dealt to PHUONG [6c 3h]
+SANDRO: folds
+MAJOR: raises 1900000 to 1900000 and is all-in
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: SANDRO showed [Qc Th]
+Seat 2: MAJOR showed [Qd 9h]
+Seat 3: PHUONG showed [6c 3h]
+
+PokerStars Hand #o25of7kjaXc-0145: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 22261s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2300000 in chips)
+Seat 2: PHUONG (6725000 in chips)
+Seat 3: SANDRO (2800000 in chips)
+SANDRO: posts the ante 200000
+PHUONG: posts small blind 100000
+SANDRO: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ts 2d]
+Dealt to PHUONG [Td 8h]
+Dealt to SANDRO [Qc 9d]
+MAJOR: folds
+PHUONG: calls 100000
+SANDRO: checks
+*** FLOP *** [3c 8d Ah]
+*** SUMMARY ***
+Board [3c 8d Ah]
+Seat 1: MAJOR showed [Ts 2d]
+Seat 2: PHUONG showed [Td 8h]
+Seat 3: SANDRO showed [Qc 9d]
+
+PokerStars Hand #o25of7kjaXc-0146: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 22336s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (7125000 in chips)
+Seat 2: SANDRO (2400000 in chips)
+Seat 3: MAJOR (2300000 in chips)
+MAJOR: posts the ante 200000
+SANDRO: posts small blind 100000
+MAJOR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHUONG [Th 3d]
+Dealt to SANDRO [Td 6h]
+Dealt to MAJOR [Ts 5d]
+PHUONG: folds
+SANDRO: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Th 3d]
+Seat 2: SANDRO showed [Td 6h]
+Seat 3: MAJOR showed [Ts 5d]
+
+PokerStars Hand #o25of7kjaXc-0147: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 22381s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: SANDRO (2300000 in chips)
+Seat 2: MAJOR (2400000 in chips)
+Seat 3: PHUONG (7125000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [Js Td]
+Dealt to PHUONG [Ks 3h]
+SANDRO: folds
+MAJOR: calls 100000
+PHUONG: checks
+*** FLOP *** [8d 5h Kh]
+MAJOR: checks
+PHUONG: bets 225000
+MAJOR: folds
+*** SUMMARY ***
+Board [8d 5h Kh]
+Seat 1: SANDRO
+Seat 2: MAJOR showed [Js Td]
+Seat 3: PHUONG showed [Ks 3h]
+
+PokerStars Hand #o25of7kjaXc-0149: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 22550s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (7725000 in chips)
+Seat 2: SANDRO (1900000 in chips)
+Seat 3: MAJOR (2200000 in chips)
+MAJOR: posts the ante 200000
+SANDRO: posts small blind 100000
+MAJOR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHUONG [7c 3s]
+Dealt to SANDRO [Ac Tc]
+Dealt to MAJOR [Qc Jc]
+PHUONG: folds
+SANDRO: raises 1900000 to 1900000 and is all-in
+MAJOR: calls 1700000
+*** FLOP *** [7h Qs 9c]
+*** TURN *** [7h Qs 9c] [3c]
+*** SUMMARY ***
+Board [7h Qs 9c 3c]
+Seat 1: PHUONG showed [7c 3s]
+Seat 2: SANDRO showed [Ac Tc]
+Seat 3: MAJOR showed [Qc Jc]
+
+PokerStars Hand #o25of7kjaXc-0150: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 22975s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (4100000 in chips)
+Seat 2: PHUONG (7725000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ts 9h]
+Dealt to PHUONG [Ah Ks]
+MAJOR: calls 100000
+PHUONG: raises 775000 to 775000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ts 9h]
+Seat 2: PHUONG showed [Ah Ks]
+
+PokerStars Hand #o25of7kjaXc-0151: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 23038s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (7925000 in chips)
+Seat 2: MAJOR (3900000 in chips)
+MAJOR: posts the ante 200000
+PHUONG: posts small blind 100000
+MAJOR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHUONG [Kh Jh]
+Dealt to MAJOR [Tc 4s]
+PHUONG: raises 550000 to 550000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Kh Jh]
+Seat 2: MAJOR showed [Tc 4s]
+
+PokerStars Hand #o25of7kjaXc-0153: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 23238s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (4100000 in chips)
+Seat 2: PHUONG (7725000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [Qh 3h]
+Dealt to PHUONG [As Qc]
+MAJOR: calls 100000
+PHUONG: raises 625000 to 625000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Qh 3h]
+Seat 2: PHUONG showed [As Qc]
+
+PokerStars Hand #o25of7kjaXc-0154: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 23292s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (7925000 in chips)
+Seat 2: MAJOR (3900000 in chips)
+MAJOR: posts the ante 200000
+PHUONG: posts small blind 100000
+MAJOR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHUONG [As 3h]
+Dealt to MAJOR [Qs 5h]
+PHUONG: raises 500000 to 500000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [As 3h]
+Seat 2: MAJOR showed [Qs 5h]
+
+PokerStars Hand #o25of7kjaXc-0156: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 23497s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2900000 in chips)
+Seat 2: PHUONG (8925000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [Js 3s]
+Dealt to PHUONG [8d 4d]
+MAJOR: calls 100000
+PHUONG: checks
+*** FLOP *** [9c 2d 5d]
+PHUONG: bets 250000
+MAJOR: folds
+*** SUMMARY ***
+Board [9c 2d 5d]
+Seat 1: MAJOR showed [Js 3s]
+Seat 2: PHUONG showed [8d 4d]
+
+PokerStars Hand #o25of7kjaXc-0157: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 23594s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (9125000 in chips)
+Seat 2: MAJOR (2700000 in chips)
+MAJOR: posts the ante 200000
+PHUONG: posts small blind 100000
+MAJOR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHUONG [Qs Td]
+Dealt to MAJOR [8h 3h]
+PHUONG: raises 550000 to 550000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Qs Td]
+Seat 2: MAJOR showed [8h 3h]
+
+PokerStars Hand #o25of7kjaXc-0158: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 23651s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2300000 in chips)
+Seat 2: PHUONG (9525000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [Qc 4c]
+Dealt to PHUONG [7c 3h]
+MAJOR: raises 2300000 to 2300000 and is all-in
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Qc 4c]
+Seat 2: PHUONG showed [7c 3h]
+
+PokerStars Hand #o25of7kjaXc-0159: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 23689s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (9125000 in chips)
+Seat 2: MAJOR (2700000 in chips)
+MAJOR: posts the ante 200000
+PHUONG: posts small blind 100000
+MAJOR: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to PHUONG [Kh 6h]
+Dealt to MAJOR [7h 2s]
+PHUONG: raises 600000 to 600000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Kh 6h]
+Seat 2: MAJOR showed [7h 2s]
+
+PokerStars Hand #o25of7kjaXc-0162: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (100000/200000) - video 24407s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (6150000 in chips)
+Seat 2: PHUONG (5675000 in chips)
+PHUONG: posts the ante 200000
+MAJOR: posts small blind 100000
+PHUONG: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MAJOR [9c 6d]
+Dealt to PHUONG [7c 2h]
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [9c 6d]
+Seat 2: PHUONG showed [7c 2h]
+
+PokerStars Hand #o25of7kjaXc-0163: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 24444s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (5775000 in chips)
+Seat 2: MAJOR (6050000 in chips)
+MAJOR: posts the ante 250000
+PHUONG: posts small blind 125000
+MAJOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHUONG [Js 3d]
+Dealt to MAJOR [Ah 3h]
+PHUONG: calls 125000
+MAJOR: raises 5800000 to 5800000 and is all-in
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Js 3d]
+Seat 2: MAJOR showed [Ah 3h]
+
+PokerStars Hand #o25of7kjaXc-0164: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 24552s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (6300000 in chips)
+Seat 2: PHUONG (5525000 in chips)
+PHUONG: posts the ante 250000
+MAJOR: posts small blind 125000
+PHUONG: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MAJOR [Jd 2s]
+Dealt to PHUONG [8s 8h]
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Jd 2s]
+Seat 2: PHUONG showed [8s 8h]
+
+PokerStars Hand #o25of7kjaXc-0166: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 24747s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (5275000 in chips)
+Seat 2: PHUONG (6550000 in chips)
+PHUONG: posts the ante 250000
+MAJOR: posts small blind 125000
+PHUONG: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MAJOR [Ad 5c]
+Dealt to PHUONG [Kh Qh]
+MAJOR: raises 625000 to 625000
+PHUONG: raises 6300000 to 6300000 and is all-in
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Ad 5c]
+Seat 2: PHUONG showed [Kh Qh]
+
+PokerStars Hand #o25of7kjaXc-0167: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 24840s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (7175000 in chips)
+Seat 2: MAJOR (4650000 in chips)
+MAJOR: posts the ante 250000
+PHUONG: posts small blind 125000
+MAJOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHUONG [Jh 2c]
+Dealt to MAJOR [Jd Td]
+PHUONG: calls 125000
+MAJOR: raises 4400000 to 4400000 and is all-in
+PHUONG: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Jh 2c]
+Seat 2: MAJOR showed [Jd Td]
+
+PokerStars Hand #o25of7kjaXc-0168: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 24919s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (7175000 in chips)
+Seat 2: MAJOR (4650000 in chips)
+MAJOR: posts the ante 250000
+PHUONG: posts small blind 125000
+MAJOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHUONG [Kd 7h]
+Dealt to MAJOR [Qc 2s]
+PHUONG: raises 7175000 to 7175000 and is all-in
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Kd 7h]
+Seat 2: MAJOR showed [Qc 2s]
+
+PokerStars Hand #o25of7kjaXc-0169: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 24959s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (4150000 in chips)
+Seat 2: PHUONG (7675000 in chips)
+PHUONG: posts the ante 250000
+MAJOR: posts small blind 125000
+PHUONG: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MAJOR [Qh 4c]
+Dealt to PHUONG [Kh 3d]
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Qh 4c]
+Seat 2: PHUONG showed [Kh 3d]
+
+PokerStars Hand #o25of7kjaXc-0170: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 24984s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (7800000 in chips)
+Seat 2: MAJOR (4025000 in chips)
+MAJOR: posts the ante 250000
+PHUONG: posts small blind 125000
+MAJOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHUONG [Td Tc]
+Dealt to MAJOR [7h 2c]
+PHUONG: raises 650000 to 650000
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Td Tc]
+Seat 2: MAJOR showed [7h 2c]
+
+PokerStars Hand #o25of7kjaXc-0172: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 25366s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (8675000 in chips)
+Seat 2: MAJOR (3150000 in chips)
+MAJOR: posts the ante 250000
+PHUONG: posts small blind 125000
+MAJOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHUONG [Ks Jc]
+Dealt to MAJOR [Kc 2c]
+PHUONG: raises 8675000 to 8675000 and is all-in
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Ks Jc]
+Seat 2: MAJOR showed [Kc 2c]
+
+PokerStars Hand #o25of7kjaXc-0173: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 25428s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2650000 in chips)
+Seat 2: PHUONG (9175000 in chips)
+PHUONG: posts the ante 250000
+MAJOR: posts small blind 125000
+PHUONG: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MAJOR [Jd 5c]
+Dealt to PHUONG [Td 2d]
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: MAJOR showed [Jd 5c]
+Seat 2: PHUONG showed [Td 2d]
+
+PokerStars Hand #o25of7kjaXc-0174: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 25445s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: PHUONG (9300000 in chips)
+Seat 2: MAJOR (2525000 in chips)
+MAJOR: posts the ante 250000
+PHUONG: posts small blind 125000
+MAJOR: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to PHUONG [Kh Tc]
+Dealt to MAJOR [9h 2c]
+PHUONG: raises 9300000 to 9300000 and is all-in
+MAJOR: folds
+*** SUMMARY ***
+Seat 1: PHUONG showed [Kh Tc]
+Seat 2: MAJOR showed [9h 2c]
+
+PokerStars Hand #o25of7kjaXc-0175: Tournament #1, RunGood and The Golden Expedition Final Table: $300K Guarantee  | November 1, 2026 - Level I (125000/250000) - video 25479s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: MAJOR (2025000 in chips)
+Seat 2: PHUONG (9800000 in chips)
+PHUONG: posts the ante 250000
+MAJOR: posts small blind 125000
+PHUONG: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to MAJOR [8c 6c]
+Dealt to PHUONG [Ad Tc]
+MAJOR: raises 2025000 to 2025000 and is all-in
+PHUONG: calls 1775000
+*** SUMMARY ***
+Seat 1: MAJOR showed [8c 6c]
+Seat 2: PHUONG showed [Ad Tc]
+
