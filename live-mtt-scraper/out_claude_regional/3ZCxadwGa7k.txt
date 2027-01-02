@@ -2139,6 +2139,40 @@ Seat 5: THOMAS showed [Qd 6s]
 Seat 6: PETE showed [Ah 6h]
 Seat 7: TRIP showed [Td 6c]
 
+PokerStars Hand #3ZCxadwGa7k-0051: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (4000/8000) - video 9580s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: CARLOS (196000 in chips)
+Seat 2: RICARDO (595000 in chips)
+Seat 3: ANTWAN (528000 in chips)
+Seat 4: THOMAS (133000 in chips)
+Seat 5: PETE (132000 in chips)
+Seat 6: TRIP (369000 in chips)
+Seat 7: JOHN (234000 in chips)
+JOHN: posts the ante 8000
+TRIP: posts small blind 4000
+JOHN: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to CARLOS [Ad 3c]
+Dealt to RICARDO [Th 6h]
+Dealt to ANTWAN [5h 2s]
+Dealt to PETE [8d 4d]
+Dealt to TRIP [9d 3d]
+Dealt to JOHN [7h 4c]
+CARLOS: folds
+RICARDO: folds
+ANTWAN: folds
+THOMAS: folds
+PETE: folds
+TRIP: folds
+*** SUMMARY ***
+Seat 1: CARLOS showed [Ad 3c]
+Seat 2: RICARDO showed [Th 6h]
+Seat 3: ANTWAN showed [5h 2s]
+Seat 4: THOMAS
+Seat 5: PETE showed [8d 4d]
+Seat 6: TRIP showed [9d 3d]
+Seat 7: JOHN showed [7h 4c]
+
 PokerStars Hand #3ZCxadwGa7k-0052: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (4000/8000) - video 9628s
 Table 'bestbet' 9-max Seat #5 is the button
 Seat 1: RICARDO (595000 in chips)
@@ -3360,7 +3394,7 @@ PokerStars Hand #3ZCxadwGa7k-0084: Tournament #1, Blizzard On The Beach Mystery 
 Table 'bestbet' 9-max Seat #3 is the button
 Seat 1: RICARDO (650000 in chips)
 Seat 2: PHUONG (1183000 in chips)
-Seat 3: TRIP (493000 in chips)
+Seat 3: TRIP (463000 in chips)
 Seat 4: DANNY (407000 in chips)
 Seat 5: JASON (155000 in chips)
 JASON: posts the ante 12000
@@ -6210,6 +6244,47 @@ Seat 5: ANTWAN showed [5s 3h]
 Seat 6: PHUONG showed [8c 2h]
 Seat 7: BRAD showed [9c 4h]
 
+PokerStars Hand #3ZCxadwGa7k-0157: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (15000/30000) - video 29380s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: RICARDO (5705000 in chips)
+Seat 2: JOHN (920000 in chips)
+Seat 3: TRIPP (1050000 in chips)
+Seat 4: ANTWAN (290000 in chips)
+Seat 5: PHUONG (215000 in chips)
+Seat 6: BRAD (360000 in chips)
+Seat 7: JULIAN (645000 in chips)
+JULIAN: posts the ante 30000
+BRAD: posts small blind 15000
+JULIAN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to RICARDO [8h 4c]
+Dealt to JOHN [Kc 5c]
+Dealt to TRIPP [Th 5d]
+Dealt to ANTWAN [7c 2s]
+Dealt to PHUONG [9h 8s]
+Dealt to BRAD [Qc 3d]
+Dealt to JULIAN [6d 4d]
+RICARDO: folds
+JOHN: raises 60000 to 60000
+TRIPP: folds
+ANTWAN: folds
+PHUONG: folds
+BRAD: folds
+JULIAN: calls 30000
+*** FLOP *** [Ac 8c 3h]
+JULIAN: checks
+JOHN: bets 80000
+JULIAN: folds
+*** SUMMARY ***
+Board [Ac 8c 3h]
+Seat 1: RICARDO showed [8h 4c]
+Seat 2: JOHN showed [Kc 5c]
+Seat 3: TRIPP showed [Th 5d]
+Seat 4: ANTWAN showed [7c 2s]
+Seat 5: PHUONG showed [9h 8s]
+Seat 6: BRAD showed [Qc 3d]
+Seat 7: JULIAN showed [6d 4d]
+
 PokerStars Hand #3ZCxadwGa7k-0158: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (15000/30000) - video 29464s
 Table 'bestbet' 9-max Seat #5 is the button
 Seat 1: JOHN (1025000 in chips)
@@ -6218,7 +6293,7 @@ Seat 3: ANTWAN (290000 in chips)
 Seat 4: PHUONG (215000 in chips)
 Seat 5: BRAD (345000 in chips)
 Seat 6: JULIAN (555000 in chips)
-Seat 7: RICARDO (5780000 in chips)
+Seat 7: RICARDO (5705000 in chips)
 RICARDO: posts the ante 30000
 JULIAN: posts small blind 15000
 RICARDO: posts big blind 30000
@@ -6359,6 +6434,38 @@ Seat 4: TRIPP showed [9d 8c]
 Seat 5: ANTWAN showed [8s 3d]
 Seat 6: BRAD showed [Kc Th]
 
+PokerStars Hand #3ZCxadwGa7k-0163: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 30146s
+Table 'bestbet' 9-max Seat #4 is the button
+Seat 1: RICARDO (5570000 in chips)
+Seat 2: JOHN (950000 in chips)
+Seat 3: TRIPP (975000 in chips)
+Seat 4: ANTWAN (210000 in chips)
+Seat 5: BRAD (235000 in chips)
+Seat 6: JULIAN (1245000 in chips)
+JULIAN: posts the ante 40000
+BRAD: posts small blind 20000
+JULIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to RICARDO [Qc 7h]
+Dealt to JOHN [Kh Qd]
+Dealt to TRIPP [9s 5d]
+Dealt to ANTWAN [Jd 5s]
+Dealt to BRAD [Ah 2s]
+Dealt to JULIAN [7d 6h]
+RICARDO: folds
+JOHN: raises 80000 to 80000
+TRIPP: folds
+ANTWAN: folds
+BRAD: folds
+JULIAN: folds
+*** SUMMARY ***
+Seat 1: RICARDO showed [Qc 7h]
+Seat 2: JOHN showed [Kh Qd]
+Seat 3: TRIPP showed [9s 5d]
+Seat 4: ANTWAN showed [Jd 5s]
+Seat 5: BRAD showed [Ah 2s]
+Seat 6: JULIAN showed [7d 6h]
+
 PokerStars Hand #3ZCxadwGa7k-0164: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 30204s
 Table 'bestbet' 9-max Seat #4 is the button
 Seat 1: JOHN (1050000 in chips)
@@ -6366,7 +6473,7 @@ Seat 2: TRIPP (975000 in chips)
 Seat 3: ANTWAN (210000 in chips)
 Seat 4: BRAD (215000 in chips)
 Seat 5: JULIAN (1165000 in chips)
-Seat 6: RICARDO (5670000 in chips)
+Seat 6: RICARDO (5570000 in chips)
 RICARDO: posts the ante 40000
 JULIAN: posts small blind 20000
 RICARDO: posts big blind 40000
@@ -6427,6 +6534,44 @@ Seat 4: JOHN showed [9d 5c]
 Seat 5: TRIPP showed [7d 2c]
 Seat 6: ANTWAN showed [Ts 8h]
 
+PokerStars Hand #3ZCxadwGa7k-0166: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 30766s
+Table 'bestbet' 9-max Seat #4 is the button
+Seat 1: RICARDO (5210000 in chips)
+Seat 2: JOHN (950000 in chips)
+Seat 3: TRIPP (870000 in chips)
+Seat 4: ANTWAN (610000 in chips)
+Seat 5: BRAD (220000 in chips)
+Seat 6: JULIAN (1325000 in chips)
+JULIAN: posts the ante 40000
+BRAD: posts small blind 20000
+JULIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to RICARDO [7c 6c]
+Dealt to JOHN [7h 2d]
+Dealt to TRIPP [Qs Ts]
+Dealt to ANTWAN [Th 5c]
+Dealt to BRAD [Kd Jc]
+Dealt to JULIAN [Ah Td]
+RICARDO: raises 80000 to 80000
+JOHN: folds
+TRIPP: calls 80000
+ANTWAN: folds
+BRAD: raises 220000 to 220000 and is all-in
+JULIAN: folds
+RICARDO: calls 140000
+TRIPP: folds
+*** FLOP *** [Ad 3h Kc]
+*** TURN *** [Ad 3h Kc] [4h]
+*** RIVER *** [Ad 3h Kc 4h] [Ac]
+*** SUMMARY ***
+Board [Ad 3h Kc 4h Ac]
+Seat 1: RICARDO showed [7c 6c]
+Seat 2: JOHN showed [7h 2d]
+Seat 3: TRIPP showed [Qs Ts]
+Seat 4: ANTWAN showed [Th 5c]
+Seat 5: BRAD showed [Kd Jc]
+Seat 6: JULIAN showed [Ah Td]
+
 PokerStars Hand #3ZCxadwGa7k-0167: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 30882s
 Table 'bestbet' 9-max Seat #4 is the button
 Seat 1: JOHN (950000 in chips)
@@ -6434,7 +6579,7 @@ Seat 2: TRIPP (790000 in chips)
 Seat 3: ANTWAN (610000 in chips)
 Seat 4: BRAD (600000 in chips)
 Seat 5: JULIAN (1245000 in chips)
-Seat 6: RICARDO (5090000 in chips)
+Seat 6: RICARDO (4990000 in chips)
 RICARDO: posts the ante 40000
 JULIAN: posts small blind 20000
 RICARDO: posts big blind 40000
@@ -6643,6 +6788,79 @@ Seat 3: TRIPP showed [As Kh]
 Seat 4: ANTWAN showed [Ah 4h]
 Seat 5: BRAD showed [8s 8h]
 Seat 6: JULIAN showed [Td 7d]
+
+PokerStars Hand #3ZCxadwGa7k-0173: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 31476s
+Table 'bestbet' 9-max Seat #4 is the button
+Seat 1: JOHN (730000 in chips)
+Seat 2: TRIPP (865000 in chips)
+Seat 3: ANTWAN (760000 in chips)
+Seat 4: BRAD (595000 in chips)
+Seat 5: JULIAN (695000 in chips)
+Seat 6: RICARDO (5540000 in chips)
+RICARDO: posts the ante 40000
+JULIAN: posts small blind 20000
+RICARDO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JOHN [8d 5c]
+Dealt to TRIPP [Ac 6d]
+Dealt to ANTWAN [Kh Tc]
+Dealt to BRAD [Jd 4c]
+Dealt to JULIAN [Qh 9s]
+Dealt to RICARDO [Ah Jc]
+JOHN: folds
+TRIPP: folds
+ANTWAN: raises 80000 to 80000
+BRAD: folds
+JULIAN: folds
+RICARDO: calls 40000
+*** FLOP *** [8h Td 8s]
+RICARDO: checks
+ANTWAN: bets 80000
+RICARDO: raises 170000 to 170000
+ANTWAN: calls 90000
+*** TURN *** [8h Td 8s] [7d]
+RICARDO: checks
+ANTWAN: bets 175000
+RICARDO: calls 175000
+*** RIVER *** [8h Td 8s 7d] [Ts]
+*** SUMMARY ***
+Board [8h Td 8s 7d Ts]
+Seat 1: JOHN showed [8d 5c]
+Seat 2: TRIPP showed [Ac 6d]
+Seat 3: ANTWAN showed [Kh Tc]
+Seat 4: BRAD showed [Jd 4c]
+Seat 5: JULIAN showed [Qh 9s]
+Seat 6: RICARDO showed [Ah Jc]
+
+PokerStars Hand #3ZCxadwGa7k-0174: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 31673s
+Table 'bestbet' 9-max Seat #4 is the button
+Seat 1: TRIPP (865000 in chips)
+Seat 2: ANTWAN (1245000 in chips)
+Seat 3: BRAD (595000 in chips)
+Seat 4: JULIAN (675000 in chips)
+Seat 5: RICARDO (5075000 in chips)
+Seat 6: JOHN (730000 in chips)
+JOHN: posts the ante 40000
+RICARDO: posts small blind 20000
+JOHN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to TRIPP [Qs 3c]
+Dealt to ANTWAN [Jd 8h]
+Dealt to BRAD [8s 2h]
+Dealt to JULIAN [Jc 4d]
+Dealt to RICARDO [7d 2c]
+TRIPP: folds
+ANTWAN: folds
+BRAD: folds
+JULIAN: folds
+RICARDO: folds
+*** SUMMARY ***
+Seat 1: TRIPP showed [Qs 3c]
+Seat 2: ANTWAN showed [Jd 8h]
+Seat 3: BRAD showed [8s 2h]
+Seat 4: JULIAN showed [Jc 4d]
+Seat 5: RICARDO showed [7d 2c]
+Seat 6: JOHN
 
 PokerStars Hand #3ZCxadwGa7k-0175: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 31724s
 Table 'bestbet' 9-max Seat #4 is the button
@@ -6949,10 +7167,43 @@ Seat 4: TRIPP showed [Qd 6s]
 Seat 5: ANTWAN showed [Jh 4d]
 Seat 6: BRAD showed [Qh 4s]
 
+PokerStars Hand #3ZCxadwGa7k-0184: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (20000/40000) - video 32352s
+Table 'bestbet' 9-max Seat #4 is the button
+Seat 1: RICARDO (5685000 in chips)
+Seat 2: JOHN (550000 in chips)
+Seat 3: TRIPP (845000 in chips)
+Seat 4: ANTWAN (835000 in chips)
+Seat 5: BRAD (435000 in chips)
+Seat 6: JULIAN (835000 in chips)
+JULIAN: posts the ante 40000
+BRAD: posts small blind 20000
+JULIAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to RICARDO [Qh 6s]
+Dealt to JOHN [Td 8s]
+Dealt to TRIPP [Ts 4d]
+Dealt to ANTWAN [Qc 5c]
+Dealt to BRAD [Jc 2s]
+Dealt to JULIAN [9s 9d]
+RICARDO: folds
+JOHN: folds
+TRIPP: folds
+ANTWAN: raises 80000 to 80000
+BRAD: folds
+JULIAN: raises 795000 to 795000 and is all-in
+ANTWAN: folds
+*** SUMMARY ***
+Seat 1: RICARDO showed [Qh 6s]
+Seat 2: JOHN showed [Td 8s]
+Seat 3: TRIPP showed [Ts 4d]
+Seat 4: ANTWAN showed [Qc 5c]
+Seat 5: BRAD showed [Jc 2s]
+Seat 6: JULIAN showed [9s 9d]
+
 PokerStars Hand #3ZCxadwGa7k-0185: Tournament #1, Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000 - Level I (25000/50000) - video 32412s
 Table 'bestbet' 9-max Seat #4 is the button
 Seat 1: JOHN (550000 in chips)
-Seat 2: TRIPP (970000 in chips)
+Seat 2: TRIPP (845000 in chips)
 Seat 3: ANTWAN (755000 in chips)
 Seat 4: BRAD (415000 in chips)
 Seat 5: JULIAN (935000 in chips)

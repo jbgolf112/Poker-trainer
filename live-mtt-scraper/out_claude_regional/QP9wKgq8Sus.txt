@@ -1,9 +1,53 @@
+PokerStars Hand #QP9wKgq8Sus-0001: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1000/1500) - video 1793s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: LEE (103000 in chips)
+Seat 2: COACH (28000 in chips)
+Seat 3: BELL (23500 in chips)
+Seat 4: CAT (54000 in chips)
+Seat 5: SHANNON (58000 in chips)
+Seat 6: DEBRA (25000 in chips)
+Seat 7: STEPHANIE (36500 in chips)
+STEPHANIE: posts the ante 1500
+DEBRA: posts small blind 1000
+STEPHANIE: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to LEE [Tc 9c]
+Dealt to COACH [Jd 7s]
+Dealt to BELL [Ts Th]
+Dealt to CAT [Qd 3h]
+Dealt to SHANNON [9d 2c]
+Dealt to DEBRA [9h 5c]
+Dealt to STEPHANIE [6c 5d]
+LEE: raises 3000 to 3000
+COACH: folds
+BELL: calls 3000
+CAT: folds
+SHANNON: folds
+DEBRA: folds
+STEPHANIE: folds
+*** FLOP *** [Qh 7c Js]
+LEE: bets 5000
+BELL: calls 5000
+*** TURN *** [Qh 7c Js] [4h]
+LEE: checks
+BELL: checks
+*** RIVER *** [Qh 7c Js 4h] [Qs]
+*** SUMMARY ***
+Board [Qh 7c Js 4h Qs]
+Seat 1: LEE showed [Tc 9c]
+Seat 2: COACH showed [Jd 7s]
+Seat 3: BELL showed [Ts Th]
+Seat 4: CAT showed [Qd 3h]
+Seat 5: SHANNON showed [9d 2c]
+Seat 6: DEBRA showed [9h 5c]
+Seat 7: STEPHANIE showed [6c 5d]
+
 PokerStars Hand #QP9wKgq8Sus-0002: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1000/1500) - video 1902s
 Table 'bestbet' 9-max Seat #5 is the button
 Seat 1: COACH (28000 in chips)
 Seat 2: BELL (35500 in chips)
 Seat 3: CAT (54000 in chips)
-Seat 4: SHANNON (62000 in chips)
+Seat 4: SHANNON (58000 in chips)
 Seat 5: DEBRA (24000 in chips)
 Seat 6: STEPHANIE (33500 in chips)
 Seat 7: LEE (95000 in chips)
@@ -1254,13 +1298,55 @@ Seat 5: STEPHANIE showed [6d 5c]
 Seat 6: LEE showed [7s 5h]
 Seat 7: GOLDIE showed [Jd 3d]
 
+PokerStars Hand #QP9wKgq8Sus-0034: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1500/2500) - video 5878s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: STEPHANIE (14000 in chips)
+Seat 2: LEE (118000 in chips)
+Seat 3: GOLDIE (177500 in chips)
+Seat 4: KELLY (90000 in chips)
+Seat 5: CAT (59500 in chips)
+Seat 6: SHANNON (44000 in chips)
+Seat 7: DEBRA (88000 in chips)
+Seat 8: MARY (54500 in chips)
+MARY: posts the ante 2500
+DEBRA: posts small blind 1500
+MARY: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to STEPHANIE [7s 7h]
+Dealt to LEE [Qh 4d]
+Dealt to KELLY [Jh 7d]
+Dealt to CAT [Kd 3c]
+Dealt to SHANNON [8s 3d]
+Dealt to MARY [Ad 6c]
+STEPHANIE: raises 14000 to 14000 and is all-in
+LEE: folds
+GOLDIE: folds
+KELLY: folds
+CAT: folds
+SHANNON: folds
+DEBRA: folds
+MARY: calls 11500
+*** FLOP *** [4s Qs Kc]
+*** TURN *** [4s Qs Kc] [8c]
+*** RIVER *** [4s Qs Kc 8c] [Kh]
+*** SUMMARY ***
+Board [4s Qs Kc 8c Kh]
+Seat 1: STEPHANIE showed [7s 7h]
+Seat 2: LEE showed [Qh 4d]
+Seat 3: GOLDIE
+Seat 4: KELLY showed [Jh 7d]
+Seat 5: CAT showed [Kd 3c]
+Seat 6: SHANNON showed [8s 3d]
+Seat 7: DEBRA
+Seat 8: MARY showed [Ad 6c]
+
 PokerStars Hand #QP9wKgq8Sus-0035: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1500/2500) - video 6030s
 Table 'bestbet' 9-max Seat #6 is the button
 Seat 1: LEE (118000 in chips)
 Seat 2: GOLDIE (177500 in chips)
 Seat 3: KELLY (90000 in chips)
 Seat 4: CAT (59500 in chips)
-Seat 5: SHANNON (50500 in chips)
+Seat 5: SHANNON (44000 in chips)
 Seat 6: DEBRA (88000 in chips)
 Seat 7: MARY (38000 in chips)
 Seat 8: STEPHANIE (32000 in chips)
@@ -1753,6 +1839,75 @@ Seat 5: GOLDIE showed [9h 6s]
 Seat 6: CAT showed [7c 4d]
 Seat 7: SHANNON showed [8d 4s]
 
+PokerStars Hand #QP9wKgq8Sus-0047: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1500/3000) - video 7581s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: MARY (93500 in chips)
+Seat 2: STEPHANIE (31000 in chips)
+Seat 3: LEE (95000 in chips)
+Seat 4: GOLDIE (89000 in chips)
+Seat 5: CAT (227500 in chips)
+Seat 6: SHANNON (38000 in chips)
+Seat 7: DEBRA (73000 in chips)
+DEBRA: posts the ante 3000
+SHANNON: posts small blind 1500
+DEBRA: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to MARY [Kd 3d]
+Dealt to STEPHANIE [As 2c]
+Dealt to LEE [3h 2d]
+Dealt to CAT [Qh 8c]
+Dealt to SHANNON [9d 7h]
+Dealt to DEBRA [Td 7d]
+MARY: folds
+STEPHANIE: folds
+LEE: folds
+GOLDIE: raises 16000 to 16000
+CAT: folds
+SHANNON: folds
+DEBRA: folds
+*** SUMMARY ***
+Seat 1: MARY showed [Kd 3d]
+Seat 2: STEPHANIE showed [As 2c]
+Seat 3: LEE showed [3h 2d]
+Seat 4: GOLDIE
+Seat 5: CAT showed [Qh 8c]
+Seat 6: SHANNON showed [9d 7h]
+Seat 7: DEBRA showed [Td 7d]
+
+PokerStars Hand #QP9wKgq8Sus-0048: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1500/3000) - video 7642s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: STEPHANIE (31000 in chips)
+Seat 2: LEE (95000 in chips)
+Seat 3: GOLDIE (96500 in chips)
+Seat 4: CAT (227500 in chips)
+Seat 5: SHANNON (36500 in chips)
+Seat 6: DEBRA (67000 in chips)
+Seat 7: MARY (93500 in chips)
+MARY: posts the ante 3000
+DEBRA: posts small blind 1500
+MARY: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to STEPHANIE [3d 2c]
+Dealt to LEE [9d 6d]
+Dealt to GOLDIE [6c 3h]
+Dealt to SHANNON [Jd 5c]
+Dealt to DEBRA [8c 3s]
+Dealt to MARY [Ac Kd]
+STEPHANIE: folds
+LEE: folds
+GOLDIE: folds
+CAT: folds
+SHANNON: folds
+DEBRA: folds
+*** SUMMARY ***
+Seat 1: STEPHANIE showed [3d 2c]
+Seat 2: LEE showed [9d 6d]
+Seat 3: GOLDIE showed [6c 3h]
+Seat 4: CAT
+Seat 5: SHANNON showed [Jd 5c]
+Seat 6: DEBRA showed [8c 3s]
+Seat 7: MARY showed [Ac Kd]
+
 PokerStars Hand #QP9wKgq8Sus-0049: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1500/3000) - video 7694s
 Table 'bestbet' 9-max Seat #5 is the button
 Seat 1: LEE (95000 in chips)
@@ -1796,6 +1951,38 @@ Seat 4: SHANNON showed [7c 2c]
 Seat 5: DEBRA showed [9c 3d]
 Seat 6: MARY showed [Kc Qd]
 Seat 7: STEPHANIE showed [Kd Th]
+
+PokerStars Hand #QP9wKgq8Sus-0051: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1500/3000) - video 8012s
+Table 'bestbet' 9-max Seat #4 is the button
+Seat 1: SHANNON (36500 in chips)
+Seat 2: DEBRA (65500 in chips)
+Seat 3: MARY (140000 in chips)
+Seat 4: LEE (112000 in chips)
+Seat 5: GOLDIE (65500 in chips)
+Seat 6: CAT (227500 in chips)
+CAT: posts the ante 3000
+GOLDIE: posts small blind 1500
+CAT: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to SHANNON [6d 5d]
+Dealt to DEBRA [4h 3h]
+Dealt to MARY [8c 4c]
+Dealt to LEE [Js 9h]
+Dealt to GOLDIE [Ac 9c]
+Dealt to CAT [8d 2s]
+SHANNON: folds
+DEBRA: folds
+MARY: folds
+LEE: folds
+GOLDIE: raises 8000 to 8000
+CAT: folds
+*** SUMMARY ***
+Seat 1: SHANNON showed [6d 5d]
+Seat 2: DEBRA showed [4h 3h]
+Seat 3: MARY showed [8c 4c]
+Seat 4: LEE showed [Js 9h]
+Seat 5: GOLDIE showed [Ac 9c]
+Seat 6: CAT showed [8d 2s]
 
 PokerStars Hand #QP9wKgq8Sus-0052: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (1500/3000) - video 8063s
 Table 'bestbet' 9-max Seat #4 is the button
@@ -2832,6 +3019,41 @@ Seat 5: MARY showed [9h 4d]
 Seat 6: LEE showed [Ah Jc]
 Seat 7: GOLDIE showed [Kc 5h]
 
+PokerStars Hand #QP9wKgq8Sus-0083: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (2000/4000) - video 11350s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: CAT (370000 in chips)
+Seat 2: SHANNON (87000 in chips)
+Seat 3: DEE (40000 in chips)
+Seat 4: MARY (195000 in chips)
+Seat 5: LEE (85000 in chips)
+Seat 6: GOLDIE (16000 in chips)
+Seat 7: LINDA (88000 in chips)
+LINDA: posts the ante 4000
+GOLDIE: posts small blind 2000
+LINDA: posts big blind 4000
+*** HOLE CARDS ***
+Dealt to CAT [Qs 9s]
+Dealt to SHANNON [7c 2h]
+Dealt to DEE [Ac 6h]
+Dealt to MARY [9d 5s]
+Dealt to LEE [Jd 5d]
+Dealt to GOLDIE [8h 4c]
+Dealt to LINDA [7h 3h]
+CAT: folds
+SHANNON: folds
+DEE: folds
+MARY: folds
+LEE: folds
+GOLDIE: folds
+*** SUMMARY ***
+Seat 1: CAT showed [Qs 9s]
+Seat 2: SHANNON showed [7c 2h]
+Seat 3: DEE showed [Ac 6h]
+Seat 4: MARY showed [9d 5s]
+Seat 5: LEE showed [Jd 5d]
+Seat 6: GOLDIE showed [8h 4c]
+Seat 7: LINDA showed [7h 3h]
+
 PokerStars Hand #QP9wKgq8Sus-0084: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/5000) - video 11415s
 Table 'bestbet' 9-max Seat #5 is the button
 Seat 1: SHANNON (87000 in chips)
@@ -2922,7 +3144,7 @@ Seat 1: MARY (195000 in chips)
 Seat 2: LEE (85000 in chips)
 Seat 3: GOLDIE (14000 in chips)
 Seat 4: LINDA (85000 in chips)
-Seat 5: CAT (403000 in chips)
+Seat 5: CAT (390000 in chips)
 Seat 6: SHANNON (77000 in chips)
 Seat 7: DEE (35000 in chips)
 DEE: posts the ante 5000
@@ -3360,7 +3582,7 @@ Seat 2: DANI (288000 in chips)
 Seat 3: TANYA (75000 in chips)
 Seat 4: GLORIA (78000 in chips)
 Seat 5: LINDA (83000 in chips)
-Seat 6: OG MARY (274000 in chips)
+Seat 6: OGMARY (274000 in chips)
 Seat 7: MARY (294000 in chips)
 Seat 8: CAT (447000 in chips)
 Seat 9: SHANNON (83000 in chips)
@@ -3381,7 +3603,7 @@ DANI: raises 12000 to 12000
 TANYA: folds
 GLORIA: raises 78000 to 78000 and is all-in
 LINDA: folds
-OG MARY: folds
+OGMARY: folds
 MARY: folds
 CAT: folds
 SHANNON: folds
@@ -3392,59 +3614,107 @@ Seat 2: DANI showed [6s 6c]
 Seat 3: TANYA showed [8c 3c]
 Seat 4: GLORIA showed [As Ad]
 Seat 5: LINDA showed [Ks Qc]
-Seat 6: OG MARY
+Seat 6: OGMARY
 Seat 7: MARY showed [Ac 8h]
 Seat 8: CAT showed [Qs 7h]
 Seat 9: SHANNON showed [9d 6h]
 
-PokerStars Hand #QP9wKgq8Sus-0101: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/6000) - video 14724s
-Table 'bestbet' 9-max Seat #6 is the button
-Seat 1: TANYA (75000 in chips)
-Seat 2: GLORIA (70000 in chips)
-Seat 3: LINDA (83000 in chips)
-Seat 4: MARY (294000 in chips)
-Seat 5: CAT (444000 in chips)
-Seat 6: SHANNON (68000 in chips)
-Seat 7: VAL (308000 in chips)
-Seat 8: DANI (276000 in chips)
-DANI: posts the ante 6000
-VAL: posts small blind 3000
-DANI: posts big blind 6000
+PokerStars Hand #QP9wKgq8Sus-0101: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/6000) - video 15086s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: LINDA (83000 in chips)
+Seat 2: OGMARY (274000 in chips)
+Seat 3: MARY (246000 in chips)
+Seat 4: CAT (444000 in chips)
+Seat 5: SHANNON (68000 in chips)
+Seat 6: VAL (311000 in chips)
+Seat 7: DANI (333000 in chips)
+Seat 8: TANYA (63000 in chips)
+Seat 9: GLORIA (70000 in chips)
+GLORIA: posts the ante 6000
+TANYA: posts small blind 3000
+GLORIA: posts big blind 6000
 *** HOLE CARDS ***
-Dealt to TANYA [9d 7c]
-Dealt to GLORIA [9c 2s]
-Dealt to LINDA [8s 6d]
-Dealt to MARY [8h 2h]
-Dealt to CAT [Jd 8c]
-Dealt to SHANNON [Jc 6h]
-Dealt to VAL [Ac Ks]
-Dealt to DANI [Ad Kc]
+Dealt to LINDA [Ac 9d]
+Dealt to MARY [Th 6d]
+Dealt to CAT [Ah Qc]
+Dealt to SHANNON [Ts 5h]
+Dealt to VAL [Qs 6c]
+Dealt to DANI [Js 5s]
+Dealt to TANYA [Jc 9h]
+Dealt to GLORIA [9s 3h]
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: raises 12000 to 12000
+SHANNON: folds
+VAL: folds
+DANI: folds
+TANYA: calls 9000
+GLORIA: folds
+*** FLOP *** [Kc Ks 4s]
+TANYA: checks
+CAT: bets 8000
+TANYA: folds
+*** SUMMARY ***
+Board [Kc Ks 4s]
+Seat 1: LINDA showed [Ac 9d]
+Seat 2: OGMARY
+Seat 3: MARY showed [Th 6d]
+Seat 4: CAT showed [Ah Qc]
+Seat 5: SHANNON showed [Ts 5h]
+Seat 6: VAL showed [Qs 6c]
+Seat 7: DANI showed [Js 5s]
+Seat 8: TANYA showed [Jc 9h]
+Seat 9: GLORIA showed [9s 3h]
+
+PokerStars Hand #QP9wKgq8Sus-0102: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/6000) - video 15189s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: OGMARY (274000 in chips)
+Seat 2: MARY (246000 in chips)
+Seat 3: CAT (468000 in chips)
+Seat 4: SHANNON (68000 in chips)
+Seat 5: VAL (311000 in chips)
+Seat 6: DANI (333000 in chips)
+Seat 7: TANYA (51000 in chips)
+Seat 8: GLORIA (58000 in chips)
+Seat 9: LINDA (83000 in chips)
+LINDA: posts the ante 6000
+GLORIA: posts small blind 3000
+LINDA: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to MARY [6c 4c]
+Dealt to CAT [Js 3c]
+Dealt to SHANNON [9s 9d]
+Dealt to VAL [Qs Jc]
+Dealt to DANI [8h 4d]
+Dealt to TANYA [Ac 2s]
+Dealt to GLORIA [Qc 8d]
+Dealt to LINDA [Ks Jd]
+OGMARY: folds
+MARY: folds
+CAT: folds
+SHANNON: raises 68000 to 68000 and is all-in
+VAL: calls 68000
+DANI: folds
 TANYA: folds
 GLORIA: folds
 LINDA: folds
-MARY: folds
-CAT: folds
-SHANNON: folds
-VAL: raises 33000 to 33000
-DANI: calls 27000
-*** FLOP *** [Qs 8d Ah]
-VAL: bets 30000
-DANI: raises 237000 to 237000 and is all-in
-VAL: calls 207000
-*** TURN *** [Qs 8d Ah] [5h]
-*** RIVER *** [Qs 8d Ah 5h] [5d]
+*** FLOP *** [8c Th 5h]
+*** TURN *** [8c Th 5h] [3h]
+*** RIVER *** [8c Th 5h 3h] [Kc]
 *** SUMMARY ***
-Board [Qs 8d Ah 5h 5d]
-Seat 1: TANYA showed [9d 7c]
-Seat 2: GLORIA showed [9c 2s]
-Seat 3: LINDA showed [8s 6d]
-Seat 4: MARY showed [8h 2h]
-Seat 5: CAT showed [Jd 8c]
-Seat 6: SHANNON showed [Jc 6h]
-Seat 7: VAL showed [Ac Ks]
-Seat 8: DANI showed [Ad Kc]
+Board [8c Th 5h 3h Kc]
+Seat 1: OGMARY
+Seat 2: MARY showed [6c 4c]
+Seat 3: CAT showed [Js 3c]
+Seat 4: SHANNON showed [9s 9d]
+Seat 5: VAL showed [Qs Jc]
+Seat 6: DANI showed [8h 4d]
+Seat 7: TANYA showed [Ac 2s]
+Seat 8: GLORIA showed [Qc 8d]
+Seat 9: LINDA showed [Ks Jd]
 
-PokerStars Hand #QP9wKgq8Sus-0102: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/6000) - video 15460s
+PokerStars Hand #QP9wKgq8Sus-0104: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/6000) - video 15460s
 Table 'bestbet' 9-max Seat #7 is the button
 Seat 1: SHANNON (151000 in chips)
 Seat 2: VAL (243000 in chips)
@@ -3452,7 +3722,7 @@ Seat 3: DANI (333000 in chips)
 Seat 4: TANYA (51000 in chips)
 Seat 5: GLORIA (85000 in chips)
 Seat 6: LINDA (68000 in chips)
-Seat 7: GMARY (259000 in chips)
+Seat 7: OGMARY (259000 in chips)
 Seat 8: MARY (234000 in chips)
 Seat 9: CAT (483000 in chips)
 CAT: posts the ante 6000
@@ -3473,7 +3743,7 @@ DANI: folds
 TANYA: folds
 GLORIA: folds
 LINDA: folds
-GMARY: folds
+OGMARY: folds
 MARY: folds
 *** SUMMARY ***
 Seat 1: SHANNON showed [4c 3s]
@@ -3482,11 +3752,11 @@ Seat 3: DANI showed [Qh 8c]
 Seat 4: TANYA showed [8h 2s]
 Seat 5: GLORIA showed [7c 6d]
 Seat 6: LINDA showed [Kh 4s]
-Seat 7: GMARY
+Seat 7: OGMARY
 Seat 8: MARY showed [Ts 2d]
 Seat 9: CAT showed [Js Th]
 
-PokerStars Hand #QP9wKgq8Sus-0103: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/6000) - video 15530s
+PokerStars Hand #QP9wKgq8Sus-0105: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (3000/6000) - video 15530s
 Table 'bestbet' 9-max Seat #6 is the button
 Seat 1: VAL (243000 in chips)
 Seat 2: DANI (333000 in chips)
@@ -3539,16 +3809,104 @@ Seat 6: MARY showed [5s 2c]
 Seat 7: CAT showed [8c 6d]
 Seat 8: SHANNON showed [9d 8s]
 
-PokerStars Hand #QP9wKgq8Sus-0104: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 16446s
-Table 'bestbet' 9-max Seat #6 is the button
+PokerStars Hand #QP9wKgq8Sus-0106: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 16068s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: MARY (251000 in chips)
+Seat 2: CAT (506000 in chips)
+Seat 3: SHANNON (148000 in chips)
+Seat 4: VAL (207000 in chips)
+Seat 5: DANI (296000 in chips)
+Seat 6: TANYA (51000 in chips)
+Seat 7: GLORIA (65000 in chips)
+Seat 8: LINDA (72000 in chips)
+Seat 9: OGMARY (296000 in chips)
+OGMARY: posts the ante 8000
+LINDA: posts small blind 4000
+OGMARY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to MARY [4d 2s]
+Dealt to CAT [4s 2h]
+Dealt to SHANNON [Qs 3c]
+Dealt to VAL [5s 3h]
+Dealt to DANI [9s 4c]
+Dealt to TANYA [Tc 5h]
+Dealt to GLORIA [Ks 6s]
+Dealt to LINDA [7s 6d]
+Dealt to OGMARY [Js 7c]
+MARY: folds
+CAT: folds
+SHANNON: folds
+VAL: folds
+DANI: folds
+TANYA: folds
+GLORIA: raises 65000 to 65000 and is all-in
+LINDA: folds
+OGMARY: folds
+*** SUMMARY ***
+Seat 1: MARY showed [4d 2s]
+Seat 2: CAT showed [4s 2h]
+Seat 3: SHANNON showed [Qs 3c]
+Seat 4: VAL showed [5s 3h]
+Seat 5: DANI showed [9s 4c]
+Seat 6: TANYA showed [Tc 5h]
+Seat 7: GLORIA showed [Ks 6s]
+Seat 8: LINDA showed [7s 6d]
+Seat 9: OGMARY showed [Js 7c]
+
+PokerStars Hand #QP9wKgq8Sus-0108: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 16230s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: SHANNON (148000 in chips)
+Seat 2: VAL (207000 in chips)
+Seat 3: DANI (296000 in chips)
+Seat 4: TANYA (51000 in chips)
+Seat 5: GLORIA (85000 in chips)
+Seat 6: LINDA (68000 in chips)
+Seat 7: OGMARY (296000 in chips)
+Seat 8: MARY (235000 in chips)
+Seat 9: CAT (506000 in chips)
+CAT: posts the ante 8000
+MARY: posts small blind 4000
+CAT: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to SHANNON [8s 3h]
+Dealt to VAL [5s 2s]
+Dealt to DANI [9s 2c]
+Dealt to TANYA [8d 4h]
+Dealt to GLORIA [Qs Qh]
+Dealt to LINDA [9h 8c]
+Dealt to MARY [Tc 7s]
+Dealt to CAT [9c 4d]
+SHANNON: folds
+VAL: folds
+DANI: folds
+TANYA: folds
+GLORIA: raises 85000 to 85000 and is all-in
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: folds
+*** SUMMARY ***
+Seat 1: SHANNON showed [8s 3h]
+Seat 2: VAL showed [5s 2s]
+Seat 3: DANI showed [9s 2c]
+Seat 4: TANYA showed [8d 4h]
+Seat 5: GLORIA showed [Qs Qh]
+Seat 6: LINDA showed [9h 8c]
+Seat 7: OGMARY
+Seat 8: MARY showed [Tc 7s]
+Seat 9: CAT showed [9c 4d]
+
+PokerStars Hand #QP9wKgq8Sus-0109: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 16446s
+Table 'bestbet' 9-max Seat #7 is the button
 Seat 1: TANYA (71000 in chips)
 Seat 2: GLORIA (105000 in chips)
 Seat 3: LINDA (68000 in chips)
-Seat 4: MARY (231000 in chips)
-Seat 5: CAT (486000 in chips)
-Seat 6: SHANNON (128000 in chips)
-Seat 7: VAL (191000 in chips)
-Seat 8: DANI (296000 in chips)
+Seat 4: OGMARY (316000 in chips)
+Seat 5: MARY (231000 in chips)
+Seat 6: CAT (486000 in chips)
+Seat 7: SHANNON (128000 in chips)
+Seat 8: VAL (191000 in chips)
+Seat 9: DANI (296000 in chips)
 DANI: posts the ante 8000
 VAL: posts small blind 4000
 DANI: posts big blind 8000
@@ -3564,6 +3922,7 @@ Dealt to DANI [As Kd]
 TANYA: folds
 GLORIA: folds
 LINDA: folds
+OGMARY: folds
 MARY: raises 22000 to 22000
 CAT: folds
 SHANNON: folds
@@ -3575,17 +3934,18 @@ VAL: folds
 Seat 1: TANYA showed [9s 8c]
 Seat 2: GLORIA showed [Kh 7c]
 Seat 3: LINDA showed [5c 4h]
-Seat 4: MARY showed [Jd 9d]
-Seat 5: CAT showed [Ad 6s]
-Seat 6: SHANNON showed [6h 5d]
-Seat 7: VAL showed [Qh 8h]
-Seat 8: DANI showed [As Kd]
+Seat 4: OGMARY
+Seat 5: MARY showed [Jd 9d]
+Seat 6: CAT showed [Ad 6s]
+Seat 7: SHANNON showed [6h 5d]
+Seat 8: VAL showed [Qh 8h]
+Seat 9: DANI showed [As Kd]
 
-PokerStars Hand #QP9wKgq8Sus-0105: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 16559s
+PokerStars Hand #QP9wKgq8Sus-0110: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 16559s
 Table 'bestbet' 9-max Seat #7 is the button
-Seat 1: GMARY (316000 in chips)
-Seat 2: GLORIA (105000 in chips)
-Seat 3: LINDA (68000 in chips)
+Seat 1: GLORIA (105000 in chips)
+Seat 2: LINDA (68000 in chips)
+Seat 3: OGMARY (316000 in chips)
 Seat 4: MARY (209000 in chips)
 Seat 5: CAT (486000 in chips)
 Seat 6: SHANNON (128000 in chips)
@@ -3606,17 +3966,17 @@ Dealt to DANI [Qh 6d]
 Dealt to TANYA [Kd 6c]
 GLORIA: folds
 LINDA: raises 68000 to 68000 and is all-in
+OGMARY: folds
 MARY: folds
 CAT: folds
 SHANNON: folds
 VAL: folds
 DANI: folds
 TANYA: folds
-GMARY: folds
 *** SUMMARY ***
-Seat 1: GMARY
-Seat 2: GLORIA showed [9d 5d]
-Seat 3: LINDA showed [8d 8c]
+Seat 1: GLORIA showed [9d 5d]
+Seat 2: LINDA showed [8d 8c]
+Seat 3: OGMARY
 Seat 4: MARY showed [4c 2d]
 Seat 5: CAT showed [8h 5h]
 Seat 6: SHANNON showed [9h 4h]
@@ -3624,7 +3984,7 @@ Seat 7: VAL showed [Jd 6h]
 Seat 8: DANI showed [Qh 6d]
 Seat 9: TANYA showed [Kd 6c]
 
-PokerStars Hand #QP9wKgq8Sus-0106: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 17186s
+PokerStars Hand #QP9wKgq8Sus-0111: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 17186s
 Table 'bestbet' 9-max Seat #6 is the button
 Seat 1: VAL (129000 in chips)
 Seat 2: DANI (489000 in chips)
@@ -3663,12 +4023,12 @@ Seat 6: MARY showed [8d 2c]
 Seat 7: CAT showed [7c 5h]
 Seat 8: SHANNON showed [8h 3d]
 
-PokerStars Hand #QP9wKgq8Sus-0107: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 17426s
+PokerStars Hand #QP9wKgq8Sus-0112: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (4000/8000) - video 17426s
 Table 'bestbet' 9-max Seat #7 is the button
 Seat 1: TANYA (71000 in chips)
 Seat 2: GLORIA (105000 in chips)
 Seat 3: LINDA (68000 in chips)
-Seat 4: OG MARY (296000 in chips)
+Seat 4: OGMARY (296000 in chips)
 Seat 5: MARY (136000 in chips)
 Seat 6: CAT (572000 in chips)
 Seat 7: SHANNON (108000 in chips)
@@ -3689,7 +4049,7 @@ Dealt to DANI [Ac Ks]
 TANYA: folds
 GLORIA: folds
 LINDA: folds
-OG MARY: folds
+OGMARY: folds
 MARY: raises 24000 to 24000
 CAT: folds
 SHANNON: folds
@@ -3701,14 +4061,330 @@ VAL: folds
 Seat 1: TANYA showed [9c 2d]
 Seat 2: GLORIA showed [Qd 3d]
 Seat 3: LINDA showed [9s 8h]
-Seat 4: OG MARY
+Seat 4: OGMARY
 Seat 5: MARY showed [As 9d]
 Seat 6: CAT showed [Jh 2s]
 Seat 7: SHANNON showed [7s 6h]
 Seat 8: VAL showed [Qh Jd]
 Seat 9: DANI showed [Ac Ks]
 
-PokerStars Hand #QP9wKgq8Sus-0108: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 19478s
+PokerStars Hand #QP9wKgq8Sus-0113: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 18210s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: LINDA (68000 in chips)
+Seat 2: OGMARY (306000 in chips)
+Seat 3: MARY (112000 in chips)
+Seat 4: CAT (572000 in chips)
+Seat 5: SHANNON (108000 in chips)
+Seat 6: DANI (532000 in chips)
+Seat 7: TANYA (99000 in chips)
+Seat 8: GLORIA (105000 in chips)
+GLORIA: posts the ante 10000
+TANYA: posts small blind 5000
+GLORIA: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LINDA [7s 7d]
+Dealt to MARY [Qs 9c]
+Dealt to CAT [Qh 6h]
+Dealt to SHANNON [As Jh]
+Dealt to DANI [Js 3d]
+Dealt to TANYA [Qc 5d]
+Dealt to GLORIA [7c 4d]
+LINDA: raises 68000 to 68000 and is all-in
+OGMARY: folds
+MARY: folds
+CAT: folds
+SHANNON: folds
+DANI: folds
+TANYA: folds
+GLORIA: folds
+*** SUMMARY ***
+Seat 1: LINDA showed [7s 7d]
+Seat 2: OGMARY
+Seat 3: MARY showed [Qs 9c]
+Seat 4: CAT showed [Qh 6h]
+Seat 5: SHANNON showed [As Jh]
+Seat 6: DANI showed [Js 3d]
+Seat 7: TANYA showed [Qc 5d]
+Seat 8: GLORIA showed [7c 4d]
+
+PokerStars Hand #QP9wKgq8Sus-0114: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 18436s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: CAT (572000 in chips)
+Seat 2: SHANNON (108000 in chips)
+Seat 3: DANI (532000 in chips)
+Seat 4: TANYA (94000 in chips)
+Seat 5: GLORIA (105000 in chips)
+Seat 6: LINDA (68000 in chips)
+Seat 7: OGMARY (306000 in chips)
+Seat 8: MARY (112000 in chips)
+MARY: posts the ante 10000
+OGMARY: posts small blind 5000
+MARY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to CAT [Qh 7c]
+Dealt to SHANNON [9h 4c]
+Dealt to DANI [8s 5c]
+Dealt to TANYA [Td 3s]
+Dealt to GLORIA [Th 5s]
+Dealt to LINDA [Kh Tc]
+Dealt to MARY [Ad 6c]
+CAT: folds
+SHANNON: folds
+DANI: folds
+TANYA: folds
+GLORIA: folds
+LINDA: raises 68000 to 68000 and is all-in
+OGMARY: folds
+MARY: folds
+*** SUMMARY ***
+Seat 1: CAT showed [Qh 7c]
+Seat 2: SHANNON showed [9h 4c]
+Seat 3: DANI showed [8s 5c]
+Seat 4: TANYA showed [Td 3s]
+Seat 5: GLORIA showed [Th 5s]
+Seat 6: LINDA showed [Kh Tc]
+Seat 7: OGMARY
+Seat 8: MARY showed [Ad 6c]
+
+PokerStars Hand #QP9wKgq8Sus-0115: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 18542s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: SHANNON (108000 in chips)
+Seat 2: DANI (532000 in chips)
+Seat 3: TANYA (94000 in chips)
+Seat 4: GLORIA (105000 in chips)
+Seat 5: LINDA (93000 in chips)
+Seat 6: OGMARY (306000 in chips)
+Seat 7: MARY (92000 in chips)
+Seat 8: CAT (572000 in chips)
+CAT: posts the ante 10000
+MARY: posts small blind 5000
+CAT: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SHANNON [3s 3c]
+Dealt to DANI [Qs 9c]
+Dealt to TANYA [Ts 2s]
+Dealt to GLORIA [Ah 6h]
+Dealt to LINDA [Kd 8h]
+Dealt to MARY [Jc Tc]
+Dealt to CAT [7c 2h]
+SHANNON: folds
+DANI: folds
+TANYA: folds
+GLORIA: raises 105000 to 105000 and is all-in
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: folds
+*** SUMMARY ***
+Seat 1: SHANNON showed [3s 3c]
+Seat 2: DANI showed [Qs 9c]
+Seat 3: TANYA showed [Ts 2s]
+Seat 4: GLORIA showed [Ah 6h]
+Seat 5: LINDA showed [Kd 8h]
+Seat 6: OGMARY
+Seat 7: MARY showed [Jc Tc]
+Seat 8: CAT showed [7c 2h]
+
+PokerStars Hand #QP9wKgq8Sus-0116: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 18638s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: DANI (532000 in chips)
+Seat 2: TANYA (94000 in chips)
+Seat 3: GLORIA (130000 in chips)
+Seat 4: LINDA (93000 in chips)
+Seat 5: OGMARY (306000 in chips)
+Seat 6: MARY (87000 in chips)
+Seat 7: CAT (552000 in chips)
+Seat 8: SHANNON (108000 in chips)
+SHANNON: posts the ante 10000
+CAT: posts small blind 5000
+SHANNON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DANI [Ac Qc]
+Dealt to TANYA [4s 3d]
+Dealt to GLORIA [Jc 9d]
+Dealt to LINDA [Ts 9c]
+Dealt to MARY [Tc 9h]
+Dealt to CAT [7d 6c]
+Dealt to SHANNON [7c 6s]
+DANI: raises 22000 to 22000
+TANYA: folds
+GLORIA: folds
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: folds
+SHANNON: folds
+*** SUMMARY ***
+Seat 1: DANI showed [Ac Qc]
+Seat 2: TANYA showed [4s 3d]
+Seat 3: GLORIA showed [Jc 9d]
+Seat 4: LINDA showed [Ts 9c]
+Seat 5: OGMARY
+Seat 6: MARY showed [Tc 9h]
+Seat 7: CAT showed [7d 6c]
+Seat 8: SHANNON showed [7c 6s]
+
+PokerStars Hand #QP9wKgq8Sus-0118: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 18782s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: GLORIA (130000 in chips)
+Seat 2: LINDA (93000 in chips)
+Seat 3: OGMARY (306000 in chips)
+Seat 4: MARY (87000 in chips)
+Seat 5: CAT (527000 in chips)
+Seat 6: SHANNON (128000 in chips)
+Seat 7: DANI (537000 in chips)
+Seat 8: TANYA (94000 in chips)
+TANYA: posts the ante 10000
+DANI: posts small blind 5000
+TANYA: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to GLORIA [6s 2d]
+Dealt to LINDA [Jh Tc]
+Dealt to MARY [As 6c]
+Dealt to CAT [9d 8s]
+Dealt to SHANNON [Kh 3d]
+Dealt to DANI [Jc 4c]
+Dealt to TANYA [7d 4s]
+GLORIA: folds
+LINDA: folds
+OGMARY: folds
+MARY: raises 22000 to 22000
+CAT: folds
+SHANNON: folds
+DANI: folds
+TANYA: folds
+*** SUMMARY ***
+Seat 1: GLORIA showed [6s 2d]
+Seat 2: LINDA showed [Jh Tc]
+Seat 3: OGMARY
+Seat 4: MARY showed [As 6c]
+Seat 5: CAT showed [9d 8s]
+Seat 6: SHANNON showed [Kh 3d]
+Seat 7: DANI showed [Jc 4c]
+Seat 8: TANYA showed [7d 4s]
+
+PokerStars Hand #QP9wKgq8Sus-0119: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 19114s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: CAT (582000 in chips)
+Seat 2: SHANNON (128000 in chips)
+Seat 3: DANI (537000 in chips)
+Seat 4: TANYA (69000 in chips)
+Seat 5: GLORIA (130000 in chips)
+Seat 6: LINDA (68000 in chips)
+Seat 7: OGMARY (271000 in chips)
+Seat 8: MARY (112000 in chips)
+MARY: posts the ante 10000
+OGMARY: posts small blind 5000
+MARY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to CAT [Jd 4s]
+Dealt to SHANNON [Kd 7h]
+Dealt to DANI [6c 3c]
+Dealt to TANYA [As Qc]
+Dealt to GLORIA [9s 9h]
+Dealt to LINDA [8s 2d]
+Dealt to MARY [9c 6d]
+CAT: folds
+SHANNON: folds
+DANI: folds
+TANYA: raises 69000 to 69000 and is all-in
+GLORIA: raises 130000 to 130000 and is all-in
+LINDA: folds
+OGMARY: folds
+MARY: folds
+*** FLOP *** [Js 5h Qd]
+*** TURN *** [Js 5h Qd] [Ts]
+*** RIVER *** [Js 5h Qd Ts] [5d]
+*** SUMMARY ***
+Board [Js 5h Qd Ts 5d]
+Seat 1: CAT showed [Jd 4s]
+Seat 2: SHANNON showed [Kd 7h]
+Seat 3: DANI showed [6c 3c]
+Seat 4: TANYA showed [As Qc]
+Seat 5: GLORIA showed [9s 9h]
+Seat 6: LINDA showed [8s 2d]
+Seat 7: OGMARY
+Seat 8: MARY showed [9c 6d]
+
+PokerStars Hand #QP9wKgq8Sus-0120: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 19232s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: SHANNON (128000 in chips)
+Seat 2: DANI (537000 in chips)
+Seat 3: TANYA (163000 in chips)
+Seat 4: GLORIA (61000 in chips)
+Seat 5: LINDA (68000 in chips)
+Seat 6: OGMARY (271000 in chips)
+Seat 7: MARY (92000 in chips)
+Seat 8: CAT (582000 in chips)
+CAT: posts the ante 10000
+MARY: posts small blind 5000
+CAT: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SHANNON [5h 5d]
+Dealt to DANI [Ac 2d]
+Dealt to TANYA [9c 3c]
+Dealt to GLORIA [7h 6c]
+Dealt to LINDA [Kc 8s]
+Dealt to MARY [Qh 8h]
+Dealt to CAT [Ks Jh]
+SHANNON: raises 128000 to 128000 and is all-in
+DANI: folds
+TANYA: folds
+GLORIA: folds
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: folds
+*** SUMMARY ***
+Seat 1: SHANNON showed [5h 5d]
+Seat 2: DANI showed [Ac 2d]
+Seat 3: TANYA showed [9c 3c]
+Seat 4: GLORIA showed [7h 6c]
+Seat 5: LINDA showed [Kc 8s]
+Seat 6: OGMARY
+Seat 7: MARY showed [Qh 8h]
+Seat 8: CAT showed [Ks Jh]
+
+PokerStars Hand #QP9wKgq8Sus-0121: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 19320s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: DANI (537000 in chips)
+Seat 2: TANYA (163000 in chips)
+Seat 3: GLORIA (61000 in chips)
+Seat 4: LINDA (68000 in chips)
+Seat 5: OGMARY (271000 in chips)
+Seat 6: MARY (87000 in chips)
+Seat 7: CAT (562000 in chips)
+Seat 8: SHANNON (153000 in chips)
+SHANNON: posts the ante 10000
+CAT: posts small blind 5000
+SHANNON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DANI [Ts 9h]
+Dealt to TANYA [Ks 5s]
+Dealt to GLORIA [Jc 6s]
+Dealt to LINDA [9s 4s]
+Dealt to MARY [Ad 2c]
+Dealt to CAT [8h 5h]
+Dealt to SHANNON [Js 4d]
+DANI: folds
+TANYA: folds
+GLORIA: folds
+LINDA: folds
+OGMARY: folds
+MARY: raises 23000 to 23000
+CAT: folds
+SHANNON: folds
+*** SUMMARY ***
+Seat 1: DANI showed [Ts 9h]
+Seat 2: TANYA showed [Ks 5s]
+Seat 3: GLORIA showed [Jc 6s]
+Seat 4: LINDA showed [9s 4s]
+Seat 5: OGMARY
+Seat 6: MARY showed [Ad 2c]
+Seat 7: CAT showed [8h 5h]
+Seat 8: SHANNON showed [Js 4d]
+
+PokerStars Hand #QP9wKgq8Sus-0122: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (5000/10000) - video 19478s
 Table 'bestbet' 9-max Seat #5 is the button
 Seat 1: GLORIA (61000 in chips)
 Seat 2: LINDA (68000 in chips)
@@ -3751,7 +4427,351 @@ Seat 5: SHANNON showed [9c 7d]
 Seat 6: DANI showed [Ah 3d]
 Seat 7: TANYA showed [Qd Jd]
 
-PokerStars Hand #QP9wKgq8Sus-0109: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 21328s
+PokerStars Hand #QP9wKgq8Sus-0124: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 20177s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: GLORIA (91000 in chips)
+Seat 2: LINDA (126000 in chips)
+Seat 3: OGMARY (151000 in chips)
+Seat 4: MARY (257000 in chips)
+Seat 5: CAT (570000 in chips)
+Seat 6: DANI (569000 in chips)
+Seat 7: TANYA (168000 in chips)
+TANYA: posts the ante 12000
+DANI: posts small blind 6000
+TANYA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to GLORIA [Ac Tc]
+Dealt to LINDA [Kc 8d]
+Dealt to MARY [9h 2h]
+Dealt to CAT [Kh Qd]
+Dealt to DANI [4d 3c]
+Dealt to TANYA [8s 5s]
+GLORIA: raises 91000 to 91000 and is all-in
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: calls 91000
+DANI: folds
+TANYA: folds
+*** FLOP *** [3d 8h Ah]
+*** TURN *** [3d 8h Ah] [7c]
+*** SUMMARY ***
+Board [3d 8h Ah 7c]
+Seat 1: GLORIA showed [Ac Tc]
+Seat 2: LINDA showed [Kc 8d]
+Seat 3: OGMARY
+Seat 4: MARY showed [9h 2h]
+Seat 5: CAT showed [Kh Qd]
+Seat 6: DANI showed [4d 3c]
+Seat 7: TANYA showed [8s 5s]
+
+PokerStars Hand #QP9wKgq8Sus-0125: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 20282s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: LINDA (126000 in chips)
+Seat 2: OGMARY (151000 in chips)
+Seat 3: MARY (257000 in chips)
+Seat 4: CAT (479000 in chips)
+Seat 5: DANI (563000 in chips)
+Seat 6: TANYA (144000 in chips)
+Seat 7: GLORIA (212000 in chips)
+GLORIA: posts the ante 12000
+TANYA: posts small blind 6000
+GLORIA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LINDA [5c 3d]
+Dealt to OGMARY [8h 7c]
+Dealt to MARY [8d 4h]
+Dealt to CAT [Kh Tc]
+Dealt to DANI [Qd Qc]
+Dealt to TANYA [Qs 9c]
+Dealt to GLORIA [Ad 3s]
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: raises 25000 to 25000
+DANI: raises 75000 to 75000
+TANYA: folds
+GLORIA: folds
+CAT: folds
+*** SUMMARY ***
+Seat 1: LINDA showed [5c 3d]
+Seat 2: OGMARY showed [8h 7c]
+Seat 3: MARY showed [8d 4h]
+Seat 4: CAT showed [Kh Tc]
+Seat 5: DANI showed [Qd Qc]
+Seat 6: TANYA showed [Qs 9c]
+Seat 7: GLORIA showed [Ad 3s]
+
+PokerStars Hand #QP9wKgq8Sus-0126: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 20506s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: CAT (484000 in chips)
+Seat 2: DANI (618000 in chips)
+Seat 3: TANYA (138000 in chips)
+Seat 4: GLORIA (182000 in chips)
+Seat 5: LINDA (90000 in chips)
+Seat 6: OGMARY (163000 in chips)
+Seat 7: MARY (257000 in chips)
+MARY: posts the ante 12000
+OGMARY: posts small blind 6000
+MARY: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to CAT [3d 2c]
+Dealt to DANI [6s 4c]
+Dealt to TANYA [6h 5c]
+Dealt to GLORIA [Jd 7h]
+Dealt to LINDA [9d 2h]
+Dealt to MARY [7c 3h]
+CAT: folds
+DANI: folds
+TANYA: folds
+GLORIA: folds
+LINDA: folds
+OGMARY: raises 25000 to 25000
+MARY: folds
+*** SUMMARY ***
+Seat 1: CAT showed [3d 2c]
+Seat 2: DANI showed [6s 4c]
+Seat 3: TANYA showed [6h 5c]
+Seat 4: GLORIA showed [Jd 7h]
+Seat 5: LINDA showed [9d 2h]
+Seat 6: OGMARY
+Seat 7: MARY showed [7c 3h]
+
+PokerStars Hand #QP9wKgq8Sus-0127: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 20564s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: DANI (618000 in chips)
+Seat 2: TANYA (138000 in chips)
+Seat 3: GLORIA (182000 in chips)
+Seat 4: LINDA (90000 in chips)
+Seat 5: OGMARY (187000 in chips)
+Seat 6: MARY (233000 in chips)
+Seat 7: CAT (484000 in chips)
+CAT: posts the ante 12000
+MARY: posts small blind 6000
+CAT: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to DANI [7d 5c]
+Dealt to TANYA [Td 5s]
+Dealt to GLORIA [Qs 4c]
+Dealt to LINDA [7c 2s]
+Dealt to MARY [Tc 9c]
+Dealt to CAT [6s 3s]
+DANI: folds
+TANYA: folds
+GLORIA: folds
+LINDA: folds
+OGMARY: folds
+MARY: raises 37000 to 37000
+CAT: folds
+*** SUMMARY ***
+Seat 1: DANI showed [7d 5c]
+Seat 2: TANYA showed [Td 5s]
+Seat 3: GLORIA showed [Qs 4c]
+Seat 4: LINDA showed [7c 2s]
+Seat 5: OGMARY
+Seat 6: MARY showed [Tc 9c]
+Seat 7: CAT showed [6s 3s]
+
+PokerStars Hand #QP9wKgq8Sus-0128: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 20636s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: TANYA (138000 in chips)
+Seat 2: GLORIA (182000 in chips)
+Seat 3: LINDA (90000 in chips)
+Seat 4: OGMARY (187000 in chips)
+Seat 5: MARY (257000 in chips)
+Seat 6: CAT (460000 in chips)
+Seat 7: DANI (618000 in chips)
+DANI: posts the ante 12000
+CAT: posts small blind 6000
+DANI: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to TANYA [9c 8d]
+Dealt to GLORIA [Jh Th]
+Dealt to LINDA [Kh 3c]
+Dealt to MARY [Qc Js]
+Dealt to CAT [9s 6d]
+Dealt to DANI [8h 5h]
+TANYA: folds
+GLORIA: raises 26000 to 26000
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: folds
+DANI: calls 14000
+*** FLOP *** [Ts 4d 4h]
+DANI: checks
+GLORIA: bets 26000
+DANI: folds
+*** SUMMARY ***
+Board [Ts 4d 4h]
+Seat 1: TANYA showed [9c 8d]
+Seat 2: GLORIA showed [Jh Th]
+Seat 3: LINDA showed [Kh 3c]
+Seat 4: OGMARY
+Seat 5: MARY showed [Qc Js]
+Seat 6: CAT showed [9s 6d]
+Seat 7: DANI showed [8h 5h]
+
+PokerStars Hand #QP9wKgq8Sus-0129: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 20772s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: GLORIA (226000 in chips)
+Seat 2: LINDA (90000 in chips)
+Seat 3: OGMARY (187000 in chips)
+Seat 4: MARY (257000 in chips)
+Seat 5: CAT (454000 in chips)
+Seat 6: DANI (580000 in chips)
+Seat 7: TANYA (138000 in chips)
+TANYA: posts the ante 12000
+DANI: posts small blind 6000
+TANYA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to GLORIA [Qc 8d]
+Dealt to LINDA [Ac 5h]
+Dealt to MARY [9s 6h]
+Dealt to CAT [4s 3s]
+Dealt to DANI [Kh 6d]
+Dealt to TANYA [8h 5d]
+GLORIA: folds
+LINDA: folds
+OGMARY: folds
+MARY: folds
+CAT: raises 25000 to 25000
+DANI: folds
+TANYA: calls 13000
+*** FLOP *** [9d Jh Qd]
+TANYA: checks
+CAT: bets 25000
+TANYA: folds
+*** SUMMARY ***
+Board [9d Jh Qd]
+Seat 1: GLORIA showed [Qc 8d]
+Seat 2: LINDA showed [Ac 5h]
+Seat 3: OGMARY
+Seat 4: MARY showed [9s 6h]
+Seat 5: CAT showed [4s 3s]
+Seat 6: DANI showed [Kh 6d]
+Seat 7: TANYA showed [8h 5d]
+
+PokerStars Hand #QP9wKgq8Sus-0130: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 20859s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: LINDA (90000 in chips)
+Seat 2: OGMARY (187000 in chips)
+Seat 3: MARY (257000 in chips)
+Seat 4: CAT (497000 in chips)
+Seat 5: DANI (574000 in chips)
+Seat 6: TANYA (101000 in chips)
+Seat 7: GLORIA (226000 in chips)
+GLORIA: posts the ante 12000
+TANYA: posts small blind 6000
+GLORIA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LINDA [Qh 7c]
+Dealt to MARY [Jh 2h]
+Dealt to CAT [Kc 4s]
+Dealt to DANI [5s 5d]
+Dealt to TANYA [9h 3c]
+Dealt to GLORIA [9d 9c]
+LINDA: folds
+OGMARY: raises 30000 to 30000
+MARY: folds
+CAT: folds
+DANI: calls 30000
+TANYA: folds
+GLORIA: calls 18000
+*** FLOP *** [Tc 4c 8c]
+GLORIA: checks
+OGMARY: checks
+DANI: checks
+*** TURN *** [Tc 4c 8c] [Qc]
+GLORIA: checks
+OGMARY: checks
+DANI: checks
+GLORIA: bets 60000
+DANI: folds
+*** SUMMARY ***
+Board [Tc 4c 8c Qc]
+Seat 1: LINDA showed [Qh 7c]
+Seat 2: OGMARY
+Seat 3: MARY showed [Jh 2h]
+Seat 4: CAT showed [Kc 4s]
+Seat 5: DANI showed [5s 5d]
+Seat 6: TANYA showed [9h 3c]
+Seat 7: GLORIA showed [9d 9c]
+
+PokerStars Hand #QP9wKgq8Sus-0131: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 21028s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: OGMARY (265000 in chips)
+Seat 2: MARY (257000 in chips)
+Seat 3: CAT (497000 in chips)
+Seat 4: DANI (544000 in chips)
+Seat 5: TANYA (95000 in chips)
+Seat 6: GLORIA (184000 in chips)
+Seat 7: LINDA (90000 in chips)
+LINDA: posts the ante 12000
+GLORIA: posts small blind 6000
+LINDA: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MARY [Kc Jc]
+Dealt to CAT [Ts 3s]
+Dealt to DANI [8h 4d]
+Dealt to TANYA [Th 2s]
+Dealt to GLORIA [Td 3h]
+Dealt to LINDA [Js 8c]
+OGMARY: folds
+MARY: raises 36000 to 36000
+CAT: folds
+DANI: folds
+TANYA: folds
+GLORIA: folds
+LINDA: folds
+*** SUMMARY ***
+Seat 1: OGMARY
+Seat 2: MARY showed [Kc Jc]
+Seat 3: CAT showed [Ts 3s]
+Seat 4: DANI showed [8h 4d]
+Seat 5: TANYA showed [Th 2s]
+Seat 6: GLORIA showed [Td 3h]
+Seat 7: LINDA showed [Js 8c]
+
+PokerStars Hand #QP9wKgq8Sus-0132: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 21079s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: MARY (287000 in chips)
+Seat 2: CAT (497000 in chips)
+Seat 3: DANI (544000 in chips)
+Seat 4: TANYA (95000 in chips)
+Seat 5: GLORIA (178000 in chips)
+Seat 6: LINDA (66000 in chips)
+Seat 7: OGMARY (265000 in chips)
+OGMARY: posts the ante 12000
+LINDA: posts small blind 6000
+OGMARY: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MARY [Qh 2d]
+Dealt to CAT [9c 7s]
+Dealt to DANI [8d 2c]
+Dealt to TANYA [Jd 5h]
+Dealt to GLORIA [Kh 7h]
+Dealt to LINDA [Jc Ts]
+MARY: folds
+CAT: folds
+DANI: folds
+TANYA: folds
+GLORIA: raises 178000 to 178000 and is all-in
+LINDA: folds
+OGMARY: calls 166000
+*** FLOP *** [Kc 6s 9s]
+*** TURN *** [Kc 6s 9s] [8h]
+*** SUMMARY ***
+Board [Kc 6s 9s 8h]
+Seat 1: MARY showed [Qh 2d]
+Seat 2: CAT showed [9c 7s]
+Seat 3: DANI showed [8d 2c]
+Seat 4: TANYA showed [Jd 5h]
+Seat 5: GLORIA showed [Kh 7h]
+Seat 6: LINDA showed [Jc Ts]
+Seat 7: OGMARY
+
+PokerStars Hand #QP9wKgq8Sus-0133: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 21328s
 Table 'bestbet' 9-max Seat #2 is the button
 Seat 1: DANI (544000 in chips)
 Seat 2: TANYA (185000 in chips)
@@ -3780,7 +4800,7 @@ Seat 2: TANYA
 Seat 3: MARY showed [Ks 8c]
 Seat 4: CAT showed [Ad 8s]
 
-PokerStars Hand #QP9wKgq8Sus-0110: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 21408s
+PokerStars Hand #QP9wKgq8Sus-0134: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (6000/12000) - video 21408s
 Table 'bestbet' 9-max Seat #2 is the button
 Seat 1: TANYA (185000 in chips)
 Seat 2: MARY (337000 in chips)
@@ -3808,10 +4828,10 @@ Seat 2: MARY showed [6s 3c]
 Seat 3: CAT showed [Ac 3s]
 Seat 4: DANI showed [8d 3d]
 
-PokerStars Hand #QP9wKgq8Sus-0111: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 21768s
+PokerStars Hand #QP9wKgq8Sus-0135: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 21768s
 Table 'bestbet' 9-max Seat #3 is the button
 Seat 1: TANYA (136000 in chips)
-Seat 2: GMARY (483000 in chips)
+Seat 2: OGMARY (483000 in chips)
 Seat 3: MARY (341000 in chips)
 Seat 4: CAT (458000 in chips)
 Seat 5: DANI (514000 in chips)
@@ -3824,7 +4844,7 @@ Dealt to MARY [6h 4h]
 Dealt to CAT [Qh Th]
 Dealt to DANI [8h 3h]
 TANYA: raises 32000 to 32000
-GMARY: folds
+OGMARY: folds
 MARY: folds
 CAT: calls 24000
 DANI: calls 16000
@@ -3841,19 +4861,140 @@ DANI: folds
 *** SUMMARY ***
 Board [Ac 4s 8s 4d]
 Seat 1: TANYA showed [9d 8d]
-Seat 2: GMARY
+Seat 2: OGMARY
 Seat 3: MARY showed [6h 4h]
 Seat 4: CAT showed [Qh Th]
 Seat 5: DANI showed [8h 3h]
 
-PokerStars Hand #QP9wKgq8Sus-0112: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22600s
-Table 'bestbet' 9-max Seat #4 is the button
+PokerStars Hand #QP9wKgq8Sus-0136: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22008s
+Table 'bestbet' 9-max Seat #3 is the button
+Seat 1: CAT (466000 in chips)
+Seat 2: DANI (426000 in chips)
+Seat 3: TANYA (208000 in chips)
+Seat 4: OGMARY (491000 in chips)
+Seat 5: MARY (341000 in chips)
+MARY: posts the ante 16000
+OGMARY: posts small blind 8000
+MARY: posts big blind 16000
+*** HOLE CARDS ***
+Dealt to CAT [Th 7s]
+Dealt to DANI [8c 4h]
+Dealt to TANYA [Ah 8d]
+Dealt to MARY [Qh 2h]
+CAT: folds
+DANI: folds
+TANYA: calls 16000
+MARY: checks
+OGMARY: folds
+*** FLOP *** [Kc 8h Td]
+MARY: checks
+TANYA: bets 25000
+MARY: folds
+*** SUMMARY ***
+Board [Kc 8h Td]
+Seat 1: CAT showed [Th 7s]
+Seat 2: DANI showed [8c 4h]
+Seat 3: TANYA showed [Ah 8d]
+Seat 4: OGMARY
+Seat 5: MARY showed [Qh 2h]
+
+PokerStars Hand #QP9wKgq8Sus-0137: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22075s
+Table 'bestbet' 9-max Seat #3 is the button
+Seat 1: DANI (426000 in chips)
+Seat 2: TANYA (248000 in chips)
+Seat 3: OGMARY (483000 in chips)
+Seat 4: MARY (309000 in chips)
+Seat 5: CAT (466000 in chips)
+CAT: posts the ante 16000
+MARY: posts small blind 8000
+CAT: posts big blind 16000
+*** HOLE CARDS ***
+Dealt to DANI [Ah 7s]
+Dealt to TANYA [Ac 2d]
+Dealt to MARY [Qd 4c]
+Dealt to CAT [8d 7c]
+DANI: folds
+TANYA: folds
+OGMARY: folds
+MARY: folds
+*** SUMMARY ***
+Seat 1: DANI showed [Ah 7s]
+Seat 2: TANYA showed [Ac 2d]
+Seat 3: OGMARY
+Seat 4: MARY showed [Qd 4c]
+Seat 5: CAT showed [8d 7c]
+
+PokerStars Hand #QP9wKgq8Sus-0138: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22308s
+Table 'bestbet' 9-max Seat #3 is the button
+Seat 1: OGMARY (483000 in chips)
+Seat 2: MARY (377000 in chips)
+Seat 3: CAT (466000 in chips)
+Seat 4: DANI (358000 in chips)
+Seat 5: TANYA (248000 in chips)
+TANYA: posts the ante 16000
+DANI: posts small blind 8000
+TANYA: posts big blind 16000
+*** HOLE CARDS ***
+Dealt to OGMARY [Kh 3s]
+Dealt to MARY [7s 2c]
+Dealt to CAT [5d 5c]
+Dealt to DANI [Ad 9d]
+Dealt to TANYA [Th 8d]
+OGMARY: folds
+MARY: folds
+CAT: raises 32000 to 32000
+DANI: raises 75000 to 75000
+TANYA: folds
+CAT: calls 43000
+*** FLOP *** [Ts 4s 4c]
+DANI: checks
+CAT: bets 40000
+DANI: calls 40000
+*** TURN *** [Ts 4s 4c] [As]
+DANI: checks
+CAT: checks
+*** SUMMARY ***
+Board [Ts 4s 4c As]
+Seat 1: OGMARY showed [Kh 3s]
+Seat 2: MARY showed [7s 2c]
+Seat 3: CAT showed [5d 5c]
+Seat 4: DANI showed [Ad 9d]
+Seat 5: TANYA showed [Th 8d]
+
+PokerStars Hand #QP9wKgq8Sus-0139: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22512s
+Table 'bestbet' 9-max Seat #3 is the button
+Seat 1: CAT (351000 in chips)
+Seat 2: DANI (505000 in chips)
+Seat 3: TANYA (208000 in chips)
+Seat 4: OGMARY (483000 in chips)
+Seat 5: MARY (377000 in chips)
+MARY: posts the ante 16000
+OGMARY: posts small blind 8000
+MARY: posts big blind 16000
+*** HOLE CARDS ***
+Dealt to CAT [Ac Kd]
+Dealt to DANI [2d 2c]
+Dealt to TANYA [Td 6d]
+Dealt to MARY [Qc 4s]
+CAT: raises 32000 to 32000
+DANI: folds
+TANYA: folds
+OGMARY: folds
+MARY: folds
+*** SUMMARY ***
+Seat 1: CAT showed [Ac Kd]
+Seat 2: DANI showed [2d 2c]
+Seat 3: TANYA showed [Td 6d]
+Seat 4: OGMARY
+Seat 5: MARY showed [Qc 4s]
+
+PokerStars Hand #QP9wKgq8Sus-0140: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22600s
+Table 'bestbet' 9-max Seat #3 is the button
 Seat 1: DANI (505000 in chips)
 Seat 2: TANYA (208000 in chips)
-Seat 3: G MARY (483000 in chips)
-Seat 4: OG MARY (483000 in chips)
-Seat 5: MARY (345000 in chips)
-Seat 6: CAT (391000 in chips)
+Seat 3: OGMARY (483000 in chips)
+Seat 4: MARY (345000 in chips)
+Seat 5: CAT (391000 in chips)
 CAT: posts the ante 16000
 MARY: posts small blind 8000
 CAT: posts big blind 16000
@@ -3864,8 +5005,7 @@ Dealt to MARY [Th 6h]
 Dealt to CAT [Qd Jd]
 DANI: raises 34000 to 34000
 TANYA: folds
-G MARY: folds
-OG MARY: folds
+OGMARY: folds
 MARY: folds
 CAT: calls 18000
 *** FLOP *** [Qh 7c Jh]
@@ -3880,19 +5020,17 @@ DANI: folds
 Board [Qh 7c Jh 7h]
 Seat 1: DANI showed [Ks Td]
 Seat 2: TANYA showed [Ts 4c]
-Seat 3: G MARY
-Seat 4: OG MARY
-Seat 5: MARY showed [Th 6h]
-Seat 6: CAT showed [Qd Jd]
+Seat 3: OGMARY
+Seat 4: MARY showed [Th 6h]
+Seat 5: CAT showed [Qd Jd]
 
-PokerStars Hand #QP9wKgq8Sus-0113: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22787s
-Table 'bestbet' 9-max Seat #4 is the button
+PokerStars Hand #QP9wKgq8Sus-0141: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 22787s
+Table 'bestbet' 9-max Seat #3 is the button
 Seat 1: TANYA (208000 in chips)
-Seat 2: G MARY (483000 in chips)
-Seat 3: OG MARY (483000 in chips)
-Seat 4: MARY (337000 in chips)
-Seat 5: CAT (511000 in chips)
-Seat 6: DANI (393000 in chips)
+Seat 2: OGMARY (483000 in chips)
+Seat 3: MARY (337000 in chips)
+Seat 4: CAT (511000 in chips)
+Seat 5: DANI (393000 in chips)
 DANI: posts the ante 16000
 CAT: posts small blind 8000
 DANI: posts big blind 16000
@@ -3902,10 +5040,9 @@ Dealt to MARY [6c 4h]
 Dealt to CAT [Qs 2d]
 Dealt to DANI [9c 3c]
 TANYA: calls 16000
-OG MARY: folds
 MARY: folds
 DANI: checks
-G MARY: folds
+OGMARY: folds
 CAT: folds
 *** FLOP *** [3s 5d 3d]
 DANI: checks
@@ -3915,16 +5052,38 @@ TANYA: folds
 *** SUMMARY ***
 Board [3s 5d 3d]
 Seat 1: TANYA showed [4d 4c]
-Seat 2: G MARY
-Seat 3: OG MARY
-Seat 4: MARY showed [6c 4h]
-Seat 5: CAT showed [Qs 2d]
-Seat 6: DANI showed [9c 3c]
+Seat 2: OGMARY
+Seat 3: MARY showed [6c 4h]
+Seat 4: CAT showed [Qs 2d]
+Seat 5: DANI showed [9c 3c]
 
-PokerStars Hand #QP9wKgq8Sus-0114: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 23256s
+PokerStars Hand #QP9wKgq8Sus-0142: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 23092s
+Table 'bestbet' 9-max Seat #3 is the button
+Seat 1: CAT (503000 in chips)
+Seat 2: DANI (439000 in chips)
+Seat 3: TANYA (114000 in chips)
+Seat 4: OGMARY (539000 in chips)
+Seat 5: MARY (337000 in chips)
+MARY: posts the ante 16000
+OGMARY: posts small blind 8000
+MARY: posts big blind 16000
+*** HOLE CARDS ***
+Dealt to OGMARY [Ad Kc]
+CAT: folds
+DANI: folds
+TANYA: folds
+OGMARY: folds
+*** SUMMARY ***
+Seat 1: CAT
+Seat 2: DANI
+Seat 3: TANYA
+Seat 4: OGMARY showed [Ad Kc]
+Seat 5: MARY
+
+PokerStars Hand #QP9wKgq8Sus-0143: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (8000/16000) - video 23256s
 Table 'bestbet' 9-max Seat #3 is the button
 Seat 1: TANYA (114000 in chips)
-Seat 2: GMARY (571000 in chips)
+Seat 2: OGMARY (571000 in chips)
 Seat 3: MARY (289000 in chips)
 Seat 4: CAT (519000 in chips)
 Seat 5: DANI (439000 in chips)
@@ -3937,7 +5096,7 @@ Dealt to MARY [Td 4s]
 Dealt to CAT [Kc 6h]
 Dealt to DANI [9c 3h]
 TANYA: folds
-GMARY: folds
+OGMARY: folds
 MARY: folds
 CAT: calls 8000
 DANI: checks
@@ -3954,37 +5113,95 @@ CAT: calls 242000
 *** SUMMARY ***
 Board [Kh 6s 3c 9h]
 Seat 1: TANYA showed [7h 5d]
-Seat 2: GMARY
+Seat 2: OGMARY
 Seat 3: MARY showed [Td 4s]
 Seat 4: CAT showed [Kc 6h]
 Seat 5: DANI showed [9c 3h]
 
-PokerStars Hand #QP9wKgq8Sus-0115: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 23486s
-Table 'bestbet' 9-max Seat #3 is the button
-Seat 1: GMARY (571000 in chips)
-Seat 2: MARY (289000 in chips)
-Seat 3: CAT (998000 in chips)
-Seat 4: TANYA (114000 in chips)
+PokerStars Hand #QP9wKgq8Sus-0146: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 23698s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: TANYA (64000 in chips)
+Seat 2: OGMARY (411000 in chips)
+Seat 3: MARY (309000 in chips)
+Seat 4: CAT (1148000 in chips)
+CAT: posts the ante 20000
+MARY: posts small blind 10000
+CAT: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to TANYA [6s 2h]
+Dealt to MARY [9h 5h]
+Dealt to CAT [Jh Td]
+TANYA: raises 64000 to 64000 and is all-in
+OGMARY: calls 64000
+MARY: folds
+CAT: calls 44000
+*** FLOP *** [6h 3d Kd]
+CAT: checks
+OGMARY: checks
+*** TURN *** [6h 3d Kd] [2s]
+CAT: checks
+*** SUMMARY ***
+Board [6h 3d Kd 2s]
+Seat 1: TANYA showed [6s 2h]
+Seat 2: OGMARY
+Seat 3: MARY showed [9h 5h]
+Seat 4: CAT showed [Jh Td]
+
+PokerStars Hand #QP9wKgq8Sus-0147: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 23778s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: OGMARY (347000 in chips)
+Seat 2: MARY (299000 in chips)
+Seat 3: CAT (1064000 in chips)
+Seat 4: TANYA (222000 in chips)
 TANYA: posts the ante 20000
+CAT: posts small blind 10000
 TANYA: posts big blind 20000
 *** HOLE CARDS ***
-Dealt to MARY [Kd 7c]
-Dealt to CAT [Kc 8h]
-Dealt to TANYA [Tc 4s]
-GMARY: folds
-MARY: folds
-CAT: raises 958000 to 958000 and is all-in
+Dealt to MARY [Ah Kd]
+Dealt to CAT [Qh 5d]
+Dealt to TANYA [3d 2c]
+OGMARY: folds
+MARY: raises 65000 to 65000
+CAT: folds
 TANYA: folds
 *** SUMMARY ***
-Seat 1: GMARY
-Seat 2: MARY showed [Kd 7c]
-Seat 3: CAT showed [Kc 8h]
-Seat 4: TANYA showed [Tc 4s]
+Seat 1: OGMARY
+Seat 2: MARY showed [Ah Kd]
+Seat 3: CAT showed [Qh 5d]
+Seat 4: TANYA showed [3d 2c]
 
-PokerStars Hand #QP9wKgq8Sus-0116: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 23952s
+PokerStars Hand #QP9wKgq8Sus-0148: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 23878s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: CAT (1104000 in chips)
+Seat 2: TANYA (172000 in chips)
+Seat 3: OGMARY (307000 in chips)
+Seat 4: MARY (349000 in chips)
+MARY: posts the ante 20000
+OGMARY: posts small blind 10000
+MARY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to CAT [Ad 6c]
+Dealt to TANYA [7h 2h]
+Dealt to MARY [4h 4c]
+CAT: raises 40000 to 40000
+TANYA: folds
+OGMARY: folds
+MARY: calls 20000
+*** FLOP *** [Jh Ah Qd]
+MARY: checks
+CAT: bets 25000
+MARY: folds
+*** SUMMARY ***
+Board [Jh Ah Qd]
+Seat 1: CAT showed [Ad 6c]
+Seat 2: TANYA showed [7h 2h]
+Seat 3: OGMARY
+Seat 4: MARY showed [4h 4c]
+
+PokerStars Hand #QP9wKgq8Sus-0149: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 23952s
 Table 'bestbet' 9-max Seat #2 is the button
 Seat 1: TANYA (172000 in chips)
-Seat 2: GMARY (297000 in chips)
+Seat 2: OGMARY (297000 in chips)
 Seat 3: MARY (289000 in chips)
 Seat 4: CAT (1224000 in chips)
 CAT: posts the ante 20000
@@ -3995,71 +5212,106 @@ Dealt to TANYA [Jc 3c]
 Dealt to MARY [9c 3h]
 Dealt to CAT [Kd 2c]
 TANYA: folds
-GMARY: folds
+OGMARY: folds
 MARY: folds
 *** SUMMARY ***
 Seat 1: TANYA showed [Jc 3c]
-Seat 2: GMARY
+Seat 2: OGMARY
 Seat 3: MARY showed [9c 3h]
 Seat 4: CAT showed [Kd 2c]
 
-PokerStars Hand #QP9wKgq8Sus-0119: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 24696s
+PokerStars Hand #QP9wKgq8Sus-0150: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 24203s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: OGMARY (347000 in chips)
+Seat 2: MARY (239000 in chips)
+Seat 3: CAT (1346000 in chips)
+CAT: posts the ante 20000
+MARY: posts small blind 10000
+CAT: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MARY [5c 4c]
+Dealt to CAT [8c 6s]
+OGMARY: folds
+MARY: raises 65000 to 65000
+CAT: folds
+*** SUMMARY ***
+Seat 1: OGMARY
+Seat 2: MARY showed [5c 4c]
+Seat 3: CAT showed [8c 6s]
+
+PokerStars Hand #QP9wKgq8Sus-0152: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 24696s
 Table 'bestbet' 9-max Seat #1 is the button
 Seat 1: CAT (1531000 in chips)
-Seat 2: GMARY (100000 in chips)
+Seat 2: OGMARY (100000 in chips)
 Seat 3: MARY (286000 in chips)
 MARY: posts the ante 20000
-GMARY: posts small blind 10000
+OGMARY: posts small blind 10000
 MARY: posts big blind 20000
 *** HOLE CARDS ***
 Dealt to CAT [Jh 4s]
 Dealt to MARY [Qh 3d]
 CAT: raises 40000 to 40000
-GMARY: folds
+OGMARY: folds
 MARY: folds
 *** SUMMARY ***
 Seat 1: CAT showed [Jh 4s]
-Seat 2: GMARY
+Seat 2: OGMARY
 Seat 3: MARY showed [Qh 3d]
 
-PokerStars Hand #QP9wKgq8Sus-0120: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 24742s
-Table 'bestbet' 9-max Seat #2 is the button
-Seat 1: G MARY (60000 in chips)
-Seat 2: GMARY (100000 in chips)
-Seat 3: MARY (246000 in chips)
-Seat 4: CAT (1581000 in chips)
+PokerStars Hand #QP9wKgq8Sus-0153: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 24742s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: OGMARY (100000 in chips)
+Seat 2: MARY (246000 in chips)
+Seat 3: CAT (1581000 in chips)
 CAT: posts the ante 20000
 MARY: posts small blind 10000
 CAT: posts big blind 20000
 *** HOLE CARDS ***
 Dealt to MARY [Ah 6c]
 Dealt to CAT [5c 2d]
-G MARY: folds
-GMARY: folds
+OGMARY: folds
 MARY: raises 246000 to 246000 and is all-in
 CAT: folds
 *** SUMMARY ***
-Seat 1: G MARY
-Seat 2: GMARY
-Seat 3: MARY showed [Ah 6c]
-Seat 4: CAT showed [5c 2d]
+Seat 1: OGMARY
+Seat 2: MARY showed [Ah 6c]
+Seat 3: CAT showed [5c 2d]
 
-PokerStars Hand #QP9wKgq8Sus-0121: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 25068s
-Table 'bestbet' 9-max Seat #2 is the button
-Seat 1: MARY (286000 in chips)
-Seat 2: CAT (1321000 in chips)
-Seat 3: GMARY (320000 in chips)
-Seat 4: OG MARY (360000 in chips)
-OG MARY: posts the ante 20000
-GMARY: posts small blind 10000
-OG MARY: posts big blind 20000
+PokerStars Hand #QP9wKgq8Sus-0154: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 24910s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: CAT (1461000 in chips)
+Seat 2: OGMARY (180000 in chips)
+Seat 3: MARY (286000 in chips)
+MARY: posts the ante 20000
+OGMARY: posts small blind 10000
+MARY: posts big blind 20000
 *** HOLE CARDS ***
+Dealt to CAT [9h 6d]
+Dealt to MARY [Kh 2c]
+CAT: raises 40000 to 40000
+OGMARY: folds
 MARY: folds
-CAT: folds
-GMARY: folds
 *** SUMMARY ***
-Seat 1: MARY
-Seat 2: CAT
-Seat 3: GMARY
-Seat 4: OG MARY
+Seat 1: CAT showed [9h 6d]
+Seat 2: OGMARY
+Seat 3: MARY showed [Kh 2c]
+
+PokerStars Hand #QP9wKgq8Sus-0157: Tournament #1, bestbet Blizzard On The Beach Ladies Only Event - Level I (10000/20000) - video 25090s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: CAT (1321000 in chips)
+Seat 2: OGMARY (320000 in chips)
+Seat 3: MARY (286000 in chips)
+MARY: posts the ante 20000
+OGMARY: posts small blind 10000
+MARY: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to CAT [6d 6c]
+Dealt to MARY [Ac 4d]
+CAT: raises 1321000 to 1321000 and is all-in
+OGMARY: folds
+MARY: folds
+*** SUMMARY ***
+Seat 1: CAT showed [6d 6c]
+Seat 2: OGMARY
+Seat 3: MARY showed [Ac 4d]
 

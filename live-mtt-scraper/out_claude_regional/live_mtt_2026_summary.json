@@ -1,89 +1,89 @@
 {
- "updated": "2027-01-02T01:58:34-07:00",
+ "updated": "2027-01-02T02:29:18-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 32,
+  "done": 33,
   "extracting": 1,
   "downloaded": 2,
-  "pending": 12
+  "pending": 11
  },
  "overall": {
-  "streams_done": 32,
-  "hours_scraped": 145.22,
-  "hands_exported": 2665,
-  "hands_parsed_ok": 2665,
-  "headers_ok": 2665,
+  "streams_done": 33,
+  "hours_scraped": 149.07,
+  "hands_exported": 2963,
+  "hands_parsed_ok": 2963,
+  "headers_ok": 2963,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 18.35,
+  "hands_per_video_hour": 19.88,
   "streets": {
-   "flop": 1322,
-   "turn": 897,
-   "river": 623,
-   "preflop_only": 1343
+   "flop": 1485,
+   "turn": 989,
+   "river": 666,
+   "preflop_only": 1478
   },
   "vpip": {
-   "player_hands": 14459,
-   "vpip": 4212,
-   "pct": 29.1
+   "player_hands": 15792,
+   "vpip": 4646,
+   "pct": 29.4
   },
   "rfi": {
-   "opps": 8723,
-   "raises": 3388,
-   "pct": 38.8
+   "opps": 9513,
+   "raises": 3704,
+   "pct": 38.9
   },
   "threebet_vs_rfi": {
-   "opps": 5751,
-   "threebets": 461,
-   "pct": 8.0
+   "opps": 6263,
+   "threebets": 482,
+   "pct": 7.7
   },
   "flop_cbet": {
-   "opps": 1100,
-   "cbets": 778,
-   "pct": 70.7
+   "opps": 1239,
+   "cbets": 884,
+   "pct": 71.3
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 28,
-   "hours_scraped": 124.0,
-   "hands_exported": 2126,
-   "hands_parsed_ok": 2126,
-   "headers_ok": 2126,
+   "streams_done": 29,
+   "hours_scraped": 127.85,
+   "hands_exported": 2424,
+   "hands_parsed_ok": 2424,
+   "headers_ok": 2424,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 17.15,
+   "hands_per_video_hour": 18.96,
    "streets": {
-    "flop": 1076,
-    "turn": 741,
-    "river": 522,
-    "preflop_only": 1050
+    "flop": 1239,
+    "turn": 833,
+    "river": 565,
+    "preflop_only": 1185
    },
    "vpip": {
-    "player_hands": 12325,
-    "vpip": 3433,
-    "pct": 27.9
+    "player_hands": 13658,
+    "vpip": 3867,
+    "pct": 28.3
    },
    "rfi": {
-    "opps": 7304,
-    "raises": 2724,
-    "pct": 37.3
+    "opps": 8094,
+    "raises": 3040,
+    "pct": 37.6
    },
    "threebet_vs_rfi": {
-    "opps": 4920,
-    "threebets": 388,
-    "pct": 7.9
+    "opps": 5432,
+    "threebets": 409,
+    "pct": 7.5
    },
    "flop_cbet": {
-    "opps": 862,
-    "cbets": 600,
-    "pct": 69.6
+    "opps": 1001,
+    "cbets": 706,
+    "pct": 70.5
    }
   },
   "live_mtt_main": {
@@ -279,41 +279,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 9,
-   "hours_scraped": 51.22,
-   "hands_exported": 746,
-   "hands_parsed_ok": 746,
-   "headers_ok": 746,
+   "streams_done": 10,
+   "hours_scraped": 55.07,
+   "hands_exported": 1044,
+   "hands_parsed_ok": 1044,
+   "headers_ok": 1044,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 14.56,
+   "hands_per_video_hour": 18.96,
    "streets": {
-    "preflop_only": 392,
-    "flop": 354,
-    "turn": 229,
-    "river": 130
+    "preflop_only": 527,
+    "flop": 517,
+    "turn": 321,
+    "river": 173
    },
    "vpip": {
-    "player_hands": 4472,
-    "vpip": 1201,
-    "pct": 26.9
+    "player_hands": 5805,
+    "vpip": 1635,
+    "pct": 28.2
    },
    "rfi": {
-    "opps": 2610,
-    "raises": 942,
-    "pct": 36.1
+    "opps": 3400,
+    "raises": 1258,
+    "pct": 37.0
    },
    "threebet_vs_rfi": {
-    "opps": 1816,
-    "threebets": 129,
-    "pct": 7.1
+    "opps": 2328,
+    "threebets": 150,
+    "pct": 6.4
    },
    "flop_cbet": {
-    "opps": 304,
-    "cbets": 231,
-    "pct": 76.0
+    "opps": 443,
+    "cbets": 337,
+    "pct": 76.1
    }
   }
  },
@@ -901,14 +901,14 @@
    "tier": "live_mtt_low_mid",
    "title": "bestbet Blizzard Festival Event 1 Final Table $200k",
    "hours": 3.83,
-   "hands_exported": 80,
-   "hands_parsed_ok": 80,
+   "hands_exported": 89,
+   "hands_parsed_ok": 89,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 26.3,
-   "rfi_pct": 34.7,
-   "threebet_pct": 3.4,
-   "flop_cbet_pct": 71.7,
+   "vpip_pct": 27.0,
+   "rfi_pct": 35.1,
+   "threebet_pct": 3.3,
+   "flop_cbet_pct": 71.2,
    "card_rank_counts": {
     "2": 3405,
     "3": 2714,
@@ -933,14 +933,14 @@
    "tier": "live_mtt_low_mid",
    "title": "bestbet Blizzard On The Beach Ladies Only Event",
    "hours": 7.25,
-   "hands_exported": 107,
-   "hands_parsed_ok": 107,
+   "hands_exported": 142,
+   "hands_parsed_ok": 142,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 24.9,
-   "rfi_pct": 32.3,
-   "threebet_pct": 7.3,
-   "flop_cbet_pct": 80.0,
+   "vpip_pct": 23.7,
+   "rfi_pct": 31.4,
+   "threebet_pct": 6.0,
+   "flop_cbet_pct": 78.3,
    "card_rank_counts": {
     "2": 5325,
     "3": 6408,
@@ -965,14 +965,14 @@
    "tier": "live_mtt_low_mid",
    "title": "Blizzard On The Beach Mystery Bounty Main Event Final Day $400,000",
    "hours": 9.62,
-   "hands_exported": 186,
-   "hands_parsed_ok": 186,
+   "hands_exported": 193,
+   "hands_parsed_ok": 193,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 26.0,
-   "rfi_pct": 39.6,
-   "threebet_pct": 8.3,
-   "flop_cbet_pct": 68.3,
+   "vpip_pct": 25.9,
+   "rfi_pct": 39.5,
+   "threebet_pct": 8.4,
+   "flop_cbet_pct": 70.1,
    "card_rank_counts": {
     "2": 9688,
     "3": 9582,
@@ -1029,14 +1029,14 @@
    "tier": "live_mtt_low_mid",
    "title": "bestbet 100K Final Table | April 12, 2026",
    "hours": 7.04,
-   "hands_exported": 21,
-   "hands_parsed_ok": 21,
+   "hands_exported": 174,
+   "hands_parsed_ok": 174,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 24.6,
-   "rfi_pct": 35.0,
-   "threebet_pct": 6.2,
-   "flop_cbet_pct": 75.0,
+   "vpip_pct": 35.8,
+   "rfi_pct": 41.9,
+   "threebet_pct": 4.9,
+   "flop_cbet_pct": 77.4,
    "card_rank_counts": {
     "2": 9715,
     "3": 10645,
@@ -1051,6 +1051,38 @@
     "K": 15768,
     "Q": 16612,
     "T": 11147
+   },
+   "tch_rank_check": null
+  },
+  {
+   "seq": 24,
+   "video_id": "jGyJ4aKj7vs",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "BestBet Stars & Stripes Tournament $200,000 Guarantee | May 25, 2026",
+   "hours": 3.85,
+   "hands_exported": 94,
+   "hands_parsed_ok": 94,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 30.8,
+   "rfi_pct": 41.4,
+   "threebet_pct": 3.9,
+   "flop_cbet_pct": 72.7,
+   "card_rank_counts": {
+    "2": 2510,
+    "3": 2938,
+    "4": 3843,
+    "5": 4071,
+    "6": 3729,
+    "7": 3492,
+    "8": 4300,
+    "9": 4632,
+    "A": 7169,
+    "J": 6483,
+    "K": 8028,
+    "Q": 6836,
+    "T": 4913
    },
    "tch_rank_check": null
   },
@@ -1344,9 +1376,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 32,
- "hours_scraped": 145.22,
- "hands_exported": 2665,
- "hands_parsed": 2665,
+ "total_streams_done": 33,
+ "hours_scraped": 149.07,
+ "hands_exported": 2963,
+ "hands_parsed": 2963,
  "duplicate_card_count": 0
 }

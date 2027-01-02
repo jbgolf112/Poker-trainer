@@ -1564,7 +1564,7 @@ Seat 3: HERB (1320000 in chips)
 Seat 4: AARON (5355000 in chips)
 Seat 5: JOE J (2895000 in chips)
 Seat 6: JOE F (945000 in chips)
-Seat 7: DON (4770000 in chips)
+Seat 7: DON (4395000 in chips)
 DON: posts the ante 150000
 JOE F: posts small blind 75000
 DON: posts big blind 150000
@@ -1725,6 +1725,58 @@ Seat 2: CARSON showed [7c 2c]
 Seat 3: AARON showed [9s 8h]
 Seat 4: JOE J showed [Jh 6c]
 Seat 5: DON showed [Kd 5d]
+
+PokerStars Hand #S7vf4sNPm28-0046: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (100000/200000) - video 8078s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: DON (4795000 in chips)
+Seat 2: CARSON (8580000 in chips)
+Seat 3: AARON (7580000 in chips)
+Seat 4: JOE J (2920000 in chips)
+JOE J: posts the ante 200000
+AARON: posts small blind 100000
+JOE J: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to DON [Ks 5s]
+Dealt to CARSON [7c 6d]
+Dealt to AARON [7s 7h]
+Dealt to JOE J [Kh 8d]
+DON: folds
+CARSON: folds
+AARON: calls 100000
+JOE J: raises 2720000 to 2720000 and is all-in
+AARON: calls 2520000
+*** FLOP *** [6c 6h 3c]
+*** TURN *** [6c 6h 3c] [8h]
+*** RIVER *** [6c 6h 3c 8h] [Ad]
+*** SUMMARY ***
+Board [6c 6h 3c 8h Ad]
+Seat 1: DON showed [Ks 5s]
+Seat 2: CARSON showed [7c 6d]
+Seat 3: AARON showed [7s 7h]
+Seat 4: JOE J showed [Kh 8d]
+
+PokerStars Hand #S7vf4sNPm28-0047: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (100000/200000) - video 8224s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: CARSON (8580000 in chips)
+Seat 2: AARON (4860000 in chips)
+Seat 3: JOE J (5640000 in chips)
+Seat 4: DON (4795000 in chips)
+DON: posts the ante 200000
+JOE J: posts small blind 100000
+DON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to CARSON [Jc 6c]
+Dealt to AARON [Qs 4d]
+Dealt to JOE J [7h 2c]
+Dealt to DON [Td 9d]
+CARSON: folds
+AARON: folds
+JOE J: folds
+*** SUMMARY ***
+Seat 1: CARSON showed [Jc 6c]
+Seat 2: AARON showed [Qs 4d]
+Seat 3: JOE J showed [7h 2c]
+Seat 4: DON showed [Td 9d]
 
 PokerStars Hand #S7vf4sNPm28-0048: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (100000/200000) - video 8280s
 Table 'bestbet' 9-max Seat #2 is the button
@@ -1956,6 +2008,28 @@ Seat 2: AARON showed [Qh 5d]
 Seat 3: JOE J showed [9h 6h]
 Seat 4: DON showed [8c 2h]
 
+PokerStars Hand #S7vf4sNPm28-0056: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (100000/200000) - video 9028s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: AARON (5260000 in chips)
+Seat 2: JOE J (6965000 in chips)
+Seat 3: DON (3120000 in chips)
+Seat 4: CARSON (8530000 in chips)
+CARSON: posts the ante 200000
+DON: posts small blind 100000
+CARSON: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to AARON [Th 9d]
+Dealt to JOE J [6c 2d]
+Dealt to DON [Tc 7d]
+AARON: folds
+JOE J: folds
+DON: folds
+*** SUMMARY ***
+Seat 1: AARON showed [Th 9d]
+Seat 2: JOE J showed [6c 2d]
+Seat 3: DON showed [Tc 7d]
+Seat 4: CARSON
+
 PokerStars Hand #S7vf4sNPm28-0057: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (100000/200000) - video 9078s
 Table 'bestbet' 9-max Seat #2 is the button
 Seat 1: JOE J (6965000 in chips)
@@ -2142,7 +2216,7 @@ Seat 3: JOE J showed [Td 5c]
 
 PokerStars Hand #S7vf4sNPm28-0064: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (125000/250000) - video 9936s
 Table 'bestbet' 9-max Seat #1 is the button
-Seat 1: AARON (6110000 in chips)
+Seat 1: AARON (5485000 in chips)
 Seat 2: JOE J (10235000 in chips)
 Seat 3: CARSON (8155000 in chips)
 CARSON: posts the ante 250000
@@ -2212,6 +2286,24 @@ Board [Jc 8s Kd Qc]
 Seat 1: CARSON showed [Qs 6s]
 Seat 2: AARON showed [9d 9c]
 Seat 3: JOE J showed [5s 2d]
+
+PokerStars Hand #S7vf4sNPm28-0067: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (125000/250000) - video 10222s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: AARON (6685000 in chips)
+Seat 2: JOE J (8660000 in chips)
+Seat 3: CARSON (8530000 in chips)
+CARSON: posts the ante 250000
+JOE J: posts small blind 125000
+CARSON: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to AARON [Kh 3c]
+Dealt to JOE J [6c 2s]
+AARON: folds
+JOE J: folds
+*** SUMMARY ***
+Seat 1: AARON showed [Kh 3c]
+Seat 2: JOE J showed [6c 2s]
+Seat 3: CARSON
 
 PokerStars Hand #S7vf4sNPm28-0068: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (125000/250000) - video 10266s
 Table 'bestbet' 9-max Seat #1 is the button
@@ -2501,7 +2593,7 @@ PokerStars Hand #S7vf4sNPm28-0080: Tournament #1, bestbet Blizzard Festival Even
 Table 'bestbet' 9-max Seat #1 is the button
 Seat 1: AARON (7410000 in chips)
 Seat 2: JOEJ (11035000 in chips)
-Seat 3: CARSON (6180000 in chips)
+Seat 3: CARSON (5430000 in chips)
 CARSON: posts the ante 300000
 JOEJ: posts small blind 150000
 CARSON: posts big blind 300000
@@ -2680,9 +2772,95 @@ Seat 1: JOE J showed [8c 2d]
 Seat 2: CARSON showed [4d 4c]
 Seat 3: AARON showed [7s 7h]
 
+PokerStars Hand #S7vf4sNPm28-0088: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (150000/300000) - video 13060s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: AARON (14240000 in chips)
+Seat 2: JOE J (9635000 in chips)
+JOE J: posts the ante 300000
+AARON: posts small blind 150000
+JOE J: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to AARON [5s 2d]
+Dealt to JOE J [Qc 6d]
+AARON: calls 150000
+JOE J: checks
+*** FLOP *** [Kd Jc Ts]
+JOE J: checks
+AARON: bets 475000
+JOE J: raises 1350000 to 1350000
+AARON: folds
+*** SUMMARY ***
+Board [Kd Jc Ts]
+Seat 1: AARON showed [5s 2d]
+Seat 2: JOE J showed [Qc 6d]
+
+PokerStars Hand #S7vf4sNPm28-0089: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (150000/300000) - video 13162s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: JOE J (10410000 in chips)
+Seat 2: AARON (13465000 in chips)
+AARON: posts the ante 300000
+JOE J: posts small blind 150000
+AARON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to JOE J [Td 7d]
+Dealt to AARON [5h 2c]
+JOE J: raises 600000 to 600000
+AARON: folds
+*** SUMMARY ***
+Seat 1: JOE J showed [Td 7d]
+Seat 2: AARON showed [5h 2c]
+
+PokerStars Hand #S7vf4sNPm28-0090: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (150000/300000) - video 13193s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: AARON (12865000 in chips)
+Seat 2: JOE J (11010000 in chips)
+JOE J: posts the ante 300000
+AARON: posts small blind 150000
+JOE J: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to AARON [Kd 2d]
+Dealt to JOE J [Qd Jd]
+AARON: raises 650000 to 650000
+JOE J: calls 350000
+*** FLOP *** [As 5s Ac]
+JOE J: checks
+AARON: checks
+*** TURN *** [As 5s Ac] [9s]
+JOE J: checks
+AARON: bets 650000
+JOE J: folds
+*** SUMMARY ***
+Board [As 5s Ac 9s]
+Seat 1: AARON showed [Kd 2d]
+Seat 2: JOE J showed [Qd Jd]
+
+PokerStars Hand #S7vf4sNPm28-0091: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (150000/300000) - video 13278s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: JOE J (10060000 in chips)
+Seat 2: AARON (13815000 in chips)
+AARON: posts the ante 300000
+JOE J: posts small blind 150000
+AARON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to JOE J [9c 3c]
+Dealt to AARON [Qh 8h]
+JOE J: raises 600000 to 600000
+AARON: calls 300000
+*** FLOP *** [Tc Th Qd]
+AARON: checks
+JOE J: bets 400000
+AARON: calls 400000
+*** TURN *** [Tc Th Qd] [9d]
+AARON: checks
+JOE J: checks
+*** SUMMARY ***
+Board [Tc Th Qd 9d]
+Seat 1: JOE J showed [9c 3c]
+Seat 2: AARON showed [Qh 8h]
+
 PokerStars Hand #S7vf4sNPm28-0092: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (200000/400000) - video 13422s
 Table 'bestbet' 9-max Seat #1 is the button
-Seat 1: AARON (14615000 in chips)
+Seat 1: AARON (14815000 in chips)
 Seat 2: JOE J (9060000 in chips)
 JOE J: posts the ante 400000
 AARON: posts small blind 200000
@@ -2700,4 +2878,29 @@ JOE J: folds
 Board [Kh As Jh]
 Seat 1: AARON showed [Ks Kc]
 Seat 2: JOE J showed [8c 5h]
+
+PokerStars Hand #S7vf4sNPm28-0093: Tournament #1, bestbet Blizzard Festival Event 1 Final Table $200k - Level I (200000/400000) - video 13518s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: JOE J (8260000 in chips)
+Seat 2: AARON (15615000 in chips)
+AARON: posts the ante 400000
+JOE J: posts small blind 200000
+AARON: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to JOE J [Qh Qd]
+Dealt to AARON [Jh Jd]
+JOE J: raises 800000 to 800000
+AARON: calls 400000
+*** FLOP *** [6d Jc 9d]
+AARON: checks
+JOE J: bets 1050000
+AARON: raises 3050000 to 3050000
+JOE J: raises 7460000 to 7460000 and is all-in
+AARON: calls 4410000
+*** TURN *** [6d Jc 9d] [2c]
+*** RIVER *** [6d Jc 9d 2c] [6c]
+*** SUMMARY ***
+Board [6d Jc 9d 2c 6c]
+Seat 1: JOE J showed [Qh Qd]
+Seat 2: AARON showed [Jh Jd]
 
