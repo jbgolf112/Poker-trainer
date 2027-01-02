@@ -1,4 +1,520 @@
-PokerStars Hand #2v_6HZFELSA-0001: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3068s
+PokerStars Hand #2v_6HZFELSA-0001: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (100000/200000) - video 148s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: ANDRADE (2975000 in chips)
+Seat 2: MURPHY (9125000 in chips)
+Seat 3: MATATALL (4450000 in chips)
+Seat 4: MOORE (1325000 in chips)
+Seat 5: TOTTEMPUDI (950000 in chips)
+Seat 6: PALALON (3000000 in chips)
+Seat 7: KEMPER (1400000 in chips)
+Seat 8: YEN (4975000 in chips)
+Seat 9: HAUFRECT (4050000 in chips)
+ANDRADE: posts the ante 200000
+MURPHY: posts the ante 200000
+MATATALL: posts the ante 200000
+MOORE: posts the ante 200000
+TOTTEMPUDI: posts the ante 200000
+PALALON: posts the ante 200000
+KEMPER: posts the ante 200000
+YEN: posts the ante 200000
+HAUFRECT: posts the ante 200000
+YEN: posts small blind 100000
+HAUFRECT: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ANDRADE [Ah 4d]
+Dealt to MATATALL [5s 3s]
+Dealt to MOORE [Qh 7h]
+Dealt to TOTTEMPUDI [Ac Qs]
+Dealt to PALALON [As 8d]
+Dealt to KEMPER [Kd Qc]
+Dealt to HAUFRECT [Jc 2d]
+ANDRADE: folds
+MURPHY: folds
+MATATALL: folds
+MOORE: folds
+TOTTEMPUDI: raises 750000 to 750000 and is all-in
+PALALON: folds
+KEMPER: raises 1200000 to 1200000 and is all-in
+YEN: folds
+HAUFRECT: folds
+*** FLOP *** [Td 6s 4c]
+*** TURN *** [Td 6s 4c] [6h]
+*** RIVER *** [Td 6s 4c 6h] [2s]
+*** SUMMARY ***
+Board [Td 6s 4c 6h 2s]
+Seat 1: ANDRADE showed [Ah 4d]
+Seat 2: MURPHY
+Seat 3: MATATALL showed [5s 3s]
+Seat 4: MOORE showed [Qh 7h]
+Seat 5: TOTTEMPUDI showed [Ac Qs]
+Seat 6: PALALON showed [As 8d]
+Seat 7: KEMPER showed [Kd Qc]
+Seat 8: YEN
+Seat 9: HAUFRECT showed [Jc 2d]
+
+PokerStars Hand #2v_6HZFELSA-0003: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 532s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: MATATALL (7100000 in chips)
+Seat 2: MOORE (825000 in chips)
+Seat 3: TOTTEMPUDI (3300000 in chips)
+Seat 4: PALALON (2500000 in chips)
+Seat 5: KEMPER (400000 in chips)
+Seat 6: YEN (4375000 in chips)
+Seat 7: HAUFRECT (3200000 in chips)
+Seat 8: ANDRADE (2175000 in chips)
+Seat 9: MURPHY (8625000 in chips)
+MATATALL: posts the ante 300000
+MOORE: posts the ante 300000
+TOTTEMPUDI: posts the ante 300000
+PALALON: posts the ante 300000
+KEMPER: posts the ante 300000
+YEN: posts the ante 300000
+HAUFRECT: posts the ante 300000
+ANDRADE: posts the ante 300000
+MURPHY: posts the ante 300000
+ANDRADE: posts small blind 150000
+MURPHY: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ANDRADE [Qc 7s]
+MATATALL: folds
+MOORE: folds
+TOTTEMPUDI: folds
+PALALON: folds
+KEMPER: folds
+YEN: folds
+HAUFRECT: folds
+ANDRADE: folds
+*** SUMMARY ***
+Seat 1: MATATALL
+Seat 2: MOORE
+Seat 3: TOTTEMPUDI
+Seat 4: PALALON
+Seat 5: KEMPER
+Seat 6: YEN
+Seat 7: HAUFRECT
+Seat 8: ANDRADE showed [Qc 7s]
+Seat 9: MURPHY
+
+PokerStars Hand #2v_6HZFELSA-0004: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 586s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: MOORE (525000 in chips)
+Seat 2: TOTTEMPUDI (3000000 in chips)
+Seat 3: PALALON (2200000 in chips)
+Seat 4: KEMPER (750000 in chips)
+Seat 5: YEN (4075000 in chips)
+Seat 6: HAUFRECT (2900000 in chips)
+Seat 7: ANDRADE (1725000 in chips)
+Seat 8: MURPHY (11175000 in chips)
+Seat 9: MATATALL (6800000 in chips)
+MOORE: posts the ante 300000
+TOTTEMPUDI: posts the ante 300000
+PALALON: posts the ante 300000
+KEMPER: posts the ante 300000
+YEN: posts the ante 300000
+HAUFRECT: posts the ante 300000
+ANDRADE: posts the ante 300000
+MURPHY: posts the ante 300000
+MATATALL: posts the ante 300000
+MURPHY: posts small blind 150000
+MATATALL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TOTTEMPUDI [Kh 7h]
+Dealt to KEMPER [Qs Jh]
+Dealt to HAUFRECT [6s 5h]
+Dealt to ANDRADE [Ac 4h]
+Dealt to MURPHY [Kc Qd]
+MOORE: folds
+TOTTEMPUDI: folds
+PALALON: folds
+KEMPER: raises 450000 to 450000 and is all-in
+YEN: folds
+HAUFRECT: folds
+ANDRADE: raises 1425000 to 1425000 and is all-in
+MURPHY: calls 1275000
+MATATALL: folds
+*** FLOP *** [9d Ks 5c]
+*** TURN *** [9d Ks 5c] [Kd]
+*** RIVER *** [9d Ks 5c Kd] [6h]
+*** SUMMARY ***
+Board [9d Ks 5c Kd 6h]
+Seat 1: MOORE
+Seat 2: TOTTEMPUDI showed [Kh 7h]
+Seat 3: PALALON
+Seat 4: KEMPER showed [Qs Jh]
+Seat 5: YEN
+Seat 6: HAUFRECT showed [6s 5h]
+Seat 7: ANDRADE showed [Ac 4h]
+Seat 8: MURPHY showed [Kc Qd]
+Seat 9: MATATALL
+
+PokerStars Hand #2v_6HZFELSA-0005: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 865s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: TOTTEMPUDI (2700000 in chips)
+Seat 2: PALALON (1900000 in chips)
+Seat 3: YEN (3775000 in chips)
+Seat 4: HAUFRECT (2600000 in chips)
+Seat 5: MURPHY (15750000 in chips)
+Seat 6: MATATALL (6200000 in chips)
+Seat 7: MOORE (725000 in chips)
+MOORE: posts the ante 300000
+MATATALL: posts small blind 150000
+MOORE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TOTTEMPUDI [Ah Jd]
+Dealt to MOORE [7s 5d]
+TOTTEMPUDI: raises 425000 to 425000
+PALALON: folds
+YEN: folds
+HAUFRECT: folds
+MURPHY: folds
+MATATALL: folds
+MOORE: calls 125000 and is all-in
+*** FLOP *** [Kh 9c 3c]
+*** TURN *** [Kh 9c 3c] [2h]
+*** RIVER *** [Kh 9c 3c 2h] [7d]
+*** SUMMARY ***
+Board [Kh 9c 3c 2h 7d]
+Seat 1: TOTTEMPUDI showed [Ah Jd]
+Seat 2: PALALON
+Seat 3: YEN
+Seat 4: HAUFRECT
+Seat 5: MURPHY
+Seat 6: MATATALL
+Seat 7: MOORE showed [7s 5d]
+
+PokerStars Hand #2v_6HZFELSA-0006: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 997s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: PALALON (1900000 in chips)
+Seat 2: YEN (3775000 in chips)
+Seat 3: HAUFRECT (2600000 in chips)
+Seat 4: MURPHY (15750000 in chips)
+Seat 5: MATATALL (6050000 in chips)
+Seat 6: MOORE (2050000 in chips)
+Seat 7: TOTTEMPUDI (2275000 in chips)
+TOTTEMPUDI: posts the ante 300000
+MOORE: posts small blind 150000
+TOTTEMPUDI: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PALALON [Th 3h]
+Dealt to YEN [Kd 3c]
+Dealt to MURPHY [Ah Kh]
+Dealt to MATATALL [Jh 7d]
+Dealt to MOORE [3d 2h]
+Dealt to TOTTEMPUDI [Js 4h]
+PALALON: folds
+YEN: folds
+HAUFRECT: folds
+MURPHY: raises 650000 to 650000
+MATATALL: folds
+MOORE: folds
+TOTTEMPUDI: folds
+*** SUMMARY ***
+Seat 1: PALALON showed [Th 3h]
+Seat 2: YEN showed [Kd 3c]
+Seat 3: HAUFRECT
+Seat 4: MURPHY showed [Ah Kh]
+Seat 5: MATATALL showed [Jh 7d]
+Seat 6: MOORE showed [3d 2h]
+Seat 7: TOTTEMPUDI showed [Js 4h]
+
+PokerStars Hand #2v_6HZFELSA-0007: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 1107s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: YEN (3775000 in chips)
+Seat 2: HAUFRECT (2600000 in chips)
+Seat 3: MURPHY (16500000 in chips)
+Seat 4: MATATALL (6050000 in chips)
+Seat 5: MOORE (1900000 in chips)
+Seat 6: TOTTEMPUDI (1675000 in chips)
+Seat 7: PALALON (1900000 in chips)
+PALALON: posts the ante 300000
+TOTTEMPUDI: posts small blind 150000
+PALALON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to YEN [Jc 3c]
+Dealt to HAUFRECT [6c 4d]
+Dealt to MURPHY [Qc 2s]
+Dealt to MATATALL [Ts 7c]
+Dealt to MOORE [9h 3d]
+Dealt to TOTTEMPUDI [Kd 3h]
+Dealt to PALALON [Jh 8s]
+YEN: folds
+HAUFRECT: folds
+MURPHY: folds
+MATATALL: folds
+MOORE: folds
+TOTTEMPUDI: folds
+*** SUMMARY ***
+Seat 1: YEN showed [Jc 3c]
+Seat 2: HAUFRECT showed [6c 4d]
+Seat 3: MURPHY showed [Qc 2s]
+Seat 4: MATATALL showed [Ts 7c]
+Seat 5: MOORE showed [9h 3d]
+Seat 6: TOTTEMPUDI showed [Kd 3h]
+Seat 7: PALALON showed [Jh 8s]
+
+PokerStars Hand #2v_6HZFELSA-0008: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 1218s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: HAUFRECT (2600000 in chips)
+Seat 2: MURPHY (16500000 in chips)
+Seat 3: MATATALL (6050000 in chips)
+Seat 4: MOORE (1900000 in chips)
+Seat 5: TOTTEMPUDI (1525000 in chips)
+Seat 6: PALALON (2050000 in chips)
+Seat 7: YEN (3775000 in chips)
+YEN: posts the ante 300000
+PALALON: posts small blind 150000
+YEN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to HAUFRECT [Ac Jc]
+Dealt to MURPHY [Td 3c]
+Dealt to MATATALL [5s 3s]
+Dealt to MOORE [Ad 2s]
+Dealt to TOTTEMPUDI [5h 2d]
+Dealt to PALALON [Qh Jd]
+Dealt to YEN [Qc 2c]
+HAUFRECT: raises 750000 to 750000
+MURPHY: folds
+MATATALL: folds
+MOORE: folds
+TOTTEMPUDI: folds
+PALALON: folds
+YEN: folds
+*** SUMMARY ***
+Seat 1: HAUFRECT showed [Ac Jc]
+Seat 2: MURPHY showed [Td 3c]
+Seat 3: MATATALL showed [5s 3s]
+Seat 4: MOORE showed [Ad 2s]
+Seat 5: TOTTEMPUDI showed [5h 2d]
+Seat 6: PALALON showed [Qh Jd]
+Seat 7: YEN showed [Qc 2c]
+
+PokerStars Hand #2v_6HZFELSA-0009: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 1335s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: MURPHY (16500000 in chips)
+Seat 2: MATATALL (6050000 in chips)
+Seat 3: MOORE (1900000 in chips)
+Seat 4: TOTTEMPUDI (1525000 in chips)
+Seat 5: PALALON (1900000 in chips)
+Seat 6: YEN (3175000 in chips)
+Seat 7: HAUFRECT (3350000 in chips)
+HAUFRECT: posts the ante 300000
+YEN: posts small blind 150000
+HAUFRECT: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MURPHY [Qd 8d]
+Dealt to MATATALL [8h 8c]
+Dealt to MOORE [Ad 4s]
+Dealt to TOTTEMPUDI [Tc 2s]
+Dealt to PALALON [Kd 6c]
+Dealt to HAUFRECT [Kc 5c]
+MURPHY: raises 700000 to 700000
+MATATALL: calls 700000
+MOORE: folds
+TOTTEMPUDI: folds
+PALALON: folds
+YEN: folds
+HAUFRECT: folds
+*** FLOP *** [6s Qs 4c]
+MURPHY: bets 500000
+MATATALL: calls 500000
+*** TURN *** [6s Qs 4c] [2d]
+MURPHY: checks
+MATATALL: bets 750000
+MURPHY: raises 4850000 to 4850000
+MATATALL: folds
+*** SUMMARY ***
+Board [6s Qs 4c 2d]
+Seat 1: MURPHY showed [Qd 8d]
+Seat 2: MATATALL showed [8h 8c]
+Seat 3: MOORE showed [Ad 4s]
+Seat 4: TOTTEMPUDI showed [Tc 2s]
+Seat 5: PALALON showed [Kd 6c]
+Seat 6: YEN
+Seat 7: HAUFRECT showed [Kc 5c]
+
+PokerStars Hand #2v_6HZFELSA-0010: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 1663s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: MATATALL (4100000 in chips)
+Seat 2: MOORE (1900000 in chips)
+Seat 3: TOTTEMPUDI (1525000 in chips)
+Seat 4: PALALON (1900000 in chips)
+Seat 5: YEN (3025000 in chips)
+Seat 6: HAUFRECT (2750000 in chips)
+Seat 7: MURPHY (19200000 in chips)
+MURPHY: posts the ante 300000
+HAUFRECT: posts small blind 150000
+MURPHY: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MATATALL [8d 6h]
+Dealt to MOORE [9h 2c]
+Dealt to TOTTEMPUDI [Td 4s]
+Dealt to PALALON [Ah 7h]
+Dealt to YEN [7s 4h]
+Dealt to HAUFRECT [5d 4d]
+MATATALL: folds
+MOORE: folds
+TOTTEMPUDI: folds
+PALALON: folds
+YEN: folds
+HAUFRECT: folds
+*** SUMMARY ***
+Seat 1: MATATALL showed [8d 6h]
+Seat 2: MOORE showed [9h 2c]
+Seat 3: TOTTEMPUDI showed [Td 4s]
+Seat 4: PALALON showed [Ah 7h]
+Seat 5: YEN showed [7s 4h]
+Seat 6: HAUFRECT showed [5d 4d]
+Seat 7: MURPHY
+
+PokerStars Hand #2v_6HZFELSA-0012: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 2446s
+Table 'champions' 9-max Seat #3 is the button
+Seat 1: MURPHY (16450000 in chips)
+Seat 2: MATATALL (4250000 in chips)
+Seat 3: PALALON (1150000 in chips)
+Seat 4: YEN (4475000 in chips)
+Seat 5: HAUFRECT (4875000 in chips)
+HAUFRECT: posts the ante 300000
+YEN: posts small blind 150000
+HAUFRECT: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MURPHY [Ts Th]
+Dealt to MATATALL [As 6h]
+Dealt to PALALON [3d 2h]
+Dealt to YEN [Qc 9s]
+Dealt to HAUFRECT [Jh 4c]
+MURPHY: raises 600000 to 600000
+MATATALL: folds
+PALALON: folds
+YEN: folds
+HAUFRECT: folds
+*** SUMMARY ***
+Seat 1: MURPHY showed [Ts Th]
+Seat 2: MATATALL showed [As 6h]
+Seat 3: PALALON showed [3d 2h]
+Seat 4: YEN showed [Qc 9s]
+Seat 5: HAUFRECT showed [Jh 4c]
+
+PokerStars Hand #2v_6HZFELSA-0013: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 2541s
+Table 'champions' 9-max Seat #3 is the button
+Seat 1: MATATALL (4250000 in chips)
+Seat 2: PALALON (1150000 in chips)
+Seat 3: YEN (4325000 in chips)
+Seat 4: HAUFRECT (4275000 in chips)
+Seat 5: MURPHY (17200000 in chips)
+MURPHY: posts the ante 300000
+HAUFRECT: posts small blind 150000
+MURPHY: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MATATALL [Qh 5c]
+Dealt to PALALON [Kc 7h]
+Dealt to YEN [Jc 4d]
+Dealt to HAUFRECT [9c 5h]
+Dealt to MURPHY [Kd 9d]
+MATATALL: folds
+PALALON: folds
+YEN: folds
+HAUFRECT: folds
+*** SUMMARY ***
+Seat 1: MATATALL showed [Qh 5c]
+Seat 2: PALALON showed [Kc 7h]
+Seat 3: YEN showed [Jc 4d]
+Seat 4: HAUFRECT showed [9c 5h]
+Seat 5: MURPHY showed [Kd 9d]
+
+PokerStars Hand #2v_6HZFELSA-0014: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 2637s
+Table 'champions' 9-max Seat #3 is the button
+Seat 1: PALALON (1150000 in chips)
+Seat 2: YEN (4325000 in chips)
+Seat 3: HAUFRECT (4125000 in chips)
+Seat 4: MURPHY (17350000 in chips)
+Seat 5: MATATALL (4250000 in chips)
+MATATALL: posts the ante 300000
+MURPHY: posts small blind 150000
+MATATALL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to PALALON [Kc 2h]
+Dealt to YEN [Jc 8d]
+Dealt to HAUFRECT [9s 4s]
+Dealt to MURPHY [Th 5d]
+Dealt to MATATALL [Qh 4h]
+PALALON: folds
+YEN: raises 650000 to 650000
+HAUFRECT: folds
+MURPHY: folds
+MATATALL: folds
+*** SUMMARY ***
+Seat 1: PALALON showed [Kc 2h]
+Seat 2: YEN showed [Jc 8d]
+Seat 3: HAUFRECT showed [9s 4s]
+Seat 4: MURPHY showed [Th 5d]
+Seat 5: MATATALL showed [Qh 4h]
+
+PokerStars Hand #2v_6HZFELSA-0015: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 2722s
+Table 'champions' 9-max Seat #3 is the button
+Seat 1: YEN (5075000 in chips)
+Seat 2: HAUFRECT (4125000 in chips)
+Seat 3: MURPHY (17200000 in chips)
+Seat 4: MATATALL (3650000 in chips)
+Seat 5: PALALON (1150000 in chips)
+PALALON: posts the ante 300000
+MATATALL: posts small blind 150000
+PALALON: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to YEN [9d 9c]
+Dealt to HAUFRECT [7c 2c]
+Dealt to MURPHY [Qh 3h]
+Dealt to PALALON [Qc Tc]
+YEN: raises 650000 to 650000
+HAUFRECT: folds
+MURPHY: folds
+MATATALL: folds
+PALALON: raises 850000 to 850000 and is all-in
+YEN: calls 200000
+*** FLOP *** [Ac 9h 6d]
+*** TURN *** [Ac 9h 6d] [Kh]
+*** RIVER *** [Ac 9h 6d Kh] [Kc]
+*** SUMMARY ***
+Board [Ac 9h 6d Kh Kc]
+Seat 1: YEN showed [9d 9c]
+Seat 2: HAUFRECT showed [7c 2c]
+Seat 3: MURPHY showed [Qh 3h]
+Seat 4: MATATALL
+Seat 5: PALALON showed [Qc Tc]
+
+PokerStars Hand #2v_6HZFELSA-0016: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (150000/300000) - video 2863s
+Table 'champions' 9-max Seat #3 is the button
+Seat 1: HAUFRECT (4125000 in chips)
+Seat 2: MURPHY (17200000 in chips)
+Seat 3: MATATALL (3500000 in chips)
+Seat 4: YEN (6375000 in chips)
+YEN: posts the ante 300000
+YEN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to MURPHY [8d 5d]
+Dealt to MATATALL [Js Th]
+Dealt to YEN [Kc Tc]
+HAUFRECT: folds
+MURPHY: raises 600000 to 600000
+MATATALL: folds
+YEN: calls 300000
+*** FLOP *** [3h 5h Kh]
+YEN: checks
+MURPHY: bets 1200000
+YEN: calls 1200000
+*** TURN *** [3h 5h Kh] [9c]
+YEN: checks
+MURPHY: checks
+*** RIVER *** [3h 5h Kh 9c] [3d]
+YEN: checks
+MURPHY: checks
+*** SUMMARY ***
+Board [3h 5h Kh 9c 3d]
+Seat 1: HAUFRECT
+Seat 2: MURPHY showed [8d 5d]
+Seat 3: MATATALL showed [Js Th]
+Seat 4: YEN showed [Kc Tc]
+
+PokerStars Hand #2v_6HZFELSA-0017: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3068s
 Table 'champions' 9-max Seat #2 is the button
 Seat 1: MURPHY (15400000 in chips)
 Seat 2: MATATALL (3500000 in chips)
@@ -21,7 +537,7 @@ Seat 2: MATATALL showed [4s 4h]
 Seat 3: YEN
 Seat 4: HAUFRECT showed [Kd 8c]
 
-PokerStars Hand #2v_6HZFELSA-0002: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3141s
+PokerStars Hand #2v_6HZFELSA-0018: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3141s
 Table 'champions' 9-max Seat #2 is the button
 Seat 1: MATATALL (4500000 in chips)
 Seat 2: YEN (7975000 in chips)
@@ -44,7 +560,7 @@ Seat 2: YEN showed [6d 4s]
 Seat 3: HAUFRECT showed [Ac Js]
 Seat 4: MURPHY showed [8s 6c]
 
-PokerStars Hand #2v_6HZFELSA-0003: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3221s
+PokerStars Hand #2v_6HZFELSA-0019: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3221s
 Table 'champions' 9-max Seat #2 is the button
 Seat 1: YEN (7975000 in chips)
 Seat 2: HAUFRECT (4125000 in chips)
@@ -68,7 +584,7 @@ Seat 2: HAUFRECT showed [9d 8d]
 Seat 3: MURPHY showed [Qd 4c]
 Seat 4: MATATALL showed [Qh 8h]
 
-PokerStars Hand #2v_6HZFELSA-0004: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3310s
+PokerStars Hand #2v_6HZFELSA-0020: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3310s
 Table 'champions' 9-max Seat #2 is the button
 Seat 1: HAUFRECT (4125000 in chips)
 Seat 2: MURPHY (15400000 in chips)
@@ -102,7 +618,7 @@ Seat 2: MURPHY showed [Qc 9d]
 Seat 3: MATATALL showed [Kc 6s]
 Seat 4: YEN showed [Ad 6d]
 
-PokerStars Hand #2v_6HZFELSA-0005: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3451s
+PokerStars Hand #2v_6HZFELSA-0021: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3451s
 Table 'champions' 9-max Seat #2 is the button
 Seat 1: MURPHY (14600000 in chips)
 Seat 2: MATATALL (3500000 in chips)
@@ -131,7 +647,7 @@ Seat 2: MATATALL showed [Jc 2s]
 Seat 3: YEN showed [Kh 2d]
 Seat 4: HAUFRECT showed [9c 4c]
 
-PokerStars Hand #2v_6HZFELSA-0006: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3599s
+PokerStars Hand #2v_6HZFELSA-0022: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3599s
 Table 'champions' 9-max Seat #2 is the button
 Seat 1: MATATALL (3500000 in chips)
 Seat 2: YEN (8775000 in chips)
@@ -160,7 +676,7 @@ Seat 2: YEN showed [9d 7d]
 Seat 3: HAUFRECT showed [Ac 5h]
 Seat 4: MURPHY showed [9s 5s]
 
-PokerStars Hand #2v_6HZFELSA-0007: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3754s
+PokerStars Hand #2v_6HZFELSA-0023: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3754s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: YEN (11700000 in chips)
 Seat 2: MURPHY (16000000 in chips)
@@ -177,7 +693,7 @@ Seat 1: YEN
 Seat 2: MURPHY showed [6h 5s]
 Seat 3: MATATALL
 
-PokerStars Hand #2v_6HZFELSA-0008: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3823s
+PokerStars Hand #2v_6HZFELSA-0024: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3823s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (15800000 in chips)
 Seat 2: MATATALL (3700000 in chips)
@@ -196,7 +712,7 @@ Seat 1: MURPHY showed [Ts 5s]
 Seat 2: MATATALL showed [Jc 3c]
 Seat 3: YEN showed [Ks 5c]
 
-PokerStars Hand #2v_6HZFELSA-0009: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3875s
+PokerStars Hand #2v_6HZFELSA-0025: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 3875s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (3500000 in chips)
 Seat 2: YEN (11900000 in chips)
@@ -228,7 +744,7 @@ Seat 1: MATATALL
 Seat 2: YEN showed [Kh Qc]
 Seat 3: MURPHY showed [Ac Th]
 
-PokerStars Hand #2v_6HZFELSA-0010: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 4435s
+PokerStars Hand #2v_6HZFELSA-0026: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 4435s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: YEN (4500000 in chips)
 Seat 2: MURPHY (23200000 in chips)
@@ -245,7 +761,7 @@ Seat 1: YEN
 Seat 2: MURPHY
 Seat 3: MATATALL showed [As 4s]
 
-PokerStars Hand #2v_6HZFELSA-0011: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 4508s
+PokerStars Hand #2v_6HZFELSA-0027: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 4508s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (23000000 in chips)
 Seat 2: MATATALL (3700000 in chips)
@@ -270,7 +786,7 @@ Seat 1: MURPHY showed [Th Tc]
 Seat 2: MATATALL showed [7d 6c]
 Seat 3: YEN showed [Kc 8c]
 
-PokerStars Hand #2v_6HZFELSA-0012: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5173s
+PokerStars Hand #2v_6HZFELSA-0028: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5173s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (3500000 in chips)
 Seat 2: MURPHY (27700000 in chips)
@@ -286,7 +802,7 @@ MURPHY: folds
 Seat 1: MATATALL showed [Ac 3d]
 Seat 2: MURPHY showed [8d 3c]
 
-PokerStars Hand #2v_6HZFELSA-0013: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5208s
+PokerStars Hand #2v_6HZFELSA-0029: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5208s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (26900000 in chips)
 Seat 2: MATATALL (4300000 in chips)
@@ -306,7 +822,7 @@ Board [7h 4h 6h Jd 7d]
 Seat 1: MURPHY showed [Ts 9h]
 Seat 2: MATATALL showed [Js Td]
 
-PokerStars Hand #2v_6HZFELSA-0014: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5337s
+PokerStars Hand #2v_6HZFELSA-0030: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5337s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (8200000 in chips)
 Seat 2: MURPHY (23000000 in chips)
@@ -320,7 +836,7 @@ MATATALL: folds
 Seat 1: MATATALL
 Seat 2: MURPHY showed [Ts 7c]
 
-PokerStars Hand #2v_6HZFELSA-0015: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5402s
+PokerStars Hand #2v_6HZFELSA-0031: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5402s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (23200000 in chips)
 Seat 2: MATATALL (8000000 in chips)
@@ -340,7 +856,7 @@ Board [5c 5s Th 6c Qh]
 Seat 1: MURPHY showed [Jd Td]
 Seat 2: MATATALL showed [Kc Qd]
 
-PokerStars Hand #2v_6HZFELSA-0016: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5537s
+PokerStars Hand #2v_6HZFELSA-0032: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5537s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (15600000 in chips)
 Seat 2: MURPHY (15600000 in chips)
@@ -357,7 +873,7 @@ MATATALL: folds
 Seat 1: MATATALL showed [Qc 9d]
 Seat 2: MURPHY showed [7h 7d]
 
-PokerStars Hand #2v_6HZFELSA-0017: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5627s
+PokerStars Hand #2v_6HZFELSA-0033: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5627s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (16600000 in chips)
 Seat 2: MATATALL (14600000 in chips)
@@ -381,7 +897,7 @@ Board [6c Kh Kd Jh]
 Seat 1: MURPHY showed [7s 5c]
 Seat 2: MATATALL showed [4s 3c]
 
-PokerStars Hand #2v_6HZFELSA-0018: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5737s
+PokerStars Hand #2v_6HZFELSA-0034: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5737s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (13200000 in chips)
 Seat 2: MURPHY (18000000 in chips)
@@ -396,7 +912,7 @@ MATATALL: folds
 Seat 1: MATATALL showed [8h 5c]
 Seat 2: MURPHY showed [Ks 9c]
 
-PokerStars Hand #2v_6HZFELSA-0019: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5781s
+PokerStars Hand #2v_6HZFELSA-0035: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5781s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (18200000 in chips)
 Seat 2: MATATALL (13000000 in chips)
@@ -412,7 +928,7 @@ MATATALL: folds
 Seat 1: MURPHY showed [Ad 9d]
 Seat 2: MATATALL showed [8c 2h]
 
-PokerStars Hand #2v_6HZFELSA-0020: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5863s
+PokerStars Hand #2v_6HZFELSA-0036: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (200000/400000) - video 5863s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (12200000 in chips)
 Seat 2: MURPHY (19000000 in chips)
@@ -438,7 +954,7 @@ Board [4d 5s 8d Qs Ah]
 Seat 1: MATATALL showed [Jc 7d]
 Seat 2: MURPHY showed [Kc 9c]
 
-PokerStars Hand #2v_6HZFELSA-0021: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6015s
+PokerStars Hand #2v_6HZFELSA-0037: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6015s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (20000000 in chips)
 Seat 2: MATATALL (11200000 in chips)
@@ -453,7 +969,7 @@ MURPHY: folds
 Seat 1: MURPHY showed [7s 3c]
 Seat 2: MATATALL showed [8c 2c]
 
-PokerStars Hand #2v_6HZFELSA-0022: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6069s
+PokerStars Hand #2v_6HZFELSA-0038: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6069s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (11450000 in chips)
 Seat 2: MURPHY (19750000 in chips)
@@ -468,7 +984,7 @@ MATATALL: folds
 Seat 1: MATATALL showed [3d 2h]
 Seat 2: MURPHY showed [8c 3h]
 
-PokerStars Hand #2v_6HZFELSA-0023: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6127s
+PokerStars Hand #2v_6HZFELSA-0039: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6127s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MURPHY (20000000 in chips)
 Seat 2: MATATALL (11200000 in chips)
@@ -483,7 +999,7 @@ MURPHY: folds
 Seat 1: MURPHY showed [Td 4s]
 Seat 2: MATATALL showed [8h 3c]
 
-PokerStars Hand #2v_6HZFELSA-0024: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6162s
+PokerStars Hand #2v_6HZFELSA-0040: Tournament #1, $250K GTD RunGood Main Event Final Table | Champions Club LIVE - Level I (250000/500000) - video 6162s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: MATATALL (11450000 in chips)
 Seat 2: MURPHY (19750000 in chips)

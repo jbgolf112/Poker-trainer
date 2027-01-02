@@ -593,7 +593,714 @@ Seat 7: ROOK showed [Js 6d]
 Seat 8: GULEYON showed [Kc 4h]
 Seat 9: JOHNSON showed [Qd 3c]
 
-PokerStars Hand #H8NOtCyevqg-0014: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4561s
+PokerStars Hand #H8NOtCyevqg-0014: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (4000/8000) - video 2027s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: LOWREY (205000 in chips)
+Seat 2: SAETEURN (98000 in chips)
+Seat 3: SEIDEL (357000 in chips)
+Seat 4: VERA (112000 in chips)
+Seat 5: GRISHAM (154000 in chips)
+Seat 6: ROOK (14000 in chips)
+Seat 7: GULEYON (166000 in chips)
+Seat 8: JOHNSON (116000 in chips)
+Seat 9: DANG (158000 in chips)
+DANG: posts the ante 8000
+JOHNSON: posts small blind 4000
+DANG: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to LOWREY [8c 7c]
+Dealt to SAETEURN [Js 5d]
+Dealt to SEIDEL [9h 6c]
+Dealt to VERA [Td 7h]
+Dealt to GRISHAM [Ac 6s]
+Dealt to GULEYON [Kc 9s]
+Dealt to JOHNSON [Qh 9c]
+Dealt to DANG [Ad Jh]
+LOWREY: raises 16000 to 16000
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+GRISHAM: folds
+ROOK: folds
+GULEYON: folds
+JOHNSON: folds
+DANG: calls 8000
+*** FLOP *** [4h 3h Ks]
+DANG: checks
+LOWREY: bets 10000
+DANG: calls 10000
+*** TURN *** [4h 3h Ks] [Kh]
+DANG: bets 124000 and is all-in
+LOWREY: folds
+*** SUMMARY ***
+Board [4h 3h Ks Kh]
+Seat 1: LOWREY showed [8c 7c]
+Seat 2: SAETEURN showed [Js 5d]
+Seat 3: SEIDEL showed [9h 6c]
+Seat 4: VERA showed [Td 7h]
+Seat 5: GRISHAM showed [Ac 6s]
+Seat 6: ROOK
+Seat 7: GULEYON showed [Kc 9s]
+Seat 8: JOHNSON showed [Qh 9c]
+Seat 9: DANG showed [Ad Jh]
+
+PokerStars Hand #H8NOtCyevqg-0015: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (4000/8000) - video 2215s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: SAETEURN (98000 in chips)
+Seat 2: SEIDEL (357000 in chips)
+Seat 3: VERA (112000 in chips)
+Seat 4: GRISHAM (154000 in chips)
+Seat 5: ROOK (14000 in chips)
+Seat 6: GULEYON (166000 in chips)
+Seat 7: JOHNSON (112000 in chips)
+Seat 8: DANG (188000 in chips)
+Seat 9: LOWREY (179000 in chips)
+LOWREY: posts the ante 8000
+DANG: posts small blind 4000
+LOWREY: posts big blind 8000
+*** HOLE CARDS ***
+Dealt to SAETEURN [8d 3s]
+Dealt to SEIDEL [Qh 5s]
+Dealt to VERA [Qs Jc]
+Dealt to GRISHAM [Ad 7h]
+Dealt to ROOK [Kd 6d]
+Dealt to GULEYON [Js 4h]
+Dealt to JOHNSON [6s 4s]
+Dealt to DANG [Td 9h]
+Dealt to LOWREY [8s 5d]
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+GRISHAM: folds
+ROOK: raises 14000 to 14000 and is all-in
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: calls 6000
+*** FLOP *** [3d 4c 9s]
+*** TURN *** [3d 4c 9s] [As]
+*** RIVER *** [3d 4c 9s As] [3h]
+*** SUMMARY ***
+Board [3d 4c 9s As 3h]
+Seat 1: SAETEURN showed [8d 3s]
+Seat 2: SEIDEL showed [Qh 5s]
+Seat 3: VERA showed [Qs Jc]
+Seat 4: GRISHAM showed [Ad 7h]
+Seat 5: ROOK showed [Kd 6d]
+Seat 6: GULEYON showed [Js 4h]
+Seat 7: JOHNSON showed [6s 4s]
+Seat 8: DANG showed [Td 9h]
+Seat 9: LOWREY showed [8s 5d]
+
+PokerStars Hand #H8NOtCyevqg-0016: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 2372s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: SEIDEL (357000 in chips)
+Seat 2: VERA (112000 in chips)
+Seat 3: GRISHAM (154000 in chips)
+Seat 4: ROOK (40000 in chips)
+Seat 5: GULEYON (166000 in chips)
+Seat 6: JOHNSON (112000 in chips)
+Seat 7: DANG (184000 in chips)
+Seat 8: LOWREY (157000 in chips)
+Seat 9: SAETEURN (98000 in chips)
+SAETEURN: posts the ante 10000
+LOWREY: posts small blind 5000
+SAETEURN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SEIDEL [As Td]
+Dealt to GULEYON [Kd Js]
+Dealt to JOHNSON [9d 6s]
+Dealt to DANG [8d 6h]
+Dealt to SAETEURN [Kc Jd]
+SEIDEL: folds
+VERA: folds
+GRISHAM: folds
+ROOK: folds
+GULEYON: raises 20000 to 20000
+JOHNSON: folds
+DANG: folds
+LOWREY: folds
+SAETEURN: calls 10000
+*** FLOP *** [9h 9c 4s]
+SAETEURN: checks
+GULEYON: checks
+*** TURN *** [9h 9c 4s] [7d]
+SAETEURN: checks
+GULEYON: checks
+*** RIVER *** [9h 9c 4s 7d] [Ks]
+SAETEURN: bets 15000
+GULEYON: calls 15000
+*** SUMMARY ***
+Board [9h 9c 4s 7d Ks]
+Seat 1: SEIDEL showed [As Td]
+Seat 2: VERA
+Seat 3: GRISHAM
+Seat 4: ROOK
+Seat 5: GULEYON showed [Kd Js]
+Seat 6: JOHNSON showed [9d 6s]
+Seat 7: DANG showed [8d 6h]
+Seat 8: LOWREY
+Seat 9: SAETEURN showed [Kc Jd]
+
+PokerStars Hand #H8NOtCyevqg-0017: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 2533s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: VERA (112000 in chips)
+Seat 2: GRISHAM (154000 in chips)
+Seat 3: ROOK (40000 in chips)
+Seat 4: GULEYON (173000 in chips)
+Seat 5: JOHNSON (112000 in chips)
+Seat 6: DANG (184000 in chips)
+Seat 7: LOWREY (152000 in chips)
+Seat 8: SAETEURN (96000 in chips)
+Seat 9: SEIDEL (357000 in chips)
+SEIDEL: posts the ante 10000
+SAETEURN: posts small blind 5000
+SEIDEL: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to VERA [Ac 9d]
+Dealt to GULEYON [Kh 3s]
+Dealt to JOHNSON [Ah 4d]
+Dealt to DANG [9h 4c]
+Dealt to LOWREY [Td 8c]
+Dealt to SEIDEL [Qh 4s]
+VERA: raises 25000 to 25000
+GRISHAM: folds
+ROOK: folds
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: folds
+SAETEURN: folds
+SEIDEL: folds
+*** SUMMARY ***
+Seat 1: VERA showed [Ac 9d]
+Seat 2: GRISHAM
+Seat 3: ROOK
+Seat 4: GULEYON showed [Kh 3s]
+Seat 5: JOHNSON showed [Ah 4d]
+Seat 6: DANG showed [9h 4c]
+Seat 7: LOWREY showed [Td 8c]
+Seat 8: SAETEURN
+Seat 9: SEIDEL showed [Qh 4s]
+
+PokerStars Hand #H8NOtCyevqg-0018: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 2614s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: GRISHAM (154000 in chips)
+Seat 2: ROOK (40000 in chips)
+Seat 3: GULEYON (173000 in chips)
+Seat 4: JOHNSON (112000 in chips)
+Seat 5: DANG (184000 in chips)
+Seat 6: LOWREY (152000 in chips)
+Seat 7: SAETEURN (91000 in chips)
+Seat 8: SEIDEL (337000 in chips)
+Seat 9: VERA (137000 in chips)
+VERA: posts the ante 10000
+SEIDEL: posts small blind 5000
+VERA: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to GRISHAM [9c 6d]
+Dealt to ROOK [6h 2d]
+Dealt to GULEYON [Ad 5s]
+Dealt to JOHNSON [Kd Qs]
+Dealt to DANG [Ks Tc]
+Dealt to LOWREY [Js Jc]
+Dealt to SAETEURN [8s 3c]
+Dealt to VERA [Qd 7s]
+GRISHAM: folds
+ROOK: folds
+GULEYON: folds
+JOHNSON: calls 10000
+DANG: calls 10000
+LOWREY: raises 40000 to 40000
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+JOHNSON: folds
+DANG: folds
+*** SUMMARY ***
+Seat 1: GRISHAM showed [9c 6d]
+Seat 2: ROOK showed [6h 2d]
+Seat 3: GULEYON showed [Ad 5s]
+Seat 4: JOHNSON showed [Kd Qs]
+Seat 5: DANG showed [Ks Tc]
+Seat 6: LOWREY showed [Js Jc]
+Seat 7: SAETEURN showed [8s 3c]
+Seat 8: SEIDEL
+Seat 9: VERA showed [Qd 7s]
+
+PokerStars Hand #H8NOtCyevqg-0019: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 2761s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: ROOK (40000 in chips)
+Seat 2: GULEYON (173000 in chips)
+Seat 3: JOHNSON (102000 in chips)
+Seat 4: DANG (174000 in chips)
+Seat 5: LOWREY (197000 in chips)
+Seat 6: SAETEURN (91000 in chips)
+Seat 7: SEIDEL (332000 in chips)
+Seat 8: VERA (117000 in chips)
+Seat 9: GRISHAM (154000 in chips)
+GRISHAM: posts the ante 10000
+VERA: posts small blind 5000
+GRISHAM: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to ROOK [Jd 4c]
+Dealt to GULEYON [Td 3d]
+Dealt to JOHNSON [Kd 2c]
+Dealt to DANG [8d 2h]
+Dealt to LOWREY [Qc 7d]
+Dealt to SAETEURN [8c 7c]
+Dealt to SEIDEL [5c 3h]
+Dealt to VERA [Tc 4s]
+Dealt to GRISHAM [Ac Ts]
+ROOK: folds
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: folds
+SAETEURN: folds
+SEIDEL: raises 25000 to 25000
+VERA: folds
+GRISHAM: raises 144000 to 144000 and is all-in
+*** SUMMARY ***
+Seat 1: ROOK showed [Jd 4c]
+Seat 2: GULEYON showed [Td 3d]
+Seat 3: JOHNSON showed [Kd 2c]
+Seat 4: DANG showed [8d 2h]
+Seat 5: LOWREY showed [Qc 7d]
+Seat 6: SAETEURN showed [8c 7c]
+Seat 7: SEIDEL showed [5c 3h]
+Seat 8: VERA showed [Tc 4s]
+Seat 9: GRISHAM showed [Ac Ts]
+
+PokerStars Hand #H8NOtCyevqg-0020: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 2886s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: GULEYON (173000 in chips)
+Seat 2: JOHNSON (102000 in chips)
+Seat 3: DANG (174000 in chips)
+Seat 4: LOWREY (197000 in chips)
+Seat 5: SAETEURN (91000 in chips)
+Seat 6: SEIDEL (307000 in chips)
+Seat 7: VERA (112000 in chips)
+Seat 8: GRISHAM (184000 in chips)
+Seat 9: ROOK (40000 in chips)
+ROOK: posts the ante 10000
+GRISHAM: posts small blind 5000
+ROOK: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to GULEYON [Qs 3s]
+Dealt to JOHNSON [Kc 9d]
+Dealt to DANG [3c 2s]
+Dealt to LOWREY [6s 4d]
+Dealt to SAETEURN [Th 7s]
+Dealt to SEIDEL [Ah 6d]
+Dealt to VERA [8h 2d]
+Dealt to GRISHAM [Kh 5h]
+Dealt to ROOK [9s 9h]
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: folds
+SAETEURN: folds
+SEIDEL: raises 25000 to 25000
+VERA: folds
+GRISHAM: folds
+ROOK: raises 30000 to 30000 and is all-in
+SEIDEL: calls 5000
+*** FLOP *** [Qd 2h 6c]
+*** TURN *** [Qd 2h 6c] [Td]
+*** RIVER *** [Qd 2h 6c Td] [8c]
+*** SUMMARY ***
+Board [Qd 2h 6c Td 8c]
+Seat 1: GULEYON showed [Qs 3s]
+Seat 2: JOHNSON showed [Kc 9d]
+Seat 3: DANG showed [3c 2s]
+Seat 4: LOWREY showed [6s 4d]
+Seat 5: SAETEURN showed [Th 7s]
+Seat 6: SEIDEL showed [Ah 6d]
+Seat 7: VERA showed [8h 2d]
+Seat 8: GRISHAM showed [Kh 5h]
+Seat 9: ROOK showed [9s 9h]
+
+PokerStars Hand #H8NOtCyevqg-0021: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 3014s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: JOHNSON (102000 in chips)
+Seat 2: DANG (174000 in chips)
+Seat 3: LOWREY (197000 in chips)
+Seat 4: SAETEURN (91000 in chips)
+Seat 5: SEIDEL (277000 in chips)
+Seat 6: VERA (112000 in chips)
+Seat 7: GRISHAM (179000 in chips)
+Seat 8: ROOK (75000 in chips)
+Seat 9: GULEYON (173000 in chips)
+GULEYON: posts the ante 10000
+ROOK: posts small blind 5000
+GULEYON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to JOHNSON [6c 4s]
+Dealt to DANG [7s 7c]
+Dealt to LOWREY [Qd 4h]
+Dealt to SEIDEL [Th 5c]
+Dealt to VERA [Ac 3c]
+Dealt to GRISHAM [Js 6h]
+Dealt to ROOK [Ad Jd]
+Dealt to GULEYON [Kc Tc]
+JOHNSON: folds
+DANG: raises 100000 to 100000
+LOWREY: folds
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+GRISHAM: folds
+ROOK: folds
+GULEYON: folds
+*** SUMMARY ***
+Seat 1: JOHNSON showed [6c 4s]
+Seat 2: DANG showed [7s 7c]
+Seat 3: LOWREY showed [Qd 4h]
+Seat 4: SAETEURN
+Seat 5: SEIDEL showed [Th 5c]
+Seat 6: VERA showed [Ac 3c]
+Seat 7: GRISHAM showed [Js 6h]
+Seat 8: ROOK showed [Ad Jd]
+Seat 9: GULEYON showed [Kc Tc]
+
+PokerStars Hand #H8NOtCyevqg-0022: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 3186s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: DANG (199000 in chips)
+Seat 2: LOWREY (197000 in chips)
+Seat 3: SAETEURN (91000 in chips)
+Seat 4: SEIDEL (277000 in chips)
+Seat 5: VERA (112000 in chips)
+Seat 6: GRISHAM (179000 in chips)
+Seat 7: ROOK (70000 in chips)
+Seat 8: GULEYON (153000 in chips)
+Seat 9: JOHNSON (102000 in chips)
+JOHNSON: posts the ante 10000
+GULEYON: posts small blind 5000
+JOHNSON: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DANG [Jh 9h]
+Dealt to LOWREY [Tc 6s]
+Dealt to SAETEURN [Td 8s]
+Dealt to SEIDEL [Js 7d]
+Dealt to VERA [9s 4d]
+Dealt to GRISHAM [Qd 4c]
+Dealt to ROOK [7s 4h]
+Dealt to GULEYON [7c 6d]
+Dealt to JOHNSON [Ad 5d]
+DANG: raises 20000 to 20000
+LOWREY: folds
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+GRISHAM: folds
+ROOK: folds
+GULEYON: folds
+JOHNSON: calls 10000
+*** FLOP *** [Ks 9c Ac]
+JOHNSON: bets 25000
+DANG: folds
+*** SUMMARY ***
+Board [Ks 9c Ac]
+Seat 1: DANG showed [Jh 9h]
+Seat 2: LOWREY showed [Tc 6s]
+Seat 3: SAETEURN showed [Td 8s]
+Seat 4: SEIDEL showed [Js 7d]
+Seat 5: VERA showed [9s 4d]
+Seat 6: GRISHAM showed [Qd 4c]
+Seat 7: ROOK showed [7s 4h]
+Seat 8: GULEYON showed [7c 6d]
+Seat 9: JOHNSON showed [Ad 5d]
+
+PokerStars Hand #H8NOtCyevqg-0023: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 3323s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: LOWREY (197000 in chips)
+Seat 2: SAETEURN (91000 in chips)
+Seat 3: SEIDEL (277000 in chips)
+Seat 4: VERA (112000 in chips)
+Seat 5: GRISHAM (179000 in chips)
+Seat 6: ROOK (70000 in chips)
+Seat 7: GULEYON (148000 in chips)
+Seat 8: JOHNSON (127000 in chips)
+Seat 9: DANG (179000 in chips)
+DANG: posts the ante 10000
+JOHNSON: posts small blind 5000
+DANG: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LOWREY [Kc 2d]
+Dealt to SAETEURN [Qh 6d]
+Dealt to SEIDEL [Js 6h]
+Dealt to VERA [Jd 3s]
+Dealt to GRISHAM [Tc 8h]
+Dealt to ROOK [Ac Qs]
+Dealt to GULEYON [8c 5d]
+Dealt to JOHNSON [Qc 7s]
+Dealt to DANG [6s 2h]
+LOWREY: calls 10000
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+GRISHAM: folds
+ROOK: raises 70000 to 70000 and is all-in
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: folds
+*** SUMMARY ***
+Seat 1: LOWREY showed [Kc 2d]
+Seat 2: SAETEURN showed [Qh 6d]
+Seat 3: SEIDEL showed [Js 6h]
+Seat 4: VERA showed [Jd 3s]
+Seat 5: GRISHAM showed [Tc 8h]
+Seat 6: ROOK showed [Ac Qs]
+Seat 7: GULEYON showed [8c 5d]
+Seat 8: JOHNSON showed [Qc 7s]
+Seat 9: DANG showed [6s 2h]
+
+PokerStars Hand #H8NOtCyevqg-0024: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 3388s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: SAETEURN (91000 in chips)
+Seat 2: SEIDEL (277000 in chips)
+Seat 3: VERA (112000 in chips)
+Seat 4: GRISHAM (179000 in chips)
+Seat 5: ROOK (105000 in chips)
+Seat 6: GULEYON (148000 in chips)
+Seat 7: JOHNSON (122000 in chips)
+Seat 8: DANG (159000 in chips)
+Seat 9: LOWREY (187000 in chips)
+LOWREY: posts the ante 10000
+DANG: posts small blind 5000
+LOWREY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SAETEURN [9s 3d]
+Dealt to SEIDEL [Qh 8h]
+Dealt to VERA [7d 6c]
+Dealt to GRISHAM [Qs Ts]
+Dealt to ROOK [4c 3h]
+Dealt to GULEYON [Ad 8c]
+Dealt to JOHNSON [Kc Tc]
+Dealt to LOWREY [6h 5s]
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+GRISHAM: raises 20000 to 20000
+ROOK: folds
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: calls 10000
+*** FLOP *** [Js 2s 7s]
+LOWREY: checks
+GRISHAM: bets 15000
+LOWREY: calls 15000
+*** TURN *** [Js 2s 7s] [4h]
+LOWREY: checks
+GRISHAM: bets 142000
+LOWREY: folds
+*** SUMMARY ***
+Board [Js 2s 7s 4h]
+Seat 1: SAETEURN showed [9s 3d]
+Seat 2: SEIDEL showed [Qh 8h]
+Seat 3: VERA showed [7d 6c]
+Seat 4: GRISHAM showed [Qs Ts]
+Seat 5: ROOK showed [4c 3h]
+Seat 6: GULEYON showed [Ad 8c]
+Seat 7: JOHNSON showed [Kc Tc]
+Seat 8: DANG
+Seat 9: LOWREY showed [6h 5s]
+
+PokerStars Hand #H8NOtCyevqg-0025: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 3555s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: SEIDEL (277000 in chips)
+Seat 2: VERA (112000 in chips)
+Seat 3: GRISHAM (229000 in chips)
+Seat 4: ROOK (105000 in chips)
+Seat 5: GULEYON (148000 in chips)
+Seat 6: JOHNSON (122000 in chips)
+Seat 7: DANG (154000 in chips)
+Seat 8: LOWREY (142000 in chips)
+Seat 9: SAETEURN (91000 in chips)
+SAETEURN: posts the ante 10000
+LOWREY: posts small blind 5000
+SAETEURN: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to SEIDEL [Ad 6s]
+Dealt to GRISHAM [8d 7d]
+Dealt to ROOK [Ac 8s]
+Dealt to GULEYON [9h 4h]
+Dealt to JOHNSON [Ks Qd]
+Dealt to DANG [Kh Jh]
+Dealt to LOWREY [Qc 3c]
+Dealt to SAETEURN [7s 6h]
+SEIDEL: folds
+VERA: folds
+GRISHAM: folds
+ROOK: raises 20000 to 20000
+GULEYON: folds
+JOHNSON: folds
+DANG: raises 142000 to 142000
+LOWREY: folds
+SAETEURN: folds
+ROOK: folds
+*** SUMMARY ***
+Seat 1: SEIDEL showed [Ad 6s]
+Seat 2: VERA
+Seat 3: GRISHAM showed [8d 7d]
+Seat 4: ROOK showed [Ac 8s]
+Seat 5: GULEYON showed [9h 4h]
+Seat 6: JOHNSON showed [Ks Qd]
+Seat 7: DANG showed [Kh Jh]
+Seat 8: LOWREY showed [Qc 3c]
+Seat 9: SAETEURN showed [7s 6h]
+
+PokerStars Hand #H8NOtCyevqg-0026: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 3668s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: VERA (112000 in chips)
+Seat 2: GRISHAM (229000 in chips)
+Seat 3: ROOK (85000 in chips)
+Seat 4: GULEYON (148000 in chips)
+Seat 5: JOHNSON (122000 in chips)
+Seat 6: DANG (199000 in chips)
+Seat 7: LOWREY (137000 in chips)
+Seat 8: SAETEURN (71000 in chips)
+Seat 9: SEIDEL (277000 in chips)
+SEIDEL: posts the ante 10000
+SAETEURN: posts small blind 5000
+SEIDEL: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to VERA [5d 3d]
+Dealt to GRISHAM [As Jd]
+Dealt to ROOK [Qd 7h]
+Dealt to GULEYON [7s 4h]
+Dealt to JOHNSON [Kd 3s]
+Dealt to DANG [Kh Ts]
+Dealt to LOWREY [7d 5h]
+Dealt to SAETEURN [Tc 5s]
+Dealt to SEIDEL [Kc 6d]
+VERA: folds
+GRISHAM: raises 20000 to 20000
+ROOK: folds
+GULEYON: folds
+JOHNSON: folds
+DANG: calls 20000
+LOWREY: folds
+SAETEURN: folds
+SEIDEL: calls 10000
+*** FLOP *** [Js Ah Th]
+SEIDEL: checks
+GRISHAM: bets 25000
+DANG: calls 25000
+SEIDEL: folds
+*** TURN *** [Js Ah Th] [4s]
+GRISHAM: checks
+DANG: bets 90000
+GRISHAM: raises 154000 to 154000
+DANG: folds
+*** SUMMARY ***
+Board [Js Ah Th 4s]
+Seat 1: VERA showed [5d 3d]
+Seat 2: GRISHAM showed [As Jd]
+Seat 3: ROOK showed [Qd 7h]
+Seat 4: GULEYON showed [7s 4h]
+Seat 5: JOHNSON showed [Kd 3s]
+Seat 6: DANG showed [Kh Ts]
+Seat 7: LOWREY showed [7d 5h]
+Seat 8: SAETEURN showed [Tc 5s]
+Seat 9: SEIDEL showed [Kc 6d]
+
+PokerStars Hand #H8NOtCyevqg-0027: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (5000/10000) - video 4022s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: GRISHAM (399000 in chips)
+Seat 2: ROOK (85000 in chips)
+Seat 3: GULEYON (148000 in chips)
+Seat 4: JOHNSON (122000 in chips)
+Seat 5: DANG (64000 in chips)
+Seat 6: LOWREY (137000 in chips)
+Seat 7: SAETEURN (66000 in chips)
+Seat 8: SEIDEL (247000 in chips)
+Seat 9: VERA (112000 in chips)
+VERA: posts the ante 10000
+SEIDEL: posts small blind 5000
+VERA: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to GRISHAM [Ks 8h]
+Dealt to ROOK [Td 9d]
+Dealt to GULEYON [Jh 2c]
+Dealt to JOHNSON [7c 6c]
+Dealt to DANG [Js 3h]
+Dealt to LOWREY [9s 8s]
+Dealt to SAETEURN [As Ac]
+Dealt to SEIDEL [Kd Jc]
+Dealt to VERA [Kc 5d]
+GRISHAM: folds
+ROOK: folds
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: raises 25000 to 25000
+SAETEURN: raises 66000 to 66000 and is all-in
+SEIDEL: folds
+VERA: folds
+LOWREY: calls 41000
+*** FLOP *** [Ad 2h 8c]
+*** TURN *** [Ad 2h 8c] [8d]
+*** RIVER *** [Ad 2h 8c 8d] [6s]
+*** SUMMARY ***
+Board [Ad 2h 8c 8d 6s]
+Seat 1: GRISHAM showed [Ks 8h]
+Seat 2: ROOK showed [Td 9d]
+Seat 3: GULEYON showed [Jh 2c]
+Seat 4: JOHNSON showed [7c 6c]
+Seat 5: DANG showed [Js 3h]
+Seat 6: LOWREY showed [9s 8s]
+Seat 7: SAETEURN showed [As Ac]
+Seat 8: SEIDEL showed [Kd Jc]
+Seat 9: VERA showed [Kc 5d]
+
+PokerStars Hand #H8NOtCyevqg-0028: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4308s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: ROOK (85000 in chips)
+Seat 2: GULEYON (148000 in chips)
+Seat 3: JOHNSON (122000 in chips)
+Seat 4: DANG (64000 in chips)
+Seat 5: LOWREY (71000 in chips)
+Seat 6: SAETEURN (157000 in chips)
+Seat 7: SEIDEL (242000 in chips)
+Seat 8: VERA (92000 in chips)
+Seat 9: GRISHAM (399000 in chips)
+GRISHAM: posts the ante 12000
+VERA: posts small blind 6000
+GRISHAM: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to ROOK [8h 2d]
+Dealt to GULEYON [Kd 9s]
+Dealt to JOHNSON [6c 4d]
+Dealt to DANG [7h 4s]
+Dealt to LOWREY [Js 2h]
+Dealt to SAETEURN [Ah 4c]
+Dealt to SEIDEL [Ks 6h]
+Dealt to VERA [5h 3h]
+Dealt to GRISHAM [Ad 9d]
+ROOK: folds
+GULEYON: folds
+JOHNSON: folds
+DANG: folds
+LOWREY: folds
+SAETEURN: folds
+SEIDEL: folds
+VERA: folds
+*** SUMMARY ***
+Seat 1: ROOK showed [8h 2d]
+Seat 2: GULEYON showed [Kd 9s]
+Seat 3: JOHNSON showed [6c 4d]
+Seat 4: DANG showed [7h 4s]
+Seat 5: LOWREY showed [Js 2h]
+Seat 6: SAETEURN showed [Ah 4c]
+Seat 7: SEIDEL showed [Ks 6h]
+Seat 8: VERA showed [5h 3h]
+Seat 9: GRISHAM showed [Ad 9d]
+
+PokerStars Hand #H8NOtCyevqg-0029: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4561s
 Table 'champions' 9-max Seat #6 is the button
 Seat 1: JOHNSON (122000 in chips)
 Seat 2: LOWREY (71000 in chips)
@@ -633,7 +1340,7 @@ Seat 6: GRISHAM showed [2h 2d]
 Seat 7: ROOK showed [9c 2c]
 Seat 8: GULEYON showed [Qd 5h]
 
-PokerStars Hand #H8NOtCyevqg-0015: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4665s
+PokerStars Hand #H8NOtCyevqg-0030: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4665s
 Table 'champions' 9-max Seat #6 is the button
 Seat 1: LOWREY (101000 in chips)
 Seat 2: SAETEURN (157000 in chips)
@@ -678,7 +1385,7 @@ Seat 6: ROOK showed [Qc 3c]
 Seat 7: GULEYON showed [Ah 2c]
 Seat 8: JOHNSON showed [6h 4s]
 
-PokerStars Hand #H8NOtCyevqg-0016: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4832s
+PokerStars Hand #H8NOtCyevqg-0031: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4832s
 Table 'champions' 9-max Seat #6 is the button
 Seat 1: SAETEURN (157000 in chips)
 Seat 2: SEIDEL (242000 in chips)
@@ -721,7 +1428,7 @@ Seat 6: GULEYON showed [3d 2h]
 Seat 7: JOHNSON
 Seat 8: LOWREY showed [5d 3c]
 
-PokerStars Hand #H8NOtCyevqg-0017: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4986s
+PokerStars Hand #H8NOtCyevqg-0032: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 4986s
 Table 'champions' 9-max Seat #5 is the button
 Seat 1: SEIDEL (327000 in chips)
 Seat 2: VERA (180000 in chips)
@@ -760,7 +1467,7 @@ Seat 5: JOHNSON showed [Td 4h]
 Seat 6: LOWREY showed [Jh Jc]
 Seat 7: SAETEURN showed [Ad Kh]
 
-PokerStars Hand #H8NOtCyevqg-0018: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5203s
+PokerStars Hand #H8NOtCyevqg-0033: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5203s
 Table 'champions' 9-max Seat #5 is the button
 Seat 1: VERA (180000 in chips)
 Seat 2: GRISHAM (399000 in chips)
@@ -807,7 +1514,7 @@ Seat 5: LOWREY showed [7d 4d]
 Seat 6: SAETEURN showed [9h 9c]
 Seat 7: SEIDEL showed [Td 2h]
 
-PokerStars Hand #H8NOtCyevqg-0019: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5549s
+PokerStars Hand #H8NOtCyevqg-0034: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5549s
 Table 'champions' 9-max Seat #5 is the button
 Seat 1: GRISHAM (399000 in chips)
 Seat 2: GULEYON (86000 in chips)
@@ -843,7 +1550,7 @@ Seat 5: SAETEURN showed [6d 5h]
 Seat 6: SEIDEL showed [Kd Kc]
 Seat 7: VERA showed [Qh 8d]
 
-PokerStars Hand #H8NOtCyevqg-0020: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5668s
+PokerStars Hand #H8NOtCyevqg-0035: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5668s
 Table 'champions' 9-max Seat #5 is the button
 Seat 1: GULEYON (86000 in chips)
 Seat 2: JOHNSON (77000 in chips)
@@ -880,7 +1587,7 @@ Seat 5: SEIDEL showed [Ac Kd]
 Seat 6: VERA showed [Kc Jh]
 Seat 7: GRISHAM showed [Ad 8d]
 
-PokerStars Hand #H8NOtCyevqg-0021: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5880s
+PokerStars Hand #H8NOtCyevqg-0036: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 5880s
 Table 'champions' 9-max Seat #5 is the button
 Seat 1: JOHNSON (77000 in chips)
 Seat 2: LOWREY (153000 in chips)
@@ -926,7 +1633,7 @@ Seat 5: VERA
 Seat 6: GRISHAM showed [Jc 8s]
 Seat 7: GULEYON showed [Qh Td]
 
-PokerStars Hand #H8NOtCyevqg-0022: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 6020s
+PokerStars Hand #H8NOtCyevqg-0037: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (6000/12000) - video 6020s
 Table 'champions' 9-max Seat #5 is the button
 Seat 1: LOWREY (153000 in chips)
 Seat 2: SAETEURN (82000 in chips)
@@ -961,7 +1668,7 @@ Seat 5: GRISHAM showed [Js 3s]
 Seat 6: GULEYON showed [Qc 2s]
 Seat 7: JOHNSON showed [Ks 9h]
 
-PokerStars Hand #H8NOtCyevqg-0024: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 6990s
+PokerStars Hand #H8NOtCyevqg-0039: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 6990s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: SEIDEL (420000 in chips)
 Seat 2: VERA (65000 in chips)
@@ -996,7 +1703,7 @@ Seat 4: GULEYON
 Seat 5: JOHNSON
 Seat 6: LOWREY showed [Th 9h]
 
-PokerStars Hand #H8NOtCyevqg-0025: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7113s
+PokerStars Hand #H8NOtCyevqg-0040: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7113s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: VERA (65000 in chips)
 Seat 2: GRISHAM (455000 in chips)
@@ -1028,7 +1735,7 @@ Seat 4: JOHNSON showed [Qd 7c]
 Seat 5: LOWREY showed [Ad 6s]
 Seat 6: SEIDEL showed [9s 4d]
 
-PokerStars Hand #H8NOtCyevqg-0026: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7183s
+PokerStars Hand #H8NOtCyevqg-0041: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7183s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: GRISHAM (455000 in chips)
 Seat 2: GULEYON (100000 in chips)
@@ -1064,7 +1771,7 @@ Seat 4: LOWREY showed [Ah 5h]
 Seat 5: SEIDEL
 Seat 6: VERA showed [Qs Qd]
 
-PokerStars Hand #H8NOtCyevqg-0027: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7287s
+PokerStars Hand #H8NOtCyevqg-0042: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7287s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: GULEYON (100000 in chips)
 Seat 2: JOHNSON (55000 in chips)
@@ -1095,7 +1802,7 @@ Seat 4: SEIDEL showed [Jc 4d]
 Seat 5: VERA showed [8c 5d]
 Seat 6: GRISHAM showed [Js 5h]
 
-PokerStars Hand #H8NOtCyevqg-0028: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7369s
+PokerStars Hand #H8NOtCyevqg-0043: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7369s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: JOHNSON (55000 in chips)
 Seat 2: LOWREY (205000 in chips)
@@ -1125,7 +1832,7 @@ Seat 4: VERA
 Seat 5: GRISHAM showed [Jh 3c]
 Seat 6: GULEYON showed [Jc Tc]
 
-PokerStars Hand #H8NOtCyevqg-0029: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7604s
+PokerStars Hand #H8NOtCyevqg-0044: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7604s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: SEIDEL (440000 in chips)
 Seat 2: VERA (115000 in chips)
@@ -1157,7 +1864,7 @@ Seat 4: GULEYON showed [Kh 7s]
 Seat 5: JOHNSON showed [Kd Qd]
 Seat 6: LOWREY showed [9s 3s]
 
-PokerStars Hand #H8NOtCyevqg-0030: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7678s
+PokerStars Hand #H8NOtCyevqg-0045: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7678s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: VERA (115000 in chips)
 Seat 2: GRISHAM (340000 in chips)
@@ -1187,7 +1894,7 @@ Seat 4: JOHNSON showed [Qs Jh]
 Seat 5: LOWREY showed [Js 5c]
 Seat 6: SEIDEL showed [Kh 8d]
 
-PokerStars Hand #H8NOtCyevqg-0031: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7748s
+PokerStars Hand #H8NOtCyevqg-0046: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7748s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: GRISHAM (340000 in chips)
 Seat 2: GULEYON (100000 in chips)
@@ -1219,7 +1926,7 @@ Seat 4: LOWREY showed [Jh 5h]
 Seat 5: SEIDEL showed [7d 5d]
 Seat 6: VERA showed [Kc 8c]
 
-PokerStars Hand #H8NOtCyevqg-0032: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7823s
+PokerStars Hand #H8NOtCyevqg-0047: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7823s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: GULEYON (100000 in chips)
 Seat 2: JOHNSON (220000 in chips)
@@ -1257,7 +1964,7 @@ Seat 4: SEIDEL showed [5s 4d]
 Seat 5: VERA showed [Ac 8d]
 Seat 6: GRISHAM showed [Kc 8s]
 
-PokerStars Hand #H8NOtCyevqg-0033: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7959s
+PokerStars Hand #H8NOtCyevqg-0048: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/15000) - video 7959s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: JOHNSON (220000 in chips)
 Seat 2: LOWREY (190000 in chips)
@@ -1295,7 +2002,7 @@ Seat 4: VERA showed [Qh Jd]
 Seat 5: GRISHAM showed [Ah 9c]
 Seat 6: GULEYON showed [Jh Th]
 
-PokerStars Hand #H8NOtCyevqg-0034: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8174s
+PokerStars Hand #H8NOtCyevqg-0049: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8174s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: LOWREY (205000 in chips)
 Seat 2: SEIDEL (440000 in chips)
@@ -1326,7 +2033,7 @@ Seat 4: GRISHAM
 Seat 5: GULEYON showed [Tc 9d]
 Seat 6: JOHNSON showed [Ks 4h]
 
-PokerStars Hand #H8NOtCyevqg-0035: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8301s
+PokerStars Hand #H8NOtCyevqg-0050: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8301s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: SEIDEL (440000 in chips)
 Seat 2: VERA (185000 in chips)
@@ -1358,7 +2065,7 @@ Seat 4: GULEYON showed [8d 4h]
 Seat 5: JOHNSON showed [Ac Qd]
 Seat 6: LOWREY showed [9c 8s]
 
-PokerStars Hand #H8NOtCyevqg-0036: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8384s
+PokerStars Hand #H8NOtCyevqg-0051: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8384s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: VERA (185000 in chips)
 Seat 2: GRISHAM (255000 in chips)
@@ -1390,7 +2097,7 @@ Seat 4: JOHNSON showed [7s 6c]
 Seat 5: LOWREY showed [Kc 5d]
 Seat 6: SEIDEL showed [Ac 3c]
 
-PokerStars Hand #H8NOtCyevqg-0037: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8500s
+PokerStars Hand #H8NOtCyevqg-0052: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8500s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: GRISHAM (255000 in chips)
 Seat 2: GULEYON (115000 in chips)
@@ -1421,7 +2128,7 @@ Seat 4: LOWREY showed [4s 2s]
 Seat 5: SEIDEL
 Seat 6: VERA showed [Th 4d]
 
-PokerStars Hand #H8NOtCyevqg-0039: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8665s
+PokerStars Hand #H8NOtCyevqg-0054: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8665s
 Table 'champions' 9-max Seat #4 is the button
 Seat 1: JOHNSON (270000 in chips)
 Seat 2: LOWREY (115000 in chips)
@@ -1458,7 +2165,7 @@ Seat 4: VERA showed [9h 9c]
 Seat 5: GRISHAM showed [Qh Qd]
 Seat 6: GULEYON showed [8s 8h]
 
-PokerStars Hand #H8NOtCyevqg-0040: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8859s
+PokerStars Hand #H8NOtCyevqg-0055: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8859s
 Table 'champions' 9-max Seat #3 is the button
 Seat 1: LOWREY (115000 in chips)
 Seat 2: SEIDEL (480000 in chips)
@@ -1485,7 +2192,7 @@ Seat 2: SEIDEL showed [Ks 3h]
 Seat 3: GRISHAM showed [Js 4h]
 Seat 4: JOHNSON showed [Ah Th]
 
-PokerStars Hand #H8NOtCyevqg-0041: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8970s
+PokerStars Hand #H8NOtCyevqg-0056: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 8970s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: GRISHAM (515000 in chips)
 Seat 2: JOHNSON (385000 in chips)
@@ -1505,7 +2212,7 @@ Seat 1: GRISHAM showed [Ts Tc]
 Seat 2: JOHNSON showed [Qs Qh]
 Seat 3: SEIDEL
 
-PokerStars Hand #H8NOtCyevqg-0042: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9101s
+PokerStars Hand #H8NOtCyevqg-0057: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9101s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: JOHNSON (475000 in chips)
 Seat 2: SEIDEL (440000 in chips)
@@ -1537,7 +2244,7 @@ Seat 1: JOHNSON showed [Jd 9s]
 Seat 2: SEIDEL showed [Qs 8h]
 Seat 3: GRISHAM showed [Tc 9h]
 
-PokerStars Hand #H8NOtCyevqg-0043: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9319s
+PokerStars Hand #H8NOtCyevqg-0058: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9319s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: SEIDEL (160000 in chips)
 Seat 2: GRISHAM (745000 in chips)
@@ -1561,7 +2268,7 @@ Seat 1: SEIDEL showed [8c 3s]
 Seat 2: GRISHAM showed [5c 3c]
 Seat 3: JOHNSON showed [Th 9d]
 
-PokerStars Hand #H8NOtCyevqg-0044: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9408s
+PokerStars Hand #H8NOtCyevqg-0059: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9408s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: GRISHAM (785000 in chips)
 Seat 2: JOHNSON (435000 in chips)
@@ -1581,7 +2288,7 @@ Seat 1: GRISHAM showed [Ah 3s]
 Seat 2: JOHNSON showed [9c 5h]
 Seat 3: SEIDEL showed [Tc 2d]
 
-PokerStars Hand #H8NOtCyevqg-0045: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9467s
+PokerStars Hand #H8NOtCyevqg-0060: Tournament #1, $10,000 Women's NLH Final Table | Summer Poker Open 2026 | Champions Club Texas - Level I (10000/20000) - video 9467s
 Table 'champions' 9-max Seat #1 is the button
 Seat 1: JOHNSON (425000 in chips)
 Seat 2: SEIDEL (120000 in chips)
