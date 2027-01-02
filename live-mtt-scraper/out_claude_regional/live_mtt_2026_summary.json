@@ -1,88 +1,87 @@
 {
- "updated": "2027-01-02T08:30:26-07:00",
+ "updated": "2027-01-02T08:53:35-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 43,
+  "done": 44,
   "extracting": 1,
-  "downloaded": 1,
   "pending": 2
  },
  "overall": {
-  "streams_done": 43,
-  "hours_scraped": 205.8,
-  "hands_exported": 3981,
-  "hands_parsed_ok": 3981,
-  "headers_ok": 3981,
+  "streams_done": 44,
+  "hours_scraped": 211.43,
+  "hands_exported": 4053,
+  "hands_parsed_ok": 4053,
+  "headers_ok": 4053,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.34,
+  "hands_per_video_hour": 19.17,
   "streets": {
-   "flop": 1987,
-   "turn": 1323,
-   "river": 840,
-   "preflop_only": 1994
+   "flop": 2013,
+   "turn": 1343,
+   "river": 851,
+   "preflop_only": 2040
   },
   "vpip": {
-   "player_hands": 21507,
-   "vpip": 6254,
-   "pct": 29.1
+   "player_hands": 21998,
+   "vpip": 6356,
+   "pct": 28.9
   },
   "rfi": {
-   "opps": 12643,
-   "raises": 4708,
+   "opps": 12937,
+   "raises": 4808,
    "pct": 37.2
   },
   "threebet_vs_rfi": {
-   "opps": 8270,
-   "threebets": 611,
+   "opps": 8479,
+   "threebets": 625,
    "pct": 7.4
   },
   "flop_cbet": {
-   "opps": 1570,
-   "cbets": 1110,
+   "opps": 1587,
+   "cbets": 1122,
    "pct": 70.7
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 35,
-   "hours_scraped": 159.64,
-   "hands_exported": 2950,
-   "hands_parsed_ok": 2950,
-   "headers_ok": 2950,
+   "streams_done": 36,
+   "hours_scraped": 165.27,
+   "hands_exported": 3022,
+   "hands_parsed_ok": 3022,
+   "headers_ok": 3022,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.48,
+   "hands_per_video_hour": 18.29,
    "streets": {
-    "flop": 1476,
-    "turn": 994,
-    "river": 648,
-    "preflop_only": 1474
+    "flop": 1502,
+    "turn": 1014,
+    "river": 659,
+    "preflop_only": 1520
    },
    "vpip": {
-    "player_hands": 16783,
-    "vpip": 4711,
-    "pct": 28.1
+    "player_hands": 17274,
+    "vpip": 4813,
+    "pct": 27.9
    },
    "rfi": {
-    "opps": 9743,
-    "raises": 3508,
-    "pct": 36.0
+    "opps": 10037,
+    "raises": 3608,
+    "pct": 35.9
    },
    "threebet_vs_rfi": {
-    "opps": 6570,
-    "threebets": 463,
+    "opps": 6779,
+    "threebets": 477,
     "pct": 7.0
    },
    "flop_cbet": {
-    "opps": 1098,
-    "cbets": 774,
+    "opps": 1115,
+    "cbets": 786,
     "pct": 70.5
    }
   },
@@ -165,41 +164,41 @@
  },
  "by_channel": {
   "BallyPokerLive": {
-   "streams_done": 1,
-   "hours_scraped": 3.74,
-   "hands_exported": 46,
-   "hands_parsed_ok": 46,
-   "headers_ok": 46,
+   "streams_done": 2,
+   "hours_scraped": 9.37,
+   "hands_exported": 118,
+   "hands_parsed_ok": 118,
+   "headers_ok": 118,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 12.3,
+   "hands_per_video_hour": 12.59,
    "streets": {
-    "flop": 20,
-    "preflop_only": 26,
-    "turn": 9,
-    "river": 6
+    "flop": 46,
+    "turn": 29,
+    "river": 17,
+    "preflop_only": 72
    },
    "vpip": {
-    "player_hands": 387,
-    "vpip": 69,
-    "pct": 17.8
+    "player_hands": 878,
+    "vpip": 171,
+    "pct": 19.5
    },
    "rfi": {
-    "opps": 234,
-    "raises": 68,
-    "pct": 29.1
+    "opps": 528,
+    "raises": 168,
+    "pct": 31.8
    },
    "threebet_vs_rfi": {
-    "opps": 164,
-    "threebets": 8,
-    "pct": 4.9
+    "opps": 373,
+    "threebets": 22,
+    "pct": 5.9
    },
    "flop_cbet": {
-    "opps": 24,
-    "cbets": 18,
-    "pct": 75.0
+    "opps": 41,
+    "cbets": 30,
+    "pct": 73.2
    }
   },
   "ChampionsClubLive": {
@@ -1649,6 +1648,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 43,
+   "video_id": "o2QYGrWLjyg",
+   "channel": "BallyPokerLive",
+   "tier": "live_mtt_low_mid",
+   "title": "LAPC COMMERCE CLASSIC 2026 FINAL TABLE $1,000,000 GUARANTEE",
+   "hours": 5.63,
+   "hands_exported": 72,
+   "hands_parsed_ok": 72,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 20.8,
+   "rfi_pct": 34.0,
+   "threebet_pct": 6.7,
+   "flop_cbet_pct": 70.6,
+   "card_rank_counts": {
+    "2": 1494,
+    "3": 1414,
+    "4": 2247,
+    "5": 2430,
+    "6": 3089,
+    "7": 2255,
+    "8": 2896,
+    "9": 3897,
+    "A": 5777,
+    "J": 5135,
+    "K": 4584,
+    "Q": 3590,
+    "T": 1895
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 46,
    "video_id": "aQHbMDHfSps",
    "channel": "BallyPokerLive",
@@ -1682,9 +1713,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 43,
- "hours_scraped": 205.8,
- "hands_exported": 3981,
- "hands_parsed": 3981,
+ "total_streams_done": 44,
+ "hours_scraped": 211.43,
+ "hands_exported": 4053,
+ "hands_parsed": 4053,
  "duplicate_card_count": 0
 }
