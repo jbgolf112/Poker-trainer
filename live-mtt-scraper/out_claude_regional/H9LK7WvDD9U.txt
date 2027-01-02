@@ -1,0 +1,1079 @@
+PokerStars Hand #H9LK7WvDD9U-0001: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (75000/150000) - video 2354s
+Table 'bally' 9-max Seat #7 is the button
+Seat 1: ARMONT (9600000 in chips)
+Seat 2: ARI (5300000 in chips)
+Seat 3: MARC (2900000 in chips)
+Seat 4: QUOC (7750000 in chips)
+Seat 5: QUN (2625000 in chips)
+Seat 6: SEOK (9800000 in chips)
+Seat 7: PHIL (4200000 in chips)
+Seat 8: ELVYN (875000 in chips)
+Seat 9: BRIAN (3300000 in chips)
+BRIAN: posts the ante 150000
+ELVYN: posts small blind 75000
+BRIAN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ARI [Th 7h]
+Dealt to SEOK [Ac 2d]
+Dealt to PHIL [Qd 6s]
+Dealt to ELVYN [As 8d]
+ARMONT: folds
+ARI: folds
+MARC: folds
+QUOC: folds
+QUN: folds
+SEOK: raises 325000 to 325000
+PHIL: folds
+ELVYN: folds
+BRIAN: folds
+*** SUMMARY ***
+Seat 1: ARMONT
+Seat 2: ARI showed [Th 7h]
+Seat 3: MARC
+Seat 4: QUOC
+Seat 5: QUN
+Seat 6: SEOK showed [Ac 2d]
+Seat 7: PHIL showed [Qd 6s]
+Seat 8: ELVYN showed [As 8d]
+Seat 9: BRIAN
+
+PokerStars Hand #H9LK7WvDD9U-0002: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (75000/150000) - video 2469s
+Table 'bally' 9-max Seat #7 is the button
+Seat 1: ARI (5300000 in chips)
+Seat 2: MARC (2900000 in chips)
+Seat 3: QUOC (7750000 in chips)
+Seat 4: QUN (2625000 in chips)
+Seat 5: SEOK (10175000 in chips)
+Seat 6: PHIL (4200000 in chips)
+Seat 7: ELVYN (800000 in chips)
+Seat 8: BRIAN (3000000 in chips)
+Seat 9: ARMONT (9600000 in chips)
+ARMONT: posts the ante 150000
+BRIAN: posts small blind 75000
+ARMONT: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ARI [9d 3d]
+Dealt to MARC [5s 2d]
+Dealt to QUOC [Ah Kd]
+Dealt to QUN [9s 8h]
+Dealt to SEOK [Kc 7d]
+Dealt to BRIAN [Ac 4c]
+Dealt to ARMONT [Jd 8d]
+ARI: folds
+MARC: folds
+QUOC: raises 325000 to 325000
+QUN: folds
+SEOK: folds
+PHIL: folds
+ELVYN: folds
+BRIAN: folds
+ARMONT: calls 175000
+*** FLOP *** [3c 4s 6c]
+ARMONT: checks
+QUOC: checks
+*** TURN *** [3c 4s 6c] [9c]
+ARMONT: checks
+QUOC: checks
+*** RIVER *** [3c 4s 6c 9c] [Jh]
+*** SUMMARY ***
+Board [3c 4s 6c 9c Jh]
+Seat 1: ARI showed [9d 3d]
+Seat 2: MARC showed [5s 2d]
+Seat 3: QUOC showed [Ah Kd]
+Seat 4: QUN showed [9s 8h]
+Seat 5: SEOK showed [Kc 7d]
+Seat 6: PHIL
+Seat 7: ELVYN
+Seat 8: BRIAN showed [Ac 4c]
+Seat 9: ARMONT showed [Jd 8d]
+
+PokerStars Hand #H9LK7WvDD9U-0003: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (100000/200000) - video 2621s
+Table 'bally' 9-max Seat #7 is the button
+Seat 1: MARC (2900000 in chips)
+Seat 2: QUOC (7425000 in chips)
+Seat 3: QUN (2625000 in chips)
+Seat 4: SEOK (10175000 in chips)
+Seat 5: PHIL (4200000 in chips)
+Seat 6: ELVYN (800000 in chips)
+Seat 7: BRIAN (2925000 in chips)
+Seat 8: ARMONT (10000000 in chips)
+Seat 9: ARI (5300000 in chips)
+ARI: posts the ante 200000
+ARMONT: posts small blind 100000
+ARI: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to QUN [5s 3s]
+Dealt to SEOK [Qs 6c]
+Dealt to ELVYN [Ah 6s]
+Dealt to BRIAN [Qd 5h]
+Dealt to ARMONT [Qh Js]
+Dealt to ARI [Ad 3c]
+MARC: folds
+QUOC: folds
+QUN: folds
+SEOK: folds
+PHIL: folds
+ELVYN: raises 800000 to 800000 and is all-in
+BRIAN: folds
+ARMONT: folds
+ARI: calls 600000
+*** FLOP *** [9h 2c 3d]
+*** TURN *** [9h 2c 3d] [Kh]
+*** SUMMARY ***
+Board [9h 2c 3d Kh]
+Seat 1: MARC
+Seat 2: QUOC
+Seat 3: QUN showed [5s 3s]
+Seat 4: SEOK showed [Qs 6c]
+Seat 5: PHIL
+Seat 6: ELVYN showed [Ah 6s]
+Seat 7: BRIAN showed [Qd 5h]
+Seat 8: ARMONT showed [Qh Js]
+Seat 9: ARI showed [Ad 3c]
+
+PokerStars Hand #H9LK7WvDD9U-0004: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (100000/200000) - video 2895s
+Table 'bally' 9-max Seat #6 is the button
+Seat 1: QUN (3325000 in chips)
+Seat 2: SEOK (10175000 in chips)
+Seat 3: PHIL (4200000 in chips)
+Seat 4: BRIAN (2925000 in chips)
+Seat 5: ARMONT (9900000 in chips)
+Seat 6: ARI (6100000 in chips)
+Seat 7: MARC (2300000 in chips)
+Seat 8: QUOC (7425000 in chips)
+QUOC: posts the ante 200000
+MARC: posts small blind 100000
+QUOC: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SEOK [Jc 3d]
+Dealt to PHIL [As Ks]
+Dealt to ARMONT [Js 5d]
+Dealt to ARI [Ac 8s]
+Dealt to MARC [Jd 3h]
+Dealt to QUOC [Jh 4h]
+QUN: folds
+SEOK: folds
+PHIL: raises 475000 to 475000
+BRIAN: folds
+ARMONT: folds
+ARI: folds
+MARC: folds
+QUOC: folds
+*** SUMMARY ***
+Seat 1: QUN
+Seat 2: SEOK showed [Jc 3d]
+Seat 3: PHIL showed [As Ks]
+Seat 4: BRIAN
+Seat 5: ARMONT showed [Js 5d]
+Seat 6: ARI showed [Ac 8s]
+Seat 7: MARC showed [Jd 3h]
+Seat 8: QUOC showed [Jh 4h]
+
+PokerStars Hand #H9LK7WvDD9U-0005: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (100000/200000) - video 2986s
+Table 'bally' 9-max Seat #6 is the button
+Seat 1: SEOK (10175000 in chips)
+Seat 2: PHIL (4700000 in chips)
+Seat 3: BRIAN (2925000 in chips)
+Seat 4: ARMONT (9900000 in chips)
+Seat 5: ARI (6100000 in chips)
+Seat 6: MARC (2200000 in chips)
+Seat 7: QUOC (7025000 in chips)
+Seat 8: QUN (3325000 in chips)
+QUN: posts the ante 200000
+QUOC: posts small blind 100000
+QUN: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to SEOK [6d 4c]
+Dealt to PHIL [7c 5h]
+Dealt to BRIAN [Jh 9s]
+Dealt to ARMONT [8c 3d]
+Dealt to ARI [8d 6s]
+Dealt to MARC [Kd 5s]
+Dealt to QUOC [8h 6h]
+SEOK: folds
+PHIL: folds
+BRIAN: folds
+ARMONT: folds
+ARI: folds
+MARC: folds
+QUOC: raises 500000 to 500000
+QUN: calls 300000
+*** FLOP *** [Kc Qh Qc]
+QUOC: bets 325000
+QUN: calls 325000
+*** TURN *** [Kc Qh Qc] [7d]
+QUOC: bets 800000
+QUN: folds
+*** SUMMARY ***
+Board [Kc Qh Qc 7d]
+Seat 1: SEOK showed [6d 4c]
+Seat 2: PHIL showed [7c 5h]
+Seat 3: BRIAN showed [Jh 9s]
+Seat 4: ARMONT showed [8c 3d]
+Seat 5: ARI showed [8d 6s]
+Seat 6: MARC showed [Kd 5s]
+Seat 7: QUOC showed [8h 6h]
+Seat 8: QUN
+
+PokerStars Hand #H9LK7WvDD9U-0006: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (100000/200000) - video 3519s
+Table 'bally' 9-max Seat #6 is the button
+Seat 1: ARMONT (9900000 in chips)
+Seat 2: ARI (6875000 in chips)
+Seat 3: MARC (2200000 in chips)
+Seat 4: QUOC (8800000 in chips)
+Seat 5: QUN (2200000 in chips)
+Seat 6: SEOK (9425000 in chips)
+Seat 7: PHIL (4025000 in chips)
+Seat 8: BRIAN (2925000 in chips)
+BRIAN: posts the ante 200000
+PHIL: posts small blind 100000
+BRIAN: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ARMONT [Js 5s]
+Dealt to ARI [Jh 8d]
+Dealt to QUN [8h 6c]
+Dealt to PHIL [Ah 9h]
+Dealt to BRIAN [6h 3h]
+ARMONT: folds
+ARI: folds
+MARC: folds
+QUOC: raises 450000 to 450000
+QUN: folds
+SEOK: folds
+PHIL: calls 350000
+BRIAN: calls 250000
+*** FLOP *** [2c 3d Jc]
+PHIL: checks
+BRIAN: checks
+QUOC: checks
+*** TURN *** [2c 3d Jc] [Ks]
+PHIL: checks
+BRIAN: checks
+QUOC: bets 800000
+PHIL: folds
+BRIAN: folds
+*** SUMMARY ***
+Board [2c 3d Jc Ks]
+Seat 1: ARMONT showed [Js 5s]
+Seat 2: ARI showed [Jh 8d]
+Seat 3: MARC
+Seat 4: QUOC
+Seat 5: QUN showed [8h 6c]
+Seat 6: SEOK
+Seat 7: PHIL showed [Ah 9h]
+Seat 8: BRIAN showed [6h 3h]
+
+PokerStars Hand #H9LK7WvDD9U-0007: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (100000/200000) - video 3718s
+Table 'bally' 9-max Seat #6 is the button
+Seat 1: ARI (6875000 in chips)
+Seat 2: MARC (2200000 in chips)
+Seat 3: QUOC (9900000 in chips)
+Seat 4: QUN (2200000 in chips)
+Seat 5: SEOK (9425000 in chips)
+Seat 6: PHIL (3575000 in chips)
+Seat 7: BRIAN (2275000 in chips)
+Seat 8: ARMONT (9900000 in chips)
+ARMONT: posts the ante 200000
+BRIAN: posts small blind 100000
+ARMONT: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to ARI [Kc Js]
+Dealt to MARC [Ah Kh]
+Dealt to QUOC [Th 3s]
+Dealt to QUN [As 8s]
+Dealt to SEOK [Ks 2c]
+Dealt to BRIAN [Qh 5c]
+ARI: raises 400000 to 400000
+MARC: raises 2200000 to 2200000 and is all-in
+QUOC: folds
+QUN: folds
+SEOK: folds
+PHIL: folds
+BRIAN: folds
+ARMONT: folds
+ARI: folds
+*** SUMMARY ***
+Seat 1: ARI showed [Kc Js]
+Seat 2: MARC showed [Ah Kh]
+Seat 3: QUOC showed [Th 3s]
+Seat 4: QUN showed [As 8s]
+Seat 5: SEOK showed [Ks 2c]
+Seat 6: PHIL
+Seat 7: BRIAN showed [Qh 5c]
+Seat 8: ARMONT
+
+PokerStars Hand #H9LK7WvDD9U-0008: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (100000/200000) - video 3824s
+Table 'bally' 9-max Seat #6 is the button
+Seat 1: MARC (3100000 in chips)
+Seat 2: QUOC (9900000 in chips)
+Seat 3: QUN (2200000 in chips)
+Seat 4: SEOK (9425000 in chips)
+Seat 5: PHIL (3575000 in chips)
+Seat 6: BRIAN (2175000 in chips)
+Seat 7: ARMONT (9500000 in chips)
+Seat 8: ARI (6475000 in chips)
+ARI: posts the ante 200000
+ARMONT: posts small blind 100000
+ARI: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to MARC [Ah Jc]
+Dealt to QUOC [9s 7c]
+Dealt to SEOK [Jh 2h]
+Dealt to PHIL [8c 3c]
+Dealt to BRIAN [Jd 3s]
+Dealt to ARMONT [2s 2d]
+Dealt to ARI [9d 8s]
+MARC: raises 400000 to 400000
+QUOC: folds
+QUN: folds
+SEOK: folds
+PHIL: folds
+BRIAN: folds
+ARMONT: folds
+ARI: calls 200000
+*** FLOP *** [8d Qd Tc]
+ARI: checks
+MARC: checks
+*** TURN *** [8d Qd Tc] [As]
+ARI: checks
+MARC: bets 450000
+ARI: folds
+*** SUMMARY ***
+Board [8d Qd Tc As]
+Seat 1: MARC showed [Ah Jc]
+Seat 2: QUOC showed [9s 7c]
+Seat 3: QUN
+Seat 4: SEOK showed [Jh 2h]
+Seat 5: PHIL showed [8c 3c]
+Seat 6: BRIAN showed [Jd 3s]
+Seat 7: ARMONT showed [2s 2d]
+Seat 8: ARI showed [9d 8s]
+
+PokerStars Hand #H9LK7WvDD9U-0009: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (100000/200000) - video 3974s
+Table 'bally' 9-max Seat #6 is the button
+Seat 1: QUOC (9900000 in chips)
+Seat 2: QUN (2200000 in chips)
+Seat 3: SEOK (9425000 in chips)
+Seat 4: PHIL (3575000 in chips)
+Seat 5: BRIAN (2175000 in chips)
+Seat 6: ARMONT (9400000 in chips)
+Seat 7: ARI (5875000 in chips)
+Seat 8: MARC (3800000 in chips)
+MARC: posts the ante 200000
+ARI: posts small blind 100000
+MARC: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to QUOC [Td 6s]
+Dealt to QUN [8c 4h]
+Dealt to SEOK [Qc 9c]
+Dealt to PHIL [Kd 4s]
+Dealt to ARI [8h 3d]
+QUOC: folds
+QUN: folds
+SEOK: raises 600000 to 600000
+PHIL: folds
+BRIAN: folds
+ARMONT: folds
+ARI: folds
+*** SUMMARY ***
+Seat 1: QUOC showed [Td 6s]
+Seat 2: QUN showed [8c 4h]
+Seat 3: SEOK showed [Qc 9c]
+Seat 4: PHIL showed [Kd 4s]
+Seat 5: BRIAN
+Seat 6: ARMONT
+Seat 7: ARI showed [8h 3d]
+Seat 8: MARC
+
+PokerStars Hand #H9LK7WvDD9U-0010: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/250000) - video 5161s
+Table 'bally' 9-max Seat #6 is the button
+Seat 1: SEOK (11525000 in chips)
+Seat 2: PHIL (3575000 in chips)
+Seat 3: BRIAN (2575000 in chips)
+Seat 4: ARMONT (8900000 in chips)
+Seat 5: ARI (4825000 in chips)
+Seat 6: MARC (2350000 in chips)
+Seat 7: QUOC (10750000 in chips)
+Seat 8: QUN (1850000 in chips)
+QUN: posts the ante 250000
+QUOC: posts small blind 150000
+QUN: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to SEOK [8d 3h]
+Dealt to BRIAN [Kh 5d]
+Dealt to ARMONT [Ah Qs]
+Dealt to ARI [5c 2h]
+Dealt to MARC [Kc 5s]
+Dealt to QUOC [9h 6c]
+Dealt to QUN [As Td]
+SEOK: folds
+PHIL: folds
+BRIAN: folds
+ARMONT: raises 650000 to 650000
+ARI: folds
+MARC: folds
+QUOC: folds
+QUN: calls 400000
+*** FLOP *** [4s 2s 7c]
+QUN: checks
+ARMONT: checks
+*** TURN *** [4s 2s 7c] [Kd]
+QUN: checks
+ARMONT: bets 950000
+QUN: folds
+*** SUMMARY ***
+Board [4s 2s 7c Kd]
+Seat 1: SEOK showed [8d 3h]
+Seat 2: PHIL
+Seat 3: BRIAN showed [Kh 5d]
+Seat 4: ARMONT showed [Ah Qs]
+Seat 5: ARI showed [5c 2h]
+Seat 6: MARC showed [Kc 5s]
+Seat 7: QUOC showed [9h 6c]
+Seat 8: QUN showed [As Td]
+
+PokerStars Hand #H9LK7WvDD9U-0011: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/300000) - video 8907s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUN (4350000 in chips)
+Seat 2: SEOK (24575000 in chips)
+Seat 3: PHIL (3975000 in chips)
+Seat 4: ARI (8500000 in chips)
+Seat 5: QUOC (4950000 in chips)
+QUOC: posts the ante 300000
+ARI: posts small blind 150000
+QUOC: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to QUN [Kh Jh]
+Dealt to SEOK [Jc 4s]
+Dealt to PHIL [Jd 4c]
+Dealt to ARI [9d 6c]
+Dealt to QUOC [Qh 9c]
+QUN: raises 700000 to 700000
+SEOK: folds
+PHIL: folds
+ARI: folds
+QUOC: calls 400000
+*** FLOP *** [5s 3s 2s]
+QUOC: checks
+QUN: checks
+*** TURN *** [5s 3s 2s] [3h]
+QUOC: checks
+QUN: checks
+*** RIVER *** [5s 3s 2s 3h] [Td]
+*** SUMMARY ***
+Board [5s 3s 2s 3h Td]
+Seat 1: QUN showed [Kh Jh]
+Seat 2: SEOK showed [Jc 4s]
+Seat 3: PHIL showed [Jd 4c]
+Seat 4: ARI showed [9d 6c]
+Seat 5: QUOC showed [Qh 9c]
+
+PokerStars Hand #H9LK7WvDD9U-0012: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/300000) - video 9116s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: SEOK (24575000 in chips)
+Seat 2: PHIL (3975000 in chips)
+Seat 3: ARI (8350000 in chips)
+Seat 4: QUOC (3950000 in chips)
+Seat 5: QUN (5500000 in chips)
+QUN: posts the ante 300000
+QUOC: posts small blind 150000
+QUN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SEOK [Jc 3h]
+Dealt to PHIL [Ac Qh]
+Dealt to QUOC [8h 5d]
+Dealt to QUN [8c 4d]
+SEOK: folds
+PHIL: raises 950000 to 950000
+ARI: folds
+QUOC: folds
+QUN: folds
+*** SUMMARY ***
+Seat 1: SEOK showed [Jc 3h]
+Seat 2: PHIL showed [Ac Qh]
+Seat 3: ARI
+Seat 4: QUOC showed [8h 5d]
+Seat 5: QUN showed [8c 4d]
+
+PokerStars Hand #H9LK7WvDD9U-0013: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/300000) - video 9220s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: PHIL (4725000 in chips)
+Seat 2: ARI (8350000 in chips)
+Seat 3: QUOC (3800000 in chips)
+Seat 4: QUN (4900000 in chips)
+Seat 5: SEOK (24575000 in chips)
+SEOK: posts the ante 300000
+QUN: posts small blind 150000
+SEOK: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ARI [8d 2h]
+Dealt to QUOC [Kd 9h]
+Dealt to QUN [Qs Qc]
+Dealt to SEOK [8c 2d]
+PHIL: folds
+ARI: folds
+QUOC: raises 700000 to 700000
+QUN: raises 1500000 to 1500000
+SEOK: folds
+QUOC: folds
+*** SUMMARY ***
+Seat 1: PHIL
+Seat 2: ARI showed [8d 2h]
+Seat 3: QUOC showed [Kd 9h]
+Seat 4: QUN showed [Qs Qc]
+Seat 5: SEOK showed [8c 2d]
+
+PokerStars Hand #H9LK7WvDD9U-0014: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/300000) - video 9382s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: ARI (8350000 in chips)
+Seat 2: QUOC (3100000 in chips)
+Seat 3: QUN (6200000 in chips)
+Seat 4: SEOK (23975000 in chips)
+Seat 5: PHIL (4725000 in chips)
+PHIL: posts the ante 300000
+SEOK: posts small blind 150000
+PHIL: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to ARI [Td 6h]
+Dealt to QUOC [Ks Jd]
+Dealt to QUN [8h 3c]
+Dealt to SEOK [Kd 2h]
+Dealt to PHIL [Js 9s]
+ARI: folds
+QUOC: raises 3100000 to 3100000 and is all-in
+QUN: folds
+SEOK: folds
+PHIL: folds
+*** SUMMARY ***
+Seat 1: ARI showed [Td 6h]
+Seat 2: QUOC showed [Ks Jd]
+Seat 3: QUN showed [8h 3c]
+Seat 4: SEOK showed [Kd 2h]
+Seat 5: PHIL showed [Js 9s]
+
+PokerStars Hand #H9LK7WvDD9U-0015: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/300000) - video 9462s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUOC (3850000 in chips)
+Seat 2: QUN (6200000 in chips)
+Seat 3: SEOK (23825000 in chips)
+Seat 4: PHIL (4125000 in chips)
+Seat 5: ARI (8350000 in chips)
+ARI: posts the ante 300000
+PHIL: posts small blind 150000
+ARI: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to QUN [4d 2d]
+Dealt to SEOK [Jc 8h]
+Dealt to PHIL [8c 7h]
+Dealt to ARI [Jd 4h]
+QUOC: folds
+QUN: folds
+SEOK: calls 300000
+PHIL: calls 150000
+ARI: checks
+ARI: checks
+*** FLOP *** [Ah Kd Qc]
+PHIL: checks
+ARI: checks
+SEOK: bets 700000
+PHIL: folds
+ARI: folds
+*** SUMMARY ***
+Board [Ah Kd Qc]
+Seat 1: QUOC
+Seat 2: QUN showed [4d 2d]
+Seat 3: SEOK showed [Jc 8h]
+Seat 4: PHIL showed [8c 7h]
+Seat 5: ARI showed [Jd 4h]
+
+PokerStars Hand #H9LK7WvDD9U-0016: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/300000) - video 9584s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUN (6200000 in chips)
+Seat 2: SEOK (24725000 in chips)
+Seat 3: PHIL (3825000 in chips)
+Seat 4: ARI (7750000 in chips)
+Seat 5: QUOC (3850000 in chips)
+QUOC: posts the ante 300000
+ARI: posts small blind 150000
+QUOC: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to QUN [Kc 2s]
+Dealt to SEOK [Jc Th]
+Dealt to PHIL [Kh 2c]
+Dealt to ARI [Qh 8d]
+Dealt to QUOC [9c 7d]
+QUN: folds
+SEOK: raises 650000 to 650000
+PHIL: folds
+ARI: folds
+QUOC: folds
+*** SUMMARY ***
+Seat 1: QUN showed [Kc 2s]
+Seat 2: SEOK showed [Jc Th]
+Seat 3: PHIL showed [Kh 2c]
+Seat 4: ARI showed [Qh 8d]
+Seat 5: QUOC showed [9c 7d]
+
+PokerStars Hand #H9LK7WvDD9U-0017: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (150000/300000) - video 9665s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: SEOK (25475000 in chips)
+Seat 2: PHIL (3825000 in chips)
+Seat 3: ARI (7600000 in chips)
+Seat 4: QUOC (3250000 in chips)
+Seat 5: QUN (6200000 in chips)
+QUN: posts the ante 300000
+QUOC: posts small blind 150000
+QUN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to SEOK [7c 2c]
+Dealt to ARI [Qs 9d]
+Dealt to QUOC [Qc 6c]
+Dealt to QUN [Kd 4c]
+SEOK: folds
+PHIL: folds
+ARI: raises 700000 to 700000
+QUOC: raises 3250000 to 3250000 and is all-in
+QUN: folds
+ARI: folds
+*** SUMMARY ***
+Seat 1: SEOK showed [7c 2c]
+Seat 2: PHIL
+Seat 3: ARI showed [Qs 9d]
+Seat 4: QUOC showed [Qc 6c]
+Seat 5: QUN showed [Kd 4c]
+
+PokerStars Hand #H9LK7WvDD9U-0019: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 10788s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: ARI (6500000 in chips)
+Seat 2: QUOC (4550000 in chips)
+Seat 3: QUN (5200000 in chips)
+Seat 4: SEOK (26125000 in chips)
+Seat 5: PHIL (4125000 in chips)
+PHIL: posts the ante 400000
+SEOK: posts small blind 200000
+PHIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ARI [Kd 9c]
+Dealt to QUOC [9s 2h]
+Dealt to QUN [Kc 3d]
+Dealt to SEOK [Th 9d]
+Dealt to PHIL [Ah Jh]
+ARI: folds
+QUOC: folds
+QUN: raises 1100000 to 1100000
+SEOK: folds
+PHIL: raises 3725000 to 3725000 and is all-in
+QUN: folds
+*** SUMMARY ***
+Seat 1: ARI showed [Kd 9c]
+Seat 2: QUOC showed [9s 2h]
+Seat 3: QUN showed [Kc 3d]
+Seat 4: SEOK showed [Th 9d]
+Seat 5: PHIL showed [Ah Jh]
+
+PokerStars Hand #H9LK7WvDD9U-0020: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 11009s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUOC (4550000 in chips)
+Seat 2: QUN (4100000 in chips)
+Seat 3: SEOK (25925000 in chips)
+Seat 4: PHIL (5425000 in chips)
+Seat 5: ARI (6500000 in chips)
+ARI: posts the ante 400000
+PHIL: posts small blind 200000
+ARI: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to QUOC [8d 5s]
+Dealt to QUN [As 2c]
+Dealt to SEOK [7c 3s]
+Dealt to ARI [7d 5d]
+QUOC: folds
+QUN: raises 900000 to 900000
+SEOK: folds
+PHIL: folds
+ARI: calls 500000
+ARI: checks
+*** FLOP *** [Ts 5c Td]
+ARI: checks
+QUN: bets 700000
+ARI: raises 2100000 to 2100000
+QUN: folds
+*** SUMMARY ***
+Board [Ts 5c Td]
+Seat 1: QUOC showed [8d 5s]
+Seat 2: QUN showed [As 2c]
+Seat 3: SEOK showed [7c 3s]
+Seat 4: PHIL
+Seat 5: ARI showed [7d 5d]
+
+PokerStars Hand #H9LK7WvDD9U-0021: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 11278s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: SEOK (25925000 in chips)
+Seat 2: PHIL (5225000 in chips)
+Seat 3: ARI (7900000 in chips)
+Seat 4: QUOC (4950000 in chips)
+Seat 5: QUN (2500000 in chips)
+QUN: posts the ante 400000
+QUOC: posts small blind 200000
+QUN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SEOK [5h 2d]
+Dealt to PHIL [Kh 8s]
+Dealt to ARI [Ac Kc]
+Dealt to QUOC [8h 5d]
+Dealt to QUN [6h 2s]
+SEOK: folds
+PHIL: folds
+ARI: raises 900000 to 900000
+QUOC: folds
+QUN: folds
+*** SUMMARY ***
+Seat 1: SEOK showed [5h 2d]
+Seat 2: PHIL showed [Kh 8s]
+Seat 3: ARI showed [Ac Kc]
+Seat 4: QUOC showed [8h 5d]
+Seat 5: QUN showed [6h 2s]
+
+PokerStars Hand #H9LK7WvDD9U-0022: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 11367s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: PHIL (5225000 in chips)
+Seat 2: ARI (8900000 in chips)
+Seat 3: QUOC (4750000 in chips)
+Seat 4: QUN (1700000 in chips)
+Seat 5: SEOK (25925000 in chips)
+SEOK: posts the ante 400000
+QUN: posts small blind 200000
+SEOK: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to PHIL [Td 2d]
+Dealt to ARI [Jh 5h]
+Dealt to QUOC [Jc 9s]
+Dealt to SEOK [Ks 6s]
+PHIL: folds
+ARI: folds
+QUOC: folds
+QUN: raises 1700000 to 1700000 and is all-in
+SEOK: calls 1300000
+*** FLOP *** [Qs 3h Th]
+*** TURN *** [Qs 3h Th] [8s]
+*** RIVER *** [Qs 3h Th 8s] [Ad]
+*** SUMMARY ***
+Board [Qs 3h Th 8s Ad]
+Seat 1: PHIL showed [Td 2d]
+Seat 2: ARI showed [Jh 5h]
+Seat 3: QUOC showed [Jc 9s]
+Seat 4: QUN
+Seat 5: SEOK showed [Ks 6s]
+
+PokerStars Hand #H9LK7WvDD9U-0023: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 11495s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: ARI (8900000 in chips)
+Seat 2: QUOC (4750000 in chips)
+Seat 3: QUN (3800000 in chips)
+Seat 4: SEOK (23825000 in chips)
+Seat 5: PHIL (5225000 in chips)
+PHIL: posts the ante 400000
+SEOK: posts small blind 200000
+PHIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to QUOC [8h 6h]
+Dealt to SEOK [8s 5c]
+Dealt to PHIL [Jd 6c]
+ARI: folds
+QUOC: folds
+QUN: folds
+SEOK: calls 200000
+PHIL: checks
+*** FLOP *** [3d 5d 7d]
+SEOK: bets 700000
+PHIL: calls 700000
+*** TURN *** [3d 5d 7d] [9s]
+SEOK: checks
+PHIL: checks
+*** SUMMARY ***
+Board [3d 5d 7d 9s]
+Seat 1: ARI
+Seat 2: QUOC showed [8h 6h]
+Seat 3: QUN
+Seat 4: SEOK showed [8s 5c]
+Seat 5: PHIL showed [Jd 6c]
+
+PokerStars Hand #H9LK7WvDD9U-0024: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 11612s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUOC (4750000 in chips)
+Seat 2: QUN (3800000 in chips)
+Seat 3: SEOK (25325000 in chips)
+Seat 4: PHIL (3725000 in chips)
+Seat 5: ARI (8900000 in chips)
+ARI: posts the ante 400000
+PHIL: posts small blind 200000
+ARI: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to QUOC [As 3s]
+Dealt to QUN [6s 3d]
+Dealt to SEOK [9d 4d]
+Dealt to PHIL [Th 8d]
+QUOC: calls 400000
+QUN: folds
+SEOK: folds
+PHIL: calls 200000
+ARI: checks
+*** FLOP *** [6c 2d Jh]
+PHIL: checks
+ARI: bets 800000
+QUOC: raises 2000000 to 2000000
+PHIL: folds
+ARI: folds
+*** SUMMARY ***
+Board [6c 2d Jh]
+Seat 1: QUOC showed [As 3s]
+Seat 2: QUN showed [6s 3d]
+Seat 3: SEOK showed [9d 4d]
+Seat 4: PHIL showed [Th 8d]
+Seat 5: ARI
+
+PokerStars Hand #H9LK7WvDD9U-0025: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 11783s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUN (3800000 in chips)
+Seat 2: SEOK (25325000 in chips)
+Seat 3: PHIL (3325000 in chips)
+Seat 4: ARI (7300000 in chips)
+Seat 5: QUOC (6750000 in chips)
+QUOC: posts the ante 400000
+ARI: posts small blind 200000
+QUOC: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to PHIL [7d 3d]
+Dealt to ARI [4s 3c]
+Dealt to QUOC [Jc 9s]
+QUN: raises 800000 to 800000
+SEOK: folds
+PHIL: folds
+ARI: folds
+QUOC: folds
+*** SUMMARY ***
+Seat 1: QUN
+Seat 2: SEOK
+Seat 3: PHIL showed [7d 3d]
+Seat 4: ARI showed [4s 3c]
+Seat 5: QUOC showed [Jc 9s]
+
+PokerStars Hand #H9LK7WvDD9U-0026: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 12003s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: SEOK (25325000 in chips)
+Seat 2: PHIL (3325000 in chips)
+Seat 3: ARI (7100000 in chips)
+Seat 4: QUOC (5950000 in chips)
+Seat 5: QUN (4800000 in chips)
+QUN: posts the ante 400000
+QUOC: posts small blind 200000
+QUN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to SEOK [Ac Th]
+Dealt to PHIL [8h 3c]
+Dealt to ARI [Ts 2s]
+Dealt to QUN [9c 6s]
+SEOK: raises 1100000 to 1100000
+PHIL: folds
+QUOC: folds
+ARI: folds
+QUN: folds
+*** SUMMARY ***
+Seat 1: SEOK showed [Ac Th]
+Seat 2: PHIL showed [8h 3c]
+Seat 3: ARI showed [Ts 2s]
+Seat 4: QUOC
+Seat 5: QUN showed [9c 6s]
+
+PokerStars Hand #H9LK7WvDD9U-0027: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 12115s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: PHIL (3325000 in chips)
+Seat 2: ARI (7100000 in chips)
+Seat 3: QUOC (5750000 in chips)
+Seat 4: QUN (4000000 in chips)
+Seat 5: SEOK (26325000 in chips)
+SEOK: posts the ante 400000
+QUN: posts small blind 200000
+SEOK: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ARI [7c 2s]
+Dealt to QUOC [Kc 9h]
+Dealt to QUN [6c 3h]
+Dealt to SEOK [Ac Qh]
+PHIL: folds
+ARI: folds
+QUOC: calls 400000
+QUN: folds
+SEOK: raises 1200000 to 1200000
+QUOC: folds
+*** SUMMARY ***
+Seat 1: PHIL
+Seat 2: ARI showed [7c 2s]
+Seat 3: QUOC showed [Kc 9h]
+Seat 4: QUN showed [6c 3h]
+Seat 5: SEOK showed [Ac Qh]
+
+PokerStars Hand #H9LK7WvDD9U-0028: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 12302s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: ARI (7100000 in chips)
+Seat 2: QUOC (5350000 in chips)
+Seat 3: QUN (3800000 in chips)
+Seat 4: SEOK (26925000 in chips)
+Seat 5: PHIL (3325000 in chips)
+PHIL: posts the ante 400000
+SEOK: posts small blind 200000
+PHIL: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to ARI [4h 2d]
+Dealt to QUOC [8c 5d]
+Dealt to QUN [Kc 5h]
+Dealt to SEOK [Ad Jc]
+Dealt to PHIL [Ah 7c]
+ARI: folds
+QUOC: folds
+QUN: calls 400000
+SEOK: raises 1100000 to 1100000
+PHIL: folds
+QUN: calls 700000
+*** FLOP *** [2c 6s 8h]
+SEOK: bets 1300000
+QUN: folds
+*** SUMMARY ***
+Board [2c 6s 8h]
+Seat 1: ARI showed [4h 2d]
+Seat 2: QUOC showed [8c 5d]
+Seat 3: QUN showed [Kc 5h]
+Seat 4: SEOK showed [Ad Jc]
+Seat 5: PHIL showed [Ah 7c]
+
+PokerStars Hand #H9LK7WvDD9U-0029: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 12653s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUOC (5350000 in chips)
+Seat 2: QUN (2700000 in chips)
+Seat 3: SEOK (28825000 in chips)
+Seat 4: PHIL (2525000 in chips)
+Seat 5: ARI (7100000 in chips)
+ARI: posts the ante 400000
+PHIL: posts small blind 200000
+ARI: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to QUOC [7s 6c]
+Dealt to QUN [Ah 7h]
+Dealt to SEOK [7d 6h]
+Dealt to PHIL [Kd 5c]
+Dealt to ARI [Qs 9d]
+QUOC: folds
+QUN: raises 2700000 to 2700000 and is all-in
+SEOK: folds
+PHIL: folds
+ARI: folds
+*** SUMMARY ***
+Seat 1: QUOC showed [7s 6c]
+Seat 2: QUN showed [Ah 7h]
+Seat 3: SEOK showed [7d 6h]
+Seat 4: PHIL showed [Kd 5c]
+Seat 5: ARI showed [Qs 9d]
+
+PokerStars Hand #H9LK7WvDD9U-0030: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (200000/400000) - video 12776s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: QUN (3700000 in chips)
+Seat 2: SEOK (28825000 in chips)
+Seat 3: PHIL (2325000 in chips)
+Seat 4: ARI (6300000 in chips)
+Seat 5: QUOC (5350000 in chips)
+QUOC: posts the ante 400000
+ARI: posts small blind 200000
+QUOC: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to QUN [8d 6c]
+Dealt to SEOK [Qh 6s]
+Dealt to PHIL [Qs 9c]
+Dealt to ARI [7c 3c]
+Dealt to QUOC [Th 2c]
+QUN: folds
+SEOK: folds
+PHIL: raises 2325000 to 2325000 and is all-in
+ARI: folds
+*** SUMMARY ***
+Seat 1: QUN showed [8d 6c]
+Seat 2: SEOK showed [Qh 6s]
+Seat 3: PHIL showed [Qs 9c]
+Seat 4: ARI showed [7c 3c]
+Seat 5: QUOC showed [Th 2c]
+
+PokerStars Hand #H9LK7WvDD9U-0032: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (250000/500000) - video 12981s
+Table 'bally' 9-max Seat #3 is the button
+Seat 1: PHIL (3025000 in chips)
+Seat 2: ARI (6100000 in chips)
+Seat 3: QUOC (5550000 in chips)
+Seat 4: QUN (2700000 in chips)
+Seat 5: SEOK (28825000 in chips)
+SEOK: posts the ante 500000
+QUN: posts small blind 250000
+SEOK: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to PHIL [Th Td]
+Dealt to ARI [Ad 8c]
+Dealt to QUN [9d 5s]
+Dealt to SEOK [Ks Qs]
+PHIL: raises 3025000 to 3025000 and is all-in
+ARI: folds
+QUOC: folds
+QUN: folds
+SEOK: calls 2525000
+*** FLOP *** [5c 4s Kd]
+*** TURN *** [5c 4s Kd] [4c]
+*** SUMMARY ***
+Board [5c 4s Kd 4c]
+Seat 1: PHIL showed [Th Td]
+Seat 2: ARI showed [Ad 8c]
+Seat 3: QUOC
+Seat 4: QUN showed [9d 5s]
+Seat 5: SEOK showed [Ks Qs]
+
+PokerStars Hand #H9LK7WvDD9U-0033: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (250000/500000) - video 13161s
+Table 'bally' 9-max Seat #2 is the button
+Seat 1: QUOC (5550000 in chips)
+Seat 2: QUN (2450000 in chips)
+Seat 3: SEOK (32100000 in chips)
+Seat 4: ARI (6100000 in chips)
+ARI: posts the ante 500000
+SEOK: posts small blind 250000
+ARI: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to QUOC [Td 7c]
+Dealt to QUN [6s 4h]
+Dealt to SEOK [Ac 3c]
+Dealt to ARI [5c 4s]
+QUOC: folds
+QUN: folds
+SEOK: raises 1550000 to 1550000
+ARI: folds
+*** SUMMARY ***
+Seat 1: QUOC showed [Td 7c]
+Seat 2: QUN showed [6s 4h]
+Seat 3: SEOK showed [Ac 3c]
+Seat 4: ARI showed [5c 4s]
+
+PokerStars Hand #H9LK7WvDD9U-0034: Tournament #1, 2026 CSPC MAIN EVENT FINAL TABLE $500,000 GUARANTEE - Level I (250000/500000) - video 13267s
+Table 'bally' 9-max Seat #2 is the button
+Seat 1: QUN (2450000 in chips)
+Seat 2: SEOK (33100000 in chips)
+Seat 3: ARI (5100000 in chips)
+Seat 4: QUOC (5550000 in chips)
+QUOC: posts the ante 500000
+ARI: posts small blind 250000
+QUOC: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to QUN [Ah 5c]
+Dealt to SEOK [Js 9h]
+Dealt to ARI [5s 4c]
+QUN: raises 2450000 to 2450000 and is all-in
+SEOK: folds
+ARI: folds
+QUOC: folds
+*** SUMMARY ***
+Seat 1: QUN showed [Ah 5c]
+Seat 2: SEOK showed [Js 9h]
+Seat 3: ARI showed [5s 4c]
+Seat 4: QUOC
+
