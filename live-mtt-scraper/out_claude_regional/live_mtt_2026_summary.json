@@ -1,37 +1,37 @@
 {
- "updated": "2027-01-01T23:09:16-07:00",
+ "updated": "2027-01-01T23:30:37-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 27,
+  "done": 28,
   "downloading": 1,
-  "pending": 19
+  "pending": 18
  },
  "overall": {
-  "streams_done": 27,
-  "hours_scraped": 113.37,
-  "hands_exported": 2342,
-  "hands_parsed_ok": 2342,
-  "headers_ok": 2342,
+  "streams_done": 28,
+  "hours_scraped": 118.54,
+  "hands_exported": 2344,
+  "hands_parsed_ok": 2344,
+  "headers_ok": 2344,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 20.66,
+  "hands_per_video_hour": 19.77,
   "streets": {
-   "flop": 1141,
+   "flop": 1142,
    "turn": 791,
    "river": 566,
-   "preflop_only": 1201
+   "preflop_only": 1202
   },
   "vpip": {
-   "player_hands": 12183,
+   "player_hands": 12187,
    "vpip": 3619,
    "pct": 29.7
   },
   "rfi": {
-   "opps": 7465,
+   "opps": 7466,
    "raises": 2932,
    "pct": 39.3
   },
@@ -48,29 +48,29 @@
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 23,
-   "hours_scraped": 92.15,
-   "hands_exported": 1803,
-   "hands_parsed_ok": 1803,
-   "headers_ok": 1803,
+   "streams_done": 24,
+   "hours_scraped": 97.32,
+   "hands_exported": 1805,
+   "hands_parsed_ok": 1805,
+   "headers_ok": 1805,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 19.57,
+   "hands_per_video_hour": 18.55,
    "streets": {
-    "flop": 895,
+    "flop": 896,
     "turn": 635,
     "river": 465,
-    "preflop_only": 908
+    "preflop_only": 909
    },
    "vpip": {
-    "player_hands": 10049,
+    "player_hands": 10053,
     "vpip": 2840,
     "pct": 28.3
    },
    "rfi": {
-    "opps": 6046,
+    "opps": 6047,
     "raises": 2268,
     "pct": 37.5
    },
@@ -278,29 +278,29 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 4,
-   "hours_scraped": 19.38,
-   "hands_exported": 423,
-   "hands_parsed_ok": 423,
-   "headers_ok": 423,
+   "streams_done": 5,
+   "hours_scraped": 24.54,
+   "hands_exported": 425,
+   "hands_parsed_ok": 425,
+   "headers_ok": 425,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 21.83,
+   "hands_per_video_hour": 17.32,
    "streets": {
-    "preflop_only": 250,
-    "flop": 173,
+    "preflop_only": 251,
+    "flop": 174,
     "turn": 123,
     "river": 73
    },
    "vpip": {
-    "player_hands": 2196,
+    "player_hands": 2200,
     "vpip": 608,
-    "pct": 27.7
+    "pct": 27.6
    },
    "rfi": {
-    "opps": 1352,
+    "opps": 1353,
     "raises": 486,
     "pct": 35.9
    },
@@ -862,6 +862,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 18,
+   "video_id": "JoCFjhj_xyU",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "Advanced Poker Training Hold'em Tournament",
+   "hours": 5.16,
+   "hands_exported": 2,
+   "hands_parsed_ok": 2,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 0.0,
+   "rfi_pct": 0.0,
+   "threebet_pct": null,
+   "flop_cbet_pct": null,
+   "card_rank_counts": {
+    "2": 1410,
+    "3": 826,
+    "4": 1437,
+    "5": 914,
+    "6": 1595,
+    "7": 1185,
+    "8": 1840,
+    "9": 1346,
+    "A": 2206,
+    "J": 1519,
+    "K": 1460,
+    "Q": 1040,
+    "T": 720
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 19,
    "video_id": "S7vf4sNPm28",
    "channel": "bestbetLIVE",
@@ -1183,9 +1215,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 27,
- "hours_scraped": 113.37,
- "hands_exported": 2342,
- "hands_parsed": 2342,
+ "total_streams_done": 28,
+ "hours_scraped": 118.54,
+ "hands_exported": 2344,
+ "hands_parsed": 2344,
  "duplicate_card_count": 0
 }

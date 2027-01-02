@@ -1,0 +1,30 @@
+PokerStars Hand #JoCFjhj_xyU-0001: Tournament #1, Advanced Poker Training Hold'em Tournament - Level I (1000/2000) - video 10276s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: LYDIA (53500 in chips)
+Seat 2: BRYAN (14500 in chips)
+BRYAN: posts the ante 2000
+LYDIA: posts small blind 1000
+BRYAN: posts big blind 2000
+*** HOLE CARDS ***
+LYDIA: folds
+*** SUMMARY ***
+Seat 1: LYDIA
+Seat 2: BRYAN
+
+PokerStars Hand #JoCFjhj_xyU-0002: Tournament #1, Advanced Poker Training Hold'em Tournament - Level I (6000/12000) - video 15912s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: LEE VV (236000 in chips)
+Seat 2: KEN (257500 in chips)
+KEN: posts the ante 12000
+LEE VV: posts small blind 6000
+KEN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to LEE VV [Kc 9c]
+Dealt to KEN [Ks 7d]
+*** FLOP *** [6h 9d 8c]
+KEN: checks
+*** SUMMARY ***
+Board [6h 9d 8c]
+Seat 1: LEE VV showed [Kc 9c]
+Seat 2: KEN showed [Ks 7d]
+
