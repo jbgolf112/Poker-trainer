@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:14:50-07:00",
+ "updated": "2027-01-01T18:18:18-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
@@ -12,39 +12,39 @@
  "overall": {
   "streams_done": 12,
   "hours_scraped": 49.23,
-  "hands_exported": 1032,
-  "hands_parsed_ok": 1032,
-  "headers_ok": 1032,
+  "hands_exported": 1044,
+  "hands_parsed_ok": 1044,
+  "headers_ok": 1044,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 20.96,
+  "hands_per_video_hour": 21.21,
   "streets": {
-   "flop": 459,
-   "turn": 339,
+   "flop": 467,
+   "turn": 341,
    "river": 240,
-   "preflop_only": 573
+   "preflop_only": 577
   },
   "vpip": {
-   "player_hands": 5390,
-   "vpip": 1526,
-   "pct": 28.3
+   "player_hands": 5414,
+   "vpip": 1549,
+   "pct": 28.6
   },
   "rfi": {
-   "opps": 3315,
-   "raises": 1268,
-   "pct": 38.3
+   "opps": 3335,
+   "raises": 1284,
+   "pct": 38.5
   },
   "threebet_vs_rfi": {
-   "opps": 2186,
-   "threebets": 166,
-   "pct": 7.6
+   "opps": 2194,
+   "threebets": 169,
+   "pct": 7.7
   },
   "flop_cbet": {
-   "opps": 409,
-   "cbets": 289,
-   "pct": 70.7
+   "opps": 420,
+   "cbets": 298,
+   "pct": 71.0
   }
  },
  "by_tier": {
@@ -89,39 +89,39 @@
   "live_mtt_main": {
    "streams_done": 1,
    "hours_scraped": 4.04,
-   "hands_exported": 83,
-   "hands_parsed_ok": 83,
-   "headers_ok": 83,
+   "hands_exported": 95,
+   "hands_parsed_ok": 95,
+   "headers_ok": 95,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.54,
+   "hands_per_video_hour": 23.51,
    "streets": {
-    "preflop_only": 45,
-    "flop": 38,
-    "turn": 28,
+    "preflop_only": 49,
+    "flop": 46,
+    "turn": 30,
     "river": 20
    },
    "vpip": {
-    "player_hands": 244,
-    "vpip": 113,
-    "pct": 46.3
+    "player_hands": 268,
+    "vpip": 136,
+    "pct": 50.7
    },
    "rfi": {
-    "opps": 178,
-    "raises": 110,
-    "pct": 61.8
+    "opps": 198,
+    "raises": 126,
+    "pct": 63.6
    },
    "threebet_vs_rfi": {
-    "opps": 90,
-    "threebets": 6,
-    "pct": 6.7
+    "opps": 98,
+    "threebets": 9,
+    "pct": 9.2
    },
    "flop_cbet": {
-    "opps": 34,
-    "cbets": 19,
-    "pct": 55.9
+    "opps": 45,
+    "cbets": 28,
+    "pct": 62.2
    }
   },
   "unknown_buyin": {
@@ -205,39 +205,39 @@
   "VenetianPokerLive": {
    "streams_done": 1,
    "hours_scraped": 4.04,
-   "hands_exported": 83,
-   "hands_parsed_ok": 83,
-   "headers_ok": 83,
+   "hands_exported": 95,
+   "hands_parsed_ok": 95,
+   "headers_ok": 95,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.54,
+   "hands_per_video_hour": 23.51,
    "streets": {
-    "preflop_only": 45,
-    "flop": 38,
-    "turn": 28,
+    "preflop_only": 49,
+    "flop": 46,
+    "turn": 30,
     "river": 20
    },
    "vpip": {
-    "player_hands": 244,
-    "vpip": 113,
-    "pct": 46.3
+    "player_hands": 268,
+    "vpip": 136,
+    "pct": 50.7
    },
    "rfi": {
-    "opps": 178,
-    "raises": 110,
-    "pct": 61.8
+    "opps": 198,
+    "raises": 126,
+    "pct": 63.6
    },
    "threebet_vs_rfi": {
-    "opps": 90,
-    "threebets": 6,
-    "pct": 6.7
+    "opps": 98,
+    "threebets": 9,
+    "pct": 9.2
    },
    "flop_cbet": {
-    "opps": 34,
-    "cbets": 19,
-    "pct": 55.9
+    "opps": 45,
+    "cbets": 28,
+    "pct": 62.2
    }
   },
   "bestbetLIVE": {
@@ -639,14 +639,14 @@
    "tier": "live_mtt_main",
    "title": "WPT Venetian Spring Championship Final Table! $418,700 to the Champion!",
    "hours": 4.04,
-   "hands_exported": 83,
-   "hands_parsed_ok": 83,
+   "hands_exported": 95,
+   "hands_parsed_ok": 95,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 46.3,
-   "rfi_pct": 61.8,
-   "threebet_pct": 6.7,
-   "flop_cbet_pct": 55.9,
+   "vpip_pct": 50.7,
+   "rfi_pct": 63.6,
+   "threebet_pct": 9.2,
+   "flop_cbet_pct": 62.2,
    "card_rank_counts": {
     "2": 2868,
     "3": 3882,
@@ -668,7 +668,7 @@
  "failed": [],
  "total_streams_done": 12,
  "hours_scraped": 49.23,
- "hands_exported": 1032,
- "hands_parsed": 1032,
+ "hands_exported": 1044,
+ "hands_parsed": 1044,
  "duplicate_card_count": 0
 }
