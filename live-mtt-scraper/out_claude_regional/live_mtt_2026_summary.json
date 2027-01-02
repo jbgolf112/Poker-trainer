@@ -1,88 +1,88 @@
 {
- "updated": "2027-01-01T23:30:37-07:00",
+ "updated": "2027-01-02T00:32:34-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 28,
+  "done": 29,
   "downloading": 1,
-  "pending": 18
+  "pending": 17
  },
  "overall": {
-  "streams_done": 28,
-  "hours_scraped": 118.54,
-  "hands_exported": 2344,
-  "hands_parsed_ok": 2344,
-  "headers_ok": 2344,
+  "streams_done": 29,
+  "hours_scraped": 125.79,
+  "hands_exported": 2451,
+  "hands_parsed_ok": 2451,
+  "headers_ok": 2451,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.77,
+  "hands_per_video_hour": 19.48,
   "streets": {
-   "flop": 1142,
-   "turn": 791,
-   "river": 566,
-   "preflop_only": 1202
+   "flop": 1194,
+   "turn": 823,
+   "river": 580,
+   "preflop_only": 1257
   },
   "vpip": {
-   "player_hands": 12187,
-   "vpip": 3619,
-   "pct": 29.7
+   "player_hands": 12907,
+   "vpip": 3798,
+   "pct": 29.4
   },
   "rfi": {
-   "opps": 7466,
-   "raises": 2932,
-   "pct": 39.3
+   "opps": 7881,
+   "raises": 3066,
+   "pct": 38.9
   },
   "threebet_vs_rfi": {
-   "opps": 4850,
-   "threebets": 390,
+   "opps": 5123,
+   "threebets": 410,
    "pct": 8.0
   },
   "flop_cbet": {
-   "opps": 961,
-   "cbets": 677,
-   "pct": 70.4
+   "opps": 996,
+   "cbets": 705,
+   "pct": 70.8
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 24,
-   "hours_scraped": 97.32,
-   "hands_exported": 1805,
-   "hands_parsed_ok": 1805,
-   "headers_ok": 1805,
+   "streams_done": 25,
+   "hours_scraped": 104.57,
+   "hands_exported": 1912,
+   "hands_parsed_ok": 1912,
+   "headers_ok": 1912,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.55,
+   "hands_per_video_hour": 18.28,
    "streets": {
-    "flop": 896,
-    "turn": 635,
-    "river": 465,
-    "preflop_only": 909
+    "flop": 948,
+    "turn": 667,
+    "river": 479,
+    "preflop_only": 964
    },
    "vpip": {
-    "player_hands": 10053,
-    "vpip": 2840,
-    "pct": 28.3
+    "player_hands": 10773,
+    "vpip": 3019,
+    "pct": 28.0
    },
    "rfi": {
-    "opps": 6047,
-    "raises": 2268,
-    "pct": 37.5
+    "opps": 6462,
+    "raises": 2402,
+    "pct": 37.2
    },
    "threebet_vs_rfi": {
-    "opps": 4019,
-    "threebets": 317,
+    "opps": 4292,
+    "threebets": 337,
     "pct": 7.9
    },
    "flop_cbet": {
-    "opps": 723,
-    "cbets": 499,
-    "pct": 69.0
+    "opps": 758,
+    "cbets": 527,
+    "pct": 69.5
    }
   },
   "live_mtt_main": {
@@ -278,41 +278,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 5,
-   "hours_scraped": 24.54,
-   "hands_exported": 425,
-   "hands_parsed_ok": 425,
-   "headers_ok": 425,
+   "streams_done": 6,
+   "hours_scraped": 31.8,
+   "hands_exported": 532,
+   "hands_parsed_ok": 532,
+   "headers_ok": 532,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 17.32,
+   "hands_per_video_hour": 16.73,
    "streets": {
-    "preflop_only": 251,
-    "flop": 174,
-    "turn": 123,
-    "river": 73
+    "preflop_only": 306,
+    "flop": 226,
+    "turn": 155,
+    "river": 87
    },
    "vpip": {
-    "player_hands": 2200,
-    "vpip": 608,
-    "pct": 27.6
+    "player_hands": 2920,
+    "vpip": 787,
+    "pct": 27.0
    },
    "rfi": {
-    "opps": 1353,
-    "raises": 486,
-    "pct": 35.9
+    "opps": 1768,
+    "raises": 620,
+    "pct": 35.1
    },
    "threebet_vs_rfi": {
-    "opps": 915,
-    "threebets": 58,
-    "pct": 6.3
+    "opps": 1188,
+    "threebets": 78,
+    "pct": 6.6
    },
    "flop_cbet": {
-    "opps": 165,
-    "cbets": 130,
-    "pct": 78.8
+    "opps": 200,
+    "cbets": 158,
+    "pct": 79.0
    }
   }
  },
@@ -926,6 +926,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 20,
+   "video_id": "QP9wKgq8Sus",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "bestbet Blizzard On The Beach Ladies Only Event",
+   "hours": 7.25,
+   "hands_exported": 107,
+   "hands_parsed_ok": 107,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 24.9,
+   "rfi_pct": 32.3,
+   "threebet_pct": 7.3,
+   "flop_cbet_pct": 80.0,
+   "card_rank_counts": {
+    "2": 5325,
+    "3": 6408,
+    "4": 6202,
+    "5": 7170,
+    "6": 8582,
+    "7": 5878,
+    "8": 9862,
+    "9": 9700,
+    "A": 14890,
+    "J": 11874,
+    "K": 13558,
+    "Q": 11247,
+    "T": 7922
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 27,
    "video_id": "XbYxuz6Hw88",
    "channel": "bestbetLIVE",
@@ -1215,9 +1247,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 28,
- "hours_scraped": 118.54,
- "hands_exported": 2344,
- "hands_parsed": 2344,
+ "total_streams_done": 29,
+ "hours_scraped": 125.79,
+ "hands_exported": 2451,
+ "hands_parsed": 2451,
  "duplicate_card_count": 0
 }
