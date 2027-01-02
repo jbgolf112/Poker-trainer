@@ -1,0 +1,6386 @@
+PokerStars Hand #gYh2AvYra1A-0002: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 614s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TYLER (210000 in chips)
+Seat 2: TONI (619000 in chips)
+Seat 3: EDDY (340000 in chips)
+Seat 4: DANNY (661000 in chips)
+Seat 5: JOSH (178000 in chips)
+Seat 6: LI (656000 in chips)
+Seat 7: MATTHEW (1018000 in chips)
+Seat 8: TOBY (61000 in chips)
+TOBY: posts the ante 10000
+MATTHEW: posts small blind 5000
+TOBY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TONI [6c 2d]
+Dealt to EDDY [Jc 9d]
+Dealt to DANNY [9c 4d]
+Dealt to JOSH [9s 3d]
+Dealt to LI [Qc 3c]
+Dealt to MATTHEW [Kh 8d]
+Dealt to TOBY [7s 7d]
+TYLER: folds
+TONI: folds
+EDDY: raises 20000 to 20000
+DANNY: folds
+JOSH: folds
+LI: folds
+MATTHEW: folds
+TOBY: raises 51000 to 51000 and is all-in
+EDDY: calls 31000
+*** FLOP *** [5c As Ah]
+*** TURN *** [5c As Ah] [2h]
+*** RIVER *** [5c As Ah 2h] [Qh]
+*** SUMMARY ***
+Board [5c As Ah 2h Qh]
+Seat 1: TYLER
+Seat 2: TONI showed [6c 2d]
+Seat 3: EDDY showed [Jc 9d]
+Seat 4: DANNY showed [9c 4d]
+Seat 5: JOSH showed [9s 3d]
+Seat 6: LI showed [Qc 3c]
+Seat 7: MATTHEW showed [Kh 8d]
+Seat 8: TOBY showed [7s 7d]
+
+PokerStars Hand #gYh2AvYra1A-0003: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 711s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TONI (619000 in chips)
+Seat 2: EDDY (289000 in chips)
+Seat 3: DANNY (661000 in chips)
+Seat 4: JOSH (178000 in chips)
+Seat 5: LI (656000 in chips)
+Seat 6: MATTHEW (1013000 in chips)
+Seat 7: TOBY (117000 in chips)
+Seat 8: TYLER (210000 in chips)
+TYLER: posts the ante 10000
+TOBY: posts small blind 5000
+TYLER: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TONI [Th 7h]
+Dealt to EDDY [5d 4h]
+Dealt to DANNY [Ac Td]
+Dealt to JOSH [8s 4c]
+Dealt to LI [8h 2d]
+Dealt to MATTHEW [Kc 5c]
+Dealt to TOBY [9s 8c]
+Dealt to TYLER [Ad 7c]
+TONI: folds
+EDDY: folds
+DANNY: raises 20000 to 20000
+JOSH: folds
+LI: folds
+MATTHEW: calls 20000
+TOBY: folds
+TYLER: folds
+*** FLOP *** [Ks Js Jd]
+DANNY: checks
+MATTHEW: checks
+*** TURN *** [Ks Js Jd] [As]
+DANNY: bets 10000
+MATTHEW: calls 10000
+*** SUMMARY ***
+Board [Ks Js Jd As]
+Seat 1: TONI showed [Th 7h]
+Seat 2: EDDY showed [5d 4h]
+Seat 3: DANNY showed [Ac Td]
+Seat 4: JOSH showed [8s 4c]
+Seat 5: LI showed [8h 2d]
+Seat 6: MATTHEW showed [Kc 5c]
+Seat 7: TOBY showed [9s 8c]
+Seat 8: TYLER showed [Ad 7c]
+
+PokerStars Hand #gYh2AvYra1A-0004: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 845s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: EDDY (289000 in chips)
+Seat 2: DANNY (716000 in chips)
+Seat 3: JOSH (178000 in chips)
+Seat 4: LI (656000 in chips)
+Seat 5: MATTHEW (983000 in chips)
+Seat 6: TOBY (112000 in chips)
+Seat 7: TYLER (190000 in chips)
+Seat 8: TONI (619000 in chips)
+TONI: posts the ante 10000
+TYLER: posts small blind 5000
+TONI: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to EDDY [Qs 8s]
+Dealt to DANNY [9c 8c]
+Dealt to JOSH [Qd Td]
+Dealt to MATTHEW [Kh Kd]
+Dealt to TOBY [Ah Tc]
+Dealt to TONI [9d 5c]
+EDDY: folds
+DANNY: raises 20000 to 20000
+JOSH: calls 20000
+LI: folds
+MATTHEW: raises 80000 to 80000
+TOBY: folds
+TYLER: folds
+TONI: folds
+DANNY: folds
+JOSH: folds
+*** SUMMARY ***
+Seat 1: EDDY showed [Qs 8s]
+Seat 2: DANNY showed [9c 8c]
+Seat 3: JOSH showed [Qd Td]
+Seat 4: LI
+Seat 5: MATTHEW showed [Kh Kd]
+Seat 6: TOBY showed [Ah Tc]
+Seat 7: TYLER
+Seat 8: TONI showed [9d 5c]
+
+PokerStars Hand #gYh2AvYra1A-0005: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 931s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: DANNY (696000 in chips)
+Seat 2: JOSH (158000 in chips)
+Seat 3: LI (656000 in chips)
+Seat 4: MATTHEW (1048000 in chips)
+Seat 5: TOBY (112000 in chips)
+Seat 6: TYLER (185000 in chips)
+Seat 7: TONI (599000 in chips)
+Seat 8: EDDY (289000 in chips)
+EDDY: posts the ante 10000
+TONI: posts small blind 5000
+EDDY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DANNY [7s 6s]
+Dealt to JOSH [Ts 7d]
+Dealt to LI [Ad Kd]
+Dealt to MATTHEW [Ks Qs]
+Dealt to TOBY [5s 4s]
+Dealt to TYLER [Jh 5h]
+Dealt to TONI [7h 7c]
+Dealt to EDDY [8s 4h]
+DANNY: raises 20000 to 20000
+JOSH: folds
+LI: calls 20000
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: calls 15000
+EDDY: folds
+*** FLOP *** [Qh Td As]
+TONI: checks
+DANNY: checks
+LI: bets 30000
+TONI: folds
+DANNY: folds
+*** SUMMARY ***
+Board [Qh Td As]
+Seat 1: DANNY showed [7s 6s]
+Seat 2: JOSH showed [Ts 7d]
+Seat 3: LI showed [Ad Kd]
+Seat 4: MATTHEW showed [Ks Qs]
+Seat 5: TOBY showed [5s 4s]
+Seat 6: TYLER showed [Jh 5h]
+Seat 7: TONI showed [7h 7c]
+Seat 8: EDDY showed [8s 4h]
+
+PokerStars Hand #gYh2AvYra1A-0006: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1032s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: JOSH (158000 in chips)
+Seat 2: LI (716000 in chips)
+Seat 3: MATTHEW (1048000 in chips)
+Seat 4: TOBY (112000 in chips)
+Seat 5: TYLER (185000 in chips)
+Seat 6: TONI (579000 in chips)
+Seat 7: EDDY (269000 in chips)
+Seat 8: DANNY (676000 in chips)
+DANNY: posts the ante 10000
+EDDY: posts small blind 5000
+DANNY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to JOSH [8s 6h]
+Dealt to LI [Kd 7c]
+Dealt to TOBY [4h 2c]
+Dealt to TYLER [Ts 6c]
+Dealt to TONI [As Ks]
+Dealt to EDDY [8c 5d]
+Dealt to DANNY [Qd 5h]
+JOSH: folds
+LI: folds
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: raises 25000 to 25000
+EDDY: folds
+DANNY: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [8s 6h]
+Seat 2: LI showed [Kd 7c]
+Seat 3: MATTHEW
+Seat 4: TOBY showed [4h 2c]
+Seat 5: TYLER showed [Ts 6c]
+Seat 6: TONI showed [As Ks]
+Seat 7: EDDY showed [8c 5d]
+Seat 8: DANNY showed [Qd 5h]
+
+PokerStars Hand #gYh2AvYra1A-0007: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1097s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: LI (716000 in chips)
+Seat 2: MATTHEW (1048000 in chips)
+Seat 3: TOBY (112000 in chips)
+Seat 4: TYLER (185000 in chips)
+Seat 5: TONI (604000 in chips)
+Seat 6: EDDY (264000 in chips)
+Seat 7: DANNY (656000 in chips)
+Seat 8: JOSH (158000 in chips)
+JOSH: posts the ante 10000
+DANNY: posts small blind 5000
+JOSH: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LI [9s 4d]
+Dealt to MATTHEW [Ac 7h]
+Dealt to TOBY [Kc 7s]
+Dealt to TYLER [Kd 3c]
+Dealt to TONI [Ts 8d]
+Dealt to EDDY [Qh 7c]
+Dealt to DANNY [5d 4c]
+Dealt to JOSH [9d 9c]
+LI: folds
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: folds
+EDDY: folds
+DANNY: raises 656000 to 656000 and is all-in
+JOSH: calls 138000 and is all-in
+*** FLOP *** [Ad Qc As]
+*** TURN *** [Ad Qc As] [3h]
+*** SUMMARY ***
+Board [Ad Qc As 3h]
+Seat 1: LI showed [9s 4d]
+Seat 2: MATTHEW showed [Ac 7h]
+Seat 3: TOBY showed [Kc 7s]
+Seat 4: TYLER showed [Kd 3c]
+Seat 5: TONI showed [Ts 8d]
+Seat 6: EDDY showed [Qh 7c]
+Seat 7: DANNY showed [5d 4c]
+Seat 8: JOSH showed [9d 9c]
+
+PokerStars Hand #gYh2AvYra1A-0008: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1226s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: MATTHEW (1048000 in chips)
+Seat 2: TOBY (112000 in chips)
+Seat 3: TYLER (185000 in chips)
+Seat 4: TONI (604000 in chips)
+Seat 5: EDDY (264000 in chips)
+Seat 6: DANNY (508000 in chips)
+Seat 7: JOSH (306000 in chips)
+Seat 8: LI (716000 in chips)
+LI: posts the ante 10000
+JOSH: posts small blind 5000
+LI: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to MATTHEW [Jd 5h]
+Dealt to TOBY [Js 8h]
+Dealt to TYLER [Ah 4c]
+Dealt to EDDY [9c 8s]
+Dealt to DANNY [9h 2d]
+Dealt to JOSH [Kd Qd]
+Dealt to LI [Th Tc]
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: folds
+EDDY: folds
+DANNY: folds
+JOSH: raises 20000 to 20000
+LI: raises 80000 to 80000
+JOSH: calls 60000
+*** FLOP *** [Jh 7d 7s]
+JOSH: checks
+LI: bets 50000
+JOSH: folds
+*** SUMMARY ***
+Board [Jh 7d 7s]
+Seat 1: MATTHEW showed [Jd 5h]
+Seat 2: TOBY showed [Js 8h]
+Seat 3: TYLER showed [Ah 4c]
+Seat 4: TONI
+Seat 5: EDDY showed [9c 8s]
+Seat 6: DANNY showed [9h 2d]
+Seat 7: JOSH showed [Kd Qd]
+Seat 8: LI showed [Th Tc]
+
+PokerStars Hand #gYh2AvYra1A-0009: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1368s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TOBY (112000 in chips)
+Seat 2: TYLER (185000 in chips)
+Seat 3: TONI (604000 in chips)
+Seat 4: EDDY (264000 in chips)
+Seat 5: DANNY (508000 in chips)
+Seat 6: JOSH (226000 in chips)
+Seat 7: LI (796000 in chips)
+Seat 8: MATTHEW (1048000 in chips)
+MATTHEW: posts the ante 10000
+LI: posts small blind 5000
+MATTHEW: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TOBY [9h 7h]
+Dealt to TYLER [Qh Jh]
+Dealt to TONI [Js 8d]
+Dealt to EDDY [Th 5c]
+Dealt to DANNY [Ac 2d]
+Dealt to JOSH [8h 6s]
+Dealt to LI [Kc 4d]
+Dealt to MATTHEW [6c 5d]
+TOBY: folds
+TYLER: raises 20000 to 20000
+TONI: folds
+EDDY: folds
+DANNY: folds
+JOSH: folds
+LI: folds
+MATTHEW: calls 10000
+*** FLOP *** [Ks 4c Ts]
+MATTHEW: checks
+TYLER: bets 18000
+MATTHEW: folds
+*** SUMMARY ***
+Board [Ks 4c Ts]
+Seat 1: TOBY showed [9h 7h]
+Seat 2: TYLER showed [Qh Jh]
+Seat 3: TONI showed [Js 8d]
+Seat 4: EDDY showed [Th 5c]
+Seat 5: DANNY showed [Ac 2d]
+Seat 6: JOSH showed [8h 6s]
+Seat 7: LI showed [Kc 4d]
+Seat 8: MATTHEW showed [6c 5d]
+
+PokerStars Hand #gYh2AvYra1A-0010: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1460s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TYLER (220000 in chips)
+Seat 2: TONI (604000 in chips)
+Seat 3: EDDY (264000 in chips)
+Seat 4: ANNY (508000 in chips)
+Seat 5: JOSH (226000 in chips)
+Seat 6: LI (791000 in chips)
+Seat 7: MATTHEW (1018000 in chips)
+Seat 8: TOBY (112000 in chips)
+TOBY: posts the ante 10000
+MATTHEW: posts small blind 5000
+TOBY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TYLER [Td 4h]
+Dealt to TONI [6h 2d]
+Dealt to EDDY [6c 2h]
+Dealt to ANNY [Jh 7h]
+Dealt to JOSH [5h 4d]
+Dealt to MATTHEW [Ac Ks]
+Dealt to TOBY [Kc Tc]
+TYLER: folds
+TONI: folds
+EDDY: folds
+ANNY: raises 25000 to 25000
+JOSH: folds
+LI: folds
+MATTHEW: raises 100000 to 100000
+TOBY: folds
+ANNY: raises 250000 to 250000
+MATTHEW: raises 1018000 to 1018000 and is all-in
+ANNY: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [Td 4h]
+Seat 2: TONI showed [6h 2d]
+Seat 3: EDDY showed [6c 2h]
+Seat 4: ANNY showed [Jh 7h]
+Seat 5: JOSH showed [5h 4d]
+Seat 6: LI
+Seat 7: MATTHEW showed [Ac Ks]
+Seat 8: TOBY showed [Kc Tc]
+
+PokerStars Hand #gYh2AvYra1A-0011: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1606s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TONI (604000 in chips)
+Seat 2: EDDY (264000 in chips)
+Seat 3: DANNY (258000 in chips)
+Seat 4: JOSH (226000 in chips)
+Seat 5: LI (791000 in chips)
+Seat 6: MATTHEW (1288000 in chips)
+Seat 7: TOBY (92000 in chips)
+Seat 8: TYLER (220000 in chips)
+TYLER: posts the ante 10000
+TOBY: posts small blind 5000
+TYLER: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TONI [3h 3c]
+Dealt to EDDY [Qh 6c]
+Dealt to DANNY [Ah Tc]
+Dealt to JOSH [Jh 6s]
+Dealt to LI [Ad 7d]
+Dealt to MATTHEW [Qc 5d]
+Dealt to TOBY [8d 4d]
+Dealt to TYLER [Ac Th]
+TONI: raises 20000 to 20000
+EDDY: folds
+DANNY: raises 55000 to 55000
+JOSH: folds
+LI: folds
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: calls 35000
+*** FLOP *** [8c Jc 6d]
+TONI: checks
+DANNY: bets 30000
+TONI: calls 30000
+*** TURN *** [8c Jc 6d] [As]
+TONI: bets 40000
+DANNY: calls 40000
+TONI: checks
+*** RIVER *** [8c Jc 6d As] [6h]
+*** SUMMARY ***
+Board [8c Jc 6d As 6h]
+Seat 1: TONI showed [3h 3c]
+Seat 2: EDDY showed [Qh 6c]
+Seat 3: DANNY showed [Ah Tc]
+Seat 4: JOSH showed [Jh 6s]
+Seat 5: LI showed [Ad 7d]
+Seat 6: MATTHEW showed [Qc 5d]
+Seat 7: TOBY showed [8d 4d]
+Seat 8: TYLER showed [Ac Th]
+
+PokerStars Hand #gYh2AvYra1A-0012: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1757s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: EDDY (264000 in chips)
+Seat 2: DANNY (408000 in chips)
+Seat 3: JOSH (226000 in chips)
+Seat 4: LI (791000 in chips)
+Seat 5: MATTHEW (1288000 in chips)
+Seat 6: TOBY (87000 in chips)
+Seat 7: TYLER (200000 in chips)
+Seat 8: TONI (479000 in chips)
+TONI: posts the ante 10000
+TYLER: posts small blind 5000
+TONI: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to EDDY [9d 7c]
+Dealt to DANNY [Ks Ts]
+Dealt to JOSH [4h 4d]
+Dealt to LI [Jc 3s]
+Dealt to MATTHEW [6c 4c]
+Dealt to TOBY [6s 3d]
+Dealt to TYLER [Ad 2h]
+Dealt to TONI [5c 3h]
+EDDY: folds
+DANNY: raises 20000 to 20000
+JOSH: calls 20000
+LI: folds
+MATTHEW: calls 20000
+TOBY: folds
+TYLER: folds
+TONI: calls 10000
+*** FLOP *** [Ac Th 3c]
+TONI: checks
+DANNY: checks
+JOSH: checks
+MATTHEW: checks
+*** TURN *** [Ac Th 3c] [Td]
+TONI: bets 55000
+DANNY: calls 55000
+JOSH: folds
+MATTHEW: calls 55000
+TONI: checks
+DANNY: raises 388000 to 388000 and is all-in
+MATTHEW: folds
+TONI: folds
+*** SUMMARY ***
+Board [Ac Th 3c Td]
+Seat 1: EDDY showed [9d 7c]
+Seat 2: DANNY showed [Ks Ts]
+Seat 3: JOSH showed [4h 4d]
+Seat 4: LI showed [Jc 3s]
+Seat 5: MATTHEW showed [6c 4c]
+Seat 6: TOBY showed [6s 3d]
+Seat 7: TYLER showed [Ad 2h]
+Seat 8: TONI showed [5c 3h]
+
+PokerStars Hand #gYh2AvYra1A-0013: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 1972s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: DANNY (593000 in chips)
+Seat 2: JOSH (206000 in chips)
+Seat 3: LI (791000 in chips)
+Seat 4: MATTHEW (1213000 in chips)
+Seat 5: TOBY (87000 in chips)
+Seat 6: TYLER (195000 in chips)
+Seat 7: TONI (394000 in chips)
+Seat 8: EDDY (264000 in chips)
+EDDY: posts the ante 10000
+TONI: posts small blind 5000
+EDDY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DANNY [Ad Ac]
+Dealt to JOSH [8c 4h]
+Dealt to MATTHEW [9c 6d]
+Dealt to TOBY [9h 8s]
+Dealt to TYLER [Qc Ts]
+Dealt to TONI [Ks 3h]
+Dealt to EDDY [Jd 5c]
+DANNY: raises 20000 to 20000
+JOSH: folds
+LI: folds
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: folds
+EDDY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Ad Ac]
+Seat 2: JOSH showed [8c 4h]
+Seat 3: LI
+Seat 4: MATTHEW showed [9c 6d]
+Seat 5: TOBY showed [9h 8s]
+Seat 6: TYLER showed [Qc Ts]
+Seat 7: TONI showed [Ks 3h]
+Seat 8: EDDY showed [Jd 5c]
+
+PokerStars Hand #gYh2AvYra1A-0014: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2034s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: JOSH (206000 in chips)
+Seat 2: LI (791000 in chips)
+Seat 3: MATTHEW (1213000 in chips)
+Seat 4: TOBY (87000 in chips)
+Seat 5: TYLER (195000 in chips)
+Seat 6: TONI (389000 in chips)
+Seat 7: EDDY (244000 in chips)
+Seat 8: DANNY (618000 in chips)
+DANNY: posts the ante 10000
+EDDY: posts small blind 5000
+DANNY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to JOSH [Kc Td]
+Dealt to MATTHEW [Qd 9s]
+Dealt to TOBY [6h 3s]
+Dealt to TYLER [Kd 7s]
+Dealt to TONI [As 3h]
+Dealt to EDDY [8s 4h]
+Dealt to DANNY [Th 8h]
+JOSH: folds
+LI: folds
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: raises 25000 to 25000
+EDDY: folds
+DANNY: calls 15000
+*** FLOP *** [Js 3d Qh]
+DANNY: checks
+TONI: checks
+*** TURN *** [Js 3d Qh] [6s]
+DANNY: checks
+TONI: checks
+*** RIVER *** [Js 3d Qh 6s] [Ts]
+*** SUMMARY ***
+Board [Js 3d Qh 6s Ts]
+Seat 1: JOSH showed [Kc Td]
+Seat 2: LI
+Seat 3: MATTHEW showed [Qd 9s]
+Seat 4: TOBY showed [6h 3s]
+Seat 5: TYLER showed [Kd 7s]
+Seat 6: TONI showed [As 3h]
+Seat 7: EDDY showed [8s 4h]
+Seat 8: DANNY showed [Th 8h]
+
+PokerStars Hand #gYh2AvYra1A-0015: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2182s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: LI (791000 in chips)
+Seat 2: MATTHEW (1213000 in chips)
+Seat 3: TOBY (87000 in chips)
+Seat 4: TYLER (195000 in chips)
+Seat 5: TONI (364000 in chips)
+Seat 6: EDDY (239000 in chips)
+Seat 7: DANNY (648000 in chips)
+Seat 8: JOSH (206000 in chips)
+JOSH: posts the ante 10000
+DANNY: posts small blind 5000
+JOSH: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to LI [Ad 3s]
+Dealt to MATTHEW [Qs Td]
+Dealt to TOBY [Qd Jh]
+Dealt to TYLER [As Ah]
+Dealt to TONI [7s 6c]
+Dealt to EDDY [Ks 4c]
+Dealt to DANNY [7c 3c]
+Dealt to JOSH [5h 2c]
+LI: folds
+MATTHEW: folds
+TOBY: raises 87000 to 87000 and is all-in
+TYLER: raises 195000 to 195000 and is all-in
+TONI: folds
+EDDY: folds
+DANNY: folds
+JOSH: folds
+*** FLOP *** [3d 6s Kc]
+*** TURN *** [3d 6s Kc] [9d]
+*** RIVER *** [3d 6s Kc 9d] [Tc]
+*** SUMMARY ***
+Board [3d 6s Kc 9d Tc]
+Seat 1: LI showed [Ad 3s]
+Seat 2: MATTHEW showed [Qs Td]
+Seat 3: TOBY showed [Qd Jh]
+Seat 4: TYLER showed [As Ah]
+Seat 5: TONI showed [7s 6c]
+Seat 6: EDDY showed [Ks 4c]
+Seat 7: DANNY showed [7c 3c]
+Seat 8: JOSH showed [5h 2c]
+
+PokerStars Hand #gYh2AvYra1A-0016: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2336s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: MATTHEW (1213000 in chips)
+Seat 2: TOBY (199000 in chips)
+Seat 3: TYLER (108000 in chips)
+Seat 4: TONI (364000 in chips)
+Seat 5: EDDY (239000 in chips)
+Seat 6: DANNY (643000 in chips)
+Seat 7: JOSH (186000 in chips)
+Seat 8: LI (791000 in chips)
+LI: posts the ante 10000
+JOSH: posts small blind 5000
+LI: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TOBY [6c 2h]
+Dealt to TYLER [Tc 9d]
+Dealt to TONI [Jc 2d]
+Dealt to EDDY [Ks 5h]
+Dealt to DANNY [Jh 8s]
+Dealt to JOSH [Qc 4h]
+MATTHEW: folds
+TOBY: folds
+TYLER: folds
+TONI: folds
+EDDY: folds
+DANNY: folds
+JOSH: folds
+*** SUMMARY ***
+Seat 1: MATTHEW
+Seat 2: TOBY showed [6c 2h]
+Seat 3: TYLER showed [Tc 9d]
+Seat 4: TONI showed [Jc 2d]
+Seat 5: EDDY showed [Ks 5h]
+Seat 6: DANNY showed [Jh 8s]
+Seat 7: JOSH showed [Qc 4h]
+Seat 8: LI
+
+PokerStars Hand #gYh2AvYra1A-0017: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2400s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TOBY (199000 in chips)
+Seat 2: TYLER (108000 in chips)
+Seat 3: TONI (364000 in chips)
+Seat 4: EDDY (239000 in chips)
+Seat 5: DANNY (643000 in chips)
+Seat 6: JOSH (181000 in chips)
+Seat 7: LI (796000 in chips)
+Seat 8: MATTHEW (1213000 in chips)
+MATTHEW: posts the ante 10000
+LI: posts small blind 5000
+MATTHEW: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DANNY [Ks 4h]
+Dealt to JOSH [Jh 4c]
+Dealt to LI [5s 2c]
+Dealt to MATTHEW [Jd 2d]
+TOBY: folds
+TYLER: folds
+TONI: folds
+EDDY: folds
+DANNY: folds
+JOSH: folds
+LI: folds
+*** SUMMARY ***
+Seat 1: TOBY
+Seat 2: TYLER
+Seat 3: TONI
+Seat 4: EDDY
+Seat 5: DANNY showed [Ks 4h]
+Seat 6: JOSH showed [Jh 4c]
+Seat 7: LI showed [5s 2c]
+Seat 8: MATTHEW showed [Jd 2d]
+
+PokerStars Hand #gYh2AvYra1A-0018: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2439s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TYLER (108000 in chips)
+Seat 2: TONI (364000 in chips)
+Seat 3: EDDY (239000 in chips)
+Seat 4: DANNY (643000 in chips)
+Seat 5: JOSH (181000 in chips)
+Seat 6: LI (791000 in chips)
+Seat 7: MATTHEW (1218000 in chips)
+Seat 8: TOBY (199000 in chips)
+TOBY: posts the ante 10000
+MATTHEW: posts small blind 5000
+TOBY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TYLER [9s 2s]
+Dealt to TONI [8h 2c]
+Dealt to EDDY [4h 2d]
+Dealt to DANNY [Kc 6d]
+Dealt to JOSH [Ks Jd]
+Dealt to LI [Ts 8d]
+Dealt to MATTHEW [Qc 4d]
+Dealt to TOBY [6c 3h]
+TYLER: folds
+TONI: folds
+EDDY: folds
+DANNY: folds
+JOSH: calls 10000
+LI: folds
+MATTHEW: calls 5000
+TOBY: checks
+*** FLOP *** [Kh 3d 7c]
+MATTHEW: checks
+TOBY: checks
+JOSH: checks
+*** TURN *** [Kh 3d 7c] [Ac]
+MATTHEW: checks
+TOBY: checks
+JOSH: bets 15000
+MATTHEW: folds
+TOBY: folds
+*** SUMMARY ***
+Board [Kh 3d 7c Ac]
+Seat 1: TYLER showed [9s 2s]
+Seat 2: TONI showed [8h 2c]
+Seat 3: EDDY showed [4h 2d]
+Seat 4: DANNY showed [Kc 6d]
+Seat 5: JOSH showed [Ks Jd]
+Seat 6: LI showed [Ts 8d]
+Seat 7: MATTHEW showed [Qc 4d]
+Seat 8: TOBY showed [6c 3h]
+
+PokerStars Hand #gYh2AvYra1A-0019: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2521s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TYLER (108000 in chips)
+Seat 2: TONI (364000 in chips)
+Seat 3: EDDY (239000 in chips)
+Seat 4: DANNY (643000 in chips)
+Seat 5: JOSH (211000 in chips)
+Seat 6: LI (791000 in chips)
+Seat 7: MATTHEW (1208000 in chips)
+Seat 8: TOBY (179000 in chips)
+TOBY: posts the ante 10000
+MATTHEW: posts small blind 5000
+TOBY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to TONI [Jd 4h]
+TYLER: folds
+*** SUMMARY ***
+Seat 1: TYLER
+Seat 2: TONI showed [Jd 4h]
+Seat 3: EDDY
+Seat 4: DANNY
+Seat 5: JOSH
+Seat 6: LI
+Seat 7: MATTHEW
+Seat 8: TOBY
+
+PokerStars Hand #gYh2AvYra1A-0020: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2532s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TONI (364000 in chips)
+Seat 2: EDDY (239000 in chips)
+Seat 3: DANNY (643000 in chips)
+Seat 4: JOSH (211000 in chips)
+Seat 5: LI (791000 in chips)
+Seat 6: MATTHEW (1208000 in chips)
+Seat 7: TOBY (179000 in chips)
+Seat 8: TYLER (108000 in chips)
+TYLER: posts the ante 10000
+TOBY: posts small blind 5000
+TYLER: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DANNY [7c 3d]
+Dealt to JOSH [6c 5h]
+Dealt to LI [As 7h]
+Dealt to MATTHEW [Kd 3c]
+Dealt to TYLER [Ks 3s]
+TONI: folds
+EDDY: folds
+DANNY: folds
+JOSH: folds
+LI: raises 20000 to 20000
+MATTHEW: folds
+TOBY: folds
+TYLER: calls 10000
+*** FLOP *** [5d Ad 7s]
+TYLER: checks
+LI: bets 20000
+TYLER: folds
+*** SUMMARY ***
+Board [5d Ad 7s]
+Seat 1: TONI
+Seat 2: EDDY
+Seat 3: DANNY showed [7c 3d]
+Seat 4: JOSH showed [6c 5h]
+Seat 5: LI showed [As 7h]
+Seat 6: MATTHEW showed [Kd 3c]
+Seat 7: TOBY
+Seat 8: TYLER showed [Ks 3s]
+
+PokerStars Hand #gYh2AvYra1A-0021: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (5000/10000) - video 2611s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: EDDY (239000 in chips)
+Seat 2: DANNY (643000 in chips)
+Seat 3: JOSH (211000 in chips)
+Seat 4: LI (826000 in chips)
+Seat 5: MATTHEW (1208000 in chips)
+Seat 6: TOBY (174000 in chips)
+Seat 7: TYLER (78000 in chips)
+Seat 8: TONI (364000 in chips)
+TONI: posts the ante 10000
+TYLER: posts small blind 5000
+TONI: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to EDDY [Ts 4d]
+Dealt to DANNY [Kh 2d]
+Dealt to JOSH [9s 6c]
+Dealt to LI [Tc 7c]
+Dealt to MATTHEW [Qs Jh]
+Dealt to TOBY [Qc 9d]
+Dealt to TYLER [6h 6d]
+Dealt to TONI [5s 5h]
+EDDY: folds
+DANNY: folds
+JOSH: folds
+LI: folds
+MATTHEW: raises 23000 to 23000
+TOBY: folds
+TYLER: raises 78000 to 78000 and is all-in
+TONI: folds
+MATTHEW: calls 55000
+*** FLOP *** [Ac 7d Kc]
+*** TURN *** [Ac 7d Kc] [8h]
+*** SUMMARY ***
+Board [Ac 7d Kc 8h]
+Seat 1: EDDY showed [Ts 4d]
+Seat 2: DANNY showed [Kh 2d]
+Seat 3: JOSH showed [9s 6c]
+Seat 4: LI showed [Tc 7c]
+Seat 5: MATTHEW showed [Qs Jh]
+Seat 6: TOBY showed [Qc 9d]
+Seat 7: TYLER showed [6h 6d]
+Seat 8: TONI showed [5s 5h]
+
+PokerStars Hand #gYh2AvYra1A-0022: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 3337s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: DAN (48000 in chips)
+Seat 2: REECE (114000 in chips)
+Seat 3: STEPHEN (495000 in chips)
+Seat 4: MARK (996000 in chips)
+Seat 5: DUSTIN (376000 in chips)
+Seat 6: BRIAN (397000 in chips)
+Seat 7: AUGUSTE (315000 in chips)
+Seat 8: ERIC (191000 in chips)
+Seat 9: TOBY (174000 in chips)
+TOBY: posts the ante 12000
+ERIC: posts small blind 6000
+TOBY: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to DAN [Kc 7c]
+Dealt to REECE [9s 7d]
+Dealt to STEPHEN [8d 5d]
+Dealt to MARK [Ac Ks]
+Dealt to DUSTIN [4h 4c]
+Dealt to BRIAN [Jh Td]
+Dealt to AUGUSTE [7s 5c]
+Dealt to ERIC [Tc 3d]
+Dealt to TOBY [Qc Th]
+DAN: raises 48000 to 48000 and is all-in
+REECE: folds
+STEPHEN: folds
+MARK: raises 150000 to 150000
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+ERIC: folds
+TOBY: folds
+*** FLOP *** [Qh 3h 3s]
+*** TURN *** [Qh 3h 3s] [2d]
+*** RIVER *** [Qh 3h 3s 2d] [Ad]
+*** SUMMARY ***
+Board [Qh 3h 3s 2d Ad]
+Seat 1: DAN showed [Kc 7c]
+Seat 2: REECE showed [9s 7d]
+Seat 3: STEPHEN showed [8d 5d]
+Seat 4: MARK showed [Ac Ks]
+Seat 5: DUSTIN showed [4h 4c]
+Seat 6: BRIAN showed [Jh Td]
+Seat 7: AUGUSTE showed [7s 5c]
+Seat 8: ERIC showed [Tc 3d]
+Seat 9: TOBY showed [Qc Th]
+
+PokerStars Hand #gYh2AvYra1A-0023: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 3448s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: STEPHEN (495000 in chips)
+Seat 2: MARK (1074000 in chips)
+Seat 3: DUSTIN (376000 in chips)
+Seat 4: BRIAN (397000 in chips)
+Seat 5: AUGUSTE (315000 in chips)
+Seat 6: ERIC (185000 in chips)
+Seat 7: TOBY (152000 in chips)
+Seat 8: REECE (114000 in chips)
+REECE: posts the ante 12000
+TOBY: posts small blind 6000
+REECE: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to STEPHEN [6c 3d]
+Dealt to MARK [8c 3c]
+Dealt to DUSTIN [Qc 2d]
+Dealt to BRIAN [5d 2h]
+Dealt to AUGUSTE [9d 5h]
+Dealt to ERIC [As 6d]
+Dealt to TOBY [8d 4c]
+Dealt to REECE [Kh 8h]
+STEPHEN: folds
+MARK: folds
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+ERIC: folds
+TOBY: calls 6000
+REECE: checks
+*** FLOP *** [7h 5s 4d]
+TOBY: checks
+REECE: checks
+*** TURN *** [7h 5s 4d] [9s]
+TOBY: checks
+REECE: checks
+TOBY: bets 22000
+REECE: folds
+*** RIVER *** [7h 5s 4d 9s] [4s]
+*** SUMMARY ***
+Board [7h 5s 4d 9s 4s]
+Seat 1: STEPHEN showed [6c 3d]
+Seat 2: MARK showed [8c 3c]
+Seat 3: DUSTIN showed [Qc 2d]
+Seat 4: BRIAN showed [5d 2h]
+Seat 5: AUGUSTE showed [9d 5h]
+Seat 6: ERIC showed [As 6d]
+Seat 7: TOBY showed [8d 4c]
+Seat 8: REECE showed [Kh 8h]
+
+PokerStars Hand #gYh2AvYra1A-0024: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 3602s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: MARK (1074000 in chips)
+Seat 2: DUSTIN (376000 in chips)
+Seat 3: BRIAN (397000 in chips)
+Seat 4: AUGUSTE (315000 in chips)
+Seat 5: ERIC (185000 in chips)
+Seat 6: TOBY (176000 in chips)
+Seat 7: REECE (90000 in chips)
+Seat 8: STEPHEN (495000 in chips)
+STEPHEN: posts the ante 12000
+REECE: posts small blind 6000
+STEPHEN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MARK [8d 2h]
+Dealt to DUSTIN [7h 5h]
+Dealt to BRIAN [Jd 2s]
+Dealt to AUGUSTE [9s 6c]
+Dealt to ERIC [4d 4c]
+Dealt to TOBY [8c 5s]
+Dealt to REECE [Qc 3s]
+MARK: folds
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+ERIC: folds
+TOBY: folds
+*** SUMMARY ***
+Seat 1: MARK showed [8d 2h]
+Seat 2: DUSTIN showed [7h 5h]
+Seat 3: BRIAN showed [Jd 2s]
+Seat 4: AUGUSTE showed [9s 6c]
+Seat 5: ERIC showed [4d 4c]
+Seat 6: TOBY showed [8c 5s]
+Seat 7: REECE showed [Qc 3s]
+Seat 8: STEPHEN
+
+PokerStars Hand #gYh2AvYra1A-0025: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 3678s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: DUSTIN (376000 in chips)
+Seat 2: BRIAN (397000 in chips)
+Seat 3: AUGUSTE (315000 in chips)
+Seat 4: ERIC (185000 in chips)
+Seat 5: TOBY (176000 in chips)
+Seat 6: REECE (84000 in chips)
+Seat 7: STEPHEN (501000 in chips)
+Seat 8: MARK (1074000 in chips)
+MARK: posts the ante 12000
+STEPHEN: posts small blind 6000
+MARK: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Qh 9h]
+Dealt to BRIAN [7s 4d]
+Dealt to ERIC [Qs 9s]
+Dealt to TOBY [Ts 2d]
+Dealt to REECE [7d 6d]
+Dealt to MARK [7h 3h]
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+ERIC: folds
+TOBY: folds
+REECE: folds
+STEPHEN: calls 6000
+MARK: checks
+*** FLOP *** [Ac 2c As]
+STEPHEN: bets 15000
+MARK: folds
+*** SUMMARY ***
+Board [Ac 2c As]
+Seat 1: DUSTIN showed [Qh 9h]
+Seat 2: BRIAN showed [7s 4d]
+Seat 3: AUGUSTE
+Seat 4: ERIC showed [Qs 9s]
+Seat 5: TOBY showed [Ts 2d]
+Seat 6: REECE showed [7d 6d]
+Seat 7: STEPHEN
+Seat 8: MARK showed [7h 3h]
+
+PokerStars Hand #gYh2AvYra1A-0026: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 3946s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: AUGUSTE (315000 in chips)
+Seat 2: ERIC (185000 in chips)
+Seat 3: TOBY (176000 in chips)
+Seat 4: REECE (84000 in chips)
+Seat 5: STEPHEN (370000 in chips)
+Seat 6: MARK (1229000 in chips)
+Seat 7: DUSTIN (352000 in chips)
+Seat 8: BRIAN (397000 in chips)
+BRIAN: posts the ante 12000
+DUSTIN: posts small blind 6000
+BRIAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUGUSTE [Ks 7s]
+Dealt to ERIC [Qs 3d]
+Dealt to TOBY [Kh 9s]
+Dealt to REECE [6h 5d]
+Dealt to STEPHEN [Kd 8s]
+Dealt to MARK [9c 6d]
+Dealt to DUSTIN [3s 2d]
+Dealt to BRIAN [Ac 2h]
+AUGUSTE: folds
+ERIC: folds
+TOBY: folds
+REECE: folds
+STEPHEN: folds
+MARK: raises 30000 to 30000
+DUSTIN: folds
+BRIAN: calls 18000
+*** FLOP *** [Ad Qd 4d]
+BRIAN: checks
+MARK: bets 25000
+BRIAN: calls 25000
+*** TURN *** [Ad Qd 4d] [Kc]
+BRIAN: checks
+MARK: checks
+*** RIVER *** [Ad Qd 4d Kc] [9h]
+*** SUMMARY ***
+Board [Ad Qd 4d Kc 9h]
+Seat 1: AUGUSTE showed [Ks 7s]
+Seat 2: ERIC showed [Qs 3d]
+Seat 3: TOBY showed [Kh 9s]
+Seat 4: REECE showed [6h 5d]
+Seat 5: STEPHEN showed [Kd 8s]
+Seat 6: MARK showed [9c 6d]
+Seat 7: DUSTIN showed [3s 2d]
+Seat 8: BRIAN showed [Ac 2h]
+
+PokerStars Hand #gYh2AvYra1A-0027: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 4077s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: ERIC (185000 in chips)
+Seat 2: TOBY (176000 in chips)
+Seat 3: REECE (84000 in chips)
+Seat 4: STEPHEN (370000 in chips)
+Seat 5: MARK (1174000 in chips)
+Seat 6: DUSTIN (346000 in chips)
+Seat 7: BRIAN (458000 in chips)
+Seat 8: AUGUSTE (315000 in chips)
+AUGUSTE: posts the ante 12000
+BRIAN: posts small blind 6000
+AUGUSTE: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to ERIC [Kc 8s]
+Dealt to TOBY [Ac 7c]
+Dealt to REECE [7h 3c]
+Dealt to STEPHEN [Jc 2h]
+Dealt to MARK [Qc 7s]
+Dealt to DUSTIN [2s 2c]
+Dealt to AUGUSTE [6d 4h]
+ERIC: folds
+TOBY: raises 24000 to 24000
+REECE: folds
+STEPHEN: folds
+MARK: folds
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+*** SUMMARY ***
+Seat 1: ERIC showed [Kc 8s]
+Seat 2: TOBY showed [Ac 7c]
+Seat 3: REECE showed [7h 3c]
+Seat 4: STEPHEN showed [Jc 2h]
+Seat 5: MARK showed [Qc 7s]
+Seat 6: DUSTIN showed [2s 2c]
+Seat 7: BRIAN
+Seat 8: AUGUSTE showed [6d 4h]
+
+PokerStars Hand #gYh2AvYra1A-0028: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 4158s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: TOBY (206000 in chips)
+Seat 2: REECE (84000 in chips)
+Seat 3: STEPHEN (370000 in chips)
+Seat 4: MARK (1174000 in chips)
+Seat 5: DUSTIN (346000 in chips)
+Seat 6: BRIAN (452000 in chips)
+Seat 7: AUGUSTE (291000 in chips)
+Seat 8: ERIC (185000 in chips)
+ERIC: posts the ante 12000
+AUGUSTE: posts small blind 6000
+ERIC: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to TOBY [5s 5c]
+Dealt to REECE [9h 9c]
+Dealt to STEPHEN [Qh Jd]
+Dealt to MARK [8h 4d]
+Dealt to DUSTIN [6s 6h]
+Dealt to BRIAN [Ad 3h]
+Dealt to AUGUSTE [Qd 6c]
+Dealt to ERIC [4s 4c]
+TOBY: folds
+REECE: raises 28000 to 28000
+STEPHEN: calls 28000
+MARK: folds
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+ERIC: calls 16000
+*** FLOP *** [As Qs 2c]
+ERIC: checks
+REECE: checks
+STEPHEN: checks
+*** TURN *** [As Qs 2c] [5h]
+ERIC: checks
+REECE: checks
+STEPHEN: bets 65000
+ERIC: folds
+REECE: folds
+*** SUMMARY ***
+Board [As Qs 2c 5h]
+Seat 1: TOBY showed [5s 5c]
+Seat 2: REECE showed [9h 9c]
+Seat 3: STEPHEN showed [Qh Jd]
+Seat 4: MARK showed [8h 4d]
+Seat 5: DUSTIN showed [6s 6h]
+Seat 6: BRIAN showed [Ad 3h]
+Seat 7: AUGUSTE showed [Qd 6c]
+Seat 8: ERIC showed [4s 4c]
+
+PokerStars Hand #gYh2AvYra1A-0029: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 4378s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: REECE (56000 in chips)
+Seat 2: STEPHEN (444000 in chips)
+Seat 3: MARK (1174000 in chips)
+Seat 4: DUSTIN (346000 in chips)
+Seat 5: BRIAN (452000 in chips)
+Seat 6: AUGUSTE (285000 in chips)
+Seat 7: [ERIC (145000 in chips)
+Seat 8: TOBY (206000 in chips)
+TOBY: posts the ante 12000
+[ERIC: posts small blind 6000
+TOBY: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to REECE [7c 2h]
+Dealt to STEPHEN [Qs 6h]
+Dealt to MARK [Ad 4c]
+Dealt to DUSTIN [Qd Jh]
+Dealt to BRIAN [Td 9c]
+Dealt to AUGUSTE [Kh Tc]
+Dealt to [ERIC [9h 8h]
+Dealt to TOBY [7s 6d]
+REECE: folds
+STEPHEN: folds
+MARK: raises 30000 to 30000
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+[ERIC: folds
+TOBY: folds
+*** SUMMARY ***
+Seat 1: REECE showed [7c 2h]
+Seat 2: STEPHEN showed [Qs 6h]
+Seat 3: MARK showed [Ad 4c]
+Seat 4: DUSTIN showed [Qd Jh]
+Seat 5: BRIAN showed [Td 9c]
+Seat 6: AUGUSTE showed [Kh Tc]
+Seat 7: [ERIC showed [9h 8h]
+Seat 8: TOBY showed [7s 6d]
+
+PokerStars Hand #gYh2AvYra1A-0030: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 4500s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: STEPHEN (444000 in chips)
+Seat 2: MARK (1204000 in chips)
+Seat 3: DUSTIN (346000 in chips)
+Seat 4: BRIAN (452000 in chips)
+Seat 5: AUGUSTE (285000 in chips)
+Seat 6: ERIC (139000 in chips)
+Seat 7: TOBY (182000 in chips)
+Seat 8: REECE (56000 in chips)
+REECE: posts the ante 12000
+TOBY: posts small blind 6000
+REECE: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Kd 7h]
+Dealt to MARK [Kh 8c]
+Dealt to DUSTIN [Th 4s]
+Dealt to BRIAN [Ks 2c]
+Dealt to AUGUSTE [Ah 9s]
+Dealt to ERIC [Qh Js]
+Dealt to TOBY [Ac 7d]
+Dealt to REECE [8h 8d]
+STEPHEN: folds
+MARK: folds
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: raises 25000 to 25000
+ERIC: folds
+TOBY: raises 182000 to 182000 and is all-in
+REECE: calls 32000 and is all-in
+AUGUSTE: folds
+*** FLOP *** [6h 2h Qd]
+*** TURN *** [6h 2h Qd] [9d]
+*** SUMMARY ***
+Board [6h 2h Qd 9d]
+Seat 1: STEPHEN showed [Kd 7h]
+Seat 2: MARK showed [Kh 8c]
+Seat 3: DUSTIN showed [Th 4s]
+Seat 4: BRIAN showed [Ks 2c]
+Seat 5: AUGUSTE showed [Ah 9s]
+Seat 6: ERIC showed [Qh Js]
+Seat 7: TOBY showed [Ac 7d]
+Seat 8: REECE showed [8h 8d]
+
+PokerStars Hand #gYh2AvYra1A-0031: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 4740s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: MARK (1204000 in chips)
+Seat 2: DUSTIN (346000 in chips)
+Seat 3: BRIAN (452000 in chips)
+Seat 4: AUGUSTE (260000 in chips)
+Seat 5: ERIC (139000 in chips)
+Seat 6: TOBY (138000 in chips)
+Seat 7: REECE (125000 in chips)
+Seat 8: STEPHEN (444000 in chips)
+STEPHEN: posts the ante 12000
+REECE: posts small blind 6000
+STEPHEN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to MARK [Qs Ts]
+Dealt to DUSTIN [Th Tc]
+Dealt to BRIAN [As 7h]
+Dealt to AUGUSTE [3s 3d]
+Dealt to ERIC [Ac 7c]
+Dealt to TOBY [Jh 4h]
+Dealt to REECE [8c 2s]
+Dealt to STEPHEN [Js 5d]
+MARK: raises 35000 to 35000
+DUSTIN: calls 35000
+BRIAN: folds
+AUGUSTE: folds
+ERIC: folds
+TOBY: folds
+REECE: folds
+STEPHEN: folds
+*** FLOP *** [3c Ad 9h]
+MARK: checks
+DUSTIN: bets 22000
+MARK: raises 70000 to 70000
+DUSTIN: folds
+*** SUMMARY ***
+Board [3c Ad 9h]
+Seat 1: MARK showed [Qs Ts]
+Seat 2: DUSTIN showed [Th Tc]
+Seat 3: BRIAN showed [As 7h]
+Seat 4: AUGUSTE showed [3s 3d]
+Seat 5: ERIC showed [Ac 7c]
+Seat 6: TOBY showed [Jh 4h]
+Seat 7: REECE showed [8c 2s]
+Seat 8: STEPHEN showed [Js 5d]
+
+PokerStars Hand #gYh2AvYra1A-0032: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 4915s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: DUSTIN (289000 in chips)
+Seat 2: BRIAN (452000 in chips)
+Seat 3: AUGUSTE (260000 in chips)
+Seat 4: ERIC (139000 in chips)
+Seat 5: TOBY (138000 in chips)
+Seat 6: REECE (119000 in chips)
+Seat 7: STEPHEN (420000 in chips)
+Seat 8: MARK (1291000 in chips)
+MARK: posts the ante 12000
+STEPHEN: posts small blind 6000
+MARK: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to DUSTIN [Qd 7s]
+Dealt to BRIAN [7h 5c]
+Dealt to AUGUSTE [Ac Kh]
+Dealt to ERIC [Ks 3d]
+Dealt to TOBY [6c 3s]
+Dealt to REECE [8s 7d]
+Dealt to STEPHEN [Td 4h]
+Dealt to MARK [Jc 6h]
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: raises 25000 to 25000
+ERIC: folds
+TOBY: folds
+REECE: folds
+STEPHEN: folds
+MARK: calls 13000
+*** FLOP *** [Qh 9c 4c]
+MARK: checks
+AUGUSTE: checks
+*** TURN *** [Qh 9c 4c] [8d]
+MARK: bets 50000
+AUGUSTE: calls 50000
+MARK: checks
+AUGUSTE: checks
+*** RIVER *** [Qh 9c 4c 8d] [6d]
+*** SUMMARY ***
+Board [Qh 9c 4c 8d 6d]
+Seat 1: DUSTIN showed [Qd 7s]
+Seat 2: BRIAN showed [7h 5c]
+Seat 3: AUGUSTE showed [Ac Kh]
+Seat 4: ERIC showed [Ks 3d]
+Seat 5: TOBY showed [6c 3s]
+Seat 6: REECE showed [8s 7d]
+Seat 7: STEPHEN showed [Td 4h]
+Seat 8: MARK showed [Jc 6h]
+
+PokerStars Hand #gYh2AvYra1A-0033: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 5109s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: BRIAN (452000 in chips)
+Seat 2: AUGUSTE (185000 in chips)
+Seat 3: ERIC (139000 in chips)
+Seat 4: TOBY (138000 in chips)
+Seat 5: REECE (119000 in chips)
+Seat 6: STEPHEN (414000 in chips)
+Seat 7: MARK (1372000 in chips)
+Seat 8: DUSTIN (289000 in chips)
+DUSTIN: posts the ante 12000
+MARK: posts small blind 6000
+DUSTIN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to BRIAN [Qd Jh]
+Dealt to AUGUSTE [8s 2c]
+Dealt to ERIC [Jc 3h]
+Dealt to TOBY [Jd 2d]
+Dealt to REECE [Kh 8h]
+Dealt to STEPHEN [4s 4d]
+Dealt to MARK [Qc 3c]
+Dealt to DUSTIN [Js 5c]
+BRIAN: folds
+AUGUSTE: folds
+ERIC: folds
+TOBY: folds
+REECE: raises 27000 to 27000
+STEPHEN: calls 27000
+MARK: folds
+DUSTIN: folds
+*** FLOP *** [Ad 3d 8c]
+REECE: bets 37000
+STEPHEN: folds
+*** SUMMARY ***
+Board [Ad 3d 8c]
+Seat 1: BRIAN showed [Qd Jh]
+Seat 2: AUGUSTE showed [8s 2c]
+Seat 3: ERIC showed [Jc 3h]
+Seat 4: TOBY showed [Jd 2d]
+Seat 5: REECE showed [Kh 8h]
+Seat 6: STEPHEN showed [4s 4d]
+Seat 7: MARK showed [Qc 3c]
+Seat 8: DUSTIN showed [Js 5c]
+
+PokerStars Hand #gYh2AvYra1A-0034: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 5215s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: AUGUSTE (185000 in chips)
+Seat 2: ERIC (139000 in chips)
+Seat 3: TOBY (138000 in chips)
+Seat 4: REECE (176000 in chips)
+Seat 5: STEPHEN (387000 in chips)
+Seat 6: MARK (1366000 in chips)
+Seat 7: DUSTIN (265000 in chips)
+Seat 8: BRIAN (452000 in chips)
+BRIAN: posts the ante 12000
+DUSTIN: posts small blind 6000
+BRIAN: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to AUGUSTE [Tc 4h]
+Dealt to ERIC [6h 6c]
+Dealt to TOBY [Th 7d]
+Dealt to REECE [9c 7h]
+Dealt to STEPHEN [Qh 3h]
+Dealt to MARK [5d 3s]
+Dealt to DUSTIN [Kc Td]
+Dealt to BRIAN [Ah 5h]
+AUGUSTE: folds
+ERIC: folds
+TOBY: folds
+REECE: folds
+STEPHEN: folds
+MARK: folds
+DUSTIN: raises 30000 to 30000
+BRIAN: raises 100000 to 100000
+DUSTIN: folds
+*** SUMMARY ***
+Seat 1: AUGUSTE showed [Tc 4h]
+Seat 2: ERIC showed [6h 6c]
+Seat 3: TOBY showed [Th 7d]
+Seat 4: REECE showed [9c 7h]
+Seat 5: STEPHEN showed [Qh 3h]
+Seat 6: MARK showed [5d 3s]
+Seat 7: DUSTIN showed [Kc Td]
+Seat 8: BRIAN showed [Ah 5h]
+
+PokerStars Hand #gYh2AvYra1A-0035: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 5412s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: ERIC (139000 in chips)
+Seat 2: TOBY (138000 in chips)
+Seat 3: REECE (176000 in chips)
+Seat 4: STEPHEN (387000 in chips)
+Seat 5: MARK (1366000 in chips)
+Seat 6: DUSTIN (235000 in chips)
+Seat 7: BRIAN (482000 in chips)
+Seat 8: AUGUSTE (185000 in chips)
+AUGUSTE: posts the ante 12000
+BRIAN: posts small blind 6000
+AUGUSTE: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to ERIC [3s 2d]
+Dealt to TOBY [8h 8c]
+Dealt to REECE [Ac 2c]
+Dealt to STEPHEN [5c 3d]
+Dealt to MARK [Ad 5d]
+Dealt to DUSTIN [Kh Jd]
+Dealt to BRIAN [Jc 7c]
+Dealt to AUGUSTE [Ah 6h]
+ERIC: folds
+TOBY: raises 138000 to 138000 and is all-in
+REECE: folds
+STEPHEN: folds
+MARK: raises 500000 to 500000
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+*** FLOP *** [3h 6c 4h]
+*** TURN *** [3h 6c 4h] [3c]
+*** RIVER *** [3h 6c 4h 3c] [7s]
+*** SUMMARY ***
+Board [3h 6c 4h 3c 7s]
+Seat 1: ERIC showed [3s 2d]
+Seat 2: TOBY showed [8h 8c]
+Seat 3: REECE showed [Ac 2c]
+Seat 4: STEPHEN showed [5c 3d]
+Seat 5: MARK showed [Ad 5d]
+Seat 6: DUSTIN showed [Kh Jd]
+Seat 7: BRIAN showed [Jc 7c]
+Seat 8: AUGUSTE showed [Ah 6h]
+
+PokerStars Hand #gYh2AvYra1A-0036: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 5556s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: REECE (176000 in chips)
+Seat 2: STEPHEN (387000 in chips)
+Seat 3: MARK (1534000 in chips)
+Seat 4: DUSTIN (235000 in chips)
+Seat 5: BRIAN (476000 in chips)
+Seat 6: AUGUSTE (161000 in chips)
+Seat 7: ERIC (139000 in chips)
+ERIC: posts the ante 12000
+AUGUSTE: posts small blind 6000
+ERIC: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to REECE [9h 7s]
+Dealt to STEPHEN [3h 2h]
+Dealt to DUSTIN [9d 6s]
+Dealt to BRIAN [5c 4c]
+Dealt to AUGUSTE [9s 5h]
+Dealt to ERIC [Kh 8c]
+REECE: folds
+STEPHEN: folds
+MARK: folds
+DUSTIN: folds
+BRIAN: raises 25000 to 25000
+AUGUSTE: folds
+ERIC: calls 13000
+*** FLOP *** [Ts 8d Qs]
+ERIC: checks
+BRIAN: bets 25000
+ERIC: folds
+*** SUMMARY ***
+Board [Ts 8d Qs]
+Seat 1: REECE showed [9h 7s]
+Seat 2: STEPHEN showed [3h 2h]
+Seat 3: MARK
+Seat 4: DUSTIN showed [9d 6s]
+Seat 5: BRIAN showed [5c 4c]
+Seat 6: AUGUSTE showed [9s 5h]
+Seat 7: ERIC showed [Kh 8c]
+
+PokerStars Hand #gYh2AvYra1A-0037: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (6000/12000) - video 5690s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: STEPHEN (387000 in chips)
+Seat 2: MARK (1534000 in chips)
+Seat 3: DUSTIN (235000 in chips)
+Seat 4: BRIAN (519000 in chips)
+Seat 5: AUGUSTE (155000 in chips)
+Seat 6: ERIC (102000 in chips)
+Seat 7: REECE (176000 in chips)
+REECE: posts the ante 12000
+ERIC: posts small blind 6000
+REECE: posts big blind 12000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Td 4s]
+Dealt to MARK [Qc 6s]
+Dealt to DUSTIN [Th 3c]
+Dealt to BRIAN [Qd 5h]
+Dealt to AUGUSTE [7d 2c]
+Dealt to ERIC [Kh 8c]
+Dealt to REECE [9s 5d]
+STEPHEN: folds
+MARK: folds
+DUSTIN: folds
+BRIAN: folds
+AUGUSTE: folds
+ERIC: raises 102000 to 102000 and is all-in
+REECE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Td 4s]
+Seat 2: MARK showed [Qc 6s]
+Seat 3: DUSTIN showed [Th 3c]
+Seat 4: BRIAN showed [Qd 5h]
+Seat 5: AUGUSTE showed [7d 2c]
+Seat 6: ERIC showed [Kh 8c]
+Seat 7: REECE showed [9s 5d]
+
+PokerStars Hand #gYh2AvYra1A-0039: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 9403s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: LI (1215060 in chips)
+Seat 2: TONI (735000 in chips)
+Seat 3: STEPHEN (645000 in chips)
+Seat 4: MARK (1730000 in chips)
+Seat 5: BRIAN (350000 in chips)
+Seat 6: JOSH (220000 in chips)
+Seat 7: PABLO (485000 in chips)
+PABLO: posts the ante 20000
+JOSH: posts small blind 10000
+PABLO: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to TONI [9s 5c]
+Dealt to STEPHEN [Ah Kc]
+Dealt to MARK [Kh 2c]
+Dealt to BRIAN [Qs Qc]
+Dealt to JOSH [8s 4h]
+Dealt to PABLO [Th 7s]
+LI: folds
+TONI: folds
+STEPHEN: raises 45000 to 45000
+MARK: folds
+BRIAN: raises 125000 to 125000
+JOSH: folds
+PABLO: folds
+STEPHEN: calls 80000
+*** FLOP *** [8c 6s 2d]
+STEPHEN: checks
+BRIAN: bets 225000 and is all-in
+STEPHEN: folds
+*** SUMMARY ***
+Board [8c 6s 2d]
+Seat 1: LI
+Seat 2: TONI showed [9s 5c]
+Seat 3: STEPHEN showed [Ah Kc]
+Seat 4: MARK showed [Kh 2c]
+Seat 5: BRIAN showed [Qs Qc]
+Seat 6: JOSH showed [8s 4h]
+Seat 7: PABLO showed [Th 7s]
+
+PokerStars Hand #gYh2AvYra1A-0040: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 9873s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: MARK (1585000 in chips)
+Seat 2: BRIAN (525000 in chips)
+Seat 3: JOSH (210000 in chips)
+Seat 4: PABLO (810000 in chips)
+Seat 5: LI (1165060 in chips)
+Seat 6: TONI (695000 in chips)
+Seat 7: STEPHEN (390000 in chips)
+STEPHEN: posts the ante 20000
+TONI: posts small blind 10000
+STEPHEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MARK [Qh 3d]
+Dealt to BRIAN [7h 2d]
+Dealt to JOSH [Jd 8c]
+Dealt to PABLO [7d 3c]
+Dealt to LI [5h 5c]
+Dealt to TONI [Ah 3h]
+Dealt to STEPHEN [9h 4c]
+MARK: folds
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+LI: raises 40000 to 40000
+TONI: calls 30000
+STEPHEN: calls 20000
+*** FLOP *** [2h 2s 8d]
+TONI: checks
+STEPHEN: checks
+LI: bets 55000
+TONI: folds
+STEPHEN: folds
+*** SUMMARY ***
+Board [2h 2s 8d]
+Seat 1: MARK showed [Qh 3d]
+Seat 2: BRIAN showed [7h 2d]
+Seat 3: JOSH showed [Jd 8c]
+Seat 4: PABLO showed [7d 3c]
+Seat 5: LI showed [5h 5c]
+Seat 6: TONI showed [Ah 3h]
+Seat 7: STEPHEN showed [9h 4c]
+
+PokerStars Hand #gYh2AvYra1A-0041: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10007s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: BRIAN (525000 in chips)
+Seat 2: JOSH (210000 in chips)
+Seat 3: PABLO (810000 in chips)
+Seat 4: LI (1265060 in chips)
+Seat 5: ONI (655000 in chips)
+Seat 6: STEPHEN (330000 in chips)
+Seat 7: MARK (1585000 in chips)
+MARK: posts the ante 20000
+STEPHEN: posts small blind 10000
+MARK: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BRIAN [Qd 6h]
+Dealt to JOSH [Qs 7s]
+Dealt to PABLO [Th 5c]
+Dealt to ONI [Qc 4h]
+Dealt to STEPHEN [Tc 8d]
+Dealt to MARK [5h 2h]
+BRIAN: folds
+JOSH: calls 20000
+PABLO: folds
+LI: folds
+ONI: folds
+STEPHEN: calls 10000
+MARK: checks
+*** FLOP *** [8c 3c 4c]
+STEPHEN: bets 40000
+MARK: folds
+JOSH: folds
+*** SUMMARY ***
+Board [8c 3c 4c]
+Seat 1: BRIAN showed [Qd 6h]
+Seat 2: JOSH showed [Qs 7s]
+Seat 3: PABLO showed [Th 5c]
+Seat 4: LI
+Seat 5: ONI showed [Qc 4h]
+Seat 6: STEPHEN showed [Tc 8d]
+Seat 7: MARK showed [5h 2h]
+
+PokerStars Hand #gYh2AvYra1A-0042: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10099s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: JOSH (190000 in chips)
+Seat 2: PABLO (810000 in chips)
+Seat 3: LI (1265060 in chips)
+Seat 4: TONI (655000 in chips)
+Seat 5: STEPHEN (390000 in chips)
+Seat 6: MARK (1545000 in chips)
+Seat 7: BRIAN (525000 in chips)
+BRIAN: posts the ante 20000
+MARK: posts small blind 10000
+BRIAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to JOSH [Ac Kc]
+Dealt to PABLO [Ts 6d]
+Dealt to LI [Tc 2d]
+Dealt to TONI [Qd 4s]
+Dealt to STEPHEN [5d 2h]
+Dealt to MARK [Ah 5c]
+Dealt to BRIAN [9h 3c]
+JOSH: raises 40000 to 40000
+PABLO: folds
+LI: folds
+TONI: folds
+STEPHEN: folds
+MARK: raises 200000 to 200000
+BRIAN: folds
+JOSH: calls 150000 and is all-in
+*** FLOP *** [6s Ks Qs]
+*** TURN *** [6s Ks Qs] [8s]
+*** RIVER *** [6s Ks Qs 8s] [7s]
+*** SUMMARY ***
+Board [6s Ks Qs 8s 7s]
+Seat 1: JOSH showed [Ac Kc]
+Seat 2: PABLO showed [Ts 6d]
+Seat 3: LI showed [Tc 2d]
+Seat 4: TONI showed [Qd 4s]
+Seat 5: STEPHEN showed [5d 2h]
+Seat 6: MARK showed [Ah 5c]
+Seat 7: BRIAN showed [9h 3c]
+
+PokerStars Hand #gYh2AvYra1A-0043: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10213s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: PABLO (810000 in chips)
+Seat 2: LI (1265060 in chips)
+Seat 3: ONI (655000 in chips)
+Seat 4: STEPHEN (390000 in chips)
+Seat 5: MARK (1565000 in chips)
+Seat 6: BRIAN (485000 in chips)
+Seat 7: JOSH (210000 in chips)
+JOSH: posts the ante 20000
+BRIAN: posts small blind 10000
+JOSH: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PABLO [Ah 3h]
+Dealt to LI [Js Jd]
+Dealt to ONI [Ac 4s]
+Dealt to STEPHEN [7h 4h]
+Dealt to MARK [Td 9c]
+Dealt to BRIAN [Ad 7d]
+Dealt to JOSH [8c 2c]
+PABLO: raises 40000 to 40000
+LI: calls 40000
+STEPHEN: calls 40000
+BRIAN: calls 30000
+JOSH: calls 20000
+ONI: folds
+MARK: folds
+*** FLOP *** [Jh 5c Qd]
+BRIAN: checks
+JOSH: checks
+PABLO: checks
+LI: bets 75000
+STEPHEN: folds
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+*** SUMMARY ***
+Board [Jh 5c Qd]
+Seat 1: PABLO showed [Ah 3h]
+Seat 2: LI showed [Js Jd]
+Seat 3: ONI showed [Ac 4s]
+Seat 4: STEPHEN showed [7h 4h]
+Seat 5: MARK showed [Td 9c]
+Seat 6: BRIAN showed [Ad 7d]
+Seat 7: JOSH showed [8c 2c]
+
+PokerStars Hand #gYh2AvYra1A-0044: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10356s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: LI (1445060 in chips)
+Seat 2: TONI (655000 in chips)
+Seat 3: STEPHEN (350000 in chips)
+Seat 4: MARK (1565000 in chips)
+Seat 5: BRIAN (445000 in chips)
+Seat 6: JOSH (150000 in chips)
+Seat 7: PABLO (770000 in chips)
+PABLO: posts the ante 20000
+JOSH: posts small blind 10000
+PABLO: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LI [Qs 4h]
+Dealt to TONI [Kc Qc]
+Dealt to STEPHEN [8s 4s]
+Dealt to MARK [9h 7h]
+Dealt to BRIAN [Qh 2c]
+Dealt to JOSH [8d 7c]
+Dealt to PABLO [Ad 8c]
+LI: folds
+TONI: raises 50000 to 50000
+STEPHEN: folds
+MARK: calls 50000
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+*** FLOP *** [9s 4c Th]
+TONI: checks
+MARK: checks
+*** TURN *** [9s 4c Th] [3h]
+TONI: checks
+MARK: bets 100000
+TONI: folds
+*** SUMMARY ***
+Board [9s 4c Th 3h]
+Seat 1: LI showed [Qs 4h]
+Seat 2: TONI showed [Kc Qc]
+Seat 3: STEPHEN showed [8s 4s]
+Seat 4: MARK showed [9h 7h]
+Seat 5: BRIAN showed [Qh 2c]
+Seat 6: JOSH showed [8d 7c]
+Seat 7: PABLO showed [Ad 8c]
+
+PokerStars Hand #gYh2AvYra1A-0045: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10437s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: TONI (605000 in chips)
+Seat 2: STEPHEN (350000 in chips)
+Seat 3: MARK (1665000 in chips)
+Seat 4: BRIAN (445000 in chips)
+Seat 5: JOSH (140000 in chips)
+Seat 6: PABLO (730000 in chips)
+Seat 7: LI (1445060 in chips)
+LI: posts the ante 20000
+PABLO: posts small blind 10000
+LI: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Tc 9h]
+Dealt to MARK [Qd 3s]
+Dealt to BRIAN [7s 5s]
+Dealt to JOSH [Jc 3c]
+Dealt to PABLO [8d 7h]
+Dealt to LI [5c 4c]
+TONI: folds
+STEPHEN: folds
+MARK: folds
+BRIAN: raises 60000 to 60000
+JOSH: folds
+PABLO: folds
+LI: calls 40000
+*** FLOP *** [Jd 6h 5h]
+LI: checks
+BRIAN: bets 100000
+LI: folds
+*** SUMMARY ***
+Board [Jd 6h 5h]
+Seat 1: TONI
+Seat 2: STEPHEN showed [Tc 9h]
+Seat 3: MARK showed [Qd 3s]
+Seat 4: BRIAN showed [7s 5s]
+Seat 5: JOSH showed [Jc 3c]
+Seat 6: PABLO showed [8d 7h]
+Seat 7: LI showed [5c 4c]
+
+PokerStars Hand #gYh2AvYra1A-0046: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10529s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: STEPHEN (350000 in chips)
+Seat 2: MARK (1665000 in chips)
+Seat 3: BRIAN (535000 in chips)
+Seat 4: JOSH (140000 in chips)
+Seat 5: PABLO (720000 in chips)
+Seat 6: LI (1365060 in chips)
+Seat 7: TONI (605000 in chips)
+TONI: posts the ante 20000
+LI: posts small blind 10000
+TONI: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ks Qd]
+Dealt to MARK [9h 6s]
+Dealt to BRIAN [7d 3h]
+Dealt to JOSH [Tc 3c]
+Dealt to PABLO [6d 5d]
+Dealt to LI [Qc 9s]
+Dealt to TONI [Ad 4d]
+STEPHEN: raises 60000 to 60000
+MARK: folds
+BRIAN: folds
+JOSH: folds
+PABLO: calls 60000
+LI: folds
+TONI: calls 40000
+*** FLOP *** [8d Jc 2h]
+TONI: bets 75000
+STEPHEN: folds
+PABLO: calls 75000
+*** TURN *** [8d Jc 2h] [Kd]
+TONI: bets 450000 and is all-in
+PABLO: folds
+*** SUMMARY ***
+Board [8d Jc 2h Kd]
+Seat 1: STEPHEN showed [Ks Qd]
+Seat 2: MARK showed [9h 6s]
+Seat 3: BRIAN showed [7d 3h]
+Seat 4: JOSH showed [Tc 3c]
+Seat 5: PABLO showed [6d 5d]
+Seat 6: LI showed [Qc 9s]
+Seat 7: TONI showed [Ad 4d]
+
+PokerStars Hand #gYh2AvYra1A-0047: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10731s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: MARK (1665000 in chips)
+Seat 2: BRIAN (535000 in chips)
+Seat 3: JOSH (140000 in chips)
+Seat 4: PABLO (585000 in chips)
+Seat 5: LI (1355060 in chips)
+Seat 6: TONI (810000 in chips)
+Seat 7: STEPHEN (290000 in chips)
+STEPHEN: posts the ante 20000
+TONI: posts small blind 10000
+STEPHEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MARK [Jh Jc]
+Dealt to BRIAN [8d 7s]
+Dealt to JOSH [8c 7d]
+Dealt to PABLO [Qc 6h]
+Dealt to LI [As 6s]
+Dealt to TONI [9d 5d]
+Dealt to STEPHEN [Js 2d]
+MARK: raises 45000 to 45000
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+LI: raises 140000 to 140000
+TONI: folds
+STEPHEN: folds
+MARK: calls 95000
+*** FLOP *** [2s 8s 3h]
+MARK: checks
+LI: bets 100000
+MARK: calls 100000
+*** TURN *** [2s 8s 3h] [Td]
+MARK: checks
+LI: checks
+*** RIVER *** [2s 8s 3h Td] [3c]
+*** SUMMARY ***
+Board [2s 8s 3h Td 3c]
+Seat 1: MARK showed [Jh Jc]
+Seat 2: BRIAN showed [8d 7s]
+Seat 3: JOSH showed [8c 7d]
+Seat 4: PABLO showed [Qc 6h]
+Seat 5: LI showed [As 6s]
+Seat 6: TONI showed [9d 5d]
+Seat 7: STEPHEN showed [Js 2d]
+
+PokerStars Hand #gYh2AvYra1A-0048: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10883s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: BRIAN (535000 in chips)
+Seat 2: JOSH (140000 in chips)
+Seat 3: PABLO (585000 in chips)
+Seat 4: LI (1115060 in chips)
+Seat 5: TONI (800000 in chips)
+Seat 6: STEPHEN (250000 in chips)
+Seat 7: MARK (1955000 in chips)
+MARK: posts the ante 20000
+STEPHEN: posts small blind 10000
+MARK: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BRIAN [Ah 4d]
+Dealt to LI [Ad 5s]
+Dealt to TONI [Kd 6s]
+Dealt to STEPHEN [8h 7h]
+Dealt to MARK [Qh 9h]
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+LI: raises 40000 to 40000
+TONI: folds
+STEPHEN: calls 30000
+MARK: calls 20000
+*** FLOP *** [Ac 5c Ks]
+STEPHEN: checks
+MARK: checks
+LI: bets 50000
+STEPHEN: folds
+MARK: folds
+*** SUMMARY ***
+Board [Ac 5c Ks]
+Seat 1: BRIAN showed [Ah 4d]
+Seat 2: JOSH
+Seat 3: PABLO
+Seat 4: LI showed [Ad 5s]
+Seat 5: TONI showed [Kd 6s]
+Seat 6: STEPHEN showed [8h 7h]
+Seat 7: MARK showed [Qh 9h]
+
+PokerStars Hand #gYh2AvYra1A-0049: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 10973s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: JOSH (140000 in chips)
+Seat 2: PABLO (585000 in chips)
+Seat 3: LI (1215060 in chips)
+Seat 4: TONI (800000 in chips)
+Seat 5: STEPHEN (210000 in chips)
+Seat 6: MARK (1895000 in chips)
+Seat 7: BRIAN (535000 in chips)
+BRIAN: posts the ante 20000
+MARK: posts small blind 10000
+BRIAN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to JOSH [Kc Js]
+Dealt to PABLO [Jc 2h]
+Dealt to TONI [9c 2d]
+Dealt to STEPHEN [7s 3d]
+Dealt to MARK [Td 3c]
+Dealt to BRIAN [9s 7d]
+JOSH: calls 20000
+PABLO: folds
+LI: folds
+TONI: folds
+STEPHEN: folds
+MARK: calls 10000
+BRIAN: checks
+*** FLOP *** [As 6d Qs]
+MARK: checks
+BRIAN: checks
+JOSH: bets 120000 and is all-in
+MARK: folds
+BRIAN: folds
+*** SUMMARY ***
+Board [As 6d Qs]
+Seat 1: JOSH showed [Kc Js]
+Seat 2: PABLO showed [Jc 2h]
+Seat 3: LI
+Seat 4: TONI showed [9c 2d]
+Seat 5: STEPHEN showed [7s 3d]
+Seat 6: MARK showed [Td 3c]
+Seat 7: BRIAN showed [9s 7d]
+
+PokerStars Hand #gYh2AvYra1A-0050: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 11063s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: PABLO (585000 in chips)
+Seat 2: LI (1215060 in chips)
+Seat 3: TONI (800000 in chips)
+Seat 4: STEPHEN (210000 in chips)
+Seat 5: MARK (1875000 in chips)
+Seat 6: BRIAN (495000 in chips)
+Seat 7: JOSH (200000 in chips)
+JOSH: posts the ante 20000
+BRIAN: posts small blind 10000
+JOSH: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to PABLO [7h 2d]
+Dealt to TONI [As Qh]
+Dealt to STEPHEN [Ac 7c]
+Dealt to MARK [9h 8c]
+Dealt to BRIAN [9c 5c]
+Dealt to JOSH [Kh 3d]
+PABLO: folds
+LI: folds
+TONI: raises 50000 to 50000
+STEPHEN: calls 50000
+MARK: folds
+BRIAN: folds
+JOSH: calls 30000
+*** FLOP *** [4s Jd 4c]
+JOSH: checks
+TONI: checks
+STEPHEN: checks
+*** TURN *** [4s Jd 4c] [7d]
+JOSH: checks
+TONI: bets 80000
+STEPHEN: raises 160000 to 160000 and is all-in
+JOSH: folds
+TONI: calls 80000
+*** SUMMARY ***
+Board [4s Jd 4c 7d]
+Seat 1: PABLO showed [7h 2d]
+Seat 2: LI
+Seat 3: TONI showed [As Qh]
+Seat 4: STEPHEN showed [Ac 7c]
+Seat 5: MARK showed [9h 8c]
+Seat 6: BRIAN showed [9c 5c]
+Seat 7: JOSH showed [Kh 3d]
+
+PokerStars Hand #gYh2AvYra1A-0051: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 11226s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: LI (1215060 in chips)
+Seat 2: TONI (590000 in chips)
+Seat 3: STEPHEN (500000 in chips)
+Seat 4: MARK (1875000 in chips)
+Seat 5: BRIAN (485000 in chips)
+Seat 6: JOSH (130000 in chips)
+Seat 7: PABLO (585000 in chips)
+PABLO: posts the ante 20000
+JOSH: posts small blind 10000
+PABLO: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to LI [Kc 8c]
+Dealt to TONI [8h 6h]
+Dealt to STEPHEN [3s 2d]
+Dealt to MARK [Qh Jd]
+Dealt to BRIAN [5s 4c]
+Dealt to JOSH [Ah 7c]
+Dealt to PABLO [Jh 6d]
+LI: folds
+TONI: folds
+STEPHEN: folds
+MARK: raises 45000 to 45000
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+*** SUMMARY ***
+Seat 1: LI showed [Kc 8c]
+Seat 2: TONI showed [8h 6h]
+Seat 3: STEPHEN showed [3s 2d]
+Seat 4: MARK showed [Qh Jd]
+Seat 5: BRIAN showed [5s 4c]
+Seat 6: JOSH showed [Ah 7c]
+Seat 7: PABLO showed [Jh 6d]
+
+PokerStars Hand #gYh2AvYra1A-0052: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 11283s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: STEPHEN (500000 in chips)
+Seat 2: MARK (1925000 in chips)
+Seat 3: BRIAN (485000 in chips)
+Seat 4: JOSH (120000 in chips)
+Seat 5: PABLO (545000 in chips)
+Seat 6: LI (1215060 in chips)
+Seat 7: TONI (590000 in chips)
+TONI: posts the ante 20000
+LI: posts small blind 10000
+TONI: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to STEPHEN [8s 4h]
+Dealt to MARK [Kh Jc]
+Dealt to BRIAN [7s 2s]
+Dealt to JOSH [9c 4d]
+Dealt to PABLO [Ac Qh]
+Dealt to LI [8c 3c]
+Dealt to TONI [Kd 7h]
+STEPHEN: folds
+MARK: raises 55000 to 55000
+BRIAN: folds
+JOSH: folds
+PABLO: raises 545000 to 545000 and is all-in
+LI: folds
+TONI: folds
+MARK: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [8s 4h]
+Seat 2: MARK showed [Kh Jc]
+Seat 3: BRIAN showed [7s 2s]
+Seat 4: JOSH showed [9c 4d]
+Seat 5: PABLO showed [Ac Qh]
+Seat 6: LI showed [8c 3c]
+Seat 7: TONI showed [Kd 7h]
+
+PokerStars Hand #gYh2AvYra1A-0053: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 11409s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: STEPHEN (500000 in chips)
+Seat 2: MARK (1870000 in chips)
+Seat 3: BRIAN (485000 in chips)
+Seat 4: JOSH (120000 in chips)
+Seat 5: PABLO (650000 in chips)
+Seat 6: LI (1205060 in chips)
+Seat 7: TONI (550000 in chips)
+TONI: posts the ante 20000
+LI: posts small blind 10000
+TONI: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to MARK [9h 6c]
+STEPHEN: folds
+MARK: folds
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+LI: folds
+*** SUMMARY ***
+Seat 1: STEPHEN
+Seat 2: MARK showed [9h 6c]
+Seat 3: BRIAN
+Seat 4: JOSH
+Seat 5: PABLO
+Seat 6: LI
+Seat 7: TONI
+
+PokerStars Hand #gYh2AvYra1A-0054: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 11425s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: MARK (1870000 in chips)
+Seat 2: BRIAN (485000 in chips)
+Seat 3: JOSH (120000 in chips)
+Seat 4: PABLO (650000 in chips)
+Seat 5: LI (1205060 in chips)
+Seat 6: ONI (550000 in chips)
+Seat 7: STEPHEN (500000 in chips)
+STEPHEN: posts the ante 20000
+ONI: posts small blind 10000
+STEPHEN: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BRIAN [5d 4d]
+Dealt to JOSH [Ah 9s]
+Dealt to PABLO [6h 3d]
+Dealt to ONI [Kd 5c]
+Dealt to STEPHEN [8h 2h]
+MARK: folds
+BRIAN: folds
+JOSH: raises 120000 to 120000 and is all-in
+PABLO: folds
+LI: folds
+ONI: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: MARK
+Seat 2: BRIAN showed [5d 4d]
+Seat 3: JOSH showed [Ah 9s]
+Seat 4: PABLO showed [6h 3d]
+Seat 5: LI
+Seat 6: ONI showed [Kd 5c]
+Seat 7: STEPHEN showed [8h 2h]
+
+PokerStars Hand #gYh2AvYra1A-0055: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (10000/20000) - video 11594s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: BRIAN (485000 in chips)
+Seat 2: JOSH (390000 in chips)
+Seat 3: PABLO (650000 in chips)
+Seat 4: LI (1035060 in chips)
+Seat 5: TONI (530000 in chips)
+Seat 6: STEPHEN (420000 in chips)
+Seat 7: MARK (1870000 in chips)
+MARK: posts the ante 20000
+STEPHEN: posts small blind 10000
+MARK: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to BRIAN [8c 7s]
+Dealt to JOSH [Kh Ts]
+Dealt to PABLO [Ac 6h]
+Dealt to STEPHEN [Kc 7c]
+Dealt to MARK [Th 3h]
+BRIAN: folds
+JOSH: raises 50000 to 50000
+PABLO: folds
+LI: folds
+TONI: folds
+STEPHEN: folds
+MARK: calls 30000
+*** FLOP *** [Ah Kd Qd]
+MARK: checks
+JOSH: bets 50000
+MARK: calls 50000
+*** TURN *** [Ah Kd Qd] [9h]
+MARK: bets 125
+JOSH: raises 290000 to 290000 and is all-in
+MARK: calls 289875
+*** RIVER *** [Ah Kd Qd 9h] [Qc]
+*** SUMMARY ***
+Board [Ah Kd Qd 9h Qc]
+Seat 1: BRIAN showed [8c 7s]
+Seat 2: JOSH showed [Kh Ts]
+Seat 3: PABLO showed [Ac 6h]
+Seat 4: LI
+Seat 5: TONI
+Seat 6: STEPHEN showed [Kc 7c]
+Seat 7: MARK showed [Th 3h]
+
+PokerStars Hand #gYh2AvYra1A-0056: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 11746s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: JOSH (810000 in chips)
+Seat 2: PABLO (650000 in chips)
+Seat 3: LI (1035060 in chips)
+Seat 4: TONI (530000 in chips)
+Seat 5: STEPHEN (410000 in chips)
+Seat 6: MARK (1460000 in chips)
+Seat 7: BRIAN (485000 in chips)
+BRIAN: posts the ante 25000
+MARK: posts small blind 15000
+BRIAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to JOSH [Td 7h]
+Dealt to PABLO [9c 2d]
+Dealt to LI [Ts 2h]
+Dealt to TONI [Js 5d]
+Dealt to STEPHEN [6s 5s]
+Dealt to MARK [Ks Qs]
+Dealt to BRIAN [3s 3d]
+JOSH: folds
+PABLO: folds
+LI: folds
+TONI: folds
+STEPHEN: raises 65000 to 65000
+MARK: raises 190000 to 190000
+BRIAN: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [Td 7h]
+Seat 2: PABLO showed [9c 2d]
+Seat 3: LI showed [Ts 2h]
+Seat 4: TONI showed [Js 5d]
+Seat 5: STEPHEN showed [6s 5s]
+Seat 6: MARK showed [Ks Qs]
+Seat 7: BRIAN showed [3s 3d]
+
+PokerStars Hand #gYh2AvYra1A-0057: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 11849s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: PABLO (650000 in chips)
+Seat 2: LI (1035060 in chips)
+Seat 3: ONI (530000 in chips)
+Seat 4: STEPHEN (345000 in chips)
+Seat 5: MARK (1575000 in chips)
+Seat 6: BRIAN (435000 in chips)
+Seat 7: JOSH (810000 in chips)
+JOSH: posts the ante 25000
+BRIAN: posts small blind 15000
+JOSH: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PABLO [Ks 9d]
+Dealt to ONI [9h 6d]
+Dealt to STEPHEN [6h 4c]
+Dealt to BRIAN [7d 3c]
+Dealt to JOSH [7c 5s]
+PABLO: folds
+LI: folds
+ONI: folds
+STEPHEN: folds
+MARK: folds
+BRIAN: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Ks 9d]
+Seat 2: LI
+Seat 3: ONI showed [9h 6d]
+Seat 4: STEPHEN showed [6h 4c]
+Seat 5: MARK
+Seat 6: BRIAN showed [7d 3c]
+Seat 7: JOSH showed [7c 5s]
+
+PokerStars Hand #gYh2AvYra1A-0058: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 11896s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: LI (1035060 in chips)
+Seat 2: TONI (530000 in chips)
+Seat 3: STEPHEN (345000 in chips)
+Seat 4: MARK (1575000 in chips)
+Seat 5: BRIAN (420000 in chips)
+Seat 6: JOSH (825000 in chips)
+Seat 7: PABLO (650000 in chips)
+PABLO: posts the ante 25000
+JOSH: posts small blind 15000
+PABLO: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LI [Qh 9c]
+Dealt to TONI [As Kc]
+Dealt to STEPHEN [Ac 3s]
+Dealt to MARK [Qd 3c]
+Dealt to BRIAN [Jd 5c]
+Dealt to JOSH [Td 4d]
+Dealt to PABLO [Kh Kd]
+LI: folds
+TONI: raises 65000 to 65000
+STEPHEN: folds
+MARK: folds
+BRIAN: folds
+JOSH: folds
+PABLO: raises 175000 to 175000
+TONI: raises 530000 to 530000 and is all-in
+PABLO: calls 355000
+*** FLOP *** [6d 2d 4c]
+*** TURN *** [6d 2d 4c] [5h]
+*** RIVER *** [6d 2d 4c 5h] [9s]
+*** SUMMARY ***
+Board [6d 2d 4c 5h 9s]
+Seat 1: LI showed [Qh 9c]
+Seat 2: TONI showed [As Kc]
+Seat 3: STEPHEN showed [Ac 3s]
+Seat 4: MARK showed [Qd 3c]
+Seat 5: BRIAN showed [Jd 5c]
+Seat 6: JOSH showed [Td 4d]
+Seat 7: PABLO showed [Kh Kd]
+
+PokerStars Hand #gYh2AvYra1A-0059: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 12060s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: STEPHEN (345000 in chips)
+Seat 2: MARK (1575000 in chips)
+Seat 3: BRIAN (420000 in chips)
+Seat 4: JOSH (810000 in chips)
+Seat 5: PABLO (1195000 in chips)
+Seat 6: LI (1035060 in chips)
+LI: posts the ante 25000
+PABLO: posts small blind 15000
+LI: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ad Qh]
+Dealt to MARK [9h 9c]
+Dealt to BRIAN [8h 4s]
+Dealt to JOSH [7c 3h]
+Dealt to PABLO [4d 2d]
+Dealt to LI [5h 2h]
+STEPHEN: raises 65000 to 65000
+MARK: raises 180000 to 180000
+BRIAN: folds
+JOSH: folds
+PABLO: folds
+LI: folds
+STEPHEN: calls 115000
+*** FLOP *** [2c 4c Qc]
+STEPHEN: checks
+MARK: checks
+*** TURN *** [2c 4c Qc] [Kh]
+STEPHEN: checks
+MARK: checks
+*** SUMMARY ***
+Board [2c 4c Qc Kh]
+Seat 1: STEPHEN showed [Ad Qh]
+Seat 2: MARK showed [9h 9c]
+Seat 3: BRIAN showed [8h 4s]
+Seat 4: JOSH showed [7c 3h]
+Seat 5: PABLO showed [4d 2d]
+Seat 6: LI showed [5h 2h]
+
+PokerStars Hand #gYh2AvYra1A-0060: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 12197s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: MARK (1395000 in chips)
+Seat 2: BRIAN (420000 in chips)
+Seat 3: JOSH (810000 in chips)
+Seat 4: PABLO (1180000 in chips)
+Seat 5: LI (985060 in chips)
+Seat 6: STEPHEN (590000 in chips)
+STEPHEN: posts the ante 25000
+LI: posts small blind 15000
+STEPHEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MARK [9s 5c]
+Dealt to BRIAN [Ac 4s]
+Dealt to JOSH [Kh 3h]
+Dealt to PABLO [Kd Jd]
+Dealt to LI [Td 9h]
+Dealt to STEPHEN [Ad 9c]
+MARK: folds
+BRIAN: folds
+JOSH: calls 25000
+PABLO: calls 25000
+LI: calls 10000
+STEPHEN: checks
+STEPHEN: checks
+*** FLOP *** [6c Ks 6d]
+LI: checks
+STEPHEN: checks
+JOSH: checks
+PABLO: checks
+LI: checks
+JOSH: bets 785000 and is all-in
+PABLO: folds
+LI: folds
+STEPHEN: folds
+*** SUMMARY ***
+Board [6c Ks 6d]
+Seat 1: MARK showed [9s 5c]
+Seat 2: BRIAN showed [Ac 4s]
+Seat 3: JOSH showed [Kh 3h]
+Seat 4: PABLO showed [Kd Jd]
+Seat 5: LI showed [Td 9h]
+Seat 6: STEPHEN showed [Ad 9c]
+
+PokerStars Hand #gYh2AvYra1A-0061: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 12453s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: RIAN (420000 in chips)
+Seat 2: JOSH (910000 in chips)
+Seat 3: PABLO (1155000 in chips)
+Seat 4: LI (960000 in chips)
+Seat 5: STEPHEN (540000 in chips)
+Seat 6: MARK (1395000 in chips)
+MARK: posts the ante 25000
+STEPHEN: posts small blind 15000
+MARK: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to RIAN [Js 8d]
+Dealt to JOSH [8c 6h]
+Dealt to PABLO [Qc Ts]
+Dealt to LI [6d 4h]
+Dealt to STEPHEN [Kd Td]
+Dealt to MARK [Th 5c]
+RIAN: folds
+JOSH: folds
+PABLO: raises 50000 to 50000
+LI: folds
+STEPHEN: calls 35000
+MARK: folds
+*** FLOP *** [Ad 3d Tc]
+STEPHEN: checks
+PABLO: bets 60000
+STEPHEN: calls 60000
+*** TURN *** [Ad 3d Tc] [9c]
+STEPHEN: checks
+PABLO: bets 80000
+STEPHEN: calls 80000
+STEPHEN: checks
+PABLO: raises 280000 to 280000
+STEPHEN: folds
+*** RIVER *** [Ad 3d Tc 9c] [Qh]
+*** SUMMARY ***
+Board [Ad 3d Tc 9c Qh]
+Seat 1: RIAN showed [Js 8d]
+Seat 2: JOSH showed [8c 6h]
+Seat 3: PABLO showed [Qc Ts]
+Seat 4: LI showed [6d 4h]
+Seat 5: STEPHEN showed [Kd Td]
+Seat 6: MARK showed [Th 5c]
+
+PokerStars Hand #gYh2AvYra1A-0062: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 12636s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: JOSH (910000 in chips)
+Seat 2: PABLO (1395000 in chips)
+Seat 3: LI (960000 in chips)
+Seat 4: STEPHEN (350000 in chips)
+Seat 5: MARK (1345000 in chips)
+Seat 6: RIAN (420000 in chips)
+RIAN: posts the ante 25000
+MARK: posts small blind 15000
+RIAN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to JOSH [4c 2d]
+Dealt to PABLO [9c 7h]
+Dealt to LI [Ts 2c]
+Dealt to STEPHEN [Ks 6s]
+Dealt to MARK [9d 8d]
+Dealt to RIAN [Qs 3d]
+JOSH: folds
+PABLO: folds
+LI: folds
+STEPHEN: folds
+MARK: raises 75000 to 75000
+RIAN: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [4c 2d]
+Seat 2: PABLO showed [9c 7h]
+Seat 3: LI showed [Ts 2c]
+Seat 4: STEPHEN showed [Ks 6s]
+Seat 5: MARK showed [9d 8d]
+Seat 6: RIAN showed [Qs 3d]
+
+PokerStars Hand #gYh2AvYra1A-0063: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 12729s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: PABLO (1395000 in chips)
+Seat 2: LI (960000 in chips)
+Seat 3: STEPHEN (350000 in chips)
+Seat 4: MARK (1395000 in chips)
+Seat 5: BRIAN (370000 in chips)
+Seat 6: JOSH (910000 in chips)
+JOSH: posts the ante 25000
+BRIAN: posts small blind 15000
+JOSH: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PABLO [Th 7h]
+Dealt to LI [8s 8d]
+Dealt to STEPHEN [4s 3c]
+Dealt to MARK [6d 2d]
+Dealt to BRIAN [As 5d]
+Dealt to JOSH [Td 9c]
+PABLO: raises 50000 to 50000
+LI: calls 50000
+JOSH: calls 25000
+STEPHEN: folds
+MARK: folds
+BRIAN: folds
+*** FLOP *** [9d Jc Ad]
+JOSH: checks
+PABLO: checks
+LI: checks
+*** TURN *** [9d Jc Ad] [Tc]
+JOSH: checks
+PABLO: bets 35000
+LI: folds
+JOSH: calls 35000
+JOSH: checks
+PABLO: checks
+*** SUMMARY ***
+Board [9d Jc Ad Tc]
+Seat 1: PABLO showed [Th 7h]
+Seat 2: LI showed [8s 8d]
+Seat 3: STEPHEN showed [4s 3c]
+Seat 4: MARK showed [6d 2d]
+Seat 5: BRIAN showed [As 5d]
+Seat 6: JOSH showed [Td 9c]
+
+PokerStars Hand #gYh2AvYra1A-0064: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 13099s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: STEPHEN (350000 in chips)
+Seat 2: MARK (1695000 in chips)
+Seat 3: BRIAN (305000 in chips)
+Seat 4: JOSH (935000 in chips)
+Seat 5: PABLO (1235000 in chips)
+Seat 6: LI (860000 in chips)
+LI: posts the ante 25000
+PABLO: posts small blind 15000
+LI: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Jd 3h]
+Dealt to MARK [Ks 5h]
+Dealt to BRIAN [9d 6h]
+Dealt to JOSH [Js 3c]
+Dealt to PABLO [Tc 9c]
+Dealt to LI [Kc 7d]
+STEPHEN: folds
+MARK: folds
+BRIAN: folds
+JOSH: folds
+PABLO: raises 75000 to 75000
+LI: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Jd 3h]
+Seat 2: MARK showed [Ks 5h]
+Seat 3: BRIAN showed [9d 6h]
+Seat 4: JOSH showed [Js 3c]
+Seat 5: PABLO showed [Tc 9c]
+Seat 6: LI showed [Kc 7d]
+
+PokerStars Hand #gYh2AvYra1A-0065: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 13184s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: MARK (1695000 in chips)
+Seat 2: BRIAN (305000 in chips)
+Seat 3: JOSH (935000 in chips)
+Seat 4: PABLO (1285000 in chips)
+Seat 5: LI (810000 in chips)
+Seat 6: STEPHEN (350000 in chips)
+STEPHEN: posts the ante 25000
+LI: posts small blind 15000
+STEPHEN: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to MARK [7s 4d]
+Dealt to BRIAN [8c 3s]
+Dealt to JOSH [Jh 4s]
+Dealt to PABLO [Ah 6h]
+Dealt to LI [9d 7d]
+Dealt to STEPHEN [Kd 5s]
+MARK: folds
+BRIAN: folds
+JOSH: folds
+PABLO: raises 60000 to 60000
+LI: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: MARK showed [7s 4d]
+Seat 2: BRIAN showed [8c 3s]
+Seat 3: JOSH showed [Jh 4s]
+Seat 4: PABLO showed [Ah 6h]
+Seat 5: LI showed [9d 7d]
+Seat 6: STEPHEN showed [Kd 5s]
+
+PokerStars Hand #gYh2AvYra1A-0066: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 13269s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: RIAN (305000 in chips)
+Seat 2: JOSH (935000 in chips)
+Seat 3: PABLO (1350000 in chips)
+Seat 4: LI (795000 in chips)
+Seat 5: STEPHEN (300000 in chips)
+Seat 6: MARK (1695000 in chips)
+MARK: posts the ante 25000
+STEPHEN: posts small blind 15000
+MARK: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to RIAN [8d 4h]
+Dealt to JOSH [Ac Qs]
+Dealt to PABLO [Kc 6d]
+Dealt to STEPHEN [Ks 9h]
+Dealt to MARK [Qh Td]
+RIAN: folds
+JOSH: raises 50000 to 50000
+PABLO: folds
+LI: folds
+STEPHEN: folds
+MARK: calls 25000
+*** FLOP *** [Jc 2h 3c]
+MARK: checks
+JOSH: bets 100000
+MARK: folds
+*** SUMMARY ***
+Board [Jc 2h 3c]
+Seat 1: RIAN showed [8d 4h]
+Seat 2: JOSH showed [Ac Qs]
+Seat 3: PABLO showed [Kc 6d]
+Seat 4: LI
+Seat 5: STEPHEN showed [Ks 9h]
+Seat 6: MARK showed [Qh Td]
+
+PokerStars Hand #gYh2AvYra1A-0067: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 13461s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: PABLO (1350000 in chips)
+Seat 2: LI (735000 in chips)
+Seat 3: STEPHEN (285000 in chips)
+Seat 4: MARK (1730000 in chips)
+Seat 5: BRIAN (255000 in chips)
+Seat 6: JOSH (1025000 in chips)
+JOSH: posts the ante 25000
+BRIAN: posts small blind 15000
+JOSH: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to PABLO [8d 6h]
+Dealt to LI [Qd Qc]
+Dealt to STEPHEN [Ac 8c]
+Dealt to MARK [Td 9c]
+Dealt to BRIAN [9d 2h]
+Dealt to JOSH [6c 5c]
+PABLO: folds
+LI: raises 55000 to 55000
+STEPHEN: calls 55000
+MARK: calls 55000
+BRIAN: folds
+JOSH: calls 30000
+*** FLOP *** [8s Th 2c]
+JOSH: checks
+LI: checks
+STEPHEN: bets 100000
+MARK: calls 100000
+JOSH: folds
+LI: raises 680000 to 680000 and is all-in
+STEPHEN: calls 130000 and is all-in
+MARK: calls 580000
+*** TURN *** [8s Th 2c] [2d]
+*** RIVER *** [8s Th 2c 2d] [Jc]
+*** SUMMARY ***
+Board [8s Th 2c 2d Jc]
+Seat 1: PABLO showed [8d 6h]
+Seat 2: LI showed [Qd Qc]
+Seat 3: STEPHEN showed [Ac 8c]
+Seat 4: MARK showed [Td 9c]
+Seat 5: BRIAN showed [9d 2h]
+Seat 6: JOSH showed [6c 5c]
+
+PokerStars Hand #gYh2AvYra1A-0068: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/25000) - video 13851s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: LI (1850000 in chips)
+Seat 2: MARK (995000 in chips)
+Seat 3: BRIAN (240000 in chips)
+Seat 4: JOSH (945000 in chips)
+Seat 5: PABLO (1350000 in chips)
+PABLO: posts the ante 25000
+JOSH: posts small blind 15000
+PABLO: posts big blind 25000
+*** HOLE CARDS ***
+Dealt to LI [Jh 5d]
+Dealt to MARK [Kh 9s]
+Dealt to JOSH [Th 6h]
+Dealt to PABLO [9h 5c]
+LI: folds
+MARK: raises 50000 to 50000
+BRIAN: folds
+JOSH: folds
+PABLO: calls 25000
+*** FLOP *** [6d 4d 7c]
+PABLO: checks
+MARK: checks
+*** TURN *** [6d 4d 7c] [9c]
+PABLO: checks
+MARK: bets 100000
+PABLO: calls 100000
+PABLO: checks
+MARK: checks
+*** RIVER *** [6d 4d 7c 9c] [8c]
+*** SUMMARY ***
+Board [6d 4d 7c 9c 8c]
+Seat 1: LI showed [Jh 5d]
+Seat 2: MARK showed [Kh 9s]
+Seat 3: BRIAN
+Seat 4: JOSH showed [Th 6h]
+Seat 5: PABLO showed [9h 5c]
+
+PokerStars Hand #gYh2AvYra1A-0070: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 15935s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: BRIAN (230000 in chips)
+Seat 2: JOSH (980000 in chips)
+Seat 3: PABLO (1505000 in chips)
+Seat 4: LI (1900000 in chips)
+Seat 5: MARK (845000 in chips)
+MARK: posts the ante 30000
+LI: posts small blind 15000
+MARK: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to BRIAN [Ad 3h]
+Dealt to JOSH [Qh 3c]
+Dealt to PABLO [Ah 2c]
+Dealt to LI [9h 5d]
+Dealt to MARK [8h 7h]
+BRIAN: raises 230000 to 230000 and is all-in
+JOSH: folds
+PABLO: folds
+LI: folds
+MARK: calls 200000
+*** FLOP *** [2s 4c 6s]
+*** TURN *** [2s 4c 6s] [7s]
+*** RIVER *** [2s 4c 6s 7s] [6c]
+*** SUMMARY ***
+Board [2s 4c 6s 7s 6c]
+Seat 1: BRIAN showed [Ad 3h]
+Seat 2: JOSH showed [Qh 3c]
+Seat 3: PABLO showed [Ah 2c]
+Seat 4: LI showed [9h 5d]
+Seat 5: MARK showed [8h 7h]
+
+PokerStars Hand #gYh2AvYra1A-0071: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 16936s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: PABLO (1505000 in chips)
+Seat 2: JOSH (980000 in chips)
+Seat 3: DANNY (2045000 in chips)
+Seat 4: HEATHER (340000 in chips)
+Seat 5: JOAO (730000 in chips)
+Seat 6: JEFF (1525000 in chips)
+Seat 7: HIEN (835000 in chips)
+Seat 8: MARK (1090000 in chips)
+Seat 9: LI (1885000 in chips)
+LI: posts the ante 30000
+MARK: posts small blind 15000
+LI: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to JOSH [Tc 9s]
+Dealt to DANNY [7h 2d]
+Dealt to HEATHER [Ks 6c]
+Dealt to JOAO [Qd 7d]
+Dealt to JEFF [Td 6s]
+Dealt to HIEN [Jh 2s]
+Dealt to MARK [As 4h]
+Dealt to LI [Js 4d]
+PABLO: folds
+JOSH: folds
+DANNY: folds
+HEATHER: folds
+JOAO: folds
+JEFF: folds
+HIEN: folds
+MARK: calls 15000
+LI: checks
+*** FLOP *** [6h Qc Qh]
+MARK: checks
+LI: checks
+*** TURN *** [6h Qc Qh] [5d]
+MARK: bets 40000
+LI: folds
+*** SUMMARY ***
+Board [6h Qc Qh 5d]
+Seat 1: PABLO
+Seat 2: JOSH showed [Tc 9s]
+Seat 3: DANNY showed [7h 2d]
+Seat 4: HEATHER showed [Ks 6c]
+Seat 5: JOAO showed [Qd 7d]
+Seat 6: JEFF showed [Td 6s]
+Seat 7: HIEN showed [Jh 2s]
+Seat 8: MARK showed [As 4h]
+Seat 9: LI showed [Js 4d]
+
+PokerStars Hand #gYh2AvYra1A-0072: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 17266s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: DANNY (2045000 in chips)
+Seat 2: HEATHER (340000 in chips)
+Seat 3: JOAO (730000 in chips)
+Seat 4: JEFF (1525000 in chips)
+Seat 5: HIEN (835000 in chips)
+Seat 6: MARK (1150000 in chips)
+Seat 7: LI (2005000 in chips)
+Seat 8: PABLO (1325000 in chips)
+Seat 9: JOSH (980000 in chips)
+JOSH: posts the ante 30000
+PABLO: posts small blind 15000
+JOSH: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to DANNY [8s 8c]
+Dealt to HEATHER [7h 3c]
+Dealt to JOAO [8h 2h]
+Dealt to JEFF [Jc 3s]
+Dealt to HIEN [Th 3d]
+Dealt to MARK [6s 2d]
+Dealt to LI [Kh 8d]
+Dealt to PABLO [7c 6c]
+Dealt to JOSH [Jd 5h]
+DANNY: raises 60000 to 60000
+HEATHER: folds
+JOAO: folds
+JEFF: folds
+HIEN: folds
+MARK: folds
+LI: folds
+PABLO: calls 45000
+JOSH: calls 30000
+*** FLOP *** [Js 5s Kd]
+PABLO: checks
+JOSH: bets 80000
+DANNY: folds
+PABLO: folds
+*** SUMMARY ***
+Board [Js 5s Kd]
+Seat 1: DANNY showed [8s 8c]
+Seat 2: HEATHER showed [7h 3c]
+Seat 3: JOAO showed [8h 2h]
+Seat 4: JEFF showed [Jc 3s]
+Seat 5: HIEN showed [Th 3d]
+Seat 6: MARK showed [6s 2d]
+Seat 7: LI showed [Kh 8d]
+Seat 8: PABLO showed [7c 6c]
+Seat 9: JOSH showed [Jd 5h]
+
+PokerStars Hand #gYh2AvYra1A-0073: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 17401s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: HEATHER (340000 in chips)
+Seat 2: JOAO (730000 in chips)
+Seat 3: JEFF (1525000 in chips)
+Seat 4: HIEN (835000 in chips)
+Seat 5: MARK (1150000 in chips)
+Seat 6: LI (2005000 in chips)
+Seat 7: PABLO (1265000 in chips)
+Seat 8: JOSH (1100000 in chips)
+Seat 9: DANNY (1985000 in chips)
+DANNY: posts the ante 30000
+JOSH: posts small blind 15000
+DANNY: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HEATHER [Kh 9h]
+Dealt to JOAO [Qh 3s]
+Dealt to JEFF [Ac 8c]
+Dealt to HIEN [Qd 7h]
+Dealt to MARK [7s 6c]
+Dealt to LI [9c 5s]
+Dealt to PABLO [Kd 4c]
+Dealt to JOSH [Js 3d]
+Dealt to DANNY [Ah Tc]
+HEATHER: folds
+JOAO: folds
+JEFF: raises 60000 to 60000
+HIEN: folds
+MARK: folds
+LI: folds
+PABLO: folds
+JOSH: folds
+DANNY: calls 30000
+*** FLOP *** [Jh Td Qs]
+DANNY: checks
+JEFF: bets 45000
+DANNY: calls 45000
+*** TURN *** [Jh Td Qs] [4d]
+DANNY: checks
+JEFF: bets 140000
+DANNY: folds
+*** SUMMARY ***
+Board [Jh Td Qs 4d]
+Seat 1: HEATHER showed [Kh 9h]
+Seat 2: JOAO showed [Qh 3s]
+Seat 3: JEFF showed [Ac 8c]
+Seat 4: HIEN showed [Qd 7h]
+Seat 5: MARK showed [7s 6c]
+Seat 6: LI showed [9c 5s]
+Seat 7: PABLO showed [Kd 4c]
+Seat 8: JOSH showed [Js 3d]
+Seat 9: DANNY showed [Ah Tc]
+
+PokerStars Hand #gYh2AvYra1A-0074: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 17587s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: JOAO (730000 in chips)
+Seat 2: JEFF (1675000 in chips)
+Seat 3: HIEN (835000 in chips)
+Seat 4: MARK (1150000 in chips)
+Seat 5: LI (2005000 in chips)
+Seat 6: PABLO (1265000 in chips)
+Seat 7: JOSH (1085000 in chips)
+Seat 8: DANNY (1850000 in chips)
+Seat 9: HEATHER (340000 in chips)
+HEATHER: posts the ante 30000
+DANNY: posts small blind 15000
+HEATHER: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to JOAO [6h 5h]
+Dealt to JEFF [Kd 8d]
+Dealt to HIEN [Js 7c]
+Dealt to MARK [As 5d]
+Dealt to LI [Ah 5c]
+Dealt to PABLO [Qd 2s]
+Dealt to JOSH [Ks 9s]
+Dealt to DANNY [4c 3c]
+Dealt to HEATHER [Ac 7d]
+JOAO: folds
+JEFF: raises 60000 to 60000
+HIEN: folds
+MARK: folds
+LI: folds
+PABLO: folds
+JOSH: calls 60000
+DANNY: folds
+HEATHER: folds
+*** FLOP *** [9h Th 4h]
+JEFF: checks
+JOSH: bets 55000
+JEFF: folds
+*** SUMMARY ***
+Board [9h Th 4h]
+Seat 1: JOAO showed [6h 5h]
+Seat 2: JEFF showed [Kd 8d]
+Seat 3: HIEN showed [Js 7c]
+Seat 4: MARK showed [As 5d]
+Seat 5: LI showed [Ah 5c]
+Seat 6: PABLO showed [Qd 2s]
+Seat 7: JOSH showed [Ks 9s]
+Seat 8: DANNY showed [4c 3c]
+Seat 9: HEATHER showed [Ac 7d]
+
+PokerStars Hand #gYh2AvYra1A-0075: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 17704s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: JEFF (1615000 in chips)
+Seat 2: HIEN (835000 in chips)
+Seat 3: MARK (1150000 in chips)
+Seat 4: LI (2005000 in chips)
+Seat 5: PABLO (1265000 in chips)
+Seat 6: JOSH (1220000 in chips)
+Seat 7: DANNY (1835000 in chips)
+Seat 8: HEATHER (280000 in chips)
+Seat 9: JOAO (730000 in chips)
+JOAO: posts the ante 30000
+HEATHER: posts small blind 15000
+JOAO: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to JEFF [9d 4s]
+Dealt to HIEN [Ah Jc]
+Dealt to MARK [Tc 3h]
+Dealt to LI [Qd 7h]
+Dealt to PABLO [6s 6d]
+Dealt to JOSH [Qc 5c]
+Dealt to DANNY [9c 8h]
+Dealt to HEATHER [Td 5d]
+Dealt to JOAO [Qs 2c]
+JEFF: folds
+HIEN: calls 30000
+MARK: folds
+LI: folds
+PABLO: raises 80000 to 80000
+JOSH: folds
+DANNY: folds
+HEATHER: folds
+JOAO: folds
+HIEN: calls 50000
+*** FLOP *** [8s Js Jh]
+HIEN: checks
+PABLO: bets 125000
+HIEN: raises 250000 to 250000
+PABLO: folds
+*** SUMMARY ***
+Board [8s Js Jh]
+Seat 1: JEFF showed [9d 4s]
+Seat 2: HIEN showed [Ah Jc]
+Seat 3: MARK showed [Tc 3h]
+Seat 4: LI showed [Qd 7h]
+Seat 5: PABLO showed [6s 6d]
+Seat 6: JOSH showed [Qc 5c]
+Seat 7: DANNY showed [9c 8h]
+Seat 8: HEATHER showed [Td 5d]
+Seat 9: JOAO showed [Qs 2c]
+
+PokerStars Hand #gYh2AvYra1A-0076: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 17962s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: HIEN (1115000 in chips)
+Seat 2: MARK (1150000 in chips)
+Seat 3: LI (2005000 in chips)
+Seat 4: PABLO (1060000 in chips)
+Seat 5: JOSH (1220000 in chips)
+Seat 6: DANNY (1835000 in chips)
+Seat 7: HEATHER (265000 in chips)
+Seat 8: JOAO (670000 in chips)
+Seat 9: JEFF (1615000 in chips)
+JEFF: posts the ante 30000
+JOAO: posts small blind 15000
+JEFF: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to HIEN [Th 8h]
+Dealt to MARK [Qh 2s]
+Dealt to LI [Ts 2c]
+Dealt to PABLO [Tc 8c]
+Dealt to JOSH [9s 3s]
+Dealt to DANNY [Qd 7c]
+Dealt to HEATHER [Jd 8s]
+Dealt to JOAO [Kc 3d]
+Dealt to JEFF [Kd 7d]
+HIEN: calls 30000
+MARK: folds
+LI: folds
+PABLO: calls 30000
+JOSH: folds
+DANNY: folds
+HEATHER: folds
+JOAO: folds
+JEFF: checks
+*** FLOP *** [9h 9c Ah]
+JEFF: checks
+HIEN: bets 70000
+PABLO: folds
+JEFF: folds
+*** SUMMARY ***
+Board [9h 9c Ah]
+Seat 1: HIEN showed [Th 8h]
+Seat 2: MARK showed [Qh 2s]
+Seat 3: LI showed [Ts 2c]
+Seat 4: PABLO showed [Tc 8c]
+Seat 5: JOSH showed [9s 3s]
+Seat 6: DANNY showed [Qd 7c]
+Seat 7: HEATHER showed [Jd 8s]
+Seat 8: JOAO showed [Kc 3d]
+Seat 9: JEFF showed [Kd 7d]
+
+PokerStars Hand #gYh2AvYra1A-0077: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 18087s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: MARK (1150000 in chips)
+Seat 2: LI (2005000 in chips)
+Seat 3: PABLO (1030000 in chips)
+Seat 4: JOSH (1220000 in chips)
+Seat 5: DANNY (1835000 in chips)
+Seat 6: HEATHER (265000 in chips)
+Seat 7: JOAO (655000 in chips)
+Seat 8: JEFF (1555000 in chips)
+Seat 9: HIEN (1220000 in chips)
+HIEN: posts the ante 30000
+JEFF: posts small blind 15000
+HIEN: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to MARK [Qs 8d]
+Dealt to LI [Jh 7c]
+Dealt to PABLO [5d 3s]
+Dealt to JOSH [Qd 9c]
+Dealt to DANNY [Qh Qc]
+Dealt to HEATHER [7d 2c]
+Dealt to JOAO [5h 5c]
+Dealt to JEFF [8c 3d]
+Dealt to HIEN [6d 4d]
+MARK: folds
+LI: folds
+PABLO: folds
+JOSH: folds
+DANNY: raises 60000 to 60000
+HEATHER: folds
+JOAO: folds
+JEFF: folds
+HIEN: calls 30000
+*** FLOP *** [4s Js 9h]
+HIEN: checks
+DANNY: bets 110000
+HIEN: folds
+*** SUMMARY ***
+Board [4s Js 9h]
+Seat 1: MARK showed [Qs 8d]
+Seat 2: LI showed [Jh 7c]
+Seat 3: PABLO showed [5d 3s]
+Seat 4: JOSH showed [Qd 9c]
+Seat 5: DANNY showed [Qh Qc]
+Seat 6: HEATHER showed [7d 2c]
+Seat 7: JOAO showed [5h 5c]
+Seat 8: JEFF showed [8c 3d]
+Seat 9: HIEN showed [6d 4d]
+
+PokerStars Hand #gYh2AvYra1A-0078: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 18246s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: LI (2005000 in chips)
+Seat 2: PABLO (1030000 in chips)
+Seat 3: JOSH (1220000 in chips)
+Seat 4: DANNY (1940000 in chips)
+Seat 5: HEATHER (265000 in chips)
+Seat 6: JOAO (655000 in chips)
+Seat 7: JEFF (1540000 in chips)
+Seat 8: HIEN (1130000 in chips)
+Seat 9: MARK (1150000 in chips)
+MARK: posts the ante 30000
+HIEN: posts small blind 15000
+MARK: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to LI [Kc 3d]
+Dealt to PABLO [Ah 3s]
+Dealt to JOSH [Qd 9s]
+Dealt to DANNY [2h 2c]
+Dealt to HEATHER [Qs 7c]
+Dealt to JOAO [5s 5c]
+Dealt to JEFF [9c 8h]
+Dealt to HIEN [Th Td]
+Dealt to MARK [Ac Kh]
+LI: folds
+PABLO: folds
+JOSH: folds
+DANNY: raises 60000 to 60000
+HEATHER: folds
+JOAO: folds
+JEFF: folds
+HIEN: calls 45000
+MARK: raises 330000 to 330000
+DANNY: folds
+HIEN: folds
+*** SUMMARY ***
+Seat 1: LI showed [Kc 3d]
+Seat 2: PABLO showed [Ah 3s]
+Seat 3: JOSH showed [Qd 9s]
+Seat 4: DANNY showed [2h 2c]
+Seat 5: HEATHER showed [Qs 7c]
+Seat 6: JOAO showed [5s 5c]
+Seat 7: JEFF showed [9c 8h]
+Seat 8: HIEN showed [Th Td]
+Seat 9: MARK showed [Ac Kh]
+
+PokerStars Hand #gYh2AvYra1A-0079: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 18461s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: PABLO (1030000 in chips)
+Seat 2: JOSH (1220000 in chips)
+Seat 3: DANNY (1880000 in chips)
+Seat 4: HEATHER (265000 in chips)
+Seat 5: JOAO (655000 in chips)
+Seat 6: JEFF (1540000 in chips)
+Seat 7: HIEN (1070000 in chips)
+Seat 8: MARK (1270000 in chips)
+Seat 9: LI (2005000 in chips)
+LI: posts the ante 30000
+MARK: posts small blind 15000
+LI: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to PABLO [Jh Jd]
+Dealt to DANNY [9h 3h]
+Dealt to HEATHER [Qc 7h]
+Dealt to JOAO [Qd 8s]
+Dealt to JEFF [Ad 6d]
+Dealt to HIEN [Tc 9c]
+Dealt to MARK [9d 7s]
+Dealt to LI [7c 4c]
+PABLO: raises 60000 to 60000
+JOSH: folds
+DANNY: folds
+HEATHER: folds
+JOAO: folds
+JEFF: raises 180000 to 180000
+HIEN: folds
+MARK: folds
+LI: folds
+PABLO: calls 120000
+*** FLOP *** [8c 2s 6c]
+PABLO: checks
+JEFF: checks
+*** TURN *** [8c 2s 6c] [Ts]
+PABLO: checks
+JEFF: bets 120000
+PABLO: raises 525000 to 525000
+JEFF: folds
+*** SUMMARY ***
+Board [8c 2s 6c Ts]
+Seat 1: PABLO showed [Jh Jd]
+Seat 2: JOSH
+Seat 3: DANNY showed [9h 3h]
+Seat 4: HEATHER showed [Qc 7h]
+Seat 5: JOAO showed [Qd 8s]
+Seat 6: JEFF showed [Ad 6d]
+Seat 7: HIEN showed [Tc 9c]
+Seat 8: MARK showed [9d 7s]
+Seat 9: LI showed [7c 4c]
+
+PokerStars Hand #gYh2AvYra1A-0080: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 18709s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: JOSH (1220000 in chips)
+Seat 2: DANNY (1880000 in chips)
+Seat 3: HEATHER (265000 in chips)
+Seat 4: JOAO (655000 in chips)
+Seat 5: JEFF (1240000 in chips)
+Seat 6: HIEN (1070000 in chips)
+Seat 7: MARK (1255000 in chips)
+Seat 8: LI (1945000 in chips)
+Seat 9: PABLO (1405000 in chips)
+PABLO: posts the ante 30000
+LI: posts small blind 15000
+PABLO: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to JOSH [Jd Th]
+Dealt to DANNY [9s 5h]
+Dealt to HEATHER [Ac 9d]
+Dealt to JOAO [Qh 7c]
+Dealt to JEFF [Js 4c]
+Dealt to HIEN [Kd 2c]
+Dealt to MARK [4d 3h]
+Dealt to LI [Qd 7s]
+Dealt to PABLO [9c 6h]
+JOSH: raises 100000 to 100000
+DANNY: folds
+HEATHER: folds
+JOAO: folds
+JEFF: folds
+HIEN: folds
+MARK: folds
+LI: folds
+PABLO: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [Jd Th]
+Seat 2: DANNY showed [9s 5h]
+Seat 3: HEATHER showed [Ac 9d]
+Seat 4: JOAO showed [Qh 7c]
+Seat 5: JEFF showed [Js 4c]
+Seat 6: HIEN showed [Kd 2c]
+Seat 7: MARK showed [4d 3h]
+Seat 8: LI showed [Qd 7s]
+Seat 9: PABLO showed [9c 6h]
+
+PokerStars Hand #gYh2AvYra1A-0081: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 18803s
+Table 'bestbet_blue' 9-max Seat #7 is the button
+Seat 1: DANNY (1880000 in chips)
+Seat 2: HEATHER (265000 in chips)
+Seat 3: JOAO (655000 in chips)
+Seat 4: JEFF (1240000 in chips)
+Seat 5: HIEN (1070000 in chips)
+Seat 6: MARK (1255000 in chips)
+Seat 7: LI (1930000 in chips)
+Seat 8: PABLO (1345000 in chips)
+Seat 9: JOSH (1295000 in chips)
+JOSH: posts the ante 30000
+PABLO: posts small blind 15000
+JOSH: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to DANNY [Jh 7d]
+Dealt to HEATHER [Js 9c]
+Dealt to JOAO [Jc 4c]
+Dealt to JEFF [Qs 5s]
+Dealt to HIEN [7h 7c]
+Dealt to MARK [3c 2h]
+Dealt to LI [6h 5d]
+Dealt to PABLO [Ks Td]
+Dealt to JOSH [Qc 8s]
+DANNY: folds
+HEATHER: raises 265000 to 265000 and is all-in
+JOAO: folds
+JEFF: folds
+HIEN: calls 265000
+MARK: folds
+LI: folds
+PABLO: folds
+JOSH: folds
+*** FLOP *** [5c 5h Ts]
+*** TURN *** [5c 5h Ts] [Th]
+*** SUMMARY ***
+Board [5c 5h Ts Th]
+Seat 1: DANNY showed [Jh 7d]
+Seat 2: HEATHER showed [Js 9c]
+Seat 3: JOAO showed [Jc 4c]
+Seat 4: JEFF showed [Qs 5s]
+Seat 5: HIEN showed [7h 7c]
+Seat 6: MARK showed [3c 2h]
+Seat 7: LI showed [6h 5d]
+Seat 8: PABLO showed [Ks Td]
+Seat 9: JOSH showed [Qc 8s]
+
+PokerStars Hand #gYh2AvYra1A-0082: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 18931s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: JOAO (655000 in chips)
+Seat 2: JEFF (1240000 in chips)
+Seat 3: HIEN (1410000 in chips)
+Seat 4: MARK (1255000 in chips)
+Seat 5: LI (1930000 in chips)
+Seat 6: PABLO (1330000 in chips)
+Seat 7: JOSH (1235000 in chips)
+Seat 8: DANNY (1880000 in chips)
+DANNY: posts the ante 30000
+JOSH: posts small blind 15000
+DANNY: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to JOAO [Jh 2s]
+Dealt to JEFF [Kd 6s]
+Dealt to HIEN [6h 2d]
+Dealt to MARK [Jd 8h]
+Dealt to LI [3d 3c]
+Dealt to PABLO [7d 4h]
+Dealt to JOSH [Qs Qc]
+Dealt to DANNY [Kh 6c]
+JOAO: folds
+JEFF: folds
+HIEN: folds
+MARK: folds
+LI: raises 60000 to 60000
+PABLO: folds
+JOSH: raises 215000 to 215000
+DANNY: folds
+LI: calls 155000
+*** FLOP *** [2h 5d 4d]
+JOSH: bets 1020000 and is all-in
+LI: folds
+*** SUMMARY ***
+Board [2h 5d 4d]
+Seat 1: JOAO showed [Jh 2s]
+Seat 2: JEFF showed [Kd 6s]
+Seat 3: HIEN showed [6h 2d]
+Seat 4: MARK showed [Jd 8h]
+Seat 5: LI showed [3d 3c]
+Seat 6: PABLO showed [7d 4h]
+Seat 7: JOSH showed [Qs Qc]
+Seat 8: DANNY showed [Kh 6c]
+
+PokerStars Hand #gYh2AvYra1A-0083: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (15000/30000) - video 19182s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: JEFF (1240000 in chips)
+Seat 2: HIEN (1410000 in chips)
+Seat 3: MARK (1255000 in chips)
+Seat 4: LI (1715000 in chips)
+Seat 5: PABLO (1330000 in chips)
+Seat 6: JOSH (1510000 in chips)
+Seat 7: DANNY (1820000 in chips)
+Seat 8: JOAO (655000 in chips)
+JOAO: posts the ante 30000
+DANNY: posts small blind 15000
+JOAO: posts big blind 30000
+*** HOLE CARDS ***
+Dealt to JEFF [6c 5s]
+Dealt to HIEN [7c 6s]
+Dealt to MARK [Jc 4c]
+Dealt to LI [Ac 4s]
+Dealt to PABLO [Js Td]
+Dealt to JOSH [Kh 9c]
+Dealt to DANNY [Jd 9s]
+Dealt to JOAO [Ks 2h]
+JEFF: folds
+HIEN: calls 30000
+MARK: folds
+LI: folds
+PABLO: calls 30000
+JOSH: folds
+DANNY: calls 15000
+JOAO: checks
+*** FLOP *** [Ah 4d Jh]
+DANNY: checks
+JOAO: checks
+HIEN: bets 75000
+PABLO: calls 75000
+DANNY: folds
+JOAO: folds
+*** TURN *** [Ah 4d Jh] [3h]
+HIEN: bets 125000
+PABLO: calls 125000
+HIEN: checks
+*** RIVER *** [Ah 4d Jh 3h] [Qd]
+*** SUMMARY ***
+Board [Ah 4d Jh 3h Qd]
+Seat 1: JEFF showed [6c 5s]
+Seat 2: HIEN showed [7c 6s]
+Seat 3: MARK showed [Jc 4c]
+Seat 4: LI showed [Ac 4s]
+Seat 5: PABLO showed [Js Td]
+Seat 6: JOSH showed [Kh 9c]
+Seat 7: DANNY showed [Jd 9s]
+Seat 8: JOAO showed [Ks 2h]
+
+PokerStars Hand #gYh2AvYra1A-0084: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 19382s
+Table 'bestbet_blue' 9-max Seat #6 is the button
+Seat 1: HIEN (1180000 in chips)
+Seat 2: MARK (1255000 in chips)
+Seat 3: LI (1715000 in chips)
+Seat 4: PABLO (1650000 in chips)
+Seat 5: JOSH (1510000 in chips)
+Seat 6: DANNY (1790000 in chips)
+Seat 7: JOAO (595000 in chips)
+Seat 8: JEFF (1240000 in chips)
+JEFF: posts the ante 40000
+JOAO: posts small blind 20000
+JEFF: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HIEN [6h 4s]
+Dealt to MARK [Qs Qd]
+Dealt to LI [8c 3c]
+Dealt to PABLO [Ad Kh]
+Dealt to JOSH [9d 8h]
+Dealt to DANNY [Th 6c]
+Dealt to JOAO [Kc 6s]
+Dealt to JEFF [8s 7c]
+HIEN: folds
+MARK: raises 80000 to 80000
+LI: folds
+PABLO: raises 240000 to 240000
+JOSH: folds
+DANNY: folds
+JOAO: folds
+JEFF: folds
+MARK: raises 425000 to 425000
+PABLO: raises 1650000 to 1650000 and is all-in
+MARK: calls 830000 and is all-in
+*** FLOP *** [5h 7s 2d]
+*** TURN *** [5h 7s 2d] [Ac]
+*** RIVER *** [5h 7s 2d Ac] [9c]
+*** SUMMARY ***
+Board [5h 7s 2d Ac 9c]
+Seat 1: HIEN showed [6h 4s]
+Seat 2: MARK showed [Qs Qd]
+Seat 3: LI showed [8c 3c]
+Seat 4: PABLO showed [Ad Kh]
+Seat 5: JOSH showed [9d 8h]
+Seat 6: DANNY showed [Th 6c]
+Seat 7: JOAO showed [Kc 6s]
+Seat 8: JEFF showed [8s 7c]
+
+PokerStars Hand #gYh2AvYra1A-0085: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 19614s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: LI (1715000 in chips)
+Seat 2: PABLO (3005000 in chips)
+Seat 3: JOSH (1510000 in chips)
+Seat 4: DANNY (1790000 in chips)
+Seat 5: JOAO (575000 in chips)
+Seat 6: JEFF (1160000 in chips)
+Seat 7: HIEN (1180000 in chips)
+HIEN: posts the ante 40000
+JEFF: posts small blind 20000
+HIEN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LI [6c 5c]
+Dealt to PABLO [Ad 7c]
+Dealt to JOSH [9c 2h]
+Dealt to DANNY [Qh 3s]
+Dealt to JOAO [8c 2d]
+Dealt to JEFF [9h 8d]
+Dealt to HIEN [Jc Th]
+LI: folds
+PABLO: raises 80000 to 80000
+JOSH: folds
+DANNY: folds
+JOAO: folds
+JEFF: folds
+HIEN: calls 40000
+*** FLOP *** [6h 8h 4s]
+HIEN: checks
+PABLO: bets 90000
+HIEN: folds
+*** SUMMARY ***
+Board [6h 8h 4s]
+Seat 1: LI showed [6c 5c]
+Seat 2: PABLO showed [Ad 7c]
+Seat 3: JOSH showed [9c 2h]
+Seat 4: DANNY showed [Qh 3s]
+Seat 5: JOAO showed [8c 2d]
+Seat 6: JEFF showed [9h 8d]
+Seat 7: HIEN showed [Jc Th]
+
+PokerStars Hand #gYh2AvYra1A-0086: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 19707s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: PABLO (3145000 in chips)
+Seat 2: JOSH (1510000 in chips)
+Seat 3: DANNY (1790000 in chips)
+Seat 4: JOAO (575000 in chips)
+Seat 5: JEFF (1140000 in chips)
+Seat 6: HIEN (1060000 in chips)
+Seat 7: LI (1715000 in chips)
+LI: posts the ante 40000
+HIEN: posts small blind 20000
+LI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PABLO [Jd 3h]
+Dealt to JOSH [Kd 8d]
+Dealt to DANNY [7d 4s]
+Dealt to JOAO [9s 3s]
+Dealt to JEFF [Jc 8h]
+Dealt to HIEN [Tc 4h]
+Dealt to LI [Ac Qd]
+PABLO: folds
+JOSH: raises 150000 to 150000
+DANNY: folds
+JOAO: folds
+JEFF: folds
+HIEN: folds
+LI: calls 110000
+*** FLOP *** [7h Td 6d]
+LI: checks
+JOSH: bets 275000
+LI: folds
+*** SUMMARY ***
+Board [7h Td 6d]
+Seat 1: PABLO showed [Jd 3h]
+Seat 2: JOSH showed [Kd 8d]
+Seat 3: DANNY showed [7d 4s]
+Seat 4: JOAO showed [9s 3s]
+Seat 5: JEFF showed [Jc 8h]
+Seat 6: HIEN showed [Tc 4h]
+Seat 7: LI showed [Ac Qd]
+
+PokerStars Hand #gYh2AvYra1A-0087: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 19829s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: JOSH (1720000 in chips)
+Seat 2: DANNY (1790000 in chips)
+Seat 3: JOAO (575000 in chips)
+Seat 4: JEFF (1140000 in chips)
+Seat 5: HIEN (1040000 in chips)
+Seat 6: LI (1525000 in chips)
+Seat 7: PABLO (3145000 in chips)
+PABLO: posts the ante 40000
+LI: posts small blind 20000
+PABLO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JOSH [9d 8h]
+Dealt to DANNY [Kc 3h]
+Dealt to JOAO [Qd 7h]
+Dealt to JEFF [Th 3d]
+Dealt to HIEN [Ah 5d]
+Dealt to LI [9h 4d]
+Dealt to PABLO [Jc 7c]
+JOSH: folds
+DANNY: folds
+JOAO: folds
+JEFF: folds
+HIEN: folds
+LI: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [9d 8h]
+Seat 2: DANNY showed [Kc 3h]
+Seat 3: JOAO showed [Qd 7h]
+Seat 4: JEFF showed [Th 3d]
+Seat 5: HIEN showed [Ah 5d]
+Seat 6: LI showed [9h 4d]
+Seat 7: PABLO showed [Jc 7c]
+
+PokerStars Hand #gYh2AvYra1A-0088: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 19887s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: DANNY (1790000 in chips)
+Seat 2: JOAO (575000 in chips)
+Seat 3: JEFF (1140000 in chips)
+Seat 4: HIEN (1040000 in chips)
+Seat 5: LI (1505000 in chips)
+Seat 6: PABLO (3165000 in chips)
+Seat 7: JOSH (1720000 in chips)
+JOSH: posts the ante 40000
+PABLO: posts small blind 20000
+JOSH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to DANNY [Jd 7h]
+Dealt to JOAO [Ks 6c]
+Dealt to JEFF [3h 2s]
+Dealt to HIEN [Kc 2c]
+Dealt to LI [Jc 9s]
+Dealt to PABLO [7d 2h]
+DANNY: folds
+JOAO: folds
+JEFF: folds
+HIEN: folds
+LI: folds
+PABLO: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Jd 7h]
+Seat 2: JOAO showed [Ks 6c]
+Seat 3: JEFF showed [3h 2s]
+Seat 4: HIEN showed [Kc 2c]
+Seat 5: LI showed [Jc 9s]
+Seat 6: PABLO showed [7d 2h]
+Seat 7: JOSH
+
+PokerStars Hand #gYh2AvYra1A-0089: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 19951s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: JOAO (575000 in chips)
+Seat 2: JEFF (1140000 in chips)
+Seat 3: HIEN (1040000 in chips)
+Seat 4: LI (1505000 in chips)
+Seat 5: PABLO (3145000 in chips)
+Seat 6: JOSH (1740000 in chips)
+Seat 7: DANNY (1790000 in chips)
+DANNY: posts the ante 40000
+JOSH: posts small blind 20000
+DANNY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JOAO [Js 6h]
+Dealt to JEFF [9s 9c]
+Dealt to HIEN [9d 4d]
+Dealt to LI [Qc 9h]
+Dealt to PABLO [Ad Qh]
+Dealt to JOSH [4c 3d]
+Dealt to DANNY [5d 5c]
+JOAO: folds
+JEFF: raises 80000 to 80000
+HIEN: folds
+LI: folds
+PABLO: raises 275000 to 275000
+JOSH: folds
+DANNY: folds
+JEFF: folds
+*** SUMMARY ***
+Seat 1: JOAO showed [Js 6h]
+Seat 2: JEFF showed [9s 9c]
+Seat 3: HIEN showed [9d 4d]
+Seat 4: LI showed [Qc 9h]
+Seat 5: PABLO showed [Ad Qh]
+Seat 6: JOSH showed [4c 3d]
+Seat 7: DANNY showed [5d 5c]
+
+PokerStars Hand #gYh2AvYra1A-0090: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 20099s
+Table 'bestbet_blue' 9-max Seat #5 is the button
+Seat 1: JEFF (1060000 in chips)
+Seat 2: HIEN (1040000 in chips)
+Seat 3: LI (1505000 in chips)
+Seat 4: PABLO (3325000 in chips)
+Seat 5: JOSH (1720000 in chips)
+Seat 6: DANNY (1710000 in chips)
+Seat 7: JOAO (575000 in chips)
+JOAO: posts the ante 40000
+DANNY: posts small blind 20000
+JOAO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JEFF [Td 9d]
+Dealt to LI [8d 2c]
+Dealt to PABLO [Ac Js]
+Dealt to JOSH [Jd 3c]
+Dealt to DANNY [6d 4d]
+Dealt to JOAO [Ah 6c]
+JEFF: raises 80000 to 80000
+HIEN: folds
+LI: folds
+PABLO: calls 80000
+JOSH: folds
+DANNY: folds
+JOAO: folds
+*** FLOP *** [8c 8h Jc]
+JEFF: bets 65000
+PABLO: calls 65000
+*** TURN *** [8c 8h Jc] [9h]
+JEFF: checks
+PABLO: bets 3180000 and is all-in
+JEFF: calls 915000 and is all-in
+*** SUMMARY ***
+Board [8c 8h Jc 9h]
+Seat 1: JEFF showed [Td 9d]
+Seat 2: HIEN
+Seat 3: LI showed [8d 2c]
+Seat 4: PABLO showed [Ac Js]
+Seat 5: JOSH showed [Jd 3c]
+Seat 6: DANNY showed [6d 4d]
+Seat 7: JOAO showed [Ah 6c]
+
+PokerStars Hand #gYh2AvYra1A-0091: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 20350s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: LI (1505000 in chips)
+Seat 2: PABLO (4485000 in chips)
+Seat 3: JOSH (1720000 in chips)
+Seat 4: DANNY (1690000 in chips)
+Seat 5: JOAO (495000 in chips)
+Seat 6: HIEN (1040000 in chips)
+HIEN: posts the ante 40000
+JOAO: posts small blind 20000
+HIEN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LI [9s 9h]
+Dealt to PABLO [Jd 7c]
+Dealt to JOSH [6s 4h]
+Dealt to DANNY [6h 6d]
+Dealt to JOAO [Js 2s]
+Dealt to HIEN [As Ks]
+LI: raises 80000 to 80000
+PABLO: folds
+JOSH: folds
+DANNY: calls 80000
+JOAO: folds
+HIEN: raises 300000 to 300000
+LI: folds
+DANNY: calls 220000
+*** FLOP *** [2h 3s Td]
+HIEN: bets 700000 and is all-in
+DANNY: folds
+*** SUMMARY ***
+Board [2h 3s Td]
+Seat 1: LI showed [9s 9h]
+Seat 2: PABLO showed [Jd 7c]
+Seat 3: JOSH showed [6s 4h]
+Seat 4: DANNY showed [6h 6d]
+Seat 5: JOAO showed [Js 2s]
+Seat 6: HIEN showed [As Ks]
+
+PokerStars Hand #gYh2AvYra1A-0092: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 20538s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: PABLO (4485000 in chips)
+Seat 2: JOSH (1720000 in chips)
+Seat 3: DANNY (1390000 in chips)
+Seat 4: JOAO (475000 in chips)
+Seat 5: HIEN (1440000 in chips)
+Seat 6: LI (1425000 in chips)
+LI: posts the ante 40000
+HIEN: posts small blind 20000
+LI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PABLO [7s 4c]
+Dealt to JOSH [Qh 9h]
+Dealt to DANNY [Jh 5h]
+Dealt to JOAO [Jd 4s]
+Dealt to HIEN [Kd 6d]
+Dealt to LI [Qs 8s]
+PABLO: folds
+JOSH: raises 105000 to 105000
+DANNY: folds
+JOAO: folds
+HIEN: folds
+LI: calls 65000
+*** FLOP *** [8c 7h 4h]
+LI: checks
+JOSH: bets 250000
+LI: calls 250000
+*** TURN *** [8c 7h 4h] [Kc]
+LI: checks
+JOSH: checks
+*** RIVER *** [8c 7h 4h Kc] [9c]
+*** SUMMARY ***
+Board [8c 7h 4h Kc 9c]
+Seat 1: PABLO showed [7s 4c]
+Seat 2: JOSH showed [Qh 9h]
+Seat 3: DANNY showed [Jh 5h]
+Seat 4: JOAO showed [Jd 4s]
+Seat 5: HIEN showed [Kd 6d]
+Seat 6: LI showed [Qs 8s]
+
+PokerStars Hand #gYh2AvYra1A-0093: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 20683s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: JOSH (2135000 in chips)
+Seat 2: DANNY (1390000 in chips)
+Seat 3: JOAO (475000 in chips)
+Seat 4: HIEN (1420000 in chips)
+Seat 5: LI (1030000 in chips)
+Seat 6: PABLO (4485000 in chips)
+PABLO: posts the ante 40000
+LI: posts small blind 20000
+PABLO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JOSH [Tc 8d]
+Dealt to DANNY [5c 2c]
+Dealt to JOAO [9s 7s]
+Dealt to HIEN [Ts 5s]
+Dealt to LI [As 3d]
+Dealt to PABLO [6c 2h]
+JOSH: folds
+DANNY: folds
+JOAO: folds
+HIEN: folds
+LI: calls 20000
+PABLO: checks
+*** FLOP *** [7h Jd Ac]
+LI: bets 50000
+PABLO: folds
+*** SUMMARY ***
+Board [7h Jd Ac]
+Seat 1: JOSH showed [Tc 8d]
+Seat 2: DANNY showed [5c 2c]
+Seat 3: JOAO showed [9s 7s]
+Seat 4: HIEN showed [Ts 5s]
+Seat 5: LI showed [As 3d]
+Seat 6: PABLO showed [6c 2h]
+
+PokerStars Hand #gYh2AvYra1A-0094: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 20789s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: DANNY (1390000 in chips)
+Seat 2: JOAO (475000 in chips)
+Seat 3: HIEN (1420000 in chips)
+Seat 4: LI (1110000 in chips)
+Seat 5: PABLO (4405000 in chips)
+Seat 6: JOSH (2135000 in chips)
+JOSH: posts the ante 40000
+PABLO: posts small blind 20000
+JOSH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to DANNY [Ah 4d]
+Dealt to JOAO [Jc 6h]
+Dealt to HIEN [Ac 2d]
+Dealt to LI [Qh Js]
+Dealt to PABLO [Jd 5h]
+Dealt to JOSH [6s 2h]
+DANNY: folds
+JOAO: folds
+HIEN: folds
+LI: raises 80000 to 80000
+PABLO: folds
+JOSH: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Ah 4d]
+Seat 2: JOAO showed [Jc 6h]
+Seat 3: HIEN showed [Ac 2d]
+Seat 4: LI showed [Qh Js]
+Seat 5: PABLO showed [Jd 5h]
+Seat 6: JOSH showed [6s 2h]
+
+PokerStars Hand #gYh2AvYra1A-0095: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 20856s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: JOAO (475000 in chips)
+Seat 2: HIEN (1420000 in chips)
+Seat 3: LI (1210000 in chips)
+Seat 4: PABLO (4385000 in chips)
+Seat 5: JOSH (2055000 in chips)
+Seat 6: DANNY (1390000 in chips)
+DANNY: posts the ante 40000
+JOSH: posts small blind 20000
+DANNY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JOAO [Jd Td]
+Dealt to HIEN [Qd 8s]
+Dealt to LI [Ah Kd]
+Dealt to PABLO [Js 5s]
+Dealt to JOSH [Qc Th]
+Dealt to DANNY [Ad 5c]
+JOAO: raises 80000 to 80000
+HIEN: folds
+LI: raises 350000 to 350000
+PABLO: folds
+JOSH: folds
+DANNY: folds
+JOAO: folds
+*** SUMMARY ***
+Seat 1: JOAO showed [Jd Td]
+Seat 2: HIEN showed [Qd 8s]
+Seat 3: LI showed [Ah Kd]
+Seat 4: PABLO showed [Js 5s]
+Seat 5: JOSH showed [Qc Th]
+Seat 6: DANNY showed [Ad 5c]
+
+PokerStars Hand #gYh2AvYra1A-0096: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 21018s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: HIEN (1420000 in chips)
+Seat 2: LI (1390000 in chips)
+Seat 3: PABLO (4385000 in chips)
+Seat 4: JOSH (2035000 in chips)
+Seat 5: DANNY (1310000 in chips)
+Seat 6: JOAO (395000 in chips)
+JOAO: posts the ante 40000
+DANNY: posts small blind 20000
+JOAO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HIEN [Kd Qd]
+Dealt to LI [6h 3s]
+Dealt to PABLO [Ad Ac]
+Dealt to JOSH [8d 7h]
+Dealt to DANNY [Jh 4h]
+Dealt to JOAO [Qh Qc]
+HIEN: calls 40000
+LI: folds
+PABLO: raises 125000 to 125000
+JOSH: folds
+DANNY: folds
+JOAO: raises 355000 to 355000 and is all-in
+HIEN: folds
+PABLO: calls 230000
+*** FLOP *** [7s Ts 3d]
+*** TURN *** [7s Ts 3d] [4s]
+*** RIVER *** [7s Ts 3d 4s] [6c]
+*** SUMMARY ***
+Board [7s Ts 3d 4s 6c]
+Seat 1: HIEN showed [Kd Qd]
+Seat 2: LI showed [6h 3s]
+Seat 3: PABLO showed [Ad Ac]
+Seat 4: JOSH showed [8d 7h]
+Seat 5: DANNY showed [Jh 4h]
+Seat 6: JOAO showed [Qh Qc]
+
+PokerStars Hand #gYh2AvYra1A-0097: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 21238s
+Table 'bestbet_blue' 9-max Seat #4 is the button
+Seat 1: LI (1390000 in chips)
+Seat 2: PABLO (4840000 in chips)
+Seat 3: JOSH (2035000 in chips)
+Seat 4: DANNY (1290000 in chips)
+Seat 5: HIEN (1380000 in chips)
+HIEN: posts the ante 40000
+HIEN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to LI [Ah 5d]
+Dealt to PABLO [6d 2c]
+Dealt to JOSH [8c 7c]
+Dealt to DANNY [Ks 6h]
+Dealt to HIEN [7h 5h]
+LI: folds
+PABLO: folds
+JOSH: calls 40000
+DANNY: folds
+HIEN: checks
+*** FLOP *** [Jh 7d 5c]
+HIEN: bets 75000
+JOSH: calls 75000
+*** TURN *** [Jh 7d 5c] [2s]
+HIEN: bets 250000
+JOSH: folds
+*** SUMMARY ***
+Board [Jh 7d 5c 2s]
+Seat 1: LI showed [Ah 5d]
+Seat 2: PABLO showed [6d 2c]
+Seat 3: JOSH showed [8c 7c]
+Seat 4: DANNY showed [Ks 6h]
+Seat 5: HIEN showed [7h 5h]
+
+PokerStars Hand #gYh2AvYra1A-0098: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 21369s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: PABLO (4840000 in chips)
+Seat 2: JOSH (1920000 in chips)
+Seat 3: DANNY (1290000 in chips)
+Seat 4: HIEN (1495000 in chips)
+Seat 5: LI (1390000 in chips)
+LI: posts the ante 40000
+HIEN: posts small blind 20000
+LI: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to PABLO [Jd 6d]
+Dealt to JOSH [Ad Qc]
+Dealt to DANNY [9c 8h]
+Dealt to HIEN [4d 2h]
+Dealt to LI [9h 8c]
+PABLO: folds
+JOSH: calls 40000
+DANNY: folds
+HIEN: folds
+LI: checks
+*** FLOP *** [8s 2c 7c]
+LI: checks
+JOSH: bets 125000
+LI: calls 125000
+*** TURN *** [8s 2c 7c] [3s]
+LI: checks
+JOSH: checks
+*** RIVER *** [8s 2c 7c 3s] [9s]
+*** SUMMARY ***
+Board [8s 2c 7c 3s 9s]
+Seat 1: PABLO showed [Jd 6d]
+Seat 2: JOSH showed [Ad Qc]
+Seat 3: DANNY showed [9c 8h]
+Seat 4: HIEN showed [4d 2h]
+Seat 5: LI showed [9h 8c]
+
+PokerStars Hand #gYh2AvYra1A-0099: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 21490s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: JOSH (1755000 in chips)
+Seat 2: DANNY (1290000 in chips)
+Seat 3: HIEN (1475000 in chips)
+Seat 4: LI (1575000 in chips)
+Seat 5: PABLO (4840000 in chips)
+PABLO: posts the ante 40000
+LI: posts small blind 20000
+PABLO: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JOSH [6h 4d]
+Dealt to DANNY [Jh Jd]
+Dealt to HIEN [Qd 8h]
+Dealt to LI [Qc 6d]
+Dealt to PABLO [8s 4c]
+JOSH: folds
+DANNY: raises 80000 to 80000
+HIEN: folds
+LI: folds
+PABLO: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [6h 4d]
+Seat 2: DANNY showed [Jh Jd]
+Seat 3: HIEN showed [Qd 8h]
+Seat 4: LI showed [Qc 6d]
+Seat 5: PABLO showed [8s 4c]
+
+PokerStars Hand #gYh2AvYra1A-0100: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 21551s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: DANNY (1390000 in chips)
+Seat 2: HIEN (1475000 in chips)
+Seat 3: LI (1555000 in chips)
+Seat 4: PABLO (4760000 in chips)
+Seat 5: JOSH (1755000 in chips)
+JOSH: posts the ante 40000
+PABLO: posts small blind 20000
+JOSH: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to DANNY [8d 2s]
+Dealt to HIEN [6h 6c]
+Dealt to LI [9c 2d]
+Dealt to PABLO [8h 4d]
+Dealt to JOSH [Th 3h]
+DANNY: folds
+HIEN: calls 40000
+LI: folds
+PABLO: folds
+JOSH: raises 240000 to 240000
+HIEN: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [8d 2s]
+Seat 2: HIEN showed [6h 6c]
+Seat 3: LI showed [9c 2d]
+Seat 4: PABLO showed [8h 4d]
+Seat 5: JOSH showed [Th 3h]
+
+PokerStars Hand #gYh2AvYra1A-0101: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (20000/40000) - video 21657s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: HIEN (1435000 in chips)
+Seat 2: LI (1555000 in chips)
+Seat 3: PABLO (4740000 in chips)
+Seat 4: JOSH (1815000 in chips)
+Seat 5: DANNY (1390000 in chips)
+DANNY: posts the ante 40000
+JOSH: posts small blind 20000
+DANNY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to HIEN [7s 2h]
+Dealt to LI [6d 3c]
+Dealt to PABLO [Th Td]
+Dealt to JOSH [Jd 9c]
+Dealt to DANNY [Js 2d]
+HIEN: folds
+LI: folds
+PABLO: raises 80000 to 80000
+JOSH: calls 60000
+DANNY: folds
+*** FLOP *** [Ah Ac 4d]
+JOSH: checks
+PABLO: bets 50000
+JOSH: raises 200000 to 200000
+PABLO: calls 150000
+*** TURN *** [Ah Ac 4d] [Kh]
+JOSH: checks
+PABLO: checks
+JOSH: bets 400000
+PABLO: calls 400000
+*** RIVER *** [Ah Ac 4d Kh] [Jc]
+*** SUMMARY ***
+Board [Ah Ac 4d Kh Jc]
+Seat 1: HIEN showed [7s 2h]
+Seat 2: LI showed [6d 3c]
+Seat 3: PABLO showed [Th Td]
+Seat 4: JOSH showed [Jd 9c]
+Seat 5: DANNY showed [Js 2d]
+
+PokerStars Hand #gYh2AvYra1A-0102: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 21791s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: LI (1555000 in chips)
+Seat 2: PABLO (4060000 in chips)
+Seat 3: JOSH (2575000 in chips)
+Seat 4: DANNY (1310000 in chips)
+Seat 5: HIEN (1435000 in chips)
+HIEN: posts the ante 50000
+DANNY: posts small blind 25000
+HIEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to LI [Ad 8s]
+Dealt to PABLO [5c 3c]
+Dealt to JOSH [Ac 9c]
+Dealt to HIEN [Js 2d]
+LI: raises 100000 to 100000
+PABLO: raises 375000 to 375000
+JOSH: folds
+DANNY: folds
+HIEN: folds
+LI: folds
+*** SUMMARY ***
+Seat 1: LI showed [Ad 8s]
+Seat 2: PABLO showed [5c 3c]
+Seat 3: JOSH showed [Ac 9c]
+Seat 4: DANNY
+Seat 5: HIEN showed [Js 2d]
+
+PokerStars Hand #gYh2AvYra1A-0103: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 21954s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: PABLO (4285000 in chips)
+Seat 2: JOSH (2575000 in chips)
+Seat 3: DANNY (1285000 in chips)
+Seat 4: HIEN (1335000 in chips)
+Seat 5: LI (1455000 in chips)
+LI: posts the ante 50000
+HIEN: posts small blind 25000
+LI: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PABLO [Qd 7h]
+Dealt to JOSH [6s 3d]
+Dealt to DANNY [Tc 6c]
+Dealt to HIEN [Js Jh]
+Dealt to LI [8c 4h]
+PABLO: folds
+JOSH: folds
+DANNY: raises 100000 to 100000
+HIEN: calls 75000
+LI: folds
+*** FLOP *** [4s 7c Ts]
+HIEN: bets 200000
+DANNY: calls 200000
+*** TURN *** [4s 7c Ts] [As]
+HIEN: checks
+DANNY: checks
+HIEN: bets 300000
+DANNY: calls 300000
+*** RIVER *** [4s 7c Ts As] [6d]
+*** SUMMARY ***
+Board [4s 7c Ts As 6d]
+Seat 1: PABLO showed [Qd 7h]
+Seat 2: JOSH showed [6s 3d]
+Seat 3: DANNY showed [Tc 6c]
+Seat 4: HIEN showed [Js Jh]
+Seat 5: LI showed [8c 4h]
+
+PokerStars Hand #gYh2AvYra1A-0104: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 22074s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: JOSH (2575000 in chips)
+Seat 2: DANNY (1985000 in chips)
+Seat 3: HIEN (735000 in chips)
+Seat 4: LI (1355000 in chips)
+Seat 5: PABLO (4285000 in chips)
+PABLO: posts the ante 50000
+LI: posts small blind 25000
+PABLO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOSH [Kc 9c]
+Dealt to DANNY [Qc 8s]
+Dealt to HIEN [Tc 7h]
+Dealt to LI [Jh 9d]
+Dealt to PABLO [7s 6d]
+JOSH: raises 200000 to 200000
+DANNY: folds
+HIEN: folds
+LI: folds
+PABLO: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [Kc 9c]
+Seat 2: DANNY showed [Qc 8s]
+Seat 3: HIEN showed [Tc 7h]
+Seat 4: LI showed [Jh 9d]
+Seat 5: PABLO showed [7s 6d]
+
+PokerStars Hand #gYh2AvYra1A-0105: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 22136s
+Table 'bestbet_blue' 9-max Seat #3 is the button
+Seat 1: DANNY (1985000 in chips)
+Seat 2: HIEN (735000 in chips)
+Seat 3: LI (1330000 in chips)
+Seat 4: PABLO (4185000 in chips)
+Seat 5: JOSH (2700000 in chips)
+JOSH: posts the ante 50000
+PABLO: posts small blind 25000
+JOSH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DANNY [8h 3h]
+Dealt to HIEN [Qh 2s]
+Dealt to LI [Ac Jc]
+Dealt to PABLO [Ad 8d]
+Dealt to JOSH [Kh 6h]
+DANNY: folds
+HIEN: folds
+LI: raises 100000 to 100000
+PABLO: calls 75000
+JOSH: calls 50000
+*** FLOP *** [Jd 4h 2d]
+PABLO: checks
+JOSH: checks
+LI: bets 200000
+PABLO: raises 4085000 to 4085000 and is all-in
+JOSH: folds
+LI: calls 1030000 and is all-in
+*** TURN *** [Jd 4h 2d] [7d]
+*** SUMMARY ***
+Board [Jd 4h 2d 7d]
+Seat 1: DANNY showed [8h 3h]
+Seat 2: HIEN showed [Qh 2s]
+Seat 3: LI showed [Ac Jc]
+Seat 4: PABLO showed [Ad 8d]
+Seat 5: JOSH showed [Kh 6h]
+
+PokerStars Hand #gYh2AvYra1A-0106: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 22343s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: PABLO (5665000 in chips)
+Seat 2: JOSH (2450000 in chips)
+Seat 3: DANNY (1885000 in chips)
+Seat 4: HIEN (935000 in chips)
+HIEN: posts the ante 50000
+DANNY: posts small blind 25000
+HIEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PABLO [As 2h]
+Dealt to JOSH [Qs Th]
+Dealt to DANNY [Ah 6c]
+Dealt to HIEN [Qd Qc]
+PABLO: folds
+JOSH: calls 50000
+DANNY: calls 25000
+HIEN: raises 150000 to 150000
+JOSH: raises 750000 to 750000
+DANNY: folds
+HIEN: raises 885000 to 885000 and is all-in
+JOSH: calls 135000
+*** FLOP *** [Jh 3d 2s]
+*** TURN *** [Jh 3d 2s] [8c]
+*** RIVER *** [Jh 3d 2s 8c] [Js]
+*** SUMMARY ***
+Board [Jh 3d 2s 8c Js]
+Seat 1: PABLO showed [As 2h]
+Seat 2: JOSH showed [Qs Th]
+Seat 3: DANNY showed [Ah 6c]
+Seat 4: HIEN showed [Qd Qc]
+
+PokerStars Hand #gYh2AvYra1A-0107: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 22485s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: JOSH (1565000 in chips)
+Seat 2: DANNY (1835000 in chips)
+Seat 3: HIEN (1870000 in chips)
+Seat 4: PABLO (5665000 in chips)
+PABLO: posts the ante 50000
+HIEN: posts small blind 25000
+PABLO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOSH [Kh 8c]
+Dealt to DANNY [Jd 6d]
+Dealt to HIEN [Ac Ts]
+Dealt to PABLO [2h 2d]
+JOSH: folds
+DANNY: raises 100000 to 100000
+HIEN: folds
+PABLO: calls 50000
+*** FLOP *** [8h 9d 8d]
+PABLO: checks
+DANNY: bets 75000
+PABLO: calls 75000
+*** TURN *** [8h 9d 8d] [5d]
+PABLO: checks
+DANNY: bets 475000
+PABLO: folds
+*** SUMMARY ***
+Board [8h 9d 8d 5d]
+Seat 1: JOSH showed [Kh 8c]
+Seat 2: DANNY showed [Jd 6d]
+Seat 3: HIEN showed [Ac Ts]
+Seat 4: PABLO showed [2h 2d]
+
+PokerStars Hand #gYh2AvYra1A-0108: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 22636s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: DANNY (2085000 in chips)
+Seat 2: HIEN (1845000 in chips)
+Seat 3: PABLO (5440000 in chips)
+Seat 4: JOSH (1565000 in chips)
+JOSH: posts the ante 50000
+PABLO: posts small blind 25000
+JOSH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DANNY [7h 7d]
+Dealt to HIEN [Kd 9h]
+Dealt to PABLO [Ac Kc]
+Dealt to JOSH [Ts Th]
+DANNY: raises 100000 to 100000
+HIEN: folds
+PABLO: raises 350000 to 350000
+JOSH: raises 1515000 to 1515000 and is all-in
+DANNY: folds
+PABLO: calls 1165000
+*** FLOP *** [Qh 2h Td]
+*** TURN *** [Qh 2h Td] [8c]
+*** SUMMARY ***
+Board [Qh 2h Td 8c]
+Seat 1: DANNY showed [7h 7d]
+Seat 2: HIEN showed [Kd 9h]
+Seat 3: PABLO showed [Ac Kc]
+Seat 4: JOSH showed [Ts Th]
+
+PokerStars Hand #gYh2AvYra1A-0109: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 22801s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: HIEN (1845000 in chips)
+Seat 2: PABLO (3925000 in chips)
+Seat 3: JOSH (3180000 in chips)
+Seat 4: DANNY (1985000 in chips)
+DANNY: posts the ante 50000
+JOSH: posts small blind 25000
+DANNY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HIEN [Ad 7c]
+Dealt to PABLO [Kh 7h]
+Dealt to JOSH [Qh 3d]
+Dealt to DANNY [2h 2c]
+HIEN: folds
+PABLO: raises 125000 to 125000
+JOSH: folds
+DANNY: calls 75000
+*** FLOP *** [Ah 4d 3c]
+DANNY: checks
+PABLO: bets 75000
+DANNY: calls 75000
+*** TURN *** [Ah 4d 3c] [3h]
+DANNY: checks
+PABLO: checks
+DANNY: bets 225000
+PABLO: folds
+*** RIVER *** [Ah 4d 3c 3h] [As]
+*** SUMMARY ***
+Board [Ah 4d 3c 3h As]
+Seat 1: HIEN showed [Ad 7c]
+Seat 2: PABLO showed [Kh 7h]
+Seat 3: JOSH showed [Qh 3d]
+Seat 4: DANNY showed [2h 2c]
+
+PokerStars Hand #gYh2AvYra1A-0110: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 22984s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: PABLO (3725000 in chips)
+Seat 2: JOSH (3155000 in chips)
+Seat 3: DANNY (2210000 in chips)
+Seat 4: HIEN (1845000 in chips)
+HIEN: posts the ante 50000
+DANNY: posts small blind 25000
+HIEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PABLO [Kd Jd]
+Dealt to JOSH [Jh Th]
+Dealt to DANNY [Qd 6h]
+Dealt to HIEN [6c 5s]
+PABLO: raises 125000 to 125000
+JOSH: calls 125000
+DANNY: folds
+HIEN: calls 75000
+*** FLOP *** [Ac 9h Ah]
+HIEN: checks
+PABLO: checks
+JOSH: bets 355000
+HIEN: folds
+PABLO: folds
+*** SUMMARY ***
+Board [Ac 9h Ah]
+Seat 1: PABLO showed [Kd Jd]
+Seat 2: JOSH showed [Jh Th]
+Seat 3: DANNY showed [Qd 6h]
+Seat 4: HIEN showed [6c 5s]
+
+PokerStars Hand #gYh2AvYra1A-0111: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 23102s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: JOSH (3480000 in chips)
+Seat 2: DANNY (2185000 in chips)
+Seat 3: HIEN (1670000 in chips)
+Seat 4: PABLO (3600000 in chips)
+PABLO: posts the ante 50000
+HIEN: posts small blind 25000
+PABLO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOSH [Ad 9h]
+Dealt to DANNY [9d 8s]
+Dealt to HIEN [9c 6c]
+Dealt to PABLO [5s 4d]
+JOSH: raises 125000 to 125000
+DANNY: folds
+HIEN: folds
+PABLO: calls 75000
+*** FLOP *** [Ah Jd 4h]
+PABLO: checks
+JOSH: bets 175000
+PABLO: calls 175000
+*** TURN *** [Ah Jd 4h] [Jh]
+PABLO: checks
+JOSH: checks
+PABLO: bets 50000
+JOSH: calls 50000
+*** SUMMARY ***
+Board [Ah Jd 4h Jh]
+Seat 1: JOSH showed [Ad 9h]
+Seat 2: DANNY showed [9d 8s]
+Seat 3: HIEN showed [9c 6c]
+Seat 4: PABLO showed [5s 4d]
+
+PokerStars Hand #gYh2AvYra1A-0112: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 23278s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: DANNY (2185000 in chips)
+Seat 2: HIEN (1645000 in chips)
+Seat 3: PABLO (3200000 in chips)
+Seat 4: JOSH (3905000 in chips)
+JOSH: posts the ante 50000
+PABLO: posts small blind 25000
+JOSH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DANNY [8h 7c]
+Dealt to HIEN [4h 2h]
+Dealt to PABLO [Kd 6c]
+Dealt to JOSH [Jh 5s]
+DANNY: folds
+HIEN: folds
+PABLO: calls 25000
+JOSH: raises 250000 to 250000
+PABLO: calls 200000
+*** FLOP *** [5d Ah 5h]
+PABLO: checks
+JOSH: bets 100000
+PABLO: raises 450000 to 450000
+JOSH: raises 3605000 to 3605000 and is all-in
+PABLO: folds
+*** SUMMARY ***
+Board [5d Ah 5h]
+Seat 1: DANNY showed [8h 7c]
+Seat 2: HIEN showed [4h 2h]
+Seat 3: PABLO showed [Kd 6c]
+Seat 4: JOSH showed [Jh 5s]
+
+PokerStars Hand #gYh2AvYra1A-0113: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 23367s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: HIEN (1645000 in chips)
+Seat 2: PABLO (2500000 in chips)
+Seat 3: JOSH (4605000 in chips)
+Seat 4: DANNY (2185000 in chips)
+DANNY: posts the ante 50000
+JOSH: posts small blind 25000
+DANNY: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HIEN [Js 9c]
+Dealt to PABLO [Ah 2h]
+Dealt to JOSH [5d 4d]
+Dealt to DANNY [Qd 4c]
+HIEN: calls 50000
+PABLO: calls 50000
+JOSH: raises 450000 to 450000
+DANNY: folds
+HIEN: folds
+PABLO: folds
+*** SUMMARY ***
+Seat 1: HIEN showed [Js 9c]
+Seat 2: PABLO showed [Ah 2h]
+Seat 3: JOSH showed [5d 4d]
+Seat 4: DANNY showed [Qd 4c]
+
+PokerStars Hand #gYh2AvYra1A-0114: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 23493s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: PABLO (2450000 in chips)
+Seat 2: JOSH (4805000 in chips)
+Seat 3: DANNY (2085000 in chips)
+Seat 4: HIEN (1595000 in chips)
+HIEN: posts the ante 50000
+DANNY: posts small blind 25000
+HIEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PABLO [Kc Qs]
+Dealt to JOSH [Jd 8s]
+Dealt to DANNY [6d 3d]
+Dealt to HIEN [6h 2c]
+PABLO: raises 100000 to 100000
+JOSH: calls 100000
+DANNY: folds
+HIEN: folds
+*** FLOP *** [Ad Jc 7d]
+PABLO: checks
+JOSH: bets 150000
+PABLO: calls 150000
+*** TURN *** [Ad Jc 7d] [7h]
+PABLO: checks
+JOSH: checks
+*** SUMMARY ***
+Board [Ad Jc 7d 7h]
+Seat 1: PABLO showed [Kc Qs]
+Seat 2: JOSH showed [Jd 8s]
+Seat 3: DANNY showed [6d 3d]
+Seat 4: HIEN showed [6h 2c]
+
+PokerStars Hand #gYh2AvYra1A-0115: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 23603s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: JOSH (5180000 in chips)
+Seat 2: DANNY (2060000 in chips)
+Seat 3: HIEN (1495000 in chips)
+Seat 4: PABLO (2200000 in chips)
+PABLO: posts the ante 50000
+HIEN: posts small blind 25000
+PABLO: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JOSH [7h 6d]
+Dealt to DANNY [Qc 2d]
+Dealt to HIEN [9h 3h]
+JOSH: folds
+DANNY: folds
+HIEN: folds
+*** SUMMARY ***
+Seat 1: JOSH showed [7h 6d]
+Seat 2: DANNY showed [Qc 2d]
+Seat 3: HIEN showed [9h 3h]
+Seat 4: PABLO
+
+PokerStars Hand #gYh2AvYra1A-0116: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 23687s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: DANNY (2060000 in chips)
+Seat 2: HIEN (1470000 in chips)
+Seat 3: PABLO (2225000 in chips)
+Seat 4: JOSH (5180000 in chips)
+JOSH: posts the ante 50000
+PABLO: posts small blind 25000
+JOSH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to DANNY [Qh Td]
+Dealt to HIEN [Th 2s]
+Dealt to PABLO [Jh 8d]
+Dealt to JOSH [Ad 9c]
+DANNY: folds
+HIEN: folds
+PABLO: calls 25000
+JOSH: raises 250000 to 250000
+PABLO: calls 200000
+*** FLOP *** [Kd 6h 4h]
+PABLO: checks
+JOSH: bets 400000
+PABLO: folds
+*** SUMMARY ***
+Board [Kd 6h 4h]
+Seat 1: DANNY showed [Qh Td]
+Seat 2: HIEN showed [Th 2s]
+Seat 3: PABLO showed [Jh 8d]
+Seat 4: JOSH showed [Ad 9c]
+
+PokerStars Hand #gYh2AvYra1A-0117: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (25000/50000) - video 24018s
+Table 'bestbet_blue' 9-max Seat #2 is the button
+Seat 1: PABLO (1975000 in chips)
+Seat 2: JOSH (3420000 in chips)
+Seat 3: DANNY (4070000 in chips)
+Seat 4: HIEN (1470000 in chips)
+HIEN: posts the ante 50000
+DANNY: posts small blind 25000
+HIEN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to PABLO [Jc 6s]
+Dealt to JOSH [Jh 9h]
+Dealt to DANNY [Kc Qd]
+Dealt to HIEN [8s 5c]
+PABLO: folds
+JOSH: raises 115000 to 115000
+DANNY: calls 90000
+HIEN: folds
+*** FLOP *** [Qh 9d Qc]
+DANNY: checks
+JOSH: bets 3305000 and is all-in
+DANNY: calls 3305000
+*** SUMMARY ***
+Board [Qh 9d Qc]
+Seat 1: PABLO showed [Jc 6s]
+Seat 2: JOSH showed [Jh 9h]
+Seat 3: DANNY showed [Kc Qd]
+Seat 4: HIEN showed [8s 5c]
+
+PokerStars Hand #gYh2AvYra1A-0118: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25116s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: HIEN (1340000 in chips)
+Seat 2: PABLO (3130000 in chips)
+Seat 3: DANNY (6870000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HIEN [7c 4d]
+Dealt to PABLO [6h 2c]
+Dealt to DANNY [Kh 2h]
+HIEN: folds
+PABLO: folds
+*** SUMMARY ***
+Seat 1: HIEN showed [7c 4d]
+Seat 2: PABLO showed [6h 2c]
+Seat 3: DANNY showed [Kh 2h]
+
+PokerStars Hand #gYh2AvYra1A-0119: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25161s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3100000 in chips)
+Seat 2: DANNY (6900000 in chips)
+Seat 3: HIEN (1340000 in chips)
+HIEN: posts the ante 60000
+DANNY: posts small blind 30000
+HIEN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [Ac Th]
+Dealt to DANNY [5c 2h]
+Dealt to HIEN [Kc 7c]
+PABLO: raises 125000 to 125000
+DANNY: folds
+HIEN: calls 65000
+*** FLOP *** [9d Js 9s]
+HIEN: checks
+PABLO: checks
+*** TURN *** [9d Js 9s] [Ad]
+HIEN: checks
+PABLO: bets 150000
+HIEN: folds
+*** SUMMARY ***
+Board [9d Js 9s Ad]
+Seat 1: PABLO showed [Ac Th]
+Seat 2: DANNY showed [5c 2h]
+Seat 3: HIEN showed [Kc 7c]
+
+PokerStars Hand #gYh2AvYra1A-0120: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25245s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6870000 in chips)
+Seat 2: HIEN (1155000 in chips)
+Seat 3: PABLO (3315000 in chips)
+PABLO: posts the ante 60000
+HIEN: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [9h 4c]
+Dealt to HIEN [8c 7d]
+Dealt to PABLO [Kd 9s]
+DANNY: folds
+HIEN: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [9h 4c]
+Seat 2: HIEN showed [8c 7d]
+Seat 3: PABLO showed [Kd 9s]
+
+PokerStars Hand #gYh2AvYra1A-0121: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25420s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3185000 in chips)
+Seat 2: DANNY (7030000 in chips)
+Seat 3: HIEN (1125000 in chips)
+HIEN: posts the ante 60000
+DANNY: posts small blind 30000
+HIEN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [Th 8s]
+Dealt to DANNY [Jd 2d]
+Dealt to HIEN [9d 9c]
+PABLO: folds
+DANNY: calls 30000
+HIEN: raises 260000 to 260000
+DANNY: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Th 8s]
+Seat 2: DANNY showed [Jd 2d]
+Seat 3: HIEN showed [9d 9c]
+
+PokerStars Hand #gYh2AvYra1A-0122: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25477s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6970000 in chips)
+Seat 2: HIEN (1185000 in chips)
+Seat 3: PABLO (3185000 in chips)
+PABLO: posts the ante 60000
+HIEN: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [5c 4s]
+Dealt to HIEN [Kc 3d]
+Dealt to PABLO [Ac 9h]
+DANNY: folds
+HIEN: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [5c 4s]
+Seat 2: HIEN showed [Kc 3d]
+Seat 3: PABLO showed [Ac 9h]
+
+PokerStars Hand #gYh2AvYra1A-0123: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25530s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: HIEN (1155000 in chips)
+Seat 2: PABLO (3215000 in chips)
+Seat 3: DANNY (6970000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HIEN [Kd 8s]
+Dealt to PABLO [Kh 5h]
+Dealt to DANNY [6c 4d]
+HIEN: folds
+PABLO: calls 30000
+DANNY: checks
+*** FLOP *** [8c 6d 2s]
+PABLO: checks
+DANNY: bets 75000
+PABLO: calls 75000
+*** TURN *** [8c 6d 2s] [4s]
+PABLO: checks
+DANNY: bets 200000
+PABLO: calls 200000
+PABLO: checks
+*** SUMMARY ***
+Board [8c 6d 2s 4s]
+Seat 1: HIEN showed [Kd 8s]
+Seat 2: PABLO showed [Kh 5h]
+Seat 3: DANNY showed [6c 4d]
+
+PokerStars Hand #gYh2AvYra1A-0124: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25610s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (2880000 in chips)
+Seat 2: DANNY (7305000 in chips)
+Seat 3: HIEN (1155000 in chips)
+HIEN: posts the ante 60000
+DANNY: posts small blind 30000
+HIEN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [Ts Td]
+Dealt to DANNY [Tc 3s]
+Dealt to HIEN [9c 7s]
+PABLO: calls 60000
+DANNY: folds
+HIEN: checks
+*** FLOP *** [3h 4h 2c]
+HIEN: checks
+PABLO: bets 150000
+HIEN: folds
+*** SUMMARY ***
+Board [3h 4h 2c]
+Seat 1: PABLO showed [Ts Td]
+Seat 2: DANNY showed [Tc 3s]
+Seat 3: HIEN showed [9c 7s]
+
+PokerStars Hand #gYh2AvYra1A-0125: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25677s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7275000 in chips)
+Seat 2: HIEN (1035000 in chips)
+Seat 3: PABLO (3030000 in chips)
+PABLO: posts the ante 60000
+HIEN: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [Qd 2h]
+Dealt to HIEN [Ah 8s]
+Dealt to PABLO [Jd 5c]
+DANNY: folds
+HIEN: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Qd 2h]
+Seat 2: HIEN showed [Ah 8s]
+Seat 3: PABLO showed [Jd 5c]
+
+PokerStars Hand #gYh2AvYra1A-0126: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25707s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: HIEN (1005000 in chips)
+Seat 2: PABLO (3060000 in chips)
+Seat 3: DANNY (7275000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HIEN [Tc 6c]
+Dealt to PABLO [Th 9h]
+Dealt to DANNY [Ad Qs]
+HIEN: folds
+PABLO: calls 30000
+DANNY: raises 260000 to 260000
+PABLO: calls 200000
+*** FLOP *** [4h 7c 5c]
+PABLO: checks
+DANNY: checks
+*** TURN *** [4h 7c 5c] [Jd]
+PABLO: checks
+DANNY: bets 175000
+PABLO: folds
+*** RIVER *** [4h 7c 5c Jd] [As]
+*** SUMMARY ***
+Board [4h 7c 5c Jd As]
+Seat 1: HIEN showed [Tc 6c]
+Seat 2: PABLO showed [Th 9h]
+Seat 3: DANNY showed [Ad Qs]
+
+PokerStars Hand #gYh2AvYra1A-0127: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25824s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (2800000 in chips)
+Seat 2: DANNY (7535000 in chips)
+Seat 3: HIEN (1005000 in chips)
+HIEN: posts the ante 60000
+DANNY: posts small blind 30000
+HIEN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [Ac 5h]
+Dealt to DANNY [Kh 6s]
+Dealt to HIEN [Qs Jd]
+PABLO: raises 150000 to 150000
+DANNY: folds
+HIEN: calls 90000
+*** FLOP *** [Ah 5s 8d]
+HIEN: checks
+PABLO: checks
+*** TURN *** [Ah 5s 8d] [8s]
+HIEN: checks
+PABLO: bets 150000
+HIEN: calls 150000
+HIEN: checks
+PABLO: raises 425000 to 425000
+HIEN: folds
+*** SUMMARY ***
+Board [Ah 5s 8d 8s]
+Seat 1: PABLO showed [Ac 5h]
+Seat 2: DANNY showed [Kh 6s]
+Seat 3: HIEN showed [Qs Jd]
+
+PokerStars Hand #gYh2AvYra1A-0128: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25919s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7505000 in chips)
+Seat 2: HIEN (645000 in chips)
+Seat 3: PABLO (3190000 in chips)
+PABLO: posts the ante 60000
+HIEN: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [Td 6d]
+Dealt to HIEN [Kc 4h]
+Dealt to PABLO [Jd 9s]
+DANNY: raises 150000 to 150000
+HIEN: folds
+PABLO: calls 90000
+*** FLOP *** [Ah Jc Th]
+PABLO: checks
+DANNY: checks
+*** TURN *** [Ah Jc Th] [8h]
+PABLO: checks
+DANNY: checks
+*** SUMMARY ***
+Board [Ah Jc Th 8h]
+Seat 1: DANNY showed [Td 6d]
+Seat 2: HIEN showed [Kc 4h]
+Seat 3: PABLO showed [Jd 9s]
+
+PokerStars Hand #gYh2AvYra1A-0129: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 25985s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: HIEN (615000 in chips)
+Seat 2: PABLO (3370000 in chips)
+Seat 3: DANNY (7355000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HIEN [8h 8d]
+Dealt to PABLO [8c 5c]
+Dealt to DANNY [9h 4h]
+HIEN: raises 615000 to 615000 and is all-in
+PABLO: folds
+DANNY: calls 555000
+*** FLOP *** [9c Tc Kh]
+*** TURN *** [9c Tc Kh] [2d]
+*** RIVER *** [9c Tc Kh 2d] [7c]
+*** SUMMARY ***
+Board [9c Tc Kh 2d 7c]
+Seat 1: HIEN showed [8h 8d]
+Seat 2: PABLO showed [8c 5c]
+Seat 3: DANNY showed [9h 4h]
+
+PokerStars Hand #gYh2AvYra1A-0130: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 26567s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4415000 in chips)
+Seat 2: DANNY (6925000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [Ad 4s]
+Dealt to DANNY [5h 3h]
+PABLO: calls 30000
+DANNY: checks
+*** FLOP *** [Tc 3s 9s]
+DANNY: bets 60000
+PABLO: calls 60000
+*** TURN *** [Tc 3s 9s] [2s]
+DANNY: checks
+PABLO: checks
+*** RIVER *** [Tc 3s 9s 2s] [Qh]
+*** SUMMARY ***
+Board [Tc 3s 9s 2s Qh]
+Seat 1: PABLO showed [Ad 4s]
+Seat 2: DANNY showed [5h 3h]
+
+PokerStars Hand #gYh2AvYra1A-0131: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 26635s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7045000 in chips)
+Seat 2: PABLO (4295000 in chips)
+PABLO: posts the ante 60000
+DANNY: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [As Kc]
+Dealt to PABLO [7c 4c]
+DANNY: raises 150000 to 150000
+PABLO: calls 90000
+*** FLOP *** [9d 8h Ks]
+PABLO: checks
+DANNY: bets 275000
+PABLO: folds
+*** SUMMARY ***
+Board [9d 8h Ks]
+Seat 1: DANNY showed [As Kc]
+Seat 2: PABLO showed [7c 4c]
+
+PokerStars Hand #gYh2AvYra1A-0132: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 26687s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4085000 in chips)
+Seat 2: DANNY (7255000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [Kh 7h]
+Dealt to DANNY [3s 3c]
+PABLO: raises 130000 to 130000
+DANNY: calls 70000
+*** FLOP *** [4h 2d 5h]
+DANNY: checks
+PABLO: bets 150000
+DANNY: raises 500000 to 500000
+PABLO: calls 350000
+*** TURN *** [4h 2d 5h] [2h]
+DANNY: bets 650000
+PABLO: raises 1400000 to 1400000
+DANNY: folds
+*** SUMMARY ***
+Board [4h 2d 5h 2h]
+Seat 1: PABLO showed [Kh 7h]
+Seat 2: DANNY showed [3s 3c]
+
+PokerStars Hand #gYh2AvYra1A-0133: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 26847s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (5915000 in chips)
+Seat 2: PABLO (5425000 in chips)
+PABLO: posts the ante 60000
+DANNY: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [5h 2h]
+Dealt to PABLO [Th 2d]
+DANNY: calls 30000
+PABLO: checks
+*** FLOP *** [Td 7h Ah]
+PABLO: checks
+DANNY: bets 75000
+PABLO: calls 75000
+*** TURN *** [Td 7h Ah] [Jc]
+PABLO: checks
+DANNY: bets 325000
+PABLO: folds
+*** SUMMARY ***
+Board [Td 7h Ah Jc]
+Seat 1: DANNY showed [5h 2h]
+Seat 2: PABLO showed [Th 2d]
+
+PokerStars Hand #gYh2AvYra1A-0135: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 27121s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4075000 in chips)
+Seat 2: DANNY (7265000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [Ad 9h]
+Dealt to DANNY [3h 2c]
+PABLO: raises 175000 to 175000
+DANNY: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Ad 9h]
+Seat 2: DANNY showed [3h 2c]
+
+PokerStars Hand #gYh2AvYra1A-0137: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 27346s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (8190000 in chips)
+Seat 2: PABLO (3150000 in chips)
+PABLO: posts the ante 60000
+DANNY: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [Jc 2c]
+Dealt to PABLO [Qs 7s]
+DANNY: calls 30000
+PABLO: checks
+*** FLOP *** [As 4h Qc]
+PABLO: checks
+DANNY: checks
+PABLO: bets 110000
+DANNY: calls 110000
+PABLO: raises 710000 to 710000
+DANNY: calls 600000
+*** TURN *** [As 4h Qc] [Qh]
+PABLO: checks
+DANNY: checks
+*** RIVER *** [As 4h Qc Qh] [9d]
+*** SUMMARY ***
+Board [As 4h Qc Qh 9d]
+Seat 1: DANNY showed [Jc 2c]
+Seat 2: PABLO showed [Qs 7s]
+
+PokerStars Hand #gYh2AvYra1A-0138: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 27457s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3920000 in chips)
+Seat 2: DANNY (7420000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [4d 2c]
+Dealt to DANNY [Kc 2h]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [4d 2c]
+Seat 2: DANNY showed [Kc 2h]
+
+PokerStars Hand #gYh2AvYra1A-0139: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 27499s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7450000 in chips)
+Seat 2: PABLO (3890000 in chips)
+PABLO: posts the ante 60000
+DANNY: posts small blind 30000
+PABLO: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to DANNY [9s 4d]
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [9s 4d]
+Seat 2: PABLO
+
+PokerStars Hand #gYh2AvYra1A-0140: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (30000/60000) - video 27532s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3920000 in chips)
+Seat 2: DANNY (7420000 in chips)
+DANNY: posts the ante 60000
+PABLO: posts small blind 30000
+DANNY: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to PABLO [5d 3h]
+Dealt to DANNY [8c 3d]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [5d 3h]
+Seat 2: DANNY showed [8c 3d]
+
+PokerStars Hand #gYh2AvYra1A-0141: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 27573s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7450000 in chips)
+Seat 2: PABLO (3890000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [Kh Jc]
+Dealt to PABLO [7d 2d]
+DANNY: raises 200000 to 200000
+PABLO: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Kh Jc]
+Seat 2: PABLO showed [7d 2d]
+
+PokerStars Hand #gYh2AvYra1A-0142: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 27612s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3730000 in chips)
+Seat 2: DANNY (7610000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [9s 3c]
+Dealt to DANNY [Ad 7d]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [9s 3c]
+Seat 2: DANNY showed [Ad 7d]
+
+PokerStars Hand #gYh2AvYra1A-0143: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 27654s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7650000 in chips)
+Seat 2: PABLO (3690000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [Ah Qh]
+Dealt to PABLO [6c 5s]
+DANNY: raises 200000 to 200000
+PABLO: calls 120000
+*** FLOP *** [Ad 2d As]
+PABLO: checks
+DANNY: bets 175000
+PABLO: folds
+*** SUMMARY ***
+Board [Ad 2d As]
+Seat 1: DANNY showed [Ah Qh]
+Seat 2: PABLO showed [6c 5s]
+
+PokerStars Hand #gYh2AvYra1A-0144: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 27717s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3410000 in chips)
+Seat 2: DANNY (7930000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [6c 5d]
+Dealt to DANNY [Ad 4h]
+PABLO: calls 40000
+DANNY: checks
+*** FLOP *** [2s Tc 3d]
+DANNY: bets 80000
+PABLO: calls 80000
+*** TURN *** [2s Tc 3d] [Kc]
+DANNY: checks
+PABLO: checks
+DANNY: bets 250000
+PABLO: raises 1200000 to 1200000
+DANNY: folds
+*** RIVER *** [2s Tc 3d Kc] [4c]
+*** SUMMARY ***
+Board [2s Tc 3d Kc 4c]
+Seat 1: PABLO showed [6c 5d]
+Seat 2: DANNY showed [Ad 4h]
+
+PokerStars Hand #gYh2AvYra1A-0146: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28113s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6145000 in chips)
+Seat 2: PABLO (5195000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [Jh 3h]
+Dealt to PABLO [5h 3d]
+DANNY: calls 40000
+PABLO: checks
+*** FLOP *** [Kd Ah 9c]
+PABLO: checks
+DANNY: bets 80000
+PABLO: folds
+*** SUMMARY ***
+Board [Kd Ah 9c]
+Seat 1: DANNY showed [Jh 3h]
+Seat 2: PABLO showed [5h 3d]
+
+PokerStars Hand #gYh2AvYra1A-0147: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28192s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (5035000 in chips)
+Seat 2: DANNY (6305000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [Qc 8h]
+Dealt to DANNY [Kd 5c]
+PABLO: calls 40000
+DANNY: checks
+*** FLOP *** [Js Ad 4c]
+DANNY: checks
+PABLO: bets 80000
+DANNY: folds
+*** SUMMARY ***
+Board [Js Ad 4c]
+Seat 1: PABLO showed [Qc 8h]
+Seat 2: DANNY showed [Kd 5c]
+
+PokerStars Hand #gYh2AvYra1A-0148: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28242s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6145000 in chips)
+Seat 2: PABLO (5195000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [8d 6s]
+Dealt to PABLO [As Kd]
+DANNY: calls 40000
+PABLO: raises 380000 to 380000
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [8d 6s]
+Seat 2: PABLO showed [As Kd]
+
+PokerStars Hand #gYh2AvYra1A-0149: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28292s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (5275000 in chips)
+Seat 2: DANNY (6065000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [9d 3c]
+Dealt to DANNY [Jd 7h]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [9d 3c]
+Seat 2: DANNY showed [Jd 7h]
+
+PokerStars Hand #gYh2AvYra1A-0150: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28324s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6105000 in chips)
+Seat 2: PABLO (5235000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [7h 7d]
+Dealt to PABLO [5h 5d]
+DANNY: raises 200000 to 200000
+PABLO: calls 120000
+*** FLOP *** [Tc 6c Qd]
+PABLO: checks
+DANNY: checks
+*** TURN *** [Tc 6c Qd] [9d]
+PABLO: checks
+DANNY: checks
+DANNY: bets 325000
+PABLO: folds
+*** RIVER *** [Tc 6c Qd 9d] [8h]
+*** SUMMARY ***
+Board [Tc 6c Qd 9d 8h]
+Seat 1: DANNY showed [7h 7d]
+Seat 2: PABLO showed [5h 5d]
+
+PokerStars Hand #gYh2AvYra1A-0151: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28441s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4955000 in chips)
+Seat 2: DANNY (6385000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [Ac 4h]
+Dealt to DANNY [Qd 3d]
+PABLO: raises 240000 to 240000
+DANNY: calls 160000
+*** FLOP *** [8c 3h 4d]
+DANNY: checks
+PABLO: bets 250000
+DANNY: calls 250000
+*** TURN *** [8c 3h 4d] [Ad]
+DANNY: checks
+PABLO: checks
+*** RIVER *** [8c 3h 4d Ad] [8h]
+*** SUMMARY ***
+Board [8c 3h 4d Ad 8h]
+Seat 1: PABLO showed [Ac 4h]
+Seat 2: DANNY showed [Qd 3d]
+
+PokerStars Hand #gYh2AvYra1A-0152: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28579s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (5815000 in chips)
+Seat 2: PABLO (5525000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [Js Jd]
+Dealt to PABLO [3h 3c]
+DANNY: raises 200000 to 200000
+PABLO: calls 120000
+*** FLOP *** [6d 9s 4d]
+PABLO: checks
+DANNY: bets 250000
+PABLO: folds
+*** SUMMARY ***
+Board [6d 9s 4d]
+Seat 1: DANNY showed [Js Jd]
+Seat 2: PABLO showed [3h 3c]
+
+PokerStars Hand #gYh2AvYra1A-0153: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28668s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (5245000 in chips)
+Seat 2: DANNY (6095000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [4h 4d]
+Dealt to DANNY [Qc 7c]
+PABLO: calls 40000
+DANNY: raises 275000 to 275000
+PABLO: calls 195000
+*** FLOP *** [9s 3d 7s]
+DANNY: bets 200000
+PABLO: raises 700000 to 700000
+DANNY: calls 500000
+*** TURN *** [9s 3d 7s] [9c]
+DANNY: checks
+PABLO: checks
+*** RIVER *** [9s 3d 7s 9c] [Qh]
+*** SUMMARY ***
+Board [9s 3d 7s 9c Qh]
+Seat 1: PABLO showed [4h 4d]
+Seat 2: DANNY showed [Qc 7c]
+
+PokerStars Hand #gYh2AvYra1A-0154: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28831s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7070000 in chips)
+Seat 2: PABLO (4270000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [6d 4d]
+Dealt to PABLO [Jd 6c]
+DANNY: calls 40000
+PABLO: checks
+*** FLOP *** [Ks 3h 4h]
+PABLO: bets 125000
+DANNY: calls 125000
+*** TURN *** [Ks 3h 4h] [Qh]
+PABLO: checks
+DANNY: checks
+*** RIVER *** [Ks 3h 4h Qh] [Ah]
+*** SUMMARY ***
+Board [Ks 3h 4h Qh Ah]
+Seat 1: DANNY showed [6d 4d]
+Seat 2: PABLO showed [Jd 6c]
+
+PokerStars Hand #gYh2AvYra1A-0155: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 28932s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3985000 in chips)
+Seat 2: DANNY (7355000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [Qc Js]
+Dealt to DANNY [9h 7h]
+PABLO: raises 160000 to 160000
+DANNY: calls 80000
+*** FLOP *** [9d 2s Th]
+DANNY: checks
+PABLO: bets 150000
+DANNY: calls 150000
+*** TURN *** [9d 2s Th] [2c]
+DANNY: checks
+PABLO: checks
+DANNY: bets 425000
+PABLO: folds
+*** SUMMARY ***
+Board [9d 2s Th 2c]
+Seat 1: PABLO showed [Qc Js]
+Seat 2: DANNY showed [9h 7h]
+
+PokerStars Hand #gYh2AvYra1A-0156: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29059s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7665000 in chips)
+Seat 2: PABLO (3675000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [Ks 5s]
+Dealt to PABLO [Th 4d]
+DANNY: raises 200000 to 200000
+PABLO: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Ks 5s]
+Seat 2: PABLO showed [Th 4d]
+
+PokerStars Hand #gYh2AvYra1A-0157: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29102s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3515000 in chips)
+Seat 2: DANNY (7825000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [Qs 2c]
+Dealt to DANNY [Qd 6c]
+PABLO: raises 225000 to 225000
+DANNY: calls 145000
+*** FLOP *** [8s Th 4s]
+DANNY: checks
+PABLO: checks
+DANNY: bets 250000
+PABLO: folds
+*** TURN *** [8s Th 4s] [6d]
+*** SUMMARY ***
+Board [8s Th 4s 6d]
+Seat 1: PABLO showed [Qs 2c]
+Seat 2: DANNY showed [Qd 6c]
+
+PokerStars Hand #gYh2AvYra1A-0158: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29303s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (8050000 in chips)
+Seat 2: PABLO (3290000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [Qc 5s]
+Dealt to PABLO [9c 6s]
+DANNY: calls 40000
+PABLO: raises 380000 to 380000
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Qc 5s]
+Seat 2: PABLO showed [9c 6s]
+
+PokerStars Hand #gYh2AvYra1A-0159: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29345s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3370000 in chips)
+Seat 2: DANNY (7970000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [Kd Th]
+Dealt to DANNY [Qd 2c]
+PABLO: calls 40000
+DANNY: checks
+*** FLOP *** [9c 2h 3c]
+DANNY: bets 80000
+PABLO: calls 80000
+*** TURN *** [9c 2h 3c] [Js]
+DANNY: bets 325000
+PABLO: calls 325000
+DANNY: checks
+PABLO: checks
+*** RIVER *** [9c 2h 3c Js] [3d]
+*** SUMMARY ***
+Board [9c 2h 3c Js 3d]
+Seat 1: PABLO showed [Kd Th]
+Seat 2: DANNY showed [Qd 2c]
+
+PokerStars Hand #gYh2AvYra1A-0160: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29442s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (8455000 in chips)
+Seat 2: PABLO (2885000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [Jh Tc]
+Dealt to PABLO [7h 4c]
+DANNY: raises 200000 to 200000
+PABLO: calls 120000
+*** FLOP *** [6c 7c 8h]
+PABLO: checks
+DANNY: checks
+*** TURN *** [6c 7c 8h] [3h]
+PABLO: bets 275000
+DANNY: calls 275000
+PABLO: checks
+DANNY: checks
+*** SUMMARY ***
+Board [6c 7c 8h 3h]
+Seat 1: DANNY showed [Jh Tc]
+Seat 2: PABLO showed [7h 4c]
+
+PokerStars Hand #gYh2AvYra1A-0162: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29661s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (2920000 in chips)
+Seat 2: DANNY (8420000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [Qc 2c]
+Dealt to DANNY [6d 3c]
+PABLO: calls 40000
+DANNY: checks
+*** FLOP *** [9d 6c 7h]
+DANNY: checks
+PABLO: checks
+*** TURN *** [9d 6c 7h] [7c]
+DANNY: bets 150000
+PABLO: raises 350000 to 350000
+DANNY: calls 200000
+DANNY: checks
+PABLO: checks
+*** SUMMARY ***
+Board [9d 6c 7h 7c]
+Seat 1: PABLO showed [Qc 2c]
+Seat 2: DANNY showed [6d 3c]
+
+PokerStars Hand #gYh2AvYra1A-0163: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29762s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (8850000 in chips)
+Seat 2: PABLO (2490000 in chips)
+PABLO: posts the ante 80000
+DANNY: posts small blind 40000
+PABLO: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DANNY [8c 4h]
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [8c 4h]
+Seat 2: PABLO
+
+PokerStars Hand #gYh2AvYra1A-0164: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (40000/80000) - video 29788s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (2530000 in chips)
+Seat 2: DANNY (8810000 in chips)
+DANNY: posts the ante 80000
+PABLO: posts small blind 40000
+DANNY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to PABLO [Th Td]
+Dealt to DANNY [Qd 5d]
+PABLO: raises 250000 to 250000
+DANNY: calls 170000
+*** FLOP *** [6c Jd 8d]
+DANNY: checks
+PABLO: bets 250000
+DANNY: raises 8480000 to 8480000 and is all-in
+PABLO: folds
+*** SUMMARY ***
+Board [6c Jd 8d]
+Seat 1: PABLO showed [Th Td]
+Seat 2: DANNY showed [Qd 5d]
+
+PokerStars Hand #gYh2AvYra1A-0165: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 29996s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (9310000 in chips)
+Seat 2: PABLO (2030000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [6c 3d]
+Dealt to PABLO [Td 4d]
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [6c 3d]
+Seat 2: PABLO showed [Td 4d]
+
+PokerStars Hand #gYh2AvYra1A-0166: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30030s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (2080000 in chips)
+Seat 2: DANNY (9260000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [6d 3c]
+Dealt to DANNY [Qc 9d]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [6d 3c]
+Seat 2: DANNY showed [Qc 9d]
+
+PokerStars Hand #gYh2AvYra1A-0167: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30054s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (9310000 in chips)
+Seat 2: PABLO (2030000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [Kc 2h]
+Dealt to PABLO [Kh 9d]
+DANNY: calls 50000
+PABLO: checks
+*** FLOP *** [Ad 2s 4d]
+PABLO: checks
+DANNY: checks
+*** TURN *** [Ad 2s 4d] [4c]
+PABLO: checks
+DANNY: bets 175000
+PABLO: folds
+*** SUMMARY ***
+Board [Ad 2s 4d 4c]
+Seat 1: DANNY showed [Kc 2h]
+Seat 2: PABLO showed [Kh 9d]
+
+PokerStars Hand #gYh2AvYra1A-0168: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30118s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (1830000 in chips)
+Seat 2: DANNY (9510000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [9s 4d]
+Dealt to DANNY [Qc Jh]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [9s 4d]
+Seat 2: DANNY showed [Qc Jh]
+
+PokerStars Hand #gYh2AvYra1A-0169: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30138s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (9560000 in chips)
+Seat 2: PABLO (1780000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [Js 9c]
+Dealt to PABLO [Tc 2h]
+DANNY: calls 50000
+PABLO: checks
+*** FLOP *** [8d Kc 2c]
+PABLO: bets 300000
+DANNY: folds
+*** SUMMARY ***
+Board [8d Kc 2c]
+Seat 1: DANNY showed [Js 9c]
+Seat 2: PABLO showed [Tc 2h]
+
+PokerStars Hand #gYh2AvYra1A-0170: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30197s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (1880000 in chips)
+Seat 2: DANNY (9460000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [Js 7d]
+Dealt to DANNY [5c 3h]
+PABLO: calls 50000
+DANNY: raises 350000 to 350000
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Js 7d]
+Seat 2: DANNY showed [5c 3h]
+
+PokerStars Hand #gYh2AvYra1A-0171: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30244s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (9560000 in chips)
+Seat 2: PABLO (1780000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [Jd 4d]
+Dealt to PABLO [Jc 2c]
+DANNY: calls 50000
+PABLO: checks
+*** FLOP *** [2s 7h 8d]
+PABLO: checks
+DANNY: checks
+*** TURN *** [2s 7h 8d] [3s]
+PABLO: bets 250000
+DANNY: folds
+*** SUMMARY ***
+Board [2s 7h 8d 3s]
+Seat 1: DANNY showed [Jd 4d]
+Seat 2: PABLO showed [Jc 2c]
+
+PokerStars Hand #gYh2AvYra1A-0172: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30289s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (1880000 in chips)
+Seat 2: DANNY (9460000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [Kh 5h]
+Dealt to DANNY [8h 5d]
+PABLO: calls 50000
+DANNY: checks
+*** FLOP *** [Th Jc Ts]
+DANNY: checks
+PABLO: checks
+*** TURN *** [Th Jc Ts] [Ad]
+DANNY: checks
+PABLO: checks
+*** SUMMARY ***
+Board [Th Jc Ts Ad]
+Seat 1: PABLO showed [Kh 5h]
+Seat 2: DANNY showed [8h 5d]
+
+PokerStars Hand #gYh2AvYra1A-0173: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30333s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (9260000 in chips)
+Seat 2: PABLO (2080000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [Ac 6d]
+Dealt to PABLO [Js 5h]
+DANNY: raises 9260000 to 9260000 and is all-in
+PABLO: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Ac 6d]
+Seat 2: PABLO showed [Js 5h]
+
+PokerStars Hand #gYh2AvYra1A-0174: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30363s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (1880000 in chips)
+Seat 2: DANNY (9460000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [Kc 6c]
+Dealt to DANNY [Qc 7c]
+PABLO: raises 350000 to 350000
+DANNY: calls 250000
+*** FLOP *** [Jd 5s 2s]
+DANNY: checks
+PABLO: checks
+*** TURN *** [Jd 5s 2s] [Tc]
+DANNY: checks
+PABLO: checks
+*** RIVER *** [Jd 5s 2s Tc] [Qs]
+*** SUMMARY ***
+Board [Jd 5s 2s Tc Qs]
+Seat 1: PABLO showed [Kc 6c]
+Seat 2: DANNY showed [Qc 7c]
+
+PokerStars Hand #gYh2AvYra1A-0176: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30631s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7555000 in chips)
+Seat 2: PABLO (3785000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [8d 3h]
+Dealt to PABLO [Ac 6h]
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [8d 3h]
+Seat 2: PABLO showed [Ac 6h]
+
+PokerStars Hand #gYh2AvYra1A-0177: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30662s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3835000 in chips)
+Seat 2: DANNY (7505000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [9c 2d]
+Dealt to DANNY [9d 7d]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [9c 2d]
+Seat 2: DANNY showed [9d 7d]
+
+PokerStars Hand #gYh2AvYra1A-0178: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 30694s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7555000 in chips)
+Seat 2: PABLO (3785000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [3c 2c]
+Dealt to PABLO [Ac 5d]
+DANNY: calls 50000
+PABLO: raises 3685000 to 3685000 and is all-in
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [3c 2c]
+Seat 2: PABLO showed [Ac 5d]
+
+PokerStars Hand #gYh2AvYra1A-0181: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31326s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (8385000 in chips)
+Seat 2: DANNY (2955000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [Ks 8h]
+Dealt to DANNY [As Ah]
+PABLO: calls 50000
+DANNY: raises 300000 to 300000
+PABLO: calls 200000
+*** FLOP *** [Ad 4s 7s]
+DANNY: checks
+PABLO: checks
+PABLO: bets 500000
+DANNY: calls 500000
+DANNY: checks
+PABLO: checks
+*** TURN *** [Ad 4s 7s] [8s]
+DANNY: checks
+PABLO: checks
+*** RIVER *** [Ad 4s 7s 8s] [Jc]
+*** SUMMARY ***
+Board [Ad 4s 7s 8s Jc]
+Seat 1: PABLO showed [Ks 8h]
+Seat 2: DANNY showed [As Ah]
+
+PokerStars Hand #gYh2AvYra1A-0182: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31437s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (3755000 in chips)
+Seat 2: PABLO (7585000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [Js Th]
+Dealt to PABLO [8h 3h]
+DANNY: calls 50000
+PABLO: checks
+*** FLOP *** [As 7c Qh]
+PABLO: checks
+DANNY: bets 150000
+PABLO: folds
+*** SUMMARY ***
+Board [As 7c Qh]
+Seat 1: DANNY showed [Js Th]
+Seat 2: PABLO showed [8h 3h]
+
+PokerStars Hand #gYh2AvYra1A-0183: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31492s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (7385000 in chips)
+Seat 2: DANNY (3955000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [As Ad]
+Dealt to DANNY [Jd Ts]
+PABLO: calls 50000
+DANNY: raises 350000 to 350000
+PABLO: calls 250000
+*** FLOP *** [Qc 2h 4c]
+DANNY: bets 275000
+PABLO: calls 275000
+*** TURN *** [Qc 2h 4c] [8h]
+DANNY: checks
+PABLO: bets 800000
+DANNY: folds
+*** SUMMARY ***
+Board [Qc 2h 4c 8h]
+Seat 1: PABLO showed [As Ad]
+Seat 2: DANNY showed [Jd Ts]
+
+PokerStars Hand #gYh2AvYra1A-0184: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31598s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (3230000 in chips)
+Seat 2: PABLO (8110000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [Kh 8h]
+Dealt to PABLO [Qh Jc]
+DANNY: raises 250000 to 250000
+PABLO: calls 150000
+*** FLOP *** [5d 6d 3s]
+PABLO: checks
+DANNY: checks
+*** TURN *** [5d 6d 3s] [2s]
+PABLO: checks
+DANNY: checks
+*** RIVER *** [5d 6d 3s 2s] [9s]
+*** SUMMARY ***
+Board [5d 6d 3s 2s 9s]
+Seat 1: DANNY showed [Kh 8h]
+Seat 2: PABLO showed [Qh Jc]
+
+PokerStars Hand #gYh2AvYra1A-0185: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31686s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (7760000 in chips)
+Seat 2: DANNY (3580000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [8h 5h]
+Dealt to DANNY [8c 7h]
+PABLO: calls 50000
+DANNY: checks
+*** FLOP *** [Qh Td 6s]
+DANNY: checks
+PABLO: checks
+*** TURN *** [Qh Td 6s] [Ad]
+DANNY: checks
+PABLO: checks
+DANNY: bets 150000
+PABLO: folds
+*** SUMMARY ***
+Board [Qh Td 6s Ad]
+Seat 1: PABLO showed [8h 5h]
+Seat 2: DANNY showed [8c 7h]
+
+PokerStars Hand #gYh2AvYra1A-0186: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31806s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (7760000 in chips)
+Seat 2: DANNY (3580000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [7d 4h]
+Dealt to DANNY [5c 3c]
+PABLO: calls 50000
+DANNY: checks
+*** FLOP *** [5h 5s 3h]
+DANNY: checks
+PABLO: bets 100000
+DANNY: raises 375000 to 375000
+PABLO: folds
+*** SUMMARY ***
+Board [5h 5s 3h]
+Seat 1: PABLO showed [7d 4h]
+Seat 2: DANNY showed [5c 3c]
+
+PokerStars Hand #gYh2AvYra1A-0187: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31908s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (3780000 in chips)
+Seat 2: PABLO (7560000 in chips)
+PABLO: posts the ante 100000
+DANNY: posts small blind 50000
+PABLO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DANNY [Qs 8s]
+Dealt to PABLO [6h 2h]
+DANNY: raises 250000 to 250000
+PABLO: calls 150000
+*** FLOP *** [Jh 4d 9c]
+PABLO: checks
+DANNY: bets 225000
+PABLO: folds
+*** SUMMARY ***
+Board [Jh 4d 9c]
+Seat 1: DANNY showed [Qs 8s]
+Seat 2: PABLO showed [6h 2h]
+
+PokerStars Hand #gYh2AvYra1A-0188: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (50000/100000) - video 31965s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (7210000 in chips)
+Seat 2: DANNY (4130000 in chips)
+DANNY: posts the ante 100000
+PABLO: posts small blind 50000
+DANNY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to PABLO [Th 5d]
+Dealt to DANNY [Kc 7d]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Th 5d]
+Seat 2: DANNY showed [Kc 7d]
+
+PokerStars Hand #gYh2AvYra1A-0191: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33116s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4070000 in chips)
+Seat 2: DANNY (7270000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [Ks 4s]
+Dealt to DANNY [Qc 4c]
+PABLO: calls 60000
+DANNY: checks
+*** FLOP *** [Qh Jh 7c]
+DANNY: checks
+PABLO: checks
+*** TURN *** [Qh Jh 7c] [Kc]
+DANNY: checks
+PABLO: bets 250000
+DANNY: calls 250000
+DANNY: checks
+PABLO: checks
+*** RIVER *** [Qh Jh 7c Kc] [Tc]
+*** SUMMARY ***
+Board [Qh Jh 7c Kc Tc]
+Seat 1: PABLO showed [Ks 4s]
+Seat 2: DANNY showed [Qc 4c]
+
+PokerStars Hand #gYh2AvYra1A-0193: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33364s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6660000 in chips)
+Seat 2: PABLO (4680000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [Ad 4d]
+Dealt to PABLO [5c 2h]
+DANNY: raises 300000 to 300000
+PABLO: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Ad 4d]
+Seat 2: PABLO showed [5c 2h]
+
+PokerStars Hand #gYh2AvYra1A-0194: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33419s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4440000 in chips)
+Seat 2: DANNY (6900000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [Tc 2c]
+Dealt to DANNY [Ad Jd]
+PABLO: calls 60000
+DANNY: raises 420000 to 420000
+PABLO: calls 300000
+*** FLOP *** [7s 6s 4h]
+DANNY: checks
+PABLO: checks
+*** TURN *** [7s 6s 4h] [5s]
+DANNY: checks
+PABLO: checks
+*** RIVER *** [7s 6s 4h 5s] [As]
+*** SUMMARY ***
+Board [7s 6s 4h 5s As]
+Seat 1: PABLO showed [Tc 2c]
+Seat 2: DANNY showed [Ad Jd]
+
+PokerStars Hand #gYh2AvYra1A-0195: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33529s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7320000 in chips)
+Seat 2: PABLO (4020000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [Td 2h]
+Dealt to PABLO [Kh 9c]
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Td 2h]
+Seat 2: PABLO showed [Kh 9c]
+
+PokerStars Hand #gYh2AvYra1A-0196: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33567s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4080000 in chips)
+Seat 2: DANNY (7260000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [Jd 2c]
+Dealt to DANNY [Qc 9h]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Jd 2c]
+Seat 2: DANNY showed [Qc 9h]
+
+PokerStars Hand #gYh2AvYra1A-0197: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33593s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7320000 in chips)
+Seat 2: PABLO (4020000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [Ad Jc]
+Dealt to PABLO [Kc 7d]
+DANNY: raises 300000 to 300000
+PABLO: calls 180000
+*** FLOP *** [3d Qh 3c]
+PABLO: checks
+DANNY: bets 150000
+PABLO: folds
+*** SUMMARY ***
+Board [3d Qh 3c]
+Seat 1: DANNY showed [Ad Jc]
+Seat 2: PABLO showed [Kc 7d]
+
+PokerStars Hand #gYh2AvYra1A-0198: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33654s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3600000 in chips)
+Seat 2: DANNY (7740000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [Ks 7d]
+Dealt to DANNY [Kc 5h]
+PABLO: raises 360000 to 360000
+DANNY: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Ks 7d]
+Seat 2: DANNY showed [Kc 5h]
+
+PokerStars Hand #gYh2AvYra1A-0199: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33715s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7500000 in chips)
+Seat 2: PABLO (3840000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [7h 2d]
+Dealt to PABLO [Qc 5h]
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [7h 2d]
+Seat 2: PABLO showed [Qc 5h]
+
+PokerStars Hand #gYh2AvYra1A-0201: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33882s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4050000 in chips)
+Seat 2: DANNY (7290000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [4d 3d]
+Dealt to DANNY [Kd 7c]
+PABLO: calls 60000
+DANNY: checks
+*** FLOP *** [5d Jc 5s]
+DANNY: bets 125000
+PABLO: folds
+*** SUMMARY ***
+Board [5d Jc 5s]
+Seat 1: PABLO showed [4d 3d]
+Seat 2: DANNY showed [Kd 7c]
+
+PokerStars Hand #gYh2AvYra1A-0202: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 33984s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7410000 in chips)
+Seat 2: PABLO (3930000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [Jh 2h]
+Dealt to PABLO [Td 7c]
+DANNY: raises 300000 to 300000
+PABLO: calls 180000
+*** FLOP *** [Qs 2c 6c]
+PABLO: checks
+DANNY: bets 425000
+PABLO: folds
+*** TURN *** [Qs 2c 6c] [2s]
+*** SUMMARY ***
+Board [Qs 2c 6c 2s]
+Seat 1: DANNY showed [Jh 2h]
+Seat 2: PABLO showed [Td 7c]
+
+PokerStars Hand #gYh2AvYra1A-0203: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 34042s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3510000 in chips)
+Seat 2: DANNY (7830000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [As 4c]
+Dealt to DANNY [5h 3s]
+PABLO: raises 360000 to 360000
+DANNY: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [As 4c]
+Seat 2: DANNY showed [5h 3s]
+
+PokerStars Hand #gYh2AvYra1A-0204: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 34081s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (7590000 in chips)
+Seat 2: PABLO (3750000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [6c 2h]
+Dealt to PABLO [8s 3d]
+DANNY: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [6c 2h]
+Seat 2: PABLO showed [8s 3d]
+
+PokerStars Hand #gYh2AvYra1A-0208: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 34877s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (4190000 in chips)
+Seat 2: DANNY (7510000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [Qd Jh]
+Dealt to DANNY [Jd Ts]
+PABLO: calls 60000
+DANNY: checks
+*** FLOP *** [4s 2h Jc]
+DANNY: checks
+PABLO: bets 300000
+DANNY: calls 300000
+*** TURN *** [4s 2h Jc] [2d]
+DANNY: checks
+PABLO: checks
+PABLO: bets 800000
+DANNY: calls 800000
+*** RIVER *** [4s 2h Jc 2d] [Qh]
+*** SUMMARY ***
+Board [4s 2h Jc 2d Qh]
+Seat 1: PABLO showed [Qd Jh]
+Seat 2: DANNY showed [Jd Ts]
+
+PokerStars Hand #gYh2AvYra1A-0209: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 34982s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6170000 in chips)
+Seat 2: PABLO (5530000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [8h 4d]
+Dealt to PABLO [Th 3c]
+DANNY: raises 300000 to 300000
+PABLO: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [8h 4d]
+Seat 2: PABLO showed [Th 3c]
+
+PokerStars Hand #gYh2AvYra1A-0210: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 35047s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (5290000 in chips)
+Seat 2: DANNY (6410000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [Qh 5c]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [Qh 5c]
+Seat 2: DANNY
+
+PokerStars Hand #gYh2AvYra1A-0211: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 35087s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6470000 in chips)
+Seat 2: PABLO (5230000 in chips)
+PABLO: posts the ante 120000
+DANNY: posts small blind 60000
+PABLO: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DANNY [9h 9c]
+Dealt to PABLO [Ad 3h]
+DANNY: raises 300000 to 300000
+PABLO: calls 180000
+*** FLOP *** [8c 2h Jh]
+PABLO: checks
+DANNY: bets 250000
+PABLO: calls 250000
+*** TURN *** [8c 2h Jh] [4d]
+PABLO: checks
+DANNY: bets 450000
+PABLO: folds
+*** SUMMARY ***
+Board [8c 2h Jh 4d]
+Seat 1: DANNY showed [9h 9c]
+Seat 2: PABLO showed [Ad 3h]
+
+PokerStars Hand #gYh2AvYra1A-0213: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (60000/120000) - video 35322s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (3330000 in chips)
+Seat 2: DANNY (8370000 in chips)
+DANNY: posts the ante 120000
+PABLO: posts small blind 60000
+DANNY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PABLO [Qs Qh]
+Dealt to DANNY [Qd 6d]
+PABLO: raises 300000 to 300000
+DANNY: calls 180000
+*** FLOP *** [7h 5c 2c]
+DANNY: checks
+PABLO: bets 350000
+DANNY: folds
+*** SUMMARY ***
+Board [7h 5c 2c]
+Seat 1: PABLO showed [Qs Qh]
+Seat 2: DANNY showed [Qd 6d]
+
+PokerStars Hand #gYh2AvYra1A-0215: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (75000/150000) - video 35719s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (5050000 in chips)
+Seat 2: PABLO (6650000 in chips)
+PABLO: posts the ante 150000
+DANNY: posts small blind 75000
+PABLO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DANNY [7s 7d]
+Dealt to PABLO [7h 3h]
+DANNY: raises 400000 to 400000
+PABLO: calls 250000
+*** FLOP *** [6c 6h 5h]
+PABLO: checks
+DANNY: bets 300000
+PABLO: calls 300000
+*** TURN *** [6c 6h 5h] [9h]
+PABLO: checks
+DANNY: checks
+DANNY: bets 500000
+PABLO: calls 500000
+*** RIVER *** [6c 6h 5h 9h] [6d]
+*** SUMMARY ***
+Board [6c 6h 5h 9h 6d]
+Seat 1: DANNY showed [7s 7d]
+Seat 2: PABLO showed [7h 3h]
+
+PokerStars Hand #gYh2AvYra1A-0216: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (75000/150000) - video 35820s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (5300000 in chips)
+Seat 2: DANNY (6400000 in chips)
+DANNY: posts the ante 150000
+PABLO: posts small blind 75000
+DANNY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PABLO [Kc 8s]
+Dealt to DANNY [Ad 2c]
+PABLO: calls 75000
+DANNY: checks
+*** FLOP *** [Qs 6d Td]
+DANNY: checks
+PABLO: bets 150000
+DANNY: calls 150000
+*** TURN *** [Qs 6d Td] [5s]
+DANNY: checks
+PABLO: checks
+DANNY: bets 300000
+PABLO: folds
+*** RIVER *** [Qs 6d Td 5s] [As]
+*** SUMMARY ***
+Board [Qs 6d Td 5s As]
+Seat 1: PABLO showed [Kc 8s]
+Seat 2: DANNY showed [Ad 2c]
+
+PokerStars Hand #gYh2AvYra1A-0218: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (75000/150000) - video 36167s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (6600000 in chips)
+Seat 2: PABLO (5100000 in chips)
+PABLO: posts the ante 150000
+DANNY: posts small blind 75000
+PABLO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DANNY [Ac Jh]
+Dealt to PABLO [Qd 5c]
+DANNY: raises 400000 to 400000
+PABLO: folds
+*** SUMMARY ***
+Seat 1: DANNY showed [Ac Jh]
+Seat 2: PABLO showed [Qd 5c]
+
+PokerStars Hand #gYh2AvYra1A-0220: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (75000/150000) - video 36429s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: PABLO (2700000 in chips)
+Seat 2: DANNY (9000000 in chips)
+DANNY: posts the ante 150000
+PABLO: posts small blind 75000
+DANNY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PABLO [6h 3d]
+Dealt to DANNY [Qc 3c]
+PABLO: folds
+*** SUMMARY ***
+Seat 1: PABLO showed [6h 3d]
+Seat 2: DANNY showed [Qc 3c]
+
+PokerStars Hand #gYh2AvYra1A-0221: Tournament #1, WPT bestbet Scramble $300k Mystery Bounty Final Table  | August 30, 2026 - Level I (75000/150000) - video 36467s
+Table 'bestbet_blue' 9-max Seat #1 is the button
+Seat 1: DANNY (9075000 in chips)
+Seat 2: PABLO (2625000 in chips)
+PABLO: posts the ante 150000
+DANNY: posts small blind 75000
+PABLO: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DANNY [Kh Th]
+Dealt to PABLO [6h 6d]
+DANNY: raises 9075000 to 9075000 and is all-in
+PABLO: calls 2325000 and is all-in
+*** FLOP *** [Ah 2d Tc]
+*** TURN *** [Ah 2d Tc] [Jh]
+*** SUMMARY ***
+Board [Ah 2d Tc Jh]
+Seat 1: DANNY showed [Kh Th]
+Seat 2: PABLO showed [6h 6d]
+
