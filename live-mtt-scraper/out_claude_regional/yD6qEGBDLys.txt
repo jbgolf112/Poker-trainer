@@ -1,0 +1,1956 @@
+PokerStars Hand #yD6qEGBDLys-0001: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 46s
+Table 'wpt_live' 9-max Seat #5 is the button
+Seat 1: KEMPER (1615000 in chips)
+Seat 2: ZINNO (1770000 in chips)
+Seat 3: BROWN (12220000 in chips)
+Seat 4: SEWARD (5295000 in chips)
+Seat 5: KILETTO (2390000 in chips)
+Seat 6: PAK (1130000 in chips)
+PAK: posts the ante 100000
+PAK: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [7h 4s]
+Dealt to ZINNO [Qd 5s]
+Dealt to BROWN [Jh 4h]
+Dealt to SEWARD [5d 2h]
+Dealt to KILETTO [3h 3d]
+Dealt to PAK [Qs 6s]
+KEMPER: folds
+ZINNO: folds
+BROWN: folds
+SEWARD: folds
+KILETTO: raises 200000 to 200000
+PAK: folds
+*** SUMMARY ***
+Seat 1: KEMPER showed [7h 4s]
+Seat 2: ZINNO showed [Qd 5s]
+Seat 3: BROWN showed [Jh 4h]
+Seat 4: SEWARD showed [5d 2h]
+Seat 5: KILETTO showed [3h 3d]
+Seat 6: PAK showed [Qs 6s]
+
+PokerStars Hand #yD6qEGBDLys-0002: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 110s
+Table 'wpt_live' 9-max Seat #4 is the button
+Seat 1: ZINNO (1770000 in chips)
+Seat 2: BROWN (12220000 in chips)
+Seat 3: SEWARD (5295000 in chips)
+Seat 4: KILETTO (2590000 in chips)
+Seat 5: PAK (930000 in chips)
+Seat 6: KEMPER (1615000 in chips)
+KEMPER: posts the ante 100000
+PAK: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZINNO [4h 3s]
+Dealt to BROWN [7s 7c]
+Dealt to SEWARD [6s 2h]
+Dealt to KILETTO [Qc 6d]
+Dealt to PAK [Qd 3c]
+Dealt to KEMPER [Kc 7d]
+ZINNO: folds
+BROWN: calls 100000
+SEWARD: folds
+KILETTO: folds
+PAK: folds
+KEMPER: checks
+*** FLOP *** [3d 9d Qh]
+KEMPER: checks
+BROWN: bets 100000
+KEMPER: folds
+*** SUMMARY ***
+Board [3d 9d Qh]
+Seat 1: ZINNO showed [4h 3s]
+Seat 2: BROWN showed [7s 7c]
+Seat 3: SEWARD showed [6s 2h]
+Seat 4: KILETTO showed [Qc 6d]
+Seat 5: PAK showed [Qd 3c]
+Seat 6: KEMPER showed [Kc 7d]
+
+PokerStars Hand #yD6qEGBDLys-0003: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 188s
+Table 'wpt_live' 9-max Seat #4 is the button
+Seat 1: BROWN (12470000 in chips)
+Seat 2: SEWARD (5295000 in chips)
+Seat 3: KILETTO (2590000 in chips)
+Seat 4: PAK (880000 in chips)
+Seat 5: KEMPER (1415000 in chips)
+Seat 6: ZINNO (1770000 in chips)
+ZINNO: posts the ante 100000
+KEMPER: posts small blind 50000
+ZINNO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [Js 4s]
+Dealt to SEWARD [6s 3s]
+Dealt to KILETTO [Ad Th]
+Dealt to PAK [Ac 5c]
+Dealt to KEMPER [Kh Qh]
+Dealt to ZINNO [6h 3d]
+BROWN: folds
+SEWARD: folds
+KILETTO: raises 200000 to 200000
+PAK: raises 880000 to 880000 and is all-in
+KEMPER: calls 830000
+ZINNO: folds
+KILETTO: folds
+*** FLOP *** [Kc 5d 4c]
+*** TURN *** [Kc 5d 4c] [2h]
+*** RIVER *** [Kc 5d 4c 2h] [7d]
+*** SUMMARY ***
+Board [Kc 5d 4c 2h 7d]
+Seat 1: BROWN showed [Js 4s]
+Seat 2: SEWARD showed [6s 3s]
+Seat 3: KILETTO showed [Ad Th]
+Seat 4: PAK showed [Ac 5c]
+Seat 5: KEMPER showed [Kh Qh]
+Seat 6: ZINNO showed [6h 3d]
+
+PokerStars Hand #yD6qEGBDLys-0004: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 355s
+Table 'wpt_live' 9-max Seat #3 is the button
+Seat 1: SEWARD (5295000 in chips)
+Seat 2: KILETTO (2390000 in chips)
+Seat 3: KEMPER (2695000 in chips)
+Seat 4: ZINNO (1570000 in chips)
+Seat 5: BROWN (12470000 in chips)
+BROWN: posts the ante 100000
+ZINNO: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [9s 5s]
+Dealt to KILETTO [Jh 8c]
+Dealt to KEMPER [3d 2h]
+Dealt to ZINNO [Js 2s]
+Dealt to BROWN [As Qc]
+SEWARD: folds
+KILETTO: folds
+KEMPER: folds
+ZINNO: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [9s 5s]
+Seat 2: KILETTO showed [Jh 8c]
+Seat 3: KEMPER showed [3d 2h]
+Seat 4: ZINNO showed [Js 2s]
+Seat 5: BROWN showed [As Qc]
+
+PokerStars Hand #yD6qEGBDLys-0005: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 412s
+Table 'wpt_live' 9-max Seat #3 is the button
+Seat 1: KILETTO (2390000 in chips)
+Seat 2: KEMPER (2695000 in chips)
+Seat 3: ZINNO (1520000 in chips)
+Seat 4: BROWN (12520000 in chips)
+Seat 5: SEWARD (5295000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KILETTO [As Qs]
+Dealt to KEMPER [Tc 3c]
+Dealt to ZINNO [Ks 4d]
+Dealt to BROWN [Ad 5h]
+Dealt to SEWARD [Jd 7h]
+KILETTO: raises 200000 to 200000
+KEMPER: folds
+ZINNO: folds
+BROWN: folds
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: KILETTO showed [As Qs]
+Seat 2: KEMPER showed [Tc 3c]
+Seat 3: ZINNO showed [Ks 4d]
+Seat 4: BROWN showed [Ad 5h]
+Seat 5: SEWARD showed [Jd 7h]
+
+PokerStars Hand #yD6qEGBDLys-0006: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 466s
+Table 'wpt_live' 9-max Seat #3 is the button
+Seat 1: KEMPER (2695000 in chips)
+Seat 2: ZINNO (1520000 in chips)
+Seat 3: BROWN (12470000 in chips)
+Seat 4: SEWARD (5095000 in chips)
+Seat 5: KILETTO (2640000 in chips)
+KILETTO: posts the ante 100000
+SEWARD: posts small blind 50000
+KILETTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [7d 6h]
+Dealt to ZINNO [Jc Ts]
+Dealt to BROWN [Js 5c]
+Dealt to SEWARD [Ks Kc]
+Dealt to KILETTO [7s 4h]
+KEMPER: folds
+ZINNO: folds
+BROWN: folds
+SEWARD: raises 350000 to 350000
+KILETTO: folds
+*** SUMMARY ***
+Seat 1: KEMPER showed [7d 6h]
+Seat 2: ZINNO showed [Jc Ts]
+Seat 3: BROWN showed [Js 5c]
+Seat 4: SEWARD showed [Ks Kc]
+Seat 5: KILETTO showed [7s 4h]
+
+PokerStars Hand #yD6qEGBDLys-0007: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 527s
+Table 'wpt_live' 9-max Seat #3 is the button
+Seat 1: ZINNO (1520000 in chips)
+Seat 2: BROWN (12470000 in chips)
+Seat 3: SEWARD (5295000 in chips)
+Seat 4: KILETTO (2440000 in chips)
+Seat 5: KEMPER (2695000 in chips)
+KEMPER: posts the ante 100000
+KILETTO: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to ZINNO [Tc 2d]
+Dealt to BROWN [Kh 6h]
+Dealt to SEWARD [Th 7s]
+Dealt to KILETTO [4h 2c]
+Dealt to KEMPER [9d 6d]
+ZINNO: folds
+BROWN: raises 200000 to 200000
+SEWARD: folds
+KILETTO: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: ZINNO showed [Tc 2d]
+Seat 2: BROWN showed [Kh 6h]
+Seat 3: SEWARD showed [Th 7s]
+Seat 4: KILETTO showed [4h 2c]
+Seat 5: KEMPER showed [9d 6d]
+
+PokerStars Hand #yD6qEGBDLys-0008: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 589s
+Table 'wpt_live' 9-max Seat #3 is the button
+Seat 1: BROWN (12720000 in chips)
+Seat 2: SEWARD (5295000 in chips)
+Seat 3: KILETTO (2390000 in chips)
+Seat 4: KEMPER (2495000 in chips)
+Seat 5: ZINNO (1520000 in chips)
+ZINNO: posts the ante 100000
+KEMPER: posts small blind 50000
+ZINNO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [Qs 3s]
+Dealt to SEWARD [4c 2s]
+Dealt to KILETTO [Td 7h]
+Dealt to KEMPER [7c 4d]
+Dealt to ZINNO [9h 5s]
+BROWN: folds
+SEWARD: folds
+KILETTO: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Qs 3s]
+Seat 2: SEWARD showed [4c 2s]
+Seat 3: KILETTO showed [Td 7h]
+Seat 4: KEMPER showed [7c 4d]
+Seat 5: ZINNO showed [9h 5s]
+
+PokerStars Hand #yD6qEGBDLys-0009: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 639s
+Table 'wpt_live' 9-max Seat #3 is the button
+Seat 1: SEWARD (5295000 in chips)
+Seat 2: KILETTO (2390000 in chips)
+Seat 3: KEMPER (2445000 in chips)
+Seat 4: ZINNO (1570000 in chips)
+Seat 5: BROWN (12720000 in chips)
+BROWN: posts the ante 100000
+ZINNO: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [6c 6h]
+Dealt to KILETTO [Kc 3c]
+Dealt to KEMPER [Jd 2d]
+Dealt to ZINNO [9h 5s]
+Dealt to BROWN [As Td]
+SEWARD: folds
+KILETTO: raises 200000 to 200000
+KEMPER: folds
+ZINNO: folds
+BROWN: raises 550000 to 550000
+KILETTO: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [6c 6h]
+Seat 2: KILETTO showed [Kc 3c]
+Seat 3: KEMPER showed [Jd 2d]
+Seat 4: ZINNO showed [9h 5s]
+Seat 5: BROWN showed [As Td]
+
+PokerStars Hand #yD6qEGBDLys-0010: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 745s
+Table 'wpt_live' 9-max Seat #3 is the button
+Seat 1: KILETTO (2190000 in chips)
+Seat 2: KEMPER (2445000 in chips)
+Seat 3: ZINNO (1520000 in chips)
+Seat 4: BROWN (12970000 in chips)
+Seat 5: SEWARD (5295000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KILETTO [7c 2s]
+Dealt to KEMPER [Js 5h]
+Dealt to ZINNO [Kc Jh]
+Dealt to BROWN [Ac 4c]
+Dealt to SEWARD [Qs 5d]
+KILETTO: folds
+KEMPER: folds
+ZINNO: raises 1520000 to 1520000 and is all-in
+BROWN: calls 1470000
+SEWARD: folds
+*** FLOP *** [As 3s Kh]
+*** TURN *** [As 3s Kh] [4h]
+*** SUMMARY ***
+Board [As 3s Kh 4h]
+Seat 1: KILETTO showed [7c 2s]
+Seat 2: KEMPER showed [Js 5h]
+Seat 3: ZINNO showed [Kc Jh]
+Seat 4: BROWN showed [Ac 4c]
+Seat 5: SEWARD showed [Qs 5d]
+
+PokerStars Hand #yD6qEGBDLys-0011: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 910s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: KEMPER (2445000 in chips)
+Seat 2: BROWN (14690000 in chips)
+Seat 3: SEWARD (5095000 in chips)
+Seat 4: KILETTO (2190000 in chips)
+KILETTO: posts the ante 100000
+SEWARD: posts small blind 50000
+KILETTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [Kh 5h]
+Dealt to BROWN [Qh 6d]
+Dealt to SEWARD [Ts 4c]
+Dealt to KILETTO [Qd 8h]
+KEMPER: raises 220000 to 220000
+BROWN: folds
+SEWARD: folds
+KILETTO: folds
+*** SUMMARY ***
+Seat 1: KEMPER showed [Kh 5h]
+Seat 2: BROWN showed [Qh 6d]
+Seat 3: SEWARD showed [Ts 4c]
+Seat 4: KILETTO showed [Qd 8h]
+
+PokerStars Hand #yD6qEGBDLys-0012: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 961s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: BROWN (14690000 in chips)
+Seat 2: SEWARD (5045000 in chips)
+Seat 3: KILETTO (1990000 in chips)
+Seat 4: KEMPER (2695000 in chips)
+KEMPER: posts the ante 100000
+KILETTO: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [3s 2h]
+Dealt to SEWARD [3d 3c]
+Dealt to KILETTO [Ah 6h]
+Dealt to KEMPER [Jh 8s]
+BROWN: folds
+SEWARD: raises 200000 to 200000
+KILETTO: calls 150000
+KEMPER: calls 100000
+*** FLOP *** [Ac Jd 6s]
+KILETTO: checks
+KEMPER: checks
+SEWARD: bets 140000
+KILETTO: raises 400000 to 400000
+KEMPER: folds
+SEWARD: folds
+*** SUMMARY ***
+Board [Ac Jd 6s]
+Seat 1: BROWN showed [3s 2h]
+Seat 2: SEWARD showed [3d 3c]
+Seat 3: KILETTO showed [Ah 6h]
+Seat 4: KEMPER showed [Jh 8s]
+
+PokerStars Hand #yD6qEGBDLys-0013: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1086s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: SEWARD (4705000 in chips)
+Seat 2: KILETTO (2630000 in chips)
+Seat 3: KEMPER (2395000 in chips)
+Seat 4: BROWN (14690000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ac 3s]
+Dealt to KILETTO [As 2d]
+Dealt to KEMPER [7s 4s]
+Dealt to BROWN [8d 5d]
+SEWARD: folds
+KILETTO: raises 200000 to 200000
+KEMPER: folds
+BROWN: calls 100000
+*** FLOP *** [7h Qh 6h]
+BROWN: checks
+KILETTO: checks
+*** TURN *** [7h Qh 6h] [Kh]
+BROWN: bets 200000
+KILETTO: folds
+*** SUMMARY ***
+Board [7h Qh 6h Kh]
+Seat 1: SEWARD showed [Ac 3s]
+Seat 2: KILETTO showed [As 2d]
+Seat 3: KEMPER showed [7s 4s]
+Seat 4: BROWN showed [8d 5d]
+
+PokerStars Hand #yD6qEGBDLys-0014: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1161s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: KILETTO (2430000 in chips)
+Seat 2: KEMPER (2345000 in chips)
+Seat 3: BROWN (14940000 in chips)
+Seat 4: SEWARD (4705000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KILETTO [7d 6d]
+Dealt to KEMPER [As 9d]
+Dealt to BROWN [Kc 4d]
+Dealt to SEWARD [5s 4s]
+KILETTO: folds
+KEMPER: raises 220000 to 220000
+BROWN: folds
+SEWARD: calls 120000
+*** FLOP *** [5c 2s Js]
+SEWARD: checks
+KEMPER: checks
+*** TURN *** [5c 2s Js] [4c]
+SEWARD: bets 480000
+KEMPER: folds
+*** SUMMARY ***
+Board [5c 2s Js 4c]
+Seat 1: KILETTO showed [7d 6d]
+Seat 2: KEMPER showed [As 9d]
+Seat 3: BROWN showed [Kc 4d]
+Seat 4: SEWARD showed [5s 4s]
+
+PokerStars Hand #yD6qEGBDLys-0015: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1273s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: KEMPER (2125000 in chips)
+Seat 2: BROWN (14890000 in chips)
+Seat 3: SEWARD (4975000 in chips)
+Seat 4: KILETTO (2430000 in chips)
+KILETTO: posts the ante 100000
+SEWARD: posts small blind 50000
+KILETTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [As 6c]
+Dealt to BROWN [7s 7d]
+Dealt to SEWARD [Qs Td]
+Dealt to KILETTO [8s 4d]
+KEMPER: folds
+BROWN: raises 200000 to 200000
+SEWARD: calls 150000
+KILETTO: folds
+*** FLOP *** [Ac 3d 6d]
+SEWARD: checks
+BROWN: bets 200000
+SEWARD: calls 200000
+*** TURN *** [Ac 3d 6d] [3s]
+SEWARD: checks
+BROWN: checks
+*** RIVER *** [Ac 3d 6d 3s] [2s]
+SEWARD: bets 250000
+BROWN: calls 250000
+*** SUMMARY ***
+Board [Ac 3d 6d 3s 2s]
+Seat 1: KEMPER showed [As 6c]
+Seat 2: BROWN showed [7s 7d]
+Seat 3: SEWARD showed [Qs Td]
+Seat 4: KILETTO showed [8s 4d]
+
+PokerStars Hand #yD6qEGBDLys-0016: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1460s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: BROWN (15740000 in chips)
+Seat 2: SEWARD (4325000 in chips)
+Seat 3: KILETTO (2230000 in chips)
+Seat 4: KEMPER (2125000 in chips)
+KEMPER: posts the ante 100000
+KILETTO: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [9h 2c]
+Dealt to SEWARD [6d 5d]
+Dealt to KILETTO [4s 3h]
+Dealt to KEMPER [Qs 7d]
+BROWN: folds
+SEWARD: raises 200000 to 200000
+KILETTO: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [9h 2c]
+Seat 2: SEWARD showed [6d 5d]
+Seat 3: KILETTO showed [4s 3h]
+Seat 4: KEMPER showed [Qs 7d]
+
+PokerStars Hand #yD6qEGBDLys-0017: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1507s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: SEWARD (4575000 in chips)
+Seat 2: KILETTO (2180000 in chips)
+Seat 3: KEMPER (1925000 in chips)
+Seat 4: BROWN (15740000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [8s 6s]
+Dealt to KILETTO [Ah 5d]
+Dealt to KEMPER [Jd 5h]
+Dealt to BROWN [9c 2s]
+SEWARD: folds
+KILETTO: raises 200000 to 200000
+KEMPER: folds
+BROWN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [8s 6s]
+Seat 2: KILETTO showed [Ah 5d]
+Seat 3: KEMPER showed [Jd 5h]
+Seat 4: BROWN showed [9c 2s]
+
+PokerStars Hand #yD6qEGBDLys-0018: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1575s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: KILETTO (2430000 in chips)
+Seat 2: KEMPER (1875000 in chips)
+Seat 3: BROWN (15540000 in chips)
+Seat 4: SEWARD (4575000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KILETTO [Qh Td]
+Dealt to KEMPER [9c 6h]
+Dealt to BROWN [As 8h]
+Dealt to SEWARD [Ad 5s]
+KILETTO: folds
+KEMPER: folds
+BROWN: raises 250000 to 250000
+SEWARD: calls 150000
+*** FLOP *** [7h Th Jh]
+BROWN: bets 200000
+SEWARD: folds
+*** SUMMARY ***
+Board [7h Th Jh]
+Seat 1: KILETTO showed [Qh Td]
+Seat 2: KEMPER showed [9c 6h]
+Seat 3: BROWN showed [As 8h]
+Seat 4: SEWARD showed [Ad 5s]
+
+PokerStars Hand #yD6qEGBDLys-0019: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1676s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: KEMPER (1875000 in chips)
+Seat 2: BROWN (15890000 in chips)
+Seat 3: SEWARD (4225000 in chips)
+Seat 4: KILETTO (2430000 in chips)
+KILETTO: posts the ante 100000
+SEWARD: posts small blind 50000
+KILETTO: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [Qd 8d]
+Dealt to BROWN [Qs Tc]
+Dealt to SEWARD [Th 9c]
+Dealt to KILETTO [As 5d]
+KEMPER: folds
+BROWN: raises 200000 to 200000
+SEWARD: folds
+KILETTO: calls 100000
+*** FLOP *** [Qh Ks 4d]
+KILETTO: checks
+BROWN: checks
+*** TURN *** [Qh Ks 4d] [9d]
+KILETTO: bets 150000
+BROWN: calls 150000
+*** RIVER *** [Qh Ks 4d 9d] [6h]
+KILETTO: checks
+BROWN: bets 420000
+KILETTO: folds
+*** SUMMARY ***
+Board [Qh Ks 4d 9d 6h]
+Seat 1: KEMPER showed [Qd 8d]
+Seat 2: BROWN showed [Qs Tc]
+Seat 3: SEWARD showed [Th 9c]
+Seat 4: KILETTO showed [As 5d]
+
+PokerStars Hand #yD6qEGBDLys-0020: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 1872s
+Table 'wpt_live' 9-max Seat #2 is the button
+Seat 1: SEWARD (4425000 in chips)
+Seat 2: KILETTO (1930000 in chips)
+Seat 3: KEMPER (1675000 in chips)
+Seat 4: BROWN (16390000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [Kc 4h]
+Dealt to KILETTO [Th Tc]
+Dealt to KEMPER [Ts 7h]
+Dealt to BROWN [4c 2c]
+SEWARD: folds
+KILETTO: raises 200000 to 200000
+KEMPER: folds
+BROWN: calls 100000
+*** FLOP *** [Ad 5c Ac]
+BROWN: checks
+KILETTO: checks
+*** TURN *** [Ad 5c Ac] [9s]
+BROWN: checks
+KILETTO: bets 250000
+BROWN: calls 250000
+*** RIVER *** [Ad 5c Ac 9s] [6c]
+BROWN: bets 1480000
+KILETTO: calls 1480000 and is all-in
+*** SUMMARY ***
+Board [Ad 5c Ac 9s 6c]
+Seat 1: SEWARD showed [Kc 4h]
+Seat 2: KILETTO showed [Th Tc]
+Seat 3: KEMPER showed [Ts 7h]
+Seat 4: BROWN showed [4c 2c]
+
+PokerStars Hand #yD6qEGBDLys-0021: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2038s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1625000 in chips)
+Seat 2: BROWN (18370000 in chips)
+Seat 3: SEWARD (4425000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [3h 2s]
+Dealt to BROWN [Kd 6h]
+Dealt to SEWARD [Ks 8s]
+KEMPER: folds
+BROWN: raises 250000 to 250000
+SEWARD: calls 150000
+*** FLOP *** [3c 7d Td]
+BROWN: bets 200000
+SEWARD: calls 200000
+*** TURN *** [3c 7d Td] [5h]
+BROWN: checks
+SEWARD: bets 700000
+BROWN: folds
+*** SUMMARY ***
+Board [3c 7d Td 5h]
+Seat 1: KEMPER showed [3h 2s]
+Seat 2: BROWN showed [Kd 6h]
+Seat 3: SEWARD showed [Ks 8s]
+
+PokerStars Hand #yD6qEGBDLys-0022: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2187s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17920000 in chips)
+Seat 2: SEWARD (4875000 in chips)
+Seat 3: KEMPER (1625000 in chips)
+KEMPER: posts the ante 100000
+SEWARD: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [Ah 8d]
+Dealt to SEWARD [As Kc]
+Dealt to KEMPER [6c 4h]
+BROWN: raises 200000 to 200000
+SEWARD: raises 1100000 to 1100000
+KEMPER: folds
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Ah 8d]
+Seat 2: SEWARD showed [As Kc]
+Seat 3: KEMPER showed [6c 4h]
+
+PokerStars Hand #yD6qEGBDLys-0023: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2266s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (5275000 in chips)
+Seat 2: KEMPER (1425000 in chips)
+Seat 3: BROWN (17720000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [As 2s]
+Dealt to KEMPER [7s 6c]
+Dealt to BROWN [9c 5s]
+SEWARD: raises 200000 to 200000
+KEMPER: folds
+BROWN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [As 2s]
+Seat 2: KEMPER showed [7s 6c]
+Seat 3: BROWN showed [9c 5s]
+
+PokerStars Hand #yD6qEGBDLys-0024: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2330s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1375000 in chips)
+Seat 2: BROWN (17520000 in chips)
+Seat 3: SEWARD (5525000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [Td 6c]
+Dealt to BROWN [Ks 5h]
+Dealt to SEWARD [Qh 2d]
+KEMPER: folds
+BROWN: raises 250000 to 250000
+SEWARD: calls 150000
+*** FLOP *** [Qc 9d 7h]
+BROWN: bets 200000
+SEWARD: calls 200000
+*** TURN *** [Qc 9d 7h] [5d]
+BROWN: checks
+SEWARD: checks
+*** RIVER *** [Qc 9d 7h 5d] [Js]
+BROWN: checks
+SEWARD: bets 700000
+BROWN: folds
+*** SUMMARY ***
+Board [Qc 9d 7h 5d Js]
+Seat 1: KEMPER showed [Td 6c]
+Seat 2: BROWN showed [Ks 5h]
+Seat 3: SEWARD showed [Qh 2d]
+
+PokerStars Hand #yD6qEGBDLys-0025: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2525s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17070000 in chips)
+Seat 2: SEWARD (5975000 in chips)
+Seat 3: KEMPER (1375000 in chips)
+KEMPER: posts the ante 100000
+SEWARD: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [Ks 7h]
+Dealt to SEWARD [8h 4d]
+Dealt to KEMPER [Td 3c]
+BROWN: raises 200000 to 200000
+SEWARD: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Ks 7h]
+Seat 2: SEWARD showed [8h 4d]
+Seat 3: KEMPER showed [Td 3c]
+
+PokerStars Hand #yD6qEGBDLys-0026: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2573s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (5925000 in chips)
+Seat 2: KEMPER (1175000 in chips)
+Seat 3: BROWN (17320000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [Qs 6d]
+Dealt to KEMPER [Qh 5d]
+Dealt to BROWN [8s 7h]
+SEWARD: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Qs 6d]
+Seat 2: KEMPER showed [Qh 5d]
+Seat 3: BROWN showed [8s 7h]
+
+PokerStars Hand #yD6qEGBDLys-0027: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2607s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1125000 in chips)
+Seat 2: BROWN (17370000 in chips)
+Seat 3: SEWARD (5925000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [7s 2d]
+Dealt to BROWN [5h 4s]
+Dealt to SEWARD [Ks 3c]
+KEMPER: folds
+BROWN: folds
+*** SUMMARY ***
+Seat 1: KEMPER showed [7s 2d]
+Seat 2: BROWN showed [5h 4s]
+Seat 3: SEWARD showed [Ks 3c]
+
+PokerStars Hand #yD6qEGBDLys-0028: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2653s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17320000 in chips)
+Seat 2: SEWARD (5975000 in chips)
+Seat 3: KEMPER (1125000 in chips)
+KEMPER: posts the ante 100000
+SEWARD: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [Qd 9c]
+Dealt to SEWARD [8s 4c]
+Dealt to KEMPER [Qs Td]
+BROWN: raises 200000 to 200000
+SEWARD: folds
+KEMPER: calls 100000
+*** FLOP *** [Tc Ks 2d]
+KEMPER: checks
+BROWN: bets 150000
+KEMPER: raises 800000 to 800000
+BROWN: folds
+*** SUMMARY ***
+Board [Tc Ks 2d]
+Seat 1: BROWN showed [Qd 9c]
+Seat 2: SEWARD showed [8s 4c]
+Seat 3: KEMPER showed [Qs Td]
+
+PokerStars Hand #yD6qEGBDLys-0029: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2787s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (5925000 in chips)
+Seat 2: KEMPER (1525000 in chips)
+Seat 3: BROWN (16970000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [Kd 7d]
+Dealt to KEMPER [Kc 6d]
+Dealt to BROWN [Ah 2s]
+SEWARD: raises 200000 to 200000
+KEMPER: folds
+BROWN: calls 100000
+*** FLOP *** [Jc Qh 2h]
+BROWN: checks
+SEWARD: bets 150000
+BROWN: calls 150000
+*** TURN *** [Jc Qh 2h] [7h]
+BROWN: bets 420000
+SEWARD: folds
+*** SUMMARY ***
+Board [Jc Qh 2h 7h]
+Seat 1: SEWARD showed [Kd 7d]
+Seat 2: KEMPER showed [Kc 6d]
+Seat 3: BROWN showed [Ah 2s]
+
+PokerStars Hand #yD6qEGBDLys-0030: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 2931s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1475000 in chips)
+Seat 2: BROWN (17370000 in chips)
+Seat 3: SEWARD (5575000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [Tc 2h]
+Dealt to BROWN [Jh 7d]
+Dealt to SEWARD [6s 5c]
+KEMPER: folds
+BROWN: raises 250000 to 250000
+SEWARD: calls 150000
+*** FLOP *** [7h Js 6c]
+BROWN: bets 200000
+SEWARD: calls 200000
+*** TURN *** [7h Js 6c] [Kc]
+BROWN: bets 650000
+SEWARD: folds
+*** SUMMARY ***
+Board [7h Js 6c Kc]
+Seat 1: KEMPER showed [Tc 2h]
+Seat 2: BROWN showed [Jh 7d]
+Seat 3: SEWARD showed [6s 5c]
+
+PokerStars Hand #yD6qEGBDLys-0031: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3086s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17920000 in chips)
+Seat 2: SEWARD (5025000 in chips)
+Seat 3: KEMPER (1475000 in chips)
+KEMPER: posts the ante 100000
+SEWARD: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [6c 5h]
+Dealt to SEWARD [5c 2c]
+Dealt to KEMPER [Jd 2h]
+BROWN: raises 200000 to 200000
+SEWARD: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [6c 5h]
+Seat 2: SEWARD showed [5c 2c]
+Seat 3: KEMPER showed [Jd 2h]
+
+PokerStars Hand #yD6qEGBDLys-0032: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3136s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (4975000 in chips)
+Seat 2: KEMPER (1275000 in chips)
+Seat 3: BROWN (18170000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [5s 5h]
+Dealt to KEMPER [Qs 6c]
+Dealt to BROWN [4c 2d]
+SEWARD: raises 200000 to 200000
+KEMPER: folds
+BROWN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [5s 5h]
+Seat 2: KEMPER showed [Qs 6c]
+Seat 3: BROWN showed [4c 2d]
+
+PokerStars Hand #yD6qEGBDLys-0033: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3180s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1225000 in chips)
+Seat 2: BROWN (17970000 in chips)
+Seat 3: SEWARD (5225000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [Ad 7h]
+Dealt to BROWN [Js 3c]
+Dealt to SEWARD [Kc 4c]
+KEMPER: raises 1200000 to 1200000
+BROWN: folds
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: KEMPER showed [Ad 7h]
+Seat 2: BROWN showed [Js 3c]
+Seat 3: SEWARD showed [Kc 4c]
+
+PokerStars Hand #yD6qEGBDLys-0034: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3252s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17920000 in chips)
+Seat 2: SEWARD (5025000 in chips)
+Seat 3: KEMPER (1475000 in chips)
+KEMPER: posts the ante 100000
+SEWARD: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [Jc 9c]
+Dealt to SEWARD [Ks Qh]
+Dealt to KEMPER [Ts 4h]
+BROWN: raises 200000 to 200000
+SEWARD: calls 150000
+KEMPER: folds
+*** FLOP *** [Qs 9d 5d]
+SEWARD: checks
+BROWN: checks
+*** TURN *** [Qs 9d 5d] [2h]
+SEWARD: bets 450000
+BROWN: calls 450000
+*** RIVER *** [Qs 9d 5d 2h] [4d]
+SEWARD: bets 1025000
+BROWN: calls 1025000
+*** SUMMARY ***
+Board [Qs 9d 5d 2h 4d]
+Seat 1: BROWN showed [Jc 9c]
+Seat 2: SEWARD showed [Ks Qh]
+Seat 3: KEMPER showed [Ts 4h]
+
+PokerStars Hand #yD6qEGBDLys-0035: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3448s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (6900000 in chips)
+Seat 2: KEMPER (1275000 in chips)
+Seat 3: BROWN (16245000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [9s 3d]
+Dealt to KEMPER [5c 4h]
+Dealt to BROWN [Kh 3c]
+SEWARD: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [9s 3d]
+Seat 2: KEMPER showed [5c 4h]
+Seat 3: BROWN showed [Kh 3c]
+
+PokerStars Hand #yD6qEGBDLys-0036: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3489s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1225000 in chips)
+Seat 2: BROWN (16295000 in chips)
+Seat 3: SEWARD (6900000 in chips)
+SEWARD: posts the ante 100000
+BROWN: posts small blind 50000
+SEWARD: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to KEMPER [Qs 9c]
+Dealt to BROWN [Jd 5c]
+Dealt to SEWARD [8c 7h]
+KEMPER: folds
+BROWN: folds
+*** SUMMARY ***
+Seat 1: KEMPER showed [Qs 9c]
+Seat 2: BROWN showed [Jd 5c]
+Seat 3: SEWARD showed [8c 7h]
+
+PokerStars Hand #yD6qEGBDLys-0037: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3549s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16245000 in chips)
+Seat 2: SEWARD (6950000 in chips)
+Seat 3: KEMPER (1225000 in chips)
+KEMPER: posts the ante 100000
+SEWARD: posts small blind 50000
+KEMPER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BROWN [Ts 8d]
+Dealt to SEWARD [Jc 4c]
+Dealt to KEMPER [6c 4d]
+BROWN: raises 200000 to 200000
+SEWARD: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Ts 8d]
+Seat 2: SEWARD showed [Jc 4c]
+Seat 3: KEMPER showed [6c 4d]
+
+PokerStars Hand #yD6qEGBDLys-0038: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (50000/100000) - video 3595s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (6900000 in chips)
+Seat 2: KEMPER (1025000 in chips)
+Seat 3: BROWN (16495000 in chips)
+BROWN: posts the ante 100000
+KEMPER: posts small blind 50000
+BROWN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SEWARD [Jc 8d]
+Dealt to KEMPER [Ks Qh]
+Dealt to BROWN [Th 9h]
+SEWARD: folds
+KEMPER: raises 1025000 to 1025000 and is all-in
+BROWN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Jc 8d]
+Seat 2: KEMPER showed [Ks Qh]
+Seat 3: BROWN showed [Th 9h]
+
+PokerStars Hand #yD6qEGBDLys-0039: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 3666s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1225000 in chips)
+Seat 2: BROWN (16295000 in chips)
+Seat 3: SEWARD (6900000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to KEMPER [As Ah]
+Dealt to BROWN [Th 3d]
+Dealt to SEWARD [5h 2s]
+KEMPER: raises 1200000 to 1200000
+BROWN: folds
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: KEMPER showed [As Ah]
+Seat 2: BROWN showed [Th 3d]
+Seat 3: SEWARD showed [5h 2s]
+
+PokerStars Hand #yD6qEGBDLys-0040: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 3724s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16220000 in chips)
+Seat 2: SEWARD (6650000 in chips)
+Seat 3: KEMPER (1550000 in chips)
+KEMPER: posts the ante 125000
+SEWARD: posts small blind 75000
+KEMPER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Ks 6s]
+Dealt to SEWARD [9d 2h]
+Dealt to KEMPER [9h 3c]
+BROWN: raises 250000 to 250000
+SEWARD: folds
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Ks 6s]
+Seat 2: SEWARD showed [9d 2h]
+Seat 3: KEMPER showed [9h 3c]
+
+PokerStars Hand #yD6qEGBDLys-0041: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 3767s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (6575000 in chips)
+Seat 2: KEMPER (1300000 in chips)
+Seat 3: BROWN (16545000 in chips)
+BROWN: posts the ante 125000
+KEMPER: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ac 5c]
+Dealt to KEMPER [6h 5s]
+Dealt to BROWN [6s 4h]
+SEWARD: raises 250000 to 250000
+KEMPER: folds
+BROWN: calls 125000
+*** FLOP *** [Tc 8h 9s]
+BROWN: checks
+SEWARD: checks
+*** TURN *** [Tc 8h 9s] [8c]
+BROWN: bets 300000
+SEWARD: calls 300000
+*** RIVER *** [Tc 8h 9s 8c] [4d]
+BROWN: checks
+SEWARD: checks
+*** SUMMARY ***
+Board [Tc 8h 9s 8c 4d]
+Seat 1: SEWARD showed [Ac 5c]
+Seat 2: KEMPER showed [6h 5s]
+Seat 3: BROWN showed [6s 4h]
+
+PokerStars Hand #yD6qEGBDLys-0042: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 3930s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (1225000 in chips)
+Seat 2: BROWN (17170000 in chips)
+Seat 3: SEWARD (6025000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to KEMPER [8s 4c]
+Dealt to BROWN [Ah 2h]
+Dealt to SEWARD [As 4s]
+KEMPER: folds
+BROWN: raises 300000 to 300000
+SEWARD: calls 175000
+*** FLOP *** [Qs Jc Kd]
+BROWN: bets 250000
+SEWARD: calls 250000
+*** TURN *** [Qs Jc Kd] [Kh]
+BROWN: bets 600000
+SEWARD: folds
+*** SUMMARY ***
+Board [Qs Jc Kd Kh]
+Seat 1: KEMPER showed [8s 4c]
+Seat 2: BROWN showed [Ah 2h]
+Seat 3: SEWARD showed [As 4s]
+
+PokerStars Hand #yD6qEGBDLys-0043: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 4082s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17845000 in chips)
+Seat 2: SEWARD (5350000 in chips)
+Seat 3: KEMPER (1225000 in chips)
+KEMPER: posts the ante 125000
+SEWARD: posts small blind 75000
+KEMPER: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [9s 7d]
+Dealt to SEWARD [8c 4h]
+Dealt to KEMPER [Jd 6s]
+BROWN: folds
+SEWARD: raises 250000 to 250000
+KEMPER: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [9s 7d]
+Seat 2: SEWARD showed [8c 4h]
+Seat 3: KEMPER showed [Jd 6s]
+
+PokerStars Hand #yD6qEGBDLys-0044: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 4134s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (5600000 in chips)
+Seat 2: KEMPER (975000 in chips)
+Seat 3: BROWN (17845000 in chips)
+BROWN: posts the ante 125000
+KEMPER: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ad 3s]
+Dealt to KEMPER [Jc 6c]
+Dealt to BROWN [Jd 6d]
+SEWARD: raises 250000 to 250000
+KEMPER: folds
+BROWN: calls 125000
+*** FLOP *** [2d Kd Ac]
+BROWN: checks
+SEWARD: bets 175000
+BROWN: calls 175000
+*** TURN *** [2d Kd Ac] [7c]
+BROWN: checks
+SEWARD: checks
+*** RIVER *** [2d Kd Ac 7c] [5h]
+BROWN: bets 325000
+SEWARD: raises 1175000 to 1175000
+BROWN: folds
+*** SUMMARY ***
+Board [2d Kd Ac 7c 5h]
+Seat 1: SEWARD showed [Ad 3s]
+Seat 2: KEMPER showed [Jc 6c]
+Seat 3: BROWN showed [Jd 6d]
+
+PokerStars Hand #yD6qEGBDLys-0045: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 4361s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: KEMPER (900000 in chips)
+Seat 2: BROWN (16970000 in chips)
+Seat 3: SEWARD (6550000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to KEMPER [Ac Jh]
+Dealt to BROWN [As Kd]
+Dealt to SEWARD [Ad 9c]
+KEMPER: raises 900000 to 900000 and is all-in
+BROWN: calls 825000
+SEWARD: folds
+*** FLOP *** [7c 5d Ks]
+*** TURN *** [7c 5d Ks] [Th]
+*** RIVER *** [7c 5d Ks Th] [Kc]
+*** SUMMARY ***
+Board [7c 5d Ks Th Kc]
+Seat 1: KEMPER showed [Ac Jh]
+Seat 2: BROWN showed [As Kd]
+Seat 3: SEWARD showed [Ad 9c]
+
+PokerStars Hand #yD6qEGBDLys-0046: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 4840s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (6300000 in chips)
+Seat 2: BROWN (18120000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Qd 2d]
+Dealt to BROWN [Jc 3c]
+SEWARD: calls 50000
+BROWN: checks
+*** FLOP *** [4s Kc Js]
+BROWN: checks
+SEWARD: bets 125000
+BROWN: calls 125000
+*** TURN *** [4s Kc Js] [Qh]
+BROWN: checks
+SEWARD: checks
+*** RIVER *** [4s Kc Js Qh] [Tc]
+BROWN: checks
+SEWARD: checks
+*** SUMMARY ***
+Board [4s Kc Js Qh Tc]
+Seat 1: SEWARD showed [Qd 2d]
+Seat 2: BROWN showed [Jc 3c]
+
+PokerStars Hand #yD6qEGBDLys-0047: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 4977s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17745000 in chips)
+Seat 2: SEWARD (6675000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Ac 9s]
+Dealt to SEWARD [Qh 8h]
+BROWN: raises 300000 to 300000
+SEWARD: calls 175000
+*** FLOP *** [2d 4c 6s]
+SEWARD: checks
+BROWN: checks
+*** TURN *** [2d 4c 6s] [5d]
+SEWARD: bets 300000
+BROWN: calls 300000
+*** RIVER *** [2d 4c 6s 5d] [Kh]
+SEWARD: bets 375000
+BROWN: folds
+*** SUMMARY ***
+Board [2d 4c 6s 5d Kh]
+Seat 1: BROWN showed [Ac 9s]
+Seat 2: SEWARD showed [Qh 8h]
+
+PokerStars Hand #yD6qEGBDLys-0048: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5141s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (7275000 in chips)
+Seat 2: BROWN (17145000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Jh 2d]
+Dealt to BROWN [5c 2s]
+SEWARD: calls 50000
+BROWN: raises 450000 to 450000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Jh 2d]
+Seat 2: BROWN showed [5c 2s]
+
+PokerStars Hand #yD6qEGBDLys-0049: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5206s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17270000 in chips)
+Seat 2: SEWARD (7150000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Kc Qc]
+Dealt to SEWARD [7h 2h]
+BROWN: raises 300000 to 300000
+SEWARD: calls 175000
+*** FLOP *** [Tc 3s 6d]
+SEWARD: checks
+BROWN: bets 150000
+SEWARD: folds
+*** SUMMARY ***
+Board [Tc 3s 6d]
+Seat 1: BROWN showed [Kc Qc]
+Seat 2: SEWARD showed [7h 2h]
+
+PokerStars Hand #yD6qEGBDLys-0050: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5302s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (6725000 in chips)
+Seat 2: BROWN (17695000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Qc 3s]
+Dealt to BROWN [6c 5h]
+SEWARD: raises 300000 to 300000
+BROWN: calls 175000
+*** FLOP *** [3d 8d 4h]
+BROWN: checks
+SEWARD: checks
+*** TURN *** [3d 8d 4h] [9h]
+BROWN: bets 250000
+SEWARD: calls 250000
+*** RIVER *** [3d 8d 4h 9h] [3h]
+BROWN: bets 750000
+SEWARD: raises 1550000 to 1550000
+BROWN: folds
+*** SUMMARY ***
+Board [3d 8d 4h 9h 3h]
+Seat 1: SEWARD showed [Qc 3s]
+Seat 2: BROWN showed [6c 5h]
+
+PokerStars Hand #yD6qEGBDLys-0051: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5541s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16270000 in chips)
+Seat 2: SEWARD (8150000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [5s 2c]
+Dealt to SEWARD [4c 2d]
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [5s 2c]
+Seat 2: SEWARD showed [4c 2d]
+
+PokerStars Hand #yD6qEGBDLys-0052: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5573s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (8225000 in chips)
+Seat 2: BROWN (16195000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [9h 3s]
+Dealt to BROWN [Kc Qh]
+SEWARD: calls 50000
+BROWN: raises 400000 to 400000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [9h 3s]
+Seat 2: BROWN showed [Kc Qh]
+
+PokerStars Hand #yD6qEGBDLys-0053: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5625s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16320000 in chips)
+Seat 2: SEWARD (8100000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [6h 4c]
+Dealt to SEWARD [Qh 5c]
+BROWN: calls 50000
+SEWARD: raises 625000 to 625000
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [6h 4c]
+Seat 2: SEWARD showed [Qh 5c]
+
+PokerStars Hand #yD6qEGBDLys-0054: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5689s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (8225000 in chips)
+Seat 2: BROWN (16195000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [8d 7c]
+Dealt to BROWN [As 7d]
+SEWARD: raises 300000 to 300000
+BROWN: raises 950000 to 950000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [8d 7c]
+Seat 2: BROWN showed [As 7d]
+
+PokerStars Hand #yD6qEGBDLys-0055: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5766s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16495000 in chips)
+Seat 2: SEWARD (7925000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Kc 3s]
+Dealt to SEWARD [3h 2d]
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Kc 3s]
+Seat 2: SEWARD showed [3h 2d]
+
+PokerStars Hand #yD6qEGBDLys-0056: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5804s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (8000000 in chips)
+Seat 2: BROWN (16420000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [7s 3c]
+Dealt to BROWN [Th 6c]
+SEWARD: calls 50000
+BROWN: checks
+*** FLOP *** [8h Kd 2h]
+BROWN: checks
+SEWARD: bets 125000
+BROWN: folds
+*** SUMMARY ***
+Board [8h Kd 2h]
+Seat 1: SEWARD showed [7s 3c]
+Seat 2: BROWN showed [Th 6c]
+
+PokerStars Hand #yD6qEGBDLys-0057: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5885s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16170000 in chips)
+Seat 2: SEWARD (8250000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [As 4h]
+Dealt to SEWARD [Qc 2c]
+BROWN: raises 300000 to 300000
+SEWARD: calls 175000
+*** FLOP *** [2h 6s Qd]
+SEWARD: checks
+BROWN: bets 200000
+SEWARD: raises 750000 to 750000
+BROWN: folds
+*** SUMMARY ***
+Board [2h 6s Qd]
+Seat 1: BROWN showed [As 4h]
+Seat 2: SEWARD showed [Qc 2c]
+
+PokerStars Hand #yD6qEGBDLys-0058: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 5984s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (8750000 in chips)
+Seat 2: BROWN (15670000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Jh 2s]
+Dealt to BROWN [Kd Tc]
+SEWARD: calls 50000
+BROWN: raises 400000 to 400000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Jh 2s]
+Seat 2: BROWN showed [Kd Tc]
+
+PokerStars Hand #yD6qEGBDLys-0059: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 6039s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (15795000 in chips)
+Seat 2: SEWARD (8625000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Qh 4c]
+Dealt to SEWARD [Qd Jh]
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Qh 4c]
+Seat 2: SEWARD showed [Qd Jh]
+
+PokerStars Hand #yD6qEGBDLys-0060: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 6075s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (8700000 in chips)
+Seat 2: BROWN (15720000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Jd 3h]
+Dealt to BROWN [As 9h]
+SEWARD: raises 300000 to 300000
+BROWN: calls 175000
+*** FLOP *** [5c 9s 9d]
+BROWN: checks
+SEWARD: bets 200000
+BROWN: calls 200000
+*** TURN *** [5c 9s 9d] [2s]
+BROWN: checks
+SEWARD: checks
+*** RIVER *** [5c 9s 9d 2s] [Jc]
+BROWN: checks
+SEWARD: bets 1150000
+BROWN: raises 3500000 to 3500000
+SEWARD: folds
+*** SUMMARY ***
+Board [5c 9s 9d 2s Jc]
+Seat 1: SEWARD showed [Jd 3h]
+Seat 2: BROWN showed [As 9h]
+
+PokerStars Hand #yD6qEGBDLys-0061: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 6402s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17370000 in chips)
+Seat 2: SEWARD (7050000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Ks Qc]
+Dealt to SEWARD [Jd 7d]
+BROWN: raises 300000 to 300000
+SEWARD: calls 175000
+*** FLOP *** [7h 5s Ts]
+SEWARD: checks
+BROWN: checks
+*** TURN *** [7h 5s Ts] [4d]
+SEWARD: bets 425000
+BROWN: folds
+*** SUMMARY ***
+Board [7h 5s Ts 4d]
+Seat 1: BROWN showed [Ks Qc]
+Seat 2: SEWARD showed [Jd 7d]
+
+PokerStars Hand #yD6qEGBDLys-0062: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 6512s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (7350000 in chips)
+Seat 2: BROWN (17070000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ad Qd]
+Dealt to BROWN [6c 7s]
+SEWARD: raises 300000 to 300000
+BROWN: calls 175000
+*** FLOP *** [Qs 6s Qc]
+BROWN: checks
+SEWARD: bets 200000
+BROWN: folds
+*** SUMMARY ***
+Board [Qs 6s Qc]
+Seat 1: SEWARD showed [Ad Qd]
+Seat 2: BROWN showed [6c 7s]
+
+PokerStars Hand #yD6qEGBDLys-0063: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 6601s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16645000 in chips)
+Seat 2: SEWARD (7775000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Kh Jh]
+Dealt to SEWARD [7h 3c]
+BROWN: raises 300000 to 300000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Kh Jh]
+Seat 2: SEWARD showed [7h 3c]
+
+PokerStars Hand #yD6qEGBDLys-0065: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 6793s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (8075000 in chips)
+Seat 2: BROWN (16345000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ts 5c]
+Dealt to BROWN [Kc Jd]
+SEWARD: calls 50000
+BROWN: checks
+*** FLOP *** [Js 7c 4h]
+BROWN: bets 150000
+SEWARD: calls 150000
+*** TURN *** [Js 7c 4h] [7d]
+BROWN: checks
+SEWARD: checks
+*** RIVER *** [Js 7c 4h 7d] [Kh]
+BROWN: bets 600000
+SEWARD: folds
+*** SUMMARY ***
+Board [Js 7c 4h 7d Kh]
+Seat 1: SEWARD showed [Ts 5c]
+Seat 2: BROWN showed [Kc Jd]
+
+PokerStars Hand #yD6qEGBDLys-0066: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 6964s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16620000 in chips)
+Seat 2: SEWARD (7800000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Ts 2c]
+Dealt to SEWARD [7d 3c]
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Ts 2c]
+Seat 2: SEWARD showed [7d 3c]
+
+PokerStars Hand #yD6qEGBDLys-0067: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 7009s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (7875000 in chips)
+Seat 2: BROWN (16545000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Td 4c]
+Dealt to BROWN [9s 3s]
+SEWARD: raises 300000 to 300000
+BROWN: calls 175000
+*** FLOP *** [Ad 3h Ts]
+BROWN: checks
+SEWARD: bets 200000
+BROWN: calls 200000
+*** TURN *** [Ad 3h Ts] [6s]
+BROWN: checks
+SEWARD: checks
+*** RIVER *** [Ad 3h Ts 6s] [Qs]
+BROWN: checks
+SEWARD: checks
+*** SUMMARY ***
+Board [Ad 3h Ts 6s Qs]
+Seat 1: SEWARD showed [Td 4c]
+Seat 2: BROWN showed [9s 3s]
+
+PokerStars Hand #yD6qEGBDLys-0068: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 7145s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (17045000 in chips)
+Seat 2: SEWARD (7375000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [Kc 7d]
+Dealt to SEWARD [Tc 4s]
+BROWN: raises 300000 to 300000
+SEWARD: calls 175000
+*** FLOP *** [Ts 5d 4c]
+SEWARD: checks
+BROWN: bets 200000
+SEWARD: raises 750000 to 750000
+BROWN: folds
+*** SUMMARY ***
+Board [Ts 5d 4c]
+Seat 1: BROWN showed [Kc 7d]
+Seat 2: SEWARD showed [Tc 4s]
+
+PokerStars Hand #yD6qEGBDLys-0069: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 7273s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (7875000 in chips)
+Seat 2: BROWN (16545000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Jd 3s]
+Dealt to BROWN [5s 3c]
+SEWARD: calls 50000
+BROWN: checks
+*** FLOP *** [5h 2s 6c]
+BROWN: bets 150000
+SEWARD: calls 150000
+*** TURN *** [5h 2s 6c] [4c]
+BROWN: bets 420000
+SEWARD: calls 420000
+*** RIVER *** [5h 2s 6c 4c] [8h]
+BROWN: checks
+SEWARD: bets 1050000
+BROWN: calls 1050000
+*** SUMMARY ***
+Board [5h 2s 6c 4c 8h]
+Seat 1: SEWARD showed [Jd 3s]
+Seat 2: BROWN showed [5s 3c]
+
+PokerStars Hand #yD6qEGBDLys-0070: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 7531s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (16485000 in chips)
+Seat 2: SEWARD (7935000 in chips)
+SEWARD: posts the ante 125000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BROWN [4h 2h]
+Dealt to SEWARD [6d 2s]
+BROWN: raises 300000 to 300000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [4h 2h]
+Seat 2: SEWARD showed [6d 2s]
+
+PokerStars Hand #yD6qEGBDLys-0071: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/125000) - video 7583s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (7685000 in chips)
+Seat 2: BROWN (16735000 in chips)
+BROWN: posts the ante 125000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to SEWARD [Ah 3c]
+Dealt to BROWN [Kh 6c]
+SEWARD: calls 50000
+BROWN: checks
+*** FLOP *** [3s 4h Qh]
+BROWN: checks
+SEWARD: bets 125000
+BROWN: raises 420000 to 420000
+SEWARD: calls 295000
+*** TURN *** [3s 4h Qh] [5h]
+BROWN: bets 700000
+SEWARD: calls 700000
+*** RIVER *** [3s 4h Qh 5h] [Jh]
+BROWN: bets 160000
+BROWN: raises 1600000 to 1600000
+SEWARD: raises 6440000 to 6440000 and is all-in
+BROWN: folds
+*** SUMMARY ***
+Board [3s 4h Qh 5h Jh]
+Seat 1: SEWARD showed [Ah 3c]
+Seat 2: BROWN showed [Kh 6c]
+
+PokerStars Hand #yD6qEGBDLys-0072: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 8961s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (13775000 in chips)
+Seat 2: SEWARD (10650000 in chips)
+SEWARD: posts the ante 150000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BROWN [8h 2s]
+Dealt to SEWARD [9d 7d]
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [8h 2s]
+Seat 2: SEWARD showed [9d 7d]
+
+PokerStars Hand #yD6qEGBDLys-0073: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 9000s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (10725000 in chips)
+Seat 2: BROWN (13700000 in chips)
+BROWN: posts the ante 150000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SEWARD [7s 5d]
+Dealt to BROWN [Ks Kc]
+SEWARD: calls 75000
+BROWN: raises 500000 to 500000
+SEWARD: calls 350000
+*** FLOP *** [5s 2d 5h]
+BROWN: checks
+SEWARD: bets 275000
+BROWN: calls 275000
+*** TURN *** [5s 2d 5h] [Td]
+BROWN: checks
+SEWARD: bets 1200000
+BROWN: calls 1200000
+*** RIVER *** [5s 2d 5h Td] [Ac]
+BROWN: checks
+SEWARD: bets 4800000
+BROWN: folds
+*** SUMMARY ***
+Board [5s 2d 5h Td Ac]
+Seat 1: SEWARD showed [7s 5d]
+Seat 2: BROWN showed [Ks Kc]
+
+PokerStars Hand #yD6qEGBDLys-0074: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 9343s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (11575000 in chips)
+Seat 2: SEWARD (12850000 in chips)
+SEWARD: posts the ante 150000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BROWN [Ts 5c]
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Ts 5c]
+Seat 2: SEWARD
+
+PokerStars Hand #yD6qEGBDLys-0075: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 9376s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (12925000 in chips)
+Seat 2: BROWN (11500000 in chips)
+BROWN: posts the ante 150000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SEWARD [Kc Ts]
+Dealt to BROWN [7d 4h]
+SEWARD: raises 450000 to 450000
+BROWN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Kc Ts]
+Seat 2: BROWN showed [7d 4h]
+
+PokerStars Hand #yD6qEGBDLys-0076: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 9435s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (11200000 in chips)
+Seat 2: SEWARD (13225000 in chips)
+SEWARD: posts the ante 150000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BROWN [Qs 5s]
+Dealt to SEWARD [8c 5d]
+BROWN: raises 400000 to 400000
+SEWARD: calls 250000
+*** FLOP *** [As 4c 9s]
+SEWARD: checks
+BROWN: bets 300000
+SEWARD: folds
+*** SUMMARY ***
+Board [As 4c 9s]
+Seat 1: BROWN showed [Qs 5s]
+Seat 2: SEWARD showed [8c 5d]
+
+PokerStars Hand #yD6qEGBDLys-0077: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 9504s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (12675000 in chips)
+Seat 2: BROWN (11750000 in chips)
+BROWN: posts the ante 150000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SEWARD [Kc 6h]
+Dealt to BROWN [9s 9c]
+SEWARD: raises 450000 to 450000
+BROWN: raises 1400000 to 1400000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [Kc 6h]
+Seat 2: BROWN showed [9s 9c]
+
+PokerStars Hand #yD6qEGBDLys-0079: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 9970s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (12700000 in chips)
+Seat 2: BROWN (11725000 in chips)
+BROWN: posts the ante 150000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SEWARD [9c 2c]
+Dealt to BROWN [Kh 4d]
+SEWARD: raises 450000 to 450000
+BROWN: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [9c 2c]
+Seat 2: BROWN showed [Kh 4d]
+
+PokerStars Hand #yD6qEGBDLys-0080: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 10021s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (11425000 in chips)
+Seat 2: SEWARD (13000000 in chips)
+SEWARD: posts the ante 150000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BROWN [Kh 9c]
+Dealt to SEWARD [7d 3c]
+BROWN: raises 400000 to 400000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Kh 9c]
+Seat 2: SEWARD showed [7d 3c]
+
+PokerStars Hand #yD6qEGBDLys-0081: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 10069s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (12700000 in chips)
+Seat 2: BROWN (11725000 in chips)
+BROWN: posts the ante 150000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SEWARD [Jd 8d]
+Dealt to BROWN [Kh 6s]
+SEWARD: raises 450000 to 450000
+BROWN: calls 300000
+*** FLOP *** [7s Kd Ts]
+BROWN: checks
+SEWARD: bets 700000
+BROWN: calls 700000
+*** TURN *** [7s Kd Ts] [7c]
+BROWN: checks
+SEWARD: checks
+*** RIVER *** [7s Kd Ts 7c] [5d]
+BROWN: checks
+SEWARD: checks
+*** SUMMARY ***
+Board [7s Kd Ts 7c 5d]
+Seat 1: SEWARD showed [Jd 8d]
+Seat 2: BROWN showed [Kh 6s]
+
+PokerStars Hand #yD6qEGBDLys-0082: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 10267s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (12875000 in chips)
+Seat 2: SEWARD (11550000 in chips)
+SEWARD: posts the ante 150000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BROWN [Ad Ks]
+Dealt to SEWARD [3s 2h]
+BROWN: raises 400000 to 400000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [Ad Ks]
+Seat 2: SEWARD showed [3s 2h]
+
+PokerStars Hand #yD6qEGBDLys-0083: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 10470s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (11250000 in chips)
+Seat 2: BROWN (13175000 in chips)
+BROWN: posts the ante 150000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SEWARD [7s 7d]
+Dealt to BROWN [Ac 9c]
+SEWARD: raises 450000 to 450000
+BROWN: raises 1500000 to 1500000
+SEWARD: calls 1050000
+*** FLOP *** [2d Kh Qc]
+BROWN: bets 900000
+SEWARD: calls 900000
+*** TURN *** [2d Kh Qc] [7h]
+BROWN: bets 1900000
+SEWARD: calls 1900000
+*** RIVER *** [2d Kh Qc 7h] [7c]
+BROWN: checks
+SEWARD: bets 6950000 and is all-in
+BROWN: folds
+*** SUMMARY ***
+Board [2d Kh Qc 7h 7c]
+Seat 1: SEWARD showed [7s 7d]
+Seat 2: BROWN showed [Ac 9c]
+
+PokerStars Hand #yD6qEGBDLys-0084: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 10803s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: BROWN (8725000 in chips)
+Seat 2: SEWARD (15700000 in chips)
+SEWARD: posts the ante 150000
+BROWN: posts small blind 75000
+SEWARD: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BROWN [6d 3h]
+Dealt to SEWARD [Kd Jc]
+BROWN: folds
+*** SUMMARY ***
+Seat 1: BROWN showed [6d 3h]
+Seat 2: SEWARD showed [Kd Jc]
+
+PokerStars Hand #yD6qEGBDLys-0085: Tournament #1, WPT Venetian Spring Championship Final Table! $418,700 to the Champion! - Level I (75000/150000) - video 10850s
+Table 'wpt_live' 9-max Seat #1 is the button
+Seat 1: SEWARD (15775000 in chips)
+Seat 2: BROWN (8650000 in chips)
+BROWN: posts the ante 150000
+SEWARD: posts small blind 75000
+BROWN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to SEWARD [4d 3c]
+Dealt to BROWN [Kc Js]
+SEWARD: calls 75000
+BROWN: raises 500000 to 500000
+SEWARD: folds
+*** SUMMARY ***
+Seat 1: SEWARD showed [4d 3c]
+Seat 2: BROWN showed [Kc Js]
+
