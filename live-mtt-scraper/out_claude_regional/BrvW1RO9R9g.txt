@@ -143,7 +143,1233 @@ Seat 7: VORA showed [7h 5h]
 Seat 8: SHAW showed [Tc 6h]
 Seat 9: YUSUF showed [Kh 8h]
 
-PokerStars Hand #BrvW1RO9R9g-0004: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5547s
+PokerStars Hand #BrvW1RO9R9g-0004: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 881s
+Table 'champions_club' 9-max Seat #7 is the button
+Seat 1: LYNCH (2060000 in chips)
+Seat 2: PREECE (5040000 in chips)
+Seat 3: ONYEJIAKA (2195000 in chips)
+Seat 4: PROBST (780000 in chips)
+Seat 5: NORMAND (5535000 in chips)
+Seat 6: VORA (4270000 in chips)
+Seat 7: SHAW (6780000 in chips)
+Seat 8: YUSUF (1585000 in chips)
+Seat 9: DAVENPORT (905000 in chips)
+DAVENPORT: posts the ante 120000
+YUSUF: posts small blind 60000
+DAVENPORT: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to LYNCH [Qd 5c]
+Dealt to PREECE [Jd 4c]
+Dealt to ONYEJIAKA [Kh 7h]
+Dealt to PROBST [Ad 3d]
+Dealt to NORMAND [9h 9d]
+Dealt to VORA [Ts 4d]
+Dealt to SHAW [7c 3s]
+Dealt to YUSUF [Jh 8d]
+Dealt to DAVENPORT [7d 6d]
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+PROBST: raises 780000 to 780000 and is all-in
+NORMAND: calls 780000
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+*** FLOP *** [Ac 6h 5d]
+*** TURN *** [Ac 6h 5d] [Th]
+*** RIVER *** [Ac 6h 5d Th] [9s]
+*** SUMMARY ***
+Board [Ac 6h 5d Th 9s]
+Seat 1: LYNCH showed [Qd 5c]
+Seat 2: PREECE showed [Jd 4c]
+Seat 3: ONYEJIAKA showed [Kh 7h]
+Seat 4: PROBST showed [Ad 3d]
+Seat 5: NORMAND showed [9h 9d]
+Seat 6: VORA showed [Ts 4d]
+Seat 7: SHAW showed [7c 3s]
+Seat 8: YUSUF showed [Jh 8d]
+Seat 9: DAVENPORT showed [7d 6d]
+
+PokerStars Hand #BrvW1RO9R9g-0005: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1054s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: PREECE (5040000 in chips)
+Seat 2: ONYEJIAKA (2195000 in chips)
+Seat 3: NORMAND (6615000 in chips)
+Seat 4: VORA (4270000 in chips)
+Seat 5: SHAW (6780000 in chips)
+Seat 6: YUSUF (1525000 in chips)
+Seat 7: DAVENPORT (665000 in chips)
+Seat 8: LYNCH (2060000 in chips)
+LYNCH: posts the ante 120000
+DAVENPORT: posts small blind 60000
+LYNCH: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PREECE [Ts 4s]
+Dealt to ONYEJIAKA [Ac 4h]
+Dealt to NORMAND [9d 6s]
+Dealt to VORA [Jd Tc]
+Dealt to YUSUF [Qs 5c]
+Dealt to DAVENPORT [Jc 5h]
+Dealt to LYNCH [5s 3d]
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: raises 240000 to 240000
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+*** SUMMARY ***
+Seat 1: PREECE showed [Ts 4s]
+Seat 2: ONYEJIAKA showed [Ac 4h]
+Seat 3: NORMAND showed [9d 6s]
+Seat 4: VORA showed [Jd Tc]
+Seat 5: SHAW
+Seat 6: YUSUF showed [Qs 5c]
+Seat 7: DAVENPORT showed [Jc 5h]
+Seat 8: LYNCH showed [5s 3d]
+
+PokerStars Hand #BrvW1RO9R9g-0006: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1150s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: ONYEJIAKA (2195000 in chips)
+Seat 2: NORMAND (6615000 in chips)
+Seat 3: VORA (4570000 in chips)
+Seat 4: SHAW (6780000 in chips)
+Seat 5: YUSUF (1525000 in chips)
+Seat 6: DAVENPORT (605000 in chips)
+Seat 7: LYNCH (1820000 in chips)
+Seat 8: PREECE (5040000 in chips)
+PREECE: posts the ante 120000
+LYNCH: posts small blind 60000
+PREECE: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to ONYEJIAKA [Ac 3h]
+Dealt to NORMAND [Jd 8h]
+Dealt to VORA [Jh Ts]
+Dealt to YUSUF [7d 2c]
+Dealt to DAVENPORT [As 6s]
+Dealt to LYNCH [Kh 3d]
+Dealt to PREECE [9c 7s]
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: raises 485000 to 485000
+LYNCH: folds
+PREECE: folds
+*** SUMMARY ***
+Seat 1: ONYEJIAKA showed [Ac 3h]
+Seat 2: NORMAND showed [Jd 8h]
+Seat 3: VORA showed [Jh Ts]
+Seat 4: SHAW
+Seat 5: YUSUF showed [7d 2c]
+Seat 6: DAVENPORT showed [As 6s]
+Seat 7: LYNCH showed [Kh 3d]
+Seat 8: PREECE showed [9c 7s]
+
+PokerStars Hand #BrvW1RO9R9g-0007: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1254s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: NORMAND (6615000 in chips)
+Seat 2: VORA (4570000 in chips)
+Seat 3: SHAW (6780000 in chips)
+Seat 4: YUSUF (1525000 in chips)
+Seat 5: DAVENPORT (905000 in chips)
+Seat 6: LYNCH (1760000 in chips)
+Seat 7: PREECE (4800000 in chips)
+Seat 8: ONYEJIAKA (2195000 in chips)
+ONYEJIAKA: posts the ante 120000
+PREECE: posts small blind 60000
+ONYEJIAKA: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to NORMAND [Ad Kd]
+Dealt to VORA [Jd 4c]
+Dealt to SHAW [Qc Th]
+Dealt to YUSUF [Qh 3d]
+Dealt to DAVENPORT [Jh 5d]
+Dealt to LYNCH [Ac 3h]
+Dealt to PREECE [Jc 5c]
+Dealt to ONYEJIAKA [Qd 2c]
+NORMAND: raises 240000 to 240000
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+*** SUMMARY ***
+Seat 1: NORMAND showed [Ad Kd]
+Seat 2: VORA showed [Jd 4c]
+Seat 3: SHAW showed [Qc Th]
+Seat 4: YUSUF showed [Qh 3d]
+Seat 5: DAVENPORT showed [Jh 5d]
+Seat 6: LYNCH showed [Ac 3h]
+Seat 7: PREECE showed [Jc 5c]
+Seat 8: ONYEJIAKA showed [Qd 2c]
+
+PokerStars Hand #BrvW1RO9R9g-0008: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1347s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: VORA (4570000 in chips)
+Seat 2: SHAW (6780000 in chips)
+Seat 3: YUSUF (1525000 in chips)
+Seat 4: DAVENPORT (905000 in chips)
+Seat 5: LYNCH (1760000 in chips)
+Seat 6: PREECE (4740000 in chips)
+Seat 7: ONYEJIAKA (1955000 in chips)
+Seat 8: NORMAND (6915000 in chips)
+NORMAND: posts the ante 120000
+ONYEJIAKA: posts small blind 60000
+NORMAND: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to VORA [Ts 8h]
+Dealt to SHAW [Js 9c]
+Dealt to YUSUF [Ac 3c]
+Dealt to DAVENPORT [Qs 9d]
+Dealt to LYNCH [8c 5s]
+Dealt to PREECE [7c 4d]
+Dealt to ONYEJIAKA [6d 5c]
+Dealt to NORMAND [Qc 3h]
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+*** SUMMARY ***
+Seat 1: VORA showed [Ts 8h]
+Seat 2: SHAW showed [Js 9c]
+Seat 3: YUSUF showed [Ac 3c]
+Seat 4: DAVENPORT showed [Qs 9d]
+Seat 5: LYNCH showed [8c 5s]
+Seat 6: PREECE showed [7c 4d]
+Seat 7: ONYEJIAKA showed [6d 5c]
+Seat 8: NORMAND showed [Qc 3h]
+
+PokerStars Hand #BrvW1RO9R9g-0009: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1470s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: SHAW (6780000 in chips)
+Seat 2: YUSUF (1525000 in chips)
+Seat 3: DAVENPORT (905000 in chips)
+Seat 4: LYNCH (1760000 in chips)
+Seat 5: PREECE (4740000 in chips)
+Seat 6: ONYEJIAKA (1895000 in chips)
+Seat 7: NORMAND (6975000 in chips)
+Seat 8: VORA (4570000 in chips)
+VORA: posts the ante 120000
+NORMAND: posts small blind 60000
+VORA: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to YUSUF [Ac Qs]
+Dealt to DAVENPORT [3c 2h]
+Dealt to LYNCH [Ah 9h]
+Dealt to PREECE [Ks 6d]
+Dealt to NORMAND [Qc 7d]
+Dealt to VORA [Kd 3s]
+SHAW: folds
+YUSUF: raises 325000 to 325000
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+*** SUMMARY ***
+Seat 1: SHAW
+Seat 2: YUSUF showed [Ac Qs]
+Seat 3: DAVENPORT showed [3c 2h]
+Seat 4: LYNCH showed [Ah 9h]
+Seat 5: PREECE showed [Ks 6d]
+Seat 6: ONYEJIAKA
+Seat 7: NORMAND showed [Qc 7d]
+Seat 8: VORA showed [Kd 3s]
+
+PokerStars Hand #BrvW1RO9R9g-0010: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1566s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: YUSUF (1825000 in chips)
+Seat 2: DAVENPORT (905000 in chips)
+Seat 3: LYNCH (1760000 in chips)
+Seat 4: PREECE (4740000 in chips)
+Seat 5: ONYEJIAKA (1895000 in chips)
+Seat 6: NORMAND (6915000 in chips)
+Seat 7: VORA (4330000 in chips)
+Seat 8: SHAW (6780000 in chips)
+SHAW: posts the ante 120000
+VORA: posts small blind 60000
+SHAW: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to YUSUF [7h 5h]
+Dealt to DAVENPORT [9s 6d]
+Dealt to LYNCH [Jd 9c]
+Dealt to PREECE [7c 5s]
+Dealt to ONYEJIAKA [Qs 7s]
+Dealt to NORMAND [Tc 2h]
+Dealt to VORA [Jc 9d]
+Dealt to SHAW [7d 3h]
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: calls 60000
+SHAW: checks
+*** FLOP *** [Td 8c Kh]
+VORA: bets 125000
+SHAW: folds
+*** SUMMARY ***
+Board [Td 8c Kh]
+Seat 1: YUSUF showed [7h 5h]
+Seat 2: DAVENPORT showed [9s 6d]
+Seat 3: LYNCH showed [Jd 9c]
+Seat 4: PREECE showed [7c 5s]
+Seat 5: ONYEJIAKA showed [Qs 7s]
+Seat 6: NORMAND showed [Tc 2h]
+Seat 7: VORA showed [Jc 9d]
+Seat 8: SHAW showed [7d 3h]
+
+PokerStars Hand #BrvW1RO9R9g-0011: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1723s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: DAVENPORT (905000 in chips)
+Seat 2: LYNCH (1760000 in chips)
+Seat 3: PREECE (4740000 in chips)
+Seat 4: ONYEJIAKA (1895000 in chips)
+Seat 5: NORMAND (6915000 in chips)
+Seat 6: VORA (4570000 in chips)
+Seat 7: SHAW (6540000 in chips)
+Seat 8: YUSUF (1825000 in chips)
+YUSUF: posts the ante 120000
+SHAW: posts small blind 60000
+YUSUF: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DAVENPORT [Js 6s]
+Dealt to LYNCH [As 4h]
+Dealt to ONYEJIAKA [9h 2c]
+Dealt to NORMAND [Qc Jc]
+Dealt to VORA [Td 8s]
+Dealt to SHAW [Qd 3d]
+Dealt to YUSUF [Ah Qs]
+DAVENPORT: raises 750000 to 750000
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: folds
+YUSUF: folds
+*** SUMMARY ***
+Seat 1: DAVENPORT showed [Js 6s]
+Seat 2: LYNCH showed [As 4h]
+Seat 3: PREECE
+Seat 4: ONYEJIAKA showed [9h 2c]
+Seat 5: NORMAND showed [Qc Jc]
+Seat 6: VORA showed [Td 8s]
+Seat 7: SHAW showed [Qd 3d]
+Seat 8: YUSUF showed [Ah Qs]
+
+PokerStars Hand #BrvW1RO9R9g-0012: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1883s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: LYNCH (1760000 in chips)
+Seat 2: PREECE (4740000 in chips)
+Seat 3: ONYEJIAKA (1895000 in chips)
+Seat 4: NORMAND (6915000 in chips)
+Seat 5: VORA (4570000 in chips)
+Seat 6: SHAW (6480000 in chips)
+Seat 7: YUSUF (1585000 in chips)
+Seat 8: DAVENPORT (1205000 in chips)
+DAVENPORT: posts the ante 120000
+YUSUF: posts small blind 60000
+DAVENPORT: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to LYNCH [Qc Tc]
+Dealt to PREECE [8s 7h]
+Dealt to ONYEJIAKA [Kd 4h]
+Dealt to NORMAND [Qh Ts]
+Dealt to VORA [Js 5s]
+Dealt to SHAW [Td 8h]
+Dealt to YUSUF [8c 7d]
+Dealt to DAVENPORT [Th 2s]
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: raises 240000 to 240000
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+*** SUMMARY ***
+Seat 1: LYNCH showed [Qc Tc]
+Seat 2: PREECE showed [8s 7h]
+Seat 3: ONYEJIAKA showed [Kd 4h]
+Seat 4: NORMAND showed [Qh Ts]
+Seat 5: VORA showed [Js 5s]
+Seat 6: SHAW showed [Td 8h]
+Seat 7: YUSUF showed [8c 7d]
+Seat 8: DAVENPORT showed [Th 2s]
+
+PokerStars Hand #BrvW1RO9R9g-0013: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 1995s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: PREECE (4740000 in chips)
+Seat 2: ONYEJIAKA (1895000 in chips)
+Seat 3: NORMAND (7215000 in chips)
+Seat 4: VORA (4570000 in chips)
+Seat 5: SHAW (6480000 in chips)
+Seat 6: YUSUF (1525000 in chips)
+Seat 7: DAVENPORT (965000 in chips)
+Seat 8: LYNCH (1760000 in chips)
+LYNCH: posts the ante 120000
+DAVENPORT: posts small blind 60000
+LYNCH: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PREECE [Jh 2c]
+Dealt to ONYEJIAKA [Ad Qh]
+Dealt to NORMAND [9s 7c]
+Dealt to VORA [9h 6s]
+Dealt to YUSUF [Jc 4h]
+Dealt to DAVENPORT [Qd 5c]
+Dealt to LYNCH [6d 4c]
+PREECE: folds
+ONYEJIAKA: raises 300000 to 300000
+NORMAND: folds
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+*** SUMMARY ***
+Seat 1: PREECE showed [Jh 2c]
+Seat 2: ONYEJIAKA showed [Ad Qh]
+Seat 3: NORMAND showed [9s 7c]
+Seat 4: VORA showed [9h 6s]
+Seat 5: SHAW
+Seat 6: YUSUF showed [Jc 4h]
+Seat 7: DAVENPORT showed [Qd 5c]
+Seat 8: LYNCH showed [6d 4c]
+
+PokerStars Hand #BrvW1RO9R9g-0014: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 2076s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: ONYEJIAKA (2195000 in chips)
+Seat 2: NORMAND (7215000 in chips)
+Seat 3: VORA (4570000 in chips)
+Seat 4: SHAW (6480000 in chips)
+Seat 5: YUSUF (1525000 in chips)
+Seat 6: DAVENPORT (905000 in chips)
+Seat 7: LYNCH (1520000 in chips)
+Seat 8: PREECE (4740000 in chips)
+PREECE: posts the ante 120000
+LYNCH: posts small blind 60000
+PREECE: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to ONYEJIAKA [9c 7c]
+Dealt to NORMAND [Qs 8d]
+Dealt to VORA [Ad 5s]
+Dealt to SHAW [Jc 4h]
+Dealt to YUSUF [Th 5d]
+Dealt to DAVENPORT [Qd 8c]
+Dealt to LYNCH [Qc 3c]
+Dealt to PREECE [Td 8s]
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: calls 120000
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: calls 60000
+PREECE: checks
+*** FLOP *** [7d 3h Kh]
+LYNCH: checks
+PREECE: checks
+VORA: bets 200000
+LYNCH: calls 200000
+PREECE: folds
+*** TURN *** [7d 3h Kh] [As]
+LYNCH: checks
+VORA: bets 300000
+LYNCH: folds
+*** SUMMARY ***
+Board [7d 3h Kh As]
+Seat 1: ONYEJIAKA showed [9c 7c]
+Seat 2: NORMAND showed [Qs 8d]
+Seat 3: VORA showed [Ad 5s]
+Seat 4: SHAW showed [Jc 4h]
+Seat 5: YUSUF showed [Th 5d]
+Seat 6: DAVENPORT showed [Qd 8c]
+Seat 7: LYNCH showed [Qc 3c]
+Seat 8: PREECE showed [Td 8s]
+
+PokerStars Hand #BrvW1RO9R9g-0015: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 2262s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: NORMAND (7215000 in chips)
+Seat 2: VORA (5130000 in chips)
+Seat 3: SHAW (6480000 in chips)
+Seat 4: YUSUF (1525000 in chips)
+Seat 5: DAVENPORT (905000 in chips)
+Seat 6: LYNCH (1200000 in chips)
+Seat 7: PREECE (4500000 in chips)
+Seat 8: ONYEJIAKA (2195000 in chips)
+ONYEJIAKA: posts the ante 120000
+PREECE: posts small blind 60000
+ONYEJIAKA: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to NORMAND [Qs 6c]
+Dealt to VORA [Kh Tc]
+Dealt to SHAW [Qh Qd]
+Dealt to YUSUF [Ts 2s]
+Dealt to LYNCH [8d 6s]
+Dealt to PREECE [Kd 9d]
+Dealt to ONYEJIAKA [9h 6h]
+NORMAND: folds
+VORA: raises 240000 to 240000
+SHAW: raises 625000 to 625000
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+VORA: folds
+*** SUMMARY ***
+Seat 1: NORMAND showed [Qs 6c]
+Seat 2: VORA showed [Kh Tc]
+Seat 3: SHAW showed [Qh Qd]
+Seat 4: YUSUF showed [Ts 2s]
+Seat 5: DAVENPORT
+Seat 6: LYNCH showed [8d 6s]
+Seat 7: PREECE showed [Kd 9d]
+Seat 8: ONYEJIAKA showed [9h 6h]
+
+PokerStars Hand #BrvW1RO9R9g-0016: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 2405s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: VORA (4890000 in chips)
+Seat 2: SHAW (7020000 in chips)
+Seat 3: YUSUF (1525000 in chips)
+Seat 4: DAVENPORT (905000 in chips)
+Seat 5: LYNCH (1200000 in chips)
+Seat 6: PREECE (4440000 in chips)
+Seat 7: ONYEJIAKA (1955000 in chips)
+Seat 8: NORMAND (7215000 in chips)
+NORMAND: posts the ante 120000
+ONYEJIAKA: posts small blind 60000
+NORMAND: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to VORA [Ts 6c]
+Dealt to SHAW [Ac 4s]
+Dealt to DAVENPORT [Th 7s]
+Dealt to LYNCH [Ks 6h]
+Dealt to PREECE [8h 4c]
+Dealt to ONYEJIAKA [Jd Td]
+Dealt to NORMAND [Qs 9h]
+VORA: folds
+SHAW: raises 250000 to 250000
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+*** SUMMARY ***
+Seat 1: VORA showed [Ts 6c]
+Seat 2: SHAW showed [Ac 4s]
+Seat 3: YUSUF
+Seat 4: DAVENPORT showed [Th 7s]
+Seat 5: LYNCH showed [Ks 6h]
+Seat 6: PREECE showed [8h 4c]
+Seat 7: ONYEJIAKA showed [Jd Td]
+Seat 8: NORMAND showed [Qs 9h]
+
+PokerStars Hand #BrvW1RO9R9g-0017: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 2520s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: SHAW (7320000 in chips)
+Seat 2: YUSUF (1525000 in chips)
+Seat 3: DAVENPORT (905000 in chips)
+Seat 4: LYNCH (1200000 in chips)
+Seat 5: PREECE (4440000 in chips)
+Seat 6: ONYEJIAKA (1895000 in chips)
+Seat 7: NORMAND (6975000 in chips)
+Seat 8: VORA (4890000 in chips)
+VORA: posts the ante 120000
+NORMAND: posts small blind 60000
+VORA: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to SHAW [3c 2h]
+Dealt to YUSUF [Js 9d]
+Dealt to DAVENPORT [Th 4d]
+Dealt to LYNCH [Ah Ad]
+Dealt to PREECE [4c 3d]
+Dealt to ONYEJIAKA [7c 5d]
+Dealt to NORMAND [Kh Jh]
+Dealt to VORA [Kc 6c]
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: raises 1200000 to 1200000 and is all-in
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+*** SUMMARY ***
+Seat 1: SHAW showed [3c 2h]
+Seat 2: YUSUF showed [Js 9d]
+Seat 3: DAVENPORT showed [Th 4d]
+Seat 4: LYNCH showed [Ah Ad]
+Seat 5: PREECE showed [4c 3d]
+Seat 6: ONYEJIAKA showed [7c 5d]
+Seat 7: NORMAND showed [Kh Jh]
+Seat 8: VORA showed [Kc 6c]
+
+PokerStars Hand #BrvW1RO9R9g-0018: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 2632s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: YUSUF (1525000 in chips)
+Seat 2: DAVENPORT (905000 in chips)
+Seat 3: LYNCH (1500000 in chips)
+Seat 4: PREECE (4440000 in chips)
+Seat 5: ONYEJIAKA (1895000 in chips)
+Seat 6: NORMAND (6915000 in chips)
+Seat 7: VORA (4650000 in chips)
+Seat 8: SHAW (7320000 in chips)
+SHAW: posts the ante 120000
+VORA: posts small blind 60000
+SHAW: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to YUSUF [Kh Qc]
+Dealt to DAVENPORT [Jc 7s]
+Dealt to LYNCH [Ts 8c]
+Dealt to PREECE [7c 4s]
+Dealt to ONYEJIAKA [5c 3c]
+Dealt to NORMAND [8d 4h]
+Dealt to VORA [Td 2c]
+Dealt to SHAW [Qd 9d]
+YUSUF: raises 250000 to 250000
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: calls 130000
+*** FLOP *** [9s As 6h]
+SHAW: checks
+YUSUF: bets 175000
+SHAW: calls 175000
+*** TURN *** [9s As 6h] [Th]
+SHAW: checks
+YUSUF: checks
+SHAW: bets 600000
+*** SUMMARY ***
+Board [9s As 6h Th]
+Seat 1: YUSUF showed [Kh Qc]
+Seat 2: DAVENPORT showed [Jc 7s]
+Seat 3: LYNCH showed [Ts 8c]
+Seat 4: PREECE showed [7c 4s]
+Seat 5: ONYEJIAKA showed [5c 3c]
+Seat 6: NORMAND showed [8d 4h]
+Seat 7: VORA showed [Td 2c]
+Seat 8: SHAW showed [Qd 9d]
+
+PokerStars Hand #BrvW1RO9R9g-0019: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 2848s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: DAVENPORT (905000 in chips)
+Seat 2: LYNCH (1500000 in chips)
+Seat 3: PREECE (4440000 in chips)
+Seat 4: ONYEJIAKA (1895000 in chips)
+Seat 5: NORMAND (6915000 in chips)
+Seat 6: VORA (4590000 in chips)
+Seat 7: SHAW (6775000 in chips)
+Seat 8: YUSUF (2130000 in chips)
+YUSUF: posts the ante 120000
+SHAW: posts small blind 60000
+YUSUF: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DAVENPORT [6h 3h]
+Dealt to LYNCH [5s 4s]
+Dealt to PREECE [As Ah]
+Dealt to NORMAND [Jd 4c]
+Dealt to VORA [8s 3s]
+Dealt to SHAW [7d 3c]
+Dealt to YUSUF [Jh 9c]
+DAVENPORT: folds
+LYNCH: folds
+PREECE: raises 275000 to 275000
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: folds
+YUSUF: folds
+*** SUMMARY ***
+Seat 1: DAVENPORT showed [6h 3h]
+Seat 2: LYNCH showed [5s 4s]
+Seat 3: PREECE showed [As Ah]
+Seat 4: ONYEJIAKA
+Seat 5: NORMAND showed [Jd 4c]
+Seat 6: VORA showed [8s 3s]
+Seat 7: SHAW showed [7d 3c]
+Seat 8: YUSUF showed [Jh 9c]
+
+PokerStars Hand #BrvW1RO9R9g-0020: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 2949s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: LYNCH (1500000 in chips)
+Seat 2: PREECE (4740000 in chips)
+Seat 3: ONYEJIAKA (1895000 in chips)
+Seat 4: NORMAND (6915000 in chips)
+Seat 5: VORA (4590000 in chips)
+Seat 6: SHAW (6715000 in chips)
+Seat 7: YUSUF (1890000 in chips)
+Seat 8: DAVENPORT (905000 in chips)
+DAVENPORT: posts the ante 120000
+YUSUF: posts small blind 60000
+DAVENPORT: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to LYNCH [4h 2c]
+Dealt to PREECE [7h 3h]
+Dealt to ONYEJIAKA [Th 8c]
+Dealt to NORMAND [Ac 5d]
+Dealt to VORA [Ts 7c]
+Dealt to SHAW [Ks Jd]
+Dealt to YUSUF [9h 4c]
+Dealt to DAVENPORT [Kh 5h]
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: raises 240000 to 240000
+VORA: folds
+SHAW: raises 600000 to 600000
+YUSUF: folds
+DAVENPORT: raises 785000 to 785000 and is all-in
+NORMAND: folds
+SHAW: calls 185000
+*** FLOP *** [2h 5c 6d]
+*** TURN *** [2h 5c 6d] [6c]
+*** RIVER *** [2h 5c 6d 6c] [Tc]
+*** SUMMARY ***
+Board [2h 5c 6d 6c Tc]
+Seat 1: LYNCH showed [4h 2c]
+Seat 2: PREECE showed [7h 3h]
+Seat 3: ONYEJIAKA showed [Th 8c]
+Seat 4: NORMAND showed [Ac 5d]
+Seat 5: VORA showed [Ts 7c]
+Seat 6: SHAW showed [Ks Jd]
+Seat 7: YUSUF showed [9h 4c]
+Seat 8: DAVENPORT showed [Kh 5h]
+
+PokerStars Hand #BrvW1RO9R9g-0021: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 3226s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: PREECE (4740000 in chips)
+Seat 2: ONYEJIAKA (1895000 in chips)
+Seat 3: NORMAND (6675000 in chips)
+Seat 4: VORA (4590000 in chips)
+Seat 5: SHAW (5930000 in chips)
+Seat 6: YUSUF (1830000 in chips)
+Seat 7: DAVENPORT (1990000 in chips)
+Seat 8: LYNCH (1500000 in chips)
+LYNCH: posts the ante 120000
+DAVENPORT: posts small blind 60000
+LYNCH: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to PREECE [Ad Kc]
+Dealt to ONYEJIAKA [8d 3h]
+Dealt to NORMAND [7h 4d]
+Dealt to VORA [9s 7s]
+Dealt to SHAW [8h 6c]
+Dealt to YUSUF [3c 2d]
+Dealt to DAVENPORT [8s 4c]
+Dealt to LYNCH [Qh 6h]
+PREECE: raises 250000 to 250000
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+*** SUMMARY ***
+Seat 1: PREECE showed [Ad Kc]
+Seat 2: ONYEJIAKA showed [8d 3h]
+Seat 3: NORMAND showed [7h 4d]
+Seat 4: VORA showed [9s 7s]
+Seat 5: SHAW showed [8h 6c]
+Seat 6: YUSUF showed [3c 2d]
+Seat 7: DAVENPORT showed [8s 4c]
+Seat 8: LYNCH showed [Qh 6h]
+
+PokerStars Hand #BrvW1RO9R9g-0022: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 3325s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: ONYEJIAKA (1895000 in chips)
+Seat 2: NORMAND (6675000 in chips)
+Seat 3: VORA (4590000 in chips)
+Seat 4: SHAW (5930000 in chips)
+Seat 5: YUSUF (1830000 in chips)
+Seat 6: DAVENPORT (1930000 in chips)
+Seat 7: LYNCH (1260000 in chips)
+Seat 8: PREECE (5040000 in chips)
+PREECE: posts the ante 120000
+LYNCH: posts small blind 60000
+PREECE: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to ONYEJIAKA [Kh 8h]
+Dealt to NORMAND [8c 4c]
+Dealt to VORA [Tc 8d]
+Dealt to SHAW [Jc 6c]
+Dealt to YUSUF [9h 7s]
+Dealt to DAVENPORT [Ks Jh]
+Dealt to LYNCH [9s 5c]
+Dealt to PREECE [7c 2h]
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: raises 275000 to 275000
+YUSUF: folds
+DAVENPORT: calls 275000
+LYNCH: folds
+PREECE: folds
+*** FLOP *** [Ts 7h As]
+SHAW: bets 250000
+DAVENPORT: folds
+*** SUMMARY ***
+Board [Ts 7h As]
+Seat 1: ONYEJIAKA showed [Kh 8h]
+Seat 2: NORMAND showed [8c 4c]
+Seat 3: VORA showed [Tc 8d]
+Seat 4: SHAW showed [Jc 6c]
+Seat 5: YUSUF showed [9h 7s]
+Seat 6: DAVENPORT showed [Ks Jh]
+Seat 7: LYNCH showed [9s 5c]
+Seat 8: PREECE showed [7c 2h]
+
+PokerStars Hand #BrvW1RO9R9g-0023: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 3520s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: NORMAND (6675000 in chips)
+Seat 2: VORA (4590000 in chips)
+Seat 3: SHAW (6505000 in chips)
+Seat 4: YUSUF (1830000 in chips)
+Seat 5: DAVENPORT (1655000 in chips)
+Seat 6: LYNCH (1200000 in chips)
+Seat 7: PREECE (4800000 in chips)
+Seat 8: ONYEJIAKA (1895000 in chips)
+ONYEJIAKA: posts the ante 120000
+PREECE: posts small blind 60000
+ONYEJIAKA: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to NORMAND [9s 9d]
+Dealt to VORA [Jc 2s]
+Dealt to DAVENPORT [5h 4s]
+Dealt to PREECE [Kc 3d]
+Dealt to ONYEJIAKA [Kh Qs]
+NORMAND: raises 240000 to 240000
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: calls 120000
+*** FLOP *** [2c Ah Ad]
+ONYEJIAKA: checks
+NORMAND: bets 120000
+ONYEJIAKA: folds
+*** SUMMARY ***
+Board [2c Ah Ad]
+Seat 1: NORMAND showed [9s 9d]
+Seat 2: VORA showed [Jc 2s]
+Seat 3: SHAW
+Seat 4: YUSUF
+Seat 5: DAVENPORT showed [5h 4s]
+Seat 6: LYNCH
+Seat 7: PREECE showed [Kc 3d]
+Seat 8: ONYEJIAKA showed [Kh Qs]
+
+PokerStars Hand #BrvW1RO9R9g-0024: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 3675s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: VORA (4590000 in chips)
+Seat 2: SHAW (6505000 in chips)
+Seat 3: YUSUF (1830000 in chips)
+Seat 4: DAVENPORT (1655000 in chips)
+Seat 5: LYNCH (1200000 in chips)
+Seat 6: PREECE (4740000 in chips)
+Seat 7: ONYEJIAKA (1535000 in chips)
+Seat 8: NORMAND (7095000 in chips)
+NORMAND: posts the ante 120000
+ONYEJIAKA: posts small blind 60000
+NORMAND: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to VORA [Kc 3c]
+Dealt to SHAW [Qs 9c]
+Dealt to YUSUF [8h 7c]
+Dealt to DAVENPORT [Tc 4s]
+Dealt to LYNCH [As 7h]
+Dealt to PREECE [6d 2c]
+Dealt to ONYEJIAKA [Ts 8c]
+Dealt to NORMAND [Qc 6h]
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: raises 350000 to 350000
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+*** SUMMARY ***
+Seat 1: VORA showed [Kc 3c]
+Seat 2: SHAW showed [Qs 9c]
+Seat 3: YUSUF showed [8h 7c]
+Seat 4: DAVENPORT showed [Tc 4s]
+Seat 5: LYNCH showed [As 7h]
+Seat 6: PREECE showed [6d 2c]
+Seat 7: ONYEJIAKA showed [Ts 8c]
+Seat 8: NORMAND showed [Qc 6h]
+
+PokerStars Hand #BrvW1RO9R9g-0025: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 3794s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: SHAW (6505000 in chips)
+Seat 2: YUSUF (1830000 in chips)
+Seat 3: DAVENPORT (1655000 in chips)
+Seat 4: LYNCH (1500000 in chips)
+Seat 5: PREECE (4740000 in chips)
+Seat 6: ONYEJIAKA (1475000 in chips)
+Seat 7: NORMAND (6855000 in chips)
+Seat 8: VORA (4590000 in chips)
+VORA: posts the ante 120000
+NORMAND: posts small blind 60000
+VORA: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to SHAW [3h 3d]
+Dealt to YUSUF [Jd 4c]
+Dealt to DAVENPORT [Th 7d]
+Dealt to LYNCH [Ah 9d]
+Dealt to PREECE [Ad Qc]
+Dealt to ONYEJIAKA [Jh 6d]
+Dealt to VORA [Kd 3c]
+SHAW: raises 260000 to 260000
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: calls 260000
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+*** FLOP *** [7s 2d 8d]
+SHAW: bets 225000
+PREECE: calls 225000
+*** TURN *** [7s 2d 8d] [4s]
+SHAW: bets 450000
+PREECE: calls 450000
+*** RIVER *** [7s 2d 8d 4s] [Qd]
+SHAW: checks
+PREECE: bets 1000000
+SHAW: folds
+*** SUMMARY ***
+Board [7s 2d 8d 4s Qd]
+Seat 1: SHAW showed [3h 3d]
+Seat 2: YUSUF showed [Jd 4c]
+Seat 3: DAVENPORT showed [Th 7d]
+Seat 4: LYNCH showed [Ah 9d]
+Seat 5: PREECE showed [Ad Qc]
+Seat 6: ONYEJIAKA showed [Jh 6d]
+Seat 7: NORMAND
+Seat 8: VORA showed [Kd 3c]
+
+PokerStars Hand #BrvW1RO9R9g-0026: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (60000/120000) - video 4138s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: YUSUF (1830000 in chips)
+Seat 2: DAVENPORT (1655000 in chips)
+Seat 3: LYNCH (1500000 in chips)
+Seat 4: PREECE (5975000 in chips)
+Seat 5: ONYEJIAKA (1475000 in chips)
+Seat 6: NORMAND (6795000 in chips)
+Seat 7: VORA (4350000 in chips)
+Seat 8: SHAW (5570000 in chips)
+SHAW: posts the ante 120000
+VORA: posts small blind 60000
+SHAW: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to YUSUF [9d 6s]
+Dealt to DAVENPORT [3d 2s]
+Dealt to LYNCH [As 7d]
+Dealt to PREECE [5d 4h]
+Dealt to ONYEJIAKA [Jc Ts]
+Dealt to NORMAND [Tc 5s]
+Dealt to VORA [Kd 7s]
+Dealt to SHAW [8h 8c]
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: raises 260000 to 260000
+VORA: folds
+SHAW: calls 140000
+*** FLOP *** [2c 2d 5h]
+SHAW: checks
+NORMAND: bets 190000
+SHAW: calls 190000
+*** TURN *** [2c 2d 5h] [Qd]
+SHAW: checks
+NORMAND: bets 390000
+SHAW: calls 390000
+*** RIVER *** [2c 2d 5h Qd] [Qh]
+SHAW: bets 175000
+NORMAND: calls 175000
+*** SUMMARY ***
+Board [2c 2d 5h Qd Qh]
+Seat 1: YUSUF showed [9d 6s]
+Seat 2: DAVENPORT showed [3d 2s]
+Seat 3: LYNCH showed [As 7d]
+Seat 4: PREECE showed [5d 4h]
+Seat 5: ONYEJIAKA showed [Jc Ts]
+Seat 6: NORMAND showed [Tc 5s]
+Seat 7: VORA showed [Kd 7s]
+Seat 8: SHAW showed [8h 8c]
+
+PokerStars Hand #BrvW1RO9R9g-0027: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 4461s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: DAVENPORT (1655000 in chips)
+Seat 2: LYNCH (1500000 in chips)
+Seat 3: PREECE (5975000 in chips)
+Seat 4: ONYEJIAKA (1475000 in chips)
+Seat 5: NORMAND (5780000 in chips)
+Seat 6: VORA (4290000 in chips)
+Seat 7: SHAW (6645000 in chips)
+Seat 8: YUSUF (1830000 in chips)
+YUSUF: posts the ante 150000
+SHAW: posts small blind 75000
+YUSUF: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DAVENPORT [Ad 8c]
+Dealt to LYNCH [9h 4c]
+Dealt to PREECE [8s 2h]
+Dealt to ONYEJIAKA [7h 6c]
+Dealt to NORMAND [8h 6h]
+Dealt to VORA [Qs 5c]
+Dealt to SHAW [Js 4d]
+Dealt to YUSUF [Qh 5s]
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: raises 400000 to 400000
+YUSUF: folds
+*** SUMMARY ***
+Seat 1: DAVENPORT showed [Ad 8c]
+Seat 2: LYNCH showed [9h 4c]
+Seat 3: PREECE showed [8s 2h]
+Seat 4: ONYEJIAKA showed [7h 6c]
+Seat 5: NORMAND showed [8h 6h]
+Seat 6: VORA showed [Qs 5c]
+Seat 7: SHAW showed [Js 4d]
+Seat 8: YUSUF showed [Qh 5s]
+
+PokerStars Hand #BrvW1RO9R9g-0028: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 4585s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: LYNCH (1500000 in chips)
+Seat 2: PREECE (5975000 in chips)
+Seat 3: ONYEJIAKA (1475000 in chips)
+Seat 4: NORMAND (5780000 in chips)
+Seat 5: VORA (4290000 in chips)
+Seat 6: SHAW (6945000 in chips)
+Seat 7: YUSUF (1530000 in chips)
+Seat 8: DAVENPORT (1655000 in chips)
+DAVENPORT: posts the ante 150000
+YUSUF: posts small blind 75000
+DAVENPORT: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to LYNCH [Ad 3d]
+Dealt to PREECE [Td 9c]
+Dealt to NORMAND [Ks 8h]
+Dealt to VORA [6s 5h]
+Dealt to SHAW [Ac 6h]
+Dealt to YUSUF [5s 4h]
+Dealt to DAVENPORT [Qs 7s]
+LYNCH: raises 1500000 to 1500000 and is all-in
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+*** SUMMARY ***
+Seat 1: LYNCH showed [Ad 3d]
+Seat 2: PREECE showed [Td 9c]
+Seat 3: ONYEJIAKA
+Seat 4: NORMAND showed [Ks 8h]
+Seat 5: VORA showed [6s 5h]
+Seat 6: SHAW showed [Ac 6h]
+Seat 7: YUSUF showed [5s 4h]
+Seat 8: DAVENPORT showed [Qs 7s]
+
+PokerStars Hand #BrvW1RO9R9g-0029: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 4783s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: PREECE (5975000 in chips)
+Seat 2: ONYEJIAKA (1475000 in chips)
+Seat 3: NORMAND (5780000 in chips)
+Seat 4: VORA (4290000 in chips)
+Seat 5: SHAW (6945000 in chips)
+Seat 6: YUSUF (1455000 in chips)
+Seat 7: DAVENPORT (1355000 in chips)
+Seat 8: LYNCH (1875000 in chips)
+LYNCH: posts the ante 150000
+DAVENPORT: posts small blind 75000
+LYNCH: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to PREECE [Qd 8d]
+Dealt to ONYEJIAKA [Jc 4c]
+Dealt to NORMAND [9s 3h]
+Dealt to VORA [8s 3c]
+Dealt to SHAW [Kh 3d]
+Dealt to YUSUF [As Qs]
+Dealt to DAVENPORT [7h 7c]
+Dealt to LYNCH [4s 3s]
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: folds
+VORA: folds
+SHAW: raises 325000 to 325000
+YUSUF: raises 1455000 to 1455000 and is all-in
+DAVENPORT: folds
+LYNCH: folds
+SHAW: folds
+*** SUMMARY ***
+Seat 1: PREECE showed [Qd 8d]
+Seat 2: ONYEJIAKA showed [Jc 4c]
+Seat 3: NORMAND showed [9s 3h]
+Seat 4: VORA showed [8s 3c]
+Seat 5: SHAW showed [Kh 3d]
+Seat 6: YUSUF showed [As Qs]
+Seat 7: DAVENPORT showed [7h 7c]
+Seat 8: LYNCH showed [4s 3s]
+
+PokerStars Hand #BrvW1RO9R9g-0030: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 4915s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: ONYEJIAKA (1475000 in chips)
+Seat 2: NORMAND (5780000 in chips)
+Seat 3: VORA (4290000 in chips)
+Seat 4: SHAW (6620000 in chips)
+Seat 5: YUSUF (2155000 in chips)
+Seat 6: DAVENPORT (1280000 in chips)
+Seat 7: LYNCH (1575000 in chips)
+Seat 8: PREECE (5975000 in chips)
+PREECE: posts the ante 150000
+LYNCH: posts small blind 75000
+PREECE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ONYEJIAKA [2h 2c]
+Dealt to NORMAND [Td 4c]
+Dealt to VORA [As 8d]
+Dealt to SHAW [Qh 7s]
+Dealt to DAVENPORT [7d 5h]
+Dealt to LYNCH [Ad 5d]
+Dealt to PREECE [Qc 9c]
+ONYEJIAKA: raises 450000 to 450000
+NORMAND: folds
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+*** SUMMARY ***
+Seat 1: ONYEJIAKA showed [2h 2c]
+Seat 2: NORMAND showed [Td 4c]
+Seat 3: VORA showed [As 8d]
+Seat 4: SHAW showed [Qh 7s]
+Seat 5: YUSUF
+Seat 6: DAVENPORT showed [7d 5h]
+Seat 7: LYNCH showed [Ad 5d]
+Seat 8: PREECE showed [Qc 9c]
+
+PokerStars Hand #BrvW1RO9R9g-0031: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5045s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: NORMAND (5780000 in chips)
+Seat 2: VORA (4290000 in chips)
+Seat 3: SHAW (6620000 in chips)
+Seat 4: YUSUF (2155000 in chips)
+Seat 5: DAVENPORT (1280000 in chips)
+Seat 6: LYNCH (1500000 in chips)
+Seat 7: PREECE (5675000 in chips)
+Seat 8: ONYEJIAKA (1850000 in chips)
+ONYEJIAKA: posts the ante 150000
+PREECE: posts small blind 75000
+ONYEJIAKA: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to NORMAND [Ah 6h]
+Dealt to VORA [Ac 9s]
+Dealt to YUSUF [Kh 4h]
+Dealt to LYNCH [3h 3c]
+Dealt to PREECE [9c 2d]
+Dealt to ONYEJIAKA [Qc 8c]
+NORMAND: raises 300000 to 300000
+VORA: calls 300000
+SHAW: folds
+YUSUF: folds
+DAVENPORT: folds
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: calls 150000
+*** FLOP *** [4s 4d 8d]
+ONYEJIAKA: checks
+NORMAND: bets 275000
+VORA: folds
+ONYEJIAKA: raises 1000000 to 1000000
+NORMAND: folds
+*** SUMMARY ***
+Board [4s 4d 8d]
+Seat 1: NORMAND showed [Ah 6h]
+Seat 2: VORA showed [Ac 9s]
+Seat 3: SHAW
+Seat 4: YUSUF showed [Kh 4h]
+Seat 5: DAVENPORT
+Seat 6: LYNCH showed [3h 3c]
+Seat 7: PREECE showed [9c 2d]
+Seat 8: ONYEJIAKA showed [Qc 8c]
+
+PokerStars Hand #BrvW1RO9R9g-0032: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5270s
+Table 'champions_club' 9-max Seat #6 is the button
+Seat 1: VORA (3990000 in chips)
+Seat 2: SHAW (6620000 in chips)
+Seat 3: YUSUF (2155000 in chips)
+Seat 4: DAVENPORT (1280000 in chips)
+Seat 5: LYNCH (1500000 in chips)
+Seat 6: PREECE (5600000 in chips)
+Seat 7: ONYEJIAKA (2800000 in chips)
+Seat 8: NORMAND (5205000 in chips)
+NORMAND: posts the ante 150000
+ONYEJIAKA: posts small blind 75000
+NORMAND: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to VORA [5c 2s]
+Dealt to SHAW [9h 7h]
+Dealt to YUSUF [Jh 9s]
+Dealt to DAVENPORT [8h 8d]
+Dealt to LYNCH [Kh Qh]
+Dealt to PREECE [3h 3d]
+Dealt to ONYEJIAKA [3c 2d]
+Dealt to NORMAND [Ah 8c]
+VORA: folds
+SHAW: folds
+YUSUF: folds
+DAVENPORT: raises 1100000 to 1100000
+LYNCH: folds
+PREECE: folds
+ONYEJIAKA: folds
+NORMAND: raises 1280000 to 1280000
+DAVENPORT: calls 180000 and is all-in
+*** FLOP *** [6c 2c 6h]
+*** TURN *** [6c 2c 6h] [Ad]
+*** RIVER *** [6c 2c 6h Ad] [Js]
+*** SUMMARY ***
+Board [6c 2c 6h Ad Js]
+Seat 1: VORA showed [5c 2s]
+Seat 2: SHAW showed [9h 7h]
+Seat 3: YUSUF showed [Jh 9s]
+Seat 4: DAVENPORT showed [8h 8d]
+Seat 5: LYNCH showed [Kh Qh]
+Seat 6: PREECE showed [3h 3d]
+Seat 7: ONYEJIAKA showed [3c 2d]
+Seat 8: NORMAND showed [Ah 8c]
+
+PokerStars Hand #BrvW1RO9R9g-0033: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5547s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: SHAW (6620000 in chips)
 Seat 2: YUSUF (2155000 in chips)
@@ -186,7 +1412,7 @@ Seat 5: ONYEJIAKA showed [8d 4h]
 Seat 6: NORMAND showed [9s 8c]
 Seat 7: VORA showed [Kd 5s]
 
-PokerStars Hand #BrvW1RO9R9g-0005: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5791s
+PokerStars Hand #BrvW1RO9R9g-0034: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5791s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: YUSUF (2155000 in chips)
 Seat 2: LYNCH (1500000 in chips)
@@ -226,7 +1452,7 @@ Seat 5: NORMAND showed [5h 4d]
 Seat 6: VORA showed [7c 4c]
 Seat 7: SHAW showed [Ad 5s]
 
-PokerStars Hand #BrvW1RO9R9g-0006: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5939s
+PokerStars Hand #BrvW1RO9R9g-0035: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 5939s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: LYNCH (1500000 in chips)
 Seat 2: PREECE (6150000 in chips)
@@ -262,7 +1488,7 @@ Seat 5: VORA showed [Ah 7c]
 Seat 6: SHAW showed [Qd 5c]
 Seat 7: YUSUF showed [Th 2d]
 
-PokerStars Hand #BrvW1RO9R9g-0007: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6026s
+PokerStars Hand #BrvW1RO9R9g-0036: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6026s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: PREECE (6150000 in chips)
 Seat 2: ONYEJIAKA (2725000 in chips)
@@ -302,7 +1528,7 @@ Seat 5: SHAW showed [Qs 3c]
 Seat 6: YUSUF showed [Ts 6c]
 Seat 7: LYNCH showed [9d 8d]
 
-PokerStars Hand #BrvW1RO9R9g-0008: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6154s
+PokerStars Hand #BrvW1RO9R9g-0037: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6154s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: ONYEJIAKA (2725000 in chips)
 Seat 2: NORMAND (6445000 in chips)
@@ -343,7 +1569,7 @@ Seat 5: YUSUF showed [Kh Tc]
 Seat 6: LYNCH showed [Jd 2d]
 Seat 7: PREECE showed [Qc 9h]
 
-PokerStars Hand #BrvW1RO9R9g-0009: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6352s
+PokerStars Hand #BrvW1RO9R9g-0038: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6352s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: NORMAND (6445000 in chips)
 Seat 2: VORA (4580000 in chips)
@@ -386,7 +1612,7 @@ Seat 5: LYNCH showed [Ad Kh]
 Seat 6: PREECE showed [Qd Jh]
 Seat 7: ONYEJIAKA showed [5h 2d]
 
-PokerStars Hand #BrvW1RO9R9g-0010: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6763s
+PokerStars Hand #BrvW1RO9R9g-0039: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6763s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: VORA (5880000 in chips)
 Seat 2: SHAW (6070000 in chips)
@@ -427,7 +1653,7 @@ Seat 5: PREECE showed [Ah 4s]
 Seat 6: ONYEJIAKA showed [Kc 3c]
 Seat 7: NORMAND showed [9c 6d]
 
-PokerStars Hand #BrvW1RO9R9g-0011: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6896s
+PokerStars Hand #BrvW1RO9R9g-0040: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 6896s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: SHAW (6070000 in chips)
 Seat 2: YUSUF (1780000 in chips)
@@ -475,7 +1701,7 @@ Seat 5: ONYEJIAKA showed [Kh 9h]
 Seat 6: NORMAND showed [8d 5h]
 Seat 7: VORA showed [Kc Tc]
 
-PokerStars Hand #BrvW1RO9R9g-0012: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7157s
+PokerStars Hand #BrvW1RO9R9g-0041: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7157s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: YUSUF (1780000 in chips)
 Seat 2: LYNCH (1650000 in chips)
@@ -510,7 +1736,7 @@ Seat 5: NORMAND showed [Qc 5s]
 Seat 6: VORA
 Seat 7: SHAW showed [Jd 9s]
 
-PokerStars Hand #BrvW1RO9R9g-0013: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7263s
+PokerStars Hand #BrvW1RO9R9g-0042: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7263s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: LYNCH (1650000 in chips)
 Seat 2: PREECE (5575000 in chips)
@@ -546,7 +1772,7 @@ Seat 5: VORA showed [Js 2c]
 Seat 6: SHAW
 Seat 7: YUSUF showed [Ad Qh]
 
-PokerStars Hand #BrvW1RO9R9g-0014: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7377s
+PokerStars Hand #BrvW1RO9R9g-0043: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7377s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: PREECE (5575000 in chips)
 Seat 2: ONYEJIAKA (5250000 in chips)
@@ -581,7 +1807,7 @@ Seat 5: SHAW showed [Qs Td]
 Seat 6: YUSUF
 Seat 7: LYNCH showed [Jc 3s]
 
-PokerStars Hand #BrvW1RO9R9g-0015: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7476s
+PokerStars Hand #BrvW1RO9R9g-0044: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7476s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: ONYEJIAKA (5250000 in chips)
 Seat 2: NORMAND (4170000 in chips)
@@ -617,7 +1843,7 @@ Seat 5: YUSUF showed [Ac Js]
 Seat 6: LYNCH showed [Jd 7d]
 Seat 7: PREECE showed [Jh 4s]
 
-PokerStars Hand #BrvW1RO9R9g-0016: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7568s
+PokerStars Hand #BrvW1RO9R9g-0045: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7568s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: NORMAND (4545000 in chips)
 Seat 2: VORA (4280000 in chips)
@@ -652,7 +1878,7 @@ Seat 5: LYNCH showed [Td 4s]
 Seat 6: PREECE showed [5s 3d]
 Seat 7: ONYEJIAKA showed [Ac 2d]
 
-PokerStars Hand #BrvW1RO9R9g-0017: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7667s
+PokerStars Hand #BrvW1RO9R9g-0046: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7667s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: VORA (4280000 in chips)
 Seat 2: SHAW (6445000 in chips)
@@ -701,7 +1927,7 @@ Seat 5: PREECE showed [Ah 2d]
 Seat 6: ONYEJIAKA showed [Ad 2h]
 Seat 7: NORMAND showed [9d 6s]
 
-PokerStars Hand #BrvW1RO9R9g-0018: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7897s
+PokerStars Hand #BrvW1RO9R9g-0047: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 7897s
 Table 'champions_club' 9-max Seat #5 is the button
 Seat 1: SHAW (6445000 in chips)
 Seat 2: YUSUF (2455000 in chips)
@@ -747,7 +1973,7 @@ Seat 5: ONYEJIAKA showed [Ad Ac]
 Seat 6: NORMAND showed [8c 7s]
 Seat 7: VORA showed [6c 3s]
 
-PokerStars Hand #BrvW1RO9R9g-0019: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 8157s
+PokerStars Hand #BrvW1RO9R9g-0048: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (75000/150000) - video 8157s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: YUSUF (2455000 in chips)
 Seat 2: LYNCH (1275000 in chips)
@@ -779,7 +2005,7 @@ Seat 4: NORMAND showed [Kd 5h]
 Seat 5: VORA showed [Qs 9h]
 Seat 6: SHAW showed [7h 3h]
 
-PokerStars Hand #BrvW1RO9R9g-0020: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8260s
+PokerStars Hand #BrvW1RO9R9g-0049: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8260s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: LYNCH (1650000 in chips)
 Seat 2: ONYEJIAKA (9725000 in chips)
@@ -810,7 +2036,7 @@ Seat 4: VORA showed [7s 7c]
 Seat 5: SHAW showed [8d 4c]
 Seat 6: YUSUF
 
-PokerStars Hand #BrvW1RO9R9g-0021: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8420s
+PokerStars Hand #BrvW1RO9R9g-0050: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8420s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: ONYEJIAKA (9725000 in chips)
 Seat 2: NORMAND (4870000 in chips)
@@ -842,7 +2068,7 @@ Seat 4: SHAW showed [7s 2d]
 Seat 5: YUSUF showed [Kd 5h]
 Seat 6: LYNCH showed [Kh 9d]
 
-PokerStars Hand #BrvW1RO9R9g-0022: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8526s
+PokerStars Hand #BrvW1RO9R9g-0051: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8526s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: NORMAND (4870000 in chips)
 Seat 2: VORA (4805000 in chips)
@@ -874,7 +2100,7 @@ Seat 4: YUSUF showed [6c 3d]
 Seat 5: LYNCH showed [8d 8c]
 Seat 6: ONYEJIAKA showed [Jd 2s]
 
-PokerStars Hand #BrvW1RO9R9g-0023: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8656s
+PokerStars Hand #BrvW1RO9R9g-0052: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8656s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: VORA (4805000 in chips)
 Seat 2: SHAW (6050000 in chips)
@@ -905,7 +2131,7 @@ Seat 4: LYNCH showed [9d 5h]
 Seat 5: ONYEJIAKA showed [5c 2h]
 Seat 6: NORMAND showed [Ad 8s]
 
-PokerStars Hand #BrvW1RO9R9g-0024: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8728s
+PokerStars Hand #BrvW1RO9R9g-0053: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8728s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: SHAW (6050000 in chips)
 Seat 2: YUSUF (1450000 in chips)
@@ -936,7 +2162,7 @@ Seat 4: ONYEJIAKA showed [Ah 4s]
 Seat 5: NORMAND showed [Ks Td]
 Seat 6: VORA showed [9c 2s]
 
-PokerStars Hand #BrvW1RO9R9g-0025: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8840s
+PokerStars Hand #BrvW1RO9R9g-0054: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8840s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: YUSUF (1950000 in chips)
 Seat 2: LYNCH (3050000 in chips)
@@ -967,7 +2193,7 @@ Seat 4: NORMAND showed [Ac Kd]
 Seat 5: VORA showed [Tc 8c]
 Seat 6: SHAW showed [7h 5s]
 
-PokerStars Hand #BrvW1RO9R9g-0026: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8970s
+PokerStars Hand #BrvW1RO9R9g-0055: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 8970s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: LYNCH (2550000 in chips)
 Seat 2: ONYEJIAKA (9225000 in chips)
@@ -998,7 +2224,7 @@ Seat 4: VORA showed [6h 6d]
 Seat 5: SHAW
 Seat 6: YUSUF showed [3c 2d]
 
-PokerStars Hand #BrvW1RO9R9g-0027: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9061s
+PokerStars Hand #BrvW1RO9R9g-0056: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9061s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: ONYEJIAKA (9225000 in chips)
 Seat 2: NORMAND (5470000 in chips)
@@ -1031,7 +2257,7 @@ Seat 4: SHAW showed [6s 2s]
 Seat 5: YUSUF showed [Kc 9h]
 Seat 6: LYNCH showed [5h 3h]
 
-PokerStars Hand #BrvW1RO9R9g-0028: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9184s
+PokerStars Hand #BrvW1RO9R9g-0057: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9184s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: NORMAND (5470000 in chips)
 Seat 2: VORA (5755000 in chips)
@@ -1066,7 +2292,7 @@ Seat 4: YUSUF showed [Jc 8c]
 Seat 5: LYNCH showed [Kc Qh]
 Seat 6: ONYEJIAKA showed [6d 5c]
 
-PokerStars Hand #BrvW1RO9R9g-0030: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9510s
+PokerStars Hand #BrvW1RO9R9g-0059: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9510s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: SHAW (6300000 in chips)
 Seat 2: YUSUF (3300000 in chips)
@@ -1102,7 +2328,7 @@ Seat 4: ONYEJIAKA showed [Qs Js]
 Seat 5: NORMAND showed [Kc 9h]
 Seat 6: VORA showed [Kh Jc]
 
-PokerStars Hand #BrvW1RO9R9g-0031: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9658s
+PokerStars Hand #BrvW1RO9R9g-0060: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9658s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: YUSUF (3300000 in chips)
 Seat 2: LYNCH (1950000 in chips)
@@ -1133,7 +2359,7 @@ Seat 4: NORMAND showed [9c 8h]
 Seat 5: VORA showed [6h 6c]
 Seat 6: SHAW showed [Td 3h]
 
-PokerStars Hand #BrvW1RO9R9g-0032: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9803s
+PokerStars Hand #BrvW1RO9R9g-0061: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9803s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: LYNCH (2450000 in chips)
 Seat 2: ONYEJIAKA (8250000 in chips)
@@ -1163,7 +2389,7 @@ Seat 4: VORA showed [Ad Ts]
 Seat 5: SHAW
 Seat 6: YUSUF showed [9s 3h]
 
-PokerStars Hand #BrvW1RO9R9g-0033: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9893s
+PokerStars Hand #BrvW1RO9R9g-0062: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9893s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: ONYEJIAKA (8250000 in chips)
 Seat 2: NORMAND (4720000 in chips)
@@ -1194,7 +2420,7 @@ Seat 4: SHAW
 Seat 5: YUSUF showed [Qh Js]
 Seat 6: LYNCH showed [7s 4h]
 
-PokerStars Hand #BrvW1RO9R9g-0034: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9983s
+PokerStars Hand #BrvW1RO9R9g-0063: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 9983s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: NORMAND (5220000 in chips)
 Seat 2: VORA (5130000 in chips)
@@ -1226,7 +2452,7 @@ Seat 4: YUSUF showed [Td 6c]
 Seat 5: LYNCH showed [Kd 7c]
 Seat 6: ONYEJIAKA showed [6d 4s]
 
-PokerStars Hand #BrvW1RO9R9g-0035: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10051s
+PokerStars Hand #BrvW1RO9R9g-0064: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10051s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: VORA (5130000 in chips)
 Seat 2: SHAW (6300000 in chips)
@@ -1256,7 +2482,7 @@ Seat 4: LYNCH showed [Kh Ts]
 Seat 5: ONYEJIAKA
 Seat 6: NORMAND showed [Ac 7d]
 
-PokerStars Hand #BrvW1RO9R9g-0036: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10178s
+PokerStars Hand #BrvW1RO9R9g-0065: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10178s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: SHAW (6300000 in chips)
 Seat 2: YUSUF (2800000 in chips)
@@ -1292,7 +2518,7 @@ Seat 4: ONYEJIAKA showed [Ts 7h]
 Seat 5: NORMAND showed [Tc 9c]
 Seat 6: VORA showed [4s 3c]
 
-PokerStars Hand #BrvW1RO9R9g-0037: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10280s
+PokerStars Hand #BrvW1RO9R9g-0066: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10280s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: YUSUF (2800000 in chips)
 Seat 2: LYNCH (1950000 in chips)
@@ -1327,7 +2553,7 @@ Seat 4: NORMAND showed [As Jc]
 Seat 5: VORA showed [9s 3h]
 Seat 6: SHAW showed [9c 2d]
 
-PokerStars Hand #BrvW1RO9R9g-0038: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10495s
+PokerStars Hand #BrvW1RO9R9g-0067: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10495s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: LYNCH (4400000 in chips)
 Seat 2: ONYEJIAKA (7750000 in chips)
@@ -1360,7 +2586,7 @@ Seat 4: VORA showed [9s 6s]
 Seat 5: SHAW showed [Qc 9d]
 Seat 6: YUSUF showed [Ad 4c]
 
-PokerStars Hand #BrvW1RO9R9g-0039: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10633s
+PokerStars Hand #BrvW1RO9R9g-0068: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10633s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: ONYEJIAKA (7750000 in chips)
 Seat 2: NORMAND (2770000 in chips)
@@ -1398,7 +2624,7 @@ Seat 4: SHAW showed [3s 3c]
 Seat 5: YUSUF
 Seat 6: LYNCH showed [Ac 4c]
 
-PokerStars Hand #BrvW1RO9R9g-0040: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10874s
+PokerStars Hand #BrvW1RO9R9g-0069: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10874s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: NORMAND (2770000 in chips)
 Seat 2: VORA (4480000 in chips)
@@ -1430,7 +2656,7 @@ Seat 4: YUSUF showed [7s 4s]
 Seat 5: LYNCH showed [Th 2d]
 Seat 6: ONYEJIAKA showed [Ts 3c]
 
-PokerStars Hand #BrvW1RO9R9g-0041: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10988s
+PokerStars Hand #BrvW1RO9R9g-0070: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 10988s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: VORA (4480000 in chips)
 Seat 2: SHAW (10050000 in chips)
@@ -1463,7 +2689,7 @@ Seat 4: LYNCH showed [Ah 3c]
 Seat 5: ONYEJIAKA
 Seat 6: NORMAND showed [Qs 4h]
 
-PokerStars Hand #BrvW1RO9R9g-0043: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11357s
+PokerStars Hand #BrvW1RO9R9g-0072: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11357s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: YUSUF (2300000 in chips)
 Seat 2: LYNCH (3200000 in chips)
@@ -1495,7 +2721,7 @@ Seat 4: NORMAND showed [Kc 8s]
 Seat 5: VORA showed [Qh Td]
 Seat 6: SHAW showed [Kh 2c]
 
-PokerStars Hand #BrvW1RO9R9g-0044: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11456s
+PokerStars Hand #BrvW1RO9R9g-0073: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11456s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: LYNCH (3200000 in chips)
 Seat 2: ONYEJIAKA (6350000 in chips)
@@ -1527,7 +2753,7 @@ Seat 4: VORA showed [Ks 7c]
 Seat 5: SHAW showed [6d 4d]
 Seat 6: YUSUF showed [4h 3c]
 
-PokerStars Hand #BrvW1RO9R9g-0045: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11541s
+PokerStars Hand #BrvW1RO9R9g-0074: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11541s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: ONYEJIAKA (6850000 in chips)
 Seat 2: NORMAND (2800000 in chips)
@@ -1560,7 +2786,7 @@ Seat 4: SHAW showed [Ts 7c]
 Seat 5: YUSUF showed [Th 8d]
 Seat 6: LYNCH showed [Ah Kd]
 
-PokerStars Hand #BrvW1RO9R9g-0046: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11687s
+PokerStars Hand #BrvW1RO9R9g-0075: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (100000/200000) - video 11687s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: NORMAND (2800000 in chips)
 Seat 2: VORA (3455000 in chips)
@@ -1602,7 +2828,7 @@ Seat 4: YUSUF showed [Jh 6h]
 Seat 5: LYNCH showed [Js 5c]
 Seat 6: ONYEJIAKA showed [Tc 5d]
 
-PokerStars Hand #BrvW1RO9R9g-0047: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 11829s
+PokerStars Hand #BrvW1RO9R9g-0076: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 11829s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: VORA (3255000 in chips)
 Seat 2: SHAW (10475000 in chips)
@@ -1644,7 +2870,7 @@ Seat 4: LYNCH showed [8s 5d]
 Seat 5: ONYEJIAKA showed [8d 4c]
 Seat 6: NORMAND showed [Jd Td]
 
-PokerStars Hand #BrvW1RO9R9g-0048: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12043s
+PokerStars Hand #BrvW1RO9R9g-0077: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12043s
 Table 'champions_club' 9-max Seat #4 is the button
 Seat 1: SHAW (10475000 in chips)
 Seat 2: YUSUF (1800000 in chips)
@@ -1671,7 +2897,7 @@ Seat 3: LYNCH showed [Jc 5d]
 Seat 4: ONYEJIAKA showed [Ts 9s]
 Seat 5: VORA showed [9d 6h]
 
-PokerStars Hand #BrvW1RO9R9g-0049: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12135s
+PokerStars Hand #BrvW1RO9R9g-0078: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12135s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: YUSUF (2300000 in chips)
 Seat 2: LYNCH (3800000 in chips)
@@ -1701,7 +2927,7 @@ Seat 3: ONYEJIAKA showed [Ad 9c]
 Seat 4: VORA showed [Kc Qs]
 Seat 5: SHAW showed [9s 9d]
 
-PokerStars Hand #BrvW1RO9R9g-0050: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12328s
+PokerStars Hand #BrvW1RO9R9g-0079: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12328s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: LYNCH (3800000 in chips)
 Seat 2: ONYEJIAKA (6200000 in chips)
@@ -1735,7 +2961,7 @@ Seat 3: VORA showed [Kd Tc]
 Seat 4: SHAW showed [As Jd]
 Seat 5: YUSUF showed [Js 6s]
 
-PokerStars Hand #BrvW1RO9R9g-0051: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12565s
+PokerStars Hand #BrvW1RO9R9g-0080: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12565s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: ONYEJIAKA (6200000 in chips)
 Seat 2: VORA (6355000 in chips)
@@ -1769,7 +2995,7 @@ Seat 3: SHAW showed [9h 8c]
 Seat 4: YUSUF showed [5h 5d]
 Seat 5: LYNCH showed [Kh 4d]
 
-PokerStars Hand #BrvW1RO9R9g-0052: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12700s
+PokerStars Hand #BrvW1RO9R9g-0081: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12700s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: VORA (6105000 in chips)
 Seat 2: SHAW (11375000 in chips)
@@ -1796,7 +3022,7 @@ Seat 3: YUSUF showed [9h 4d]
 Seat 4: LYNCH
 Seat 5: ONYEJIAKA showed [Tc 5d]
 
-PokerStars Hand #BrvW1RO9R9g-0053: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12778s
+PokerStars Hand #BrvW1RO9R9g-0082: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12778s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: SHAW (12000000 in chips)
 Seat 2: YUSUF (1300000 in chips)
@@ -1833,7 +3059,7 @@ Seat 3: LYNCH showed [Kc 5h]
 Seat 4: ONYEJIAKA showed [Qh Jc]
 Seat 5: VORA showed [Qc 5c]
 
-PokerStars Hand #BrvW1RO9R9g-0054: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12931s
+PokerStars Hand #BrvW1RO9R9g-0083: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 12931s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: YUSUF (1300000 in chips)
 Seat 2: LYNCH (4175000 in chips)
@@ -1868,7 +3094,7 @@ Seat 3: ONYEJIAKA showed [Qh 2s]
 Seat 4: VORA showed [Kh Jc]
 Seat 5: SHAW showed [Qc 3h]
 
-PokerStars Hand #BrvW1RO9R9g-0055: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13057s
+PokerStars Hand #BrvW1RO9R9g-0084: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13057s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: LYNCH (4175000 in chips)
 Seat 2: ONYEJIAKA (4650000 in chips)
@@ -1897,7 +3123,7 @@ Seat 3: VORA showed [8h 6h]
 Seat 4: SHAW showed [Ah Js]
 Seat 5: YUSUF showed [8d 5h]
 
-PokerStars Hand #BrvW1RO9R9g-0056: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13195s
+PokerStars Hand #BrvW1RO9R9g-0085: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13195s
 Table 'champions_club' 9-max Seat #3 is the button
 Seat 1: ONYEJIAKA (4650000 in chips)
 Seat 2: VORA (6105000 in chips)
@@ -1930,7 +3156,7 @@ Seat 3: SHAW showed [Qh 8c]
 Seat 4: YUSUF showed [Jd 7d]
 Seat 5: LYNCH showed [Th 7s]
 
-PokerStars Hand #BrvW1RO9R9g-0057: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13321s
+PokerStars Hand #BrvW1RO9R9g-0086: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13321s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: VORA (6105000 in chips)
 Seat 2: SHAW (15450000 in chips)
@@ -1954,7 +3180,7 @@ Seat 2: SHAW showed [8d 6c]
 Seat 3: LYNCH showed [Qd 9s]
 Seat 4: ONYEJIAKA showed [Jc 3c]
 
-PokerStars Hand #BrvW1RO9R9g-0058: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13390s
+PokerStars Hand #BrvW1RO9R9g-0087: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13390s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: SHAW (15450000 in chips)
 Seat 2: LYNCH (2950000 in chips)
@@ -1978,7 +3204,7 @@ Seat 2: LYNCH showed [Ah 9c]
 Seat 3: ONYEJIAKA showed [As 4h]
 Seat 4: VORA showed [Jd 4s]
 
-PokerStars Hand #BrvW1RO9R9g-0059: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13477s
+PokerStars Hand #BrvW1RO9R9g-0088: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13477s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: LYNCH (3575000 in chips)
 Seat 2: ONYEJIAKA (4025000 in chips)
@@ -2002,7 +3228,7 @@ Seat 2: ONYEJIAKA showed [Ac 9h]
 Seat 3: VORA showed [Ks 8d]
 Seat 4: SHAW showed [6d 3d]
 
-PokerStars Hand #BrvW1RO9R9g-0060: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13554s
+PokerStars Hand #BrvW1RO9R9g-0089: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13554s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: ONYEJIAKA (4650000 in chips)
 Seat 2: VORA (6105000 in chips)
@@ -2026,7 +3252,7 @@ Seat 2: VORA showed [Ks 6h]
 Seat 3: SHAW showed [Th 6s]
 Seat 4: LYNCH showed [Tc 9d]
 
-PokerStars Hand #BrvW1RO9R9g-0061: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13610s
+PokerStars Hand #BrvW1RO9R9g-0090: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13610s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: VORA (6105000 in chips)
 Seat 2: SHAW (14825000 in chips)
@@ -2050,7 +3276,7 @@ Seat 2: SHAW showed [5d 4d]
 Seat 3: LYNCH showed [Jc 5c]
 Seat 4: ONYEJIAKA showed [Tc 2h]
 
-PokerStars Hand #BrvW1RO9R9g-0062: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13674s
+PokerStars Hand #BrvW1RO9R9g-0091: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13674s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: SHAW (15450000 in chips)
 Seat 2: LYNCH (2950000 in chips)
@@ -2080,7 +3306,7 @@ Seat 2: LYNCH showed [Jd 8c]
 Seat 3: ONYEJIAKA showed [Qh 9h]
 Seat 4: VORA showed [6h 5s]
 
-PokerStars Hand #BrvW1RO9R9g-0063: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13781s
+PokerStars Hand #BrvW1RO9R9g-0092: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13781s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: LYNCH (2950000 in chips)
 Seat 2: ONYEJIAKA (4275000 in chips)
@@ -2114,7 +3340,7 @@ Seat 2: ONYEJIAKA showed [4s 2d]
 Seat 3: VORA showed [Qc Jh]
 Seat 4: SHAW showed [Tc 4d]
 
-PokerStars Hand #BrvW1RO9R9g-0064: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13906s
+PokerStars Hand #BrvW1RO9R9g-0093: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13906s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: ONYEJIAKA (4275000 in chips)
 Seat 2: VORA (7605000 in chips)
@@ -2138,7 +3364,7 @@ Seat 2: VORA showed [7d 3s]
 Seat 3: SHAW showed [Jd 9c]
 Seat 4: LYNCH showed [Jh 5d]
 
-PokerStars Hand #BrvW1RO9R9g-0065: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13979s
+PokerStars Hand #BrvW1RO9R9g-0094: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 13979s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: VORA (7605000 in chips)
 Seat 2: SHAW (14325000 in chips)
@@ -2162,7 +3388,7 @@ Seat 2: SHAW showed [Kd 2d]
 Seat 3: LYNCH showed [Tc 6d]
 Seat 4: ONYEJIAKA showed [4s 3d]
 
-PokerStars Hand #BrvW1RO9R9g-0066: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14048s
+PokerStars Hand #BrvW1RO9R9g-0095: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14048s
 Table 'champions_club' 9-max Seat #2 is the button
 Seat 1: SHAW (14325000 in chips)
 Seat 2: LYNCH (2325000 in chips)
@@ -2192,7 +3418,7 @@ Seat 2: LYNCH showed [Jc Tc]
 Seat 3: ONYEJIAKA showed [Th 4h]
 Seat 4: VORA showed [Qh 8d]
 
-PokerStars Hand #BrvW1RO9R9g-0067: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14271s
+PokerStars Hand #BrvW1RO9R9g-0096: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14271s
 Table 'champions_club' 9-max Seat #1 is the button
 Seat 1: ONYEJIAKA (4275000 in chips)
 Seat 2: VORA (10680000 in chips)
@@ -2211,7 +3437,7 @@ Seat 1: ONYEJIAKA showed [5s 2h]
 Seat 2: VORA showed [9d 3c]
 Seat 3: SHAW showed [6h 4c]
 
-PokerStars Hand #BrvW1RO9R9g-0068: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14314s
+PokerStars Hand #BrvW1RO9R9g-0097: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14314s
 Table 'champions_club' 9-max Seat #1 is the button
 Seat 1: VORA (10555000 in chips)
 Seat 2: SHAW (14450000 in chips)
@@ -2231,7 +3457,7 @@ Seat 1: VORA showed [8s 2c]
 Seat 2: SHAW showed [4c 3d]
 Seat 3: ONYEJIAKA showed [Kd 7c]
 
-PokerStars Hand #BrvW1RO9R9g-0069: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14380s
+PokerStars Hand #BrvW1RO9R9g-0098: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14380s
 Table 'champions_club' 9-max Seat #1 is the button
 Seat 1: SHAW (14200000 in chips)
 Seat 2: ONYEJIAKA (4525000 in chips)
@@ -2257,7 +3483,7 @@ Seat 1: SHAW showed [Ah 4c]
 Seat 2: ONYEJIAKA showed [Ks 9h]
 Seat 3: VORA showed [9c 6c]
 
-PokerStars Hand #BrvW1RO9R9g-0070: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14528s
+PokerStars Hand #BrvW1RO9R9g-0099: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14528s
 Table 'champions_club' 9-max Seat #1 is the button
 Seat 1: VORA (10055000 in chips)
 Seat 2: SHAW (19225000 in chips)
@@ -2274,7 +3500,7 @@ VORA: folds
 Seat 1: VORA showed [Jh 5d]
 Seat 2: SHAW showed [Kc Qh]
 
-PokerStars Hand #BrvW1RO9R9g-0072: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14808s
+PokerStars Hand #BrvW1RO9R9g-0101: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14808s
 Table 'champions_club' 9-max Seat #1 is the button
 Seat 1: SHAW (18225000 in chips)
 Seat 2: VORA (11055000 in chips)
@@ -2291,7 +3517,7 @@ SHAW: folds
 Seat 1: SHAW showed [Jh 2c]
 Seat 2: VORA showed [Ac 9c]
 
-PokerStars Hand #BrvW1RO9R9g-0073: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14893s
+PokerStars Hand #BrvW1RO9R9g-0102: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 14893s
 Table 'champions_club' 9-max Seat #1 is the button
 Seat 1: VORA (11305000 in chips)
 Seat 2: SHAW (17975000 in chips)
@@ -2308,7 +3534,7 @@ VORA: folds
 Seat 1: VORA showed [Js 9h]
 Seat 2: SHAW showed [Ac Tc]
 
-PokerStars Hand #BrvW1RO9R9g-0074: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 15063s
+PokerStars Hand #BrvW1RO9R9g-0103: Tournament #1, FINAL TABLE 🏆 $500K GTD MARCH MADNESS | Champions Club Texas - Level I (125000/250000) - video 15063s
 Table 'champions_club' 9-max Seat #1 is the button
 Seat 1: SHAW (18475000 in chips)
 Seat 2: VORA (10805000 in chips)
