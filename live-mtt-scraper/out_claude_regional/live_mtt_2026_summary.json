@@ -1,89 +1,89 @@
 {
- "updated": "2027-01-01T18:49:55-07:00",
+ "updated": "2027-01-01T19:34:03-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 13,
+  "done": 14,
   "pending": 30,
   "extracting": 1,
-  "downloaded": 3
+  "downloaded": 2
  },
  "overall": {
-  "streams_done": 13,
-  "hours_scraped": 56.02,
-  "hands_exported": 1252,
-  "hands_parsed_ok": 1252,
-  "headers_ok": 1252,
+  "streams_done": 14,
+  "hours_scraped": 63.86,
+  "hands_exported": 1395,
+  "hands_parsed_ok": 1395,
+  "headers_ok": 1395,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 22.35,
+  "hands_per_video_hour": 21.85,
   "streets": {
-   "flop": 569,
-   "turn": 402,
-   "river": 282,
-   "preflop_only": 683
+   "flop": 639,
+   "turn": 454,
+   "river": 320,
+   "preflop_only": 756
   },
   "vpip": {
-   "player_hands": 6196,
-   "vpip": 1853,
-   "pct": 29.9
+   "player_hands": 6803,
+   "vpip": 2068,
+   "pct": 30.4
   },
   "rfi": {
-   "opps": 3865,
-   "raises": 1536,
-   "pct": 39.7
+   "opps": 4279,
+   "raises": 1714,
+   "pct": 40.1
   },
   "threebet_vs_rfi": {
-   "opps": 2485,
-   "threebets": 194,
-   "pct": 7.8
+   "opps": 2686,
+   "threebets": 218,
+   "pct": 8.1
   },
   "flop_cbet": {
-   "opps": 515,
-   "cbets": 366,
-   "pct": 71.1
+   "opps": 571,
+   "cbets": 414,
+   "pct": 72.5
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 9,
-   "hours_scraped": 34.8,
-   "hands_exported": 713,
-   "hands_parsed_ok": 713,
-   "headers_ok": 713,
+   "streams_done": 10,
+   "hours_scraped": 42.64,
+   "hands_exported": 856,
+   "hands_parsed_ok": 856,
+   "headers_ok": 856,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.49,
+   "hands_per_video_hour": 20.08,
    "streets": {
-    "flop": 323,
-    "turn": 246,
-    "river": 181,
-    "preflop_only": 390
+    "flop": 393,
+    "turn": 298,
+    "river": 219,
+    "preflop_only": 463
    },
    "vpip": {
-    "player_hands": 4062,
-    "vpip": 1074,
-    "pct": 26.4
+    "player_hands": 4669,
+    "vpip": 1289,
+    "pct": 27.6
    },
    "rfi": {
-    "opps": 2446,
-    "raises": 872,
-    "pct": 35.7
+    "opps": 2860,
+    "raises": 1050,
+    "pct": 36.7
    },
    "threebet_vs_rfi": {
-    "opps": 1654,
-    "threebets": 121,
-    "pct": 7.3
+    "opps": 1855,
+    "threebets": 145,
+    "pct": 7.8
    },
    "flop_cbet": {
-    "opps": 277,
-    "cbets": 188,
-    "pct": 67.9
+    "opps": 333,
+    "cbets": 236,
+    "pct": 70.9
    }
   },
   "live_mtt_main": {
@@ -203,41 +203,41 @@
    }
   },
   "VenetianPokerLive": {
-   "streams_done": 2,
-   "hours_scraped": 10.83,
-   "hands_exported": 303,
-   "hands_parsed_ok": 303,
-   "headers_ok": 303,
+   "streams_done": 3,
+   "hours_scraped": 18.67,
+   "hands_exported": 446,
+   "hands_parsed_ok": 446,
+   "headers_ok": 446,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 27.98,
+   "hands_per_video_hour": 23.89,
    "streets": {
-    "preflop_only": 155,
-    "flop": 148,
-    "turn": 91,
-    "river": 62
+    "preflop_only": 228,
+    "flop": 218,
+    "turn": 143,
+    "river": 100
    },
    "vpip": {
-    "player_hands": 1050,
-    "vpip": 440,
-    "pct": 41.9
+    "player_hands": 1657,
+    "vpip": 655,
+    "pct": 39.5
    },
    "rfi": {
-    "opps": 728,
-    "raises": 378,
-    "pct": 51.9
+    "opps": 1142,
+    "raises": 556,
+    "pct": 48.7
    },
    "threebet_vs_rfi": {
-    "opps": 389,
-    "threebets": 34,
-    "pct": 8.7
+    "opps": 590,
+    "threebets": 58,
+    "pct": 9.8
    },
    "flop_cbet": {
-    "opps": 140,
-    "cbets": 96,
-    "pct": 68.6
+    "opps": 196,
+    "cbets": 144,
+    "pct": 73.5
    }
   },
   "bestbetLIVE": {
@@ -695,12 +695,44 @@
     "T": 5751
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 39,
+   "video_id": "2jkcWogSIE0",
+   "channel": "VenetianPokerLive",
+   "tier": "live_mtt_low_mid",
+   "title": "World Poker Tour Fall Championship Final Table Headlined by Matt Affleck & Nick Yunis",
+   "hours": 7.84,
+   "hands_exported": 143,
+   "hands_parsed_ok": 143,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 35.4,
+   "rfi_pct": 43.0,
+   "threebet_pct": 11.9,
+   "flop_cbet_pct": 85.7,
+   "card_rank_counts": {
+    "2": 5062,
+    "3": 5514,
+    "4": 4582,
+    "5": 5874,
+    "6": 6780,
+    "7": 6686,
+    "8": 5232,
+    "9": 7233,
+    "A": 8071,
+    "J": 7169,
+    "K": 7540,
+    "Q": 7729,
+    "T": 7106
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 13,
- "hours_scraped": 56.02,
- "hands_exported": 1252,
- "hands_parsed": 1252,
+ "total_streams_done": 14,
+ "hours_scraped": 63.86,
+ "hands_exported": 1395,
+ "hands_parsed": 1395,
  "duplicate_card_count": 0
 }
