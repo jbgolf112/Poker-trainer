@@ -1,90 +1,90 @@
 {
- "updated": "2027-01-02T07:38:00-07:00",
+ "updated": "2027-01-02T08:05:33-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 41,
+  "done": 42,
   "extracting": 1,
   "downloaded": 1,
   "downloading": 1,
-  "pending": 3
+  "pending": 2
  },
  "overall": {
-  "streams_done": 41,
-  "hours_scraped": 198.82,
-  "hands_exported": 3840,
-  "hands_parsed_ok": 3840,
-  "headers_ok": 3840,
+  "streams_done": 42,
+  "hours_scraped": 201.77,
+  "hands_exported": 3853,
+  "hands_parsed_ok": 3853,
+  "headers_ok": 3853,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.31,
+  "hands_per_video_hour": 19.1,
   "streets": {
-   "flop": 1906,
-   "turn": 1257,
-   "river": 801,
+   "flop": 1919,
+   "turn": 1265,
+   "river": 805,
    "preflop_only": 1934
   },
   "vpip": {
-   "player_hands": 20790,
-   "vpip": 6016,
-   "pct": 28.9
+   "player_hands": 20871,
+   "vpip": 6047,
+   "pct": 29.0
   },
   "rfi": {
-   "opps": 12230,
-   "raises": 4600,
-   "pct": 37.6
+   "opps": 12262,
+   "raises": 4602,
+   "pct": 37.5
   },
   "threebet_vs_rfi": {
-   "opps": 8123,
+   "opps": 8127,
    "threebets": 594,
    "pct": 7.3
   },
   "flop_cbet": {
-   "opps": 1529,
+   "opps": 1531,
    "cbets": 1082,
-   "pct": 70.8
+   "pct": 70.7
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 34,
-   "hours_scraped": 156.68,
-   "hands_exported": 2896,
-   "hands_parsed_ok": 2896,
-   "headers_ok": 2896,
+   "streams_done": 35,
+   "hours_scraped": 159.64,
+   "hands_exported": 2909,
+   "hands_parsed_ok": 2909,
+   "headers_ok": 2909,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.48,
+   "hands_per_video_hour": 18.22,
    "streets": {
-    "flop": 1427,
-    "turn": 953,
-    "river": 628,
+    "flop": 1440,
+    "turn": 961,
+    "river": 632,
     "preflop_only": 1469
    },
    "vpip": {
-    "player_hands": 16440,
-    "vpip": 4585,
+    "player_hands": 16521,
+    "vpip": 4616,
     "pct": 27.9
    },
    "rfi": {
-    "opps": 9590,
-    "raises": 3500,
-    "pct": 36.5
+    "opps": 9622,
+    "raises": 3502,
+    "pct": 36.4
    },
    "threebet_vs_rfi": {
-    "opps": 6541,
+    "opps": 6545,
     "threebets": 462,
     "pct": 7.1
    },
    "flop_cbet": {
-    "opps": 1091,
+    "opps": 1093,
     "cbets": 772,
-    "pct": 70.8
+    "pct": 70.6
    }
   },
   "live_mtt_main": {
@@ -280,41 +280,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 18,
-   "hours_scraped": 104.82,
-   "hands_exported": 1921,
-   "hands_parsed_ok": 1921,
-   "headers_ok": 1921,
+   "streams_done": 19,
+   "hours_scraped": 107.78,
+   "hands_exported": 1934,
+   "hands_parsed_ok": 1934,
+   "headers_ok": 1934,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.33,
+   "hands_per_video_hour": 17.94,
    "streets": {
     "preflop_only": 983,
-    "flop": 938,
-    "turn": 589,
-    "river": 308
+    "flop": 951,
+    "turn": 597,
+    "river": 312
    },
    "vpip": {
-    "player_hands": 10803,
-    "vpip": 3005,
-    "pct": 27.8
+    "player_hands": 10884,
+    "vpip": 3036,
+    "pct": 27.9
    },
    "rfi": {
-    "opps": 6117,
-    "raises": 2154,
-    "pct": 35.2
+    "opps": 6149,
+    "raises": 2156,
+    "pct": 35.1
    },
    "threebet_vs_rfi": {
-    "opps": 4188,
+    "opps": 4192,
     "threebets": 262,
-    "pct": 6.3
+    "pct": 6.2
    },
    "flop_cbet": {
-    "opps": 733,
+    "opps": 735,
     "cbets": 535,
-    "pct": 73.0
+    "pct": 72.8
    }
   }
  },
@@ -1426,6 +1426,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 36,
+   "video_id": "i0uZ6jpgHXw",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026",
+   "hours": 2.96,
+   "hands_exported": 13,
+   "hands_parsed_ok": 13,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 38.3,
+   "rfi_pct": 6.2,
+   "threebet_pct": 0.0,
+   "flop_cbet_pct": 0.0,
+   "card_rank_counts": {
+    "2": 1309,
+    "3": 2091,
+    "4": 1315,
+    "5": 2258,
+    "6": 1664,
+    "7": 1896,
+    "8": 2385,
+    "9": 3726,
+    "A": 5242,
+    "J": 3440,
+    "K": 3387,
+    "Q": 4109,
+    "T": 3395
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 37,
    "video_id": "yD6qEGBDLys",
    "channel": "VenetianPokerLive",
@@ -1619,9 +1651,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 41,
- "hours_scraped": 198.82,
- "hands_exported": 3840,
- "hands_parsed": 3840,
+ "total_streams_done": 42,
+ "hours_scraped": 201.77,
+ "hands_exported": 3853,
+ "hands_parsed": 3853,
  "duplicate_card_count": 0
 }
