@@ -1,0 +1,3681 @@
+PokerStars Hand #jFlh6-Oca4M-0001: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (50000/100000) - video 1322s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: REECE (1245000 in chips)
+Seat 2: DEREK (845000 in chips)
+Seat 3: JARED (6160000 in chips)
+Seat 4: TYLER (5735000 in chips)
+Seat 5: STEVE (1380000 in chips)
+Seat 6: STEPHEN (3430000 in chips)
+Seat 7: ROY (945000 in chips)
+Seat 8: DAVID (1910000 in chips)
+Seat 9: CALEB (4120000 in chips)
+CALEB: posts the ante 100000
+DAVID: posts small blind 50000
+CALEB: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to REECE [Ks 2s]
+Dealt to DEREK [Qs 3s]
+Dealt to JARED [7h 5h]
+Dealt to TYLER [Ad 6d]
+Dealt to STEVE [9c 2h]
+Dealt to STEPHEN [7d 5d]
+Dealt to ROY [Kd 9h]
+Dealt to DAVID [Kc 5c]
+Dealt to CALEB [Qh 9d]
+REECE: folds
+DEREK: folds
+JARED: raises 200000 to 200000
+TYLER: calls 200000
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: folds
+*** FLOP *** [Tc Js As]
+JARED: bets 175000
+TYLER: raises 400000 to 400000
+JARED: folds
+*** SUMMARY ***
+Board [Tc Js As]
+Seat 1: REECE showed [Ks 2s]
+Seat 2: DEREK showed [Qs 3s]
+Seat 3: JARED showed [7h 5h]
+Seat 4: TYLER showed [Ad 6d]
+Seat 5: STEVE showed [9c 2h]
+Seat 6: STEPHEN showed [7d 5d]
+Seat 7: ROY showed [Kd 9h]
+Seat 8: DAVID showed [Kc 5c]
+Seat 9: CALEB showed [Qh 9d]
+
+PokerStars Hand #jFlh6-Oca4M-0002: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (50000/100000) - video 1497s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: DEREK (845000 in chips)
+Seat 2: JARED (5785000 in chips)
+Seat 3: TYLER (6360000 in chips)
+Seat 4: STEVE (1380000 in chips)
+Seat 5: STEPHEN (3430000 in chips)
+Seat 6: ROY (945000 in chips)
+Seat 7: DAVID (1860000 in chips)
+Seat 8: CALEB (3920000 in chips)
+Seat 9: REECE (1245000 in chips)
+REECE: posts the ante 100000
+CALEB: posts small blind 50000
+REECE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DEREK [Jh 2d]
+Dealt to JARED [Qc 6c]
+Dealt to TYLER [Ah Qs]
+Dealt to STEVE [Tc 9d]
+Dealt to STEPHEN [8h 2c]
+Dealt to ROY [Kc 3s]
+Dealt to DAVID [Qh 2s]
+Dealt to CALEB [6d 4d]
+Dealt to REECE [Ac 8s]
+DEREK: folds
+JARED: folds
+TYLER: raises 275000 to 275000
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: folds
+REECE: calls 175000
+*** FLOP *** [4c 5c 3h]
+REECE: checks
+TYLER: bets 500000
+REECE: folds
+*** SUMMARY ***
+Board [4c 5c 3h]
+Seat 1: DEREK showed [Jh 2d]
+Seat 2: JARED showed [Qc 6c]
+Seat 3: TYLER showed [Ah Qs]
+Seat 4: STEVE showed [Tc 9d]
+Seat 5: STEPHEN showed [8h 2c]
+Seat 6: ROY showed [Kc 3s]
+Seat 7: DAVID showed [Qh 2s]
+Seat 8: CALEB showed [6d 4d]
+Seat 9: REECE showed [Ac 8s]
+
+PokerStars Hand #jFlh6-Oca4M-0003: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (50000/100000) - video 1641s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: JARED (5785000 in chips)
+Seat 2: TYLER (6785000 in chips)
+Seat 3: STEVE (1380000 in chips)
+Seat 4: STEPHEN (3430000 in chips)
+Seat 5: ROY (945000 in chips)
+Seat 6: DAVID (1860000 in chips)
+Seat 7: CALEB (3870000 in chips)
+Seat 8: REECE (870000 in chips)
+Seat 9: DEREK (845000 in chips)
+DEREK: posts the ante 100000
+REECE: posts small blind 50000
+DEREK: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [Ac 8s]
+Dealt to TYLER [9h 3c]
+Dealt to STEVE [Kc 4h]
+Dealt to STEPHEN [9s 2c]
+Dealt to ROY [Tc 2d]
+Dealt to DAVID [7h 3s]
+Dealt to CALEB [5d 3d]
+Dealt to REECE [8c 7c]
+Dealt to DEREK [Kd Ts]
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: folds
+REECE: calls 50000
+DEREK: checks
+*** FLOP *** [9c 8h Js]
+REECE: bets 150000
+DEREK: raises 645000 to 645000 and is all-in
+REECE: folds
+*** SUMMARY ***
+Board [9c 8h Js]
+Seat 1: JARED showed [Ac 8s]
+Seat 2: TYLER showed [9h 3c]
+Seat 3: STEVE showed [Kc 4h]
+Seat 4: STEPHEN showed [9s 2c]
+Seat 5: ROY showed [Tc 2d]
+Seat 6: DAVID showed [7h 3s]
+Seat 7: CALEB showed [5d 3d]
+Seat 8: REECE showed [8c 7c]
+Seat 9: DEREK showed [Kd Ts]
+
+PokerStars Hand #jFlh6-Oca4M-0004: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (50000/100000) - video 1817s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: TYLER (6785000 in chips)
+Seat 2: STEVE (1380000 in chips)
+Seat 3: STEPHEN (3430000 in chips)
+Seat 4: ROY (945000 in chips)
+Seat 5: DAVID (1860000 in chips)
+Seat 6: CALEB (3870000 in chips)
+Seat 7: REECE (620000 in chips)
+Seat 8: DEREK (1095000 in chips)
+Seat 9: JARED (5785000 in chips)
+JARED: posts the ante 100000
+DEREK: posts small blind 50000
+JARED: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to TYLER [Qd 4s]
+Dealt to STEVE [7d 5s]
+Dealt to STEPHEN [Ad Ks]
+Dealt to ROY [8s 5h]
+Dealt to DAVID [Jh 2c]
+Dealt to CALEB [9s 8d]
+Dealt to REECE [Jd 7c]
+Dealt to DEREK [7s 5d]
+Dealt to JARED [4c 3d]
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 250000 to 250000
+ROY: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [Qd 4s]
+Seat 2: STEVE showed [7d 5s]
+Seat 3: STEPHEN showed [Ad Ks]
+Seat 4: ROY showed [8s 5h]
+Seat 5: DAVID showed [Jh 2c]
+Seat 6: CALEB showed [9s 8d]
+Seat 7: REECE showed [Jd 7c]
+Seat 8: DEREK showed [7s 5d]
+Seat 9: JARED showed [4c 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0005: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (50000/100000) - video 1904s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: STEVE (1380000 in chips)
+Seat 2: STEPHEN (3680000 in chips)
+Seat 3: ROY (945000 in chips)
+Seat 4: DAVID (1860000 in chips)
+Seat 5: CALEB (3870000 in chips)
+Seat 6: REECE (620000 in chips)
+Seat 7: DEREK (1045000 in chips)
+Seat 8: JARED (5585000 in chips)
+Seat 9: TYLER (6785000 in chips)
+TYLER: posts the ante 100000
+JARED: posts small blind 50000
+TYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to STEVE [4h 4d]
+Dealt to STEPHEN [Jd 5c]
+Dealt to ROY [Qs 4c]
+Dealt to DAVID [Ac 6d]
+Dealt to CALEB [Jh Tc]
+Dealt to REECE [8h 7s]
+Dealt to DEREK [Kc 9c]
+Dealt to JARED [Kd 9d]
+Dealt to TYLER [3h 2h]
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: raises 200000 to 200000
+REECE: folds
+DEREK: folds
+JARED: raises 725000 to 725000
+TYLER: folds
+CALEB: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [4h 4d]
+Seat 2: STEPHEN showed [Jd 5c]
+Seat 3: ROY showed [Qs 4c]
+Seat 4: DAVID showed [Ac 6d]
+Seat 5: CALEB showed [Jh Tc]
+Seat 6: REECE showed [8h 7s]
+Seat 7: DEREK showed [Kc 9c]
+Seat 8: JARED showed [Kd 9d]
+Seat 9: TYLER showed [3h 2h]
+
+PokerStars Hand #jFlh6-Oca4M-0006: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 2063s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: STEPHEN (3680000 in chips)
+Seat 2: ROY (945000 in chips)
+Seat 3: DAVID (1860000 in chips)
+Seat 4: CALEB (3670000 in chips)
+Seat 5: REECE (620000 in chips)
+Seat 6: DEREK (1045000 in chips)
+Seat 7: JARED (5985000 in chips)
+Seat 8: TYLER (6585000 in chips)
+Seat 9: STEVE (1380000 in chips)
+STEVE: posts the ante 120000
+TYLER: posts small blind 60000
+STEVE: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ks Tc]
+Dealt to ROY [7c 3s]
+Dealt to DAVID [Jd 5c]
+Dealt to CALEB [Qs Td]
+Dealt to REECE [9d 2d]
+Dealt to DEREK [Ad 2s]
+Dealt to JARED [9c 5h]
+Dealt to TYLER [6s 3h]
+Dealt to STEVE [Qc 9h]
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: raises 360000 to 360000
+STEVE: raises 1260000 to 1260000 and is all-in
+TYLER: calls 900000
+*** FLOP *** [As 5s 7d]
+*** TURN *** [As 5s 7d] [6c]
+*** RIVER *** [As 5s 7d 6c] [8h]
+*** SUMMARY ***
+Board [As 5s 7d 6c 8h]
+Seat 1: STEPHEN showed [Ks Tc]
+Seat 2: ROY showed [7c 3s]
+Seat 3: DAVID showed [Jd 5c]
+Seat 4: CALEB showed [Qs Td]
+Seat 5: REECE showed [9d 2d]
+Seat 6: DEREK showed [Ad 2s]
+Seat 7: JARED showed [9c 5h]
+Seat 8: TYLER showed [6s 3h]
+Seat 9: STEVE showed [Qc 9h]
+
+PokerStars Hand #jFlh6-Oca4M-0007: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 2293s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: ROY (945000 in chips)
+Seat 2: DAVID (1860000 in chips)
+Seat 3: CALEB (3670000 in chips)
+Seat 4: REECE (620000 in chips)
+Seat 5: DEREK (1045000 in chips)
+Seat 6: JARED (5985000 in chips)
+Seat 7: TYLER (5325000 in chips)
+Seat 8: STEVE (2640000 in chips)
+Seat 9: STEPHEN (3680000 in chips)
+STEPHEN: posts the ante 120000
+STEVE: posts small blind 60000
+STEPHEN: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to ROY [Kh 9s]
+Dealt to DAVID [5h 2d]
+Dealt to CALEB [8h 3c]
+Dealt to REECE [Js Jc]
+Dealt to DEREK [6c 5d]
+Dealt to JARED [Kd 9c]
+Dealt to TYLER [4h 3s]
+Dealt to STEVE [9d 6h]
+Dealt to STEPHEN [Jh 5c]
+ROY: folds
+DAVID: folds
+CALEB: folds
+REECE: raises 620000 to 620000 and is all-in
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: ROY showed [Kh 9s]
+Seat 2: DAVID showed [5h 2d]
+Seat 3: CALEB showed [8h 3c]
+Seat 4: REECE showed [Js Jc]
+Seat 5: DEREK showed [6c 5d]
+Seat 6: JARED showed [Kd 9c]
+Seat 7: TYLER showed [4h 3s]
+Seat 8: STEVE showed [9d 6h]
+Seat 9: STEPHEN showed [Jh 5c]
+
+PokerStars Hand #jFlh6-Oca4M-0008: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 2383s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: DAVID (1860000 in chips)
+Seat 2: CALEB (3670000 in chips)
+Seat 3: REECE (920000 in chips)
+Seat 4: DEREK (1045000 in chips)
+Seat 5: JARED (5985000 in chips)
+Seat 6: TYLER (5325000 in chips)
+Seat 7: STEVE (2580000 in chips)
+Seat 8: STEPHEN (3440000 in chips)
+Seat 9: ROY (945000 in chips)
+ROY: posts the ante 120000
+STEPHEN: posts small blind 60000
+ROY: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DAVID [4c 3h]
+Dealt to CALEB [Ac 9d]
+Dealt to REECE [5c 4h]
+Dealt to DEREK [3c 2c]
+Dealt to JARED [Tc 9c]
+Dealt to TYLER [8h 6s]
+Dealt to STEVE [Qs Jd]
+Dealt to STEPHEN [7s 5d]
+Dealt to ROY [Kd 6h]
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: raises 250000 to 250000
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+*** SUMMARY ***
+Seat 1: DAVID showed [4c 3h]
+Seat 2: CALEB showed [Ac 9d]
+Seat 3: REECE showed [5c 4h]
+Seat 4: DEREK showed [3c 2c]
+Seat 5: JARED showed [Tc 9c]
+Seat 6: TYLER showed [8h 6s]
+Seat 7: STEVE showed [Qs Jd]
+Seat 8: STEPHEN showed [7s 5d]
+Seat 9: ROY showed [Kd 6h]
+
+PokerStars Hand #jFlh6-Oca4M-0009: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 2502s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: CALEB (3670000 in chips)
+Seat 2: REECE (920000 in chips)
+Seat 3: DEREK (1045000 in chips)
+Seat 4: JARED (6285000 in chips)
+Seat 5: TYLER (5325000 in chips)
+Seat 6: STEVE (2580000 in chips)
+Seat 7: STEPHEN (3380000 in chips)
+Seat 8: ROY (705000 in chips)
+Seat 9: DAVID (1860000 in chips)
+DAVID: posts the ante 120000
+ROY: posts small blind 60000
+DAVID: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to CALEB [8d 7d]
+Dealt to REECE [6c 2c]
+Dealt to DEREK [5c 2h]
+Dealt to JARED [Ac 5d]
+Dealt to TYLER [9d 4s]
+Dealt to STEVE [Td 2s]
+Dealt to STEPHEN [7c 4d]
+Dealt to ROY [Kh 8c]
+Dealt to DAVID [Kc 9c]
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: raises 250000 to 250000
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: calls 130000
+*** FLOP *** [As 4c Jd]
+DAVID: checks
+JARED: bets 200000
+DAVID: folds
+*** SUMMARY ***
+Board [As 4c Jd]
+Seat 1: CALEB showed [8d 7d]
+Seat 2: REECE showed [6c 2c]
+Seat 3: DEREK showed [5c 2h]
+Seat 4: JARED showed [Ac 5d]
+Seat 5: TYLER showed [9d 4s]
+Seat 6: STEVE showed [Td 2s]
+Seat 7: STEPHEN showed [7c 4d]
+Seat 8: ROY showed [Kh 8c]
+Seat 9: DAVID showed [Kc 9c]
+
+PokerStars Hand #jFlh6-Oca4M-0010: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 2920s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: DEREK (1045000 in chips)
+Seat 2: JARED (6715000 in chips)
+Seat 3: TYLER (3200000 in chips)
+Seat 4: STEVE (2580000 in chips)
+Seat 5: STEPHEN (3055000 in chips)
+Seat 6: ROY (645000 in chips)
+Seat 7: DAVID (1430000 in chips)
+Seat 8: CALEB (6180000 in chips)
+Seat 9: REECE (920000 in chips)
+REECE: posts the ante 120000
+CALEB: posts small blind 60000
+REECE: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to DEREK [9c 6d]
+Dealt to JARED [8c 7c]
+Dealt to TYLER [Jc 7s]
+Dealt to STEVE [Ac Jd]
+Dealt to STEPHEN [6c 2h]
+Dealt to ROY [Ts 3d]
+Dealt to DAVID [Ah Tc]
+Dealt to CALEB [9d 3s]
+Dealt to REECE [8d 7d]
+DEREK: folds
+JARED: raises 240000 to 240000
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: calls 240000
+CALEB: folds
+REECE: calls 120000
+*** FLOP *** [As 4c 5c]
+REECE: checks
+JARED: bets 325000
+DAVID: raises 1190000 to 1190000 and is all-in
+REECE: folds
+JARED: calls 865000
+*** TURN *** [As 4c 5c] [5s]
+*** SUMMARY ***
+Board [As 4c 5c 5s]
+Seat 1: DEREK showed [9c 6d]
+Seat 2: JARED showed [8c 7c]
+Seat 3: TYLER showed [Jc 7s]
+Seat 4: STEVE showed [Ac Jd]
+Seat 5: STEPHEN showed [6c 2h]
+Seat 6: ROY showed [Ts 3d]
+Seat 7: DAVID showed [Ah Tc]
+Seat 8: CALEB showed [9d 3s]
+Seat 9: REECE showed [8d 7d]
+
+PokerStars Hand #jFlh6-Oca4M-0011: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 3189s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: JARED (5285000 in chips)
+Seat 2: TYLER (3200000 in chips)
+Seat 3: STEVE (2580000 in chips)
+Seat 4: STEPHEN (3055000 in chips)
+Seat 5: ROY (645000 in chips)
+Seat 6: DAVID (3280000 in chips)
+Seat 7: CALEB (6120000 in chips)
+Seat 8: REECE (560000 in chips)
+Seat 9: DEREK (1045000 in chips)
+DEREK: posts the ante 120000
+REECE: posts small blind 60000
+DEREK: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to JARED [Qc 4s]
+Dealt to TYLER [As Td]
+Dealt to STEVE [Th 2c]
+Dealt to STEPHEN [Jc 8d]
+Dealt to ROY [7s 5h]
+Dealt to DAVID [7h 3h]
+Dealt to CALEB [Tc 8c]
+Dealt to REECE [Kc 6s]
+Dealt to DEREK [Ad Jh]
+JARED: folds
+TYLER: calls 120000
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: raises 925000 to 925000 and is all-in
+TYLER: calls 805000
+*** FLOP *** [Js 2d 9d]
+*** TURN *** [Js 2d 9d] [7d]
+*** RIVER *** [Js 2d 9d 7d] [Qd]
+*** SUMMARY ***
+Board [Js 2d 9d 7d Qd]
+Seat 1: JARED showed [Qc 4s]
+Seat 2: TYLER showed [As Td]
+Seat 3: STEVE showed [Th 2c]
+Seat 4: STEPHEN showed [Jc 8d]
+Seat 5: ROY showed [7s 5h]
+Seat 6: DAVID showed [7h 3h]
+Seat 7: CALEB showed [Tc 8c]
+Seat 8: REECE showed [Kc 6s]
+Seat 9: DEREK showed [Ad Jh]
+
+PokerStars Hand #jFlh6-Oca4M-0012: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 3455s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: TYLER (2275000 in chips)
+Seat 2: STEVE (2580000 in chips)
+Seat 3: STEPHEN (3055000 in chips)
+Seat 4: ROY (645000 in chips)
+Seat 5: DAVID (3280000 in chips)
+Seat 6: CALEB (6120000 in chips)
+Seat 7: REECE (500000 in chips)
+Seat 8: DEREK (2030000 in chips)
+Seat 9: JARED (5285000 in chips)
+JARED: posts the ante 120000
+DEREK: posts small blind 60000
+JARED: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to TYLER [Ts 8h]
+Dealt to STEVE [Ks 4s]
+Dealt to STEPHEN [8c 7h]
+Dealt to ROY [As 5h]
+Dealt to DAVID [Jh 4c]
+Dealt to CALEB [7d 3h]
+Dealt to REECE [7s 5c]
+Dealt to DEREK [Js 5d]
+Dealt to JARED [Kc 9c]
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+ROY: raises 645000 to 645000 and is all-in
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [Ts 8h]
+Seat 2: STEVE showed [Ks 4s]
+Seat 3: STEPHEN showed [8c 7h]
+Seat 4: ROY showed [As 5h]
+Seat 5: DAVID showed [Jh 4c]
+Seat 6: CALEB showed [7d 3h]
+Seat 7: REECE showed [7s 5c]
+Seat 8: DEREK showed [Js 5d]
+Seat 9: JARED showed [Kc 9c]
+
+PokerStars Hand #jFlh6-Oca4M-0013: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 3608s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: STEVE (2580000 in chips)
+Seat 2: STEPHEN (3055000 in chips)
+Seat 3: ROY (945000 in chips)
+Seat 4: DAVID (3280000 in chips)
+Seat 5: CALEB (6120000 in chips)
+Seat 6: REECE (500000 in chips)
+Seat 7: DEREK (1970000 in chips)
+Seat 8: JARED (5045000 in chips)
+Seat 9: TYLER (2275000 in chips)
+TYLER: posts the ante 120000
+JARED: posts small blind 60000
+TYLER: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to STEVE [9d 5c]
+Dealt to STEPHEN [Jc 7s]
+Dealt to ROY [8d 4d]
+Dealt to DAVID [7h 6d]
+Dealt to CALEB [Ad 5h]
+Dealt to REECE [9c 7c]
+Dealt to DEREK [Kc Tc]
+Dealt to JARED [8c 3d]
+Dealt to TYLER [As 2d]
+STEVE: folds
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: raises 250000 to 250000
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: raises 2155000 to 2155000 and is all-in
+CALEB: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [9d 5c]
+Seat 2: STEPHEN showed [Jc 7s]
+Seat 3: ROY showed [8d 4d]
+Seat 4: DAVID showed [7h 6d]
+Seat 5: CALEB showed [Ad 5h]
+Seat 6: REECE showed [9c 7c]
+Seat 7: DEREK showed [Kc Tc]
+Seat 8: JARED showed [8c 3d]
+Seat 9: TYLER showed [As 2d]
+
+PokerStars Hand #jFlh6-Oca4M-0014: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (60000/120000) - video 3710s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: STEPHEN (3055000 in chips)
+Seat 2: ROY (945000 in chips)
+Seat 3: DAVID (3280000 in chips)
+Seat 4: CALEB (5870000 in chips)
+Seat 5: REECE (500000 in chips)
+Seat 6: DEREK (1970000 in chips)
+Seat 7: JARED (4985000 in chips)
+Seat 8: TYLER (2585000 in chips)
+Seat 9: STEVE (2580000 in chips)
+STEVE: posts the ante 120000
+TYLER: posts small blind 60000
+STEVE: posts big blind 120000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ts 2d]
+Dealt to ROY [Jd 4s]
+Dealt to DAVID [Ks 2h]
+Dealt to CALEB [Ah 9d]
+Dealt to REECE [Tc 4h]
+Dealt to DEREK [As 7c]
+Dealt to JARED [6s 3c]
+Dealt to TYLER [Jc Td]
+Dealt to STEVE [Qs 6h]
+STEPHEN: folds
+ROY: folds
+DAVID: folds
+CALEB: raises 250000 to 250000
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Ts 2d]
+Seat 2: ROY showed [Jd 4s]
+Seat 3: DAVID showed [Ks 2h]
+Seat 4: CALEB showed [Ah 9d]
+Seat 5: REECE showed [Tc 4h]
+Seat 6: DEREK showed [As 7c]
+Seat 7: JARED showed [6s 3c]
+Seat 8: TYLER showed [Jc Td]
+Seat 9: STEVE showed [Qs 6h]
+
+PokerStars Hand #jFlh6-Oca4M-0015: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 4107s
+Table 'bestbet_rungood' 9-max Seat #7 is the button
+Seat 1: ROY (945000 in chips)
+Seat 2: DAVID (3280000 in chips)
+Seat 3: CALEB (6170000 in chips)
+Seat 4: REECE (500000 in chips)
+Seat 5: DEREK (1970000 in chips)
+Seat 6: JARED (4985000 in chips)
+Seat 7: TYLER (2525000 in chips)
+Seat 8: STEVE (2340000 in chips)
+Seat 9: STEPHEN (3055000 in chips)
+STEPHEN: posts the ante 150000
+STEVE: posts small blind 75000
+STEPHEN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to ROY [Jc 9c]
+Dealt to DAVID [6c 4s]
+Dealt to CALEB [Ac 6s]
+Dealt to REECE [Kh 9s]
+Dealt to DEREK [As 7c]
+Dealt to JARED [Ks 4c]
+Dealt to TYLER [2h 2c]
+Dealt to STEVE [Kd Kc]
+Dealt to STEPHEN [8h 4h]
+ROY: raises 945000 to 945000 and is all-in
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: calls 870000
+STEPHEN: folds
+*** FLOP *** [Ad 3c Qd]
+*** TURN *** [Ad 3c Qd] [Jh]
+*** SUMMARY ***
+Board [Ad 3c Qd Jh]
+Seat 1: ROY showed [Jc 9c]
+Seat 2: DAVID showed [6c 4s]
+Seat 3: CALEB showed [Ac 6s]
+Seat 4: REECE showed [Kh 9s]
+Seat 5: DEREK showed [As 7c]
+Seat 6: JARED showed [Ks 4c]
+Seat 7: TYLER showed [2h 2c]
+Seat 8: STEVE showed [Kd Kc]
+Seat 9: STEPHEN showed [8h 4h]
+
+PokerStars Hand #jFlh6-Oca4M-0016: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 4240s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: CALEB (6170000 in chips)
+Seat 2: REECE (500000 in chips)
+Seat 3: DEREK (1970000 in chips)
+Seat 4: JARED (4985000 in chips)
+Seat 5: TYLER (2525000 in chips)
+Seat 6: STEVE (3585000 in chips)
+Seat 7: STEPHEN (2755000 in chips)
+Seat 8: DAVID (3280000 in chips)
+DAVID: posts the ante 150000
+STEPHEN: posts small blind 75000
+DAVID: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to CALEB [Ac 9d]
+Dealt to REECE [Kh 3s]
+Dealt to DEREK [9s 2s]
+Dealt to JARED [9h 4s]
+Dealt to TYLER [6s 6c]
+Dealt to STEVE [As 4h]
+Dealt to STEPHEN [5c 3d]
+Dealt to DAVID [Ad Js]
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: raises 350000 to 350000
+STEVE: folds
+STEPHEN: folds
+DAVID: calls 200000
+*** FLOP *** [5s 3h 5h]
+DAVID: checks
+TYLER: bets 245000
+DAVID: calls 245000
+*** TURN *** [5s 3h 5h] [Td]
+DAVID: checks
+TYLER: bets 1930000 and is all-in
+DAVID: folds
+*** SUMMARY ***
+Board [5s 3h 5h Td]
+Seat 1: CALEB showed [Ac 9d]
+Seat 2: REECE showed [Kh 3s]
+Seat 3: DEREK showed [9s 2s]
+Seat 4: JARED showed [9h 4s]
+Seat 5: TYLER showed [6s 6c]
+Seat 6: STEVE showed [As 4h]
+Seat 7: STEPHEN showed [5c 3d]
+Seat 8: DAVID showed [Ad Js]
+
+PokerStars Hand #jFlh6-Oca4M-0017: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 4501s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: REECE (500000 in chips)
+Seat 2: DEREK (1970000 in chips)
+Seat 3: JARED (4985000 in chips)
+Seat 4: TYLER (3345000 in chips)
+Seat 5: STEVE (3585000 in chips)
+Seat 6: STEPHEN (2680000 in chips)
+Seat 7: DAVID (2535000 in chips)
+Seat 8: CALEB (6170000 in chips)
+CALEB: posts the ante 150000
+DAVID: posts small blind 75000
+CALEB: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to REECE [Ks Tc]
+Dealt to DEREK [8s 2h]
+Dealt to JARED [Ts 2d]
+Dealt to TYLER [Jd 9h]
+Dealt to STEVE [7s 5d]
+Dealt to STEPHEN [Qh 2c]
+Dealt to DAVID [Kd 7d]
+Dealt to CALEB [7h 3d]
+REECE: raises 500000 to 500000 and is all-in
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: folds
+CALEB: folds
+*** SUMMARY ***
+Seat 1: REECE showed [Ks Tc]
+Seat 2: DEREK showed [8s 2h]
+Seat 3: JARED showed [Ts 2d]
+Seat 4: TYLER showed [Jd 9h]
+Seat 5: STEVE showed [7s 5d]
+Seat 6: STEPHEN showed [Qh 2c]
+Seat 7: DAVID showed [Kd 7d]
+Seat 8: CALEB showed [7h 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0018: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 4643s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DEREK (1970000 in chips)
+Seat 2: JARED (4985000 in chips)
+Seat 3: TYLER (3345000 in chips)
+Seat 4: STEVE (3585000 in chips)
+Seat 5: STEPHEN (2680000 in chips)
+Seat 6: DAVID (2460000 in chips)
+Seat 7: CALEB (5870000 in chips)
+Seat 8: REECE (875000 in chips)
+REECE: posts the ante 150000
+CALEB: posts small blind 75000
+REECE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DEREK [8d 4c]
+Dealt to JARED [Jd 5c]
+Dealt to TYLER [7h 5d]
+Dealt to STEVE [8s 8c]
+Dealt to STEPHEN [Ad 4s]
+Dealt to DAVID [3h 2d]
+Dealt to CALEB [Td 8h]
+Dealt to REECE [4d 2h]
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: raises 400000 to 400000
+STEPHEN: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [8d 4c]
+Seat 2: JARED showed [Jd 5c]
+Seat 3: TYLER showed [7h 5d]
+Seat 4: STEVE showed [8s 8c]
+Seat 5: STEPHEN showed [Ad 4s]
+Seat 6: DAVID showed [3h 2d]
+Seat 7: CALEB showed [Td 8h]
+Seat 8: REECE showed [4d 2h]
+
+PokerStars Hand #jFlh6-Oca4M-0019: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 4722s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: JARED (4985000 in chips)
+Seat 2: TYLER (3345000 in chips)
+Seat 3: STEVE (3960000 in chips)
+Seat 4: STEPHEN (2680000 in chips)
+Seat 5: DAVID (2460000 in chips)
+Seat 6: CALEB (5795000 in chips)
+Seat 7: REECE (575000 in chips)
+Seat 8: DEREK (1970000 in chips)
+DEREK: posts the ante 150000
+REECE: posts small blind 75000
+DEREK: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [6c 2h]
+Dealt to TYLER [6d 4s]
+Dealt to STEVE [As 5d]
+Dealt to STEPHEN [Ad 8s]
+Dealt to DAVID [Ah Js]
+Dealt to CALEB [Td Tc]
+Dealt to REECE [Ac 3d]
+Dealt to DEREK [Kc 9c]
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 300000 to 300000
+DAVID: calls 300000
+CALEB: raises 925000 to 925000
+REECE: folds
+DEREK: folds
+STEPHEN: folds
+DAVID: folds
+*** SUMMARY ***
+Seat 1: JARED showed [6c 2h]
+Seat 2: TYLER showed [6d 4s]
+Seat 3: STEVE showed [As 5d]
+Seat 4: STEPHEN showed [Ad 8s]
+Seat 5: DAVID showed [Ah Js]
+Seat 6: CALEB showed [Td Tc]
+Seat 7: REECE showed [Ac 3d]
+Seat 8: DEREK showed [Kc 9c]
+
+PokerStars Hand #jFlh6-Oca4M-0020: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 4886s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: TYLER (3345000 in chips)
+Seat 2: STEVE (3960000 in chips)
+Seat 3: STEPHEN (2380000 in chips)
+Seat 4: DAVID (2160000 in chips)
+Seat 5: CALEB (6770000 in chips)
+Seat 6: REECE (500000 in chips)
+Seat 7: DEREK (1670000 in chips)
+Seat 8: JARED (4985000 in chips)
+JARED: posts the ante 150000
+DEREK: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to TYLER [Ts 5d]
+Dealt to STEVE [As Jc]
+Dealt to STEPHEN [Ks 2h]
+Dealt to DAVID [Kc 2d]
+Dealt to CALEB [Ac 2c]
+Dealt to REECE [7d 6c]
+Dealt to DEREK [Js Tc]
+Dealt to JARED [Kh 6d]
+TYLER: folds
+STEVE: raises 300000 to 300000
+STEPHEN: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [Ts 5d]
+Seat 2: STEVE showed [As Jc]
+Seat 3: STEPHEN showed [Ks 2h]
+Seat 4: DAVID showed [Kc 2d]
+Seat 5: CALEB showed [Ac 2c]
+Seat 6: REECE showed [7d 6c]
+Seat 7: DEREK showed [Js Tc]
+Seat 8: JARED showed [Kh 6d]
+
+PokerStars Hand #jFlh6-Oca4M-0021: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 4995s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: STEVE (4335000 in chips)
+Seat 2: STEPHEN (2380000 in chips)
+Seat 3: DAVID (2160000 in chips)
+Seat 4: CALEB (6770000 in chips)
+Seat 5: REECE (500000 in chips)
+Seat 6: DEREK (1595000 in chips)
+Seat 7: JARED (4685000 in chips)
+Seat 8: TYLER (3345000 in chips)
+TYLER: posts the ante 150000
+JARED: posts small blind 75000
+TYLER: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to STEVE [Jh 4d]
+Dealt to STEPHEN [5d 3c]
+Dealt to DAVID [8h 7d]
+Dealt to CALEB [Qh 4s]
+Dealt to REECE [Jd 2c]
+Dealt to DEREK [7s 5h]
+Dealt to JARED [Tc 5s]
+Dealt to TYLER [8s 8c]
+STEVE: folds
+STEPHEN: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Jh 4d]
+Seat 2: STEPHEN showed [5d 3c]
+Seat 3: DAVID showed [8h 7d]
+Seat 4: CALEB showed [Qh 4s]
+Seat 5: REECE showed [Jd 2c]
+Seat 6: DEREK showed [7s 5h]
+Seat 7: JARED showed [Tc 5s]
+Seat 8: TYLER showed [8s 8c]
+
+PokerStars Hand #jFlh6-Oca4M-0022: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 5096s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: STEPHEN (2380000 in chips)
+Seat 2: DAVID (2160000 in chips)
+Seat 3: CALEB (6770000 in chips)
+Seat 4: REECE (500000 in chips)
+Seat 5: DEREK (1595000 in chips)
+Seat 6: JARED (4610000 in chips)
+Seat 7: TYLER (3420000 in chips)
+Seat 8: STEVE (4335000 in chips)
+STEVE: posts the ante 150000
+TYLER: posts small blind 75000
+STEVE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to STEPHEN [5d 2c]
+Dealt to DAVID [Qc 9d]
+Dealt to CALEB [Ts 3s]
+Dealt to DEREK [Qs 8h]
+Dealt to JARED [Jc 6h]
+Dealt to TYLER [Js 7h]
+Dealt to STEVE [6s 3d]
+STEPHEN: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: calls 75000
+STEVE: checks
+*** FLOP *** [Kd 8s 5c]
+TYLER: checks
+STEVE: bets 200000
+TYLER: folds
+*** SUMMARY ***
+Board [Kd 8s 5c]
+Seat 1: STEPHEN showed [5d 2c]
+Seat 2: DAVID showed [Qc 9d]
+Seat 3: CALEB showed [Ts 3s]
+Seat 4: REECE
+Seat 5: DEREK showed [Qs 8h]
+Seat 6: JARED showed [Jc 6h]
+Seat 7: TYLER showed [Js 7h]
+Seat 8: STEVE showed [6s 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0023: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 5252s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DAVID (2160000 in chips)
+Seat 2: CALEB (6770000 in chips)
+Seat 3: REECE (500000 in chips)
+Seat 4: DEREK (1595000 in chips)
+Seat 5: JARED (4610000 in chips)
+Seat 6: TYLER (3270000 in chips)
+Seat 7: STEVE (4485000 in chips)
+Seat 8: STEPHEN (2380000 in chips)
+STEPHEN: posts the ante 150000
+STEVE: posts small blind 75000
+STEPHEN: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DAVID [Tc 8c]
+Dealt to CALEB [8d 3d]
+Dealt to REECE [9c 6s]
+Dealt to DEREK [Th 3s]
+Dealt to JARED [9h 2c]
+Dealt to TYLER [Ac Js]
+Dealt to STEVE [Qs 6h]
+Dealt to STEPHEN [Ks Kh]
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: raises 425000 to 425000
+STEVE: folds
+STEPHEN: calls 275000
+*** FLOP *** [9s Qh 5h]
+STEPHEN: checks
+TYLER: checks
+*** TURN *** [9s Qh 5h] [Ah]
+STEPHEN: bets 300000
+TYLER: calls 300000
+STEPHEN: checks
+TYLER: checks
+*** RIVER *** [9s Qh 5h Ah] [Qc]
+*** SUMMARY ***
+Board [9s Qh 5h Ah Qc]
+Seat 1: DAVID showed [Tc 8c]
+Seat 2: CALEB showed [8d 3d]
+Seat 3: REECE showed [9c 6s]
+Seat 4: DEREK showed [Th 3s]
+Seat 5: JARED showed [9h 2c]
+Seat 6: TYLER showed [Ac Js]
+Seat 7: STEVE showed [Qs 6h]
+Seat 8: STEPHEN showed [Ks Kh]
+
+PokerStars Hand #jFlh6-Oca4M-0024: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 5416s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: CALEB (6770000 in chips)
+Seat 2: REECE (500000 in chips)
+Seat 3: DEREK (1595000 in chips)
+Seat 4: JARED (4610000 in chips)
+Seat 5: TYLER (4220000 in chips)
+Seat 6: STEVE (4410000 in chips)
+Seat 7: STEPHEN (1505000 in chips)
+Seat 8: DAVID (2160000 in chips)
+DAVID: posts the ante 150000
+STEPHEN: posts small blind 75000
+DAVID: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to CALEB [Js 5d]
+Dealt to REECE [6s 6h]
+Dealt to DEREK [Kc 2h]
+Dealt to JARED [Kd 7d]
+Dealt to TYLER [9c 7s]
+Dealt to STEVE [Qh Th]
+Dealt to STEPHEN [9h 3d]
+Dealt to DAVID [Ac 3s]
+CALEB: folds
+REECE: raises 500000 to 500000 and is all-in
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: folds
+*** SUMMARY ***
+Seat 1: CALEB showed [Js 5d]
+Seat 2: REECE showed [6s 6h]
+Seat 3: DEREK showed [Kc 2h]
+Seat 4: JARED showed [Kd 7d]
+Seat 5: TYLER showed [9c 7s]
+Seat 6: STEVE showed [Qh Th]
+Seat 7: STEPHEN showed [9h 3d]
+Seat 8: DAVID showed [Ac 3s]
+
+PokerStars Hand #jFlh6-Oca4M-0025: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 5556s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: REECE (875000 in chips)
+Seat 2: DEREK (1595000 in chips)
+Seat 3: JARED (4610000 in chips)
+Seat 4: TYLER (4220000 in chips)
+Seat 5: STEVE (4410000 in chips)
+Seat 6: STEPHEN (1430000 in chips)
+Seat 7: DAVID (1860000 in chips)
+Seat 8: CALEB (6770000 in chips)
+CALEB: posts the ante 150000
+DAVID: posts small blind 75000
+CALEB: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to REECE [Qc Th]
+Dealt to DEREK [Jd 3h]
+Dealt to JARED [7c 2s]
+Dealt to TYLER [9d 5h]
+Dealt to STEVE [Jh 4d]
+Dealt to STEPHEN [Qs Js]
+Dealt to DAVID [5s 5d]
+Dealt to CALEB [Kh 6d]
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 350000 to 350000
+DAVID: calls 275000
+CALEB: folds
+*** FLOP *** [Ah 9c Kd]
+DAVID: checks
+STEPHEN: bets 200000
+*** SUMMARY ***
+Board [Ah 9c Kd]
+Seat 1: REECE showed [Qc Th]
+Seat 2: DEREK showed [Jd 3h]
+Seat 3: JARED showed [7c 2s]
+Seat 4: TYLER showed [9d 5h]
+Seat 5: STEVE showed [Jh 4d]
+Seat 6: STEPHEN showed [Qs Js]
+Seat 7: DAVID showed [5s 5d]
+Seat 8: CALEB showed [Kh 6d]
+
+PokerStars Hand #jFlh6-Oca4M-0026: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 5743s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DEREK (1595000 in chips)
+Seat 2: JARED (4610000 in chips)
+Seat 3: TYLER (4220000 in chips)
+Seat 4: STEVE (4410000 in chips)
+Seat 5: STEPHEN (2080000 in chips)
+Seat 6: DAVID (1510000 in chips)
+Seat 7: CALEB (6470000 in chips)
+Seat 8: REECE (875000 in chips)
+REECE: posts the ante 150000
+CALEB: posts small blind 75000
+REECE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to DEREK [Ad Ts]
+Dealt to JARED [7s 3d]
+Dealt to TYLER [8h 2c]
+Dealt to STEVE [As 6d]
+Dealt to STEPHEN [6c 4h]
+Dealt to DAVID [Qd 4c]
+Dealt to CALEB [8c 2d]
+Dealt to REECE [9s 5c]
+DEREK: raises 350000 to 350000
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [Ad Ts]
+Seat 2: JARED showed [7s 3d]
+Seat 3: TYLER showed [8h 2c]
+Seat 4: STEVE showed [As 6d]
+Seat 5: STEPHEN showed [6c 4h]
+Seat 6: DAVID showed [Qd 4c]
+Seat 7: CALEB showed [8c 2d]
+Seat 8: REECE showed [9s 5c]
+
+PokerStars Hand #jFlh6-Oca4M-0027: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (75000/150000) - video 5851s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: JARED (4610000 in chips)
+Seat 2: TYLER (4220000 in chips)
+Seat 3: STEVE (4410000 in chips)
+Seat 4: STEPHEN (2080000 in chips)
+Seat 5: DAVID (1510000 in chips)
+Seat 6: CALEB (6395000 in chips)
+Seat 7: REECE (575000 in chips)
+Seat 8: DEREK (1970000 in chips)
+DEREK: posts the ante 150000
+REECE: posts small blind 75000
+DEREK: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [Qs Qc]
+Dealt to TYLER [Qh Tc]
+Dealt to STEVE [Jc 5c]
+Dealt to STEPHEN [Ks 3c]
+Dealt to DAVID [Jd 2h]
+Dealt to CALEB [Ah 7h]
+Dealt to REECE [6h 6c]
+Dealt to DEREK [4s 2d]
+JARED: raises 300000 to 300000
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Qs Qc]
+Seat 2: TYLER showed [Qh Tc]
+Seat 3: STEVE showed [Jc 5c]
+Seat 4: STEPHEN showed [Ks 3c]
+Seat 5: DAVID showed [Jd 2h]
+Seat 6: CALEB showed [Ah 7h]
+Seat 7: REECE showed [6h 6c]
+Seat 8: DEREK showed [4s 2d]
+
+PokerStars Hand #jFlh6-Oca4M-0028: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 6138s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: TYLER (4225000 in chips)
+Seat 2: STEVE (4400000 in chips)
+Seat 3: STEPHEN (2075000 in chips)
+Seat 4: DAVID (1525000 in chips)
+Seat 5: CALEB (6400000 in chips)
+Seat 6: REECE (500000 in chips)
+Seat 7: DEREK (1675000 in chips)
+Seat 8: JARED (4975000 in chips)
+JARED: posts the ante 200000
+DEREK: posts small blind 100000
+JARED: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to TYLER [Ts 8d]
+Dealt to STEVE [Jh 2h]
+Dealt to STEPHEN [5d 2s]
+Dealt to DAVID [Ac 7s]
+Dealt to CALEB [5s 2c]
+Dealt to REECE [6s 4c]
+Dealt to DEREK [9h 9d]
+Dealt to JARED [Js 6h]
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: raises 450000 to 450000
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [Ts 8d]
+Seat 2: STEVE showed [Jh 2h]
+Seat 3: STEPHEN showed [5d 2s]
+Seat 4: DAVID showed [Ac 7s]
+Seat 5: CALEB showed [5s 2c]
+Seat 6: REECE showed [6s 4c]
+Seat 7: DEREK showed [9h 9d]
+Seat 8: JARED showed [Js 6h]
+
+PokerStars Hand #jFlh6-Oca4M-0029: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 6251s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: STEVE (4400000 in chips)
+Seat 2: STEPHEN (2075000 in chips)
+Seat 3: DAVID (2025000 in chips)
+Seat 4: CALEB (6400000 in chips)
+Seat 5: REECE (500000 in chips)
+Seat 6: DEREK (1575000 in chips)
+Seat 7: JARED (4575000 in chips)
+Seat 8: TYLER (4225000 in chips)
+TYLER: posts the ante 200000
+JARED: posts small blind 100000
+TYLER: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to STEVE [Ad Kh]
+Dealt to STEPHEN [9c 3c]
+Dealt to DAVID [7d 6c]
+Dealt to CALEB [4d 3h]
+Dealt to REECE [6s 4c]
+Dealt to DEREK [As Jd]
+Dealt to JARED [Qc Tc]
+Dealt to TYLER [4s 3d]
+STEVE: raises 4400000 to 4400000 and is all-in
+STEPHEN: folds
+DAVID: calls 2025000 and is all-in
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Ad Kh]
+Seat 2: STEPHEN showed [9c 3c]
+Seat 3: DAVID showed [7d 6c]
+Seat 4: CALEB showed [4d 3h]
+Seat 5: REECE showed [6s 4c]
+Seat 6: DEREK showed [As Jd]
+Seat 7: JARED showed [Qc Tc]
+Seat 8: TYLER showed [4s 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0030: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 6349s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: STEPHEN (2075000 in chips)
+Seat 2: DAVID (2025000 in chips)
+Seat 3: CALEB (6400000 in chips)
+Seat 4: REECE (500000 in chips)
+Seat 5: DEREK (1575000 in chips)
+Seat 6: JARED (4475000 in chips)
+Seat 7: TYLER (3825000 in chips)
+Seat 8: STEVE (4900000 in chips)
+STEVE: posts the ante 200000
+TYLER: posts small blind 100000
+STEVE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Tc 3c]
+Dealt to DAVID [Ad Qs]
+Dealt to CALEB [Kh 4d]
+Dealt to REECE [Th 2h]
+Dealt to DEREK [Ah 3h]
+Dealt to JARED [Qd 3s]
+Dealt to TYLER [Ks 7d]
+Dealt to STEVE [5h 3d]
+STEPHEN: folds
+DAVID: raises 500000 to 500000
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Tc 3c]
+Seat 2: DAVID showed [Ad Qs]
+Seat 3: CALEB showed [Kh 4d]
+Seat 4: REECE showed [Th 2h]
+Seat 5: DEREK showed [Ah 3h]
+Seat 6: JARED showed [Qd 3s]
+Seat 7: TYLER showed [Ks 7d]
+Seat 8: STEVE showed [5h 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0031: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 6447s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DAVID (2525000 in chips)
+Seat 2: CALEB (6400000 in chips)
+Seat 3: REECE (500000 in chips)
+Seat 4: DEREK (1575000 in chips)
+Seat 5: JARED (4475000 in chips)
+Seat 6: TYLER (3725000 in chips)
+Seat 7: STEVE (4500000 in chips)
+Seat 8: STEPHEN (2075000 in chips)
+STEPHEN: posts the ante 200000
+STEVE: posts small blind 100000
+STEPHEN: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to DAVID [9h 7h]
+Dealt to CALEB [6d 5d]
+Dealt to REECE [9c 6c]
+Dealt to DEREK [Qh Qd]
+Dealt to JARED [3s 3d]
+Dealt to TYLER [Ad 7d]
+Dealt to STEVE [Jd 8h]
+Dealt to STEPHEN [Qc Ts]
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: raises 600000 to 600000
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: DAVID showed [9h 7h]
+Seat 2: CALEB showed [6d 5d]
+Seat 3: REECE showed [9c 6c]
+Seat 4: DEREK showed [Qh Qd]
+Seat 5: JARED showed [3s 3d]
+Seat 6: TYLER showed [Ad 7d]
+Seat 7: STEVE showed [Jd 8h]
+Seat 8: STEPHEN showed [Qc Ts]
+
+PokerStars Hand #jFlh6-Oca4M-0033: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 6765s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: REECE (500000 in chips)
+Seat 2: DEREK (2075000 in chips)
+Seat 3: JARED (4475000 in chips)
+Seat 4: TYLER (3725000 in chips)
+Seat 5: STEVE (4400000 in chips)
+Seat 6: STEPHEN (1575000 in chips)
+Seat 7: DAVID (2025000 in chips)
+Seat 8: CALEB (7100000 in chips)
+CALEB: posts the ante 200000
+DAVID: posts small blind 100000
+CALEB: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to REECE [8h 5d]
+Dealt to DEREK [Jc 2h]
+Dealt to JARED [Kc Qh]
+Dealt to TYLER [3s 2c]
+Dealt to STEVE [3h 2d]
+Dealt to STEPHEN [Ts 5c]
+Dealt to DAVID [Qs Qc]
+Dealt to CALEB [Ac 9h]
+REECE: folds
+DEREK: folds
+JARED: raises 400000 to 400000
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: raises 2025000 to 2025000 and is all-in
+CALEB: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: REECE showed [8h 5d]
+Seat 2: DEREK showed [Jc 2h]
+Seat 3: JARED showed [Kc Qh]
+Seat 4: TYLER showed [3s 2c]
+Seat 5: STEVE showed [3h 2d]
+Seat 6: STEPHEN showed [Ts 5c]
+Seat 7: DAVID showed [Qs Qc]
+Seat 8: CALEB showed [Ac 9h]
+
+PokerStars Hand #jFlh6-Oca4M-0034: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 7043s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DEREK (2075000 in chips)
+Seat 2: JARED (4075000 in chips)
+Seat 3: TYLER (3725000 in chips)
+Seat 4: STEVE (4400000 in chips)
+Seat 5: STEPHEN (1575000 in chips)
+Seat 6: DAVID (2825000 in chips)
+Seat 7: CALEB (6700000 in chips)
+Seat 8: REECE (500000 in chips)
+REECE: posts the ante 200000
+CALEB: posts small blind 100000
+REECE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to DEREK [Kc 3c]
+Dealt to JARED [6h 4s]
+Dealt to TYLER [Qs 6s]
+Dealt to STEVE [Ah 2s]
+Dealt to STEPHEN [Ac Qc]
+Dealt to DAVID [Qh 5h]
+Dealt to CALEB [Tc 9h]
+Dealt to REECE [5s 4c]
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 450000 to 450000
+DAVID: folds
+CALEB: folds
+REECE: calls 100000 and is all-in
+*** FLOP *** [8s Ks 9s]
+*** TURN *** [8s Ks 9s] [6c]
+*** RIVER *** [8s Ks 9s 6c] [Ts]
+*** SUMMARY ***
+Board [8s Ks 9s 6c Ts]
+Seat 1: DEREK showed [Kc 3c]
+Seat 2: JARED showed [6h 4s]
+Seat 3: TYLER showed [Qs 6s]
+Seat 4: STEVE showed [Ah 2s]
+Seat 5: STEPHEN showed [Ac Qc]
+Seat 6: DAVID showed [Qh 5h]
+Seat 7: CALEB showed [Tc 9h]
+Seat 8: REECE showed [5s 4c]
+
+PokerStars Hand #jFlh6-Oca4M-0035: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 7166s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: JARED (4075000 in chips)
+Seat 2: TYLER (3725000 in chips)
+Seat 3: STEVE (4400000 in chips)
+Seat 4: STEPHEN (1275000 in chips)
+Seat 5: DAVID (2825000 in chips)
+Seat 6: CALEB (6600000 in chips)
+Seat 7: REECE (900000 in chips)
+Seat 8: DEREK (2075000 in chips)
+DEREK: posts the ante 200000
+REECE: posts small blind 100000
+DEREK: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to JARED [Ks Js]
+Dealt to TYLER [Kc 5c]
+Dealt to STEVE [Th 7d]
+Dealt to STEPHEN [As 2s]
+Dealt to DAVID [Qd Qc]
+Dealt to CALEB [Jh 4c]
+Dealt to REECE [Tc 6c]
+Dealt to DEREK [Qh 4d]
+JARED: raises 400000 to 400000
+TYLER: folds
+STEVE: folds
+STEPHEN: calls 400000
+DAVID: raises 2825000 to 2825000 and is all-in
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+STEPHEN: calls 875000 and is all-in
+*** FLOP *** [4h 5s Ts]
+*** TURN *** [4h 5s Ts] [8s]
+*** SUMMARY ***
+Board [4h 5s Ts 8s]
+Seat 1: JARED showed [Ks Js]
+Seat 2: TYLER showed [Kc 5c]
+Seat 3: STEVE showed [Th 7d]
+Seat 4: STEPHEN showed [As 2s]
+Seat 5: DAVID showed [Qd Qc]
+Seat 6: CALEB showed [Jh 4c]
+Seat 7: REECE showed [Tc 6c]
+Seat 8: DEREK showed [Qh 4d]
+
+PokerStars Hand #jFlh6-Oca4M-0036: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 7423s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: TYLER (3725000 in chips)
+Seat 2: STEVE (4400000 in chips)
+Seat 3: STEPHEN (3450000 in chips)
+Seat 4: DAVID (1550000 in chips)
+Seat 5: CALEB (6600000 in chips)
+Seat 6: REECE (800000 in chips)
+Seat 7: DEREK (1675000 in chips)
+Seat 8: JARED (3675000 in chips)
+JARED: posts the ante 200000
+DEREK: posts small blind 100000
+JARED: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to TYLER [5h 4d]
+Dealt to STEPHEN [Qd 6c]
+Dealt to DAVID [Tc 2s]
+Dealt to CALEB [Ac Ts]
+Dealt to REECE [Qc 7d]
+Dealt to DEREK [Ah 8h]
+Dealt to JARED [Qs 4c]
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: folds
+CALEB: raises 6600000 to 6600000 and is all-in
+REECE: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [5h 4d]
+Seat 2: STEVE
+Seat 3: STEPHEN showed [Qd 6c]
+Seat 4: DAVID showed [Tc 2s]
+Seat 5: CALEB showed [Ac Ts]
+Seat 6: REECE showed [Qc 7d]
+Seat 7: DEREK showed [Ah 8h]
+Seat 8: JARED showed [Qs 4c]
+
+PokerStars Hand #jFlh6-Oca4M-0038: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (100000/200000) - video 7687s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: STEPHEN (3450000 in chips)
+Seat 2: DAVID (650000 in chips)
+Seat 3: CALEB (7100000 in chips)
+Seat 4: REECE (2100000 in chips)
+Seat 5: DEREK (1575000 in chips)
+Seat 6: JARED (3175000 in chips)
+Seat 7: TYLER (3325000 in chips)
+Seat 8: STEVE (4400000 in chips)
+STEVE: posts the ante 200000
+TYLER: posts small blind 100000
+STEVE: posts big blind 200000
+*** HOLE CARDS ***
+Dealt to STEPHEN [9c 7h]
+Dealt to DAVID [Ad Kc]
+Dealt to DEREK [8s 2c]
+Dealt to JARED [Ac Qd]
+Dealt to TYLER [Qc Ts]
+Dealt to STEVE [5h 5c]
+STEPHEN: folds
+DAVID: raises 650000 to 650000 and is all-in
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: calls 650000
+TYLER: folds
+STEVE: calls 450000
+*** FLOP *** [Jc 2h 2d]
+STEVE: checks
+JARED: bets 500000
+STEVE: folds
+*** TURN *** [Jc 2h 2d] [7c]
+*** SUMMARY ***
+Board [Jc 2h 2d 7c]
+Seat 1: STEPHEN showed [9c 7h]
+Seat 2: DAVID showed [Ad Kc]
+Seat 3: CALEB
+Seat 4: REECE
+Seat 5: DEREK showed [8s 2c]
+Seat 6: JARED showed [Ac Qd]
+Seat 7: TYLER showed [Qc Ts]
+Seat 8: STEVE showed [5h 5c]
+
+PokerStars Hand #jFlh6-Oca4M-0039: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 7918s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DAVID (2250000 in chips)
+Seat 2: CALEB (7100000 in chips)
+Seat 3: REECE (2100000 in chips)
+Seat 4: DEREK (1575000 in chips)
+Seat 5: JARED (2525000 in chips)
+Seat 6: TYLER (3225000 in chips)
+Seat 7: STEVE (3550000 in chips)
+Seat 8: STEPHEN (3450000 in chips)
+STEPHEN: posts the ante 250000
+STEVE: posts small blind 125000
+STEPHEN: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to DAVID [Ah 2c]
+Dealt to CALEB [Kc 8s]
+Dealt to REECE [Ks 7c]
+Dealt to DEREK [4s 4c]
+Dealt to JARED [Td 6h]
+Dealt to TYLER [Qc Jc]
+Dealt to STEVE [Jd 5h]
+Dealt to STEPHEN [9s 9c]
+DAVID: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: raises 3225000 to 3225000 and is all-in
+STEVE: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: DAVID showed [Ah 2c]
+Seat 2: CALEB showed [Kc 8s]
+Seat 3: REECE showed [Ks 7c]
+Seat 4: DEREK showed [4s 4c]
+Seat 5: JARED showed [Td 6h]
+Seat 6: TYLER showed [Qc Jc]
+Seat 7: STEVE showed [Jd 5h]
+Seat 8: STEPHEN showed [9s 9c]
+
+PokerStars Hand #jFlh6-Oca4M-0040: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8041s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: CALEB (7100000 in chips)
+Seat 2: REECE (2100000 in chips)
+Seat 3: DEREK (1575000 in chips)
+Seat 4: JARED (2525000 in chips)
+Seat 5: TYLER (3850000 in chips)
+Seat 6: STEVE (3425000 in chips)
+Seat 7: STEPHEN (2950000 in chips)
+Seat 8: DAVID (2250000 in chips)
+DAVID: posts the ante 250000
+STEPHEN: posts small blind 125000
+DAVID: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to CALEB [9s 2c]
+Dealt to REECE [Ts 7h]
+Dealt to DEREK [Td 6h]
+Dealt to JARED [3s 2d]
+Dealt to TYLER [Ah 9c]
+Dealt to STEVE [Jd 7s]
+Dealt to STEPHEN [Kc 2s]
+Dealt to DAVID [Kd 7c]
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: raises 550000 to 550000
+STEPHEN: folds
+DAVID: folds
+*** SUMMARY ***
+Seat 1: CALEB showed [9s 2c]
+Seat 2: REECE showed [Ts 7h]
+Seat 3: DEREK showed [Td 6h]
+Seat 4: JARED showed [3s 2d]
+Seat 5: TYLER showed [Ah 9c]
+Seat 6: STEVE showed [Jd 7s]
+Seat 7: STEPHEN showed [Kc 2s]
+Seat 8: DAVID showed [Kd 7c]
+
+PokerStars Hand #jFlh6-Oca4M-0041: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8144s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: REECE (2100000 in chips)
+Seat 2: DEREK (1575000 in chips)
+Seat 3: JARED (2525000 in chips)
+Seat 4: TYLER (3850000 in chips)
+Seat 5: STEVE (4050000 in chips)
+Seat 6: STEPHEN (2825000 in chips)
+Seat 7: DAVID (1750000 in chips)
+Seat 8: CALEB (7100000 in chips)
+CALEB: posts the ante 250000
+DAVID: posts small blind 125000
+CALEB: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to DEREK [Jc 2h]
+Dealt to JARED [6d 5c]
+Dealt to TYLER [Tc 6s]
+Dealt to STEVE [Kc 4d]
+Dealt to STEPHEN [Js 3d]
+Dealt to DAVID [Ks Th]
+Dealt to CALEB [9s 7c]
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+DAVID: raises 500000 to 500000
+CALEB: calls 250000
+*** FLOP *** [Td 8h 2d]
+DAVID: bets 1250000 and is all-in
+CALEB: calls 1250000
+*** TURN *** [Td 8h 2d] [Jh]
+*** SUMMARY ***
+Board [Td 8h 2d Jh]
+Seat 1: REECE
+Seat 2: DEREK showed [Jc 2h]
+Seat 3: JARED showed [6d 5c]
+Seat 4: TYLER showed [Tc 6s]
+Seat 5: STEVE showed [Kc 4d]
+Seat 6: STEPHEN showed [Js 3d]
+Seat 7: DAVID showed [Ks Th]
+Seat 8: CALEB showed [9s 7c]
+
+PokerStars Hand #jFlh6-Oca4M-0042: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8368s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: DEREK (1575000 in chips)
+Seat 2: JARED (2525000 in chips)
+Seat 3: TYLER (3850000 in chips)
+Seat 4: STEVE (4050000 in chips)
+Seat 5: STEPHEN (2825000 in chips)
+Seat 6: CALEB (8850000 in chips)
+Seat 7: REECE (2100000 in chips)
+REECE: posts the ante 250000
+CALEB: posts small blind 125000
+REECE: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to DEREK [6s 6d]
+Dealt to JARED [Jh 4d]
+Dealt to TYLER [7d 3c]
+Dealt to STEVE [Qh Js]
+Dealt to STEPHEN [8h 7h]
+Dealt to CALEB [As 2d]
+Dealt to REECE [Tc 9s]
+DEREK: raises 1575000 to 1575000 and is all-in
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+REECE: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [6s 6d]
+Seat 2: JARED showed [Jh 4d]
+Seat 3: TYLER showed [7d 3c]
+Seat 4: STEVE showed [Qh Js]
+Seat 5: STEPHEN showed [8h 7h]
+Seat 6: CALEB showed [As 2d]
+Seat 7: REECE showed [Tc 9s]
+
+PokerStars Hand #jFlh6-Oca4M-0043: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8463s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: JARED (2525000 in chips)
+Seat 2: TYLER (3850000 in chips)
+Seat 3: STEVE (4050000 in chips)
+Seat 4: STEPHEN (2825000 in chips)
+Seat 5: CALEB (8725000 in chips)
+Seat 6: REECE (1600000 in chips)
+Seat 7: DEREK (2200000 in chips)
+DEREK: posts the ante 250000
+REECE: posts small blind 125000
+DEREK: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to JARED [Jh 3d]
+Dealt to TYLER [As Ah]
+Dealt to STEVE [6d 4s]
+Dealt to STEPHEN [7h 2c]
+Dealt to CALEB [Kd Jd]
+Dealt to REECE [5d 3h]
+Dealt to DEREK [Ac 6h]
+JARED: folds
+TYLER: raises 1000000 to 1000000
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Jh 3d]
+Seat 2: TYLER showed [As Ah]
+Seat 3: STEVE showed [6d 4s]
+Seat 4: STEPHEN showed [7h 2c]
+Seat 5: CALEB showed [Kd Jd]
+Seat 6: REECE showed [5d 3h]
+Seat 7: DEREK showed [Ac 6h]
+
+PokerStars Hand #jFlh6-Oca4M-0044: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8610s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: TYLER (4475000 in chips)
+Seat 2: STEVE (4050000 in chips)
+Seat 3: STEPHEN (2825000 in chips)
+Seat 4: CALEB (8725000 in chips)
+Seat 5: REECE (1475000 in chips)
+Seat 6: DEREK (1700000 in chips)
+Seat 7: JARED (2525000 in chips)
+JARED: posts the ante 250000
+DEREK: posts small blind 125000
+JARED: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to TYLER [Qc 8c]
+Dealt to STEVE [Qd Th]
+Dealt to STEPHEN [Js 6c]
+Dealt to CALEB [Ah 7s]
+Dealt to REECE [Ts 7d]
+Dealt to DEREK [Ac 5d]
+Dealt to JARED [Ks 3h]
+TYLER: folds
+STEVE: raises 500000 to 500000
+STEPHEN: folds
+CALEB: raises 1300000 to 1300000
+REECE: folds
+DEREK: folds
+JARED: folds
+STEVE: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [Qc 8c]
+Seat 2: STEVE showed [Qd Th]
+Seat 3: STEPHEN showed [Js 6c]
+Seat 4: CALEB showed [Ah 7s]
+Seat 5: REECE showed [Ts 7d]
+Seat 6: DEREK showed [Ac 5d]
+Seat 7: JARED showed [Ks 3h]
+
+PokerStars Hand #jFlh6-Oca4M-0045: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8718s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: STEVE (3550000 in chips)
+Seat 2: STEPHEN (2825000 in chips)
+Seat 3: CALEB (9850000 in chips)
+Seat 4: REECE (1475000 in chips)
+Seat 5: DEREK (1575000 in chips)
+Seat 6: JARED (2025000 in chips)
+Seat 7: TYLER (4475000 in chips)
+TYLER: posts the ante 250000
+JARED: posts small blind 125000
+TYLER: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to STEVE [Qh 7c]
+Dealt to STEPHEN [Ah 2s]
+Dealt to CALEB [4d 3s]
+Dealt to REECE [7h 2h]
+Dealt to DEREK [Qd 8c]
+Dealt to JARED [Ad 3h]
+Dealt to TYLER [6s 3d]
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: raises 2025000 to 2025000 and is all-in
+TYLER: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Qh 7c]
+Seat 2: STEPHEN showed [Ah 2s]
+Seat 3: CALEB showed [4d 3s]
+Seat 4: REECE showed [7h 2h]
+Seat 5: DEREK showed [Qd 8c]
+Seat 6: JARED showed [Ad 3h]
+Seat 7: TYLER showed [6s 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0046: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8822s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: STEPHEN (2825000 in chips)
+Seat 2: CALEB (9850000 in chips)
+Seat 3: REECE (1475000 in chips)
+Seat 4: DEREK (1575000 in chips)
+Seat 5: JARED (2525000 in chips)
+Seat 6: TYLER (3975000 in chips)
+Seat 7: STEVE (3550000 in chips)
+STEVE: posts the ante 250000
+TYLER: posts small blind 125000
+STEVE: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to STEPHEN [7s 3h]
+Dealt to CALEB [Qc 5c]
+Dealt to REECE [Jc Tc]
+Dealt to DEREK [Ks 4d]
+Dealt to JARED [6h 2c]
+Dealt to TYLER [Qs 3c]
+Dealt to STEVE [Qh Qd]
+STEPHEN: folds
+CALEB: raises 500000 to 500000
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: raises 3300000 to 3300000 and is all-in
+CALEB: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [7s 3h]
+Seat 2: CALEB showed [Qc 5c]
+Seat 3: REECE showed [Jc Tc]
+Seat 4: DEREK showed [Ks 4d]
+Seat 5: JARED showed [6h 2c]
+Seat 6: TYLER showed [Qs 3c]
+Seat 7: STEVE showed [Qh Qd]
+
+PokerStars Hand #jFlh6-Oca4M-0047: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 8946s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: CALEB (9350000 in chips)
+Seat 2: REECE (1475000 in chips)
+Seat 3: DEREK (1575000 in chips)
+Seat 4: JARED (2525000 in chips)
+Seat 5: TYLER (3850000 in chips)
+Seat 6: STEVE (4175000 in chips)
+Seat 7: STEPHEN (2825000 in chips)
+STEPHEN: posts the ante 250000
+STEVE: posts small blind 125000
+STEPHEN: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to REECE [6s 4c]
+Dealt to DEREK [9s 3s]
+Dealt to JARED [8s 7d]
+Dealt to TYLER [8d 5s]
+Dealt to STEVE [Qs Qc]
+Dealt to STEPHEN [Kd 6c]
+CALEB: folds
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: raises 500000 to 500000
+STEPHEN: calls 250000
+*** FLOP *** [Ah Js 8c]
+STEVE: checks
+STEPHEN: checks
+*** TURN *** [Ah Js 8c] [9d]
+STEVE: checks
+STEPHEN: checks
+STEVE: bets 500000
+STEPHEN: folds
+*** SUMMARY ***
+Board [Ah Js 8c 9d]
+Seat 1: CALEB
+Seat 2: REECE showed [6s 4c]
+Seat 3: DEREK showed [9s 3s]
+Seat 4: JARED showed [8s 7d]
+Seat 5: TYLER showed [8d 5s]
+Seat 6: STEVE showed [Qs Qc]
+Seat 7: STEPHEN showed [Kd 6c]
+
+PokerStars Hand #jFlh6-Oca4M-0048: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 9169s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: REECE (1475000 in chips)
+Seat 2: DEREK (1575000 in chips)
+Seat 3: JARED (2525000 in chips)
+Seat 4: TYLER (3850000 in chips)
+Seat 5: STEVE (4925000 in chips)
+Seat 6: STEPHEN (2075000 in chips)
+Seat 7: CALEB (9350000 in chips)
+CALEB: posts the ante 250000
+STEPHEN: posts small blind 125000
+CALEB: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to REECE [7d 4s]
+Dealt to DEREK [9c 2c]
+Dealt to JARED [7h 2d]
+Dealt to TYLER [9h 6h]
+Dealt to STEVE [6s 3h]
+Dealt to STEPHEN [Qh 3c]
+Dealt to CALEB [Kh 3d]
+REECE: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: calls 125000
+CALEB: raises 9100000 to 9100000 and is all-in
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: REECE showed [7d 4s]
+Seat 2: DEREK showed [9c 2c]
+Seat 3: JARED showed [7h 2d]
+Seat 4: TYLER showed [9h 6h]
+Seat 5: STEVE showed [6s 3h]
+Seat 6: STEPHEN showed [Qh 3c]
+Seat 7: CALEB showed [Kh 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0049: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 9283s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: DEREK (1575000 in chips)
+Seat 2: JARED (2525000 in chips)
+Seat 3: TYLER (3850000 in chips)
+Seat 4: STEVE (4925000 in chips)
+Seat 5: STEPHEN (1825000 in chips)
+Seat 6: CALEB (9600000 in chips)
+Seat 7: REECE (1475000 in chips)
+REECE: posts the ante 250000
+CALEB: posts small blind 125000
+REECE: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to DEREK [9h 2d]
+Dealt to JARED [Kd 5s]
+Dealt to TYLER [Qc 7h]
+Dealt to STEVE [Qd 8d]
+Dealt to STEPHEN [9s 9d]
+Dealt to CALEB [Td 9c]
+Dealt to REECE [Jh 4c]
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 600000 to 600000
+CALEB: folds
+REECE: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [9h 2d]
+Seat 2: JARED showed [Kd 5s]
+Seat 3: TYLER showed [Qc 7h]
+Seat 4: STEVE showed [Qd 8d]
+Seat 5: STEPHEN showed [9s 9d]
+Seat 6: CALEB showed [Td 9c]
+Seat 7: REECE showed [Jh 4c]
+
+PokerStars Hand #jFlh6-Oca4M-0050: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 9379s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: JARED (2525000 in chips)
+Seat 2: TYLER (3850000 in chips)
+Seat 3: STEVE (4925000 in chips)
+Seat 4: STEPHEN (2450000 in chips)
+Seat 5: CALEB (9475000 in chips)
+Seat 6: REECE (975000 in chips)
+Seat 7: DEREK (1575000 in chips)
+DEREK: posts the ante 250000
+REECE: posts small blind 125000
+DEREK: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to JARED [6h 2d]
+Dealt to TYLER [Qc 4c]
+Dealt to STEVE [Ac Qd]
+Dealt to STEPHEN [6s 4s]
+Dealt to CALEB [As 4h]
+Dealt to REECE [Tc 8d]
+Dealt to DEREK [4d 2c]
+JARED: folds
+TYLER: folds
+STEVE: raises 4925000 to 4925000 and is all-in
+STEPHEN: folds
+CALEB: folds
+REECE: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: JARED showed [6h 2d]
+Seat 2: TYLER showed [Qc 4c]
+Seat 3: STEVE showed [Ac Qd]
+Seat 4: STEPHEN showed [6s 4s]
+Seat 5: CALEB showed [As 4h]
+Seat 6: REECE showed [Tc 8d]
+Seat 7: DEREK showed [4d 2c]
+
+PokerStars Hand #jFlh6-Oca4M-0051: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (125000/250000) - video 9472s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: TYLER (3850000 in chips)
+Seat 2: STEVE (5550000 in chips)
+Seat 3: STEPHEN (2450000 in chips)
+Seat 4: CALEB (9475000 in chips)
+Seat 5: REECE (850000 in chips)
+Seat 6: DEREK (1075000 in chips)
+Seat 7: JARED (2525000 in chips)
+JARED: posts the ante 250000
+DEREK: posts small blind 125000
+JARED: posts big blind 250000
+*** HOLE CARDS ***
+Dealt to TYLER [9h 2s]
+Dealt to STEVE [6h 3c]
+Dealt to STEPHEN [Ts 7h]
+Dealt to CALEB [5h 4h]
+Dealt to REECE [7s 4c]
+Dealt to DEREK [Qc 2c]
+Dealt to JARED [As Th]
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+CALEB: raises 9475000 to 9475000 and is all-in
+REECE: folds
+DEREK: folds
+JARED: calls 2025000 and is all-in
+*** FLOP *** [Tc 3d Kh]
+*** TURN *** [Tc 3d Kh] [4d]
+*** RIVER *** [Tc 3d Kh 4d] [Qh]
+*** SUMMARY ***
+Board [Tc 3d Kh 4d Qh]
+Seat 1: TYLER showed [9h 2s]
+Seat 2: STEVE showed [6h 3c]
+Seat 3: STEPHEN showed [Ts 7h]
+Seat 4: CALEB showed [5h 4h]
+Seat 5: REECE showed [7s 4c]
+Seat 6: DEREK showed [Qc 2c]
+Seat 7: JARED showed [As Th]
+
+PokerStars Hand #jFlh6-Oca4M-0052: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 10051s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: STEVE (5550000 in chips)
+Seat 2: STEPHEN (2450000 in chips)
+Seat 3: CALEB (7200000 in chips)
+Seat 4: REECE (850000 in chips)
+Seat 5: DEREK (950000 in chips)
+Seat 6: JARED (4925000 in chips)
+Seat 7: TYLER (3850000 in chips)
+TYLER: posts the ante 300000
+JARED: posts small blind 150000
+TYLER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to STEVE [Jh Jc]
+Dealt to STEPHEN [7h 7c]
+Dealt to CALEB [7d 6d]
+Dealt to REECE [Ts 9d]
+Dealt to DEREK [Kd Kc]
+Dealt to JARED [Qc 3d]
+Dealt to TYLER [Ac Jd]
+STEVE: raises 5550000 to 5550000 and is all-in
+STEPHEN: folds
+CALEB: folds
+REECE: folds
+DEREK: calls 950000 and is all-in
+JARED: folds
+TYLER: folds
+*** FLOP *** [8s 5d 8h]
+*** TURN *** [8s 5d 8h] [5c]
+*** RIVER *** [8s 5d 8h 5c] [Td]
+*** SUMMARY ***
+Board [8s 5d 8h 5c Td]
+Seat 1: STEVE showed [Jh Jc]
+Seat 2: STEPHEN showed [7h 7c]
+Seat 3: CALEB showed [7d 6d]
+Seat 4: REECE showed [Ts 9d]
+Seat 5: DEREK showed [Kd Kc]
+Seat 6: JARED showed [Qc 3d]
+Seat 7: TYLER showed [Ac Jd]
+
+PokerStars Hand #jFlh6-Oca4M-0053: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 10229s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: STEPHEN (2450000 in chips)
+Seat 2: CALEB (7200000 in chips)
+Seat 3: REECE (850000 in chips)
+Seat 4: DEREK (2650000 in chips)
+Seat 5: JARED (4775000 in chips)
+Seat 6: TYLER (3250000 in chips)
+Seat 7: STEVE (4600000 in chips)
+STEVE: posts the ante 300000
+TYLER: posts small blind 150000
+STEVE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ac 7c]
+Dealt to CALEB [Ts 2s]
+Dealt to REECE [2h 2c]
+Dealt to DEREK [9c 4s]
+Dealt to JARED [Jc 5c]
+Dealt to TYLER [Ks 8h]
+Dealt to STEVE [5h 3h]
+STEPHEN: raises 600000 to 600000
+CALEB: folds
+REECE: raises 850000 to 850000 and is all-in
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: calls 250000
+*** FLOP *** [Ah 3c 9h]
+*** TURN *** [Ah 3c 9h] [Jh]
+*** SUMMARY ***
+Board [Ah 3c 9h Jh]
+Seat 1: STEPHEN showed [Ac 7c]
+Seat 2: CALEB showed [Ts 2s]
+Seat 3: REECE showed [2h 2c]
+Seat 4: DEREK showed [9c 4s]
+Seat 5: JARED showed [Jc 5c]
+Seat 6: TYLER showed [Ks 8h]
+Seat 7: STEVE showed [5h 3h]
+
+PokerStars Hand #jFlh6-Oca4M-0054: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 10403s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: CALEB (7200000 in chips)
+Seat 2: DEREK (2650000 in chips)
+Seat 3: JARED (4775000 in chips)
+Seat 4: TYLER (3100000 in chips)
+Seat 5: STEVE (4000000 in chips)
+Seat 6: STEPHEN (4050000 in chips)
+STEPHEN: posts the ante 300000
+STEVE: posts small blind 150000
+STEPHEN: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to CALEB [Kd Ts]
+Dealt to DEREK [Ad 6d]
+Dealt to JARED [Kc 7d]
+Dealt to TYLER [5d 5c]
+Dealt to STEVE [Qc Td]
+Dealt to STEPHEN [6c 3h]
+CALEB: raises 600000 to 600000
+DEREK: folds
+JARED: folds
+TYLER: raises 3100000 to 3100000 and is all-in
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+*** SUMMARY ***
+Seat 1: CALEB showed [Kd Ts]
+Seat 2: DEREK showed [Ad 6d]
+Seat 3: JARED showed [Kc 7d]
+Seat 4: TYLER showed [5d 5c]
+Seat 5: STEVE showed [Qc Td]
+Seat 6: STEPHEN showed [6c 3h]
+
+PokerStars Hand #jFlh6-Oca4M-0055: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 10655s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: JARED (4175000 in chips)
+Seat 2: TYLER (4450000 in chips)
+Seat 3: STEVE (3850000 in chips)
+Seat 4: STEPHEN (4650000 in chips)
+Seat 5: CALEB (6000000 in chips)
+Seat 6: DEREK (2650000 in chips)
+DEREK: posts the ante 300000
+CALEB: posts small blind 150000
+DEREK: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to JARED [Jc 2d]
+Dealt to TYLER [Ks 7d]
+Dealt to STEVE [7s 3c]
+Dealt to STEPHEN [Ac 5h]
+Dealt to CALEB [9d 5s]
+Dealt to DEREK [Tc 5d]
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 600000 to 600000
+CALEB: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Jc 2d]
+Seat 2: TYLER showed [Ks 7d]
+Seat 3: STEVE showed [7s 3c]
+Seat 4: STEPHEN showed [Ac 5h]
+Seat 5: CALEB showed [9d 5s]
+Seat 6: DEREK showed [Tc 5d]
+
+PokerStars Hand #jFlh6-Oca4M-0056: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 10738s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: TYLER (4450000 in chips)
+Seat 2: STEVE (3850000 in chips)
+Seat 3: STEPHEN (5400000 in chips)
+Seat 4: CALEB (5850000 in chips)
+Seat 5: DEREK (2050000 in chips)
+Seat 6: JARED (4175000 in chips)
+JARED: posts the ante 300000
+DEREK: posts small blind 150000
+JARED: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TYLER [9s 3h]
+Dealt to STEVE [6s 2h]
+Dealt to STEPHEN [Ad Qc]
+Dealt to CALEB [Jd 8h]
+Dealt to DEREK [Tc 7c]
+Dealt to JARED [Jh 3s]
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 700000 to 700000
+CALEB: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: TYLER showed [9s 3h]
+Seat 2: STEVE showed [6s 2h]
+Seat 3: STEPHEN showed [Ad Qc]
+Seat 4: CALEB showed [Jd 8h]
+Seat 5: DEREK showed [Tc 7c]
+Seat 6: JARED showed [Jh 3s]
+
+PokerStars Hand #jFlh6-Oca4M-0057: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 10837s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: STEVE (3850000 in chips)
+Seat 2: STEPHEN (6150000 in chips)
+Seat 3: CALEB (5850000 in chips)
+Seat 4: DEREK (1900000 in chips)
+Seat 5: JARED (3575000 in chips)
+Seat 6: TYLER (4450000 in chips)
+TYLER: posts the ante 300000
+JARED: posts small blind 150000
+TYLER: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to STEVE [Td 6d]
+Dealt to STEPHEN [7s 3h]
+Dealt to CALEB [Jc 9s]
+Dealt to DEREK [8s 2s]
+Dealt to JARED [Ah 9d]
+Dealt to TYLER [Qs 6c]
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+DEREK: folds
+JARED: raises 3575000 to 3575000 and is all-in
+TYLER: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Td 6d]
+Seat 2: STEPHEN showed [7s 3h]
+Seat 3: CALEB showed [Jc 9s]
+Seat 4: DEREK showed [8s 2s]
+Seat 5: JARED showed [Ah 9d]
+Seat 6: TYLER showed [Qs 6c]
+
+PokerStars Hand #jFlh6-Oca4M-0058: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 10919s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: STEPHEN (6150000 in chips)
+Seat 2: CALEB (5850000 in chips)
+Seat 3: DEREK (1900000 in chips)
+Seat 4: JARED (4175000 in chips)
+Seat 5: TYLER (3850000 in chips)
+Seat 6: STEVE (3850000 in chips)
+STEVE: posts the ante 300000
+TYLER: posts small blind 150000
+STEVE: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ad 7h]
+Dealt to CALEB [7c 4d]
+Dealt to DEREK [As Kh]
+Dealt to JARED [8c 6d]
+Dealt to TYLER [Kc 9c]
+Dealt to STEVE [Td 5d]
+STEPHEN: raises 700000 to 700000
+CALEB: folds
+DEREK: raises 1900000 to 1900000 and is all-in
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: calls 1200000
+*** FLOP *** [6h 6c 3c]
+*** TURN *** [6h 6c 3c] [8d]
+*** RIVER *** [6h 6c 3c 8d] [Ks]
+*** SUMMARY ***
+Board [6h 6c 3c 8d Ks]
+Seat 1: STEPHEN showed [Ad 7h]
+Seat 2: CALEB showed [7c 4d]
+Seat 3: DEREK showed [As Kh]
+Seat 4: JARED showed [8c 6d]
+Seat 5: TYLER showed [Kc 9c]
+Seat 6: STEVE showed [Td 5d]
+
+PokerStars Hand #jFlh6-Oca4M-0059: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 11179s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: DEREK (4550000 in chips)
+Seat 2: JARED (4175000 in chips)
+Seat 3: TYLER (4450000 in chips)
+Seat 4: STEVE (3100000 in chips)
+Seat 5: STEPHEN (3650000 in chips)
+Seat 6: CALEB (5850000 in chips)
+CALEB: posts the ante 300000
+STEPHEN: posts small blind 150000
+CALEB: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to DEREK [Qh Td]
+Dealt to JARED [8s 5h]
+Dealt to TYLER [Js 3h]
+Dealt to STEVE [Qs 6d]
+Dealt to STEPHEN [Th 9c]
+Dealt to CALEB [Kh 7h]
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 700000 to 700000
+CALEB: calls 400000
+*** FLOP *** [3d Jd 3c]
+STEPHEN: bets 900000
+CALEB: folds
+*** SUMMARY ***
+Board [3d Jd 3c]
+Seat 1: DEREK showed [Qh Td]
+Seat 2: JARED showed [8s 5h]
+Seat 3: TYLER showed [Js 3h]
+Seat 4: STEVE showed [Qs 6d]
+Seat 5: STEPHEN showed [Th 9c]
+Seat 6: CALEB showed [Kh 7h]
+
+PokerStars Hand #jFlh6-Oca4M-0060: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 11320s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: JARED (4175000 in chips)
+Seat 2: TYLER (4450000 in chips)
+Seat 3: STEVE (3100000 in chips)
+Seat 4: STEPHEN (4650000 in chips)
+Seat 5: CALEB (4850000 in chips)
+Seat 6: DEREK (4550000 in chips)
+DEREK: posts the ante 300000
+CALEB: posts small blind 150000
+DEREK: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to JARED [Jd 3d]
+Dealt to TYLER [Kd 8h]
+Dealt to STEVE [Tc 7c]
+Dealt to STEPHEN [5c 4d]
+Dealt to CALEB [Th 9c]
+Dealt to DEREK [Qd 6d]
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+CALEB: calls 150000
+DEREK: checks
+*** FLOP *** [8s Td 5d]
+CALEB: bets 450000
+DEREK: raises 1100000 to 1100000
+CALEB: calls 650000
+*** TURN *** [8s Td 5d] [Qs]
+CALEB: checks
+DEREK: bets 2850000 and is all-in
+CALEB: folds
+*** SUMMARY ***
+Board [8s Td 5d Qs]
+Seat 1: JARED showed [Jd 3d]
+Seat 2: TYLER showed [Kd 8h]
+Seat 3: STEVE showed [Tc 7c]
+Seat 4: STEPHEN showed [5c 4d]
+Seat 5: CALEB showed [Th 9c]
+Seat 6: DEREK showed [Qd 6d]
+
+PokerStars Hand #jFlh6-Oca4M-0061: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (150000/300000) - video 11691s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: TYLER (4450000 in chips)
+Seat 2: STEVE (3100000 in chips)
+Seat 3: STEPHEN (4650000 in chips)
+Seat 4: CALEB (3450000 in chips)
+Seat 5: DEREK (5950000 in chips)
+Seat 6: JARED (4175000 in chips)
+JARED: posts the ante 300000
+DEREK: posts small blind 150000
+JARED: posts big blind 300000
+*** HOLE CARDS ***
+Dealt to TYLER [Ah 5s]
+Dealt to STEVE [Th 4h]
+Dealt to STEPHEN [Ts Td]
+Dealt to CALEB [Tc 6c]
+Dealt to DEREK [8s 3c]
+Dealt to JARED [Qc 7c]
+TYLER: folds
+STEVE: folds
+STEPHEN: raises 700000 to 700000
+CALEB: folds
+DEREK: folds
+JARED: calls 400000
+*** FLOP *** [5d Ad 9c]
+JARED: checks
+STEPHEN: checks
+JARED: bets 650000
+STEPHEN: raises 1500000 to 1500000
+JARED: folds
+*** TURN *** [5d Ad 9c] [Qh]
+*** SUMMARY ***
+Board [5d Ad 9c Qh]
+Seat 1: TYLER showed [Ah 5s]
+Seat 2: STEVE showed [Th 4h]
+Seat 3: STEPHEN showed [Ts Td]
+Seat 4: CALEB showed [Tc 6c]
+Seat 5: DEREK showed [8s 3c]
+Seat 6: JARED showed [Qc 7c]
+
+PokerStars Hand #jFlh6-Oca4M-0062: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 12113s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: STEVE (3100000 in chips)
+Seat 2: STEPHEN (6450000 in chips)
+Seat 3: CALEB (3450000 in chips)
+Seat 4: DEREK (5800000 in chips)
+Seat 5: JARED (2525000 in chips)
+Seat 6: TYLER (4450000 in chips)
+TYLER: posts the ante 400000
+JARED: posts small blind 200000
+TYLER: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to STEVE [Kc 4c]
+Dealt to STEPHEN [9d 5d]
+Dealt to CALEB [Jd 5h]
+Dealt to DEREK [5c 4s]
+Dealt to JARED [6s 3h]
+Dealt to TYLER [6c 5s]
+STEVE: folds
+STEPHEN: raises 900000 to 900000
+CALEB: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Kc 4c]
+Seat 2: STEPHEN showed [9d 5d]
+Seat 3: CALEB showed [Jd 5h]
+Seat 4: DEREK showed [5c 4s]
+Seat 5: JARED showed [6s 3h]
+Seat 6: TYLER showed [6c 5s]
+
+PokerStars Hand #jFlh6-Oca4M-0063: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 12193s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: STEPHEN (7450000 in chips)
+Seat 2: CALEB (3450000 in chips)
+Seat 3: DEREK (5800000 in chips)
+Seat 4: JARED (2325000 in chips)
+Seat 5: TYLER (3650000 in chips)
+Seat 6: STEVE (3100000 in chips)
+STEVE: posts the ante 400000
+TYLER: posts small blind 200000
+STEVE: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Th 3h]
+Dealt to CALEB [5d 4d]
+Dealt to DEREK [5s 4s]
+Dealt to JARED [Jd 4h]
+Dealt to TYLER [Tc 7s]
+Dealt to STEVE [Ks 5h]
+STEPHEN: folds
+CALEB: folds
+DEREK: raises 1000000 to 1000000
+JARED: folds
+TYLER: folds
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Th 3h]
+Seat 2: CALEB showed [5d 4d]
+Seat 3: DEREK showed [5s 4s]
+Seat 4: JARED showed [Jd 4h]
+Seat 5: TYLER showed [Tc 7s]
+Seat 6: STEVE showed [Ks 5h]
+
+PokerStars Hand #jFlh6-Oca4M-0064: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 12278s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: CALEB (3450000 in chips)
+Seat 2: DEREK (6800000 in chips)
+Seat 3: JARED (2325000 in chips)
+Seat 4: TYLER (3450000 in chips)
+Seat 5: STEVE (2300000 in chips)
+Seat 6: STEPHEN (7450000 in chips)
+STEPHEN: posts the ante 400000
+STEVE: posts small blind 200000
+STEPHEN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CALEB [Th Tc]
+Dealt to DEREK [5h 3d]
+Dealt to JARED [As Jc]
+Dealt to TYLER [8h 4d]
+Dealt to STEVE [Qc 6d]
+Dealt to STEPHEN [Jh 9h]
+CALEB: raises 3000000 to 3000000
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: CALEB showed [Th Tc]
+Seat 2: DEREK showed [5h 3d]
+Seat 3: JARED showed [As Jc]
+Seat 4: TYLER showed [8h 4d]
+Seat 5: STEVE showed [Qc 6d]
+Seat 6: STEPHEN showed [Jh 9h]
+
+PokerStars Hand #jFlh6-Oca4M-0065: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 12655s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: JARED (2325000 in chips)
+Seat 2: TYLER (3450000 in chips)
+Seat 3: STEVE (2100000 in chips)
+Seat 4: STEPHEN (3150000 in chips)
+Seat 5: CALEB (3650000 in chips)
+Seat 6: DEREK (11100000 in chips)
+DEREK: posts the ante 400000
+CALEB: posts small blind 200000
+DEREK: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to JARED [Jh 4c]
+Dealt to TYLER [Ks 9s]
+Dealt to STEVE [Tc 3s]
+Dealt to STEPHEN [Kd 7s]
+Dealt to CALEB [5d 4d]
+Dealt to DEREK [Ac 7c]
+JARED: folds
+TYLER: raises 3450000 to 3450000 and is all-in
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Jh 4c]
+Seat 2: TYLER showed [Ks 9s]
+Seat 3: STEVE showed [Tc 3s]
+Seat 4: STEPHEN showed [Kd 7s]
+Seat 5: CALEB showed [5d 4d]
+Seat 6: DEREK showed [Ac 7c]
+
+PokerStars Hand #jFlh6-Oca4M-0066: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 12747s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: TYLER (4450000 in chips)
+Seat 2: STEVE (2100000 in chips)
+Seat 3: STEPHEN (3150000 in chips)
+Seat 4: CALEB (3450000 in chips)
+Seat 5: DEREK (10300000 in chips)
+Seat 6: JARED (2325000 in chips)
+JARED: posts the ante 400000
+DEREK: posts small blind 200000
+JARED: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to STEVE [Kh 6d]
+Dealt to STEPHEN [Jh 6c]
+Dealt to CALEB [Js Td]
+Dealt to DEREK [Ah 3s]
+Dealt to JARED [Ks 5d]
+TYLER: folds
+STEVE: raises 2100000 to 2100000 and is all-in
+STEPHEN: folds
+CALEB: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: TYLER
+Seat 2: STEVE showed [Kh 6d]
+Seat 3: STEPHEN showed [Jh 6c]
+Seat 4: CALEB showed [Js Td]
+Seat 5: DEREK showed [Ah 3s]
+Seat 6: JARED showed [Ks 5d]
+
+PokerStars Hand #jFlh6-Oca4M-0067: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 12805s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: STEVE (3100000 in chips)
+Seat 2: STEPHEN (3150000 in chips)
+Seat 3: CALEB (3450000 in chips)
+Seat 4: DEREK (10100000 in chips)
+Seat 5: JARED (1525000 in chips)
+Seat 6: TYLER (4450000 in chips)
+TYLER: posts the ante 400000
+JARED: posts small blind 200000
+TYLER: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to STEVE [Kd Qc]
+Dealt to STEPHEN [Ac 3h]
+Dealt to CALEB [5d 3c]
+Dealt to DEREK [9c 8h]
+Dealt to JARED [Kc Qh]
+Dealt to TYLER [Td 8c]
+STEVE: raises 3100000 to 3100000 and is all-in
+STEPHEN: folds
+CALEB: folds
+DEREK: folds
+JARED: calls 1325000 and is all-in
+TYLER: folds
+*** FLOP *** [3s 6d 6s]
+*** TURN *** [3s 6d 6s] [8s]
+*** RIVER *** [3s 6d 6s 8s] [Ks]
+*** SUMMARY ***
+Board [3s 6d 6s 8s Ks]
+Seat 1: STEVE showed [Kd Qc]
+Seat 2: STEPHEN showed [Ac 3h]
+Seat 3: CALEB showed [5d 3c]
+Seat 4: DEREK showed [9c 8h]
+Seat 5: JARED showed [Kc Qh]
+Seat 6: TYLER showed [Td 8c]
+
+PokerStars Hand #jFlh6-Oca4M-0068: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 12930s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: STEPHEN (3150000 in chips)
+Seat 2: CALEB (3450000 in chips)
+Seat 3: DEREK (10100000 in chips)
+Seat 4: JARED (1925000 in chips)
+Seat 5: TYLER (3650000 in chips)
+Seat 6: STEVE (3500000 in chips)
+STEVE: posts the ante 400000
+TYLER: posts small blind 200000
+STEVE: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to STEPHEN [9c 5d]
+Dealt to CALEB [As 5h]
+Dealt to DEREK [3d 2h]
+Dealt to JARED [8s 5s]
+Dealt to TYLER [Kh Qh]
+Dealt to STEVE [Ks 4d]
+STEPHEN: folds
+CALEB: folds
+DEREK: folds
+JARED: folds
+TYLER: raises 3650000 to 3650000 and is all-in
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [9c 5d]
+Seat 2: CALEB showed [As 5h]
+Seat 3: DEREK showed [3d 2h]
+Seat 4: JARED showed [8s 5s]
+Seat 5: TYLER showed [Kh Qh]
+Seat 6: STEVE showed [Ks 4d]
+
+PokerStars Hand #jFlh6-Oca4M-0069: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 13082s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: CALEB (3450000 in chips)
+Seat 2: DEREK (10100000 in chips)
+Seat 3: JARED (1925000 in chips)
+Seat 4: TYLER (4450000 in chips)
+Seat 5: STEVE (2700000 in chips)
+Seat 6: STEPHEN (3150000 in chips)
+STEPHEN: posts the ante 400000
+STEVE: posts small blind 200000
+STEPHEN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CALEB [6s 4h]
+Dealt to DEREK [Tc 7c]
+Dealt to JARED [7s 4d]
+Dealt to TYLER [Jh 3s]
+Dealt to STEVE [Ad 3h]
+Dealt to STEPHEN [Ks 9d]
+CALEB: folds
+DEREK: folds
+JARED: folds
+TYLER: folds
+STEVE: raises 2700000 to 2700000 and is all-in
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: CALEB showed [6s 4h]
+Seat 2: DEREK showed [Tc 7c]
+Seat 3: JARED showed [7s 4d]
+Seat 4: TYLER showed [Jh 3s]
+Seat 5: STEVE showed [Ad 3h]
+Seat 6: STEPHEN showed [Ks 9d]
+
+PokerStars Hand #jFlh6-Oca4M-0070: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 13179s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: DEREK (10100000 in chips)
+Seat 2: JARED (1925000 in chips)
+Seat 3: TYLER (4450000 in chips)
+Seat 4: STEVE (3500000 in chips)
+Seat 5: STEPHEN (2350000 in chips)
+Seat 6: CALEB (3450000 in chips)
+CALEB: posts the ante 400000
+STEPHEN: posts small blind 200000
+CALEB: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to DEREK [4h 3c]
+Dealt to JARED [Kh Kd]
+Dealt to TYLER [6d 5h]
+Dealt to STEVE [Qs 3h]
+Dealt to STEPHEN [9h 8d]
+Dealt to CALEB [Kc 7h]
+DEREK: folds
+JARED: raises 1800000 to 1800000
+TYLER: folds
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [4h 3c]
+Seat 2: JARED showed [Kh Kd]
+Seat 3: TYLER showed [6d 5h]
+Seat 4: STEVE showed [Qs 3h]
+Seat 5: STEPHEN showed [9h 8d]
+Seat 6: CALEB showed [Kc 7h]
+
+PokerStars Hand #jFlh6-Oca4M-0071: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 13291s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: JARED (2925000 in chips)
+Seat 2: TYLER (4450000 in chips)
+Seat 3: STEVE (3500000 in chips)
+Seat 4: STEPHEN (2150000 in chips)
+Seat 5: CALEB (2650000 in chips)
+Seat 6: DEREK (10100000 in chips)
+DEREK: posts the ante 400000
+CALEB: posts small blind 200000
+DEREK: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to JARED [7d 4h]
+Dealt to TYLER [Ad Th]
+Dealt to STEVE [5h 4s]
+Dealt to STEPHEN [Ts 2d]
+Dealt to CALEB [Jc 9h]
+Dealt to DEREK [Ac Kc]
+JARED: folds
+TYLER: raises 4450000 to 4450000 and is all-in
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+DEREK: calls 4050000 and is all-in
+*** FLOP *** [Js 8c Kh]
+*** TURN *** [Js 8c Kh] [2h]
+*** RIVER *** [Js 8c Kh 2h] [Kd]
+*** SUMMARY ***
+Board [Js 8c Kh 2h Kd]
+Seat 1: JARED showed [7d 4h]
+Seat 2: TYLER showed [Ad Th]
+Seat 3: STEVE showed [5h 4s]
+Seat 4: STEPHEN showed [Ts 2d]
+Seat 5: CALEB showed [Jc 9h]
+Seat 6: DEREK showed [Ac Kc]
+
+PokerStars Hand #jFlh6-Oca4M-0072: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 13414s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: STEVE (3500000 in chips)
+Seat 2: STEPHEN (2150000 in chips)
+Seat 3: CALEB (2450000 in chips)
+Seat 4: DEREK (14750000 in chips)
+Seat 5: JARED (2925000 in chips)
+JARED: posts the ante 400000
+DEREK: posts small blind 200000
+JARED: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to STEVE [Kc 8s]
+Dealt to STEPHEN [Qh Qc]
+Dealt to CALEB [Ah 8c]
+Dealt to DEREK [Jh 5d]
+Dealt to JARED [7h 4h]
+STEVE: folds
+STEPHEN: raises 900000 to 900000
+CALEB: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Kc 8s]
+Seat 2: STEPHEN showed [Qh Qc]
+Seat 3: CALEB showed [Ah 8c]
+Seat 4: DEREK showed [Jh 5d]
+Seat 5: JARED showed [7h 4h]
+
+PokerStars Hand #jFlh6-Oca4M-0073: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 13541s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: STEPHEN (3150000 in chips)
+Seat 2: CALEB (2450000 in chips)
+Seat 3: DEREK (14550000 in chips)
+Seat 4: JARED (2125000 in chips)
+Seat 5: STEVE (3500000 in chips)
+STEVE: posts the ante 400000
+JARED: posts small blind 200000
+STEVE: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ts 2d]
+Dealt to CALEB [Kh 4s]
+Dealt to DEREK [9d 8c]
+Dealt to JARED [8d 6h]
+Dealt to STEVE [Ks 8h]
+STEPHEN: folds
+CALEB: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Ts 2d]
+Seat 2: CALEB showed [Kh 4s]
+Seat 3: DEREK showed [9d 8c]
+Seat 4: JARED showed [8d 6h]
+Seat 5: STEVE showed [Ks 8h]
+
+PokerStars Hand #jFlh6-Oca4M-0074: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (200000/400000) - video 13596s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: CALEB (2450000 in chips)
+Seat 2: DEREK (14550000 in chips)
+Seat 3: JARED (1925000 in chips)
+Seat 4: STEVE (3700000 in chips)
+Seat 5: STEPHEN (3150000 in chips)
+STEPHEN: posts the ante 400000
+STEVE: posts small blind 200000
+STEPHEN: posts big blind 400000
+*** HOLE CARDS ***
+Dealt to CALEB [9h 5h]
+Dealt to DEREK [Qc 9s]
+Dealt to JARED [Ah 2h]
+Dealt to STEVE [Qd 3s]
+Dealt to STEPHEN [Ts 8s]
+CALEB: folds
+DEREK: folds
+JARED: raises 1925000 to 1925000 and is all-in
+STEVE: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: CALEB showed [9h 5h]
+Seat 2: DEREK showed [Qc 9s]
+Seat 3: JARED showed [Ah 2h]
+Seat 4: STEVE showed [Qd 3s]
+Seat 5: STEPHEN showed [Ts 8s]
+
+PokerStars Hand #jFlh6-Oca4M-0075: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 13742s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: DEREK (14550000 in chips)
+Seat 2: JARED (2925000 in chips)
+Seat 3: STEVE (3500000 in chips)
+Seat 4: STEPHEN (2350000 in chips)
+Seat 5: CALEB (2450000 in chips)
+CALEB: posts the ante 500000
+STEPHEN: posts small blind 250000
+CALEB: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to DEREK [7d 2c]
+Dealt to JARED [Qd 3h]
+Dealt to STEVE [Qc Jh]
+Dealt to STEPHEN [Kc 3c]
+Dealt to CALEB [Kd 2d]
+DEREK: folds
+JARED: folds
+STEVE: raises 3500000 to 3500000 and is all-in
+STEPHEN: folds
+CALEB: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [7d 2c]
+Seat 2: JARED showed [Qd 3h]
+Seat 3: STEVE showed [Qc Jh]
+Seat 4: STEPHEN showed [Kc 3c]
+Seat 5: CALEB showed [Kd 2d]
+
+PokerStars Hand #jFlh6-Oca4M-0076: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 13814s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: JARED (2925000 in chips)
+Seat 2: STEVE (4750000 in chips)
+Seat 3: STEPHEN (2100000 in chips)
+Seat 4: CALEB (1450000 in chips)
+Seat 5: DEREK (14550000 in chips)
+DEREK: posts the ante 500000
+CALEB: posts small blind 250000
+DEREK: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to JARED [Qd Jd]
+Dealt to STEVE [Ts 5d]
+Dealt to STEPHEN [Td 9c]
+Dealt to CALEB [7c 5s]
+Dealt to DEREK [Th 3c]
+JARED: folds
+STEVE: folds
+STEPHEN: folds
+CALEB: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Qd Jd]
+Seat 2: STEVE showed [Ts 5d]
+Seat 3: STEPHEN showed [Td 9c]
+Seat 4: CALEB showed [7c 5s]
+Seat 5: DEREK showed [Th 3c]
+
+PokerStars Hand #jFlh6-Oca4M-0077: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 13889s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: STEVE (4750000 in chips)
+Seat 2: STEPHEN (2100000 in chips)
+Seat 3: CALEB (1200000 in chips)
+Seat 4: DEREK (14800000 in chips)
+Seat 5: JARED (2925000 in chips)
+JARED: posts the ante 500000
+DEREK: posts small blind 250000
+JARED: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to STEVE [Qs 4s]
+Dealt to STEPHEN [Ah 4d]
+Dealt to CALEB [9s 9c]
+Dealt to DEREK [5d 5c]
+Dealt to JARED [9d 7s]
+STEVE: folds
+STEPHEN: folds
+CALEB: raises 1100000 to 1100000
+DEREK: calls 850000
+JARED: folds
+*** FLOP *** [8s 5h 7c]
+DEREK: bets 13700000 and is all-in
+CALEB: calls 100000 and is all-in
+*** TURN *** [8s 5h 7c] [8h]
+*** SUMMARY ***
+Board [8s 5h 7c 8h]
+Seat 1: STEVE showed [Qs 4s]
+Seat 2: STEPHEN showed [Ah 4d]
+Seat 3: CALEB showed [9s 9c]
+Seat 4: DEREK showed [5d 5c]
+Seat 5: JARED showed [9d 7s]
+
+PokerStars Hand #jFlh6-Oca4M-0078: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14032s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEPHEN (2100000 in chips)
+Seat 2: DEREK (17000000 in chips)
+Seat 3: JARED (1925000 in chips)
+Seat 4: STEVE (4750000 in chips)
+STEVE: posts the ante 500000
+JARED: posts small blind 250000
+STEVE: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ac 5h]
+Dealt to DEREK [9h 7s]
+Dealt to JARED [Ad Js]
+Dealt to STEVE [Ts 3s]
+STEPHEN: raises 2100000 to 2100000 and is all-in
+DEREK: folds
+JARED: calls 1675000 and is all-in
+STEVE: folds
+*** FLOP *** [9c 4d 5d]
+*** TURN *** [9c 4d 5d] [2h]
+*** RIVER *** [9c 4d 5d 2h] [3h]
+*** SUMMARY ***
+Board [9c 4d 5d 2h 3h]
+Seat 1: STEPHEN showed [Ac 5h]
+Seat 2: DEREK showed [9h 7s]
+Seat 3: JARED showed [Ad Js]
+Seat 4: STEVE showed [Ts 3s]
+
+PokerStars Hand #jFlh6-Oca4M-0079: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14151s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DEREK (17000000 in chips)
+Seat 2: JARED (2425000 in chips)
+Seat 3: STEVE (3750000 in chips)
+Seat 4: STEPHEN (2600000 in chips)
+STEPHEN: posts the ante 500000
+STEVE: posts small blind 250000
+STEPHEN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to DEREK [Qh 2c]
+Dealt to JARED [8d 5s]
+Dealt to STEVE [Jc 6s]
+Dealt to STEPHEN [Kc 4h]
+DEREK: folds
+JARED: folds
+STEVE: raises 3750000 to 3750000 and is all-in
+*** SUMMARY ***
+Seat 1: DEREK showed [Qh 2c]
+Seat 2: JARED showed [8d 5s]
+Seat 3: STEVE showed [Jc 6s]
+Seat 4: STEPHEN showed [Kc 4h]
+
+PokerStars Hand #jFlh6-Oca4M-0080: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14206s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JARED (2425000 in chips)
+Seat 2: STEVE (4750000 in chips)
+Seat 3: STEPHEN (1600000 in chips)
+Seat 4: DEREK (17000000 in chips)
+DEREK: posts the ante 500000
+STEPHEN: posts small blind 250000
+DEREK: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to JARED [7s 2c]
+Dealt to STEVE [Jh 3h]
+Dealt to STEPHEN [8s 2d]
+Dealt to DEREK [Kh 4d]
+JARED: folds
+STEVE: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: JARED showed [7s 2c]
+Seat 2: STEVE showed [Jh 3h]
+Seat 3: STEPHEN showed [8s 2d]
+Seat 4: DEREK showed [Kh 4d]
+
+PokerStars Hand #jFlh6-Oca4M-0081: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14266s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEVE (4750000 in chips)
+Seat 2: STEPHEN (1350000 in chips)
+Seat 3: DEREK (17250000 in chips)
+Seat 4: JARED (2425000 in chips)
+JARED: posts the ante 500000
+DEREK: posts small blind 250000
+JARED: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to STEVE [Ad 5d]
+Dealt to STEPHEN [6s 4s]
+Dealt to DEREK [Qc 8d]
+Dealt to JARED [Jh Jd]
+STEVE: raises 4750000 to 4750000 and is all-in
+STEPHEN: folds
+DEREK: folds
+JARED: calls 1425000 and is all-in
+*** FLOP *** [4c 2h 8h]
+*** TURN *** [4c 2h 8h] [Kc]
+*** RIVER *** [4c 2h 8h Kc] [5s]
+*** SUMMARY ***
+Board [4c 2h 8h Kc 5s]
+Seat 1: STEVE showed [Ad 5d]
+Seat 2: STEPHEN showed [6s 4s]
+Seat 3: DEREK showed [Qc 8d]
+Seat 4: JARED showed [Jh Jd]
+
+PokerStars Hand #jFlh6-Oca4M-0082: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14386s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEPHEN (1350000 in chips)
+Seat 2: DEREK (17000000 in chips)
+Seat 3: JARED (4600000 in chips)
+Seat 4: STEVE (2825000 in chips)
+STEVE: posts the ante 500000
+JARED: posts small blind 250000
+STEVE: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to STEPHEN [3d 2d]
+Dealt to DEREK [Js 9d]
+Dealt to JARED [As 6d]
+Dealt to STEVE [Jd 3c]
+STEPHEN: folds
+DEREK: folds
+JARED: raises 4600000 to 4600000 and is all-in
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [3d 2d]
+Seat 2: DEREK showed [Js 9d]
+Seat 3: JARED showed [As 6d]
+Seat 4: STEVE showed [Jd 3c]
+
+PokerStars Hand #jFlh6-Oca4M-0083: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14465s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DEREK (17000000 in chips)
+Seat 2: JARED (5600000 in chips)
+Seat 3: STEVE (1825000 in chips)
+Seat 4: STEPHEN (1350000 in chips)
+STEPHEN: posts the ante 500000
+STEVE: posts small blind 250000
+STEPHEN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to DEREK [Qh 2s]
+Dealt to JARED [Qs Th]
+Dealt to STEVE [3c 2c]
+Dealt to STEPHEN [Jc 5s]
+DEREK: folds
+JARED: raises 1000000 to 1000000
+STEVE: folds
+STEPHEN: calls 350000 and is all-in
+*** FLOP *** [5d Ks 8h]
+*** TURN *** [5d Ks 8h] [6s]
+*** RIVER *** [5d Ks 8h 6s] [9s]
+*** SUMMARY ***
+Board [5d Ks 8h 6s 9s]
+Seat 1: DEREK showed [Qh 2s]
+Seat 2: JARED showed [Qs Th]
+Seat 3: STEVE showed [3c 2c]
+Seat 4: STEPHEN showed [Jc 5s]
+
+PokerStars Hand #jFlh6-Oca4M-0084: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14616s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JARED (4750000 in chips)
+Seat 2: STEVE (1575000 in chips)
+Seat 3: STEPHEN (2450000 in chips)
+Seat 4: DEREK (17000000 in chips)
+DEREK: posts the ante 500000
+STEPHEN: posts small blind 250000
+DEREK: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to JARED [Ac 9c]
+Dealt to STEVE [Th Tc]
+Dealt to STEPHEN [Kc Qc]
+Dealt to DEREK [Jc 2c]
+JARED: raises 1000000 to 1000000
+STEVE: raises 1575000 to 1575000 and is all-in
+STEPHEN: folds
+DEREK: folds
+JARED: calls 575000
+*** FLOP *** [Qs Js 2h]
+*** TURN *** [Qs Js 2h] [3c]
+*** RIVER *** [Qs Js 2h 3c] [2s]
+*** SUMMARY ***
+Board [Qs Js 2h 3c 2s]
+Seat 1: JARED showed [Ac 9c]
+Seat 2: STEVE showed [Th Tc]
+Seat 3: STEPHEN showed [Kc Qc]
+Seat 4: DEREK showed [Jc 2c]
+
+PokerStars Hand #jFlh6-Oca4M-0085: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14793s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEVE (4400000 in chips)
+Seat 2: STEPHEN (2200000 in chips)
+Seat 3: DEREK (16000000 in chips)
+Seat 4: JARED (3175000 in chips)
+JARED: posts the ante 500000
+DEREK: posts small blind 250000
+JARED: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to STEVE [9s 7d]
+Dealt to STEPHEN [Qs 2s]
+Dealt to DEREK [Qh Tc]
+Dealt to JARED [9h 2h]
+STEVE: folds
+STEPHEN: folds
+DEREK: raises 16000000 to 16000000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [9s 7d]
+Seat 2: STEPHEN showed [Qs 2s]
+Seat 3: DEREK showed [Qh Tc]
+Seat 4: JARED showed [9h 2h]
+
+PokerStars Hand #jFlh6-Oca4M-0086: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14875s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEPHEN (2200000 in chips)
+Seat 2: DEREK (17000000 in chips)
+Seat 3: JARED (2175000 in chips)
+Seat 4: STEVE (4400000 in chips)
+STEVE: posts the ante 500000
+JARED: posts small blind 250000
+STEVE: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Qd 8s]
+Dealt to DEREK [Jh 2s]
+Dealt to JARED [Ah Kd]
+Dealt to STEVE [8h 2d]
+STEPHEN: folds
+DEREK: folds
+JARED: raises 2175000 to 2175000 and is all-in
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Qd 8s]
+Seat 2: DEREK showed [Jh 2s]
+Seat 3: JARED showed [Ah Kd]
+Seat 4: STEVE showed [8h 2d]
+
+PokerStars Hand #jFlh6-Oca4M-0087: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 14951s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DEREK (17000000 in chips)
+Seat 2: JARED (3175000 in chips)
+Seat 3: STEVE (3400000 in chips)
+Seat 4: STEPHEN (2200000 in chips)
+STEPHEN: posts the ante 500000
+STEVE: posts small blind 250000
+STEPHEN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to DEREK [Qh 2h]
+Dealt to JARED [Th 9d]
+Dealt to STEVE [Kc 9h]
+Dealt to STEPHEN [As Qs]
+DEREK: folds
+JARED: folds
+STEVE: raises 3400000 to 3400000 and is all-in
+STEPHEN: calls 1200000 and is all-in
+*** FLOP *** [5s Ah Ks]
+*** TURN *** [5s Ah Ks] [Kd]
+*** RIVER *** [5s Ah Ks Kd] [8s]
+*** SUMMARY ***
+Board [5s Ah Ks Kd 8s]
+Seat 1: DEREK showed [Qh 2h]
+Seat 2: JARED showed [Th 9d]
+Seat 3: STEVE showed [Kc 9h]
+Seat 4: STEPHEN showed [As Qs]
+
+PokerStars Hand #jFlh6-Oca4M-0088: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 15061s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JARED (3175000 in chips)
+Seat 2: STEVE (1700000 in chips)
+Seat 3: STEPHEN (3900000 in chips)
+Seat 4: DEREK (17000000 in chips)
+DEREK: posts the ante 500000
+STEPHEN: posts small blind 250000
+DEREK: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to JARED [8c 7s]
+Dealt to STEVE [As Ad]
+Dealt to STEPHEN [Jd 5d]
+Dealt to DEREK [7h 6d]
+JARED: folds
+STEVE: raises 1700000 to 1700000 and is all-in
+STEPHEN: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: JARED showed [8c 7s]
+Seat 2: STEVE showed [As Ad]
+Seat 3: STEPHEN showed [Jd 5d]
+Seat 4: DEREK showed [7h 6d]
+
+PokerStars Hand #jFlh6-Oca4M-0089: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 15277s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEPHEN (3650000 in chips)
+Seat 2: DEREK (13050000 in chips)
+Seat 3: JARED (2175000 in chips)
+Seat 4: STEVE (6900000 in chips)
+STEVE: posts the ante 500000
+JARED: posts small blind 250000
+STEVE: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ks 4c]
+Dealt to DEREK [4h 3s]
+Dealt to JARED [6h 4d]
+Dealt to STEVE [5c 3c]
+STEPHEN: folds
+DEREK: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Ks 4c]
+Seat 2: DEREK showed [4h 3s]
+Seat 3: JARED showed [6h 4d]
+Seat 4: STEVE showed [5c 3c]
+
+PokerStars Hand #jFlh6-Oca4M-0090: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (250000/500000) - video 15329s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DEREK (13050000 in chips)
+Seat 2: JARED (1925000 in chips)
+Seat 3: STEVE (7150000 in chips)
+Seat 4: STEPHEN (3650000 in chips)
+STEPHEN: posts the ante 500000
+STEVE: posts small blind 250000
+STEPHEN: posts big blind 500000
+*** HOLE CARDS ***
+Dealt to DEREK [6d 4h]
+Dealt to JARED [7h 4d]
+Dealt to STEVE [Ks 4c]
+Dealt to STEPHEN [8s 6s]
+DEREK: folds
+JARED: folds
+STEVE: raises 7150000 to 7150000 and is all-in
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [6d 4h]
+Seat 2: JARED showed [7h 4d]
+Seat 3: STEVE showed [Ks 4c]
+Seat 4: STEPHEN showed [8s 6s]
+
+PokerStars Hand #jFlh6-Oca4M-0091: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 15497s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEVE (8150000 in chips)
+Seat 2: STEPHEN (2050000 in chips)
+Seat 3: DEREK (13650000 in chips)
+Seat 4: JARED (1925000 in chips)
+JARED: posts the ante 600000
+DEREK: posts small blind 300000
+JARED: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to STEVE [Ts 4c]
+Dealt to STEPHEN [6h 5s]
+Dealt to DEREK [Qc 8h]
+Dealt to JARED [Ah 6c]
+STEVE: folds
+STEPHEN: folds
+DEREK: raises 2300000 to 2300000
+JARED: calls 725000 and is all-in
+*** FLOP *** [9c Tc 2d]
+*** TURN *** [9c Tc 2d] [Ac]
+*** RIVER *** [9c Tc 2d Ac] [Ks]
+*** SUMMARY ***
+Board [9c Tc 2d Ac Ks]
+Seat 1: STEVE showed [Ts 4c]
+Seat 2: STEPHEN showed [6h 5s]
+Seat 3: DEREK showed [Qc 8h]
+Seat 4: JARED showed [Ah 6c]
+
+PokerStars Hand #jFlh6-Oca4M-0092: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 15628s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEPHEN (2050000 in chips)
+Seat 2: DEREK (12325000 in chips)
+Seat 3: JARED (3250000 in chips)
+Seat 4: STEVE (8150000 in chips)
+STEVE: posts the ante 600000
+JARED: posts small blind 300000
+STEVE: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Kc Qh]
+Dealt to DEREK [Js 8d]
+Dealt to JARED [5d 2d]
+Dealt to STEVE [Kd 3c]
+STEPHEN: raises 2050000 to 2050000 and is all-in
+DEREK: folds
+JARED: folds
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Kc Qh]
+Seat 2: DEREK showed [Js 8d]
+Seat 3: JARED showed [5d 2d]
+Seat 4: STEVE showed [Kd 3c]
+
+PokerStars Hand #jFlh6-Oca4M-0093: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 15806s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: DEREK (12325000 in chips)
+Seat 2: JARED (2950000 in chips)
+Seat 3: STEVE (6950000 in chips)
+Seat 4: STEPHEN (3550000 in chips)
+STEPHEN: posts the ante 600000
+STEVE: posts small blind 300000
+STEPHEN: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to DEREK [9d 2d]
+Dealt to JARED [6h 5d]
+Dealt to STEVE [Jc Tc]
+Dealt to STEPHEN [Jh 4c]
+DEREK: folds
+JARED: folds
+STEVE: raises 6950000 to 6950000 and is all-in
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [9d 2d]
+Seat 2: JARED showed [6h 5d]
+Seat 3: STEVE showed [Jc Tc]
+Seat 4: STEPHEN showed [Jh 4c]
+
+PokerStars Hand #jFlh6-Oca4M-0094: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 15878s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JARED (2950000 in chips)
+Seat 2: STEVE (8150000 in chips)
+Seat 3: STEPHEN (2350000 in chips)
+Seat 4: DEREK (12325000 in chips)
+DEREK: posts the ante 600000
+STEPHEN: posts small blind 300000
+DEREK: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to JARED [3h 3c]
+Dealt to STEVE [Jd Tc]
+Dealt to STEPHEN [8d 2d]
+Dealt to DEREK [Td 5c]
+JARED: raises 2950000 to 2950000 and is all-in
+STEVE: folds
+STEPHEN: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: JARED showed [3h 3c]
+Seat 2: STEVE showed [Jd Tc]
+Seat 3: STEPHEN showed [8d 2d]
+Seat 4: DEREK showed [Td 5c]
+
+PokerStars Hand #jFlh6-Oca4M-0095: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 15954s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: STEVE (8150000 in chips)
+Seat 2: STEPHEN (2050000 in chips)
+Seat 3: DEREK (11125000 in chips)
+Seat 4: JARED (4450000 in chips)
+JARED: posts the ante 600000
+DEREK: posts small blind 300000
+JARED: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to STEVE [Kh 4d]
+Dealt to STEPHEN [Th 8s]
+Dealt to DEREK [Qh Js]
+Dealt to JARED [As Jh]
+STEVE: folds
+STEPHEN: folds
+DEREK: raises 11125000 to 11125000 and is all-in
+JARED: calls 3250000 and is all-in
+*** FLOP *** [Td 6d Qc]
+*** TURN *** [Td 6d Qc] [8h]
+*** SUMMARY ***
+Board [Td 6d Qc 8h]
+Seat 1: STEVE showed [Kh 4d]
+Seat 2: STEPHEN showed [Th 8s]
+Seat 3: DEREK showed [Qh Js]
+Seat 4: JARED showed [As Jh]
+
+PokerStars Hand #jFlh6-Oca4M-0097: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 16371s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEVE (5200000 in chips)
+Seat 2: STEPHEN (6500000 in chips)
+Seat 3: DEREK (14075000 in chips)
+DEREK: posts the ante 600000
+STEPHEN: posts small blind 300000
+DEREK: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to STEVE [Th 4s]
+Dealt to STEPHEN [Qc Ts]
+Dealt to DEREK [Ac Qh]
+STEVE: folds
+STEPHEN: raises 1500000 to 1500000
+DEREK: raises 13475000 to 13475000 and is all-in
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Th 4s]
+Seat 2: STEPHEN showed [Qc Ts]
+Seat 3: DEREK showed [Ac Qh]
+
+PokerStars Hand #jFlh6-Oca4M-0100: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 16702s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEVE (8000000 in chips)
+Seat 2: STEPHEN (2500000 in chips)
+Seat 3: DEREK (15275000 in chips)
+DEREK: posts the ante 600000
+STEPHEN: posts small blind 300000
+DEREK: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to STEVE [Qs 7d]
+Dealt to STEPHEN [9c 4c]
+Dealt to DEREK [7c 3d]
+STEVE: folds
+STEPHEN: raises 2500000 to 2500000 and is all-in
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Qs 7d]
+Seat 2: STEPHEN showed [9c 4c]
+Seat 3: DEREK showed [7c 3d]
+
+PokerStars Hand #jFlh6-Oca4M-0101: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 16753s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEPHEN (3700000 in chips)
+Seat 2: DEREK (14075000 in chips)
+Seat 3: STEVE (8000000 in chips)
+STEVE: posts the ante 600000
+DEREK: posts small blind 300000
+STEVE: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ac 9c]
+Dealt to DEREK [Kh Jc]
+Dealt to STEVE [Kd 2s]
+STEPHEN: raises 3700000 to 3700000 and is all-in
+DEREK: folds
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Ac 9c]
+Seat 2: DEREK showed [Kh Jc]
+Seat 3: STEVE showed [Kd 2s]
+
+PokerStars Hand #jFlh6-Oca4M-0102: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 16905s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: DEREK (13775000 in chips)
+Seat 2: STEVE (6800000 in chips)
+Seat 3: STEPHEN (5200000 in chips)
+STEPHEN: posts the ante 600000
+STEVE: posts small blind 300000
+STEPHEN: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to DEREK [Ac Jd]
+Dealt to STEVE [Kd 4d]
+Dealt to STEPHEN [9c 5h]
+DEREK: raises 13775000 to 13775000 and is all-in
+STEVE: folds
+STEPHEN: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [Ac Jd]
+Seat 2: STEVE showed [Kd 4d]
+Seat 3: STEPHEN showed [9c 5h]
+
+PokerStars Hand #jFlh6-Oca4M-0103: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (300000/600000) - video 16972s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEVE (6500000 in chips)
+Seat 2: STEPHEN (4000000 in chips)
+Seat 3: DEREK (15275000 in chips)
+DEREK: posts the ante 600000
+STEPHEN: posts small blind 300000
+DEREK: posts big blind 600000
+*** HOLE CARDS ***
+Dealt to STEVE [Kh 3s]
+Dealt to STEPHEN [Js Td]
+Dealt to DEREK [3d 2c]
+STEVE: folds
+STEPHEN: raises 4000000 to 4000000 and is all-in
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Kh 3s]
+Seat 2: STEPHEN showed [Js Td]
+Seat 3: DEREK showed [3d 2c]
+
+PokerStars Hand #jFlh6-Oca4M-0106: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 17305s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEVE (1900000 in chips)
+Seat 2: STEPHEN (9800000 in chips)
+Seat 3: DEREK (15275000 in chips)
+DEREK: posts the ante 800000
+STEPHEN: posts small blind 400000
+DEREK: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to STEVE [Kh 4h]
+Dealt to STEPHEN [9h 7h]
+Dealt to DEREK [9s 5c]
+STEVE: raises 1900000 to 1900000 and is all-in
+STEPHEN: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Kh 4h]
+Seat 2: STEPHEN showed [9h 7h]
+Seat 3: DEREK showed [9s 5c]
+
+PokerStars Hand #jFlh6-Oca4M-0107: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 17371s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEPHEN (9400000 in chips)
+Seat 2: DEREK (13675000 in chips)
+Seat 3: STEVE (3900000 in chips)
+STEVE: posts the ante 800000
+DEREK: posts small blind 400000
+STEVE: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Qd Ts]
+Dealt to DEREK [9c 7h]
+Dealt to STEVE [Jc 3c]
+STEPHEN: raises 2000000 to 2000000
+DEREK: folds
+STEVE: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Qd Ts]
+Seat 2: DEREK showed [9c 7h]
+Seat 3: STEVE showed [Jc 3c]
+
+PokerStars Hand #jFlh6-Oca4M-0108: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 17645s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: DEREK (13275000 in chips)
+Seat 2: STEVE (2300000 in chips)
+Seat 3: STEPHEN (10200000 in chips)
+STEPHEN: posts the ante 800000
+STEVE: posts small blind 400000
+STEPHEN: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to DEREK [9h 6c]
+Dealt to STEVE [3s 2h]
+Dealt to STEPHEN [Ts 7s]
+DEREK: folds
+STEVE: raises 2300000 to 2300000 and is all-in
+STEPHEN: calls 1500000
+*** FLOP *** [4s 4c 5h]
+*** TURN *** [4s 4c 5h] [5d]
+*** RIVER *** [4s 4c 5h 5d] [Ks]
+*** SUMMARY ***
+Board [4s 4c 5h 5d Ks]
+Seat 1: DEREK showed [9h 6c]
+Seat 2: STEVE showed [3s 2h]
+Seat 3: STEPHEN showed [Ts 7s]
+
+PokerStars Hand #jFlh6-Oca4M-0109: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 17735s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEVE (2700000 in chips)
+Seat 2: STEPHEN (9800000 in chips)
+Seat 3: DEREK (13275000 in chips)
+DEREK: posts the ante 800000
+STEPHEN: posts small blind 400000
+DEREK: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to STEVE [Jh 5s]
+Dealt to STEPHEN [9h 4s]
+Dealt to DEREK [8d 6s]
+STEVE: raises 2700000 to 2700000 and is all-in
+STEPHEN: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [Jh 5s]
+Seat 2: STEPHEN showed [9h 4s]
+Seat 3: DEREK showed [8d 6s]
+
+PokerStars Hand #jFlh6-Oca4M-0110: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 17803s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEPHEN (9400000 in chips)
+Seat 2: DEREK (11675000 in chips)
+Seat 3: STEVE (4700000 in chips)
+STEVE: posts the ante 800000
+DEREK: posts small blind 400000
+STEVE: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to STEPHEN [Ts 4h]
+Dealt to DEREK [7h 3c]
+Dealt to STEVE [Ks 2h]
+STEPHEN: folds
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEPHEN showed [Ts 4h]
+Seat 2: DEREK showed [7h 3c]
+Seat 3: STEVE showed [Ks 2h]
+
+PokerStars Hand #jFlh6-Oca4M-0111: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 17850s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: DEREK (11275000 in chips)
+Seat 2: STEVE (5100000 in chips)
+Seat 3: STEPHEN (9400000 in chips)
+STEPHEN: posts the ante 800000
+STEVE: posts small blind 400000
+STEPHEN: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to DEREK [Ks 8s]
+Dealt to STEVE [Qs Jc]
+Dealt to STEPHEN [6h 6d]
+DEREK: raises 2000000 to 2000000
+STEVE: folds
+STEPHEN: calls 1200000
+*** FLOP *** [3s 6s Ac]
+STEPHEN: checks
+DEREK: bets 9275000 and is all-in
+STEPHEN: calls 6600000 and is all-in
+*** TURN *** [3s 6s Ac] [Ts]
+*** SUMMARY ***
+Board [3s 6s Ac Ts]
+Seat 1: DEREK showed [Ks 8s]
+Seat 2: STEVE showed [Qs Jc]
+Seat 3: STEPHEN showed [6h 6d]
+
+PokerStars Hand #jFlh6-Oca4M-0112: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 18218s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEVE (4700000 in chips)
+Seat 2: DEREK (21075000 in chips)
+DEREK: posts the ante 800000
+STEVE: posts small blind 400000
+DEREK: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to STEVE [9h 3d]
+Dealt to DEREK [9d 7c]
+STEVE: raises 4700000 to 4700000 and is all-in
+DEREK: folds
+*** SUMMARY ***
+Seat 1: STEVE showed [9h 3d]
+Seat 2: DEREK showed [9d 7c]
+
+PokerStars Hand #jFlh6-Oca4M-0113: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 18267s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: DEREK (19475000 in chips)
+Seat 2: STEVE (6300000 in chips)
+STEVE: posts the ante 800000
+DEREK: posts small blind 400000
+STEVE: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to DEREK [Qh 7h]
+Dealt to STEVE [Ac Td]
+DEREK: calls 400000
+STEVE: raises 5500000 to 5500000 and is all-in
+DEREK: folds
+*** SUMMARY ***
+Seat 1: DEREK showed [Qh 7h]
+Seat 2: STEVE showed [Ac Td]
+
+PokerStars Hand #jFlh6-Oca4M-0114: Tournament #1, RunGood PokerNews Power Stack Final Table $200K | October 25, 2026 - Level I (400000/800000) - video 18353s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: STEVE (7100000 in chips)
+Seat 2: DEREK (18675000 in chips)
+DEREK: posts the ante 800000
+STEVE: posts small blind 400000
+DEREK: posts big blind 800000
+*** HOLE CARDS ***
+Dealt to STEVE [Qd 8d]
+Dealt to DEREK [Ad Qc]
+STEVE: raises 7100000 to 7100000 and is all-in
+DEREK: calls 6300000
+*** FLOP *** [Jd 3c Qs]
+*** TURN *** [Jd 3c Qs] [3d]
+*** SUMMARY ***
+Board [Jd 3c Qs 3d]
+Seat 1: STEVE showed [Qd 8d]
+Seat 2: DEREK showed [Ad Qc]
+

@@ -1,89 +1,89 @@
 {
- "updated": "2027-01-01T17:36:41-07:00",
+ "updated": "2027-01-01T18:02:39-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 10,
+  "done": 11,
   "pending": 30,
   "extracting": 1,
-  "downloaded": 6
+  "downloaded": 5
  },
  "overall": {
-  "streams_done": 10,
-  "hours_scraped": 40.03,
-  "hands_exported": 842,
-  "hands_parsed_ok": 842,
-  "headers_ok": 842,
+  "streams_done": 11,
+  "hours_scraped": 45.19,
+  "hands_exported": 949,
+  "hands_parsed_ok": 949,
+  "headers_ok": 949,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 21.03,
+  "hands_per_video_hour": 21.0,
   "streets": {
-   "flop": 384,
-   "turn": 281,
-   "river": 204,
-   "preflop_only": 458
+   "flop": 421,
+   "turn": 311,
+   "river": 220,
+   "preflop_only": 528
   },
   "vpip": {
-   "player_hands": 4486,
-   "vpip": 1263,
-   "pct": 28.2
+   "player_hands": 5146,
+   "vpip": 1413,
+   "pct": 27.5
   },
   "rfi": {
-   "opps": 2764,
-   "raises": 1058,
-   "pct": 38.3
+   "opps": 3137,
+   "raises": 1158,
+   "pct": 36.9
   },
   "threebet_vs_rfi": {
-   "opps": 1801,
-   "threebets": 147,
-   "pct": 8.2
+   "opps": 2096,
+   "threebets": 160,
+   "pct": 7.6
   },
   "flop_cbet": {
-   "opps": 354,
-   "cbets": 255,
+   "opps": 375,
+   "cbets": 270,
    "pct": 72.0
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 8,
-   "hours_scraped": 29.64,
-   "hands_exported": 606,
-   "hands_parsed_ok": 606,
-   "headers_ok": 606,
+   "streams_done": 9,
+   "hours_scraped": 34.8,
+   "hands_exported": 713,
+   "hands_parsed_ok": 713,
+   "headers_ok": 713,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.45,
+   "hands_per_video_hour": 20.49,
    "streets": {
-    "flop": 286,
-    "turn": 216,
-    "river": 165,
-    "preflop_only": 320
+    "flop": 323,
+    "turn": 246,
+    "river": 181,
+    "preflop_only": 390
    },
    "vpip": {
-    "player_hands": 3402,
-    "vpip": 924,
-    "pct": 27.2
+    "player_hands": 4062,
+    "vpip": 1074,
+    "pct": 26.4
    },
    "rfi": {
-    "opps": 2073,
-    "raises": 772,
-    "pct": 37.2
+    "opps": 2446,
+    "raises": 872,
+    "pct": 35.7
    },
    "threebet_vs_rfi": {
-    "opps": 1359,
-    "threebets": 108,
-    "pct": 7.9
+    "opps": 1654,
+    "threebets": 121,
+    "pct": 7.3
    },
    "flop_cbet": {
-    "opps": 256,
-    "cbets": 173,
-    "pct": 67.6
+    "opps": 277,
+    "cbets": 188,
+    "pct": 67.9
    }
   },
   "unknown_buyin": {
@@ -165,41 +165,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 3,
-   "hours_scraped": 14.22,
-   "hands_exported": 316,
-   "hands_parsed_ok": 316,
-   "headers_ok": 316,
+   "streams_done": 4,
+   "hours_scraped": 19.38,
+   "hands_exported": 423,
+   "hands_parsed_ok": 423,
+   "headers_ok": 423,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 22.22,
+   "hands_per_video_hour": 21.83,
    "streets": {
-    "preflop_only": 180,
-    "flop": 136,
-    "turn": 93,
-    "river": 57
+    "preflop_only": 250,
+    "flop": 173,
+    "turn": 123,
+    "river": 73
    },
    "vpip": {
-    "player_hands": 1536,
-    "vpip": 458,
-    "pct": 29.8
+    "player_hands": 2196,
+    "vpip": 608,
+    "pct": 27.7
    },
    "rfi": {
-    "opps": 979,
-    "raises": 386,
-    "pct": 39.4
+    "opps": 1352,
+    "raises": 486,
+    "pct": 35.9
    },
    "threebet_vs_rfi": {
-    "opps": 620,
-    "threebets": 45,
-    "pct": 7.3
+    "opps": 915,
+    "threebets": 58,
+    "pct": 6.3
    },
    "flop_cbet": {
-    "opps": 144,
-    "cbets": 115,
-    "pct": 79.9
+    "opps": 165,
+    "cbets": 130,
+    "pct": 78.8
    }
   }
  },
@@ -523,12 +523,44 @@
     "T": 8589
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 33,
+   "video_id": "jFlh6-Oca4M",
+   "channel": "bestbetLIVE",
+   "tier": "live_mtt_low_mid",
+   "title": "RunGood PokerNews Power Stack Final Table $200K | October 25, 2026",
+   "hours": 5.16,
+   "hands_exported": 107,
+   "hands_parsed_ok": 107,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 22.7,
+   "rfi_pct": 26.8,
+   "threebet_pct": 4.4,
+   "flop_cbet_pct": 71.4,
+   "card_rank_counts": {
+    "2": 1969,
+    "3": 2442,
+    "4": 1750,
+    "5": 3563,
+    "6": 3531,
+    "7": 2831,
+    "8": 2761,
+    "9": 3405,
+    "A": 6258,
+    "J": 4041,
+    "K": 4727,
+    "Q": 5987,
+    "T": 5015
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 10,
- "hours_scraped": 40.03,
- "hands_exported": 842,
- "hands_parsed": 842,
+ "total_streams_done": 11,
+ "hours_scraped": 45.19,
+ "hands_exported": 949,
+ "hands_parsed": 949,
  "duplicate_card_count": 0
 }
