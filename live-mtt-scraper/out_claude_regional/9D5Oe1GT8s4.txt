@@ -1,0 +1,3694 @@
+PokerStars Hand #9D5Oe1GT8s4-0001: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 97s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BRYAN (2210000 in chips)
+Seat 2: SKYLER (1115000 in chips)
+Seat 3: JARED (1755000 in chips)
+Seat 4: HUGH (1530000 in chips)
+Seat 5: MICHAEL (3310000 in chips)
+Seat 6: BLAKE (4590000 in chips)
+BLAKE: posts the ante 50000
+MICHAEL: posts small blind 25000
+BLAKE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SKYLER [3s 3d]
+Dealt to JARED [7s 4h]
+Dealt to HUGH [Qh Qd]
+Dealt to MICHAEL [Jh 8d]
+Dealt to BLAKE [9d 5s]
+BRYAN: folds
+SKYLER: raises 105000 to 105000
+JARED: folds
+HUGH: raises 1530000 to 1530000 and is all-in
+MICHAEL: folds
+BLAKE: folds
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: BRYAN
+Seat 2: SKYLER showed [3s 3d]
+Seat 3: JARED showed [7s 4h]
+Seat 4: HUGH showed [Qh Qd]
+Seat 5: MICHAEL showed [Jh 8d]
+Seat 6: BLAKE showed [9d 5s]
+
+PokerStars Hand #9D5Oe1GT8s4-0002: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 196s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: SKYLER (1010000 in chips)
+Seat 2: JARED (1755000 in chips)
+Seat 3: HUGH (1760000 in chips)
+Seat 4: MICHAEL (3285000 in chips)
+Seat 5: BLAKE (4490000 in chips)
+Seat 6: BRYAN (2210000 in chips)
+BRYAN: posts the ante 50000
+BLAKE: posts small blind 25000
+BRYAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SKYLER [Qh 7c]
+Dealt to JARED [Qc 3c]
+Dealt to HUGH [Th 3h]
+Dealt to MICHAEL [Kc Qs]
+Dealt to BLAKE [9d 8c]
+Dealt to BRYAN [Ac 6c]
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: raises 125000 to 125000
+BLAKE: folds
+BRYAN: calls 75000
+*** FLOP *** [6d Ad 2d]
+BRYAN: checks
+MICHAEL: bets 75000
+BRYAN: calls 75000
+*** TURN *** [6d Ad 2d] [Kd]
+BRYAN: checks
+MICHAEL: bets 125000
+BRYAN: calls 125000
+BRYAN: checks
+MICHAEL: checks
+*** SUMMARY ***
+Board [6d Ad 2d Kd]
+Seat 1: SKYLER showed [Qh 7c]
+Seat 2: JARED showed [Qc 3c]
+Seat 3: HUGH showed [Th 3h]
+Seat 4: MICHAEL showed [Kc Qs]
+Seat 5: BLAKE showed [9d 8c]
+Seat 6: BRYAN showed [Ac 6c]
+
+PokerStars Hand #9D5Oe1GT8s4-0003: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 343s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: JARED (1755000 in chips)
+Seat 2: HUGH (1760000 in chips)
+Seat 3: MICHAEL (2960000 in chips)
+Seat 4: BLAKE (4465000 in chips)
+Seat 5: BRYAN (2560000 in chips)
+Seat 6: SKYLER (1010000 in chips)
+SKYLER: posts the ante 50000
+BRYAN: posts small blind 25000
+SKYLER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JARED [Kd 2c]
+Dealt to HUGH [Jc 7c]
+Dealt to MICHAEL [Ad 8h]
+Dealt to BLAKE [Tc 3h]
+Dealt to BRYAN [Qh 4h]
+Dealt to SKYLER [As Ac]
+JARED: folds
+HUGH: folds
+MICHAEL: raises 105000 to 105000
+BLAKE: folds
+BRYAN: folds
+SKYLER: raises 300000 to 300000
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Kd 2c]
+Seat 2: HUGH showed [Jc 7c]
+Seat 3: MICHAEL showed [Ad 8h]
+Seat 4: BLAKE showed [Tc 3h]
+Seat 5: BRYAN showed [Qh 4h]
+Seat 6: SKYLER showed [As Ac]
+
+PokerStars Hand #9D5Oe1GT8s4-0004: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 439s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (1760000 in chips)
+Seat 2: MICHAEL (2855000 in chips)
+Seat 3: BLAKE (4465000 in chips)
+Seat 4: BRYAN (2535000 in chips)
+Seat 5: SKYLER (1140000 in chips)
+Seat 6: JARED (1755000 in chips)
+JARED: posts the ante 50000
+SKYLER: posts small blind 25000
+JARED: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HUGH [Qd 7d]
+Dealt to MICHAEL [Th 2s]
+Dealt to BLAKE [Jh 9s]
+Dealt to BRYAN [5h 3c]
+Dealt to SKYLER [Kc 7c]
+Dealt to JARED [Ah 4d]
+HUGH: folds
+MICHAEL: folds
+BLAKE: raises 110000 to 110000
+BRYAN: folds
+SKYLER: folds
+JARED: calls 60000
+*** FLOP *** [7h 6h 6c]
+JARED: checks
+BLAKE: bets 100000
+JARED: calls 100000
+*** TURN *** [7h 6h 6c] [3d]
+JARED: checks
+BLAKE: checks
+BLAKE: bets 525000
+JARED: calls 525000
+*** RIVER *** [7h 6h 6c 3d] [Ac]
+*** SUMMARY ***
+Board [7h 6h 6c 3d Ac]
+Seat 1: HUGH showed [Qd 7d]
+Seat 2: MICHAEL showed [Th 2s]
+Seat 3: BLAKE showed [Jh 9s]
+Seat 4: BRYAN showed [5h 3c]
+Seat 5: SKYLER showed [Kc 7c]
+Seat 6: JARED showed [Ah 4d]
+
+PokerStars Hand #9D5Oe1GT8s4-0005: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 637s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: MICHAEL (2855000 in chips)
+Seat 2: BLAKE (3730000 in chips)
+Seat 3: BRYAN (2535000 in chips)
+Seat 4: SKYLER (1115000 in chips)
+Seat 5: JARED (2515000 in chips)
+Seat 6: HUGH (1760000 in chips)
+HUGH: posts the ante 50000
+JARED: posts small blind 25000
+HUGH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MICHAEL [8h 8d]
+Dealt to BLAKE [Jh 3c]
+Dealt to BRYAN [Ac 7d]
+Dealt to SKYLER [Kh 4c]
+Dealt to JARED [9h 8c]
+Dealt to HUGH [Qs 2h]
+MICHAEL: raises 100000 to 100000
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: folds
+*** SUMMARY ***
+Seat 1: MICHAEL showed [8h 8d]
+Seat 2: BLAKE showed [Jh 3c]
+Seat 3: BRYAN showed [Ac 7d]
+Seat 4: SKYLER showed [Kh 4c]
+Seat 5: JARED showed [9h 8c]
+Seat 6: HUGH showed [Qs 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0006: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 732s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BLAKE (3730000 in chips)
+Seat 2: BRYAN (2535000 in chips)
+Seat 3: SKYLER (1115000 in chips)
+Seat 4: JARED (2490000 in chips)
+Seat 5: HUGH (1660000 in chips)
+Seat 6: MICHAEL (2980000 in chips)
+MICHAEL: posts the ante 50000
+HUGH: posts small blind 25000
+MICHAEL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BLAKE [Jd 9s]
+Dealt to JARED [7d 5s]
+Dealt to HUGH [Kh Kc]
+Dealt to MICHAEL [8d 5c]
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: raises 150000 to 150000
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Jd 9s]
+Seat 2: BRYAN
+Seat 3: SKYLER
+Seat 4: JARED showed [7d 5s]
+Seat 5: HUGH showed [Kh Kc]
+Seat 6: MICHAEL showed [8d 5c]
+
+PokerStars Hand #9D5Oe1GT8s4-0007: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 809s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BRYAN (2535000 in chips)
+Seat 2: SKYLER (1115000 in chips)
+Seat 3: JARED (2490000 in chips)
+Seat 4: HUGH (1760000 in chips)
+Seat 5: MICHAEL (2880000 in chips)
+Seat 6: BLAKE (3730000 in chips)
+BLAKE: posts the ante 50000
+MICHAEL: posts small blind 25000
+BLAKE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BRYAN [4s 2s]
+Dealt to SKYLER [Th 3h]
+Dealt to JARED [Kh 2c]
+Dealt to HUGH [3d 3c]
+Dealt to MICHAEL [Ac 9c]
+Dealt to BLAKE [Ks Tc]
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: raises 125000 to 125000
+BLAKE: raises 300000 to 300000
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [4s 2s]
+Seat 2: SKYLER showed [Th 3h]
+Seat 3: JARED showed [Kh 2c]
+Seat 4: HUGH showed [3d 3c]
+Seat 5: MICHAEL showed [Ac 9c]
+Seat 6: BLAKE showed [Ks Tc]
+
+PokerStars Hand #9D5Oe1GT8s4-0008: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 920s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: SKYLER (1115000 in chips)
+Seat 2: JARED (2490000 in chips)
+Seat 3: HUGH (1760000 in chips)
+Seat 4: MICHAEL (2755000 in chips)
+Seat 5: BLAKE (3855000 in chips)
+Seat 6: BRYAN (2535000 in chips)
+BRYAN: posts the ante 50000
+BLAKE: posts small blind 25000
+BRYAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SKYLER [Ac 8d]
+Dealt to JARED [Th Td]
+Dealt to HUGH [Tc 8h]
+Dealt to MICHAEL [As 5d]
+Dealt to BLAKE [6c 2h]
+Dealt to BRYAN [Ad 8s]
+SKYLER: folds
+JARED: raises 100000 to 100000
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: calls 50000
+*** FLOP *** [7h 4d Ah]
+BRYAN: checks
+JARED: bets 125000
+BRYAN: calls 125000
+*** TURN *** [7h 4d Ah] [8c]
+BRYAN: checks
+JARED: checks
+BRYAN: bets 200000
+JARED: folds
+*** RIVER *** [7h 4d Ah 8c] [Qh]
+*** SUMMARY ***
+Board [7h 4d Ah 8c Qh]
+Seat 1: SKYLER showed [Ac 8d]
+Seat 2: JARED showed [Th Td]
+Seat 3: HUGH showed [Tc 8h]
+Seat 4: MICHAEL showed [As 5d]
+Seat 5: BLAKE showed [6c 2h]
+Seat 6: BRYAN showed [Ad 8s]
+
+PokerStars Hand #9D5Oe1GT8s4-0009: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 1126s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: JARED (2265000 in chips)
+Seat 2: HUGH (1760000 in chips)
+Seat 3: MICHAEL (2755000 in chips)
+Seat 4: BLAKE (3830000 in chips)
+Seat 5: BRYAN (2785000 in chips)
+Seat 6: SKYLER (1115000 in chips)
+SKYLER: posts the ante 50000
+BRYAN: posts small blind 25000
+SKYLER: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to JARED [6h 5c]
+Dealt to MICHAEL [Kd Jd]
+Dealt to BLAKE [Td 9s]
+Dealt to BRYAN [Ts 3h]
+Dealt to SKYLER [Qs Qh]
+JARED: folds
+HUGH: folds
+MICHAEL: raises 110000 to 110000
+BLAKE: calls 110000
+BRYAN: folds
+SKYLER: raises 1065000 to 1065000 and is all-in
+MICHAEL: folds
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: JARED showed [6h 5c]
+Seat 2: HUGH
+Seat 3: MICHAEL showed [Kd Jd]
+Seat 4: BLAKE showed [Td 9s]
+Seat 5: BRYAN showed [Ts 3h]
+Seat 6: SKYLER showed [Qs Qh]
+
+PokerStars Hand #9D5Oe1GT8s4-0010: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 1244s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (1760000 in chips)
+Seat 2: MICHAEL (2645000 in chips)
+Seat 3: BLAKE (3720000 in chips)
+Seat 4: BRYAN (2760000 in chips)
+Seat 5: SKYLER (1360000 in chips)
+Seat 6: JARED (2265000 in chips)
+JARED: posts the ante 50000
+SKYLER: posts small blind 25000
+JARED: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HUGH [Qh Th]
+Dealt to MICHAEL [Jh Ts]
+Dealt to BLAKE [As 9h]
+Dealt to BRYAN [Ah Tc]
+Dealt to SKYLER [3c 2d]
+Dealt to JARED [Ks 8h]
+HUGH: folds
+MICHAEL: folds
+BLAKE: raises 110000 to 110000
+BRYAN: raises 365000 to 365000
+SKYLER: folds
+JARED: folds
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: HUGH showed [Qh Th]
+Seat 2: MICHAEL showed [Jh Ts]
+Seat 3: BLAKE showed [As 9h]
+Seat 4: BRYAN showed [Ah Tc]
+Seat 5: SKYLER showed [3c 2d]
+Seat 6: JARED showed [Ks 8h]
+
+PokerStars Hand #9D5Oe1GT8s4-0011: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 1347s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: MICHAEL (2645000 in chips)
+Seat 2: BLAKE (3610000 in chips)
+Seat 3: BRYAN (2995000 in chips)
+Seat 4: SKYLER (1335000 in chips)
+Seat 5: JARED (2165000 in chips)
+Seat 6: HUGH (1760000 in chips)
+HUGH: posts the ante 50000
+JARED: posts small blind 25000
+HUGH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MICHAEL [Ad 3h]
+Dealt to BRYAN [9s 9h]
+Dealt to SKYLER [Ac Qs]
+Dealt to JARED [8d 3c]
+Dealt to HUGH [Tc 6h]
+MICHAEL: folds
+BLAKE: folds
+BRYAN: raises 110000 to 110000
+SKYLER: raises 305000 to 305000
+JARED: folds
+HUGH: folds
+BRYAN: raises 2995000 to 2995000 and is all-in
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: MICHAEL showed [Ad 3h]
+Seat 2: BLAKE
+Seat 3: BRYAN showed [9s 9h]
+Seat 4: SKYLER showed [Ac Qs]
+Seat 5: JARED showed [8d 3c]
+Seat 6: HUGH showed [Tc 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0012: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 1554s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BLAKE (3610000 in chips)
+Seat 2: BRYAN (3425000 in chips)
+Seat 3: SKYLER (1030000 in chips)
+Seat 4: JARED (2140000 in chips)
+Seat 5: HUGH (1660000 in chips)
+Seat 6: MICHAEL (2645000 in chips)
+MICHAEL: posts the ante 50000
+HUGH: posts small blind 25000
+MICHAEL: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to BLAKE [6s 5s]
+Dealt to BRYAN [8d 2c]
+Dealt to JARED [Kc Jd]
+Dealt to HUGH [6c 4c]
+Dealt to MICHAEL [8c 3c]
+BLAKE: folds
+BRYAN: folds
+SKYLER: raises 105000 to 105000
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [6s 5s]
+Seat 2: BRYAN showed [8d 2c]
+Seat 3: SKYLER
+Seat 4: JARED showed [Kc Jd]
+Seat 5: HUGH showed [6c 4c]
+Seat 6: MICHAEL showed [8c 3c]
+
+PokerStars Hand #9D5Oe1GT8s4-0013: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 1629s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BRYAN (3425000 in chips)
+Seat 2: SKYLER (1155000 in chips)
+Seat 3: JARED (2140000 in chips)
+Seat 4: HUGH (1635000 in chips)
+Seat 5: MICHAEL (2545000 in chips)
+Seat 6: BLAKE (3610000 in chips)
+BLAKE: posts the ante 50000
+MICHAEL: posts small blind 25000
+BLAKE: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SKYLER [Qd 7h]
+Dealt to JARED [Kc 6h]
+Dealt to HUGH [9c 8c]
+Dealt to MICHAEL [3c 2d]
+Dealt to BLAKE [Ks Qh]
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: BRYAN
+Seat 2: SKYLER showed [Qd 7h]
+Seat 3: JARED showed [Kc 6h]
+Seat 4: HUGH showed [9c 8c]
+Seat 5: MICHAEL showed [3c 2d]
+Seat 6: BLAKE showed [Ks Qh]
+
+PokerStars Hand #9D5Oe1GT8s4-0014: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 1704s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: SKYLER (1155000 in chips)
+Seat 2: JARED (2140000 in chips)
+Seat 3: HUGH (1635000 in chips)
+Seat 4: MICHAEL (2520000 in chips)
+Seat 5: BLAKE (3635000 in chips)
+Seat 6: BRYAN (3425000 in chips)
+BRYAN: posts the ante 50000
+BLAKE: posts small blind 25000
+BRYAN: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to SKYLER [Kd Qd]
+Dealt to JARED [3s 2s]
+Dealt to HUGH [Ad 8d]
+Dealt to MICHAEL [9h 3c]
+Dealt to BRYAN [Qs Jd]
+SKYLER: raises 105000 to 105000
+JARED: folds
+HUGH: calls 105000
+MICHAEL: folds
+BLAKE: folds
+BRYAN: calls 55000
+*** FLOP *** [Ah Td 3h]
+BRYAN: checks
+SKYLER: bets 110000
+HUGH: calls 110000
+BRYAN: calls 110000
+*** TURN *** [Ah Td 3h] [Kc]
+BRYAN: checks
+SKYLER: checks
+HUGH: bets 275000
+BRYAN: calls 275000
+SKYLER: folds
+BRYAN: checks
+HUGH: checks
+*** SUMMARY ***
+Board [Ah Td 3h Kc]
+Seat 1: SKYLER showed [Kd Qd]
+Seat 2: JARED showed [3s 2s]
+Seat 3: HUGH showed [Ad 8d]
+Seat 4: MICHAEL showed [9h 3c]
+Seat 5: BLAKE
+Seat 6: BRYAN showed [Qs Jd]
+
+PokerStars Hand #9D5Oe1GT8s4-0015: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 2184s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (1145000 in chips)
+Seat 2: MICHAEL (2520000 in chips)
+Seat 3: BLAKE (3360000 in chips)
+Seat 4: BRYAN (4130000 in chips)
+Seat 5: SKYLER (1315000 in chips)
+Seat 6: JARED (2040000 in chips)
+JARED: posts the ante 50000
+SKYLER: posts small blind 25000
+JARED: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to HUGH [Jd 9c]
+Dealt to MICHAEL [Qc 8c]
+Dealt to BLAKE [Ah 3h]
+Dealt to BRYAN [9s 2d]
+Dealt to SKYLER [8s 4c]
+Dealt to JARED [Ac Qd]
+HUGH: folds
+MICHAEL: folds
+BLAKE: raises 110000 to 110000
+BRYAN: folds
+SKYLER: folds
+JARED: raises 325000 to 325000
+BLAKE: raises 725000 to 725000
+JARED: raises 1990000 to 1990000 and is all-in
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: HUGH showed [Jd 9c]
+Seat 2: MICHAEL showed [Qc 8c]
+Seat 3: BLAKE showed [Ah 3h]
+Seat 4: BRYAN showed [9s 2d]
+Seat 5: SKYLER showed [8s 4c]
+Seat 6: JARED showed [Ac Qd]
+
+PokerStars Hand #9D5Oe1GT8s4-0016: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (25000/50000) - video 2374s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: MICHAEL (2520000 in chips)
+Seat 2: BLAKE (2635000 in chips)
+Seat 3: BRYAN (4130000 in chips)
+Seat 4: SKYLER (1290000 in chips)
+Seat 5: JARED (2790000 in chips)
+Seat 6: HUGH (1145000 in chips)
+HUGH: posts the ante 50000
+JARED: posts small blind 25000
+HUGH: posts big blind 50000
+*** HOLE CARDS ***
+Dealt to MICHAEL [7c 6c]
+Dealt to BLAKE [Tc 7d]
+Dealt to BRYAN [Ac Th]
+Dealt to SKYLER [Ah Js]
+Dealt to JARED [Kh 8h]
+Dealt to HUGH [Qh 2c]
+MICHAEL: raises 110000 to 110000
+BLAKE: folds
+BRYAN: raises 360000 to 360000
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: MICHAEL showed [7c 6c]
+Seat 2: BLAKE showed [Tc 7d]
+Seat 3: BRYAN showed [Ac Th]
+Seat 4: SKYLER showed [Ah Js]
+Seat 5: JARED showed [Kh 8h]
+Seat 6: HUGH showed [Qh 2c]
+
+PokerStars Hand #9D5Oe1GT8s4-0017: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 3183s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: JARED (2765000 in chips)
+Seat 2: HUGH (1020000 in chips)
+Seat 3: MICHAEL (2340000 in chips)
+Seat 4: BLAKE (2575000 in chips)
+Seat 5: BRYAN (4625000 in chips)
+Seat 6: SKYLER (1185000 in chips)
+SKYLER: posts the ante 60000
+BRYAN: posts small blind 30000
+SKYLER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JARED [Ad 7h]
+Dealt to HUGH [Kh 2c]
+Dealt to MICHAEL [9d 6d]
+Dealt to BLAKE [Ks 2h]
+Dealt to BRYAN [9h 4d]
+Dealt to SKYLER [Jh 6h]
+JARED: raises 120000 to 120000
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: folds
+SKYLER: calls 60000
+*** FLOP *** [2s 8s Qs]
+SKYLER: checks
+JARED: bets 150000
+SKYLER: folds
+*** SUMMARY ***
+Board [2s 8s Qs]
+Seat 1: JARED showed [Ad 7h]
+Seat 2: HUGH showed [Kh 2c]
+Seat 3: MICHAEL showed [9d 6d]
+Seat 4: BLAKE showed [Ks 2h]
+Seat 5: BRYAN showed [9h 4d]
+Seat 6: SKYLER showed [Jh 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0018: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 3316s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (1020000 in chips)
+Seat 2: MICHAEL (2340000 in chips)
+Seat 3: BLAKE (2575000 in chips)
+Seat 4: BRYAN (4595000 in chips)
+Seat 5: SKYLER (1005000 in chips)
+Seat 6: JARED (2975000 in chips)
+JARED: posts the ante 60000
+SKYLER: posts small blind 30000
+JARED: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HUGH [Kd 3c]
+Dealt to MICHAEL [Ad Tc]
+Dealt to BLAKE [9d 4c]
+Dealt to BRYAN [Th 8c]
+Dealt to SKYLER [6h 3d]
+Dealt to JARED [9h 2h]
+HUGH: folds
+MICHAEL: raises 120000 to 120000
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: HUGH showed [Kd 3c]
+Seat 2: MICHAEL showed [Ad Tc]
+Seat 3: BLAKE showed [9d 4c]
+Seat 4: BRYAN showed [Th 8c]
+Seat 5: SKYLER showed [6h 3d]
+Seat 6: JARED showed [9h 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0019: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 3367s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: MICHAEL (2490000 in chips)
+Seat 2: BLAKE (2575000 in chips)
+Seat 3: BRYAN (4595000 in chips)
+Seat 4: SKYLER (975000 in chips)
+Seat 5: JARED (2855000 in chips)
+Seat 6: HUGH (1020000 in chips)
+HUGH: posts the ante 60000
+JARED: posts small blind 30000
+HUGH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MICHAEL [8s 8c]
+Dealt to BLAKE [Td 5d]
+Dealt to BRYAN [Kd 7s]
+Dealt to SKYLER [Qh Tc]
+Dealt to JARED [Jd 7d]
+Dealt to HUGH [9s 2h]
+MICHAEL: raises 120000 to 120000
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: folds
+*** SUMMARY ***
+Seat 1: MICHAEL showed [8s 8c]
+Seat 2: BLAKE showed [Td 5d]
+Seat 3: BRYAN showed [Kd 7s]
+Seat 4: SKYLER showed [Qh Tc]
+Seat 5: JARED showed [Jd 7d]
+Seat 6: HUGH showed [9s 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0020: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 3429s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BLAKE (2575000 in chips)
+Seat 2: BRYAN (4595000 in chips)
+Seat 3: SKYLER (975000 in chips)
+Seat 4: JARED (2825000 in chips)
+Seat 5: HUGH (900000 in chips)
+Seat 6: MICHAEL (2640000 in chips)
+MICHAEL: posts the ante 60000
+HUGH: posts small blind 30000
+MICHAEL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BLAKE [8s 8d]
+Dealt to BRYAN [Kh 2c]
+Dealt to SKYLER [Js 7d]
+Dealt to JARED [Qs 4h]
+Dealt to HUGH [Jd 8h]
+Dealt to MICHAEL [9h 5d]
+BLAKE: raises 130000 to 130000
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [8s 8d]
+Seat 2: BRYAN showed [Kh 2c]
+Seat 3: SKYLER showed [Js 7d]
+Seat 4: JARED showed [Qs 4h]
+Seat 5: HUGH showed [Jd 8h]
+Seat 6: MICHAEL showed [9h 5d]
+
+PokerStars Hand #9D5Oe1GT8s4-0021: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 3508s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BRYAN (4595000 in chips)
+Seat 2: SKYLER (975000 in chips)
+Seat 3: JARED (2825000 in chips)
+Seat 4: HUGH (870000 in chips)
+Seat 5: MICHAEL (2520000 in chips)
+Seat 6: BLAKE (2725000 in chips)
+BLAKE: posts the ante 60000
+MICHAEL: posts small blind 30000
+BLAKE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SKYLER [7h 5s]
+Dealt to JARED [4s 3h]
+Dealt to HUGH [Ts Tc]
+Dealt to MICHAEL [Ac 5d]
+Dealt to BLAKE [3s 2d]
+BRYAN: raises 135000 to 135000
+SKYLER: folds
+JARED: folds
+HUGH: calls 135000
+MICHAEL: calls 105000
+BLAKE: calls 75000
+*** FLOP *** [Kh 5h 2c]
+MICHAEL: checks
+BLAKE: checks
+BRYAN: checks
+HUGH: checks
+*** TURN *** [Kh 5h 2c] [4h]
+MICHAEL: checks
+BLAKE: bets 250000
+BRYAN: calls 250000
+HUGH: folds
+MICHAEL: folds
+*** RIVER *** [Kh 5h 2c 4h] [6h]
+BLAKE: checks
+BRYAN: bets 750000
+BLAKE: folds
+*** SUMMARY ***
+Board [Kh 5h 2c 4h 6h]
+Seat 1: BRYAN
+Seat 2: SKYLER showed [7h 5s]
+Seat 3: JARED showed [4s 3h]
+Seat 4: HUGH showed [Ts Tc]
+Seat 5: MICHAEL showed [Ac 5d]
+Seat 6: BLAKE showed [3s 2d]
+
+PokerStars Hand #9D5Oe1GT8s4-0022: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 3855s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: SKYLER (975000 in chips)
+Seat 2: JARED (2825000 in chips)
+Seat 3: HUGH (735000 in chips)
+Seat 4: MICHAEL (2385000 in chips)
+Seat 5: BLAKE (2280000 in chips)
+Seat 6: BRYAN (5310000 in chips)
+BRYAN: posts the ante 60000
+BLAKE: posts small blind 30000
+BRYAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SKYLER [Jd 6c]
+Dealt to JARED [Qc 2c]
+Dealt to HUGH [Kh 4c]
+Dealt to MICHAEL [Qh 5s]
+Dealt to BLAKE [As 9h]
+Dealt to BRYAN [5h 3c]
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+BLAKE: calls 30000
+BRYAN: checks
+*** FLOP *** [2h 8c Th]
+BLAKE: checks
+BRYAN: checks
+BLAKE: bets 75000
+BRYAN: folds
+*** TURN *** [2h 8c Th] [9s]
+*** SUMMARY ***
+Board [2h 8c Th 9s]
+Seat 1: SKYLER showed [Jd 6c]
+Seat 2: JARED showed [Qc 2c]
+Seat 3: HUGH showed [Kh 4c]
+Seat 4: MICHAEL showed [Qh 5s]
+Seat 5: BLAKE showed [As 9h]
+Seat 6: BRYAN showed [5h 3c]
+
+PokerStars Hand #9D5Oe1GT8s4-0023: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 3966s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: JARED (2825000 in chips)
+Seat 2: HUGH (735000 in chips)
+Seat 3: MICHAEL (2385000 in chips)
+Seat 4: BLAKE (2400000 in chips)
+Seat 5: BRYAN (5190000 in chips)
+Seat 6: SKYLER (975000 in chips)
+SKYLER: posts the ante 60000
+BRYAN: posts small blind 30000
+SKYLER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JARED [9s 3c]
+Dealt to HUGH [Ks Ts]
+Dealt to MICHAEL [5h 3d]
+Dealt to BLAKE [Js 7s]
+Dealt to BRYAN [Jh 2d]
+Dealt to SKYLER [Tc 7d]
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+BLAKE: raises 140000 to 140000
+BRYAN: folds
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: JARED showed [9s 3c]
+Seat 2: HUGH showed [Ks Ts]
+Seat 3: MICHAEL showed [5h 3d]
+Seat 4: BLAKE showed [Js 7s]
+Seat 5: BRYAN showed [Jh 2d]
+Seat 6: SKYLER showed [Tc 7d]
+
+PokerStars Hand #9D5Oe1GT8s4-0024: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 4093s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (735000 in chips)
+Seat 2: MICHAEL (2385000 in chips)
+Seat 3: BLAKE (2550000 in chips)
+Seat 4: BRYAN (5160000 in chips)
+Seat 5: SKYLER (855000 in chips)
+Seat 6: JARED (2825000 in chips)
+JARED: posts the ante 60000
+SKYLER: posts small blind 30000
+JARED: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HUGH [Jh Jd]
+Dealt to MICHAEL [Jc 2d]
+Dealt to BLAKE [Ad 8c]
+Dealt to BRYAN [Qh 5h]
+Dealt to SKYLER [8s 5c]
+Dealt to JARED [7s 6d]
+HUGH: raises 735000 to 735000 and is all-in
+MICHAEL: folds
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: HUGH showed [Jh Jd]
+Seat 2: MICHAEL showed [Jc 2d]
+Seat 3: BLAKE showed [Ad 8c]
+Seat 4: BRYAN showed [Qh 5h]
+Seat 5: SKYLER showed [8s 5c]
+Seat 6: JARED showed [7s 6d]
+
+PokerStars Hand #9D5Oe1GT8s4-0025: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 4152s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: MICHAEL (2385000 in chips)
+Seat 2: BLAKE (2550000 in chips)
+Seat 3: BRYAN (5160000 in chips)
+Seat 4: SKYLER (825000 in chips)
+Seat 5: JARED (2705000 in chips)
+Seat 6: HUGH (885000 in chips)
+HUGH: posts the ante 60000
+JARED: posts small blind 30000
+HUGH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MICHAEL [Qs Jd]
+Dealt to BLAKE [Qc 7c]
+Dealt to HUGH [9s 4s]
+MICHAEL: raises 120000 to 120000
+BLAKE: folds
+BRYAN: raises 400000 to 400000
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: MICHAEL showed [Qs Jd]
+Seat 2: BLAKE showed [Qc 7c]
+Seat 3: BRYAN
+Seat 4: SKYLER
+Seat 5: JARED
+Seat 6: HUGH showed [9s 4s]
+
+PokerStars Hand #9D5Oe1GT8s4-0026: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 4262s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BLAKE (2550000 in chips)
+Seat 2: BRYAN (5430000 in chips)
+Seat 3: SKYLER (825000 in chips)
+Seat 4: JARED (2675000 in chips)
+Seat 5: HUGH (765000 in chips)
+Seat 6: MICHAEL (2265000 in chips)
+MICHAEL: posts the ante 60000
+HUGH: posts small blind 30000
+MICHAEL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BLAKE [9s 7s]
+Dealt to BRYAN [8s 6s]
+Dealt to SKYLER [Th 3c]
+Dealt to JARED [Qc Tc]
+Dealt to HUGH [6d 6c]
+Dealt to MICHAEL [Kc 4h]
+BLAKE: folds
+BRYAN: raises 120000 to 120000
+SKYLER: folds
+JARED: calls 120000
+HUGH: calls 90000
+MICHAEL: calls 60000
+*** FLOP *** [Td 5c 4d]
+HUGH: checks
+MICHAEL: checks
+BRYAN: checks
+JARED: bets 300000
+HUGH: raises 645000 to 645000 and is all-in
+MICHAEL: folds
+BRYAN: folds
+JARED: calls 345000
+*** TURN *** [Td 5c 4d] [5d]
+*** RIVER *** [Td 5c 4d 5d] [Kd]
+*** SUMMARY ***
+Board [Td 5c 4d 5d Kd]
+Seat 1: BLAKE showed [9s 7s]
+Seat 2: BRYAN showed [8s 6s]
+Seat 3: SKYLER showed [Th 3c]
+Seat 4: JARED showed [Qc Tc]
+Seat 5: HUGH showed [6d 6c]
+Seat 6: MICHAEL showed [Kc 4h]
+
+PokerStars Hand #9D5Oe1GT8s4-0027: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 4547s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BRYAN (5310000 in chips)
+Seat 2: SKYLER (825000 in chips)
+Seat 3: JARED (1910000 in chips)
+Seat 4: HUGH (1830000 in chips)
+Seat 5: MICHAEL (2085000 in chips)
+Seat 6: BLAKE (2550000 in chips)
+BLAKE: posts the ante 60000
+MICHAEL: posts small blind 30000
+BLAKE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRYAN [9d 6d]
+Dealt to SKYLER [Js 7d]
+Dealt to JARED [5h 3d]
+Dealt to HUGH [Jh Td]
+Dealt to MICHAEL [Ac 9h]
+Dealt to BLAKE [Th Tc]
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: raises 160000 to 160000
+BLAKE: calls 100000
+*** FLOP *** [4s 2d Qd]
+MICHAEL: bets 200000
+BLAKE: calls 200000
+*** TURN *** [4s 2d Qd] [2c]
+MICHAEL: checks
+BLAKE: checks
+*** RIVER *** [4s 2d Qd 2c] [4d]
+*** SUMMARY ***
+Board [4s 2d Qd 2c 4d]
+Seat 1: BRYAN showed [9d 6d]
+Seat 2: SKYLER showed [Js 7d]
+Seat 3: JARED showed [5h 3d]
+Seat 4: HUGH showed [Jh Td]
+Seat 5: MICHAEL showed [Ac 9h]
+Seat 6: BLAKE showed [Th Tc]
+
+PokerStars Hand #9D5Oe1GT8s4-0028: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 4875s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: JARED (1910000 in chips)
+Seat 2: HUGH (1830000 in chips)
+Seat 3: MICHAEL (1725000 in chips)
+Seat 4: BLAKE (2880000 in chips)
+Seat 5: BRYAN (5125000 in chips)
+Seat 6: SKYLER (1040000 in chips)
+SKYLER: posts the ante 60000
+BRYAN: posts small blind 30000
+SKYLER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JARED [Ts 9c]
+Dealt to HUGH [Ah 4s]
+Dealt to MICHAEL [As Th]
+Dealt to BLAKE [Ad 8c]
+Dealt to BRYAN [8s 2d]
+Dealt to SKYLER [5s 3h]
+JARED: folds
+HUGH: folds
+MICHAEL: raises 130000 to 130000
+BLAKE: raises 300000 to 300000
+BRYAN: folds
+SKYLER: folds
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Ts 9c]
+Seat 2: HUGH showed [Ah 4s]
+Seat 3: MICHAEL showed [As Th]
+Seat 4: BLAKE showed [Ad 8c]
+Seat 5: BRYAN showed [8s 2d]
+Seat 6: SKYLER showed [5s 3h]
+
+PokerStars Hand #9D5Oe1GT8s4-0029: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 5005s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (1830000 in chips)
+Seat 2: MICHAEL (1595000 in chips)
+Seat 3: BLAKE (3160000 in chips)
+Seat 4: BRYAN (5095000 in chips)
+Seat 5: SKYLER (920000 in chips)
+Seat 6: JARED (1910000 in chips)
+JARED: posts the ante 60000
+SKYLER: posts small blind 30000
+JARED: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HUGH [8h 4s]
+Dealt to MICHAEL [As 4c]
+Dealt to BLAKE [Kh Jc]
+Dealt to BRYAN [Qh Jh]
+Dealt to SKYLER [6d 2h]
+Dealt to JARED [Qs 5d]
+HUGH: folds
+MICHAEL: folds
+BLAKE: raises 130000 to 130000
+BRYAN: calls 130000
+SKYLER: folds
+JARED: folds
+*** FLOP *** [Qd 2d Ac]
+BLAKE: bets 110000
+BRYAN: calls 110000
+*** TURN *** [Qd 2d Ac] [Td]
+BLAKE: bets 225000
+BRYAN: folds
+*** SUMMARY ***
+Board [Qd 2d Ac Td]
+Seat 1: HUGH showed [8h 4s]
+Seat 2: MICHAEL showed [As 4c]
+Seat 3: BLAKE showed [Kh Jc]
+Seat 4: BRYAN showed [Qh Jh]
+Seat 5: SKYLER showed [6d 2h]
+Seat 6: JARED showed [Qs 5d]
+
+PokerStars Hand #9D5Oe1GT8s4-0030: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 5473s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BLAKE (3550000 in chips)
+Seat 2: BRYAN (4855000 in chips)
+Seat 3: SKYLER (890000 in chips)
+Seat 4: JARED (2610000 in chips)
+Seat 5: HUGH (1010000 in chips)
+Seat 6: MICHAEL (1595000 in chips)
+MICHAEL: posts the ante 60000
+HUGH: posts small blind 30000
+MICHAEL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qd 6c]
+Dealt to BRYAN [5h 3c]
+Dealt to SKYLER [Ac 6d]
+Dealt to JARED [9d 4s]
+Dealt to HUGH [Jh 9c]
+Dealt to MICHAEL [7h 6h]
+BLAKE: folds
+BRYAN: folds
+SKYLER: raises 890000 to 890000 and is all-in
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Qd 6c]
+Seat 2: BRYAN showed [5h 3c]
+Seat 3: SKYLER showed [Ac 6d]
+Seat 4: JARED showed [9d 4s]
+Seat 5: HUGH showed [Jh 9c]
+Seat 6: MICHAEL showed [7h 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0031: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 5553s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BRYAN (4855000 in chips)
+Seat 2: SKYLER (1040000 in chips)
+Seat 3: JARED (2610000 in chips)
+Seat 4: HUGH (980000 in chips)
+Seat 5: MICHAEL (1475000 in chips)
+Seat 6: BLAKE (3550000 in chips)
+BLAKE: posts the ante 60000
+MICHAEL: posts small blind 30000
+BLAKE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRYAN [Ts 2h]
+Dealt to SKYLER [3d 3c]
+Dealt to JARED [8h 4h]
+Dealt to HUGH [Ah Ac]
+Dealt to MICHAEL [Qh 7d]
+Dealt to BLAKE [2d 2c]
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+HUGH: raises 225000 to 225000
+MICHAEL: folds
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [Ts 2h]
+Seat 2: SKYLER showed [3d 3c]
+Seat 3: JARED showed [8h 4h]
+Seat 4: HUGH showed [Ah Ac]
+Seat 5: MICHAEL showed [Qh 7d]
+Seat 6: BLAKE showed [2d 2c]
+
+PokerStars Hand #9D5Oe1GT8s4-0032: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 5668s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: SKYLER (1040000 in chips)
+Seat 2: JARED (2610000 in chips)
+Seat 3: HUGH (1130000 in chips)
+Seat 4: MICHAEL (1445000 in chips)
+Seat 5: BLAKE (3430000 in chips)
+Seat 6: BRYAN (4855000 in chips)
+BRYAN: posts the ante 60000
+BLAKE: posts small blind 30000
+BRYAN: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to SKYLER [8s 5d]
+Dealt to JARED [9h 2h]
+Dealt to HUGH [Qh 8d]
+Dealt to MICHAEL [9s 3d]
+Dealt to BLAKE [Jh 6c]
+Dealt to BRYAN [Ks 7d]
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+BLAKE: calls 30000
+BRYAN: checks
+*** FLOP *** [Jd 6s 9d]
+BLAKE: bets 80000
+BRYAN: folds
+*** SUMMARY ***
+Board [Jd 6s 9d]
+Seat 1: SKYLER showed [8s 5d]
+Seat 2: JARED showed [9h 2h]
+Seat 3: HUGH showed [Qh 8d]
+Seat 4: MICHAEL showed [9s 3d]
+Seat 5: BLAKE showed [Jh 6c]
+Seat 6: BRYAN showed [Ks 7d]
+
+PokerStars Hand #9D5Oe1GT8s4-0033: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 5784s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: JARED (2610000 in chips)
+Seat 2: HUGH (1130000 in chips)
+Seat 3: MICHAEL (1445000 in chips)
+Seat 4: BLAKE (3550000 in chips)
+Seat 5: BRYAN (4735000 in chips)
+Seat 6: SKYLER (1040000 in chips)
+SKYLER: posts the ante 60000
+BRYAN: posts small blind 30000
+SKYLER: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to JARED [Qd 5h]
+Dealt to HUGH [Kh 6h]
+Dealt to MICHAEL [9c 7h]
+Dealt to BLAKE [7c 4c]
+Dealt to BRYAN [Qc 3s]
+Dealt to SKYLER [Kc Jd]
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: raises 160000 to 160000
+SKYLER: calls 100000
+*** FLOP *** [Td 9h Kd]
+BRYAN: bets 90000
+SKYLER: calls 90000
+*** TURN *** [Td 9h Kd] [9d]
+BRYAN: checks
+SKYLER: checks
+SKYLER: bets 730000 and is all-in
+BRYAN: folds
+*** SUMMARY ***
+Board [Td 9h Kd 9d]
+Seat 1: JARED showed [Qd 5h]
+Seat 2: HUGH showed [Kh 6h]
+Seat 3: MICHAEL showed [9c 7h]
+Seat 4: BLAKE showed [7c 4c]
+Seat 5: BRYAN showed [Qc 3s]
+Seat 6: SKYLER showed [Kc Jd]
+
+PokerStars Hand #9D5Oe1GT8s4-0034: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 6049s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (1130000 in chips)
+Seat 2: MICHAEL (1445000 in chips)
+Seat 3: BLAKE (3550000 in chips)
+Seat 4: BRYAN (4485000 in chips)
+Seat 5: SKYLER (1290000 in chips)
+Seat 6: JARED (2610000 in chips)
+JARED: posts the ante 60000
+SKYLER: posts small blind 30000
+JARED: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to HUGH [7h 6d]
+Dealt to MICHAEL [8h 7s]
+Dealt to BLAKE [Js 2h]
+Dealt to BRYAN [Kc 4h]
+Dealt to SKYLER [8s 5d]
+Dealt to JARED [Ks Qh]
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: raises 120000 to 120000
+SKYLER: folds
+JARED: calls 60000
+*** FLOP *** [6h Ad 8d]
+JARED: checks
+BRYAN: bets 100000
+JARED: calls 100000
+*** TURN *** [6h Ad 8d] [4c]
+JARED: checks
+BRYAN: checks
+JARED: bets 330000
+BRYAN: folds
+*** RIVER *** [6h Ad 8d 4c] [Qs]
+*** SUMMARY ***
+Board [6h Ad 8d 4c Qs]
+Seat 1: HUGH showed [7h 6d]
+Seat 2: MICHAEL showed [8h 7s]
+Seat 3: BLAKE showed [Js 2h]
+Seat 4: BRYAN showed [Kc 4h]
+Seat 5: SKYLER showed [8s 5d]
+Seat 6: JARED showed [Ks Qh]
+
+PokerStars Hand #9D5Oe1GT8s4-0035: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 6246s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: MICHAEL (1445000 in chips)
+Seat 2: BLAKE (3550000 in chips)
+Seat 3: BRYAN (4265000 in chips)
+Seat 4: SKYLER (1295000 in chips)
+Seat 5: JARED (2860000 in chips)
+Seat 6: HUGH (1130000 in chips)
+HUGH: posts the ante 60000
+JARED: posts small blind 30000
+HUGH: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to MICHAEL [Jd 5c]
+Dealt to BLAKE [6d 4c]
+Dealt to BRYAN [As 5d]
+Dealt to SKYLER [7h 7c]
+Dealt to JARED [Kd Qc]
+Dealt to HUGH [8d 4h]
+MICHAEL: folds
+BLAKE: folds
+BRYAN: raises 120000 to 120000
+SKYLER: raises 1295000 to 1295000 and is all-in
+JARED: folds
+HUGH: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: MICHAEL showed [Jd 5c]
+Seat 2: BLAKE showed [6d 4c]
+Seat 3: BRYAN showed [As 5d]
+Seat 4: SKYLER showed [7h 7c]
+Seat 5: JARED showed [Kd Qc]
+Seat 6: HUGH showed [8d 4h]
+
+PokerStars Hand #9D5Oe1GT8s4-0036: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 6381s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BLAKE (3550000 in chips)
+Seat 2: BRYAN (4145000 in chips)
+Seat 3: SKYLER (1565000 in chips)
+Seat 4: JARED (2830000 in chips)
+Seat 5: HUGH (1010000 in chips)
+Seat 6: MICHAEL (1445000 in chips)
+MICHAEL: posts the ante 60000
+HUGH: posts small blind 30000
+MICHAEL: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BLAKE [9c 2c]
+Dealt to BRYAN [Qh Td]
+Dealt to SKYLER [7s 2s]
+Dealt to JARED [Tc 4s]
+Dealt to HUGH [Kd 7h]
+Dealt to MICHAEL [Ah 2d]
+BLAKE: folds
+BRYAN: raises 125000 to 125000
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: calls 65000
+*** FLOP *** [6h 7d Js]
+MICHAEL: checks
+BRYAN: bets 200000
+MICHAEL: folds
+*** SUMMARY ***
+Board [6h 7d Js]
+Seat 1: BLAKE showed [9c 2c]
+Seat 2: BRYAN showed [Qh Td]
+Seat 3: SKYLER showed [7s 2s]
+Seat 4: JARED showed [Tc 4s]
+Seat 5: HUGH showed [Kd 7h]
+Seat 6: MICHAEL showed [Ah 2d]
+
+PokerStars Hand #9D5Oe1GT8s4-0037: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (30000/60000) - video 6501s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BRYAN (4360000 in chips)
+Seat 2: SKYLER (1565000 in chips)
+Seat 3: JARED (2830000 in chips)
+Seat 4: HUGH (980000 in chips)
+Seat 5: MICHAEL (1260000 in chips)
+Seat 6: BLAKE (3550000 in chips)
+BLAKE: posts the ante 60000
+MICHAEL: posts small blind 30000
+BLAKE: posts big blind 60000
+*** HOLE CARDS ***
+Dealt to BRYAN [Ah Kc]
+Dealt to SKYLER [Qc Jh]
+Dealt to JARED [8h 4c]
+Dealt to HUGH [Js 6s]
+Dealt to MICHAEL [9h 5c]
+Dealt to BLAKE [Tc 6h]
+BRYAN: raises 130000 to 130000
+SKYLER: folds
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [Ah Kc]
+Seat 2: SKYLER showed [Qc Jh]
+Seat 3: JARED showed [8h 4c]
+Seat 4: HUGH showed [Js 6s]
+Seat 5: MICHAEL showed [9h 5c]
+Seat 6: BLAKE showed [Tc 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0038: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 7544s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: SKYLER (1565000 in chips)
+Seat 2: JARED (2830000 in chips)
+Seat 3: HUGH (980000 in chips)
+Seat 4: MICHAEL (1230000 in chips)
+Seat 5: BLAKE (3430000 in chips)
+Seat 6: BRYAN (4510000 in chips)
+BRYAN: posts the ante 80000
+BLAKE: posts small blind 40000
+BRYAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SKYLER [Th 7d]
+Dealt to JARED [Qd Jc]
+Dealt to HUGH [Jd 2s]
+Dealt to MICHAEL [Td 2c]
+Dealt to BLAKE [As 7c]
+Dealt to BRYAN [Ts 3c]
+SKYLER: folds
+JARED: raises 160000 to 160000
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: SKYLER showed [Th 7d]
+Seat 2: JARED showed [Qd Jc]
+Seat 3: HUGH showed [Jd 2s]
+Seat 4: MICHAEL showed [Td 2c]
+Seat 5: BLAKE showed [As 7c]
+Seat 6: BRYAN showed [Ts 3c]
+
+PokerStars Hand #9D5Oe1GT8s4-0039: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 7638s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: JARED (3030000 in chips)
+Seat 2: HUGH (980000 in chips)
+Seat 3: MICHAEL (1230000 in chips)
+Seat 4: BLAKE (3390000 in chips)
+Seat 5: BRYAN (4350000 in chips)
+Seat 6: SKYLER (1565000 in chips)
+SKYLER: posts the ante 80000
+BRYAN: posts small blind 40000
+SKYLER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JARED [Kc 5s]
+Dealt to HUGH [7h 3h]
+Dealt to MICHAEL [Ks 8s]
+Dealt to BLAKE [8c 6s]
+Dealt to BRYAN [Ah 9c]
+Dealt to SKYLER [5c 4c]
+JARED: folds
+HUGH: folds
+MICHAEL: folds
+BLAKE: raises 180000 to 180000
+BRYAN: raises 800000 to 800000
+SKYLER: folds
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Kc 5s]
+Seat 2: HUGH showed [7h 3h]
+Seat 3: MICHAEL showed [Ks 8s]
+Seat 4: BLAKE showed [8c 6s]
+Seat 5: BRYAN showed [Ah 9c]
+Seat 6: SKYLER showed [5c 4c]
+
+PokerStars Hand #9D5Oe1GT8s4-0040: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 7760s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (980000 in chips)
+Seat 2: MICHAEL (1230000 in chips)
+Seat 3: BLAKE (3210000 in chips)
+Seat 4: BRYAN (4690000 in chips)
+Seat 5: SKYLER (1405000 in chips)
+Seat 6: JARED (3030000 in chips)
+JARED: posts the ante 80000
+SKYLER: posts small blind 40000
+JARED: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HUGH [Kh Qd]
+Dealt to MICHAEL [Kc Qh]
+Dealt to BLAKE [Ad 8d]
+Dealt to BRYAN [Qc 5s]
+Dealt to SKYLER [6c 3c]
+Dealt to JARED [Ks 6s]
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: folds
+SKYLER: calls 40000
+JARED: raises 305000 to 305000
+SKYLER: folds
+JARED: raises 1740000 to 1740000
+*** FLOP *** [8h Kd 7s]
+*** TURN *** [8h Kd 7s] [7c]
+*** RIVER *** [8h Kd 7s 7c] [Jh]
+*** SUMMARY ***
+Board [8h Kd 7s 7c Jh]
+Seat 1: HUGH showed [Kh Qd]
+Seat 2: MICHAEL showed [Kc Qh]
+Seat 3: BLAKE showed [Ad 8d]
+Seat 4: BRYAN showed [Qc 5s]
+Seat 5: SKYLER showed [6c 3c]
+Seat 6: JARED showed [Ks 6s]
+
+PokerStars Hand #9D5Oe1GT8s4-0041: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 8509s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: HUGH (1680000 in chips)
+Seat 2: MICHAEL (1030000 in chips)
+Seat 3: BLAKE (2310000 in chips)
+Seat 4: BRYAN (4715000 in chips)
+Seat 5: SKYLER (1060000 in chips)
+Seat 6: JARED (3550000 in chips)
+JARED: posts the ante 80000
+SKYLER: posts small blind 40000
+JARED: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to HUGH [Jh 4s]
+Dealt to MICHAEL [7h 6s]
+Dealt to BLAKE [Kh 5d]
+Dealt to BRYAN [Kc 8c]
+Dealt to SKYLER [Ks Tc]
+Dealt to JARED [Ad 8h]
+HUGH: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: raises 160000 to 160000
+SKYLER: raises 1060000 to 1060000 and is all-in
+JARED: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: HUGH showed [Jh 4s]
+Seat 2: MICHAEL showed [7h 6s]
+Seat 3: BLAKE showed [Kh 5d]
+Seat 4: BRYAN showed [Kc 8c]
+Seat 5: SKYLER showed [Ks Tc]
+Seat 6: JARED showed [Ad 8h]
+
+PokerStars Hand #9D5Oe1GT8s4-0042: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 8657s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: MICHAEL (1030000 in chips)
+Seat 2: BLAKE (2310000 in chips)
+Seat 3: BRYAN (4555000 in chips)
+Seat 4: SKYLER (1380000 in chips)
+Seat 5: JARED (3390000 in chips)
+Seat 6: HUGH (1680000 in chips)
+HUGH: posts the ante 80000
+JARED: posts small blind 40000
+HUGH: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MICHAEL [8c 3h]
+Dealt to BLAKE [9c 2d]
+Dealt to BRYAN [9h 8h]
+Dealt to SKYLER [6s 3d]
+Dealt to JARED [8d 2h]
+Dealt to HUGH [Js 6h]
+MICHAEL: folds
+BLAKE: folds
+BRYAN: raises 160000 to 160000
+SKYLER: folds
+JARED: folds
+HUGH: folds
+*** SUMMARY ***
+Seat 1: MICHAEL showed [8c 3h]
+Seat 2: BLAKE showed [9c 2d]
+Seat 3: BRYAN showed [9h 8h]
+Seat 4: SKYLER showed [6s 3d]
+Seat 5: JARED showed [8d 2h]
+Seat 6: HUGH showed [Js 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0043: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 8739s
+Table 'wpt_bestbet' 9-max Seat #4 is the button
+Seat 1: BLAKE (2310000 in chips)
+Seat 2: BRYAN (4755000 in chips)
+Seat 3: SKYLER (1380000 in chips)
+Seat 4: JARED (3350000 in chips)
+Seat 5: HUGH (1520000 in chips)
+Seat 6: MICHAEL (1030000 in chips)
+MICHAEL: posts the ante 80000
+HUGH: posts small blind 40000
+MICHAEL: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ac Qs]
+Dealt to BRYAN [Tc 4d]
+Dealt to SKYLER [As Ts]
+Dealt to JARED [8s 6h]
+Dealt to HUGH [Qc 8c]
+Dealt to MICHAEL [Td 5c]
+BLAKE: raises 180000 to 180000
+BRYAN: folds
+SKYLER: calls 180000
+JARED: folds
+HUGH: calls 140000
+MICHAEL: folds
+*** FLOP *** [2d 3c Qd]
+HUGH: bets 500000
+BLAKE: raises 2130000 to 2130000 and is all-in
+SKYLER: folds
+HUGH: calls 840000 and is all-in
+*** TURN *** [2d 3c Qd] [Kc]
+*** RIVER *** [2d 3c Qd Kc] [Jh]
+*** SUMMARY ***
+Board [2d 3c Qd Kc Jh]
+Seat 1: BLAKE showed [Ac Qs]
+Seat 2: BRYAN showed [Tc 4d]
+Seat 3: SKYLER showed [As Ts]
+Seat 4: JARED showed [8s 6h]
+Seat 5: HUGH showed [Qc 8c]
+Seat 6: MICHAEL showed [Td 5c]
+
+PokerStars Hand #9D5Oe1GT8s4-0044: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9033s
+Table 'wpt_bestbet' 9-max Seat #3 is the button
+Seat 1: BRYAN (4755000 in chips)
+Seat 2: SKYLER (1200000 in chips)
+Seat 3: JARED (3350000 in chips)
+Seat 4: MICHAEL (870000 in chips)
+Seat 5: BLAKE (4170000 in chips)
+BLAKE: posts the ante 80000
+MICHAEL: posts small blind 40000
+BLAKE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRYAN [Qh 3d]
+Dealt to SKYLER [Ac 5c]
+Dealt to JARED [Qd 2d]
+Dealt to MICHAEL [Kc 5s]
+Dealt to BLAKE [Ts 7h]
+BRYAN: folds
+SKYLER: raises 160000 to 160000
+JARED: folds
+MICHAEL: folds
+BLAKE: calls 80000
+*** FLOP *** [Jh Ad 6d]
+BLAKE: checks
+SKYLER: bets 125000
+BLAKE: folds
+*** SUMMARY ***
+Board [Jh Ad 6d]
+Seat 1: BRYAN showed [Qh 3d]
+Seat 2: SKYLER showed [Ac 5c]
+Seat 3: JARED showed [Qd 2d]
+Seat 4: MICHAEL showed [Kc 5s]
+Seat 5: BLAKE showed [Ts 7h]
+
+PokerStars Hand #9D5Oe1GT8s4-0045: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9160s
+Table 'wpt_bestbet' 9-max Seat #3 is the button
+Seat 1: SKYLER (1480000 in chips)
+Seat 2: JARED (3350000 in chips)
+Seat 3: MICHAEL (830000 in chips)
+Seat 4: BLAKE (3930000 in chips)
+Seat 5: BRYAN (4755000 in chips)
+BRYAN: posts the ante 80000
+BLAKE: posts small blind 40000
+BRYAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SKYLER [Ad Kh]
+Dealt to JARED [6h 3c]
+Dealt to MICHAEL [Ah 5s]
+Dealt to BLAKE [9d 5d]
+Dealt to BRYAN [Th 4d]
+SKYLER: raises 160000 to 160000
+JARED: folds
+MICHAEL: folds
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: SKYLER showed [Ad Kh]
+Seat 2: JARED showed [6h 3c]
+Seat 3: MICHAEL showed [Ah 5s]
+Seat 4: BLAKE showed [9d 5d]
+Seat 5: BRYAN showed [Th 4d]
+
+PokerStars Hand #9D5Oe1GT8s4-0046: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9238s
+Table 'wpt_bestbet' 9-max Seat #3 is the button
+Seat 1: JARED (3350000 in chips)
+Seat 2: MICHAEL (830000 in chips)
+Seat 3: BLAKE (3890000 in chips)
+Seat 4: BRYAN (4595000 in chips)
+Seat 5: SKYLER (1680000 in chips)
+SKYLER: posts the ante 80000
+BRYAN: posts small blind 40000
+SKYLER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JARED [Qc 2s]
+Dealt to MICHAEL [Td 6h]
+Dealt to BLAKE [Kc Js]
+Dealt to BRYAN [Ac 5h]
+Dealt to SKYLER [Qs Qh]
+JARED: folds
+MICHAEL: folds
+BLAKE: raises 180000 to 180000
+BRYAN: folds
+SKYLER: raises 550000 to 550000
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Qc 2s]
+Seat 2: MICHAEL showed [Td 6h]
+Seat 3: BLAKE showed [Kc Js]
+Seat 4: BRYAN showed [Ac 5h]
+Seat 5: SKYLER showed [Qs Qh]
+
+PokerStars Hand #9D5Oe1GT8s4-0047: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9381s
+Table 'wpt_bestbet' 9-max Seat #3 is the button
+Seat 1: MICHAEL (830000 in chips)
+Seat 2: BLAKE (3710000 in chips)
+Seat 3: BRYAN (4555000 in chips)
+Seat 4: SKYLER (1900000 in chips)
+Seat 5: JARED (3350000 in chips)
+JARED: posts the ante 80000
+SKYLER: posts small blind 40000
+JARED: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to MICHAEL [9h 9c]
+Dealt to BLAKE [4s 2h]
+Dealt to BRYAN [2s 2c]
+Dealt to SKYLER [Kc 5h]
+Dealt to JARED [Ah Ad]
+MICHAEL: raises 600000 to 600000
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+JARED: raises 2000000 to 2000000
+MICHAEL: calls 230000 and is all-in
+*** FLOP *** [5d 3c Jd]
+*** TURN *** [5d 3c Jd] [Kh]
+*** RIVER *** [5d 3c Jd Kh] [Qh]
+*** SUMMARY ***
+Board [5d 3c Jd Kh Qh]
+Seat 1: MICHAEL showed [9h 9c]
+Seat 2: BLAKE showed [4s 2h]
+Seat 3: BRYAN showed [2s 2c]
+Seat 4: SKYLER showed [Kc 5h]
+Seat 5: JARED showed [Ah Ad]
+
+PokerStars Hand #9D5Oe1GT8s4-0048: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9529s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (4555000 in chips)
+Seat 2: SKYLER (1860000 in chips)
+Seat 3: JARED (4220000 in chips)
+Seat 4: BLAKE (3710000 in chips)
+BLAKE: posts the ante 80000
+JARED: posts small blind 40000
+BLAKE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRYAN [8s 3s]
+Dealt to SKYLER [Qd 9c]
+Dealt to JARED [6c 5d]
+Dealt to BLAKE [Ac Jh]
+BRYAN: folds
+SKYLER: raises 170000 to 170000
+JARED: folds
+BLAKE: raises 560000 to 560000
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [8s 3s]
+Seat 2: SKYLER showed [Qd 9c]
+Seat 3: JARED showed [6c 5d]
+Seat 4: BLAKE showed [Ac Jh]
+
+PokerStars Hand #9D5Oe1GT8s4-0049: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9643s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1690000 in chips)
+Seat 2: JARED (4180000 in chips)
+Seat 3: BLAKE (3920000 in chips)
+Seat 4: BRYAN (4555000 in chips)
+BRYAN: posts the ante 80000
+BLAKE: posts small blind 40000
+BRYAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SKYLER [Td 9d]
+Dealt to JARED [7h 5c]
+Dealt to BLAKE [5d 2d]
+Dealt to BRYAN [Qh 5s]
+SKYLER: raises 160000 to 160000
+JARED: folds
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: SKYLER showed [Td 9d]
+Seat 2: JARED showed [7h 5c]
+Seat 3: BLAKE showed [5d 2d]
+Seat 4: BRYAN showed [Qh 5s]
+
+PokerStars Hand #9D5Oe1GT8s4-0050: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9705s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (4180000 in chips)
+Seat 2: BLAKE (3880000 in chips)
+Seat 3: BRYAN (4395000 in chips)
+Seat 4: SKYLER (1890000 in chips)
+SKYLER: posts the ante 80000
+BRYAN: posts small blind 40000
+SKYLER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JARED [Qs 9s]
+Dealt to BLAKE [4c 3h]
+Dealt to BRYAN [Jc 9d]
+Dealt to SKYLER [Ah 2s]
+JARED: raises 160000 to 160000
+BLAKE: folds
+BRYAN: folds
+SKYLER: calls 80000
+*** FLOP *** [6s 2d 8c]
+SKYLER: checks
+JARED: bets 100000
+SKYLER: calls 100000
+*** TURN *** [6s 2d 8c] [8s]
+SKYLER: checks
+JARED: checks
+SKYLER: bets 125000
+JARED: raises 3920000 to 3920000 and is all-in
+SKYLER: folds
+*** RIVER *** [6s 2d 8c 8s] [3s]
+*** SUMMARY ***
+Board [6s 2d 8c 8s 3s]
+Seat 1: JARED showed [Qs 9s]
+Seat 2: BLAKE showed [4c 3h]
+Seat 3: BRYAN showed [Jc 9d]
+Seat 4: SKYLER showed [Ah 2s]
+
+PokerStars Hand #9D5Oe1GT8s4-0051: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9908s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (3880000 in chips)
+Seat 2: BRYAN (4355000 in chips)
+Seat 3: SKYLER (1425000 in chips)
+Seat 4: JARED (4685000 in chips)
+JARED: posts the ante 80000
+SKYLER: posts small blind 40000
+JARED: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BLAKE [Kc 3d]
+Dealt to BRYAN [Qh 8h]
+Dealt to SKYLER [Td 2h]
+Dealt to JARED [Ah Th]
+BLAKE: folds
+BRYAN: raises 160000 to 160000
+SKYLER: folds
+JARED: raises 680000 to 680000
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Kc 3d]
+Seat 2: BRYAN showed [Qh 8h]
+Seat 3: SKYLER showed [Td 2h]
+Seat 4: JARED showed [Ah Th]
+
+PokerStars Hand #9D5Oe1GT8s4-0052: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 9999s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (4195000 in chips)
+Seat 2: SKYLER (1385000 in chips)
+Seat 3: JARED (4885000 in chips)
+Seat 4: BLAKE (3880000 in chips)
+BLAKE: posts the ante 80000
+JARED: posts small blind 40000
+BLAKE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRYAN [6h 3d]
+Dealt to SKYLER [8h 4s]
+Dealt to JARED [Jh Jd]
+Dealt to BLAKE [Kd Qs]
+BRYAN: folds
+SKYLER: folds
+JARED: raises 240000 to 240000
+BLAKE: calls 160000
+*** FLOP *** [4c 8c Kh]
+JARED: bets 225000
+BLAKE: calls 225000
+*** TURN *** [4c 8c Kh] [2d]
+JARED: checks
+BLAKE: bets 375000
+JARED: calls 375000
+JARED: checks
+BLAKE: checks
+*** RIVER *** [4c 8c Kh 2d] [Tc]
+*** SUMMARY ***
+Board [4c 8c Kh 2d Tc]
+Seat 1: BRYAN showed [6h 3d]
+Seat 2: SKYLER showed [8h 4s]
+Seat 3: JARED showed [Jh Jd]
+Seat 4: BLAKE showed [Kd Qs]
+
+PokerStars Hand #9D5Oe1GT8s4-0053: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10247s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1385000 in chips)
+Seat 2: JARED (4045000 in chips)
+Seat 3: BLAKE (4720000 in chips)
+Seat 4: BRYAN (4195000 in chips)
+BRYAN: posts the ante 80000
+BLAKE: posts small blind 40000
+BRYAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SKYLER [Jd 5c]
+Dealt to JARED [Qs 4d]
+Dealt to BLAKE [7c 6h]
+Dealt to BRYAN [Qd 8s]
+SKYLER: folds
+JARED: folds
+BLAKE: calls 40000
+BRYAN: checks
+*** FLOP *** [Js Th 9s]
+BLAKE: checks
+BRYAN: bets 80000
+BLAKE: folds
+*** SUMMARY ***
+Board [Js Th 9s]
+Seat 1: SKYLER showed [Jd 5c]
+Seat 2: JARED showed [Qs 4d]
+Seat 3: BLAKE showed [7c 6h]
+Seat 4: BRYAN showed [Qd 8s]
+
+PokerStars Hand #9D5Oe1GT8s4-0054: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10358s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (4045000 in chips)
+Seat 2: BLAKE (4640000 in chips)
+Seat 3: BRYAN (4275000 in chips)
+Seat 4: SKYLER (1385000 in chips)
+SKYLER: posts the ante 80000
+BRYAN: posts small blind 40000
+SKYLER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JARED [8c 5d]
+Dealt to BLAKE [9h 9d]
+Dealt to BRYAN [Tc 7h]
+Dealt to SKYLER [3d 2d]
+JARED: folds
+BLAKE: raises 180000 to 180000
+BRYAN: folds
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: JARED showed [8c 5d]
+Seat 2: BLAKE showed [9h 9d]
+Seat 3: BRYAN showed [Tc 7h]
+Seat 4: SKYLER showed [3d 2d]
+
+PokerStars Hand #9D5Oe1GT8s4-0055: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10418s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (4840000 in chips)
+Seat 2: BRYAN (4235000 in chips)
+Seat 3: SKYLER (1225000 in chips)
+Seat 4: JARED (4045000 in chips)
+JARED: posts the ante 80000
+SKYLER: posts small blind 40000
+JARED: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ts 6c]
+Dealt to BRYAN [9s 7c]
+Dealt to SKYLER [9d 3d]
+Dealt to JARED [4h 2d]
+BLAKE: folds
+BRYAN: folds
+SKYLER: calls 40000
+JARED: checks
+*** FLOP *** [Jh Js 8h]
+SKYLER: bets 80000
+JARED: raises 275000 to 275000
+SKYLER: folds
+*** SUMMARY ***
+Board [Jh Js 8h]
+Seat 1: BLAKE showed [Ts 6c]
+Seat 2: BRYAN showed [9s 7c]
+Seat 3: SKYLER showed [9d 3d]
+Seat 4: JARED showed [4h 2d]
+
+PokerStars Hand #9D5Oe1GT8s4-0056: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10552s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (4235000 in chips)
+Seat 2: SKYLER (1065000 in chips)
+Seat 3: JARED (4205000 in chips)
+Seat 4: BLAKE (4840000 in chips)
+BLAKE: posts the ante 80000
+JARED: posts small blind 40000
+BLAKE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRYAN [9s 8s]
+Dealt to SKYLER [8c 3d]
+Dealt to JARED [9c 5c]
+Dealt to BLAKE [4h 2h]
+BRYAN: raises 160000 to 160000
+SKYLER: folds
+JARED: folds
+BLAKE: calls 80000
+*** FLOP *** [Ts Qs 7c]
+BLAKE: checks
+BRYAN: bets 300000
+BLAKE: folds
+*** SUMMARY ***
+Board [Ts Qs 7c]
+Seat 1: BRYAN showed [9s 8s]
+Seat 2: SKYLER showed [8c 3d]
+Seat 3: JARED showed [9c 5c]
+Seat 4: BLAKE showed [4h 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0057: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10642s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1065000 in chips)
+Seat 2: JARED (4165000 in chips)
+Seat 3: BLAKE (4600000 in chips)
+Seat 4: BRYAN (4515000 in chips)
+BRYAN: posts the ante 80000
+BLAKE: posts small blind 40000
+BRYAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SKYLER [Th 3c]
+Dealt to JARED [Ac Ks]
+Dealt to BLAKE [Kh 7d]
+Dealt to BRYAN [Qc 6d]
+SKYLER: folds
+JARED: raises 160000 to 160000
+BLAKE: raises 500000 to 500000
+BRYAN: folds
+JARED: raises 2700000 to 2700000
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: SKYLER showed [Th 3c]
+Seat 2: JARED showed [Ac Ks]
+Seat 3: BLAKE showed [Kh 7d]
+Seat 4: BRYAN showed [Qc 6d]
+
+PokerStars Hand #9D5Oe1GT8s4-0058: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10770s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (4825000 in chips)
+Seat 2: BLAKE (4100000 in chips)
+Seat 3: BRYAN (4355000 in chips)
+Seat 4: SKYLER (1065000 in chips)
+SKYLER: posts the ante 80000
+BRYAN: posts small blind 40000
+SKYLER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JARED [9s 8d]
+Dealt to BLAKE [Tc 4h]
+Dealt to BRYAN [5c 2h]
+Dealt to SKYLER [9d 7c]
+JARED: folds
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: JARED showed [9s 8d]
+Seat 2: BLAKE showed [Tc 4h]
+Seat 3: BRYAN showed [5c 2h]
+Seat 4: SKYLER showed [9d 7c]
+
+PokerStars Hand #9D5Oe1GT8s4-0059: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10816s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (4100000 in chips)
+Seat 2: BRYAN (4315000 in chips)
+Seat 3: SKYLER (1105000 in chips)
+Seat 4: JARED (4825000 in chips)
+JARED: posts the ante 80000
+SKYLER: posts small blind 40000
+JARED: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BLAKE [7s 5h]
+Dealt to BRYAN [Kh 7c]
+Dealt to SKYLER [8s 3d]
+Dealt to JARED [7d 2c]
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [7s 5h]
+Seat 2: BRYAN showed [Kh 7c]
+Seat 3: SKYLER showed [8s 3d]
+Seat 4: JARED showed [7d 2c]
+
+PokerStars Hand #9D5Oe1GT8s4-0060: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10866s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (4315000 in chips)
+Seat 2: SKYLER (1225000 in chips)
+Seat 3: JARED (4865000 in chips)
+Seat 4: BLAKE (4100000 in chips)
+BLAKE: posts the ante 80000
+JARED: posts small blind 40000
+BLAKE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to BRYAN [Ac 3d]
+Dealt to SKYLER [Qs Js]
+Dealt to JARED [9h 4s]
+Dealt to BLAKE [7c 6d]
+BRYAN: folds
+SKYLER: raises 1225000 to 1225000 and is all-in
+JARED: folds
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [Ac 3d]
+Seat 2: SKYLER showed [Qs Js]
+Seat 3: JARED showed [9h 4s]
+Seat 4: BLAKE showed [7c 6d]
+
+PokerStars Hand #9D5Oe1GT8s4-0061: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (40000/80000) - video 10948s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1425000 in chips)
+Seat 2: JARED (4825000 in chips)
+Seat 3: BLAKE (3940000 in chips)
+Seat 4: BRYAN (4315000 in chips)
+BRYAN: posts the ante 80000
+BLAKE: posts small blind 40000
+BRYAN: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to SKYLER [Jh 5c]
+Dealt to JARED [Qc 3h]
+Dealt to BLAKE [Tc 5h]
+Dealt to BRYAN [Kh Qs]
+SKYLER: folds
+JARED: folds
+BLAKE: raises 255000 to 255000
+BRYAN: calls 175000
+*** FLOP *** [Td 2s 7d]
+BLAKE: bets 200000
+BRYAN: calls 200000
+*** TURN *** [Td 2s 7d] [8d]
+BLAKE: checks
+BRYAN: checks
+BLAKE: bets 160000
+BRYAN: calls 160000
+*** RIVER *** [Td 2s 7d 8d] [Ks]
+*** SUMMARY ***
+Board [Td 2s 7d 8d Ks]
+Seat 1: SKYLER showed [Jh 5c]
+Seat 2: JARED showed [Qc 3h]
+Seat 3: BLAKE showed [Tc 5h]
+Seat 4: BRYAN showed [Kh Qs]
+
+PokerStars Hand #9D5Oe1GT8s4-0062: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 11343s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (4825000 in chips)
+Seat 2: BLAKE (3325000 in chips)
+Seat 3: BRYAN (4950000 in chips)
+Seat 4: SKYLER (1425000 in chips)
+SKYLER: posts the ante 100000
+BRYAN: posts small blind 50000
+SKYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [Tc 4c]
+Dealt to BLAKE [7s 6s]
+Dealt to BRYAN [5s 3d]
+Dealt to SKYLER [Th 5h]
+JARED: folds
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: calls 125000
+*** FLOP *** [Qc 4d Jd]
+SKYLER: checks
+BLAKE: bets 250000
+SKYLER: folds
+*** SUMMARY ***
+Board [Qc 4d Jd]
+Seat 1: JARED showed [Tc 4c]
+Seat 2: BLAKE showed [7s 6s]
+Seat 3: BRYAN showed [5s 3d]
+Seat 4: SKYLER showed [Th 5h]
+
+PokerStars Hand #9D5Oe1GT8s4-0063: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 11438s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (3700000 in chips)
+Seat 2: BRYAN (4900000 in chips)
+Seat 3: SKYLER (1100000 in chips)
+Seat 4: JARED (4825000 in chips)
+JARED: posts the ante 100000
+SKYLER: posts small blind 50000
+JARED: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ad 6h]
+Dealt to BRYAN [Qc 8h]
+Dealt to SKYLER [Ks 5c]
+Dealt to JARED [3c 2s]
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Ad 6h]
+Seat 2: BRYAN showed [Qc 8h]
+Seat 3: SKYLER showed [Ks 5c]
+Seat 4: JARED showed [3c 2s]
+
+PokerStars Hand #9D5Oe1GT8s4-0064: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 11501s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (4900000 in chips)
+Seat 2: SKYLER (1050000 in chips)
+Seat 3: JARED (4625000 in chips)
+Seat 4: BLAKE (3950000 in chips)
+BLAKE: posts the ante 100000
+JARED: posts small blind 50000
+BLAKE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BRYAN [Qc 2d]
+Dealt to SKYLER [Jd 9d]
+Dealt to JARED [8c 3c]
+Dealt to BLAKE [6d 3s]
+BRYAN: folds
+SKYLER: raises 1050000 to 1050000 and is all-in
+JARED: folds
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [Qc 2d]
+Seat 2: SKYLER showed [Jd 9d]
+Seat 3: JARED showed [8c 3c]
+Seat 4: BLAKE showed [6d 3s]
+
+PokerStars Hand #9D5Oe1GT8s4-0065: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 11575s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1300000 in chips)
+Seat 2: JARED (4575000 in chips)
+Seat 3: BLAKE (3750000 in chips)
+Seat 4: BRYAN (4900000 in chips)
+BRYAN: posts the ante 100000
+BLAKE: posts small blind 50000
+BRYAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SKYLER [9d 3c]
+Dealt to JARED [Qh 7h]
+Dealt to BLAKE [4d 3h]
+Dealt to BRYAN [Ad 8d]
+SKYLER: folds
+JARED: raises 200000 to 200000
+BLAKE: folds
+BRYAN: calls 100000
+*** FLOP *** [6c Kc 9s]
+BRYAN: checks
+JARED: checks
+*** TURN *** [6c Kc 9s] [Kd]
+BRYAN: checks
+JARED: checks
+*** RIVER *** [6c Kc 9s Kd] [Td]
+*** SUMMARY ***
+Board [6c Kc 9s Kd Td]
+Seat 1: SKYLER showed [9d 3c]
+Seat 2: JARED showed [Qh 7h]
+Seat 3: BLAKE showed [4d 3h]
+Seat 4: BRYAN showed [Ad 8d]
+
+PokerStars Hand #9D5Oe1GT8s4-0066: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 11723s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (4375000 in chips)
+Seat 2: BLAKE (3700000 in chips)
+Seat 3: BRYAN (5150000 in chips)
+Seat 4: SKYLER (1300000 in chips)
+SKYLER: posts the ante 100000
+BRYAN: posts small blind 50000
+SKYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [Kc 6d]
+Dealt to BLAKE [Qs 9s]
+Dealt to BRYAN [Tc 6s]
+Dealt to SKYLER [Jh 7c]
+JARED: folds
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: calls 125000
+*** FLOP *** [8d 7s 7d]
+SKYLER: checks
+BLAKE: checks
+*** TURN *** [8d 7s 7d] [9d]
+SKYLER: bets 250000
+BLAKE: raises 3475000 to 3475000 and is all-in
+SKYLER: calls 725000 and is all-in
+*** SUMMARY ***
+Board [8d 7s 7d 9d]
+Seat 1: JARED showed [Kc 6d]
+Seat 2: BLAKE showed [Qs 9s]
+Seat 3: BRYAN showed [Tc 6s]
+Seat 4: SKYLER showed [Jh 7c]
+
+PokerStars Hand #9D5Oe1GT8s4-0067: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 11985s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (2500000 in chips)
+Seat 2: BRYAN (5100000 in chips)
+Seat 3: SKYLER (2550000 in chips)
+Seat 4: JARED (4375000 in chips)
+JARED: posts the ante 100000
+SKYLER: posts small blind 50000
+JARED: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BLAKE [As Ac]
+Dealt to BRYAN [9s 5s]
+Dealt to SKYLER [Kh 9h]
+Dealt to JARED [8d 6c]
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: folds
+JARED: calls 125000
+*** FLOP *** [3s Qd 8h]
+JARED: checks
+BLAKE: bets 175000
+JARED: calls 175000
+*** TURN *** [3s Qd 8h] [5c]
+JARED: checks
+BLAKE: bets 625000
+JARED: folds
+*** SUMMARY ***
+Board [3s Qd 8h 5c]
+Seat 1: BLAKE showed [As Ac]
+Seat 2: BRYAN showed [9s 5s]
+Seat 3: SKYLER showed [Kh 9h]
+Seat 4: JARED showed [8d 6c]
+
+PokerStars Hand #9D5Oe1GT8s4-0068: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 12206s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (5100000 in chips)
+Seat 2: SKYLER (2500000 in chips)
+Seat 3: JARED (3875000 in chips)
+Seat 4: BLAKE (3050000 in chips)
+BLAKE: posts the ante 100000
+JARED: posts small blind 50000
+BLAKE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BRYAN [4s 2d]
+Dealt to SKYLER [8c 6d]
+Dealt to JARED [Qc 3d]
+Dealt to BLAKE [3s 2h]
+BRYAN: folds
+SKYLER: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [4s 2d]
+Seat 2: SKYLER showed [8c 6d]
+Seat 3: JARED showed [Qc 3d]
+Seat 4: BLAKE showed [3s 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0069: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 12263s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (2500000 in chips)
+Seat 2: JARED (3825000 in chips)
+Seat 3: BLAKE (3100000 in chips)
+Seat 4: BRYAN (5100000 in chips)
+BRYAN: posts the ante 100000
+BLAKE: posts small blind 50000
+BRYAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SKYLER [Ah 3d]
+Dealt to JARED [Ac 4c]
+Dealt to BLAKE [Th 5d]
+Dealt to BRYAN [9s 7s]
+SKYLER: folds
+JARED: raises 200000 to 200000
+BLAKE: folds
+BRYAN: calls 100000
+*** FLOP *** [3s Kc Ks]
+BRYAN: checks
+JARED: bets 150000
+BRYAN: raises 425000 to 425000
+JARED: calls 275000
+*** TURN *** [3s Kc Ks] [Jc]
+BRYAN: bets 850000
+JARED: raises 1800000 to 1800000
+BRYAN: folds
+*** SUMMARY ***
+Board [3s Kc Ks Jc]
+Seat 1: SKYLER showed [Ah 3d]
+Seat 2: JARED showed [Ac 4c]
+Seat 3: BLAKE showed [Th 5d]
+Seat 4: BRYAN showed [9s 7s]
+
+PokerStars Hand #9D5Oe1GT8s4-0070: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 12524s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (5450000 in chips)
+Seat 2: BLAKE (3050000 in chips)
+Seat 3: BRYAN (3525000 in chips)
+Seat 4: SKYLER (2500000 in chips)
+SKYLER: posts the ante 100000
+BRYAN: posts small blind 50000
+SKYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [9c 7d]
+Dealt to BLAKE [Ad 9d]
+Dealt to BRYAN [Kd 2c]
+Dealt to SKYLER [Ah Tc]
+JARED: folds
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: calls 125000
+*** FLOP *** [Ks 8d 3h]
+SKYLER: checks
+BLAKE: bets 175000
+SKYLER: calls 175000
+*** TURN *** [Ks 8d 3h] [7c]
+SKYLER: checks
+BLAKE: bets 425000
+SKYLER: folds
+*** SUMMARY ***
+Board [Ks 8d 3h 7c]
+Seat 1: JARED showed [9c 7d]
+Seat 2: BLAKE showed [Ad 9d]
+Seat 3: BRYAN showed [Kd 2c]
+Seat 4: SKYLER showed [Ah Tc]
+
+PokerStars Hand #9D5Oe1GT8s4-0071: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 12709s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (3600000 in chips)
+Seat 2: BRYAN (3475000 in chips)
+Seat 3: SKYLER (2000000 in chips)
+Seat 4: JARED (5450000 in chips)
+JARED: posts the ante 100000
+SKYLER: posts small blind 50000
+JARED: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qc Tc]
+Dealt to BRYAN [Td 3d]
+Dealt to SKYLER [9h 3c]
+Dealt to JARED [Ks 6h]
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: folds
+JARED: calls 125000
+*** FLOP *** [7h Qd 9d]
+JARED: checks
+BLAKE: bets 275000
+JARED: folds
+*** SUMMARY ***
+Board [7h Qd 9d]
+Seat 1: BLAKE showed [Qc Tc]
+Seat 2: BRYAN showed [Td 3d]
+Seat 3: SKYLER showed [9h 3c]
+Seat 4: JARED showed [Ks 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0072: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13085s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1950000 in chips)
+Seat 2: JARED (4725000 in chips)
+Seat 3: BLAKE (4375000 in chips)
+Seat 4: BRYAN (3475000 in chips)
+BRYAN: posts the ante 100000
+BLAKE: posts small blind 50000
+BRYAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SKYLER [Ah 7h]
+Dealt to JARED [Ac 6c]
+Dealt to BLAKE [6h 3d]
+Dealt to BRYAN [6d 2d]
+SKYLER: raises 200000 to 200000
+JARED: raises 525000 to 525000
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: SKYLER showed [Ah 7h]
+Seat 2: JARED showed [Ac 6c]
+Seat 3: BLAKE showed [6h 3d]
+Seat 4: BRYAN showed [6d 2d]
+
+PokerStars Hand #9D5Oe1GT8s4-0073: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13174s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (5175000 in chips)
+Seat 2: BLAKE (4325000 in chips)
+Seat 3: BRYAN (3275000 in chips)
+Seat 4: SKYLER (1750000 in chips)
+SKYLER: posts the ante 100000
+BRYAN: posts small blind 50000
+SKYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [Th 7d]
+Dealt to BLAKE [Td 7s]
+Dealt to BRYAN [Qc 2c]
+Dealt to SKYLER [9h 8c]
+JARED: folds
+BLAKE: folds
+BRYAN: calls 50000
+SKYLER: checks
+*** FLOP *** [9c 5d 5h]
+BRYAN: checks
+SKYLER: bets 100000
+BRYAN: folds
+*** SUMMARY ***
+Board [9c 5d 5h]
+Seat 1: JARED showed [Th 7d]
+Seat 2: BLAKE showed [Td 7s]
+Seat 3: BRYAN showed [Qc 2c]
+Seat 4: SKYLER showed [9h 8c]
+
+PokerStars Hand #9D5Oe1GT8s4-0074: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13280s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (4325000 in chips)
+Seat 2: BRYAN (3175000 in chips)
+Seat 3: SKYLER (1850000 in chips)
+Seat 4: JARED (5175000 in chips)
+JARED: posts the ante 100000
+SKYLER: posts small blind 50000
+JARED: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BLAKE [9d 6d]
+Dealt to BRYAN [9s 8h]
+Dealt to SKYLER [Jc 3d]
+Dealt to JARED [As 7h]
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [9d 6d]
+Seat 2: BRYAN showed [9s 8h]
+Seat 3: SKYLER showed [Jc 3d]
+Seat 4: JARED showed [As 7h]
+
+PokerStars Hand #9D5Oe1GT8s4-0075: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13324s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (3175000 in chips)
+Seat 2: SKYLER (1800000 in chips)
+Seat 3: JARED (5225000 in chips)
+Seat 4: BLAKE (4325000 in chips)
+BLAKE: posts the ante 100000
+JARED: posts small blind 50000
+BLAKE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BRYAN [Kh 2h]
+Dealt to SKYLER [Th 5h]
+Dealt to JARED [5d 4h]
+Dealt to BLAKE [Qh 6h]
+BRYAN: folds
+SKYLER: folds
+JARED: calls 50000
+BLAKE: checks
+*** FLOP *** [8d Kd 4c]
+JARED: bets 125000
+BLAKE: folds
+*** SUMMARY ***
+Board [8d Kd 4c]
+Seat 1: BRYAN showed [Kh 2h]
+Seat 2: SKYLER showed [Th 5h]
+Seat 3: JARED showed [5d 4h]
+Seat 4: BLAKE showed [Qh 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0076: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13423s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1800000 in chips)
+Seat 2: JARED (5425000 in chips)
+Seat 3: BLAKE (4125000 in chips)
+Seat 4: BRYAN (3175000 in chips)
+BRYAN: posts the ante 100000
+BLAKE: posts small blind 50000
+BRYAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SKYLER [Qc Js]
+Dealt to JARED [3d 2c]
+Dealt to BLAKE [Jd 2s]
+Dealt to BRYAN [Ks 5h]
+SKYLER: raises 200000 to 200000
+JARED: folds
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: SKYLER showed [Qc Js]
+Seat 2: JARED showed [3d 2c]
+Seat 3: BLAKE showed [Jd 2s]
+Seat 4: BRYAN showed [Ks 5h]
+
+PokerStars Hand #9D5Oe1GT8s4-0077: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13483s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (5425000 in chips)
+Seat 2: BLAKE (4075000 in chips)
+Seat 3: BRYAN (2975000 in chips)
+Seat 4: SKYLER (2050000 in chips)
+SKYLER: posts the ante 100000
+BRYAN: posts small blind 50000
+SKYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [7s 2d]
+Dealt to BLAKE [4c 3d]
+Dealt to BRYAN [8c 4d]
+Dealt to SKYLER [Ac 9c]
+JARED: folds
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: raises 1950000 to 1950000 and is all-in
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: JARED showed [7s 2d]
+Seat 2: BLAKE showed [4c 3d]
+Seat 3: BRYAN showed [8c 4d]
+Seat 4: SKYLER showed [Ac 9c]
+
+PokerStars Hand #9D5Oe1GT8s4-0078: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13572s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (3850000 in chips)
+Seat 2: BRYAN (2925000 in chips)
+Seat 3: SKYLER (2325000 in chips)
+Seat 4: JARED (5425000 in chips)
+JARED: posts the ante 100000
+SKYLER: posts small blind 50000
+JARED: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BLAKE [8d 2s]
+Dealt to BRYAN [Th 2c]
+Dealt to SKYLER [Jd 5c]
+Dealt to JARED [6d 3d]
+BLAKE: folds
+BRYAN: folds
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [8d 2s]
+Seat 2: BRYAN showed [Th 2c]
+Seat 3: SKYLER showed [Jd 5c]
+Seat 4: JARED showed [6d 3d]
+
+PokerStars Hand #9D5Oe1GT8s4-0079: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13623s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (2925000 in chips)
+Seat 2: SKYLER (2500000 in chips)
+Seat 3: JARED (5475000 in chips)
+Seat 4: BLAKE (3850000 in chips)
+BLAKE: posts the ante 100000
+JARED: posts small blind 50000
+BLAKE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BRYAN [9d 2s]
+Dealt to SKYLER [Qh Qd]
+Dealt to JARED [Kh 3h]
+Dealt to BLAKE [Ac 2h]
+BRYAN: folds
+SKYLER: raises 225000 to 225000
+JARED: raises 600000 to 600000
+BLAKE: folds
+SKYLER: raises 2500000 to 2500000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [9d 2s]
+Seat 2: SKYLER showed [Qh Qd]
+Seat 3: JARED showed [Kh 3h]
+Seat 4: BLAKE showed [Ac 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0080: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 13780s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (3300000 in chips)
+Seat 2: JARED (4875000 in chips)
+Seat 3: BLAKE (3650000 in chips)
+Seat 4: BRYAN (2925000 in chips)
+BRYAN: posts the ante 100000
+BLAKE: posts small blind 50000
+BRYAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SKYLER [Qs Tc]
+Dealt to JARED [Jd 3d]
+Dealt to BLAKE [Kd Ts]
+Dealt to BRYAN [9s 2h]
+SKYLER: raises 200000 to 200000
+JARED: folds
+BLAKE: calls 150000
+BRYAN: folds
+*** FLOP *** [Td 3s 4d]
+BLAKE: checks
+SKYLER: bets 300000
+BLAKE: calls 300000
+*** TURN *** [Td 3s 4d] [6h]
+BLAKE: checks
+SKYLER: checks
+SKYLER: bets 800000
+BLAKE: raises 3150000 to 3150000 and is all-in
+SKYLER: folds
+*** RIVER *** [Td 3s 4d 6h] [Kh]
+*** SUMMARY ***
+Board [Td 3s 4d 6h Kh]
+Seat 1: SKYLER showed [Qs Tc]
+Seat 2: JARED showed [Jd 3d]
+Seat 3: BLAKE showed [Kd Ts]
+Seat 4: BRYAN showed [9s 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0081: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 14344s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (4875000 in chips)
+Seat 2: BLAKE (5150000 in chips)
+Seat 3: BRYAN (2725000 in chips)
+Seat 4: SKYLER (2000000 in chips)
+SKYLER: posts the ante 100000
+BRYAN: posts small blind 50000
+SKYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [7c 2c]
+Dealt to BLAKE [Jc 6d]
+Dealt to BRYAN [Ah 4s]
+Dealt to SKYLER [Td 8d]
+JARED: folds
+BLAKE: folds
+BRYAN: raises 2725000 to 2725000 and is all-in
+SKYLER: folds
+*** SUMMARY ***
+Seat 1: JARED showed [7c 2c]
+Seat 2: BLAKE showed [Jc 6d]
+Seat 3: BRYAN showed [Ah 4s]
+Seat 4: SKYLER showed [Td 8d]
+
+PokerStars Hand #9D5Oe1GT8s4-0082: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 14422s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (5150000 in chips)
+Seat 2: BRYAN (2925000 in chips)
+Seat 3: SKYLER (1800000 in chips)
+Seat 4: JARED (4875000 in chips)
+JARED: posts the ante 100000
+SKYLER: posts small blind 50000
+JARED: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qc 6h]
+Dealt to BRYAN [Td Tc]
+Dealt to SKYLER [9c 5c]
+Dealt to JARED [Kd Js]
+BLAKE: folds
+BRYAN: raises 200000 to 200000
+SKYLER: folds
+JARED: calls 100000
+*** FLOP *** [3d 4c Qd]
+JARED: checks
+BRYAN: checks
+*** TURN *** [3d 4c Qd] [5s]
+JARED: checks
+BRYAN: checks
+BRYAN: bets 325000
+JARED: calls 325000
+*** RIVER *** [3d 4c Qd 5s] [Qs]
+*** SUMMARY ***
+Board [3d 4c Qd 5s Qs]
+Seat 1: BLAKE showed [Qc 6h]
+Seat 2: BRYAN showed [Td Tc]
+Seat 3: SKYLER showed [9c 5c]
+Seat 4: JARED showed [Kd Js]
+
+PokerStars Hand #9D5Oe1GT8s4-0083: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 14590s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BRYAN (3600000 in chips)
+Seat 2: SKYLER (1750000 in chips)
+Seat 3: JARED (4250000 in chips)
+Seat 4: BLAKE (5150000 in chips)
+BLAKE: posts the ante 100000
+JARED: posts small blind 50000
+BLAKE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to BRYAN [8h 2h]
+Dealt to SKYLER [7d 6c]
+Dealt to JARED [Qc 7s]
+Dealt to BLAKE [9h 6d]
+BRYAN: folds
+SKYLER: folds
+JARED: calls 50000
+BLAKE: checks
+*** FLOP *** [Kh Qh Ah]
+JARED: bets 100000
+BLAKE: calls 100000
+*** TURN *** [Kh Qh Ah] [8s]
+JARED: checks
+BLAKE: checks
+BLAKE: bets 800000
+JARED: folds
+*** RIVER *** [Kh Qh Ah 8s] [Ac]
+*** SUMMARY ***
+Board [Kh Qh Ah 8s Ac]
+Seat 1: BRYAN showed [8h 2h]
+Seat 2: SKYLER showed [7d 6c]
+Seat 3: JARED showed [Qc 7s]
+Seat 4: BLAKE showed [9h 6d]
+
+PokerStars Hand #9D5Oe1GT8s4-0084: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 14852s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: SKYLER (1750000 in chips)
+Seat 2: JARED (4050000 in chips)
+Seat 3: BLAKE (5350000 in chips)
+Seat 4: BRYAN (3600000 in chips)
+BRYAN: posts the ante 100000
+BLAKE: posts small blind 50000
+BRYAN: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to SKYLER [9d 3c]
+Dealt to JARED [Ks Kd]
+Dealt to BLAKE [Ts 9c]
+Dealt to BRYAN [4c 3d]
+SKYLER: folds
+JARED: raises 200000 to 200000
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: SKYLER showed [9d 3c]
+Seat 2: JARED showed [Ks Kd]
+Seat 3: BLAKE showed [Ts 9c]
+Seat 4: BRYAN showed [4c 3d]
+
+PokerStars Hand #9D5Oe1GT8s4-0085: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (50000/100000) - video 14920s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: JARED (4300000 in chips)
+Seat 2: BLAKE (5300000 in chips)
+Seat 3: BRYAN (3400000 in chips)
+Seat 4: SKYLER (1750000 in chips)
+SKYLER: posts the ante 100000
+BRYAN: posts small blind 50000
+SKYLER: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to JARED [Tc 8s]
+Dealt to BLAKE [Qh Qd]
+Dealt to BRYAN [7h 2d]
+Dealt to SKYLER [As 6h]
+JARED: folds
+BLAKE: raises 225000 to 225000
+BRYAN: folds
+SKYLER: raises 1650000 to 1650000 and is all-in
+BLAKE: calls 1425000
+*** FLOP *** [2c Jh Jc]
+*** TURN *** [2c Jh Jc] [2h]
+*** RIVER *** [2c Jh Jc 2h] [8d]
+*** SUMMARY ***
+Board [2c Jh Jc 2h 8d]
+Seat 1: JARED showed [Tc 8s]
+Seat 2: BLAKE showed [Qh Qd]
+Seat 3: BRYAN showed [7h 2d]
+Seat 4: SKYLER showed [As 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0086: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 15900s
+Table 'wpt_bestbet' 9-max Seat #2 is the button
+Seat 1: BLAKE (6875000 in chips)
+Seat 2: BRYAN (3375000 in chips)
+Seat 3: JARED (4300000 in chips)
+JARED: posts the ante 125000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qh 9s]
+Dealt to BRYAN [Jh 9h]
+Dealt to JARED [Jd Th]
+BLAKE: raises 275000 to 275000
+BRYAN: folds
+JARED: calls 150000
+*** FLOP *** [2c Qc 4c]
+JARED: checks
+BLAKE: bets 250000
+JARED: folds
+*** SUMMARY ***
+Board [2c Qc 4c]
+Seat 1: BLAKE showed [Qh 9s]
+Seat 2: BRYAN showed [Jh 9h]
+Seat 3: JARED showed [Jd Th]
+
+PokerStars Hand #9D5Oe1GT8s4-0087: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16030s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (3375000 in chips)
+Seat 2: JARED (3900000 in chips)
+Seat 3: BLAKE (7275000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [Kh 3c]
+Dealt to JARED [Jh 4c]
+Dealt to BLAKE [8h 4d]
+BRYAN: folds
+JARED: calls 50000
+BLAKE: raises 375000 to 375000
+JARED: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [Kh 3c]
+Seat 2: JARED showed [Jh 4c]
+Seat 3: BLAKE showed [8h 4d]
+
+PokerStars Hand #9D5Oe1GT8s4-0088: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16130s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (3775000 in chips)
+Seat 2: BLAKE (7400000 in chips)
+Seat 3: BRYAN (3375000 in chips)
+BRYAN: posts the ante 125000
+BLAKE: posts small blind 75000
+BRYAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [Jc 4h]
+Dealt to BLAKE [Jh 3d]
+Dealt to BRYAN [8s 7h]
+JARED: folds
+BLAKE: raises 375000 to 375000
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Jc 4h]
+Seat 2: BLAKE showed [Jh 3d]
+Seat 3: BRYAN showed [8s 7h]
+
+PokerStars Hand #9D5Oe1GT8s4-0089: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16202s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (7650000 in chips)
+Seat 2: BRYAN (3125000 in chips)
+Seat 3: JARED (3775000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [3s 3c]
+Dealt to BRYAN [Jh 2d]
+Dealt to JARED [Js 6h]
+BLAKE: raises 275000 to 275000
+BRYAN: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [3s 3c]
+Seat 2: BRYAN showed [Jh 2d]
+Seat 3: JARED showed [Js 6h]
+
+PokerStars Hand #9D5Oe1GT8s4-0090: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16509s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (7350000 in chips)
+Seat 2: BRYAN (4025000 in chips)
+Seat 3: JARED (3175000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ts 2c]
+Dealt to BRYAN [8d 5c]
+Dealt to JARED [8s 4s]
+BLAKE: folds
+BRYAN: calls 50000
+JARED: checks
+*** FLOP *** [As Jh 6h]
+BRYAN: bets 125000
+JARED: folds
+*** SUMMARY ***
+Board [As Jh 6h]
+Seat 1: BLAKE showed [Ts 2c]
+Seat 2: BRYAN showed [8d 5c]
+Seat 3: JARED showed [8s 4s]
+
+PokerStars Hand #9D5Oe1GT8s4-0091: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16628s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (4275000 in chips)
+Seat 2: JARED (2925000 in chips)
+Seat 3: BLAKE (7350000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [Jh 5c]
+Dealt to JARED [4c 3h]
+Dealt to BLAKE [5h 4h]
+BRYAN: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [Jh 5c]
+Seat 2: JARED showed [4c 3h]
+Seat 3: BLAKE showed [5h 4h]
+
+PokerStars Hand #9D5Oe1GT8s4-0092: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16680s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2850000 in chips)
+Seat 2: BLAKE (7425000 in chips)
+Seat 3: BRYAN (4275000 in chips)
+BRYAN: posts the ante 125000
+BLAKE: posts small blind 75000
+BRYAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [7c 2d]
+Dealt to BLAKE [Ks 7d]
+Dealt to BRYAN [9s 5s]
+JARED: folds
+BLAKE: calls 50000
+BRYAN: checks
+*** FLOP *** [8c Qc Tc]
+BLAKE: checks
+BRYAN: bets 125000
+BLAKE: folds
+*** SUMMARY ***
+Board [8c Qc Tc]
+Seat 1: JARED showed [7c 2d]
+Seat 2: BLAKE showed [Ks 7d]
+Seat 3: BRYAN showed [9s 5s]
+
+PokerStars Hand #9D5Oe1GT8s4-0093: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16778s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (7300000 in chips)
+Seat 2: BRYAN (4400000 in chips)
+Seat 3: JARED (2850000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [7d 5c]
+Dealt to BRYAN [Tc 8c]
+Dealt to JARED [Qc 9h]
+BLAKE: folds
+BRYAN: calls 50000
+JARED: raises 2725000 to 2725000 and is all-in
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [7d 5c]
+Seat 2: BRYAN showed [Tc 8c]
+Seat 3: JARED showed [Qc 9h]
+
+PokerStars Hand #9D5Oe1GT8s4-0094: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 16849s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (4275000 in chips)
+Seat 2: JARED (2975000 in chips)
+Seat 3: BLAKE (7300000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [Qh 4s]
+Dealt to JARED [4d 4c]
+Dealt to BLAKE [Kd 9s]
+BRYAN: folds
+JARED: calls 50000
+BLAKE: checks
+*** FLOP *** [2h 3c Jh]
+JARED: bets 125000
+BLAKE: calls 125000
+*** TURN *** [2h 3c Jh] [9d]
+JARED: bets 400000
+BLAKE: calls 400000
+JARED: checks
+BLAKE: checks
+*** RIVER *** [2h 3c Jh 9d] [Td]
+*** SUMMARY ***
+Board [2h 3c Jh 9d Td]
+Seat 1: BRYAN showed [Qh 4s]
+Seat 2: JARED showed [4d 4c]
+Seat 3: BLAKE showed [Kd 9s]
+
+PokerStars Hand #9D5Oe1GT8s4-0096: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17252s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (7200000 in chips)
+Seat 2: BRYAN (5025000 in chips)
+Seat 3: JARED (2450000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Kc Js]
+Dealt to BRYAN [6h 5h]
+Dealt to JARED [Jd Tc]
+BLAKE: raises 275000 to 275000
+BRYAN: folds
+JARED: raises 2325000 to 2325000 and is all-in
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Kc Js]
+Seat 2: BRYAN showed [6h 5h]
+Seat 3: JARED showed [Jd Tc]
+
+PokerStars Hand #9D5Oe1GT8s4-0097: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17356s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (4950000 in chips)
+Seat 2: JARED (2800000 in chips)
+Seat 3: BLAKE (6925000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [5s 5d]
+Dealt to JARED [7h 4h]
+Dealt to BLAKE [As 2h]
+BRYAN: raises 250000 to 250000
+JARED: folds
+BLAKE: calls 125000
+*** FLOP *** [7d Kh 2s]
+BLAKE: checks
+BRYAN: bets 175000
+BLAKE: calls 175000
+*** TURN *** [7d Kh 2s] [Qh]
+BLAKE: checks
+BRYAN: checks
+*** SUMMARY ***
+Board [7d Kh 2s Qh]
+Seat 1: BRYAN showed [5s 5d]
+Seat 2: JARED showed [7h 4h]
+Seat 3: BLAKE showed [As 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0098: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17519s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2725000 in chips)
+Seat 2: BLAKE (6375000 in chips)
+Seat 3: BRYAN (5575000 in chips)
+BRYAN: posts the ante 125000
+BLAKE: posts small blind 75000
+BRYAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [Ac 6d]
+Dealt to BLAKE [9d 2c]
+Dealt to BRYAN [7c 3h]
+JARED: raises 250000 to 250000
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Ac 6d]
+Seat 2: BLAKE showed [9d 2c]
+Seat 3: BRYAN showed [7c 3h]
+
+PokerStars Hand #9D5Oe1GT8s4-0099: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17577s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (6300000 in chips)
+Seat 2: BRYAN (5325000 in chips)
+Seat 3: JARED (3050000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qd 9s]
+Dealt to BRYAN [Kc 3c]
+Dealt to JARED [Qs 3h]
+BLAKE: raises 275000 to 275000
+BRYAN: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Qd 9s]
+Seat 2: BRYAN showed [Kc 3c]
+Seat 3: JARED showed [Qs 3h]
+
+PokerStars Hand #9D5Oe1GT8s4-0100: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17625s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (5250000 in chips)
+Seat 2: JARED (2800000 in chips)
+Seat 3: BLAKE (6625000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [6s 3c]
+Dealt to JARED [6c 2h]
+Dealt to BLAKE [9c 4d]
+BRYAN: folds
+JARED: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [6s 3c]
+Seat 2: JARED showed [6c 2h]
+Seat 3: BLAKE showed [9c 4d]
+
+PokerStars Hand #9D5Oe1GT8s4-0101: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17666s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2725000 in chips)
+Seat 2: BLAKE (6700000 in chips)
+Seat 3: BRYAN (5250000 in chips)
+BRYAN: posts the ante 125000
+BLAKE: posts small blind 75000
+BRYAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [6s 6d]
+Dealt to BLAKE [7s 4h]
+Dealt to BRYAN [4d 3s]
+JARED: raises 2725000 to 2725000 and is all-in
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: JARED showed [6s 6d]
+Seat 2: BLAKE showed [7s 4h]
+Seat 3: BRYAN showed [4d 3s]
+
+PokerStars Hand #9D5Oe1GT8s4-0102: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17723s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (6625000 in chips)
+Seat 2: BRYAN (5000000 in chips)
+Seat 3: JARED (3050000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qc 7c]
+Dealt to BRYAN [8c 5d]
+Dealt to JARED [3c 2h]
+BLAKE: folds
+BRYAN: calls 50000
+JARED: raises 425000 to 425000
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Qc 7c]
+Seat 2: BRYAN showed [8c 5d]
+Seat 3: JARED showed [3c 2h]
+
+PokerStars Hand #9D5Oe1GT8s4-0103: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17796s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (4875000 in chips)
+Seat 2: JARED (3175000 in chips)
+Seat 3: BLAKE (6625000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [5d 4d]
+Dealt to JARED [6h 2h]
+Dealt to BLAKE [As 9h]
+BRYAN: folds
+JARED: calls 50000
+BLAKE: raises 400000 to 400000
+JARED: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [5d 4d]
+Seat 2: JARED showed [6h 2h]
+Seat 3: BLAKE showed [As 9h]
+
+PokerStars Hand #9D5Oe1GT8s4-0104: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 17871s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (3050000 in chips)
+Seat 2: BLAKE (6750000 in chips)
+Seat 3: BRYAN (4875000 in chips)
+BRYAN: posts the ante 125000
+BLAKE: posts small blind 75000
+BRYAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [Kd 4h]
+Dealt to BLAKE [Tc 9c]
+Dealt to BRYAN [8c 7c]
+JARED: raises 250000 to 250000
+BLAKE: calls 175000
+BRYAN: calls 125000
+*** FLOP *** [5d 8s Kh]
+BLAKE: checks
+BRYAN: checks
+JARED: bets 325000
+BLAKE: folds
+BRYAN: calls 325000
+*** TURN *** [5d 8s Kh] [2d]
+BRYAN: checks
+JARED: bets 425000
+BRYAN: folds
+*** SUMMARY ***
+Board [5d 8s Kh 2d]
+Seat 1: JARED showed [Kd 4h]
+Seat 2: BLAKE showed [Tc 9c]
+Seat 3: BRYAN showed [8c 7c]
+
+PokerStars Hand #9D5Oe1GT8s4-0105: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 18058s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (6500000 in chips)
+Seat 2: BRYAN (4175000 in chips)
+Seat 3: JARED (4000000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [3s 3d]
+Dealt to BRYAN [Jc 9h]
+Dealt to JARED [4s 2s]
+BLAKE: raises 275000 to 275000
+BRYAN: folds
+JARED: raises 675000 to 675000
+BLAKE: raises 6500000 to 6500000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [3s 3d]
+Seat 2: BRYAN showed [Jc 9h]
+Seat 3: JARED showed [4s 2s]
+
+PokerStars Hand #9D5Oe1GT8s4-0106: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 18195s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (4100000 in chips)
+Seat 2: JARED (3200000 in chips)
+Seat 3: BLAKE (7375000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [Th 6h]
+Dealt to JARED [Kd 8h]
+Dealt to BLAKE [Ad Ts]
+BRYAN: folds
+JARED: raises 250000 to 250000
+BLAKE: raises 7250000 to 7250000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: BRYAN showed [Th 6h]
+Seat 2: JARED showed [Kd 8h]
+Seat 3: BLAKE showed [Ad Ts]
+
+PokerStars Hand #9D5Oe1GT8s4-0107: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 18309s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2950000 in chips)
+Seat 2: BLAKE (7625000 in chips)
+Seat 3: BRYAN (4100000 in chips)
+BRYAN: posts the ante 125000
+BLAKE: posts small blind 75000
+BRYAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [5h 4h]
+Dealt to BLAKE [8d 7d]
+Dealt to BRYAN [8c 3s]
+JARED: raises 300000 to 300000
+BLAKE: folds
+BRYAN: folds
+*** SUMMARY ***
+Seat 1: JARED showed [5h 4h]
+Seat 2: BLAKE showed [8d 7d]
+Seat 3: BRYAN showed [8c 3s]
+
+PokerStars Hand #9D5Oe1GT8s4-0108: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 18377s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (7550000 in chips)
+Seat 2: BRYAN (3850000 in chips)
+Seat 3: JARED (3275000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qc Tc]
+Dealt to BRYAN [Js 9d]
+Dealt to JARED [Ts 7s]
+BLAKE: raises 275000 to 275000
+BRYAN: folds
+JARED: calls 150000
+*** FLOP *** [5h 9s 8s]
+JARED: checks
+BLAKE: checks
+*** TURN *** [5h 9s 8s] [3h]
+JARED: checks
+BLAKE: checks
+JARED: bets 600000
+BLAKE: calls 600000
+*** RIVER *** [5h 9s 8s 3h] [Td]
+*** SUMMARY ***
+Board [5h 9s 8s 3h Td]
+Seat 1: BLAKE showed [Qc Tc]
+Seat 2: BRYAN showed [Js 9d]
+Seat 3: JARED showed [Ts 7s]
+
+PokerStars Hand #9D5Oe1GT8s4-0109: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 18574s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (3775000 in chips)
+Seat 2: JARED (2275000 in chips)
+Seat 3: BLAKE (8625000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [Ah Kh]
+Dealt to JARED [Jh 8s]
+Dealt to BLAKE [Tc 7h]
+BRYAN: raises 250000 to 250000
+JARED: folds
+BLAKE: calls 125000
+*** FLOP *** [8c 4h 6s]
+BLAKE: checks
+BRYAN: checks
+*** TURN *** [8c 4h 6s] [6c]
+BLAKE: bets 450000
+BRYAN: folds
+*** SUMMARY ***
+Board [8c 4h 6s 6c]
+Seat 1: BRYAN showed [Ah Kh]
+Seat 2: JARED showed [Jh 8s]
+Seat 3: BLAKE showed [Tc 7h]
+
+PokerStars Hand #9D5Oe1GT8s4-0110: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 18702s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2200000 in chips)
+Seat 2: BLAKE (8950000 in chips)
+Seat 3: BRYAN (3525000 in chips)
+BRYAN: posts the ante 125000
+BLAKE: posts small blind 75000
+BRYAN: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [Jc Ts]
+Dealt to BLAKE [7c 3d]
+Dealt to BRYAN [Td 7d]
+JARED: raises 250000 to 250000
+BLAKE: folds
+BRYAN: calls 125000
+*** FLOP *** [8c 4h 9c]
+BRYAN: checks
+JARED: bets 275000
+BRYAN: calls 275000
+*** TURN *** [8c 4h 9c] [8s]
+BRYAN: checks
+JARED: checks
+JARED: bets 1675000 and is all-in
+BRYAN: folds
+*** RIVER *** [8c 4h 9c 8s] [7s]
+*** SUMMARY ***
+Board [8c 4h 9c 8s 7s]
+Seat 1: JARED showed [Jc Ts]
+Seat 2: BLAKE showed [7c 3d]
+Seat 3: BRYAN showed [Td 7d]
+
+PokerStars Hand #9D5Oe1GT8s4-0111: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 19072s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (8875000 in chips)
+Seat 2: BRYAN (2875000 in chips)
+Seat 3: JARED (2925000 in chips)
+JARED: posts the ante 125000
+BRYAN: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ad 2h]
+Dealt to BRYAN [Qc 4s]
+Dealt to JARED [Th 9c]
+BLAKE: raises 275000 to 275000
+BRYAN: folds
+JARED: calls 150000
+*** FLOP *** [3h 4h 8s]
+JARED: checks
+BLAKE: bets 325000
+JARED: folds
+*** SUMMARY ***
+Board [3h 4h 8s]
+Seat 1: BLAKE showed [Ad 2h]
+Seat 2: BRYAN showed [Qc 4s]
+Seat 3: JARED showed [Th 9c]
+
+PokerStars Hand #9D5Oe1GT8s4-0112: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 19213s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BRYAN (2800000 in chips)
+Seat 2: JARED (2525000 in chips)
+Seat 3: BLAKE (9350000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BRYAN [9s 9h]
+Dealt to JARED [Kc 7c]
+Dealt to BLAKE [Js Jh]
+BRYAN: raises 250000 to 250000
+JARED: folds
+BLAKE: raises 9225000 to 9225000 and is all-in
+BRYAN: calls 2550000 and is all-in
+*** FLOP *** [3h Jd 2c]
+*** TURN *** [3h Jd 2c] [Qh]
+*** RIVER *** [3h Jd 2c Qh] [3d]
+*** SUMMARY ***
+Board [3h Jd 2c Qh 3d]
+Seat 1: BRYAN showed [9s 9h]
+Seat 2: JARED showed [Kc 7c]
+Seat 3: BLAKE showed [Js Jh]
+
+PokerStars Hand #9D5Oe1GT8s4-0113: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 19959s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12225000 in chips)
+Seat 2: JARED (2325000 in chips)
+JARED: posts the ante 125000
+BLAKE: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [9h 4h]
+Dealt to JARED [Qc 8c]
+BLAKE: calls 50000
+JARED: checks
+*** FLOP *** [6d 5s Jh]
+JARED: checks
+BLAKE: bets 150000
+JARED: folds
+*** SUMMARY ***
+Board [6d 5s Jh]
+Seat 1: BLAKE showed [9h 4h]
+Seat 2: JARED showed [Qc 8c]
+
+PokerStars Hand #9D5Oe1GT8s4-0114: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 20057s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2075000 in chips)
+Seat 2: BLAKE (12475000 in chips)
+BLAKE: posts the ante 125000
+JARED: posts small blind 75000
+BLAKE: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to JARED [9h 4s]
+Dealt to BLAKE [Tc 9c]
+JARED: folds
+*** SUMMARY ***
+Seat 1: JARED showed [9h 4s]
+Seat 2: BLAKE showed [Tc 9c]
+
+PokerStars Hand #9D5Oe1GT8s4-0115: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/125000) - video 20110s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12550000 in chips)
+Seat 2: JARED (2000000 in chips)
+JARED: posts the ante 125000
+BLAKE: posts small blind 75000
+JARED: posts big blind 125000
+*** HOLE CARDS ***
+Dealt to BLAKE [Js 3h]
+Dealt to JARED [Ad 4d]
+BLAKE: calls 50000
+JARED: raises 1000000 to 1000000
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Js 3h]
+Seat 2: JARED showed [Ad 4d]
+
+PokerStars Hand #9D5Oe1GT8s4-0116: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20159s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2125000 in chips)
+Seat 2: BLAKE (12425000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [2d 2c]
+Dealt to BLAKE [5h 4c]
+JARED: raises 1500000 to 1500000
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: JARED showed [2d 2c]
+Seat 2: BLAKE showed [5h 4c]
+
+PokerStars Hand #9D5Oe1GT8s4-0117: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20225s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12125000 in chips)
+Seat 2: JARED (2425000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [3c 2d]
+Dealt to JARED [Qc 6d]
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [3c 2d]
+Seat 2: JARED showed [Qc 6d]
+
+PokerStars Hand #9D5Oe1GT8s4-0118: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20270s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2500000 in chips)
+Seat 2: BLAKE (12050000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [Ac Ts]
+Dealt to BLAKE [8d 3c]
+JARED: raises 300000 to 300000
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Ac Ts]
+Seat 2: BLAKE showed [8d 3c]
+
+PokerStars Hand #9D5Oe1GT8s4-0119: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20325s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (11750000 in chips)
+Seat 2: JARED (2800000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qd Js]
+Dealt to JARED [Td 4h]
+BLAKE: raises 11750000 to 11750000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Qd Js]
+Seat 2: JARED showed [Td 4h]
+
+PokerStars Hand #9D5Oe1GT8s4-0120: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20368s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2500000 in chips)
+Seat 2: BLAKE (12050000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [9d 4d]
+Dealt to BLAKE [9c 3c]
+JARED: calls 75000
+BLAKE: checks
+*** FLOP *** [Tc 8h 6h]
+BLAKE: bets 225000
+JARED: folds
+*** SUMMARY ***
+Board [Tc 8h 6h]
+Seat 1: JARED showed [9d 4d]
+Seat 2: BLAKE showed [9c 3c]
+
+PokerStars Hand #9D5Oe1GT8s4-0121: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20452s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12200000 in chips)
+Seat 2: JARED (2350000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [8d 2h]
+Dealt to JARED [8h 2d]
+BLAKE: raises 400000 to 400000
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [8d 2h]
+Seat 2: JARED showed [8h 2d]
+
+PokerStars Hand #9D5Oe1GT8s4-0122: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20501s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (2050000 in chips)
+Seat 2: BLAKE (12500000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [Th 7h]
+Dealt to BLAKE [Ac Jc]
+JARED: calls 75000
+BLAKE: raises 12350000 to 12350000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Th 7h]
+Seat 2: BLAKE showed [Ac Jc]
+
+PokerStars Hand #9D5Oe1GT8s4-0123: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20569s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12650000 in chips)
+Seat 2: JARED (1900000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [9h 3s]
+Dealt to JARED [7h 5c]
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [9h 3s]
+Seat 2: JARED showed [7h 5c]
+
+PokerStars Hand #9D5Oe1GT8s4-0124: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20607s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (1975000 in chips)
+Seat 2: BLAKE (12575000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [Th 2d]
+Dealt to BLAKE [9c 2c]
+JARED: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Th 2d]
+Seat 2: BLAKE showed [9c 2c]
+
+PokerStars Hand #9D5Oe1GT8s4-0125: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20648s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12650000 in chips)
+Seat 2: JARED (1900000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [Th 7d]
+Dealt to JARED [Qc 8h]
+BLAKE: raises 12650000 to 12650000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Th 7d]
+Seat 2: JARED showed [Qc 8h]
+
+PokerStars Hand #9D5Oe1GT8s4-0126: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20702s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (1600000 in chips)
+Seat 2: BLAKE (12950000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [5s 4h]
+Dealt to BLAKE [Js 8h]
+JARED: calls 75000
+BLAKE: checks
+*** FLOP *** [5d 9h As]
+BLAKE: checks
+JARED: bets 150000
+BLAKE: folds
+*** SUMMARY ***
+Board [5d 9h As]
+Seat 1: JARED showed [5s 4h]
+Seat 2: BLAKE showed [Js 8h]
+
+PokerStars Hand #9D5Oe1GT8s4-0127: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20808s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12650000 in chips)
+Seat 2: JARED (1900000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ah Ts]
+Dealt to JARED [9s 4c]
+BLAKE: raises 12650000 to 12650000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Ah Ts]
+Seat 2: JARED showed [9s 4c]
+
+PokerStars Hand #9D5Oe1GT8s4-0128: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20852s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (1600000 in chips)
+Seat 2: BLAKE (12950000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [8h 5h]
+Dealt to BLAKE [Qs 3c]
+JARED: calls 75000
+BLAKE: raises 12800000 to 12800000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: JARED showed [8h 5h]
+Seat 2: BLAKE showed [Qs 3c]
+
+PokerStars Hand #9D5Oe1GT8s4-0129: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20928s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (13100000 in chips)
+Seat 2: JARED (1450000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [Qc Td]
+Dealt to JARED [Ts 6d]
+BLAKE: raises 13100000 to 13100000 and is all-in
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [Qc Td]
+Seat 2: JARED showed [Ts 6d]
+
+PokerStars Hand #9D5Oe1GT8s4-0130: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 20996s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (1150000 in chips)
+Seat 2: BLAKE (13400000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [Kc Qc]
+Dealt to BLAKE [Qh 7s]
+JARED: raises 1150000 to 1150000 and is all-in
+BLAKE: calls 1000000
+*** FLOP *** [3h Jc 8h]
+*** TURN *** [3h Jc 8h] [Ac]
+*** SUMMARY ***
+Board [3h Jc 8h Ac]
+Seat 1: JARED showed [Kc Qc]
+Seat 2: BLAKE showed [Qh 7s]
+
+PokerStars Hand #9D5Oe1GT8s4-0131: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 21122s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (12100000 in chips)
+Seat 2: JARED (2450000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [Ad 5h]
+Dealt to JARED [Ks 3s]
+BLAKE: raises 12100000 to 12100000 and is all-in
+JARED: calls 2150000 and is all-in
+*** FLOP *** [Kc 2c 7c]
+*** TURN *** [Kc 2c 7c] [8c]
+*** RIVER *** [Kc 2c 7c 8c] [Td]
+*** SUMMARY ***
+Board [Kc 2c 7c 8c Td]
+Seat 1: BLAKE showed [Ad 5h]
+Seat 2: JARED showed [Ks 3s]
+
+PokerStars Hand #9D5Oe1GT8s4-0132: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 21228s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (4750000 in chips)
+Seat 2: BLAKE (9800000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [Ah 7h]
+Dealt to BLAKE [6d 2c]
+JARED: raises 300000 to 300000
+BLAKE: folds
+*** SUMMARY ***
+Seat 1: JARED showed [Ah 7h]
+Seat 2: BLAKE showed [6d 2c]
+
+PokerStars Hand #9D5Oe1GT8s4-0134: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 21598s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: BLAKE (10550000 in chips)
+Seat 2: JARED (4000000 in chips)
+JARED: posts the ante 150000
+BLAKE: posts small blind 75000
+JARED: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to BLAKE [6c 3s]
+Dealt to JARED [Jd 5h]
+BLAKE: raises 400000 to 400000
+JARED: folds
+*** SUMMARY ***
+Seat 1: BLAKE showed [6c 3s]
+Seat 2: JARED showed [Jd 5h]
+
+PokerStars Hand #9D5Oe1GT8s4-0135: Tournament #1, WPT bestbet Summer Scramble 2026 Final Table | September 9, 2026 - Level I (75000/150000) - video 21664s
+Table 'wpt_bestbet' 9-max Seat #1 is the button
+Seat 1: JARED (3700000 in chips)
+Seat 2: BLAKE (10850000 in chips)
+BLAKE: posts the ante 150000
+JARED: posts small blind 75000
+BLAKE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to JARED [Ac Jc]
+Dealt to BLAKE [8d 4h]
+JARED: calls 75000
+BLAKE: checks
+*** FLOP *** [7s Jd Ks]
+BLAKE: checks
+JARED: bets 325000
+BLAKE: folds
+*** SUMMARY ***
+Board [7s Jd Ks]
+Seat 1: JARED showed [Ac Jc]
+Seat 2: BLAKE showed [8d 4h]
+
