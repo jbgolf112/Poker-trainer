@@ -1,0 +1,347 @@
+PokerStars Hand #JfravKmUETg-0001: Tournament #1, Jacksonville Childrens Chorus Charity Tournament - Level I (100/200) - video 1080s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: MARK (12500 in chips)
+Seat 2: TIM (5000 in chips)
+Seat 3: QUADS (3600 in chips)
+Seat 4: PIERRE (5000 in chips)
+Seat 5: IBEBLUFFING (4400 in chips)
+Seat 6: STEVEN (4900 in chips)
+Seat 7: KATHY (4800 in chips)
+Seat 8: SANJAY (4800 in chips)
+KATHY: posts small blind 100
+SANJAY: posts big blind 200
+*** HOLE CARDS ***
+Dealt to QUADS [Ac 4h]
+Dealt to PIERRE [As Jh]
+Dealt to STEVEN [9d 6h]
+Dealt to KATHY [Jc 8h]
+Dealt to SANJAY [Td 2s]
+MARK: folds
+TIM: folds
+QUADS: calls 200
+PIERRE: calls 200
+IBEBLUFFING: folds
+STEVEN: calls 200
+KATHY: calls 100
+SANJAY: raises 500 to 500
+QUADS: calls 300
+PIERRE: calls 300
+STEVEN: folds
+KATHY: calls 300
+*** FLOP *** [8d 7d Ks]
+KATHY: checks
+SANJAY: bets 500
+QUADS: folds
+PIERRE: folds
+KATHY: calls 500
+*** TURN *** [8d 7d Ks] [3s]
+KATHY: checks
+SANJAY: checks
+KATHY: bets 200
+SANJAY: calls 200
+*** SUMMARY ***
+Board [8d 7d Ks 3s]
+Seat 1: MARK
+Seat 2: TIM
+Seat 3: QUADS showed [Ac 4h]
+Seat 4: PIERRE showed [As Jh]
+Seat 5: IBEBLUFFING
+Seat 6: STEVEN showed [9d 6h]
+Seat 7: KATHY showed [Jc 8h]
+Seat 8: SANJAY showed [Td 2s]
+
+PokerStars Hand #JfravKmUETg-0002: Tournament #1, Jacksonville Childrens Chorus Charity Tournament - Level I (100/200) - video 1514s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: QUADS (3100 in chips)
+Seat 2: PIERRE (2600 in chips)
+Seat 3: IBEBLUFFING (3000 in chips)
+Seat 4: CHRISTIAN (4600 in chips)
+Seat 5: STEVEN (4300 in chips)
+Seat 6: KATHY (13600 in chips)
+Seat 7: SANJAY (1700 in chips)
+Seat 8: MARK (12100 in chips)
+Seat 9: TIM (5000 in chips)
+MARK: posts small blind 100
+TIM: posts big blind 200
+*** HOLE CARDS ***
+Dealt to QUADS [7c 3d]
+Dealt to PIERRE [5c 3s]
+Dealt to IBEBLUFFING [4c 3h]
+Dealt to CHRISTIAN [Js 5h]
+Dealt to STEVEN [Jd 7h]
+Dealt to KATHY [Jh 9h]
+Dealt to SANJAY [7d 4s]
+Dealt to MARK [6c 2s]
+Dealt to TIM [Ah Qh]
+QUADS: folds
+PIERRE: folds
+IBEBLUFFING: folds
+CHRISTIAN: calls 200
+STEVEN: calls 200
+KATHY: calls 200
+SANJAY: calls 200
+MARK: folds
+TIM: raises 1000 to 1000
+CHRISTIAN: calls 800
+STEVEN: folds
+KATHY: calls 800
+SANJAY: folds
+*** FLOP *** [Kc 9d Ad]
+TIM: bets 4000 and is all-in
+CHRISTIAN: folds
+KATHY: folds
+*** SUMMARY ***
+Board [Kc 9d Ad]
+Seat 1: QUADS showed [7c 3d]
+Seat 2: PIERRE showed [5c 3s]
+Seat 3: IBEBLUFFING showed [4c 3h]
+Seat 4: CHRISTIAN showed [Js 5h]
+Seat 5: STEVEN showed [Jd 7h]
+Seat 6: KATHY showed [Jh 9h]
+Seat 7: SANJAY showed [7d 4s]
+Seat 8: MARK showed [6c 2s]
+Seat 9: TIM showed [Ah Qh]
+
+PokerStars Hand #JfravKmUETg-0003: Tournament #1, Jacksonville Childrens Chorus Charity Tournament - Level I (100/200) - video 1706s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: PIERRE (2600 in chips)
+Seat 2: IBEBLUFFING (3000 in chips)
+Seat 3: CHRISTIAN (3600 in chips)
+Seat 4: STEVEN (4100 in chips)
+Seat 5: KATHY (12600 in chips)
+Seat 6: SANJAY (1500 in chips)
+Seat 7: MARK (12000 in chips)
+Seat 8: TIM (7500 in chips)
+Seat 9: QUADS (3100 in chips)
+TIM: posts small blind 100
+QUADS: posts big blind 200
+*** HOLE CARDS ***
+Dealt to PIERRE [9s 3h]
+Dealt to IBEBLUFFING [Ac 5d]
+Dealt to STEVEN [Ks Th]
+Dealt to KATHY [Qs 4h]
+Dealt to SANJAY [Qd 5h]
+Dealt to MARK [Js Ts]
+Dealt to TIM [7c 2h]
+Dealt to QUADS [7h 6c]
+PIERRE: folds
+IBEBLUFFING: folds
+CHRISTIAN: calls 200
+STEVEN: raises 1000 to 1000
+KATHY: folds
+SANJAY: folds
+MARK: calls 1000
+TIM: folds
+QUADS: folds
+CHRISTIAN: calls 800
+*** FLOP *** [8h 3c 5s]
+CHRISTIAN: bets 1000
+STEVEN: folds
+MARK: folds
+*** SUMMARY ***
+Board [8h 3c 5s]
+Seat 1: PIERRE showed [9s 3h]
+Seat 2: IBEBLUFFING showed [Ac 5d]
+Seat 3: CHRISTIAN
+Seat 4: STEVEN showed [Ks Th]
+Seat 5: KATHY showed [Qs 4h]
+Seat 6: SANJAY showed [Qd 5h]
+Seat 7: MARK showed [Js Ts]
+Seat 8: TIM showed [7c 2h]
+Seat 9: QUADS showed [7h 6c]
+
+PokerStars Hand #JfravKmUETg-0005: Tournament #1, Jacksonville Childrens Chorus Charity Tournament - Level I (800/1600) - video 4178s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: KATHY (38100 in chips)
+Seat 2: SANJAY (22800 in chips)
+Seat 3: MARK (45900 in chips)
+Seat 4: TIM (18000 in chips)
+Seat 5: QUADS (18700 in chips)
+Seat 6: PIERRE (600 in chips)
+Seat 7: IBEBLUFFING (4700 in chips)
+Seat 8: CHRISTIAN (6400 in chips)
+IBEBLUFFING: posts small blind 800
+CHRISTIAN: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to KATHY [Qs 6d]
+Dealt to SANJAY [Td 5h]
+Dealt to MARK [7h 4s]
+Dealt to TIM [Ks 6h]
+Dealt to QUADS [5c 2d]
+Dealt to PIERRE [Ah 9d]
+Dealt to IBEBLUFFING [9s 5d]
+Dealt to CHRISTIAN [Qd 4c]
+KATHY: calls 1600
+SANJAY: calls 1600
+MARK: folds
+TIM: folds
+QUADS: folds
+PIERRE: calls 600 and is all-in
+IBEBLUFFING: calls 800
+CHRISTIAN: checks
+*** FLOP *** [6s 3d 8s]
+IBEBLUFFING: checks
+CHRISTIAN: checks
+KATHY: checks
+SANJAY: checks
+*** TURN *** [6s 3d 8s] [2h]
+IBEBLUFFING: checks
+CHRISTIAN: bets 1600
+KATHY: calls 1600
+SANJAY: folds
+IBEBLUFFING: calls 1600
+CHRISTIAN: checks
+KATHY: checks
+*** RIVER *** [6s 3d 8s 2h] [4d]
+*** SUMMARY ***
+Board [6s 3d 8s 2h 4d]
+Seat 1: KATHY showed [Qs 6d]
+Seat 2: SANJAY showed [Td 5h]
+Seat 3: MARK showed [7h 4s]
+Seat 4: TIM showed [Ks 6h]
+Seat 5: QUADS showed [5c 2d]
+Seat 6: PIERRE showed [Ah 9d]
+Seat 7: IBEBLUFFING showed [9s 5d]
+Seat 8: CHRISTIAN showed [Qd 4c]
+
+PokerStars Hand #JfravKmUETg-0006: Tournament #1, Jacksonville Childrens Chorus Charity Tournament - Level I (1500/3000) - video 5062s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: IBEBLUFFING (13500 in chips)
+Seat 2: DORSETT (3200 in chips)
+Seat 3: IAN (11000 in chips)
+Seat 4: KATHY (42300 in chips)
+Seat 5: BRIAN (7000 in chips)
+Seat 6: MARK (54900 in chips)
+Seat 7: TIM (16800 in chips)
+Seat 8: QUADS (29100 in chips)
+Seat 9: TIGER (58400 in chips)
+QUADS: posts small blind 1500
+TIGER: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to IBEBLUFFING [5h 2h]
+Dealt to DORSETT [Jh 8d]
+Dealt to MARK [Qc 5d]
+Dealt to TIM [2s 2c]
+Dealt to QUADS [3h 2d]
+Dealt to TIGER [Ad Qh]
+IBEBLUFFING: folds
+DORSETT: folds
+IAN: folds
+KATHY: calls 3000
+BRIAN: folds
+MARK: folds
+TIM: calls 3000
+QUADS: calls 1500
+TIGER: raises 18000 to 18000
+KATHY: calls 15000
+TIM: calls 13800 and is all-in
+QUADS: folds
+*** FLOP *** [9h 4h Kd]
+TIGER: bets 10000
+KATHY: calls 10000
+*** TURN *** [9h 4h Kd] [7h]
+TIGER: bets 5000
+KATHY: calls 5000
+TIGER: checks
+KATHY: checks
+*** RIVER *** [9h 4h Kd 7h] [Kh]
+*** SUMMARY ***
+Board [9h 4h Kd 7h Kh]
+Seat 1: IBEBLUFFING showed [5h 2h]
+Seat 2: DORSETT showed [Jh 8d]
+Seat 3: IAN
+Seat 4: KATHY
+Seat 5: BRIAN
+Seat 6: MARK showed [Qc 5d]
+Seat 7: TIM showed [2s 2c]
+Seat 8: QUADS showed [3h 2d]
+Seat 9: TIGER showed [Ad Qh]
+
+PokerStars Hand #JfravKmUETg-0008: Tournament #1, Jacksonville Childrens Chorus Charity Tournament - Level I (1500/3000) - video 5418s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: IAN (8000 in chips)
+Seat 2: KATHY (6300 in chips)
+Seat 3: BRIAN (4200 in chips)
+Seat 4: MARK (51900 in chips)
+Seat 5: QUADS (42600 in chips)
+Seat 6: TIGER (109700 in chips)
+Seat 7: IBEBLUFFING (10500 in chips)
+Seat 8: DORSETT (3400 in chips)
+IBEBLUFFING: posts small blind 1500
+DORSETT: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to IAN [Jd 2s]
+Dealt to KATHY [Td 8c]
+Dealt to BRIAN [7s 5s]
+Dealt to MARK [Kh Qd]
+Dealt to QUADS [Qh Qc]
+Dealt to TIGER [6h 4s]
+Dealt to IBEBLUFFING [Th 3d]
+Dealt to DORSETT [Kd 3h]
+IAN: folds
+KATHY: folds
+BRIAN: calls 3000
+MARK: raises 8000 to 8000
+QUADS: calls 8000
+TIGER: folds
+IBEBLUFFING: folds
+DORSETT: calls 400 and is all-in
+BRIAN: calls 1200 and is all-in
+*** FLOP *** [Ac Ah Ks]
+MARK: checks
+QUADS: checks
+*** TURN *** [Ac Ah Ks] [6c]
+MARK: bets 8000
+QUADS: calls 8000
+MARK: raises 16000 to 16000
+QUADS: calls 8000
+*** SUMMARY ***
+Board [Ac Ah Ks 6c]
+Seat 1: IAN showed [Jd 2s]
+Seat 2: KATHY showed [Td 8c]
+Seat 3: BRIAN showed [7s 5s]
+Seat 4: MARK showed [Kh Qd]
+Seat 5: QUADS showed [Qh Qc]
+Seat 6: TIGER showed [6h 4s]
+Seat 7: IBEBLUFFING showed [Th 3d]
+Seat 8: DORSETT showed [Kd 3h]
+
+PokerStars Hand #JfravKmUETg-0009: Tournament #1, Jacksonville Childrens Chorus Charity Tournament - Level I (1500/3000) - video 5616s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: KATHY (6300 in chips)
+Seat 2: MARK (85000 in chips)
+Seat 3: QUADS (18600 in chips)
+Seat 4: TIGER (109700 in chips)
+Seat 5: IBEBLUFFING (19800 in chips)
+Seat 6: IAN (8000 in chips)
+IAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to KATHY [6c 5h]
+Dealt to MARK [Kd 8c]
+Dealt to QUADS [4s 3d]
+Dealt to TIGER [3h 3c]
+Dealt to IBEBLUFFING [Jh 9s]
+Dealt to IAN [6h 5d]
+KATHY: folds
+MARK: calls 3000
+QUADS: folds
+TIGER: calls 3000
+IBEBLUFFING: raises 7000 to 7000
+IAN: folds
+MARK: folds
+TIGER: calls 4000
+*** FLOP *** [Js Qs 9c]
+TIGER: checks
+IBEBLUFFING: bets 12800 and is all-in
+TIGER: calls 12800
+*** TURN *** [Js Qs 9c] [8d]
+*** RIVER *** [Js Qs 9c 8d] [Jc]
+*** SUMMARY ***
+Board [Js Qs 9c 8d Jc]
+Seat 1: KATHY showed [6c 5h]
+Seat 2: MARK showed [Kd 8c]
+Seat 3: QUADS showed [4s 3d]
+Seat 4: TIGER showed [3h 3c]
+Seat 5: IBEBLUFFING showed [Jh 9s]
+Seat 6: IAN showed [6h 5d]
+
