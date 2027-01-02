@@ -1,90 +1,89 @@
 {
- "updated": "2027-01-01T20:00:38-07:00",
+ "updated": "2027-01-01T20:37:09-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 15,
-  "downloading": 1,
-  "pending": 29,
+  "done": 16,
   "extracting": 1,
-  "downloaded": 1
+  "downloaded": 2,
+  "pending": 28
  },
  "overall": {
-  "streams_done": 15,
-  "hours_scraped": 67.63,
-  "hands_exported": 1485,
-  "hands_parsed_ok": 1485,
-  "headers_ok": 1485,
+  "streams_done": 16,
+  "hours_scraped": 72.83,
+  "hands_exported": 1623,
+  "hands_parsed_ok": 1623,
+  "headers_ok": 1623,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 21.96,
+  "hands_per_video_hour": 22.29,
   "streets": {
-   "flop": 678,
-   "turn": 485,
-   "river": 339,
-   "preflop_only": 807
+   "flop": 751,
+   "turn": 536,
+   "river": 372,
+   "preflop_only": 872
   },
   "vpip": {
-   "player_hands": 7194,
-   "vpip": 2185,
-   "pct": 30.4
+   "player_hands": 7651,
+   "vpip": 2368,
+   "pct": 31.0
   },
   "rfi": {
-   "opps": 4538,
-   "raises": 1822,
-   "pct": 40.1
+   "opps": 4848,
+   "raises": 1964,
+   "pct": 40.5
   },
   "threebet_vs_rfi": {
-   "opps": 2832,
-   "threebets": 229,
-   "pct": 8.1
+   "opps": 2973,
+   "threebets": 245,
+   "pct": 8.2
   },
   "flop_cbet": {
-   "opps": 610,
-   "cbets": 433,
-   "pct": 71.0
+   "opps": 670,
+   "cbets": 467,
+   "pct": 69.7
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
-   "streams_done": 11,
-   "hours_scraped": 46.41,
-   "hands_exported": 946,
-   "hands_parsed_ok": 946,
-   "headers_ok": 946,
+   "streams_done": 12,
+   "hours_scraped": 51.61,
+   "hands_exported": 1084,
+   "hands_parsed_ok": 1084,
+   "headers_ok": 1084,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.38,
+   "hands_per_video_hour": 21.0,
    "streets": {
-    "flop": 432,
-    "turn": 329,
-    "river": 238,
-    "preflop_only": 514
+    "flop": 505,
+    "turn": 380,
+    "river": 271,
+    "preflop_only": 579
    },
    "vpip": {
-    "player_hands": 5060,
-    "vpip": 1406,
-    "pct": 27.8
+    "player_hands": 5517,
+    "vpip": 1589,
+    "pct": 28.8
    },
    "rfi": {
-    "opps": 3119,
-    "raises": 1158,
-    "pct": 37.1
+    "opps": 3429,
+    "raises": 1300,
+    "pct": 37.9
    },
    "threebet_vs_rfi": {
-    "opps": 2001,
-    "threebets": 156,
-    "pct": 7.8
+    "opps": 2142,
+    "threebets": 172,
+    "pct": 8.0
    },
    "flop_cbet": {
-    "opps": 372,
-    "cbets": 255,
-    "pct": 68.5
+    "opps": 432,
+    "cbets": 289,
+    "pct": 66.9
    }
   },
   "live_mtt_main": {
@@ -204,41 +203,41 @@
    }
   },
   "VenetianPokerLive": {
-   "streams_done": 4,
-   "hours_scraped": 22.44,
-   "hands_exported": 536,
-   "hands_parsed_ok": 536,
-   "headers_ok": 536,
+   "streams_done": 5,
+   "hours_scraped": 27.64,
+   "hands_exported": 674,
+   "hands_parsed_ok": 674,
+   "headers_ok": 674,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 23.89,
+   "hands_per_video_hour": 24.38,
    "streets": {
-    "preflop_only": 279,
-    "flop": 257,
-    "turn": 174,
-    "river": 119
+    "preflop_only": 344,
+    "flop": 330,
+    "turn": 225,
+    "river": 152
    },
    "vpip": {
-    "player_hands": 2048,
-    "vpip": 772,
-    "pct": 37.7
+    "player_hands": 2505,
+    "vpip": 955,
+    "pct": 38.1
    },
    "rfi": {
-    "opps": 1401,
-    "raises": 664,
-    "pct": 47.4
+    "opps": 1711,
+    "raises": 806,
+    "pct": 47.1
    },
    "threebet_vs_rfi": {
-    "opps": 736,
-    "threebets": 69,
-    "pct": 9.4
+    "opps": 877,
+    "threebets": 85,
+    "pct": 9.7
    },
    "flop_cbet": {
-    "opps": 235,
-    "cbets": 163,
-    "pct": 69.4
+    "opps": 295,
+    "cbets": 197,
+    "pct": 66.8
    }
   },
   "bestbetLIVE": {
@@ -760,12 +759,44 @@
     "T": 3661
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 42,
+   "video_id": "tXlFnoy6wrg",
+   "channel": "VenetianPokerLive",
+   "tier": "live_mtt_low_mid",
+   "title": "Jeremy Becker and Evan Sandberg Headline PokerAtlas Championship with $200,706 Up for Grabs!",
+   "hours": 5.2,
+   "hands_exported": 138,
+   "hands_parsed_ok": 138,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 40.0,
+   "rfi_pct": 45.8,
+   "threebet_pct": 11.3,
+   "flop_cbet_pct": 56.7,
+   "card_rank_counts": {
+    "2": 2976,
+    "3": 2336,
+    "4": 1898,
+    "5": 4039,
+    "6": 4683,
+    "7": 3138,
+    "8": 2992,
+    "9": 5278,
+    "A": 5447,
+    "J": 3281,
+    "K": 4718,
+    "Q": 4321,
+    "T": 4612
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 15,
- "hours_scraped": 67.63,
- "hands_exported": 1485,
- "hands_parsed": 1485,
+ "total_streams_done": 16,
+ "hours_scraped": 72.83,
+ "hands_exported": 1623,
+ "hands_parsed": 1623,
  "duplicate_card_count": 0
 }
