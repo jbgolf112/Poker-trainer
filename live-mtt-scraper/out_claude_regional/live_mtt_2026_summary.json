@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:46:08-07:00",
+ "updated": "2027-01-02T10:52:04-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
@@ -9,77 +9,77 @@
  "overall": {
   "streams_done": 47,
   "hours_scraped": 233.89,
-  "hands_exported": 4308,
-  "hands_parsed_ok": 4308,
-  "headers_ok": 4308,
+  "hands_exported": 4382,
+  "hands_parsed_ok": 4382,
+  "headers_ok": 4382,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 18.42,
+  "hands_per_video_hour": 18.74,
   "streets": {
-   "flop": 2123,
-   "turn": 1424,
-   "river": 895,
-   "preflop_only": 2185
+   "flop": 2154,
+   "turn": 1440,
+   "river": 901,
+   "preflop_only": 2228
   },
   "vpip": {
-   "player_hands": 23631,
-   "vpip": 6751,
+   "player_hands": 23970,
+   "vpip": 6849,
    "pct": 28.6
   },
   "rfi": {
-   "opps": 13871,
-   "raises": 5170,
-   "pct": 37.3
+   "opps": 14106,
+   "raises": 5274,
+   "pct": 37.4
   },
   "threebet_vs_rfi": {
-   "opps": 9204,
-   "threebets": 673,
+   "opps": 9325,
+   "threebets": 685,
    "pct": 7.3
   },
   "flop_cbet": {
-   "opps": 1687,
-   "cbets": 1185,
-   "pct": 70.2
+   "opps": 1725,
+   "cbets": 1212,
+   "pct": 70.3
   }
  },
  "by_tier": {
   "live_mtt_low_mid": {
    "streams_done": 37,
    "hours_scraped": 170.06,
-   "hands_exported": 3112,
-   "hands_parsed_ok": 3112,
-   "headers_ok": 3112,
+   "hands_exported": 3186,
+   "hands_parsed_ok": 3186,
+   "headers_ok": 3186,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.3,
+   "hands_per_video_hour": 18.74,
    "streets": {
-    "flop": 1541,
-    "turn": 1044,
-    "river": 676,
-    "preflop_only": 1571
+    "flop": 1572,
+    "turn": 1060,
+    "river": 682,
+    "preflop_only": 1614
    },
    "vpip": {
-    "player_hands": 17926,
-    "vpip": 4951,
+    "player_hands": 18265,
+    "vpip": 5049,
     "pct": 27.6
    },
    "rfi": {
-    "opps": 10385,
-    "raises": 3732,
-    "pct": 35.9
+    "opps": 10620,
+    "raises": 3836,
+    "pct": 36.1
    },
    "threebet_vs_rfi": {
-    "opps": 7082,
-    "threebets": 492,
-    "pct": 6.9
+    "opps": 7203,
+    "threebets": 504,
+    "pct": 7.0
    },
    "flop_cbet": {
-    "opps": 1150,
-    "cbets": 812,
+    "opps": 1188,
+    "cbets": 839,
     "pct": 70.6
    }
   },
@@ -278,39 +278,39 @@
   "bestbetLIVE": {
    "streams_done": 19,
    "hours_scraped": 107.78,
-   "hands_exported": 1975,
-   "hands_parsed_ok": 1975,
-   "headers_ok": 1975,
+   "hands_exported": 2049,
+   "hands_parsed_ok": 2049,
+   "headers_ok": 2049,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.32,
+   "hands_per_video_hour": 19.01,
    "streets": {
-    "preflop_only": 988,
-    "flop": 987,
-    "turn": 630,
-    "river": 328
+    "preflop_only": 1031,
+    "flop": 1018,
+    "turn": 646,
+    "river": 334
    },
    "vpip": {
-    "player_hands": 11146,
-    "vpip": 3131,
+    "player_hands": 11485,
+    "vpip": 3229,
     "pct": 28.1
    },
    "rfi": {
-    "opps": 6270,
-    "raises": 2162,
-    "pct": 34.5
+    "opps": 6505,
+    "raises": 2266,
+    "pct": 34.8
    },
    "threebet_vs_rfi": {
-    "opps": 4217,
-    "threebets": 263,
-    "pct": 6.2
+    "opps": 4338,
+    "threebets": 275,
+    "pct": 6.3
    },
    "flop_cbet": {
-    "opps": 740,
-    "cbets": 537,
-    "pct": 72.6
+    "opps": 778,
+    "cbets": 564,
+    "pct": 72.5
    }
   }
  },
@@ -1122,14 +1122,14 @@
    "tier": "live_mtt_low_mid",
    "title": "Ladies International Poker Series Florida Championship | August 2, 2026",
    "hours": 3.87,
-   "hands_exported": 0,
-   "hands_parsed_ok": 0,
+   "hands_exported": 74,
+   "hands_parsed_ok": 74,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": null,
-   "rfi_pct": null,
-   "threebet_pct": null,
-   "flop_cbet_pct": null,
+   "vpip_pct": 28.9,
+   "rfi_pct": 44.3,
+   "threebet_pct": 9.9,
+   "flop_cbet_pct": 71.1,
    "card_rank_counts": {},
    "tch_rank_check": null
   },
@@ -1809,7 +1809,7 @@
  "failed": [],
  "total_streams_done": 47,
  "hours_scraped": 233.89,
- "hands_exported": 4308,
- "hands_parsed": 4308,
+ "hands_exported": 4382,
+ "hands_parsed": 4382,
  "duplicate_card_count": 0
 }
