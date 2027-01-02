@@ -1,50 +1,50 @@
 {
- "updated": "2027-01-01T16:54:35-07:00",
+ "updated": "2027-01-01T17:20:35-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 8,
+  "done": 9,
   "pending": 30,
   "extracting": 1,
-  "downloaded": 8
+  "downloaded": 7
  },
  "overall": {
-  "streams_done": 8,
-  "hours_scraped": 29.64,
-  "hands_exported": 606,
-  "hands_parsed_ok": 606,
-  "headers_ok": 606,
+  "streams_done": 9,
+  "hours_scraped": 33.88,
+  "hands_exported": 709,
+  "hands_parsed_ok": 709,
+  "headers_ok": 709,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 20.45,
+  "hands_per_video_hour": 20.93,
   "streets": {
-   "flop": 286,
-   "turn": 216,
-   "river": 165,
-   "preflop_only": 320
+   "flop": 330,
+   "turn": 246,
+   "river": 182,
+   "preflop_only": 379
   },
   "vpip": {
-   "player_hands": 3402,
-   "vpip": 924,
-   "pct": 27.2
+   "player_hands": 3934,
+   "vpip": 1064,
+   "pct": 27.0
   },
   "rfi": {
-   "opps": 2073,
-   "raises": 772,
-   "pct": 37.2
+   "opps": 2408,
+   "raises": 884,
+   "pct": 36.7
   },
   "threebet_vs_rfi": {
-   "opps": 1359,
-   "threebets": 108,
-   "pct": 7.9
+   "opps": 1574,
+   "threebets": 121,
+   "pct": 7.7
   },
   "flop_cbet": {
-   "opps": 256,
-   "cbets": 173,
-   "pct": 67.6
+   "opps": 302,
+   "cbets": 212,
+   "pct": 70.2
   }
  },
  "by_tier": {
@@ -84,6 +84,44 @@
     "opps": 256,
     "cbets": 173,
     "pct": 67.6
+   }
+  },
+  "unknown_buyin": {
+   "streams_done": 1,
+   "hours_scraped": 4.24,
+   "hands_exported": 103,
+   "hands_parsed_ok": 103,
+   "headers_ok": 103,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "hands_with_button_seat_0": 0,
+   "hands_with_placeholder_blind_seat": 0,
+   "hands_per_video_hour": 24.29,
+   "streets": {
+    "preflop_only": 59,
+    "flop": 44,
+    "turn": 30,
+    "river": 17
+   },
+   "vpip": {
+    "player_hands": 532,
+    "vpip": 140,
+    "pct": 26.3
+   },
+   "rfi": {
+    "opps": 335,
+    "raises": 112,
+    "pct": 33.4
+   },
+   "threebet_vs_rfi": {
+    "opps": 215,
+    "threebets": 13,
+    "pct": 6.0
+   },
+   "flop_cbet": {
+    "opps": 46,
+    "cbets": 39,
+    "pct": 84.8
    }
   }
  },
@@ -127,41 +165,41 @@
    }
   },
   "bestbetLIVE": {
-   "streams_done": 1,
-   "hours_scraped": 3.83,
-   "hands_exported": 80,
-   "hands_parsed_ok": 80,
-   "headers_ok": 80,
+   "streams_done": 2,
+   "hours_scraped": 8.07,
+   "hands_exported": 183,
+   "hands_parsed_ok": 183,
+   "headers_ok": 183,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 20.89,
+   "hands_per_video_hour": 22.68,
    "streets": {
-    "preflop_only": 42,
-    "flop": 38,
-    "turn": 28,
-    "river": 18
+    "preflop_only": 101,
+    "flop": 82,
+    "turn": 58,
+    "river": 35
    },
    "vpip": {
-    "player_hands": 452,
-    "vpip": 119,
+    "player_hands": 984,
+    "vpip": 259,
     "pct": 26.3
    },
    "rfi": {
-    "opps": 288,
-    "raises": 100,
-    "pct": 34.7
+    "opps": 623,
+    "raises": 212,
+    "pct": 34.0
    },
    "threebet_vs_rfi": {
-    "opps": 178,
-    "threebets": 6,
-    "pct": 3.4
+    "opps": 393,
+    "threebets": 19,
+    "pct": 4.8
    },
    "flop_cbet": {
-    "opps": 46,
-    "cbets": 33,
-    "pct": 71.7
+    "opps": 92,
+    "cbets": 72,
+    "pct": 78.3
    }
   }
  },
@@ -421,12 +459,44 @@
     "T": 6378
    },
    "tch_rank_check": null
+  },
+  {
+   "seq": 27,
+   "video_id": "XbYxuz6Hw88",
+   "channel": "bestbetLIVE",
+   "tier": "unknown_buyin",
+   "title": "WPT bestbet Scramble 2026 Event #1 Final Table | August 23, 2026",
+   "hours": 4.24,
+   "hands_exported": 103,
+   "hands_parsed_ok": 103,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 26.3,
+   "rfi_pct": 33.4,
+   "threebet_pct": 6.0,
+   "flop_cbet_pct": 84.8,
+   "card_rank_counts": {
+    "2": 1860,
+    "3": 1364,
+    "4": 1180,
+    "5": 2773,
+    "6": 2069,
+    "7": 2178,
+    "8": 2343,
+    "9": 2316,
+    "A": 5215,
+    "J": 3878,
+    "K": 4860,
+    "Q": 4273,
+    "T": 2864
+   },
+   "tch_rank_check": null
   }
  ],
  "failed": [],
- "total_streams_done": 8,
- "hours_scraped": 29.64,
- "hands_exported": 606,
- "hands_parsed": 606,
+ "total_streams_done": 9,
+ "hours_scraped": 33.88,
+ "hands_exported": 709,
+ "hands_parsed": 709,
  "duplicate_card_count": 0
 }
