@@ -1,0 +1,4435 @@
+PokerStars Hand #QgEMbrF0a_U-0001: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 160s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: CURRY (59900 in chips)
+Seat 2: SANTHANAM (41100 in chips)
+Seat 3: HO (38500 in chips)
+Seat 4: TRAN (49600 in chips)
+Seat 5: CICHY (60000 in chips)
+Seat 6: RICH (44500 in chips)
+Seat 7: VALKENAAR (75900 in chips)
+Seat 8: FREEMAN (32300 in chips)
+Seat 9: HARMON (120600 in chips)
+HARMON: posts the ante 600
+FREEMAN: posts small blind 300
+HARMON: posts big blind 600
+*** HOLE CARDS ***
+Dealt to CURRY [Kh Jd]
+Dealt to SANTHANAM [Td 5d]
+Dealt to HO [Ad 7d]
+Dealt to TRAN [Ah Ac]
+Dealt to CICHY [Jc 4d]
+Dealt to VALKENAAR [As Qd]
+Dealt to FREEMAN [Kc 6h]
+Dealt to HARMON [3d 2s]
+CURRY: raises 1300 to 1300
+SANTHANAM: folds
+HO: calls 1300
+TRAN: calls 1300
+CICHY: folds
+RICH: folds
+VALKENAAR: raises 5500 to 5500
+FREEMAN: folds
+HARMON: folds
+CURRY: calls 4200
+HO: calls 4200
+TRAN: raises 49600 to 49600 and is all-in
+VALKENAAR: folds
+CURRY: folds
+HO: folds
+*** SUMMARY ***
+Seat 1: CURRY showed [Kh Jd]
+Seat 2: SANTHANAM showed [Td 5d]
+Seat 3: HO showed [Ad 7d]
+Seat 4: TRAN showed [Ah Ac]
+Seat 5: CICHY showed [Jc 4d]
+Seat 6: RICH
+Seat 7: VALKENAAR showed [As Qd]
+Seat 8: FREEMAN showed [Kc 6h]
+Seat 9: HARMON showed [3d 2s]
+
+PokerStars Hand #QgEMbrF0a_U-0002: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 319s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: SANTHANAM (41100 in chips)
+Seat 2: HO (33000 in chips)
+Seat 3: TRAN (67600 in chips)
+Seat 4: CICHY (60000 in chips)
+Seat 5: RICH (44500 in chips)
+Seat 6: VALKENAAR (70400 in chips)
+Seat 7: FREEMAN (32000 in chips)
+Seat 8: HARMON (119400 in chips)
+Seat 9: CURRY (54400 in chips)
+CURRY: posts the ante 600
+HARMON: posts small blind 300
+CURRY: posts big blind 600
+*** HOLE CARDS ***
+Dealt to SANTHANAM [7h 4c]
+Dealt to HO [9d 7d]
+Dealt to HARMON [Th 9h]
+Dealt to CURRY [9s 3d]
+SANTHANAM: folds
+HO: raises 1500 to 1500
+TRAN: folds
+CICHY: folds
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: calls 1200
+CURRY: folds
+*** FLOP *** [As 2d 6h]
+HARMON: checks
+HO: bets 2500
+HARMON: calls 2500
+*** TURN *** [As 2d 6h] [6c]
+HARMON: checks
+HO: bets 5500
+HARMON: folds
+*** SUMMARY ***
+Board [As 2d 6h 6c]
+Seat 1: SANTHANAM showed [7h 4c]
+Seat 2: HO showed [9d 7d]
+Seat 3: TRAN
+Seat 4: CICHY
+Seat 5: RICH
+Seat 6: VALKENAAR
+Seat 7: FREEMAN
+Seat 8: HARMON showed [Th 9h]
+Seat 9: CURRY showed [9s 3d]
+
+PokerStars Hand #QgEMbrF0a_U-0003: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 419s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: HO (38200 in chips)
+Seat 2: TRAN (67600 in chips)
+Seat 3: CICHY (60000 in chips)
+Seat 4: RICH (44500 in chips)
+Seat 5: VALKENAAR (70400 in chips)
+Seat 6: FREEMAN (32000 in chips)
+Seat 7: HARMON (115400 in chips)
+Seat 8: CURRY (53200 in chips)
+Seat 9: SANTHANAM (41100 in chips)
+SANTHANAM: posts the ante 600
+CURRY: posts small blind 300
+SANTHANAM: posts big blind 600
+*** HOLE CARDS ***
+Dealt to TRAN [7c 4c]
+Dealt to CICHY [9c 8s]
+Dealt to RICH [Qh 7s]
+Dealt to VALKENAAR [Jc Tc]
+Dealt to FREEMAN [Kh 4s]
+Dealt to HARMON [8h 6h]
+Dealt to CURRY [Qc 5c]
+Dealt to SANTHANAM [Ac 3c]
+HO: folds
+TRAN: folds
+CICHY: folds
+RICH: folds
+VALKENAAR: raises 1200 to 1200
+FREEMAN: folds
+HARMON: raises 1800 to 1800
+CURRY: folds
+SANTHANAM: calls 1200
+VALKENAAR: calls 600
+*** FLOP *** [8c 9s Kd]
+SANTHANAM: checks
+VALKENAAR: checks
+HARMON: checks
+*** TURN *** [8c 9s Kd] [8d]
+SANTHANAM: checks
+VALKENAAR: checks
+HARMON: bets 4000
+SANTHANAM: folds
+VALKENAAR: calls 4000
+*** RIVER *** [8c 9s Kd 8d] [Qs]
+VALKENAAR: bets 12000
+HARMON: calls 12000
+*** SUMMARY ***
+Board [8c 9s Kd 8d Qs]
+Seat 1: HO
+Seat 2: TRAN showed [7c 4c]
+Seat 3: CICHY showed [9c 8s]
+Seat 4: RICH showed [Qh 7s]
+Seat 5: VALKENAAR showed [Jc Tc]
+Seat 6: FREEMAN showed [Kh 4s]
+Seat 7: HARMON showed [8h 6h]
+Seat 8: CURRY showed [Qc 5c]
+Seat 9: SANTHANAM showed [Ac 3c]
+
+PokerStars Hand #QgEMbrF0a_U-0004: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 581s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: TRAN (67600 in chips)
+Seat 2: CICHY (60000 in chips)
+Seat 3: RICH (44500 in chips)
+Seat 4: VALKENAAR (90900 in chips)
+Seat 5: FREEMAN (32000 in chips)
+Seat 6: HARMON (97600 in chips)
+Seat 7: CURRY (52900 in chips)
+Seat 8: SANTHANAM (38700 in chips)
+Seat 9: HO (38200 in chips)
+HO: posts the ante 600
+SANTHANAM: posts small blind 300
+HO: posts big blind 600
+*** HOLE CARDS ***
+Dealt to TRAN [8d 3h]
+Dealt to CICHY [8s 5c]
+Dealt to VALKENAAR [Js 4c]
+Dealt to HARMON [6d 2s]
+Dealt to CURRY [8h 3c]
+Dealt to SANTHANAM [Jd 2d]
+Dealt to HO [9c 5h]
+TRAN: folds
+CICHY: folds
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+SANTHANAM: folds
+*** SUMMARY ***
+Seat 1: TRAN showed [8d 3h]
+Seat 2: CICHY showed [8s 5c]
+Seat 3: RICH
+Seat 4: VALKENAAR showed [Js 4c]
+Seat 5: FREEMAN
+Seat 6: HARMON showed [6d 2s]
+Seat 7: CURRY showed [8h 3c]
+Seat 8: SANTHANAM showed [Jd 2d]
+Seat 9: HO showed [9c 5h]
+
+PokerStars Hand #QgEMbrF0a_U-0005: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 640s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: CICHY (60000 in chips)
+Seat 2: RICH (44500 in chips)
+Seat 3: VALKENAAR (90900 in chips)
+Seat 4: FREEMAN (32000 in chips)
+Seat 5: HARMON (97600 in chips)
+Seat 6: CURRY (52900 in chips)
+Seat 7: SANTHANAM (38400 in chips)
+Seat 8: HO (38500 in chips)
+Seat 9: TRAN (67600 in chips)
+TRAN: posts the ante 600
+HO: posts small blind 300
+TRAN: posts big blind 600
+*** HOLE CARDS ***
+Dealt to CICHY [8h 3s]
+Dealt to RICH [Qd Ts]
+Dealt to VALKENAAR [6s 3d]
+Dealt to FREEMAN [As Jd]
+Dealt to CURRY [8d 2h]
+Dealt to SANTHANAM [Qh 3h]
+Dealt to TRAN [Tc 5c]
+CICHY: folds
+RICH: raises 1600 to 1600
+VALKENAAR: folds
+FREEMAN: calls 1600
+HARMON: folds
+CURRY: folds
+SANTHANAM: folds
+HO: folds
+TRAN: folds
+*** FLOP *** [8s Ah 5h]
+RICH: bets 1600
+FREEMAN: calls 1600
+*** TURN *** [8s Ah 5h] [9h]
+RICH: checks
+FREEMAN: bets 4500
+RICH: folds
+*** SUMMARY ***
+Board [8s Ah 5h 9h]
+Seat 1: CICHY showed [8h 3s]
+Seat 2: RICH showed [Qd Ts]
+Seat 3: VALKENAAR showed [6s 3d]
+Seat 4: FREEMAN showed [As Jd]
+Seat 5: HARMON
+Seat 6: CURRY showed [8d 2h]
+Seat 7: SANTHANAM showed [Qh 3h]
+Seat 8: HO
+Seat 9: TRAN showed [Tc 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0006: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 773s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: RICH (41300 in chips)
+Seat 2: VALKENAAR (90900 in chips)
+Seat 3: FREEMAN (36700 in chips)
+Seat 4: HARMON (97600 in chips)
+Seat 5: CURRY (52900 in chips)
+Seat 6: SANTHANAM (38400 in chips)
+Seat 7: HO (38200 in chips)
+Seat 8: TRAN (66400 in chips)
+Seat 9: CICHY (60000 in chips)
+CICHY: posts the ante 600
+TRAN: posts small blind 300
+CICHY: posts big blind 600
+*** HOLE CARDS ***
+Dealt to RICH [Ks Qc]
+Dealt to VALKENAAR [6d 4d]
+Dealt to HARMON [Ad 3c]
+Dealt to SANTHANAM [Qs 4s]
+Dealt to HO [8h 7s]
+Dealt to TRAN [Kc 4h]
+Dealt to CICHY [8d 7d]
+RICH: calls 600
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+SANTHANAM: folds
+HO: calls 600
+TRAN: calls 300
+CICHY: checks
+*** FLOP *** [Qh 2c 3h]
+TRAN: checks
+CICHY: checks
+RICH: bets 2500
+HO: folds
+TRAN: folds
+CICHY: folds
+*** SUMMARY ***
+Board [Qh 2c 3h]
+Seat 1: RICH showed [Ks Qc]
+Seat 2: VALKENAAR showed [6d 4d]
+Seat 3: FREEMAN
+Seat 4: HARMON showed [Ad 3c]
+Seat 5: CURRY
+Seat 6: SANTHANAM showed [Qs 4s]
+Seat 7: HO showed [8h 7s]
+Seat 8: TRAN showed [Kc 4h]
+Seat 9: CICHY showed [8d 7d]
+
+PokerStars Hand #QgEMbrF0a_U-0007: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 879s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: VALKENAAR (90900 in chips)
+Seat 2: FREEMAN (36700 in chips)
+Seat 3: HARMON (97600 in chips)
+Seat 4: CURRY (52900 in chips)
+Seat 5: SANTHANAM (38400 in chips)
+Seat 6: HO (37600 in chips)
+Seat 7: TRAN (65800 in chips)
+Seat 8: CICHY (58800 in chips)
+Seat 9: RICH (43700 in chips)
+RICH: posts the ante 600
+CICHY: posts small blind 300
+RICH: posts big blind 600
+*** HOLE CARDS ***
+Dealt to HARMON [Jh 4h]
+Dealt to CURRY [3s 2d]
+Dealt to HO [7d 5s]
+Dealt to TRAN [2s 2h]
+Dealt to CICHY [Kd Jd]
+Dealt to RICH [Td Tc]
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: raises 1200 to 1200
+CURRY: folds
+SANTHANAM: folds
+HO: folds
+TRAN: calls 1200
+CICHY: raises 7000 to 7000
+RICH: calls 6400
+HARMON: folds
+TRAN: folds
+*** FLOP *** [Qd 3c Qs]
+CICHY: checks
+RICH: bets 7000
+CICHY: folds
+*** SUMMARY ***
+Board [Qd 3c Qs]
+Seat 1: VALKENAAR
+Seat 2: FREEMAN
+Seat 3: HARMON showed [Jh 4h]
+Seat 4: CURRY showed [3s 2d]
+Seat 5: SANTHANAM
+Seat 6: HO showed [7d 5s]
+Seat 7: TRAN showed [2s 2h]
+Seat 8: CICHY showed [Kd Jd]
+Seat 9: RICH showed [Td Tc]
+
+PokerStars Hand #QgEMbrF0a_U-0008: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1016s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: FREEMAN (36700 in chips)
+Seat 2: HARMON (96400 in chips)
+Seat 3: CURRY (52900 in chips)
+Seat 4: SANTHANAM (38400 in chips)
+Seat 5: HO (37600 in chips)
+Seat 6: TRAN (64600 in chips)
+Seat 7: CICHY (51800 in chips)
+Seat 8: RICH (53100 in chips)
+Seat 9: VALKENAAR (90900 in chips)
+VALKENAAR: posts the ante 600
+RICH: posts small blind 300
+VALKENAAR: posts big blind 600
+*** HOLE CARDS ***
+Dealt to FREEMAN [9h 3h]
+Dealt to HARMON [9c 2s]
+Dealt to SANTHANAM [Qh 2h]
+Dealt to HO [Th 7s]
+Dealt to TRAN [As Jd]
+Dealt to CICHY [Ac Kh]
+Dealt to RICH [Jh 4c]
+Dealt to VALKENAAR [Qc 5c]
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+SANTHANAM: folds
+HO: folds
+TRAN: raises 2000 to 2000
+CICHY: raises 6000 to 6000
+RICH: folds
+VALKENAAR: folds
+TRAN: calls 4000
+*** FLOP *** [8d 3d Tc]
+TRAN: checks
+CICHY: checks
+*** TURN *** [8d 3d Tc] [4d]
+TRAN: checks
+CICHY: checks
+*** RIVER *** [8d 3d Tc 4d] [9s]
+TRAN: checks
+CICHY: checks
+*** SUMMARY ***
+Board [8d 3d Tc 4d 9s]
+Seat 1: FREEMAN showed [9h 3h]
+Seat 2: HARMON showed [9c 2s]
+Seat 3: CURRY
+Seat 4: SANTHANAM showed [Qh 2h]
+Seat 5: HO showed [Th 7s]
+Seat 6: TRAN showed [As Jd]
+Seat 7: CICHY showed [Ac Kh]
+Seat 8: RICH showed [Jh 4c]
+Seat 9: VALKENAAR showed [Qc 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0009: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1185s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: HARMON (96400 in chips)
+Seat 2: CURRY (52900 in chips)
+Seat 3: SANTHANAM (38400 in chips)
+Seat 4: HO (37600 in chips)
+Seat 5: TRAN (58600 in chips)
+Seat 6: CICHY (59300 in chips)
+Seat 7: RICH (52800 in chips)
+Seat 8: VALKENAAR (89700 in chips)
+Seat 9: FREEMAN (36700 in chips)
+FREEMAN: posts the ante 600
+VALKENAAR: posts small blind 300
+FREEMAN: posts big blind 600
+*** HOLE CARDS ***
+Dealt to HARMON [As Jd]
+Dealt to CURRY [9s 3c]
+Dealt to SANTHANAM [8d 6c]
+Dealt to HO [Ah Js]
+Dealt to TRAN [Ks Kc]
+Dealt to CICHY [Qh Qd]
+Dealt to VALKENAAR [6h 5d]
+HARMON: raises 1200 to 1200
+CURRY: folds
+SANTHANAM: folds
+HO: raises 3500 to 3500
+TRAN: calls 3500
+CICHY: raises 8000 to 8000
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+HO: calls 4500
+TRAN: raises 58600 to 58600 and is all-in
+CICHY: calls 50600
+HO: folds
+*** FLOP *** [Td 3s 4h]
+*** TURN *** [Td 3s 4h] [9c]
+*** RIVER *** [Td 3s 4h 9c] [3h]
+*** SUMMARY ***
+Board [Td 3s 4h 9c 3h]
+Seat 1: HARMON showed [As Jd]
+Seat 2: CURRY showed [9s 3c]
+Seat 3: SANTHANAM showed [8d 6c]
+Seat 4: HO showed [Ah Js]
+Seat 5: TRAN showed [Ks Kc]
+Seat 6: CICHY showed [Qh Qd]
+Seat 7: RICH
+Seat 8: VALKENAAR showed [6h 5d]
+Seat 9: FREEMAN
+
+PokerStars Hand #QgEMbrF0a_U-0010: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1390s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: CURRY (52900 in chips)
+Seat 2: SANTHANAM (38400 in chips)
+Seat 3: HO (29600 in chips)
+Seat 4: TRAN (127900 in chips)
+Seat 5: CICHY (700 in chips)
+Seat 6: RICH (52800 in chips)
+Seat 7: VALKENAAR (89400 in chips)
+Seat 8: FREEMAN (35500 in chips)
+Seat 9: HARMON (95200 in chips)
+HARMON: posts the ante 600
+FREEMAN: posts small blind 300
+HARMON: posts big blind 600
+*** HOLE CARDS ***
+Dealt to CURRY [Ts 7h]
+Dealt to SANTHANAM [Th 3s]
+Dealt to HO [Kh 2d]
+Dealt to TRAN [Ah 6h]
+Dealt to CICHY [Ks Kd]
+Dealt to RICH [4d 2c]
+Dealt to VALKENAAR [5s 2s]
+Dealt to FREEMAN [Kc 7c]
+Dealt to HARMON [Tc 9s]
+CURRY: folds
+SANTHANAM: folds
+HO: folds
+TRAN: calls 600
+CICHY: raises 700 to 700 and is all-in
+RICH: folds
+VALKENAAR: folds
+FREEMAN: calls 400
+HARMON: calls 100
+TRAN: calls 100
+*** FLOP *** [Jd 7s As]
+FREEMAN: checks
+HARMON: checks
+TRAN: bets 2000
+FREEMAN: folds
+HARMON: folds
+*** TURN *** [Jd 7s As] [4c]
+*** RIVER *** [Jd 7s As 4c] [6s]
+*** SUMMARY ***
+Board [Jd 7s As 4c 6s]
+Seat 1: CURRY showed [Ts 7h]
+Seat 2: SANTHANAM showed [Th 3s]
+Seat 3: HO showed [Kh 2d]
+Seat 4: TRAN showed [Ah 6h]
+Seat 5: CICHY showed [Ks Kd]
+Seat 6: RICH showed [4d 2c]
+Seat 7: VALKENAAR showed [5s 2s]
+Seat 8: FREEMAN showed [Kc 7c]
+Seat 9: HARMON showed [Tc 9s]
+
+PokerStars Hand #QgEMbrF0a_U-0011: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1507s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: SANTHANAM (38400 in chips)
+Seat 2: HO (29600 in chips)
+Seat 3: TRAN (130600 in chips)
+Seat 4: RICH (52800 in chips)
+Seat 5: VALKENAAR (89400 in chips)
+Seat 6: FREEMAN (34800 in chips)
+Seat 7: HARMON (93900 in chips)
+Seat 8: CURRY (52900 in chips)
+CURRY: posts the ante 600
+HARMON: posts small blind 300
+CURRY: posts big blind 600
+*** HOLE CARDS ***
+Dealt to SANTHANAM [8h 4h]
+Dealt to HO [Ah Tc]
+Dealt to TRAN [Kh 3h]
+Dealt to RICH [Ks Ts]
+Dealt to VALKENAAR [8c 3d]
+Dealt to FREEMAN [As Kc]
+Dealt to HARMON [Jd 6h]
+Dealt to CURRY [Ad 4d]
+SANTHANAM: folds
+HO: raises 1500 to 1500
+TRAN: folds
+RICH: raises 3300 to 3300
+VALKENAAR: folds
+FREEMAN: raises 8800 to 8800
+HARMON: folds
+CURRY: folds
+HO: folds
+RICH: calls 5500
+*** FLOP *** [2d 6c Qc]
+RICH: checks
+FREEMAN: bets 6000
+RICH: folds
+*** SUMMARY ***
+Board [2d 6c Qc]
+Seat 1: SANTHANAM showed [8h 4h]
+Seat 2: HO showed [Ah Tc]
+Seat 3: TRAN showed [Kh 3h]
+Seat 4: RICH showed [Ks Ts]
+Seat 5: VALKENAAR showed [8c 3d]
+Seat 6: FREEMAN showed [As Kc]
+Seat 7: HARMON showed [Jd 6h]
+Seat 8: CURRY showed [Ad 4d]
+
+PokerStars Hand #QgEMbrF0a_U-0012: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1640s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: HO (28100 in chips)
+Seat 2: TRAN (130600 in chips)
+Seat 3: RICH (44000 in chips)
+Seat 4: VALKENAAR (89400 in chips)
+Seat 5: FREEMAN (46600 in chips)
+Seat 6: HARMON (93900 in chips)
+Seat 7: CURRY (51700 in chips)
+Seat 8: SANTHANAM (38400 in chips)
+SANTHANAM: posts the ante 600
+CURRY: posts small blind 300
+SANTHANAM: posts big blind 600
+*** HOLE CARDS ***
+Dealt to HO [Jc 7d]
+Dealt to RICH [7s 5c]
+Dealt to VALKENAAR [8d 3c]
+Dealt to FREEMAN [9h 2c]
+Dealt to HARMON [Js 2s]
+Dealt to CURRY [9s 6c]
+Dealt to SANTHANAM [Jd 3d]
+HO: folds
+TRAN: folds
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: raises 1200 to 1200
+CURRY: calls 900
+SANTHANAM: folds
+*** FLOP *** [Td Kd 7c]
+CURRY: bets 3000
+HARMON: folds
+*** SUMMARY ***
+Board [Td Kd 7c]
+Seat 1: HO showed [Jc 7d]
+Seat 2: TRAN
+Seat 3: RICH showed [7s 5c]
+Seat 4: VALKENAAR showed [8d 3c]
+Seat 5: FREEMAN showed [9h 2c]
+Seat 6: HARMON showed [Js 2s]
+Seat 7: CURRY showed [9s 6c]
+Seat 8: SANTHANAM showed [Jd 3d]
+
+PokerStars Hand #QgEMbrF0a_U-0013: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1724s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: TRAN (130600 in chips)
+Seat 2: RICH (44000 in chips)
+Seat 3: VALKENAAR (89400 in chips)
+Seat 4: FREEMAN (46600 in chips)
+Seat 5: HARMON (92400 in chips)
+Seat 6: CURRY (54100 in chips)
+Seat 7: SANTHANAM (37200 in chips)
+Seat 8: HO (28100 in chips)
+HO: posts the ante 600
+SANTHANAM: posts small blind 300
+HO: posts big blind 600
+*** HOLE CARDS ***
+Dealt to TRAN [Ks 6s]
+Dealt to RICH [9d 9c]
+Dealt to VALKENAAR [Ah 5d]
+Dealt to FREEMAN [5s 3s]
+Dealt to HARMON [6c 3c]
+Dealt to SANTHANAM [Ad Kc]
+Dealt to HO [8s 2h]
+TRAN: folds
+RICH: calls 600
+VALKENAAR: raises 2000 to 2000
+FREEMAN: folds
+HARMON: calls 2000
+CURRY: folds
+SANTHANAM: raises 7500 to 7500
+HO: folds
+RICH: calls 6900
+VALKENAAR: folds
+HARMON: folds
+*** FLOP *** [Js Qd Qs]
+SANTHANAM: checks
+RICH: checks
+*** TURN *** [Js Qd Qs] [7c]
+SANTHANAM: checks
+RICH: bets 5000
+SANTHANAM: folds
+*** SUMMARY ***
+Board [Js Qd Qs 7c]
+Seat 1: TRAN showed [Ks 6s]
+Seat 2: RICH showed [9d 9c]
+Seat 3: VALKENAAR showed [Ah 5d]
+Seat 4: FREEMAN showed [5s 3s]
+Seat 5: HARMON showed [6c 3c]
+Seat 6: CURRY
+Seat 7: SANTHANAM showed [Ad Kc]
+Seat 8: HO showed [8s 2h]
+
+PokerStars Hand #QgEMbrF0a_U-0014: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1898s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: RICH (56700 in chips)
+Seat 2: VALKENAAR (87400 in chips)
+Seat 3: FREEMAN (46600 in chips)
+Seat 4: HARMON (90400 in chips)
+Seat 5: CURRY (54100 in chips)
+Seat 6: SANTHANAM (29700 in chips)
+Seat 7: HO (26900 in chips)
+Seat 8: TRAN (130600 in chips)
+TRAN: posts the ante 600
+HO: posts small blind 300
+TRAN: posts big blind 600
+*** HOLE CARDS ***
+Dealt to RICH [7h 3d]
+Dealt to VALKENAAR [Qh 2c]
+Dealt to FREEMAN [Tc 5c]
+Dealt to HARMON [Jd 3h]
+Dealt to CURRY [3s 2h]
+Dealt to SANTHANAM [9d 6s]
+Dealt to HO [Jh 8h]
+Dealt to TRAN [8c 4d]
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+SANTHANAM: folds
+HO: calls 300
+TRAN: checks
+*** FLOP *** [Kc 6h Kh]
+HO: checks
+TRAN: bets 1000
+*** SUMMARY ***
+Board [Kc 6h Kh]
+Seat 1: RICH showed [7h 3d]
+Seat 2: VALKENAAR showed [Qh 2c]
+Seat 3: FREEMAN showed [Tc 5c]
+Seat 4: HARMON showed [Jd 3h]
+Seat 5: CURRY showed [3s 2h]
+Seat 6: SANTHANAM showed [9d 6s]
+Seat 7: HO showed [Jh 8h]
+Seat 8: TRAN showed [8c 4d]
+
+PokerStars Hand #QgEMbrF0a_U-0015: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 1968s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: VALKENAAR (87400 in chips)
+Seat 2: FREEMAN (46600 in chips)
+Seat 3: HARMON (90400 in chips)
+Seat 4: CURRY (54100 in chips)
+Seat 5: SANTHANAM (29700 in chips)
+Seat 6: HO (28100 in chips)
+Seat 7: TRAN (129400 in chips)
+Seat 8: RICH (56700 in chips)
+RICH: posts the ante 600
+TRAN: posts small blind 300
+RICH: posts big blind 600
+*** HOLE CARDS ***
+Dealt to VALKENAAR [9c 7d]
+Dealt to HARMON [Qc 6h]
+Dealt to CURRY [Ah 9d]
+Dealt to SANTHANAM [Jc 2d]
+Dealt to HO [Qs 7s]
+Dealt to TRAN [Kc Qh]
+Dealt to RICH [4d 2h]
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+CURRY: raises 1500 to 1500
+SANTHANAM: folds
+HO: calls 1500
+TRAN: calls 1200
+RICH: calls 900
+*** FLOP *** [6s 5c Ts]
+TRAN: checks
+RICH: checks
+CURRY: checks
+HO: bets 3000
+TRAN: folds
+RICH: folds
+CURRY: folds
+*** SUMMARY ***
+Board [6s 5c Ts]
+Seat 1: VALKENAAR showed [9c 7d]
+Seat 2: FREEMAN
+Seat 3: HARMON showed [Qc 6h]
+Seat 4: CURRY showed [Ah 9d]
+Seat 5: SANTHANAM showed [Jc 2d]
+Seat 6: HO showed [Qs 7s]
+Seat 7: TRAN showed [Kc Qh]
+Seat 8: RICH showed [4d 2h]
+
+PokerStars Hand #QgEMbrF0a_U-0016: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 2072s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: FREEMAN (46600 in chips)
+Seat 2: HARMON (90400 in chips)
+Seat 3: CURRY (52600 in chips)
+Seat 4: SANTHANAM (29700 in chips)
+Seat 5: HO (33200 in chips)
+Seat 6: TRAN (127900 in chips)
+Seat 7: RICH (54600 in chips)
+Seat 8: VALKENAAR (87400 in chips)
+VALKENAAR: posts the ante 600
+RICH: posts small blind 300
+VALKENAAR: posts big blind 600
+*** HOLE CARDS ***
+Dealt to HARMON [Qh 2s]
+Dealt to SANTHANAM [Qs 7s]
+Dealt to HO [Jd Jc]
+Dealt to TRAN [Th 4h]
+Dealt to RICH [Td 7h]
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+SANTHANAM: raises 1600 to 1600
+HO: raises 6500 to 6500
+TRAN: folds
+RICH: folds
+VALKENAAR: folds
+SANTHANAM: calls 4900
+*** FLOP *** [5s Ks Kc]
+SANTHANAM: checks
+HO: bets 2500
+SANTHANAM: raises 23200 to 23200 and is all-in
+HO: calls 20700
+*** TURN *** [5s Ks Kc] [Tc]
+*** RIVER *** [5s Ks Kc Tc] [4d]
+*** SUMMARY ***
+Board [5s Ks Kc Tc 4d]
+Seat 1: FREEMAN
+Seat 2: HARMON showed [Qh 2s]
+Seat 3: CURRY
+Seat 4: SANTHANAM showed [Qs 7s]
+Seat 5: HO showed [Jd Jc]
+Seat 6: TRAN showed [Th 4h]
+Seat 7: RICH showed [Td 7h]
+Seat 8: VALKENAAR
+
+PokerStars Hand #QgEMbrF0a_U-0017: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 2204s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: HARMON (90400 in chips)
+Seat 2: CURRY (52600 in chips)
+Seat 3: HO (64400 in chips)
+Seat 4: TRAN (127900 in chips)
+Seat 5: RICH (54300 in chips)
+Seat 6: VALKENAAR (86200 in chips)
+Seat 7: FREEMAN (46600 in chips)
+FREEMAN: posts the ante 600
+VALKENAAR: posts small blind 300
+FREEMAN: posts big blind 600
+*** HOLE CARDS ***
+Dealt to HARMON [Qc 3c]
+Dealt to CURRY [Ad Td]
+Dealt to HO [9s 2d]
+Dealt to TRAN [Qd 6c]
+Dealt to RICH [Kh Kd]
+Dealt to VALKENAAR [Jd 9d]
+Dealt to FREEMAN [8s 7c]
+HARMON: folds
+CURRY: raises 1800 to 1800
+HO: folds
+TRAN: folds
+RICH: raises 6000 to 6000
+VALKENAAR: folds
+FREEMAN: folds
+CURRY: calls 4200
+*** FLOP *** [Ks 4h 9c]
+CURRY: bets 12500
+RICH: raises 25500 to 25500
+CURRY: folds
+*** SUMMARY ***
+Board [Ks 4h 9c]
+Seat 1: HARMON showed [Qc 3c]
+Seat 2: CURRY showed [Ad Td]
+Seat 3: HO showed [9s 2d]
+Seat 4: TRAN showed [Qd 6c]
+Seat 5: RICH showed [Kh Kd]
+Seat 6: VALKENAAR showed [Jd 9d]
+Seat 7: FREEMAN showed [8s 7c]
+
+PokerStars Hand #QgEMbrF0a_U-0018: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (300/600) - video 2322s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: CURRY (34100 in chips)
+Seat 2: HO (64400 in chips)
+Seat 3: TRAN (127900 in chips)
+Seat 4: RICH (74300 in chips)
+Seat 5: VALKENAAR (85900 in chips)
+Seat 6: FREEMAN (45400 in chips)
+Seat 7: HARMON (90400 in chips)
+HARMON: posts the ante 600
+FREEMAN: posts small blind 300
+HARMON: posts big blind 600
+*** HOLE CARDS ***
+Dealt to CURRY [Qh 3s]
+Dealt to HO [Jc 4h]
+Dealt to RICH [Tc 5h]
+Dealt to VALKENAAR [8c 2d]
+Dealt to FREEMAN [Js 6c]
+Dealt to HARMON [Kd 9s]
+CURRY: folds
+HO: folds
+TRAN: folds
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+*** SUMMARY ***
+Seat 1: CURRY showed [Qh 3s]
+Seat 2: HO showed [Jc 4h]
+Seat 3: TRAN
+Seat 4: RICH showed [Tc 5h]
+Seat 5: VALKENAAR showed [8c 2d]
+Seat 6: FREEMAN showed [Js 6c]
+Seat 7: HARMON showed [Kd 9s]
+
+PokerStars Hand #QgEMbrF0a_U-0019: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (400/800) - video 2515s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: TRAN (127900 in chips)
+Seat 2: RICH (74300 in chips)
+Seat 3: VALKENAAR (85900 in chips)
+Seat 4: FREEMAN (25800 in chips)
+Seat 5: HARMON (90400 in chips)
+Seat 6: CURRY (53700 in chips)
+Seat 7: HO (64400 in chips)
+HO: posts the ante 800
+CURRY: posts small blind 400
+HO: posts big blind 800
+*** HOLE CARDS ***
+Dealt to TRAN [8h 4h]
+Dealt to RICH [Ac Jd]
+Dealt to FREEMAN [Kd 5h]
+Dealt to HARMON [7h 5c]
+Dealt to CURRY [Td 2s]
+Dealt to HO [Qc Jc]
+TRAN: folds
+RICH: raises 2100 to 2100
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+HO: calls 1300
+*** FLOP *** [2d Ks 6c]
+HO: checks
+RICH: bets 3500
+HO: calls 3500
+*** TURN *** [2d Ks 6c] [6h]
+HO: checks
+RICH: checks
+*** RIVER *** [2d Ks 6c 6h] [Ad]
+HO: bets 7500
+RICH: calls 7500
+*** SUMMARY ***
+Board [2d Ks 6c 6h Ad]
+Seat 1: TRAN showed [8h 4h]
+Seat 2: RICH showed [Ac Jd]
+Seat 3: VALKENAAR
+Seat 4: FREEMAN showed [Kd 5h]
+Seat 5: HARMON showed [7h 5c]
+Seat 6: CURRY showed [Td 2s]
+Seat 7: HO showed [Qc Jc]
+
+PokerStars Hand #QgEMbrF0a_U-0020: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (400/800) - video 2673s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: RICH (88600 in chips)
+Seat 2: VALKENAAR (85900 in chips)
+Seat 3: FREEMAN (25800 in chips)
+Seat 4: HARMON (90400 in chips)
+Seat 5: CURRY (53300 in chips)
+Seat 6: HO (50500 in chips)
+Seat 7: TRAN (127900 in chips)
+TRAN: posts the ante 800
+HO: posts small blind 400
+TRAN: posts big blind 800
+*** HOLE CARDS ***
+Dealt to RICH [Tc 3c]
+Dealt to VALKENAAR [Ad Qd]
+Dealt to FREEMAN [Kh 5s]
+Dealt to HARMON [8h 4h]
+Dealt to CURRY [Qs 6h]
+Dealt to HO [Ah Ks]
+RICH: folds
+VALKENAAR: raises 2000 to 2000
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+HO: raises 8400 to 8400
+TRAN: folds
+VALKENAAR: calls 6400
+*** FLOP *** [5h 8s 3d]
+HO: bets 6500
+VALKENAAR: calls 6500
+*** TURN *** [5h 8s 3d] [5d]
+HO: checks
+VALKENAAR: bets 7000
+HO: calls 7000
+*** RIVER *** [5h 8s 3d 5d] [7d]
+HO: checks
+VALKENAAR: bets 19500
+HO: folds
+*** SUMMARY ***
+Board [5h 8s 3d 5d 7d]
+Seat 1: RICH showed [Tc 3c]
+Seat 2: VALKENAAR showed [Ad Qd]
+Seat 3: FREEMAN showed [Kh 5s]
+Seat 4: HARMON showed [8h 4h]
+Seat 5: CURRY showed [Qs 6h]
+Seat 6: HO showed [Ah Ks]
+Seat 7: TRAN
+
+PokerStars Hand #QgEMbrF0a_U-0021: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (400/800) - video 2861s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: VALKENAAR (109400 in chips)
+Seat 2: FREEMAN (25800 in chips)
+Seat 3: HARMON (90400 in chips)
+Seat 4: CURRY (53300 in chips)
+Seat 5: HO (28600 in chips)
+Seat 6: TRAN (126300 in chips)
+Seat 7: RICH (88600 in chips)
+RICH: posts the ante 800
+TRAN: posts small blind 400
+RICH: posts big blind 800
+*** HOLE CARDS ***
+Dealt to VALKENAAR [3s 3h]
+Dealt to FREEMAN [Tc 8h]
+Dealt to HARMON [Js 3d]
+Dealt to CURRY [9d 7s]
+Dealt to HO [Kd 6s]
+Dealt to RICH [9s 2h]
+VALKENAAR: raises 1800 to 1800
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+HO: folds
+TRAN: folds
+RICH: folds
+*** SUMMARY ***
+Seat 1: VALKENAAR showed [3s 3h]
+Seat 2: FREEMAN showed [Tc 8h]
+Seat 3: HARMON showed [Js 3d]
+Seat 4: CURRY showed [9d 7s]
+Seat 5: HO showed [Kd 6s]
+Seat 6: TRAN
+Seat 7: RICH showed [9s 2h]
+
+PokerStars Hand #QgEMbrF0a_U-0022: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (400/800) - video 2924s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: FREEMAN (25800 in chips)
+Seat 2: HARMON (90400 in chips)
+Seat 3: CURRY (53300 in chips)
+Seat 4: HO (28600 in chips)
+Seat 5: TRAN (125900 in chips)
+Seat 6: RICH (87000 in chips)
+Seat 7: VALKENAAR (111400 in chips)
+VALKENAAR: posts the ante 800
+RICH: posts small blind 400
+VALKENAAR: posts big blind 800
+*** HOLE CARDS ***
+Dealt to FREEMAN [As 2d]
+Dealt to HARMON [Kd 6h]
+Dealt to CURRY [Jh 6s]
+Dealt to HO [Ad 4h]
+Dealt to TRAN [Ac 7d]
+Dealt to RICH [8d 8c]
+Dealt to VALKENAAR [7h 4c]
+FREEMAN: folds
+HARMON: folds
+CURRY: folds
+HO: raises 1700 to 1700
+TRAN: calls 1700
+RICH: calls 1300
+VALKENAAR: calls 900
+*** FLOP *** [2s Jc 6c]
+RICH: checks
+VALKENAAR: checks
+HO: checks
+TRAN: checks
+*** TURN *** [2s Jc 6c] [Th]
+RICH: checks
+VALKENAAR: bets 1400
+HO: folds
+TRAN: folds
+RICH: calls 1400
+*** RIVER *** [2s Jc 6c Th] [Kh]
+RICH: checks
+VALKENAAR: bets 3800
+RICH: folds
+*** SUMMARY ***
+Board [2s Jc 6c Th Kh]
+Seat 1: FREEMAN showed [As 2d]
+Seat 2: HARMON showed [Kd 6h]
+Seat 3: CURRY showed [Jh 6s]
+Seat 4: HO showed [Ad 4h]
+Seat 5: TRAN showed [Ac 7d]
+Seat 6: RICH showed [8d 8c]
+Seat 7: VALKENAAR showed [7h 4c]
+
+PokerStars Hand #QgEMbrF0a_U-0026: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (400/800) - video 3510s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: TRAN (124200 in chips)
+Seat 2: FORTINI (60000 in chips)
+Seat 3: RICH (83900 in chips)
+Seat 4: VALKENAAR (117500 in chips)
+Seat 5: FREEMAN (36000 in chips)
+Seat 6: HARMON (79700 in chips)
+Seat 7: CURRY (25600 in chips)
+Seat 8: HO (56800 in chips)
+HO: posts the ante 800
+CURRY: posts small blind 400
+HO: posts big blind 800
+*** HOLE CARDS ***
+Dealt to TRAN [Qs 9c]
+Dealt to FORTINI [9d 2d]
+Dealt to VALKENAAR [7h 6c]
+Dealt to HARMON [Qc 5d]
+Dealt to CURRY [Ac 5s]
+Dealt to HO [Ah 7c]
+TRAN: folds
+FORTINI: folds
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: raises 2000 to 2000
+CURRY: calls 1600
+HO: calls 1200
+*** FLOP *** [Td 3d 4s]
+CURRY: checks
+HO: checks
+HARMON: checks
+*** TURN *** [Td 3d 4s] [Jc]
+CURRY: checks
+HO: checks
+HARMON: bets 3000
+CURRY: calls 3000
+HO: folds
+*** RIVER *** [Td 3d 4s Jc] [Js]
+CURRY: bets 20600 and is all-in
+HARMON: folds
+*** SUMMARY ***
+Board [Td 3d 4s Jc Js]
+Seat 1: TRAN showed [Qs 9c]
+Seat 2: FORTINI showed [9d 2d]
+Seat 3: RICH
+Seat 4: VALKENAAR showed [7h 6c]
+Seat 5: FREEMAN
+Seat 6: HARMON showed [Qc 5d]
+Seat 7: CURRY showed [Ac 5s]
+Seat 8: HO showed [Ah 7c]
+
+PokerStars Hand #QgEMbrF0a_U-0027: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (400/800) - video 3631s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: FORTINI (60000 in chips)
+Seat 2: RICH (83900 in chips)
+Seat 3: VALKENAAR (117500 in chips)
+Seat 4: FREEMAN (36000 in chips)
+Seat 5: HARMON (74700 in chips)
+Seat 6: CURRY (33400 in chips)
+Seat 7: HO (54000 in chips)
+Seat 8: TRAN (124200 in chips)
+TRAN: posts the ante 800
+HO: posts small blind 400
+TRAN: posts big blind 800
+*** HOLE CARDS ***
+Dealt to RICH [Kc Qh]
+Dealt to VALKENAAR [Ad 2h]
+Dealt to FREEMAN [Qc 8c]
+Dealt to HARMON [Ts 9s]
+Dealt to CURRY [Th 6h]
+Dealt to TRAN [Td 2s]
+FORTINI: folds
+RICH: raises 2000 to 2000
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: raises 3200 to 3200
+CURRY: folds
+HO: folds
+TRAN: folds
+RICH: calls 1200
+*** FLOP *** [Qd 2d 6d]
+RICH: checks
+HARMON: checks
+*** TURN *** [Qd 2d 6d] [2c]
+RICH: checks
+HARMON: bets 3200
+*** SUMMARY ***
+Board [Qd 2d 6d 2c]
+Seat 1: FORTINI
+Seat 2: RICH showed [Kc Qh]
+Seat 3: VALKENAAR showed [Ad 2h]
+Seat 4: FREEMAN showed [Qc 8c]
+Seat 5: HARMON showed [Ts 9s]
+Seat 6: CURRY showed [Th 6h]
+Seat 7: HO
+Seat 8: TRAN showed [Td 2s]
+
+PokerStars Hand #QgEMbrF0a_U-0028: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (400/800) - video 3730s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: RICH (89100 in chips)
+Seat 2: VALKENAAR (117500 in chips)
+Seat 3: FREEMAN (36000 in chips)
+Seat 4: HARMON (71500 in chips)
+Seat 5: CURRY (33400 in chips)
+Seat 6: HO (53600 in chips)
+Seat 7: TRAN (122600 in chips)
+Seat 8: FORTINI (60000 in chips)
+FORTINI: posts the ante 800
+TRAN: posts small blind 400
+FORTINI: posts big blind 800
+*** HOLE CARDS ***
+Dealt to RICH [Tc 4d]
+Dealt to VALKENAAR [7s 7h]
+Dealt to FREEMAN [Kd 8h]
+Dealt to HARMON [6s 5d]
+Dealt to CURRY [Ac 4c]
+Dealt to HO [5s 3c]
+RICH: folds
+VALKENAAR: raises 1800 to 1800
+FREEMAN: folds
+HARMON: folds
+CURRY: calls 1800
+HO: folds
+TRAN: folds
+FORTINI: folds
+*** FLOP *** [6h As 5h]
+VALKENAAR: checks
+CURRY: bets 2000
+VALKENAAR: calls 2000
+*** TURN *** [6h As 5h] [4h]
+VALKENAAR: checks
+CURRY: bets 8000
+VALKENAAR: calls 8000
+*** RIVER *** [6h As 5h 4h] [8d]
+VALKENAAR: bets 19000
+CURRY: calls 19000
+*** SUMMARY ***
+Board [6h As 5h 4h 8d]
+Seat 1: RICH showed [Tc 4d]
+Seat 2: VALKENAAR showed [7s 7h]
+Seat 3: FREEMAN showed [Kd 8h]
+Seat 4: HARMON showed [6s 5d]
+Seat 5: CURRY showed [Ac 4c]
+Seat 6: HO showed [5s 3c]
+Seat 7: TRAN
+Seat 8: FORTINI
+
+PokerStars Hand #QgEMbrF0a_U-0029: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 3890s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: VALKENAAR (150300 in chips)
+Seat 2: FREEMAN (36000 in chips)
+Seat 3: HARMON (71500 in chips)
+Seat 4: CURRY (2600 in chips)
+Seat 5: HO (53600 in chips)
+Seat 6: TRAN (122200 in chips)
+Seat 7: FORTINI (58400 in chips)
+Seat 8: RICH (89100 in chips)
+RICH: posts the ante 1000
+FORTINI: posts small blind 500
+RICH: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to VALKENAAR [Td 3c]
+Dealt to HARMON [Ah 4d]
+Dealt to CURRY [Qc 8d]
+Dealt to HO [Ts 9d]
+Dealt to FORTINI [9h 7h]
+Dealt to RICH [7d 6c]
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: raises 2000 to 2000
+CURRY: folds
+HO: calls 2000
+TRAN: folds
+FORTINI: calls 1500
+RICH: calls 1000
+*** FLOP *** [4c Js 9c]
+FORTINI: checks
+RICH: checks
+HARMON: checks
+HO: bets 4500
+FORTINI: folds
+RICH: folds
+HARMON: calls 4500
+*** TURN *** [4c Js 9c] [Kh]
+HARMON: checks
+HO: checks
+*** RIVER *** [4c Js 9c Kh] [2s]
+HARMON: checks
+HO: checks
+*** SUMMARY ***
+Board [4c Js 9c Kh 2s]
+Seat 1: VALKENAAR showed [Td 3c]
+Seat 2: FREEMAN
+Seat 3: HARMON showed [Ah 4d]
+Seat 4: CURRY showed [Qc 8d]
+Seat 5: HO showed [Ts 9d]
+Seat 6: TRAN
+Seat 7: FORTINI showed [9h 7h]
+Seat 8: RICH showed [7d 6c]
+
+PokerStars Hand #QgEMbrF0a_U-0031: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 4300s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: HARMON (65000 in chips)
+Seat 2: CURRY (2600 in chips)
+Seat 3: HO (85400 in chips)
+Seat 4: TRAN (122200 in chips)
+Seat 5: FORTINI (36800 in chips)
+Seat 6: RICH (85600 in chips)
+Seat 7: VALKENAAR (148300 in chips)
+Seat 8: FREEMAN (36000 in chips)
+FREEMAN: posts the ante 1000
+VALKENAAR: posts small blind 500
+FREEMAN: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to HARMON [Qs 4c]
+Dealt to CURRY [4h 3s]
+Dealt to HO [Qh 4s]
+Dealt to TRAN [3h 3d]
+Dealt to FORTINI [9h 8h]
+Dealt to RICH [Ks Kc]
+Dealt to VALKENAAR [6c 5c]
+Dealt to FREEMAN [8s 8c]
+HARMON: folds
+CURRY: folds
+HO: folds
+TRAN: calls 1000
+FORTINI: raises 3500 to 3500
+RICH: raises 9000 to 9000
+VALKENAAR: folds
+FREEMAN: folds
+TRAN: folds
+FORTINI: calls 5500
+*** FLOP *** [6s 5s 2d]
+FORTINI: bets 27800 and is all-in
+RICH: calls 27800
+*** TURN *** [6s 5s 2d] [As]
+*** RIVER *** [6s 5s 2d As] [2c]
+*** SUMMARY ***
+Board [6s 5s 2d As 2c]
+Seat 1: HARMON showed [Qs 4c]
+Seat 2: CURRY showed [4h 3s]
+Seat 3: HO showed [Qh 4s]
+Seat 4: TRAN showed [3h 3d]
+Seat 5: FORTINI showed [9h 8h]
+Seat 6: RICH showed [Ks Kc]
+Seat 7: VALKENAAR showed [6c 5c]
+Seat 8: FREEMAN showed [8s 8c]
+
+PokerStars Hand #QgEMbrF0a_U-0032: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 4466s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: CURRY (2700 in chips)
+Seat 2: HO (85400 in chips)
+Seat 3: TRAN (121200 in chips)
+Seat 4: RICH (125900 in chips)
+Seat 5: VALKENAAR (147800 in chips)
+Seat 6: FREEMAN (34000 in chips)
+Seat 7: HARMON (65000 in chips)
+HARMON: posts the ante 1000
+FREEMAN: posts small blind 500
+HARMON: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to CURRY [Kd 8h]
+Dealt to HO [Kh 6d]
+Dealt to TRAN [Th 6s]
+Dealt to RICH [As Qc]
+Dealt to VALKENAAR [Ac 7c]
+Dealt to HARMON [Ah 9s]
+CURRY: raises 2700 to 2700 and is all-in
+HO: folds
+TRAN: folds
+RICH: calls 2700
+VALKENAAR: calls 2700
+FREEMAN: folds
+HARMON: calls 1700
+*** FLOP *** [5c 2s Js]
+HARMON: checks
+RICH: checks
+VALKENAAR: checks
+*** TURN *** [5c 2s Js] [5s]
+HARMON: checks
+RICH: checks
+VALKENAAR: checks
+*** RIVER *** [5c 2s Js 5s] [4h]
+HARMON: checks
+RICH: checks
+VALKENAAR: checks
+*** SUMMARY ***
+Board [5c 2s Js 5s 4h]
+Seat 1: CURRY showed [Kd 8h]
+Seat 2: HO showed [Kh 6d]
+Seat 3: TRAN showed [Th 6s]
+Seat 4: RICH showed [As Qc]
+Seat 5: VALKENAAR showed [Ac 7c]
+Seat 6: FREEMAN
+Seat 7: HARMON showed [Ah 9s]
+
+PokerStars Hand #QgEMbrF0a_U-0033: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 4792s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: HO (85400 in chips)
+Seat 2: TRAN (121200 in chips)
+Seat 3: RICH (135500 in chips)
+Seat 4: VALKENAAR (145100 in chips)
+Seat 5: FREEMAN (33500 in chips)
+Seat 6: HARMON (61300 in chips)
+Seat 7: LONG (97800 in chips)
+LONG: posts the ante 1000
+HARMON: posts small blind 500
+LONG: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to HO [Qc 6h]
+Dealt to TRAN [Jh 8c]
+Dealt to RICH [9h 9c]
+Dealt to VALKENAAR [7s 5h]
+Dealt to FREEMAN [5s 2s]
+Dealt to HARMON [8s 3h]
+Dealt to LONG [9d 7c]
+HO: folds
+TRAN: folds
+RICH: raises 2500 to 2500
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+LONG: calls 1500
+*** FLOP *** [Jc 6s 4h]
+LONG: checks
+RICH: bets 4000
+LONG: folds
+*** SUMMARY ***
+Board [Jc 6s 4h]
+Seat 1: HO showed [Qc 6h]
+Seat 2: TRAN showed [Jh 8c]
+Seat 3: RICH showed [9h 9c]
+Seat 4: VALKENAAR showed [7s 5h]
+Seat 5: FREEMAN showed [5s 2s]
+Seat 6: HARMON showed [8s 3h]
+Seat 7: LONG showed [9d 7c]
+
+PokerStars Hand #QgEMbrF0a_U-0034: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 4916s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: TRAN (121200 in chips)
+Seat 2: LEFFINGWELL (60000 in chips)
+Seat 3: RICH (139500 in chips)
+Seat 4: VALKENAAR (145100 in chips)
+Seat 5: FREEMAN (33500 in chips)
+Seat 6: HARMON (60800 in chips)
+Seat 7: LONG (94300 in chips)
+Seat 8: HO (85400 in chips)
+HO: posts the ante 1000
+LONG: posts small blind 500
+HO: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to TRAN [Kd 7s]
+Dealt to LEFFINGWELL [7c 5d]
+Dealt to RICH [Jh 6h]
+Dealt to VALKENAAR [Ks 8s]
+Dealt to FREEMAN [8c 6c]
+Dealt to HARMON [7d 2h]
+Dealt to LONG [Jd 2s]
+Dealt to HO [Ah Js]
+TRAN: folds
+LEFFINGWELL: folds
+RICH: folds
+VALKENAAR: folds
+FREEMAN: raises 2300 to 2300
+HARMON: folds
+LONG: folds
+HO: raises 7500 to 7500
+FREEMAN: folds
+*** SUMMARY ***
+Seat 1: TRAN showed [Kd 7s]
+Seat 2: LEFFINGWELL showed [7c 5d]
+Seat 3: RICH showed [Jh 6h]
+Seat 4: VALKENAAR showed [Ks 8s]
+Seat 5: FREEMAN showed [8c 6c]
+Seat 6: HARMON showed [7d 2h]
+Seat 7: LONG showed [Jd 2s]
+Seat 8: HO showed [Ah Js]
+
+PokerStars Hand #QgEMbrF0a_U-0035: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 4991s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: LEFFINGWELL (60000 in chips)
+Seat 2: RICH (139500 in chips)
+Seat 3: VALKENAAR (145100 in chips)
+Seat 4: FREEMAN (31200 in chips)
+Seat 5: HARMON (60800 in chips)
+Seat 6: LONG (93800 in chips)
+Seat 7: HO (88200 in chips)
+Seat 8: TRAN (121200 in chips)
+TRAN: posts the ante 1000
+HO: posts small blind 500
+TRAN: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to LEFFINGWELL [6d 5s]
+Dealt to RICH [Td 9d]
+Dealt to VALKENAAR [Ts 8h]
+Dealt to FREEMAN [7c 6c]
+Dealt to HARMON [Kh 4c]
+Dealt to LONG [5h 3h]
+Dealt to HO [Jc 3s]
+Dealt to TRAN [8d 6h]
+LEFFINGWELL: folds
+RICH: raises 2500 to 2500
+VALKENAAR: folds
+FREEMAN: calls 2500
+HARMON: folds
+LONG: folds
+HO: folds
+TRAN: calls 1500
+*** FLOP *** [5c Jd Ah]
+TRAN: checks
+RICH: bets 2000
+FREEMAN: folds
+TRAN: folds
+*** SUMMARY ***
+Board [5c Jd Ah]
+Seat 1: LEFFINGWELL showed [6d 5s]
+Seat 2: RICH showed [Td 9d]
+Seat 3: VALKENAAR showed [Ts 8h]
+Seat 4: FREEMAN showed [7c 6c]
+Seat 5: HARMON showed [Kh 4c]
+Seat 6: LONG showed [5h 3h]
+Seat 7: HO showed [Jc 3s]
+Seat 8: TRAN showed [8d 6h]
+
+PokerStars Hand #QgEMbrF0a_U-0036: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 5124s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: RICH (146000 in chips)
+Seat 2: VALKENAAR (145100 in chips)
+Seat 3: FREEMAN (28700 in chips)
+Seat 4: HARMON (60800 in chips)
+Seat 5: LONG (93800 in chips)
+Seat 6: VO (60000 in chips)
+Seat 7: HO (87700 in chips)
+Seat 8: TRAN (117700 in chips)
+Seat 9: LEFFINGWELL (60000 in chips)
+LEFFINGWELL: posts the ante 1000
+TRAN: posts small blind 500
+LEFFINGWELL: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to RICH [Jh 5s]
+Dealt to VALKENAAR [Kc 3d]
+Dealt to FREEMAN [Jd Tc]
+Dealt to HARMON [9h 2d]
+Dealt to HO [7c 5h]
+Dealt to TRAN [8d 5c]
+Dealt to LEFFINGWELL [9c 2s]
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+LONG: folds
+VO: folds
+HO: folds
+TRAN: calls 500
+LEFFINGWELL: checks
+*** FLOP *** [Ts Qd 2c]
+TRAN: checks
+LEFFINGWELL: bets 1000
+TRAN: folds
+*** SUMMARY ***
+Board [Ts Qd 2c]
+Seat 1: RICH showed [Jh 5s]
+Seat 2: VALKENAAR showed [Kc 3d]
+Seat 3: FREEMAN showed [Jd Tc]
+Seat 4: HARMON showed [9h 2d]
+Seat 5: LONG
+Seat 6: VO
+Seat 7: HO showed [7c 5h]
+Seat 8: TRAN showed [8d 5c]
+Seat 9: LEFFINGWELL showed [9c 2s]
+
+PokerStars Hand #QgEMbrF0a_U-0037: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 5203s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: VALKENAAR (145100 in chips)
+Seat 2: FREEMAN (28700 in chips)
+Seat 3: HARMON (60800 in chips)
+Seat 4: LONG (93800 in chips)
+Seat 5: VO (60000 in chips)
+Seat 6: HO (87700 in chips)
+Seat 7: TRAN (116700 in chips)
+Seat 8: LEFFINGWELL (61000 in chips)
+Seat 9: RICH (146000 in chips)
+RICH: posts the ante 1000
+LEFFINGWELL: posts small blind 500
+RICH: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to VALKENAAR [8d 7s]
+Dealt to HARMON [9h 2c]
+Dealt to LONG [As 3c]
+Dealt to TRAN [6c 4c]
+Dealt to LEFFINGWELL [Ac Qd]
+Dealt to RICH [Jh 8s]
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+LONG: folds
+VO: folds
+HO: folds
+TRAN: raises 2500 to 2500
+LEFFINGWELL: raises 7500 to 7500
+RICH: folds
+TRAN: calls 5000
+*** FLOP *** [4h 7d 5d]
+LEFFINGWELL: bets 4500
+TRAN: raises 10000 to 10000
+LEFFINGWELL: folds
+*** SUMMARY ***
+Board [4h 7d 5d]
+Seat 1: VALKENAAR showed [8d 7s]
+Seat 2: FREEMAN
+Seat 3: HARMON showed [9h 2c]
+Seat 4: LONG showed [As 3c]
+Seat 5: VO
+Seat 6: HO
+Seat 7: TRAN showed [6c 4c]
+Seat 8: LEFFINGWELL showed [Ac Qd]
+Seat 9: RICH showed [Jh 8s]
+
+PokerStars Hand #QgEMbrF0a_U-0038: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 5336s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: FREEMAN (28700 in chips)
+Seat 2: HARMON (60800 in chips)
+Seat 3: LONG (93800 in chips)
+Seat 4: VO (60000 in chips)
+Seat 5: HO (87700 in chips)
+Seat 6: TRAN (130700 in chips)
+Seat 7: LEFFINGWELL (49000 in chips)
+Seat 8: RICH (144000 in chips)
+Seat 9: VALKENAAR (145100 in chips)
+VALKENAAR: posts the ante 1000
+RICH: posts small blind 500
+VALKENAAR: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to FREEMAN [6d 4c]
+Dealt to HARMON [7s 2d]
+Dealt to LONG [Jc 5h]
+Dealt to VO [Kd Kc]
+Dealt to TRAN [6s 6h]
+Dealt to LEFFINGWELL [Kh Ts]
+Dealt to RICH [7d 4h]
+Dealt to VALKENAAR [9h 8d]
+FREEMAN: folds
+HARMON: folds
+LONG: folds
+VO: raises 3000 to 3000
+HO: folds
+TRAN: folds
+LEFFINGWELL: calls 3000
+RICH: folds
+VALKENAAR: calls 2000
+*** FLOP *** [4s 9c 8c]
+VALKENAAR: checks
+VO: bets 8000
+LEFFINGWELL: folds
+VALKENAAR: calls 8000
+*** TURN *** [4s 9c 8c] [Qh]
+VALKENAAR: checks
+VO: bets 10000
+VALKENAAR: raises 49000 to 49000
+VO: calls 39000 and is all-in
+*** RIVER *** [4s 9c 8c Qh] [Qs]
+*** SUMMARY ***
+Board [4s 9c 8c Qh Qs]
+Seat 1: FREEMAN showed [6d 4c]
+Seat 2: HARMON showed [7s 2d]
+Seat 3: LONG showed [Jc 5h]
+Seat 4: VO showed [Kd Kc]
+Seat 5: HO
+Seat 6: TRAN showed [6s 6h]
+Seat 7: LEFFINGWELL showed [Kh Ts]
+Seat 8: RICH showed [7d 4h]
+Seat 9: VALKENAAR showed [9h 8d]
+
+PokerStars Hand #QgEMbrF0a_U-0039: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (500/1000) - video 5620s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: HARMON (60800 in chips)
+Seat 2: LONG (93800 in chips)
+Seat 3: VO (124500 in chips)
+Seat 4: HO (87700 in chips)
+Seat 5: TRAN (130700 in chips)
+Seat 6: LEFFINGWELL (46000 in chips)
+Seat 7: RICH (143500 in chips)
+Seat 8: VALKENAAR (84100 in chips)
+Seat 9: FREEMAN (28700 in chips)
+FREEMAN: posts the ante 1000
+VALKENAAR: posts small blind 500
+FREEMAN: posts big blind 1000
+*** HOLE CARDS ***
+Dealt to HARMON [Qc 2h]
+Dealt to LONG [Jc 9d]
+Dealt to VO [8d 3d]
+Dealt to HO [Ad 4c]
+Dealt to TRAN [7c 6s]
+Dealt to RICH [8c 7h]
+Dealt to VALKENAAR [5c 3h]
+Dealt to FREEMAN [9c 2c]
+HARMON: folds
+LONG: folds
+VO: folds
+HO: raises 3000 to 3000
+TRAN: folds
+LEFFINGWELL: folds
+RICH: calls 3000
+VALKENAAR: folds
+FREEMAN: folds
+*** FLOP *** [7s Qs As]
+HO: bets 4500
+RICH: folds
+*** SUMMARY ***
+Board [7s Qs As]
+Seat 1: HARMON showed [Qc 2h]
+Seat 2: LONG showed [Jc 9d]
+Seat 3: VO showed [8d 3d]
+Seat 4: HO showed [Ad 4c]
+Seat 5: TRAN showed [7c 6s]
+Seat 6: LEFFINGWELL
+Seat 7: RICH showed [8c 7h]
+Seat 8: VALKENAAR showed [5c 3h]
+Seat 9: FREEMAN showed [9c 2c]
+
+PokerStars Hand #QgEMbrF0a_U-0040: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 5716s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: LONG (93800 in chips)
+Seat 2: VO (124500 in chips)
+Seat 3: HO (93200 in chips)
+Seat 4: TRAN (130700 in chips)
+Seat 5: LEFFINGWELL (46000 in chips)
+Seat 6: RICH (140500 in chips)
+Seat 7: VALKENAAR (83600 in chips)
+Seat 8: FREEMAN (26700 in chips)
+Seat 9: HARMON (60800 in chips)
+HARMON: posts the ante 1200
+FREEMAN: posts small blind 600
+HARMON: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to LONG [Td 7d]
+Dealt to VO [7h 5s]
+Dealt to HO [Jh 4h]
+Dealt to TRAN [Kc 2s]
+Dealt to LEFFINGWELL [6h 4s]
+Dealt to RICH [Ah Kh]
+Dealt to HARMON [Jd 8c]
+LONG: folds
+VO: folds
+HO: folds
+TRAN: folds
+LEFFINGWELL: folds
+RICH: raises 3600 to 3600
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: calls 2400
+*** FLOP *** [8d 8s As]
+HARMON: checks
+RICH: checks
+HARMON: bets 16000
+RICH: calls 16000
+*** TURN *** [8d 8s As] [Jc]
+HARMON: bets 20000
+RICH: raises 40000 to 40000
+HARMON: calls 20000 and is all-in
+*** RIVER *** [8d 8s As Jc] [3d]
+*** SUMMARY ***
+Board [8d 8s As Jc 3d]
+Seat 1: LONG showed [Td 7d]
+Seat 2: VO showed [7h 5s]
+Seat 3: HO showed [Jh 4h]
+Seat 4: TRAN showed [Kc 2s]
+Seat 5: LEFFINGWELL showed [6h 4s]
+Seat 6: RICH showed [Ah Kh]
+Seat 7: VALKENAAR
+Seat 8: FREEMAN
+Seat 9: HARMON showed [Jd 8c]
+
+PokerStars Hand #QgEMbrF0a_U-0041: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6006s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: HO (93200 in chips)
+Seat 2: TRAN (130700 in chips)
+Seat 3: LEFFINGWELL (46000 in chips)
+Seat 4: RICH (80900 in chips)
+Seat 5: VALKENAAR (83600 in chips)
+Seat 6: FREEMAN (26100 in chips)
+Seat 7: HARMON (119800 in chips)
+Seat 8: LONG (95000 in chips)
+Seat 9: VO (124500 in chips)
+VO: posts the ante 1200
+LONG: posts small blind 600
+VO: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to HO [4h 4c]
+Dealt to TRAN [Qh 2h]
+Dealt to LEFFINGWELL [8c 3s]
+Dealt to RICH [Jh 7d]
+Dealt to VALKENAAR [7h 6h]
+Dealt to HARMON [Kh 5s]
+Dealt to LONG [Qd 2d]
+Dealt to VO [9c 4s]
+HO: raises 3000 to 3000
+TRAN: folds
+LEFFINGWELL: folds
+RICH: folds
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+LONG: folds
+VO: folds
+*** SUMMARY ***
+Seat 1: HO showed [4h 4c]
+Seat 2: TRAN showed [Qh 2h]
+Seat 3: LEFFINGWELL showed [8c 3s]
+Seat 4: RICH showed [Jh 7d]
+Seat 5: VALKENAAR showed [7h 6h]
+Seat 6: FREEMAN
+Seat 7: HARMON showed [Kh 5s]
+Seat 8: LONG showed [Qd 2d]
+Seat 9: VO showed [9c 4s]
+
+PokerStars Hand #QgEMbrF0a_U-0042: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6073s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: TRAN (130700 in chips)
+Seat 2: LEFFINGWELL (46000 in chips)
+Seat 3: RICH (80900 in chips)
+Seat 4: VALKENAAR (83600 in chips)
+Seat 5: FREEMAN (26100 in chips)
+Seat 6: HARMON (119800 in chips)
+Seat 7: LONG (94400 in chips)
+Seat 8: VO (122100 in chips)
+Seat 9: HO (96200 in chips)
+HO: posts the ante 1200
+VO: posts small blind 600
+HO: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to TRAN [Qs 5s]
+Dealt to LEFFINGWELL [Kh 8d]
+Dealt to RICH [Ad 2c]
+Dealt to VALKENAAR [Js 8c]
+Dealt to FREEMAN [Th 2h]
+Dealt to HARMON [8h 6s]
+Dealt to LONG [As 5c]
+Dealt to HO [Kd Jd]
+TRAN: folds
+LEFFINGWELL: folds
+RICH: calls 1200
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+LONG: raises 3600 to 3600
+VO: folds
+HO: calls 2400
+RICH: calls 2400
+*** FLOP *** [4h 4d 9c]
+HO: checks
+RICH: checks
+LONG: bets 6200
+HO: calls 6200
+RICH: folds
+*** TURN *** [4h 4d 9c] [3h]
+HO: checks
+LONG: checks
+*** RIVER *** [4h 4d 9c 3h] [7s]
+HO: bets 11500
+LONG: folds
+*** SUMMARY ***
+Board [4h 4d 9c 3h 7s]
+Seat 1: TRAN showed [Qs 5s]
+Seat 2: LEFFINGWELL showed [Kh 8d]
+Seat 3: RICH showed [Ad 2c]
+Seat 4: VALKENAAR showed [Js 8c]
+Seat 5: FREEMAN showed [Th 2h]
+Seat 6: HARMON showed [8h 6s]
+Seat 7: LONG showed [As 5c]
+Seat 8: VO
+Seat 9: HO showed [Kd Jd]
+
+PokerStars Hand #QgEMbrF0a_U-0043: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6258s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: LEFFINGWELL (46000 in chips)
+Seat 2: RICH (77300 in chips)
+Seat 3: VALKENAAR (83600 in chips)
+Seat 4: FREEMAN (26100 in chips)
+Seat 5: HARMON (119800 in chips)
+Seat 6: LONG (84600 in chips)
+Seat 7: VO (121500 in chips)
+Seat 8: HO (110200 in chips)
+Seat 9: TRAN (130700 in chips)
+TRAN: posts the ante 1200
+HO: posts small blind 600
+TRAN: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to LEFFINGWELL [Qd 4s]
+Dealt to RICH [Ks Th]
+Dealt to FREEMAN [Jc 7c]
+Dealt to LONG [8c 7h]
+Dealt to VO [Qh 6h]
+Dealt to HO [8d 5c]
+Dealt to TRAN [4c 3s]
+LEFFINGWELL: folds
+RICH: raises 3500 to 3500
+VALKENAAR: folds
+FREEMAN: folds
+HARMON: folds
+LONG: folds
+VO: calls 3500
+HO: folds
+TRAN: folds
+*** FLOP *** [9s 3h 3d]
+RICH: checks
+VO: checks
+*** TURN *** [9s 3h 3d] [2s]
+RICH: checks
+VO: checks
+*** RIVER *** [9s 3h 3d 2s] [2d]
+RICH: checks
+VO: checks
+*** SUMMARY ***
+Board [9s 3h 3d 2s 2d]
+Seat 1: LEFFINGWELL showed [Qd 4s]
+Seat 2: RICH showed [Ks Th]
+Seat 3: VALKENAAR
+Seat 4: FREEMAN showed [Jc 7c]
+Seat 5: HARMON
+Seat 6: LONG showed [8c 7h]
+Seat 7: VO showed [Qh 6h]
+Seat 8: HO showed [8d 5c]
+Seat 9: TRAN showed [4c 3s]
+
+PokerStars Hand #QgEMbrF0a_U-0044: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6386s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: RICH (83800 in chips)
+Seat 2: VALKENAAR (83600 in chips)
+Seat 3: FREEMAN (26100 in chips)
+Seat 4: HARMON (119800 in chips)
+Seat 5: LONG (84600 in chips)
+Seat 6: VO (118000 in chips)
+Seat 7: HO (109600 in chips)
+Seat 8: TRAN (128300 in chips)
+Seat 9: LEFFINGWELL (46000 in chips)
+LEFFINGWELL: posts the ante 1200
+TRAN: posts small blind 600
+LEFFINGWELL: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to RICH [Ts 5s]
+Dealt to VALKENAAR [9h 7c]
+Dealt to FREEMAN [Ah Ks]
+Dealt to HARMON [5d 4d]
+Dealt to LONG [Th 9c]
+Dealt to VO [Jd 8s]
+Dealt to HO [Ac 3s]
+Dealt to TRAN [Kd Jc]
+Dealt to LEFFINGWELL [Ad Qs]
+RICH: folds
+VALKENAAR: folds
+FREEMAN: raises 2600 to 2600
+HARMON: calls 2600
+LONG: folds
+VO: calls 2600
+HO: folds
+TRAN: calls 2000
+LEFFINGWELL: raises 44800 to 44800 and is all-in
+FREEMAN: calls 23500 and is all-in
+TRAN: calls 42200
+HARMON: folds
+VO: folds
+*** FLOP *** [3h Qc Qh]
+*** TURN *** [3h Qc Qh] [8d]
+*** SUMMARY ***
+Board [3h Qc Qh 8d]
+Seat 1: RICH showed [Ts 5s]
+Seat 2: VALKENAAR showed [9h 7c]
+Seat 3: FREEMAN showed [Ah Ks]
+Seat 4: HARMON showed [5d 4d]
+Seat 5: LONG showed [Th 9c]
+Seat 6: VO showed [Jd 8s]
+Seat 7: HO showed [Ac 3s]
+Seat 8: TRAN showed [Kd Jc]
+Seat 9: LEFFINGWELL showed [Ad Qs]
+
+PokerStars Hand #QgEMbrF0a_U-0045: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6560s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: VALKENAAR (83600 in chips)
+Seat 2: HARMON (117200 in chips)
+Seat 3: LONG (84600 in chips)
+Seat 4: VO (115400 in chips)
+Seat 5: HO (109600 in chips)
+Seat 6: TRAN (125700 in chips)
+Seat 7: LEFFINGWELL (79900 in chips)
+Seat 8: RICH (83800 in chips)
+RICH: posts the ante 1200
+LEFFINGWELL: posts small blind 600
+RICH: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to VALKENAAR [Jc 4c]
+Dealt to LONG [Qc 8s]
+Dealt to VO [6c 4d]
+Dealt to HO [4h 3d]
+Dealt to TRAN [Qs 9c]
+Dealt to LEFFINGWELL [Ac 2s]
+Dealt to RICH [Kd 6s]
+VALKENAAR: folds
+HARMON: folds
+LONG: folds
+VO: folds
+HO: folds
+TRAN: folds
+LEFFINGWELL: raises 3000 to 3000
+RICH: folds
+*** SUMMARY ***
+Seat 1: VALKENAAR showed [Jc 4c]
+Seat 2: HARMON
+Seat 3: LONG showed [Qc 8s]
+Seat 4: VO showed [6c 4d]
+Seat 5: HO showed [4h 3d]
+Seat 6: TRAN showed [Qs 9c]
+Seat 7: LEFFINGWELL showed [Ac 2s]
+Seat 8: RICH showed [Kd 6s]
+
+PokerStars Hand #QgEMbrF0a_U-0046: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6626s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: HARMON (117200 in chips)
+Seat 2: LONG (84600 in chips)
+Seat 3: VO (115400 in chips)
+Seat 4: HO (109600 in chips)
+Seat 5: TRAN (125700 in chips)
+Seat 6: LEFFINGWELL (82300 in chips)
+Seat 7: RICH (81400 in chips)
+Seat 8: VALKENAAR (83600 in chips)
+VALKENAAR: posts the ante 1200
+RICH: posts small blind 600
+VALKENAAR: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to HARMON [Qd 7c]
+Dealt to LONG [7d 6s]
+Dealt to VO [Qh 2h]
+Dealt to HO [4d 2s]
+Dealt to TRAN [9c 8d]
+Dealt to LEFFINGWELL [Ah 2c]
+Dealt to RICH [3c 2d]
+Dealt to VALKENAAR [Tc 8s]
+HARMON: folds
+LONG: folds
+VO: raises 2500 to 2500
+HO: folds
+TRAN: folds
+LEFFINGWELL: folds
+RICH: calls 1900
+VALKENAAR: calls 1300
+*** FLOP *** [Qc Ac Qs]
+RICH: checks
+VALKENAAR: checks
+VO: bets 6500
+RICH: folds
+VALKENAAR: folds
+*** SUMMARY ***
+Board [Qc Ac Qs]
+Seat 1: HARMON showed [Qd 7c]
+Seat 2: LONG showed [7d 6s]
+Seat 3: VO showed [Qh 2h]
+Seat 4: HO showed [4d 2s]
+Seat 5: TRAN showed [9c 8d]
+Seat 6: LEFFINGWELL showed [Ah 2c]
+Seat 7: RICH showed [3c 2d]
+Seat 8: VALKENAAR showed [Tc 8s]
+
+PokerStars Hand #QgEMbrF0a_U-0047: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6733s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: LONG (84600 in chips)
+Seat 2: VO (121600 in chips)
+Seat 3: HO (109600 in chips)
+Seat 4: TRAN (125700 in chips)
+Seat 5: LEFFINGWELL (82300 in chips)
+Seat 6: RICH (78900 in chips)
+Seat 7: VALKENAAR (79900 in chips)
+Seat 8: HARMON (117200 in chips)
+HARMON: posts the ante 1200
+VALKENAAR: posts small blind 600
+HARMON: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to LONG [3h 2h]
+Dealt to VO [Qh 3c]
+Dealt to HO [Th 9s]
+Dealt to TRAN [Ad Jc]
+Dealt to LEFFINGWELL [As 3s]
+Dealt to HARMON [Ah Qd]
+LONG: folds
+VO: folds
+HO: raises 3000 to 3000
+TRAN: calls 3000
+LEFFINGWELL: calls 3000
+RICH: folds
+VALKENAAR: folds
+HARMON: raises 18000 to 18000
+HO: folds
+TRAN: folds
+LEFFINGWELL: folds
+*** SUMMARY ***
+Seat 1: LONG showed [3h 2h]
+Seat 2: VO showed [Qh 3c]
+Seat 3: HO showed [Th 9s]
+Seat 4: TRAN showed [Ad Jc]
+Seat 5: LEFFINGWELL showed [As 3s]
+Seat 6: RICH
+Seat 7: VALKENAAR
+Seat 8: HARMON showed [Ah Qd]
+
+PokerStars Hand #QgEMbrF0a_U-0048: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6838s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: VO (121600 in chips)
+Seat 2: HO (106600 in chips)
+Seat 3: TRAN (122700 in chips)
+Seat 4: LEFFINGWELL (79300 in chips)
+Seat 5: RICH (78900 in chips)
+Seat 6: VALKENAAR (79300 in chips)
+Seat 7: HARMON (126800 in chips)
+Seat 8: LONG (84600 in chips)
+LONG: posts the ante 1200
+HARMON: posts small blind 600
+LONG: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to VO [As 5c]
+Dealt to HO [Ad 8s]
+Dealt to TRAN [5s 4c]
+Dealt to LEFFINGWELL [9d 6d]
+Dealt to LONG [Qh Jd]
+VO: raises 2500 to 2500
+HO: calls 2500
+TRAN: folds
+LEFFINGWELL: calls 2500
+RICH: folds
+VALKENAAR: folds
+HARMON: folds
+LONG: calls 1300
+*** FLOP *** [9c 7h 2s]
+LONG: checks
+VO: checks
+HO: checks
+LEFFINGWELL: bets 5000
+LONG: folds
+VO: folds
+HO: folds
+*** SUMMARY ***
+Board [9c 7h 2s]
+Seat 1: VO showed [As 5c]
+Seat 2: HO showed [Ad 8s]
+Seat 3: TRAN showed [5s 4c]
+Seat 4: LEFFINGWELL showed [9d 6d]
+Seat 5: RICH
+Seat 6: VALKENAAR
+Seat 7: HARMON
+Seat 8: LONG showed [Qh Jd]
+
+PokerStars Hand #QgEMbrF0a_U-0049: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 6962s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: HO (104100 in chips)
+Seat 2: TRAN (122700 in chips)
+Seat 3: LEFFINGWELL (88600 in chips)
+Seat 4: RICH (78900 in chips)
+Seat 5: VALKENAAR (79300 in chips)
+Seat 6: NORMAND (60000 in chips)
+Seat 7: HARMON (126200 in chips)
+Seat 8: LONG (80900 in chips)
+Seat 9: VO (119100 in chips)
+VO: posts the ante 1200
+LONG: posts small blind 600
+VO: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to HO [Kh 7h]
+Dealt to TRAN [3s 3c]
+Dealt to VALKENAAR [9c 5h]
+Dealt to NORMAND [Jc 5s]
+Dealt to HARMON [Ks 6c]
+Dealt to LONG [9h 7c]
+Dealt to VO [6d 3d]
+HO: folds
+TRAN: folds
+LEFFINGWELL: folds
+RICH: folds
+VALKENAAR: folds
+NORMAND: folds
+HARMON: raises 2400 to 2400
+LONG: calls 1800
+VO: calls 1200
+*** FLOP *** [8h Qs 4d]
+LONG: checks
+VO: checks
+HARMON: checks
+LONG: checks
+*** TURN *** [8h Qs 4d] [6s]
+LONG: checks
+VO: bets 3500
+HARMON: calls 3500
+LONG: calls 3500
+*** RIVER *** [8h Qs 4d 6s] [Qh]
+LONG: checks
+VO: bets 9000
+HARMON: calls 9000
+LONG: folds
+*** SUMMARY ***
+Board [8h Qs 4d 6s Qh]
+Seat 1: HO showed [Kh 7h]
+Seat 2: TRAN showed [3s 3c]
+Seat 3: LEFFINGWELL
+Seat 4: RICH
+Seat 5: VALKENAAR showed [9c 5h]
+Seat 6: NORMAND showed [Jc 5s]
+Seat 7: HARMON showed [Ks 6c]
+Seat 8: LONG showed [9h 7c]
+Seat 9: VO showed [6d 3d]
+
+PokerStars Hand #QgEMbrF0a_U-0050: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 7132s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: TRAN (122700 in chips)
+Seat 2: LEFFINGWELL (88600 in chips)
+Seat 3: RICH (78900 in chips)
+Seat 4: VALKENAAR (79300 in chips)
+Seat 5: NORMAND (60000 in chips)
+Seat 6: HARMON (148200 in chips)
+Seat 7: LONG (75000 in chips)
+Seat 8: VO (103000 in chips)
+Seat 9: HO (104100 in chips)
+HO: posts the ante 1200
+VO: posts small blind 600
+HO: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to TRAN [Qs 8c]
+Dealt to RICH [Js 7s]
+Dealt to VALKENAAR [9c 3h]
+Dealt to NORMAND [As 5h]
+Dealt to HARMON [Qd Td]
+Dealt to LONG [Ac 9h]
+TRAN: folds
+LEFFINGWELL: folds
+RICH: raises 2500 to 2500
+VALKENAAR: folds
+NORMAND: raises 7800 to 7800
+HARMON: folds
+LONG: folds
+VO: folds
+HO: folds
+RICH: folds
+*** SUMMARY ***
+Seat 1: TRAN showed [Qs 8c]
+Seat 2: LEFFINGWELL
+Seat 3: RICH showed [Js 7s]
+Seat 4: VALKENAAR showed [9c 3h]
+Seat 5: NORMAND showed [As 5h]
+Seat 6: HARMON showed [Qd Td]
+Seat 7: LONG showed [Ac 9h]
+Seat 8: VO
+Seat 9: HO
+
+PokerStars Hand #QgEMbrF0a_U-0051: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 7228s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: LEFFINGWELL (88600 in chips)
+Seat 2: RICH (76400 in chips)
+Seat 3: VALKENAAR (79300 in chips)
+Seat 4: NORMAND (65500 in chips)
+Seat 5: HARMON (148200 in chips)
+Seat 6: LONG (75000 in chips)
+Seat 7: VO (102400 in chips)
+Seat 8: HO (101700 in chips)
+Seat 9: TRAN (122700 in chips)
+TRAN: posts the ante 1200
+HO: posts small blind 600
+TRAN: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to LEFFINGWELL [5s 5c]
+Dealt to RICH [7s 6c]
+Dealt to VALKENAAR [Kc Jc]
+Dealt to NORMAND [9s 8c]
+Dealt to HARMON [Js Td]
+Dealt to VO [Qd Th]
+Dealt to HO [Ah Qh]
+LEFFINGWELL: raises 2500 to 2500
+RICH: folds
+VALKENAAR: folds
+NORMAND: folds
+HARMON: raises 3800 to 3800
+LONG: folds
+VO: calls 3800
+HO: raises 9000 to 9000
+TRAN: folds
+LEFFINGWELL: folds
+HARMON: calls 5200
+VO: calls 5200
+*** FLOP *** [9h Jd Ad]
+HO: bets 11000
+HARMON: folds
+VO: calls 11000
+*** TURN *** [9h Jd Ad] [8d]
+HO: checks
+VO: bets 81700
+HO: calls 81700 and is all-in
+*** RIVER *** [9h Jd Ad 8d] [6s]
+*** SUMMARY ***
+Board [9h Jd Ad 8d 6s]
+Seat 1: LEFFINGWELL showed [5s 5c]
+Seat 2: RICH showed [7s 6c]
+Seat 3: VALKENAAR showed [Kc Jc]
+Seat 4: NORMAND showed [9s 8c]
+Seat 5: HARMON showed [Js Td]
+Seat 6: LONG
+Seat 7: VO showed [Qd Th]
+Seat 8: HO showed [Ah Qh]
+Seat 9: TRAN
+
+PokerStars Hand #QgEMbrF0a_U-0052: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (600/1200) - video 7518s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: RICH (76400 in chips)
+Seat 2: VALKENAAR (79300 in chips)
+Seat 3: NORMAND (65500 in chips)
+Seat 4: HARMON (139200 in chips)
+Seat 5: LONG (75000 in chips)
+Seat 6: VO (218000 in chips)
+Seat 7: TRAN (120300 in chips)
+Seat 8: LEFFINGWELL (86100 in chips)
+LEFFINGWELL: posts the ante 1200
+TRAN: posts small blind 600
+LEFFINGWELL: posts big blind 1200
+*** HOLE CARDS ***
+Dealt to VALKENAAR [3d 3c]
+Dealt to NORMAND [6s 4d]
+Dealt to HARMON [8d 4s]
+Dealt to LONG [Ts Td]
+Dealt to VO [Qh 2d]
+Dealt to LEFFINGWELL [As Ad]
+RICH: folds
+VALKENAAR: raises 2600 to 2600
+NORMAND: folds
+HARMON: folds
+LONG: calls 2600
+VO: folds
+TRAN: calls 2000
+LEFFINGWELL: raises 11000 to 11000
+VALKENAAR: folds
+LONG: calls 8400
+TRAN: folds
+*** FLOP *** [2c 2h Qd]
+LEFFINGWELL: bets 6500
+LONG: calls 6500
+*** TURN *** [2c 2h Qd] [4h]
+LEFFINGWELL: checks
+LONG: bets 57500 and is all-in
+LEFFINGWELL: calls 57500
+*** RIVER *** [2c 2h Qd 4h] [2s]
+*** SUMMARY ***
+Board [2c 2h Qd 4h 2s]
+Seat 1: RICH
+Seat 2: VALKENAAR showed [3d 3c]
+Seat 3: NORMAND showed [6s 4d]
+Seat 4: HARMON showed [8d 4s]
+Seat 5: LONG showed [Ts Td]
+Seat 6: VO showed [Qh 2d]
+Seat 7: TRAN
+Seat 8: LEFFINGWELL showed [As Ad]
+
+PokerStars Hand #QgEMbrF0a_U-0053: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 8306s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: HA (108500 in chips)
+Seat 2: GONZALEZ (152000 in chips)
+Seat 3: TAMAYO (68000 in chips)
+Seat 4: LYNCH (106500 in chips)
+Seat 5: ROYMAN (96500 in chips)
+Seat 6: FREEMAN (59500 in chips)
+Seat 7: GARZA (60000 in chips)
+Seat 8: RUBEN (155000 in chips)
+RUBEN: posts the ante 1500
+GARZA: posts small blind 1000
+RUBEN: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to TAMAYO [Ac 4h]
+Dealt to LYNCH [Kc 2d]
+Dealt to FREEMAN [4c 2c]
+Dealt to RUBEN [Kh 5c]
+HA: folds
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: raises 3500 to 3500
+GARZA: folds
+RUBEN: calls 2000
+*** FLOP *** [Ts Qd 9s]
+RUBEN: checks
+FREEMAN: bets 2000
+RUBEN: folds
+*** SUMMARY ***
+Board [Ts Qd 9s]
+Seat 1: HA
+Seat 2: GONZALEZ
+Seat 3: TAMAYO showed [Ac 4h]
+Seat 4: LYNCH showed [Kc 2d]
+Seat 5: ROYMAN
+Seat 6: FREEMAN showed [4c 2c]
+Seat 7: GARZA
+Seat 8: RUBEN showed [Kh 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0054: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 8669s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: TAMAYO (68000 in chips)
+Seat 2: LYNCH (106500 in chips)
+Seat 3: ROYMAN (130500 in chips)
+Seat 4: FREEMAN (65500 in chips)
+Seat 5: GARZA (59000 in chips)
+Seat 6: RUBEN (149000 in chips)
+Seat 7: HA (75500 in chips)
+Seat 8: GONZALEZ (152000 in chips)
+GONZALEZ: posts the ante 1500
+HA: posts small blind 1000
+GONZALEZ: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to ROYMAN [9d 3d]
+Dealt to FREEMAN [As 4h]
+Dealt to GARZA [Ts 8h]
+Dealt to RUBEN [6h 2c]
+Dealt to HA [Ad Qh]
+Dealt to GONZALEZ [8d 8c]
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 3500 to 3500
+HA: raises 12500 to 12500
+GONZALEZ: calls 11000
+RUBEN: folds
+*** FLOP *** [3s 7h 7d]
+HA: bets 5500
+GONZALEZ: raises 30000 to 30000
+HA: folds
+*** SUMMARY ***
+Board [3s 7h 7d]
+Seat 1: TAMAYO
+Seat 2: LYNCH
+Seat 3: ROYMAN showed [9d 3d]
+Seat 4: FREEMAN showed [As 4h]
+Seat 5: GARZA showed [Ts 8h]
+Seat 6: RUBEN showed [6h 2c]
+Seat 7: HA showed [Ad Qh]
+Seat 8: GONZALEZ showed [8d 8c]
+
+PokerStars Hand #QgEMbrF0a_U-0055: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 8815s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: LYNCH (106500 in chips)
+Seat 2: ROYMAN (130500 in chips)
+Seat 3: FREEMAN (65500 in chips)
+Seat 4: GARZA (59000 in chips)
+Seat 5: RUBEN (145500 in chips)
+Seat 6: HA (57500 in chips)
+Seat 7: GONZALEZ (173500 in chips)
+Seat 8: TAMAYO (68000 in chips)
+TAMAYO: posts the ante 1500
+GONZALEZ: posts small blind 1000
+TAMAYO: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to LYNCH [Ad 7d]
+Dealt to FREEMAN [7h 3h]
+Dealt to RUBEN [Qc 8d]
+Dealt to HA [Jc 4h]
+Dealt to GONZALEZ [Jh 8h]
+Dealt to TAMAYO [Ah Kh]
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: folds
+HA: folds
+GONZALEZ: calls 500
+TAMAYO: raises 6000 to 6000
+GONZALEZ: folds
+*** SUMMARY ***
+Seat 1: LYNCH showed [Ad 7d]
+Seat 2: ROYMAN
+Seat 3: FREEMAN showed [7h 3h]
+Seat 4: GARZA
+Seat 5: RUBEN showed [Qc 8d]
+Seat 6: HA showed [Jc 4h]
+Seat 7: GONZALEZ showed [Jh 8h]
+Seat 8: TAMAYO showed [Ah Kh]
+
+PokerStars Hand #QgEMbrF0a_U-0056: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 8885s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: ROYMAN (130500 in chips)
+Seat 2: FREEMAN (65500 in chips)
+Seat 3: GARZA (59000 in chips)
+Seat 4: RUBEN (145500 in chips)
+Seat 5: HA (57500 in chips)
+Seat 6: GONZALEZ (172000 in chips)
+Seat 7: TAMAYO (69500 in chips)
+Seat 8: LYNCH (106500 in chips)
+LYNCH: posts the ante 1500
+TAMAYO: posts small blind 1000
+LYNCH: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to ROYMAN [Ad 5h]
+Dealt to GARZA [Jd 5s]
+Dealt to RUBEN [9c 7h]
+Dealt to HA [Kd Js]
+Dealt to GONZALEZ [Qh 4c]
+Dealt to TAMAYO [9d 2d]
+Dealt to LYNCH [As 5d]
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 3500 to 3500
+HA: calls 3500
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: calls 2000
+*** FLOP *** [Qs 3d 3s]
+LYNCH: checks
+RUBEN: checks
+HA: checks
+*** TURN *** [Qs 3d 3s] [7d]
+LYNCH: checks
+RUBEN: bets 5000
+HA: folds
+LYNCH: folds
+*** SUMMARY ***
+Board [Qs 3d 3s 7d]
+Seat 1: ROYMAN showed [Ad 5h]
+Seat 2: FREEMAN
+Seat 3: GARZA showed [Jd 5s]
+Seat 4: RUBEN showed [9c 7h]
+Seat 5: HA showed [Kd Js]
+Seat 6: GONZALEZ showed [Qh 4c]
+Seat 7: TAMAYO showed [9d 2d]
+Seat 8: LYNCH showed [As 5d]
+
+PokerStars Hand #QgEMbrF0a_U-0057: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 9019s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: FREEMAN (65500 in chips)
+Seat 2: GARZA (59000 in chips)
+Seat 3: RUBEN (155000 in chips)
+Seat 4: HA (54000 in chips)
+Seat 5: GONZALEZ (172000 in chips)
+Seat 6: TAMAYO (68500 in chips)
+Seat 7: LYNCH (101500 in chips)
+Seat 8: ROYMAN (130500 in chips)
+ROYMAN: posts the ante 1500
+LYNCH: posts small blind 1000
+ROYMAN: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to FREEMAN [9s 3d]
+Dealt to RUBEN [8d 7s]
+Dealt to HA [Jc Tc]
+Dealt to GONZALEZ [Qs 9d]
+Dealt to TAMAYO [6h 3h]
+Dealt to LYNCH [Qh Jh]
+Dealt to ROYMAN [5s 2c]
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 3500 to 3500
+HA: calls 3500
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: calls 2500
+ROYMAN: folds
+*** FLOP *** [Ac 5h 5c]
+LYNCH: checks
+RUBEN: checks
+HA: bets 3500
+LYNCH: folds
+RUBEN: folds
+*** SUMMARY ***
+Board [Ac 5h 5c]
+Seat 1: FREEMAN showed [9s 3d]
+Seat 2: GARZA
+Seat 3: RUBEN showed [8d 7s]
+Seat 4: HA showed [Jc Tc]
+Seat 5: GONZALEZ showed [Qs 9d]
+Seat 6: TAMAYO showed [6h 3h]
+Seat 7: LYNCH showed [Qh Jh]
+Seat 8: ROYMAN showed [5s 2c]
+
+PokerStars Hand #QgEMbrF0a_U-0058: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 9130s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: GARZA (59000 in chips)
+Seat 2: RUBEN (151500 in chips)
+Seat 3: HA (64000 in chips)
+Seat 4: GONZALEZ (172000 in chips)
+Seat 5: TAMAYO (68500 in chips)
+Seat 6: LYNCH (98000 in chips)
+Seat 7: ROYMAN (127500 in chips)
+Seat 8: FREEMAN (65500 in chips)
+FREEMAN: posts the ante 1500
+ROYMAN: posts small blind 1000
+FREEMAN: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to GARZA [8c 7h]
+Dealt to RUBEN [Th 2s]
+Dealt to HA [8h 7s]
+Dealt to GONZALEZ [Ks Jc]
+Dealt to LYNCH [Ah 4h]
+Dealt to ROYMAN [8s 3c]
+Dealt to FREEMAN [As 8d]
+GARZA: folds
+RUBEN: folds
+HA: folds
+GONZALEZ: calls 1500
+TAMAYO: folds
+LYNCH: calls 1500
+ROYMAN: calls 500
+FREEMAN: checks
+*** FLOP *** [Kd 4d Td]
+ROYMAN: checks
+FREEMAN: checks
+GONZALEZ: checks
+LYNCH: checks
+*** TURN *** [Kd 4d Td] [2d]
+ROYMAN: checks
+FREEMAN: checks
+GONZALEZ: checks
+LYNCH: checks
+*** RIVER *** [Kd 4d Td 2d] [Qd]
+ROYMAN: checks
+FREEMAN: checks
+GONZALEZ: checks
+LYNCH: checks
+*** SUMMARY ***
+Board [Kd 4d Td 2d Qd]
+Seat 1: GARZA showed [8c 7h]
+Seat 2: RUBEN showed [Th 2s]
+Seat 3: HA showed [8h 7s]
+Seat 4: GONZALEZ showed [Ks Jc]
+Seat 5: TAMAYO
+Seat 6: LYNCH showed [Ah 4h]
+Seat 7: ROYMAN showed [8s 3c]
+Seat 8: FREEMAN showed [As 8d]
+
+PokerStars Hand #QgEMbrF0a_U-0059: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 9275s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: RUBEN (151500 in chips)
+Seat 2: HA (64000 in chips)
+Seat 3: GONZALEZ (170500 in chips)
+Seat 4: TAMAYO (68500 in chips)
+Seat 5: NORMAND (60000 in chips)
+Seat 6: LYNCH (96500 in chips)
+Seat 7: ROYMAN (126000 in chips)
+Seat 8: FREEMAN (70000 in chips)
+Seat 9: GARZA (59000 in chips)
+GARZA: posts the ante 1500
+FREEMAN: posts small blind 1000
+GARZA: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to TAMAYO [9d 6h]
+Dealt to NORMAND [3h 3c]
+Dealt to FREEMAN [Kc Qh]
+Dealt to GARZA [6c 5c]
+RUBEN: folds
+HA: folds
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: raises 3000 to 3000
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: calls 2000
+GARZA: calls 1500
+*** FLOP *** [2s 4h 9c]
+FREEMAN: checks
+GARZA: checks
+NORMAND: bets 4500
+FREEMAN: folds
+GARZA: folds
+*** SUMMARY ***
+Board [2s 4h 9c]
+Seat 1: RUBEN
+Seat 2: HA
+Seat 3: GONZALEZ
+Seat 4: TAMAYO showed [9d 6h]
+Seat 5: NORMAND showed [3h 3c]
+Seat 6: LYNCH
+Seat 7: ROYMAN
+Seat 8: FREEMAN showed [Kc Qh]
+Seat 9: GARZA showed [6c 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0060: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 9398s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: HA (64000 in chips)
+Seat 2: GONZALEZ (170500 in chips)
+Seat 3: TAMAYO (68500 in chips)
+Seat 4: NORMAND (67500 in chips)
+Seat 5: LYNCH (96500 in chips)
+Seat 6: ROYMAN (126000 in chips)
+Seat 7: FREEMAN (67000 in chips)
+Seat 8: GARZA (54500 in chips)
+Seat 9: RUBEN (151500 in chips)
+RUBEN: posts the ante 1500
+GARZA: posts small blind 1000
+RUBEN: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to GONZALEZ [Ad Ks]
+Dealt to TAMAYO [7h 2s]
+Dealt to NORMAND [3h 2d]
+Dealt to LYNCH [8s 2h]
+Dealt to ROYMAN [Ah Jh]
+Dealt to GARZA [Th 9c]
+Dealt to RUBEN [9s 3s]
+HA: folds
+GONZALEZ: raises 4500 to 4500
+TAMAYO: folds
+NORMAND: folds
+LYNCH: folds
+ROYMAN: calls 4500
+FREEMAN: folds
+GARZA: folds
+RUBEN: calls 3000
+*** FLOP *** [4c Kh 6d]
+RUBEN: checks
+GONZALEZ: bets 7000
+ROYMAN: folds
+RUBEN: folds
+*** SUMMARY ***
+Board [4c Kh 6d]
+Seat 1: HA
+Seat 2: GONZALEZ showed [Ad Ks]
+Seat 3: TAMAYO showed [7h 2s]
+Seat 4: NORMAND showed [3h 2d]
+Seat 5: LYNCH showed [8s 2h]
+Seat 6: ROYMAN showed [Ah Jh]
+Seat 7: FREEMAN
+Seat 8: GARZA showed [Th 9c]
+Seat 9: RUBEN showed [9s 3s]
+
+PokerStars Hand #QgEMbrF0a_U-0061: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 9511s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: GONZALEZ (182000 in chips)
+Seat 2: TAMAYO (68500 in chips)
+Seat 3: NORMAND (67500 in chips)
+Seat 4: LYNCH (96500 in chips)
+Seat 5: ROYMAN (121500 in chips)
+Seat 6: FREEMAN (67000 in chips)
+Seat 7: GARZA (53500 in chips)
+Seat 8: RUBEN (145500 in chips)
+Seat 9: HA (64000 in chips)
+HA: posts the ante 1500
+RUBEN: posts small blind 1000
+HA: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to GONZALEZ [Tc 9d]
+Dealt to TAMAYO [7s 5h]
+Dealt to NORMAND [4h 2d]
+Dealt to LYNCH [5s 3h]
+Dealt to ROYMAN [8d 7d]
+Dealt to FREEMAN [Kh 8c]
+Dealt to RUBEN [6s 5c]
+Dealt to HA [9c 2h]
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: folds
+LYNCH: folds
+ROYMAN: raises 3000 to 3000
+FREEMAN: folds
+GARZA: folds
+RUBEN: folds
+HA: folds
+*** SUMMARY ***
+Seat 1: GONZALEZ showed [Tc 9d]
+Seat 2: TAMAYO showed [7s 5h]
+Seat 3: NORMAND showed [4h 2d]
+Seat 4: LYNCH showed [5s 3h]
+Seat 5: ROYMAN showed [8d 7d]
+Seat 6: FREEMAN showed [Kh 8c]
+Seat 7: GARZA
+Seat 8: RUBEN showed [6s 5c]
+Seat 9: HA showed [9c 2h]
+
+PokerStars Hand #QgEMbrF0a_U-0062: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 9584s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: TAMAYO (68500 in chips)
+Seat 2: NORMAND (67500 in chips)
+Seat 3: LYNCH (96500 in chips)
+Seat 4: ROYMAN (125500 in chips)
+Seat 5: FREEMAN (67000 in chips)
+Seat 6: GARZA (53500 in chips)
+Seat 7: RUBEN (144500 in chips)
+Seat 8: HA (61000 in chips)
+Seat 9: GONZALEZ (182000 in chips)
+GONZALEZ: posts the ante 1500
+HA: posts small blind 1000
+GONZALEZ: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to TAMAYO [8s 7d]
+Dealt to NORMAND [Qd 4h]
+Dealt to LYNCH [Kd 2d]
+Dealt to ROYMAN [6s 6h]
+Dealt to FREEMAN [Qc 2s]
+Dealt to GARZA [Jc 8h]
+Dealt to HA [5d 4c]
+Dealt to GONZALEZ [Ah 5c]
+TAMAYO: folds
+NORMAND: folds
+LYNCH: folds
+ROYMAN: raises 4000 to 4000
+FREEMAN: folds
+GARZA: folds
+RUBEN: folds
+HA: folds
+GONZALEZ: folds
+*** SUMMARY ***
+Seat 1: TAMAYO showed [8s 7d]
+Seat 2: NORMAND showed [Qd 4h]
+Seat 3: LYNCH showed [Kd 2d]
+Seat 4: ROYMAN showed [6s 6h]
+Seat 5: FREEMAN showed [Qc 2s]
+Seat 6: GARZA showed [Jc 8h]
+Seat 7: RUBEN
+Seat 8: HA showed [5d 4c]
+Seat 9: GONZALEZ showed [Ah 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0063: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/1500) - video 9648s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: NORMAND (67500 in chips)
+Seat 2: LYNCH (96500 in chips)
+Seat 3: ROYMAN (129500 in chips)
+Seat 4: FREEMAN (67000 in chips)
+Seat 5: GARZA (53500 in chips)
+Seat 6: RUBEN (144500 in chips)
+Seat 7: HA (60000 in chips)
+Seat 8: GONZALEZ (179000 in chips)
+Seat 9: TAMAYO (68500 in chips)
+TAMAYO: posts the ante 1500
+GONZALEZ: posts small blind 1000
+TAMAYO: posts big blind 1500
+*** HOLE CARDS ***
+Dealt to NORMAND [Jh 2d]
+Dealt to LYNCH [Ad Jd]
+Dealt to ROYMAN [Ac Js]
+Dealt to FREEMAN [Qd 8h]
+Dealt to GARZA [8c 6h]
+Dealt to RUBEN [3h 3c]
+Dealt to HA [6c 4h]
+Dealt to GONZALEZ [8d 4s]
+Dealt to TAMAYO [Kc 5c]
+NORMAND: folds
+LYNCH: raises 3500 to 3500
+ROYMAN: calls 3500
+FREEMAN: folds
+GARZA: folds
+RUBEN: calls 3500
+HA: folds
+GONZALEZ: folds
+TAMAYO: calls 2000
+*** FLOP *** [2c Ks 6d]
+TAMAYO: checks
+LYNCH: checks
+ROYMAN: bets 4000
+RUBEN: folds
+TAMAYO: calls 4000
+LYNCH: folds
+*** TURN *** [2c Ks 6d] [9c]
+TAMAYO: checks
+ROYMAN: checks
+*** RIVER *** [2c Ks 6d 9c] [4d]
+TAMAYO: bets 8000
+ROYMAN: folds
+*** SUMMARY ***
+Board [2c Ks 6d 9c 4d]
+Seat 1: NORMAND showed [Jh 2d]
+Seat 2: LYNCH showed [Ad Jd]
+Seat 3: ROYMAN showed [Ac Js]
+Seat 4: FREEMAN showed [Qd 8h]
+Seat 5: GARZA showed [8c 6h]
+Seat 6: RUBEN showed [3h 3c]
+Seat 7: HA showed [6c 4h]
+Seat 8: GONZALEZ showed [8d 4s]
+Seat 9: TAMAYO showed [Kc 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0064: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 10177s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: ROYMAN (122000 in chips)
+Seat 2: FREEMAN (67000 in chips)
+Seat 3: GARZA (53500 in chips)
+Seat 4: RUBEN (141000 in chips)
+Seat 5: HA (500 in chips)
+Seat 6: GONZALEZ (178000 in chips)
+Seat 7: TAMAYO (83000 in chips)
+Seat 8: NORMAND (128000 in chips)
+Seat 9: LYNCH (93000 in chips)
+LYNCH: posts the ante 2000
+NORMAND: posts small blind 1000
+LYNCH: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to ROYMAN [8d 7d]
+Dealt to FREEMAN [Td 5s]
+Dealt to GARZA [5h 2d]
+Dealt to RUBEN [Ah 6s]
+Dealt to GONZALEZ [Jh 2c]
+Dealt to NORMAND [Qc 9h]
+Dealt to LYNCH [7h 6d]
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 4000 to 4000
+HA: folds
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: folds
+LYNCH: folds
+*** SUMMARY ***
+Seat 1: ROYMAN showed [8d 7d]
+Seat 2: FREEMAN showed [Td 5s]
+Seat 3: GARZA showed [5h 2d]
+Seat 4: RUBEN showed [Ah 6s]
+Seat 5: HA
+Seat 6: GONZALEZ showed [Jh 2c]
+Seat 7: TAMAYO
+Seat 8: NORMAND showed [Qc 9h]
+Seat 9: LYNCH showed [7h 6d]
+
+PokerStars Hand #QgEMbrF0a_U-0065: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 10242s
+Table 'champions' 9-max Seat #7 is the button
+Seat 1: FREEMAN (67000 in chips)
+Seat 2: GARZA (53500 in chips)
+Seat 3: RUBEN (146000 in chips)
+Seat 4: HA (500 in chips)
+Seat 5: GONZALEZ (178000 in chips)
+Seat 6: TAMAYO (83000 in chips)
+Seat 7: NORMAND (127000 in chips)
+Seat 8: LYNCH (89000 in chips)
+Seat 9: ROYMAN (122000 in chips)
+ROYMAN: posts the ante 2000
+LYNCH: posts small blind 1000
+ROYMAN: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to FREEMAN [Js 5c]
+Dealt to GARZA [As Ac]
+Dealt to RUBEN [Ts 5d]
+Dealt to HA [Ah 8s]
+Dealt to GONZALEZ [Tc 4s]
+Dealt to TAMAYO [Kh Qh]
+Dealt to NORMAND [9d 4c]
+Dealt to LYNCH [3d 2h]
+Dealt to ROYMAN [Jc 8c]
+FREEMAN: folds
+GARZA: raises 5000 to 5000
+RUBEN: folds
+HA: calls 500 and is all-in
+GONZALEZ: folds
+TAMAYO: calls 5000
+NORMAND: folds
+LYNCH: folds
+ROYMAN: folds
+*** FLOP *** [6d Qc 4h]
+GARZA: bets 4000
+TAMAYO: calls 4000
+*** TURN *** [6d Qc 4h] [3s]
+GARZA: bets 18000
+TAMAYO: calls 18000
+*** RIVER *** [6d Qc 4h 3s] [Jd]
+GARZA: bets 26500 and is all-in
+TAMAYO: folds
+*** SUMMARY ***
+Board [6d Qc 4h 3s Jd]
+Seat 1: FREEMAN showed [Js 5c]
+Seat 2: GARZA showed [As Ac]
+Seat 3: RUBEN showed [Ts 5d]
+Seat 4: HA showed [Ah 8s]
+Seat 5: GONZALEZ showed [Tc 4s]
+Seat 6: TAMAYO showed [Kh Qh]
+Seat 7: NORMAND showed [9d 4c]
+Seat 8: LYNCH showed [3d 2h]
+Seat 9: ROYMAN showed [Jc 8c]
+
+PokerStars Hand #QgEMbrF0a_U-0066: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 10467s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: GARZA (86000 in chips)
+Seat 2: RUBEN (146000 in chips)
+Seat 3: GONZALEZ (178000 in chips)
+Seat 4: TAMAYO (56000 in chips)
+Seat 5: NORMAND (127000 in chips)
+Seat 6: LYNCH (88000 in chips)
+Seat 7: ROYMAN (118000 in chips)
+Seat 8: FREEMAN (67000 in chips)
+FREEMAN: posts the ante 2000
+ROYMAN: posts small blind 1000
+FREEMAN: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to GARZA [7d 3h]
+Dealt to RUBEN [Kc 9c]
+Dealt to GONZALEZ [Qc 5h]
+Dealt to TAMAYO [Ks 6s]
+Dealt to NORMAND [7h 5d]
+Dealt to LYNCH [Kh 6c]
+Dealt to ROYMAN [Kd 9d]
+Dealt to FREEMAN [Ac 5s]
+GARZA: folds
+RUBEN: raises 4000 to 4000
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: calls 2000
+*** FLOP *** [Qs 8s Ts]
+FREEMAN: checks
+RUBEN: checks
+*** TURN *** [Qs 8s Ts] [8d]
+FREEMAN: checks
+RUBEN: checks
+*** RIVER *** [Qs 8s Ts 8d] [Jh]
+FREEMAN: checks
+RUBEN: bets 9500
+FREEMAN: folds
+*** SUMMARY ***
+Board [Qs 8s Ts 8d Jh]
+Seat 1: GARZA showed [7d 3h]
+Seat 2: RUBEN showed [Kc 9c]
+Seat 3: GONZALEZ showed [Qc 5h]
+Seat 4: TAMAYO showed [Ks 6s]
+Seat 5: NORMAND showed [7h 5d]
+Seat 6: LYNCH showed [Kh 6c]
+Seat 7: ROYMAN showed [Kd 9d]
+Seat 8: FREEMAN showed [Ac 5s]
+
+PokerStars Hand #QgEMbrF0a_U-0067: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 10607s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: RUBEN (153000 in chips)
+Seat 2: GONZALEZ (178000 in chips)
+Seat 3: TAMAYO (56000 in chips)
+Seat 4: NORMAND (127000 in chips)
+Seat 5: LYNCH (88000 in chips)
+Seat 6: ROYMAN (117000 in chips)
+Seat 7: FREEMAN (61000 in chips)
+Seat 8: GARZA (86000 in chips)
+GARZA: posts the ante 2000
+FREEMAN: posts small blind 1000
+GARZA: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to GONZALEZ [Kh 2d]
+Dealt to TAMAYO [6h 5h]
+Dealt to NORMAND [Jh 7d]
+Dealt to LYNCH [Td 5s]
+Dealt to ROYMAN [Jc 7h]
+Dealt to FREEMAN [Ah Js]
+Dealt to GARZA [Kd 5c]
+RUBEN: folds
+GONZALEZ: folds
+TAMAYO: raises 4500 to 4500
+NORMAND: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: raises 12500 to 12500
+GARZA: folds
+TAMAYO: folds
+*** SUMMARY ***
+Seat 1: RUBEN
+Seat 2: GONZALEZ showed [Kh 2d]
+Seat 3: TAMAYO showed [6h 5h]
+Seat 4: NORMAND showed [Jh 7d]
+Seat 5: LYNCH showed [Td 5s]
+Seat 6: ROYMAN showed [Jc 7h]
+Seat 7: FREEMAN showed [Ah Js]
+Seat 8: GARZA showed [Kd 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0068: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 10699s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: GONZALEZ (178000 in chips)
+Seat 2: TAMAYO (51500 in chips)
+Seat 3: NORMAND (127000 in chips)
+Seat 4: LYNCH (88000 in chips)
+Seat 5: ROYMAN (117000 in chips)
+Seat 6: FREEMAN (69500 in chips)
+Seat 7: GARZA (82000 in chips)
+Seat 8: RUBEN (153000 in chips)
+RUBEN: posts the ante 2000
+GARZA: posts small blind 1000
+RUBEN: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to GONZALEZ [Kc 3c]
+Dealt to TAMAYO [9h 5h]
+Dealt to NORMAND [Jd 2c]
+Dealt to LYNCH [Tc 2s]
+Dealt to ROYMAN [9s 3d]
+Dealt to FREEMAN [8s 7s]
+Dealt to GARZA [Ad 9c]
+Dealt to RUBEN [Kh 6d]
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: raises 4500 to 4500
+GARZA: raises 12000 to 12000
+RUBEN: folds
+FREEMAN: calls 7500
+*** FLOP *** [5d Jh 8d]
+GARZA: bets 4500
+FREEMAN: calls 4500
+*** TURN *** [5d Jh 8d] [6s]
+GARZA: bets 17000
+FREEMAN: calls 17000
+*** RIVER *** [5d Jh 8d 6s] [Js]
+GARZA: checks
+FREEMAN: checks
+*** SUMMARY ***
+Board [5d Jh 8d 6s Js]
+Seat 1: GONZALEZ showed [Kc 3c]
+Seat 2: TAMAYO showed [9h 5h]
+Seat 3: NORMAND showed [Jd 2c]
+Seat 4: LYNCH showed [Tc 2s]
+Seat 5: ROYMAN showed [9s 3d]
+Seat 6: FREEMAN showed [8s 7s]
+Seat 7: GARZA showed [Ad 9c]
+Seat 8: RUBEN showed [Kh 6d]
+
+PokerStars Hand #QgEMbrF0a_U-0069: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 10917s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: TAMAYO (51500 in chips)
+Seat 2: NORMAND (127000 in chips)
+Seat 3: LYNCH (88000 in chips)
+Seat 4: ROYMAN (117000 in chips)
+Seat 5: FREEMAN (107000 in chips)
+Seat 6: GARZA (48500 in chips)
+Seat 7: RUBEN (149000 in chips)
+Seat 8: GONZALEZ (178000 in chips)
+GONZALEZ: posts the ante 2000
+RUBEN: posts small blind 1000
+GONZALEZ: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to TAMAYO [Qd 8h]
+Dealt to NORMAND [Kc Qs]
+Dealt to LYNCH [9h 5h]
+Dealt to ROYMAN [Jd 6d]
+Dealt to FREEMAN [Ad 8c]
+Dealt to RUBEN [Ts 7h]
+Dealt to GONZALEZ [Kh 6c]
+TAMAYO: folds
+NORMAND: raises 4500 to 4500
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: folds
+GONZALEZ: folds
+*** SUMMARY ***
+Seat 1: TAMAYO showed [Qd 8h]
+Seat 2: NORMAND showed [Kc Qs]
+Seat 3: LYNCH showed [9h 5h]
+Seat 4: ROYMAN showed [Jd 6d]
+Seat 5: FREEMAN showed [Ad 8c]
+Seat 6: GARZA
+Seat 7: RUBEN showed [Ts 7h]
+Seat 8: GONZALEZ showed [Kh 6c]
+
+PokerStars Hand #QgEMbrF0a_U-0070: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 10989s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: NORMAND (132000 in chips)
+Seat 2: LYNCH (88000 in chips)
+Seat 3: ROYMAN (117000 in chips)
+Seat 4: FREEMAN (107000 in chips)
+Seat 5: GARZA (48500 in chips)
+Seat 6: RUBEN (149000 in chips)
+Seat 7: GONZALEZ (174000 in chips)
+Seat 8: TAMAYO (51500 in chips)
+TAMAYO: posts the ante 2000
+GONZALEZ: posts small blind 1000
+TAMAYO: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to LYNCH [Td 7c]
+Dealt to ROYMAN [7s 6s]
+Dealt to FREEMAN [9h 5s]
+Dealt to GARZA [8s 5h]
+Dealt to RUBEN [Ah Qd]
+Dealt to GONZALEZ [Jc 8h]
+Dealt to TAMAYO [Js 5c]
+NORMAND: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 4500 to 4500
+GONZALEZ: folds
+TAMAYO: calls 2500
+*** FLOP *** [6h Qc 3h]
+TAMAYO: checks
+RUBEN: bets 3500
+TAMAYO: folds
+*** SUMMARY ***
+Board [6h Qc 3h]
+Seat 1: NORMAND
+Seat 2: LYNCH showed [Td 7c]
+Seat 3: ROYMAN showed [7s 6s]
+Seat 4: FREEMAN showed [9h 5s]
+Seat 5: GARZA showed [8s 5h]
+Seat 6: RUBEN showed [Ah Qd]
+Seat 7: GONZALEZ showed [Jc 8h]
+Seat 8: TAMAYO showed [Js 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0071: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 11074s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: LYNCH (88000 in chips)
+Seat 2: ROYMAN (117000 in chips)
+Seat 3: FREEMAN (107000 in chips)
+Seat 4: GARZA (48500 in chips)
+Seat 5: RUBEN (155500 in chips)
+Seat 6: GONZALEZ (173000 in chips)
+Seat 7: TAMAYO (45000 in chips)
+Seat 8: NORMAND (132000 in chips)
+NORMAND: posts the ante 2000
+TAMAYO: posts small blind 1000
+NORMAND: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to RUBEN [8h 8c]
+Dealt to GONZALEZ [9h 8d]
+Dealt to NORMAND [Ks 6s]
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 4500 to 4500
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: raises 19500 to 19500
+RUBEN: raises 50000 to 50000
+NORMAND: folds
+*** SUMMARY ***
+Seat 1: LYNCH
+Seat 2: ROYMAN
+Seat 3: FREEMAN
+Seat 4: GARZA
+Seat 5: RUBEN showed [8h 8c]
+Seat 6: GONZALEZ showed [9h 8d]
+Seat 7: TAMAYO
+Seat 8: NORMAND showed [Ks 6s]
+
+PokerStars Hand #QgEMbrF0a_U-0072: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 11376s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: FREEMAN (107000 in chips)
+Seat 2: GARZA (77500 in chips)
+Seat 3: RUBEN (178000 in chips)
+Seat 4: GONZALEZ (173000 in chips)
+Seat 5: TAMAYO (44000 in chips)
+Seat 6: NORMAND (109500 in chips)
+Seat 7: LYNCH (60000 in chips)
+Seat 8: ROYMAN (117000 in chips)
+ROYMAN: posts the ante 2000
+LYNCH: posts small blind 1000
+ROYMAN: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to FREEMAN [Jh 8d]
+Dealt to GARZA [Ah 4h]
+Dealt to RUBEN [7s 7d]
+Dealt to GONZALEZ [Tc 8c]
+Dealt to TAMAYO [7c 5c]
+Dealt to LYNCH [8h 5s]
+Dealt to ROYMAN [Qh Qd]
+FREEMAN: folds
+GARZA: raises 5000 to 5000
+RUBEN: calls 5000
+GONZALEZ: calls 5000
+TAMAYO: folds
+NORMAND: folds
+LYNCH: folds
+ROYMAN: raises 15000 to 15000
+GARZA: folds
+RUBEN: calls 10000
+GONZALEZ: calls 10000
+*** FLOP *** [Kc Ks Jc]
+ROYMAN: checks
+RUBEN: checks
+GONZALEZ: checks
+*** TURN *** [Kc Ks Jc] [6d]
+ROYMAN: checks
+RUBEN: checks
+GONZALEZ: checks
+*** RIVER *** [Kc Ks Jc 6d] [4d]
+ROYMAN: bets 20000
+RUBEN: folds
+GONZALEZ: folds
+*** SUMMARY ***
+Board [Kc Ks Jc 6d 4d]
+Seat 1: FREEMAN showed [Jh 8d]
+Seat 2: GARZA showed [Ah 4h]
+Seat 3: RUBEN showed [7s 7d]
+Seat 4: GONZALEZ showed [Tc 8c]
+Seat 5: TAMAYO showed [7c 5c]
+Seat 6: NORMAND
+Seat 7: LYNCH showed [8h 5s]
+Seat 8: ROYMAN showed [Qh Qd]
+
+PokerStars Hand #QgEMbrF0a_U-0073: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 11554s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: GARZA (72500 in chips)
+Seat 2: RUBEN (163000 in chips)
+Seat 3: GONZALEZ (158000 in chips)
+Seat 4: TAMAYO (44000 in chips)
+Seat 5: NORMAND (109500 in chips)
+Seat 6: LYNCH (59000 in chips)
+Seat 7: ROYMAN (153000 in chips)
+Seat 8: FREEMAN (107000 in chips)
+FREEMAN: posts the ante 2000
+ROYMAN: posts small blind 1000
+FREEMAN: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to GARZA [Tc 9s]
+Dealt to RUBEN [Th 7s]
+Dealt to GONZALEZ [7d 3s]
+Dealt to TAMAYO [8s 6c]
+Dealt to NORMAND [Ac 7h]
+Dealt to LYNCH [Ad Qd]
+Dealt to ROYMAN [Qh 9d]
+Dealt to FREEMAN [3d 2c]
+GARZA: folds
+RUBEN: folds
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: raises 4000 to 4000
+LYNCH: raises 12000 to 12000
+ROYMAN: folds
+FREEMAN: folds
+NORMAND: folds
+*** SUMMARY ***
+Seat 1: GARZA showed [Tc 9s]
+Seat 2: RUBEN showed [Th 7s]
+Seat 3: GONZALEZ showed [7d 3s]
+Seat 4: TAMAYO showed [8s 6c]
+Seat 5: NORMAND showed [Ac 7h]
+Seat 6: LYNCH showed [Ad Qd]
+Seat 7: ROYMAN showed [Qh 9d]
+Seat 8: FREEMAN showed [3d 2c]
+
+PokerStars Hand #QgEMbrF0a_U-0074: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 11646s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: RUBEN (163000 in chips)
+Seat 2: GONZALEZ (158000 in chips)
+Seat 3: TAMAYO (44000 in chips)
+Seat 4: NORMAND (105500 in chips)
+Seat 5: LYNCH (68000 in chips)
+Seat 6: ROYMAN (152000 in chips)
+Seat 7: FREEMAN (103000 in chips)
+Seat 8: GARZA (72500 in chips)
+GARZA: posts the ante 2000
+FREEMAN: posts small blind 1000
+GARZA: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to RUBEN [Ks 2h]
+Dealt to GONZALEZ [8c 4h]
+Dealt to TAMAYO [Td 3c]
+Dealt to NORMAND [Ad Kh]
+Dealt to LYNCH [Jc 3d]
+Dealt to ROYMAN [Qs 2s]
+Dealt to GARZA [Jh 6h]
+RUBEN: folds
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: raises 4000 to 4000
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: calls 2000
+*** FLOP *** [7s 2c Jd]
+GARZA: checks
+NORMAND: bets 6500
+GARZA: raises 17000 to 17000
+NORMAND: calls 10500
+*** TURN *** [7s 2c Jd] [5s]
+GARZA: checks
+NORMAND: checks
+*** RIVER *** [7s 2c Jd 5s] [Kc]
+GARZA: checks
+NORMAND: bets 49500
+GARZA: folds
+*** SUMMARY ***
+Board [7s 2c Jd 5s Kc]
+Seat 1: RUBEN showed [Ks 2h]
+Seat 2: GONZALEZ showed [8c 4h]
+Seat 3: TAMAYO showed [Td 3c]
+Seat 4: NORMAND showed [Ad Kh]
+Seat 5: LYNCH showed [Jc 3d]
+Seat 6: ROYMAN showed [Qs 2s]
+Seat 7: FREEMAN
+Seat 8: GARZA showed [Jh 6h]
+
+PokerStars Hand #QgEMbrF0a_U-0075: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1000/2000) - video 11937s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: GONZALEZ (158000 in chips)
+Seat 2: TAMAYO (44000 in chips)
+Seat 3: NORMAND (129500 in chips)
+Seat 4: LYNCH (68000 in chips)
+Seat 5: ROYMAN (152000 in chips)
+Seat 6: FREEMAN (102000 in chips)
+Seat 7: GARZA (49500 in chips)
+Seat 8: RUBEN (163000 in chips)
+RUBEN: posts the ante 2000
+GARZA: posts small blind 1000
+RUBEN: posts big blind 2000
+*** HOLE CARDS ***
+Dealt to GONZALEZ [6c 5d]
+Dealt to TAMAYO [8s 2d]
+Dealt to NORMAND [Ad Tc]
+Dealt to ROYMAN [Qs 3h]
+Dealt to FREEMAN [Ah Kh]
+Dealt to GARZA [Ac 9s]
+Dealt to RUBEN [Kc Js]
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: raises 4000 to 4000
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: raises 12000 to 12000
+GARZA: folds
+RUBEN: folds
+NORMAND: raises 28500 to 28500
+FREEMAN: raises 102000 to 102000 and is all-in
+NORMAND: folds
+*** SUMMARY ***
+Seat 1: GONZALEZ showed [6c 5d]
+Seat 2: TAMAYO showed [8s 2d]
+Seat 3: NORMAND showed [Ad Tc]
+Seat 4: LYNCH
+Seat 5: ROYMAN showed [Qs 3h]
+Seat 6: FREEMAN showed [Ah Kh]
+Seat 7: GARZA showed [Ac 9s]
+Seat 8: RUBEN showed [Kc Js]
+
+PokerStars Hand #QgEMbrF0a_U-0076: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 12267s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: NORMAND (115500 in chips)
+Seat 2: LYNCH (68000 in chips)
+Seat 3: ROYMAN (152000 in chips)
+Seat 4: FREEMAN (135500 in chips)
+Seat 5: GARZA (48500 in chips)
+Seat 6: RUBEN (149500 in chips)
+Seat 7: GONZALEZ (153000 in chips)
+Seat 8: TAMAYO (44000 in chips)
+TAMAYO: posts the ante 2500
+GONZALEZ: posts small blind 1500
+TAMAYO: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to NORMAND [Qc 6s]
+Dealt to LYNCH [Qh 7h]
+Dealt to ROYMAN [Js Jd]
+Dealt to FREEMAN [Ts Th]
+Dealt to RUBEN [As 9c]
+Dealt to TAMAYO [Kh 6c]
+NORMAND: folds
+LYNCH: folds
+ROYMAN: raises 6500 to 6500
+FREEMAN: calls 6500
+GARZA: folds
+RUBEN: folds
+GONZALEZ: folds
+TAMAYO: folds
+*** FLOP *** [8s 8h 8d]
+ROYMAN: bets 10000
+FREEMAN: calls 10000
+*** TURN *** [8s 8h 8d] [Qs]
+ROYMAN: checks
+FREEMAN: bets 17000
+ROYMAN: calls 17000
+*** RIVER *** [8s 8h 8d Qs] [5h]
+ROYMAN: checks
+FREEMAN: bets 17000
+ROYMAN: calls 17000
+*** SUMMARY ***
+Board [8s 8h 8d Qs 5h]
+Seat 1: NORMAND showed [Qc 6s]
+Seat 2: LYNCH showed [Qh 7h]
+Seat 3: ROYMAN showed [Js Jd]
+Seat 4: FREEMAN showed [Ts Th]
+Seat 5: GARZA
+Seat 6: RUBEN showed [As 9c]
+Seat 7: GONZALEZ
+Seat 8: TAMAYO showed [Kh 6c]
+
+PokerStars Hand #QgEMbrF0a_U-0077: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 12498s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: LYNCH (68000 in chips)
+Seat 2: ROYMAN (209000 in chips)
+Seat 3: FREEMAN (85000 in chips)
+Seat 4: GARZA (48500 in chips)
+Seat 5: RUBEN (149500 in chips)
+Seat 6: GONZALEZ (151500 in chips)
+Seat 7: TAMAYO (39000 in chips)
+Seat 8: NORMAND (115500 in chips)
+NORMAND: posts the ante 2500
+TAMAYO: posts small blind 1500
+NORMAND: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to LYNCH [8h 6d]
+Dealt to ROYMAN [Ks Ts]
+Dealt to GARZA [Ac 9s]
+Dealt to RUBEN [5d 3d]
+Dealt to GONZALEZ [Kd Th]
+Dealt to TAMAYO [Ad Td]
+Dealt to NORMAND [9d 4s]
+LYNCH: folds
+ROYMAN: raises 5500 to 5500
+FREEMAN: folds
+GARZA: calls 5500
+RUBEN: folds
+GONZALEZ: folds
+TAMAYO: raises 39000 to 39000 and is all-in
+NORMAND: folds
+ROYMAN: folds
+GARZA: folds
+*** SUMMARY ***
+Seat 1: LYNCH showed [8h 6d]
+Seat 2: ROYMAN showed [Ks Ts]
+Seat 3: FREEMAN
+Seat 4: GARZA showed [Ac 9s]
+Seat 5: RUBEN showed [5d 3d]
+Seat 6: GONZALEZ showed [Kd Th]
+Seat 7: TAMAYO showed [Ad Td]
+Seat 8: NORMAND showed [9d 4s]
+
+PokerStars Hand #QgEMbrF0a_U-0078: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 12589s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: ROYMAN (203500 in chips)
+Seat 2: FREEMAN (85000 in chips)
+Seat 3: GARZA (43000 in chips)
+Seat 4: RUBEN (149500 in chips)
+Seat 5: GONZALEZ (151500 in chips)
+Seat 6: TAMAYO (55000 in chips)
+Seat 7: NORMAND (110500 in chips)
+Seat 8: LYNCH (68000 in chips)
+LYNCH: posts the ante 2500
+NORMAND: posts small blind 1500
+LYNCH: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to ROYMAN [Ah 2h]
+Dealt to RUBEN [Ts Tc]
+Dealt to TAMAYO [Kh 5d]
+Dealt to NORMAND [9s 9d]
+Dealt to LYNCH [6s 3h]
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 5500 to 5500
+GONZALEZ: folds
+TAMAYO: folds
+NORMAND: raises 22000 to 22000
+LYNCH: folds
+RUBEN: raises 110500 to 110500
+NORMAND: calls 88500 and is all-in
+*** FLOP *** [7c 2d Kd]
+*** TURN *** [7c 2d Kd] [8d]
+*** RIVER *** [7c 2d Kd 8d] [5s]
+*** SUMMARY ***
+Board [7c 2d Kd 8d 5s]
+Seat 1: ROYMAN showed [Ah 2h]
+Seat 2: FREEMAN
+Seat 3: GARZA
+Seat 4: RUBEN showed [Ts Tc]
+Seat 5: GONZALEZ
+Seat 6: TAMAYO showed [Kh 5d]
+Seat 7: NORMAND showed [9s 9d]
+Seat 8: LYNCH showed [6s 3h]
+
+PokerStars Hand #QgEMbrF0a_U-0079: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 12820s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: FREEMAN (85000 in chips)
+Seat 2: GARZA (43000 in chips)
+Seat 3: RUBEN (265000 in chips)
+Seat 4: GONZALEZ (151500 in chips)
+Seat 5: TAMAYO (55000 in chips)
+Seat 6: LYNCH (63000 in chips)
+Seat 7: ROYMAN (203500 in chips)
+ROYMAN: posts the ante 2500
+LYNCH: posts small blind 1500
+ROYMAN: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to FREEMAN [5d 2d]
+Dealt to RUBEN [Kh 7c]
+Dealt to GONZALEZ [Ah Ts]
+Dealt to TAMAYO [Jc 8s]
+Dealt to LYNCH [Qc Th]
+Dealt to ROYMAN [Ad 3d]
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 5500 to 5500
+GONZALEZ: calls 5500
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: calls 3000
+*** FLOP *** [Ac Jd 3c]
+ROYMAN: checks
+RUBEN: checks
+GONZALEZ: bets 11000
+ROYMAN: raises 30000 to 30000
+RUBEN: folds
+GONZALEZ: folds
+*** SUMMARY ***
+Board [Ac Jd 3c]
+Seat 1: FREEMAN showed [5d 2d]
+Seat 2: GARZA
+Seat 3: RUBEN showed [Kh 7c]
+Seat 4: GONZALEZ showed [Ah Ts]
+Seat 5: TAMAYO showed [Jc 8s]
+Seat 6: LYNCH showed [Qc Th]
+Seat 7: ROYMAN showed [Ad 3d]
+
+PokerStars Hand #QgEMbrF0a_U-0080: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 12944s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: GARZA (43000 in chips)
+Seat 2: RUBEN (259500 in chips)
+Seat 3: GONZALEZ (135000 in chips)
+Seat 4: TAMAYO (55000 in chips)
+Seat 5: LYNCH (61500 in chips)
+Seat 6: ROYMAN (227000 in chips)
+Seat 7: FREEMAN (85000 in chips)
+FREEMAN: posts the ante 2500
+ROYMAN: posts small blind 1500
+FREEMAN: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to GARZA [Kc Qh]
+Dealt to RUBEN [Td 6h]
+Dealt to GONZALEZ [5d 4d]
+Dealt to TAMAYO [6d 3h]
+Dealt to LYNCH [8h 4h]
+Dealt to ROYMAN [Qd Jh]
+Dealt to FREEMAN [9c 5c]
+GARZA: raises 5500 to 5500
+RUBEN: folds
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: calls 3000
+*** FLOP *** [8d 5h 7c]
+FREEMAN: checks
+GARZA: checks
+*** TURN *** [8d 5h 7c] [As]
+FREEMAN: checks
+GARZA: bets 6000
+FREEMAN: calls 6000
+*** RIVER *** [8d 5h 7c As] [7s]
+FREEMAN: checks
+GARZA: checks
+*** SUMMARY ***
+Board [8d 5h 7c As 7s]
+Seat 1: GARZA showed [Kc Qh]
+Seat 2: RUBEN showed [Td 6h]
+Seat 3: GONZALEZ showed [5d 4d]
+Seat 4: TAMAYO showed [6d 3h]
+Seat 5: LYNCH showed [8h 4h]
+Seat 6: ROYMAN showed [Qd Jh]
+Seat 7: FREEMAN showed [9c 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0081: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 13085s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: RUBEN (259500 in chips)
+Seat 2: GONZALEZ (135000 in chips)
+Seat 3: TAMAYO (55000 in chips)
+Seat 4: LYNCH (61500 in chips)
+Seat 5: ROYMAN (225500 in chips)
+Seat 6: FREEMAN (98000 in chips)
+Seat 7: GARZA (31500 in chips)
+GARZA: posts the ante 2500
+FREEMAN: posts small blind 1500
+GARZA: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to RUBEN [8h 2c]
+Dealt to GONZALEZ [6s 3d]
+Dealt to TAMAYO [6c 3s]
+Dealt to LYNCH [Td 4d]
+Dealt to ROYMAN [7s 6d]
+Dealt to FREEMAN [Kd 3h]
+Dealt to GARZA [5s 3c]
+RUBEN: folds
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: raises 9000 to 9000
+GARZA: folds
+*** SUMMARY ***
+Seat 1: RUBEN showed [8h 2c]
+Seat 2: GONZALEZ showed [6s 3d]
+Seat 3: TAMAYO showed [6c 3s]
+Seat 4: LYNCH showed [Td 4d]
+Seat 5: ROYMAN showed [7s 6d]
+Seat 6: FREEMAN showed [Kd 3h]
+Seat 7: GARZA showed [5s 3c]
+
+PokerStars Hand #QgEMbrF0a_U-0082: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 13153s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: GONZALEZ (135000 in chips)
+Seat 2: TAMAYO (55000 in chips)
+Seat 3: LYNCH (61500 in chips)
+Seat 4: ROYMAN (225500 in chips)
+Seat 5: FREEMAN (103000 in chips)
+Seat 6: GARZA (26500 in chips)
+Seat 7: RUBEN (259500 in chips)
+RUBEN: posts the ante 2500
+GARZA: posts small blind 1500
+RUBEN: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to GONZALEZ [7c 3s]
+Dealt to TAMAYO [Ks Qs]
+Dealt to LYNCH [Js 5c]
+Dealt to ROYMAN [Qd 3d]
+Dealt to FREEMAN [Ts 7h]
+Dealt to GARZA [8c 7d]
+Dealt to RUBEN [Qc 6c]
+GONZALEZ: folds
+TAMAYO: raises 5500 to 5500
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: calls 3000
+*** FLOP *** [4d Ac 8d]
+RUBEN: checks
+TAMAYO: bets 5000
+RUBEN: folds
+*** SUMMARY ***
+Board [4d Ac 8d]
+Seat 1: GONZALEZ showed [7c 3s]
+Seat 2: TAMAYO showed [Ks Qs]
+Seat 3: LYNCH showed [Js 5c]
+Seat 4: ROYMAN showed [Qd 3d]
+Seat 5: FREEMAN showed [Ts 7h]
+Seat 6: GARZA showed [8c 7d]
+Seat 7: RUBEN showed [Qc 6c]
+
+PokerStars Hand #QgEMbrF0a_U-0083: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 13236s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: TAMAYO (64500 in chips)
+Seat 2: LYNCH (61500 in chips)
+Seat 3: ROYMAN (225500 in chips)
+Seat 4: FREEMAN (103000 in chips)
+Seat 5: GARZA (25000 in chips)
+Seat 6: RUBEN (251500 in chips)
+Seat 7: GONZALEZ (135000 in chips)
+GONZALEZ: posts the ante 2500
+RUBEN: posts small blind 1500
+GONZALEZ: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to TAMAYO [9d 6c]
+Dealt to LYNCH [Jh 6d]
+Dealt to ROYMAN [Kc Qc]
+Dealt to FREEMAN [Ac Td]
+Dealt to GARZA [8h 3h]
+Dealt to GONZALEZ [Ks 5c]
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: raises 5500 to 5500
+FREEMAN: raises 16500 to 16500
+GARZA: folds
+RUBEN: folds
+GONZALEZ: folds
+ROYMAN: folds
+*** SUMMARY ***
+Seat 1: TAMAYO showed [9d 6c]
+Seat 2: LYNCH showed [Jh 6d]
+Seat 3: ROYMAN showed [Kc Qc]
+Seat 4: FREEMAN showed [Ac Td]
+Seat 5: GARZA showed [8h 3h]
+Seat 6: RUBEN
+Seat 7: GONZALEZ showed [Ks 5c]
+
+PokerStars Hand #QgEMbrF0a_U-0084: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 13327s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: LYNCH (61500 in chips)
+Seat 2: ROYMAN (220000 in chips)
+Seat 3: FREEMAN (115000 in chips)
+Seat 4: GARZA (25000 in chips)
+Seat 5: RUBEN (250000 in chips)
+Seat 6: GONZALEZ (130000 in chips)
+Seat 7: TAMAYO (64500 in chips)
+TAMAYO: posts the ante 2500
+GONZALEZ: posts small blind 1500
+TAMAYO: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to LYNCH [Kc 5s]
+Dealt to ROYMAN [4c 2c]
+Dealt to RUBEN [Kd 2d]
+Dealt to TAMAYO [Tc 9d]
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 5500 to 5500
+GONZALEZ: folds
+TAMAYO: calls 3000
+*** FLOP *** [7s Jh 5h]
+TAMAYO: checks
+RUBEN: bets 5000
+TAMAYO: calls 5000
+*** TURN *** [7s Jh 5h] [9s]
+TAMAYO: checks
+RUBEN: checks
+*** RIVER *** [7s Jh 5h 9s] [5c]
+TAMAYO: bets 12500
+RUBEN: folds
+*** SUMMARY ***
+Board [7s Jh 5h 9s 5c]
+Seat 1: LYNCH showed [Kc 5s]
+Seat 2: ROYMAN showed [4c 2c]
+Seat 3: FREEMAN
+Seat 4: GARZA
+Seat 5: RUBEN showed [Kd 2d]
+Seat 6: GONZALEZ
+Seat 7: TAMAYO showed [Tc 9d]
+
+PokerStars Hand #QgEMbrF0a_U-0085: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 13455s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: ROYMAN (220000 in chips)
+Seat 2: FREEMAN (115000 in chips)
+Seat 3: GARZA (25000 in chips)
+Seat 4: RUBEN (239500 in chips)
+Seat 5: GONZALEZ (128500 in chips)
+Seat 6: TAMAYO (76500 in chips)
+Seat 7: LYNCH (61500 in chips)
+LYNCH: posts the ante 2500
+TAMAYO: posts small blind 1500
+LYNCH: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to FREEMAN [Js 6c]
+Dealt to GARZA [Ts 9h]
+Dealt to RUBEN [Qs 7s]
+Dealt to GONZALEZ [9d 4c]
+Dealt to TAMAYO [Kh Kd]
+Dealt to LYNCH [Ad Qd]
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 5500 to 5500
+GONZALEZ: folds
+TAMAYO: raises 19000 to 19000
+LYNCH: calls 16500
+RUBEN: folds
+*** FLOP *** [5d 4h 9c]
+TAMAYO: bets 16000
+LYNCH: calls 16000
+*** TURN *** [5d 4h 9c] [8d]
+TAMAYO: bets 24000
+LYNCH: calls 24000 and is all-in
+*** RIVER *** [5d 4h 9c 8d] [Ac]
+*** SUMMARY ***
+Board [5d 4h 9c 8d Ac]
+Seat 1: ROYMAN
+Seat 2: FREEMAN showed [Js 6c]
+Seat 3: GARZA showed [Ts 9h]
+Seat 4: RUBEN showed [Qs 7s]
+Seat 5: GONZALEZ showed [9d 4c]
+Seat 6: TAMAYO showed [Kh Kd]
+Seat 7: LYNCH showed [Ad Qd]
+
+PokerStars Hand #QgEMbrF0a_U-0086: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/2500) - video 13718s
+Table 'champions' 9-max Seat #4 is the button
+Seat 1: FREEMAN (115000 in chips)
+Seat 2: GARZA (25000 in chips)
+Seat 3: RUBEN (234000 in chips)
+Seat 4: GONZALEZ (128500 in chips)
+Seat 5: LYNCH (138500 in chips)
+Seat 6: ROYMAN (220000 in chips)
+ROYMAN: posts the ante 2500
+LYNCH: posts small blind 1500
+ROYMAN: posts big blind 2500
+*** HOLE CARDS ***
+Dealt to FREEMAN [7c 6d]
+Dealt to GARZA [9s 4d]
+Dealt to RUBEN [Ah 5d]
+Dealt to LYNCH [Kd 9h]
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 5500 to 5500
+GONZALEZ: folds
+LYNCH: folds
+ROYMAN: folds
+*** SUMMARY ***
+Seat 1: FREEMAN showed [7c 6d]
+Seat 2: GARZA showed [9s 4d]
+Seat 3: RUBEN showed [Ah 5d]
+Seat 4: GONZALEZ
+Seat 5: LYNCH showed [Kd 9h]
+Seat 6: ROYMAN
+
+PokerStars Hand #QgEMbrF0a_U-0087: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 13776s
+Table 'champions' 9-max Seat #4 is the button
+Seat 1: GARZA (25000 in chips)
+Seat 2: RUBEN (240500 in chips)
+Seat 3: GONZALEZ (128500 in chips)
+Seat 4: LYNCH (137000 in chips)
+Seat 5: ROYMAN (215000 in chips)
+Seat 6: FREEMAN (115000 in chips)
+FREEMAN: posts the ante 3000
+ROYMAN: posts small blind 1500
+FREEMAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to GARZA [5h 3d]
+Dealt to RUBEN [Ad 6c]
+Dealt to GONZALEZ [Th 2s]
+Dealt to LYNCH [Ah 7d]
+Dealt to ROYMAN [Jd 6s]
+Dealt to FREEMAN [Ts 4c]
+GARZA: folds
+RUBEN: raises 6000 to 6000
+GONZALEZ: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+*** SUMMARY ***
+Seat 1: GARZA showed [5h 3d]
+Seat 2: RUBEN showed [Ad 6c]
+Seat 3: GONZALEZ showed [Th 2s]
+Seat 4: LYNCH showed [Ah 7d]
+Seat 5: ROYMAN showed [Jd 6s]
+Seat 6: FREEMAN showed [Ts 4c]
+
+PokerStars Hand #QgEMbrF0a_U-0088: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 13866s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: RUBEN (248000 in chips)
+Seat 2: GONZALEZ (128500 in chips)
+Seat 3: TAMAYO (60000 in chips)
+Seat 4: LYNCH (137000 in chips)
+Seat 5: ROYMAN (213500 in chips)
+Seat 6: FREEMAN (109000 in chips)
+Seat 7: GARZA (25000 in chips)
+GARZA: posts the ante 3000
+FREEMAN: posts small blind 1500
+GARZA: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RUBEN [Jh Td]
+Dealt to GONZALEZ [Js 4h]
+Dealt to TAMAYO [Qs 7c]
+Dealt to LYNCH [Kd 7d]
+Dealt to ROYMAN [Jd 5c]
+Dealt to FREEMAN [9c 2d]
+Dealt to GARZA [Ac 3d]
+RUBEN: raises 6500 to 6500
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: calls 3500
+*** FLOP *** [6c 4d 8d]
+GARZA: checks
+RUBEN: bets 15500
+GARZA: folds
+*** SUMMARY ***
+Board [6c 4d 8d]
+Seat 1: RUBEN showed [Jh Td]
+Seat 2: GONZALEZ showed [Js 4h]
+Seat 3: TAMAYO showed [Qs 7c]
+Seat 4: LYNCH showed [Kd 7d]
+Seat 5: ROYMAN showed [Jd 5c]
+Seat 6: FREEMAN showed [9c 2d]
+Seat 7: GARZA showed [Ac 3d]
+
+PokerStars Hand #QgEMbrF0a_U-0089: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 13951s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: GONZALEZ (128500 in chips)
+Seat 2: TAMAYO (60000 in chips)
+Seat 3: LYNCH (137000 in chips)
+Seat 4: ROYMAN (213500 in chips)
+Seat 5: FREEMAN (107500 in chips)
+Seat 6: GARZA (15500 in chips)
+Seat 7: RUBEN (259000 in chips)
+RUBEN: posts the ante 3000
+GARZA: posts small blind 1500
+RUBEN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to GONZALEZ [Ts 4h]
+Dealt to TAMAYO [Td 3h]
+Dealt to LYNCH [Jh 7h]
+Dealt to ROYMAN [8d 5h]
+Dealt to FREEMAN [Ac 6d]
+Dealt to GARZA [6c 5c]
+Dealt to RUBEN [Qs 7c]
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: raises 6500 to 6500
+GARZA: folds
+RUBEN: calls 3500
+*** FLOP *** [2d 9s 4c]
+RUBEN: checks
+FREEMAN: checks
+*** TURN *** [2d 9s 4c] [Ks]
+RUBEN: checks
+FREEMAN: bets 5500
+RUBEN: folds
+*** SUMMARY ***
+Board [2d 9s 4c Ks]
+Seat 1: GONZALEZ showed [Ts 4h]
+Seat 2: TAMAYO showed [Td 3h]
+Seat 3: LYNCH showed [Jh 7h]
+Seat 4: ROYMAN showed [8d 5h]
+Seat 5: FREEMAN showed [Ac 6d]
+Seat 6: GARZA showed [6c 5c]
+Seat 7: RUBEN showed [Qs 7c]
+
+PokerStars Hand #QgEMbrF0a_U-0090: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 14075s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: TAMAYO (60000 in chips)
+Seat 2: LYNCH (137000 in chips)
+Seat 3: ROYMAN (213500 in chips)
+Seat 4: FREEMAN (118500 in chips)
+Seat 5: GARZA (14000 in chips)
+Seat 6: RUBEN (249500 in chips)
+Seat 7: GONZALEZ (128500 in chips)
+GONZALEZ: posts the ante 3000
+RUBEN: posts small blind 1500
+GONZALEZ: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to TAMAYO [Ks 9h]
+Dealt to LYNCH [Ah 3s]
+Dealt to ROYMAN [4s 4h]
+Dealt to FREEMAN [As 7h]
+Dealt to GARZA [Jh 3d]
+Dealt to RUBEN [Jc 9c]
+Dealt to GONZALEZ [Th 6s]
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: raises 6000 to 6000
+FREEMAN: folds
+GARZA: folds
+RUBEN: calls 4500
+GONZALEZ: folds
+*** FLOP *** [Kc 3c 3h]
+RUBEN: checks
+ROYMAN: bets 7000
+RUBEN: calls 7000
+*** TURN *** [Kc 3c 3h] [6d]
+RUBEN: checks
+ROYMAN: checks
+*** RIVER *** [Kc 3c 3h 6d] [7d]
+RUBEN: bets 17500
+ROYMAN: calls 17500
+*** SUMMARY ***
+Board [Kc 3c 3h 6d 7d]
+Seat 1: TAMAYO showed [Ks 9h]
+Seat 2: LYNCH showed [Ah 3s]
+Seat 3: ROYMAN showed [4s 4h]
+Seat 4: FREEMAN showed [As 7h]
+Seat 5: GARZA showed [Jh 3d]
+Seat 6: RUBEN showed [Jc 9c]
+Seat 7: GONZALEZ showed [Th 6s]
+
+PokerStars Hand #QgEMbrF0a_U-0091: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 14237s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: LYNCH (137000 in chips)
+Seat 2: ROYMAN (250000 in chips)
+Seat 3: FREEMAN (118500 in chips)
+Seat 4: GARZA (14000 in chips)
+Seat 5: RUBEN (219000 in chips)
+Seat 6: GONZALEZ (122500 in chips)
+Seat 7: TAMAYO (60000 in chips)
+TAMAYO: posts the ante 3000
+GONZALEZ: posts small blind 1500
+TAMAYO: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to LYNCH [8d 3h]
+Dealt to ROYMAN [Qd 3c]
+Dealt to FREEMAN [Kh Td]
+Dealt to GARZA [Ah 7c]
+Dealt to RUBEN [Ad 4d]
+Dealt to GONZALEZ [As 6s]
+Dealt to TAMAYO [5d 4s]
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: raises 14000 to 14000 and is all-in
+RUBEN: raises 28000 to 28000
+GONZALEZ: folds
+TAMAYO: folds
+*** FLOP *** [6c Ac Qs]
+*** TURN *** [6c Ac Qs] [7h]
+*** SUMMARY ***
+Board [6c Ac Qs 7h]
+Seat 1: LYNCH showed [8d 3h]
+Seat 2: ROYMAN showed [Qd 3c]
+Seat 3: FREEMAN showed [Kh Td]
+Seat 4: GARZA showed [Ah 7c]
+Seat 5: RUBEN showed [Ad 4d]
+Seat 6: GONZALEZ showed [As 6s]
+Seat 7: TAMAYO showed [5d 4s]
+
+PokerStars Hand #QgEMbrF0a_U-0092: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 14361s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: ROYMAN (250000 in chips)
+Seat 2: FREEMAN (118500 in chips)
+Seat 3: GARZA (35500 in chips)
+Seat 4: RUBEN (205000 in chips)
+Seat 5: GONZALEZ (121000 in chips)
+Seat 6: TAMAYO (54000 in chips)
+Seat 7: LYNCH (137000 in chips)
+LYNCH: posts the ante 3000
+TAMAYO: posts small blind 1500
+LYNCH: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to ROYMAN [Ac 7c]
+Dealt to FREEMAN [9d 8h]
+Dealt to GARZA [Ks 4h]
+Dealt to RUBEN [Qh 7h]
+Dealt to GONZALEZ [As Qs]
+Dealt to TAMAYO [Jc 8d]
+Dealt to LYNCH [Ad 6s]
+ROYMAN: raises 8000 to 8000
+FREEMAN: folds
+GARZA: folds
+RUBEN: folds
+GONZALEZ: calls 8000
+TAMAYO: folds
+LYNCH: folds
+*** FLOP *** [2s 5s 4d]
+ROYMAN: bets 11000
+GONZALEZ: raises 113000 to 113000 and is all-in
+ROYMAN: folds
+*** SUMMARY ***
+Board [2s 5s 4d]
+Seat 1: ROYMAN showed [Ac 7c]
+Seat 2: FREEMAN showed [9d 8h]
+Seat 3: GARZA showed [Ks 4h]
+Seat 4: RUBEN showed [Qh 7h]
+Seat 5: GONZALEZ showed [As Qs]
+Seat 6: TAMAYO showed [Jc 8d]
+Seat 7: LYNCH showed [Ad 6s]
+
+PokerStars Hand #QgEMbrF0a_U-0093: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 14474s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: FREEMAN (118500 in chips)
+Seat 2: GARZA (35500 in chips)
+Seat 3: RUBEN (205000 in chips)
+Seat 4: KUMAR (60000 in chips)
+Seat 5: GONZALEZ (147500 in chips)
+Seat 6: TAMAYO (52500 in chips)
+Seat 7: LYNCH (131000 in chips)
+Seat 8: ROYMAN (231000 in chips)
+ROYMAN: posts the ante 3000
+LYNCH: posts small blind 1500
+ROYMAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to FREEMAN [Ah Kd]
+Dealt to GARZA [Qs Ts]
+Dealt to RUBEN [As 2c]
+Dealt to KUMAR [9h 4h]
+Dealt to GONZALEZ [7h 4s]
+Dealt to LYNCH [6c 4c]
+Dealt to ROYMAN [Ks Td]
+FREEMAN: raises 6500 to 6500
+GARZA: calls 6500
+RUBEN: folds
+KUMAR: folds
+GONZALEZ: folds
+TAMAYO: folds
+LYNCH: folds
+ROYMAN: calls 3500
+*** FLOP *** [2h 7c 9d]
+ROYMAN: checks
+FREEMAN: checks
+GARZA: checks
+*** TURN *** [2h 7c 9d] [Kh]
+ROYMAN: bets 7000
+FREEMAN: calls 7000
+GARZA: folds
+*** RIVER *** [2h 7c 9d Kh] [5d]
+ROYMAN: checks
+FREEMAN: bets 33000
+ROYMAN: calls 33000
+*** SUMMARY ***
+Board [2h 7c 9d Kh 5d]
+Seat 1: FREEMAN showed [Ah Kd]
+Seat 2: GARZA showed [Qs Ts]
+Seat 3: RUBEN showed [As 2c]
+Seat 4: KUMAR showed [9h 4h]
+Seat 5: GONZALEZ showed [7h 4s]
+Seat 6: TAMAYO
+Seat 7: LYNCH showed [6c 4c]
+Seat 8: ROYMAN showed [Ks Td]
+
+PokerStars Hand #QgEMbrF0a_U-0095: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 14757s
+Table 'champions' 9-max Seat #6 is the button
+Seat 1: RUBEN (205000 in chips)
+Seat 2: KUMAR (60000 in chips)
+Seat 3: GONZALEZ (147500 in chips)
+Seat 4: TAMAYO (52500 in chips)
+Seat 5: LYNCH (233000 in chips)
+Seat 6: ROYMAN (187500 in chips)
+Seat 7: FREEMAN (170000 in chips)
+Seat 8: GARZA (29000 in chips)
+GARZA: posts the ante 3000
+FREEMAN: posts small blind 1500
+GARZA: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RUBEN [6d 2d]
+Dealt to KUMAR [Qh Tc]
+Dealt to GONZALEZ [Qd 9h]
+Dealt to TAMAYO [Qc Jc]
+Dealt to LYNCH [Ts 7h]
+Dealt to ROYMAN [Kh Kc]
+Dealt to FREEMAN [6s 4c]
+Dealt to GARZA [3s 2s]
+RUBEN: folds
+KUMAR: raises 6000 to 6000
+GONZALEZ: folds
+TAMAYO: raises 52500 to 52500 and is all-in
+LYNCH: folds
+ROYMAN: raises 170000 to 170000
+FREEMAN: folds
+GARZA: folds
+KUMAR: folds
+*** FLOP *** [As 8s 8c]
+*** TURN *** [As 8s 8c] [8d]
+*** RIVER *** [As 8s 8c 8d] [4h]
+*** SUMMARY ***
+Board [As 8s 8c 8d 4h]
+Seat 1: RUBEN showed [6d 2d]
+Seat 2: KUMAR showed [Qh Tc]
+Seat 3: GONZALEZ showed [Qd 9h]
+Seat 4: TAMAYO showed [Qc Jc]
+Seat 5: LYNCH showed [Ts 7h]
+Seat 6: ROYMAN showed [Kh Kc]
+Seat 7: FREEMAN showed [6s 4c]
+Seat 8: GARZA showed [3s 2s]
+
+PokerStars Hand #QgEMbrF0a_U-0096: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 14877s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: KUMAR (54000 in chips)
+Seat 2: GONZALEZ (147500 in chips)
+Seat 3: LYNCH (233000 in chips)
+Seat 4: ROYMAN (253500 in chips)
+Seat 5: FREEMAN (168500 in chips)
+Seat 6: GARZA (23000 in chips)
+Seat 7: RUBEN (205000 in chips)
+RUBEN: posts the ante 3000
+GARZA: posts small blind 1500
+RUBEN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to KUMAR [Kc 9c]
+Dealt to GONZALEZ [Js 9h]
+Dealt to LYNCH [Jh 2s]
+Dealt to ROYMAN [Ks 5s]
+Dealt to FREEMAN [Kd Qs]
+Dealt to GARZA [7h 2c]
+Dealt to RUBEN [Jc 6s]
+KUMAR: raises 6000 to 6000
+GONZALEZ: folds
+LYNCH: folds
+ROYMAN: calls 6000
+FREEMAN: folds
+GARZA: folds
+RUBEN: folds
+*** FLOP *** [4d 5c 4c]
+KUMAR: bets 6000
+ROYMAN: folds
+*** SUMMARY ***
+Board [4d 5c 4c]
+Seat 1: KUMAR showed [Kc 9c]
+Seat 2: GONZALEZ showed [Js 9h]
+Seat 3: LYNCH showed [Jh 2s]
+Seat 4: ROYMAN showed [Ks 5s]
+Seat 5: FREEMAN showed [Kd Qs]
+Seat 6: GARZA showed [7h 2c]
+Seat 7: RUBEN showed [Jc 6s]
+
+PokerStars Hand #QgEMbrF0a_U-0097: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 14984s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: GONZALEZ (147500 in chips)
+Seat 2: LYNCH (233000 in chips)
+Seat 3: ROYMAN (247500 in chips)
+Seat 4: FREEMAN (168500 in chips)
+Seat 5: GARZA (21500 in chips)
+Seat 6: RUBEN (199000 in chips)
+Seat 7: KUMAR (67500 in chips)
+KUMAR: posts the ante 3000
+RUBEN: posts small blind 1500
+KUMAR: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to GONZALEZ [Jh 8d]
+Dealt to LYNCH [Kh 7c]
+Dealt to ROYMAN [Kc 3s]
+Dealt to FREEMAN [7s 4d]
+Dealt to GARZA [8h 6d]
+Dealt to RUBEN [Qs 5c]
+Dealt to KUMAR [Tc 9s]
+GONZALEZ: folds
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: calls 1500
+KUMAR: checks
+*** FLOP *** [8s 5h 6c]
+RUBEN: checks
+KUMAR: checks
+*** TURN *** [8s 5h 6c] [Ts]
+RUBEN: bets 3000
+KUMAR: raises 61500 to 61500 and is all-in
+RUBEN: folds
+*** SUMMARY ***
+Board [8s 5h 6c Ts]
+Seat 1: GONZALEZ showed [Jh 8d]
+Seat 2: LYNCH showed [Kh 7c]
+Seat 3: ROYMAN showed [Kc 3s]
+Seat 4: FREEMAN showed [7s 4d]
+Seat 5: GARZA showed [8h 6d]
+Seat 6: RUBEN showed [Qs 5c]
+Seat 7: KUMAR showed [Tc 9s]
+
+PokerStars Hand #QgEMbrF0a_U-0098: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 15095s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: LYNCH (233000 in chips)
+Seat 2: ROYMAN (247500 in chips)
+Seat 3: FREEMAN (168500 in chips)
+Seat 4: GARZA (21500 in chips)
+Seat 5: RUBEN (193000 in chips)
+Seat 6: KUMAR (73500 in chips)
+Seat 7: GONZALEZ (147500 in chips)
+GONZALEZ: posts the ante 3000
+KUMAR: posts small blind 1500
+GONZALEZ: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to LYNCH [Js 9s]
+Dealt to ROYMAN [8s 5d]
+Dealt to GARZA [5h 2c]
+Dealt to RUBEN [Qd Tc]
+Dealt to KUMAR [Jc Td]
+Dealt to GONZALEZ [Jh 8h]
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+RUBEN: raises 6000 to 6000
+KUMAR: calls 4500
+GONZALEZ: calls 3000
+*** FLOP *** [7h Qh 4h]
+KUMAR: checks
+GONZALEZ: bets 13000
+RUBEN: calls 13000
+KUMAR: folds
+*** TURN *** [7h Qh 4h] [Ks]
+GONZALEZ: bets 34000
+RUBEN: folds
+*** SUMMARY ***
+Board [7h Qh 4h Ks]
+Seat 1: LYNCH showed [Js 9s]
+Seat 2: ROYMAN showed [8s 5d]
+Seat 3: FREEMAN
+Seat 4: GARZA showed [5h 2c]
+Seat 5: RUBEN showed [Qd Tc]
+Seat 6: KUMAR showed [Jc Td]
+Seat 7: GONZALEZ showed [Jh 8h]
+
+PokerStars Hand #QgEMbrF0a_U-0099: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 15244s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: ROYMAN (247500 in chips)
+Seat 2: FREEMAN (168500 in chips)
+Seat 3: GARZA (21500 in chips)
+Seat 4: RUBEN (174000 in chips)
+Seat 5: KUMAR (67500 in chips)
+Seat 6: GONZALEZ (172500 in chips)
+Seat 7: LYNCH (233000 in chips)
+LYNCH: posts the ante 3000
+GONZALEZ: posts small blind 1500
+LYNCH: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to ROYMAN [9h 5s]
+Dealt to FREEMAN [8s 8d]
+Dealt to GARZA [9c 2d]
+Dealt to RUBEN [7c 3d]
+Dealt to KUMAR [Jd 6d]
+Dealt to GONZALEZ [Kd 7s]
+ROYMAN: folds
+FREEMAN: raises 6500 to 6500
+GARZA: folds
+RUBEN: folds
+KUMAR: calls 6500
+GONZALEZ: folds
+LYNCH: folds
+*** FLOP *** [As Kc Ad]
+FREEMAN: bets 4000
+KUMAR: calls 4000
+*** TURN *** [As Kc Ad] [6c]
+FREEMAN: checks
+KUMAR: checks
+*** RIVER *** [As Kc Ad 6c] [Ts]
+FREEMAN: checks
+KUMAR: checks
+*** SUMMARY ***
+Board [As Kc Ad 6c Ts]
+Seat 1: ROYMAN showed [9h 5s]
+Seat 2: FREEMAN showed [8s 8d]
+Seat 3: GARZA showed [9c 2d]
+Seat 4: RUBEN showed [7c 3d]
+Seat 5: KUMAR showed [Jd 6d]
+Seat 6: GONZALEZ showed [Kd 7s]
+Seat 7: LYNCH
+
+PokerStars Hand #QgEMbrF0a_U-0100: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 15372s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: FREEMAN (186500 in chips)
+Seat 2: GARZA (21500 in chips)
+Seat 3: RUBEN (174000 in chips)
+Seat 4: KUMAR (57000 in chips)
+Seat 5: GONZALEZ (171000 in chips)
+Seat 6: LYNCH (227000 in chips)
+Seat 7: ROYMAN (247500 in chips)
+ROYMAN: posts the ante 3000
+LYNCH: posts small blind 1500
+ROYMAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to FREEMAN [Kd 4s]
+Dealt to KUMAR [As Ad]
+Dealt to GONZALEZ [9h 9c]
+Dealt to LYNCH [Kh Kc]
+Dealt to ROYMAN [8s 5d]
+FREEMAN: folds
+GARZA: folds
+RUBEN: folds
+KUMAR: raises 6000 to 6000
+GONZALEZ: raises 20000 to 20000
+LYNCH: raises 61500 to 61500
+ROYMAN: folds
+KUMAR: calls 51000 and is all-in
+GONZALEZ: folds
+*** FLOP *** [Qs 4c 5h]
+*** TURN *** [Qs 4c 5h] [3d]
+*** RIVER *** [Qs 4c 5h 3d] [Qd]
+*** SUMMARY ***
+Board [Qs 4c 5h 3d Qd]
+Seat 1: FREEMAN showed [Kd 4s]
+Seat 2: GARZA
+Seat 3: RUBEN
+Seat 4: KUMAR showed [As Ad]
+Seat 5: GONZALEZ showed [9h 9c]
+Seat 6: LYNCH showed [Kh Kc]
+Seat 7: ROYMAN showed [8s 5d]
+
+PokerStars Hand #QgEMbrF0a_U-0101: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 15531s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: GARZA (21500 in chips)
+Seat 2: RUBEN (174000 in chips)
+Seat 3: KUMAR (140000 in chips)
+Seat 4: GONZALEZ (151000 in chips)
+Seat 5: LYNCH (170000 in chips)
+Seat 6: ROYMAN (241500 in chips)
+Seat 7: FREEMAN (186500 in chips)
+FREEMAN: posts the ante 3000
+ROYMAN: posts small blind 1500
+FREEMAN: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to GARZA [7s 6h]
+Dealt to KUMAR [Qh 4s]
+Dealt to GONZALEZ [7h 4c]
+Dealt to LYNCH [Jc 8h]
+Dealt to ROYMAN [5c 2h]
+Dealt to FREEMAN [Ac Kd]
+GARZA: folds
+RUBEN: folds
+KUMAR: folds
+GONZALEZ: folds
+LYNCH: folds
+ROYMAN: calls 1500
+FREEMAN: raises 10000 to 10000
+ROYMAN: folds
+*** SUMMARY ***
+Seat 1: GARZA showed [7s 6h]
+Seat 2: RUBEN
+Seat 3: KUMAR showed [Qh 4s]
+Seat 4: GONZALEZ showed [7h 4c]
+Seat 5: LYNCH showed [Jc 8h]
+Seat 6: ROYMAN showed [5c 2h]
+Seat 7: FREEMAN showed [Ac Kd]
+
+PokerStars Hand #QgEMbrF0a_U-0102: Tournament #1, Texas Poker Open | $1M GTD Main Event | Day 1D | Champions Club Texas - Level I (1500/3000) - video 15619s
+Table 'champions' 9-max Seat #5 is the button
+Seat 1: RUBEN (174000 in chips)
+Seat 2: KUMAR (140000 in chips)
+Seat 3: GONZALEZ (151000 in chips)
+Seat 4: LYNCH (170000 in chips)
+Seat 5: ROYMAN (238500 in chips)
+Seat 6: FREEMAN (189500 in chips)
+Seat 7: GARZA (21500 in chips)
+GARZA: posts the ante 3000
+FREEMAN: posts small blind 1500
+GARZA: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RUBEN [Th 2d]
+Dealt to KUMAR [9s 9d]
+Dealt to GONZALEZ [Qh Tc]
+Dealt to LYNCH [Kd 8s]
+RUBEN: folds
+KUMAR: raises 6000 to 6000
+GONZALEZ: calls 6000
+LYNCH: folds
+ROYMAN: folds
+FREEMAN: folds
+GARZA: folds
+*** FLOP *** [5s 6s 2s]
+KUMAR: bets 20000
+GONZALEZ: folds
+*** SUMMARY ***
+Board [5s 6s 2s]
+Seat 1: RUBEN showed [Th 2d]
+Seat 2: KUMAR showed [9s 9d]
+Seat 3: GONZALEZ showed [Qh Tc]
+Seat 4: LYNCH showed [Kd 8s]
+Seat 5: ROYMAN
+Seat 6: FREEMAN
+Seat 7: GARZA
+
