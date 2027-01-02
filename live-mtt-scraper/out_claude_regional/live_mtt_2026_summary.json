@@ -1,50 +1,49 @@
 {
- "updated": "2027-01-02T08:05:33-07:00",
+ "updated": "2027-01-02T08:30:26-07:00",
  "batch": "2026 live NLH MTT, 5 calibrated channels",
  "queue_streams": 47,
  "queue_hours": 233.89,
  "status_counts": {
-  "done": 42,
+  "done": 43,
   "extracting": 1,
   "downloaded": 1,
-  "downloading": 1,
   "pending": 2
  },
  "overall": {
-  "streams_done": 42,
-  "hours_scraped": 201.77,
-  "hands_exported": 3853,
-  "hands_parsed_ok": 3853,
-  "headers_ok": 3853,
+  "streams_done": 43,
+  "hours_scraped": 205.8,
+  "hands_exported": 3981,
+  "hands_parsed_ok": 3981,
+  "headers_ok": 3981,
   "parser_crashes": 0,
   "hands_with_duplicate_cards": 0,
   "hands_with_button_seat_0": 0,
   "hands_with_placeholder_blind_seat": 0,
-  "hands_per_video_hour": 19.1,
+  "hands_per_video_hour": 19.34,
   "streets": {
-   "flop": 1919,
-   "turn": 1265,
-   "river": 805,
-   "preflop_only": 1934
+   "flop": 1987,
+   "turn": 1323,
+   "river": 840,
+   "preflop_only": 1994
   },
   "vpip": {
-   "player_hands": 20871,
-   "vpip": 6047,
-   "pct": 29.0
+   "player_hands": 21507,
+   "vpip": 6254,
+   "pct": 29.1
   },
   "rfi": {
-   "opps": 12262,
-   "raises": 4602,
-   "pct": 37.5
+   "opps": 12643,
+   "raises": 4708,
+   "pct": 37.2
   },
   "threebet_vs_rfi": {
-   "opps": 8127,
-   "threebets": 594,
-   "pct": 7.3
+   "opps": 8270,
+   "threebets": 611,
+   "pct": 7.4
   },
   "flop_cbet": {
-   "opps": 1531,
-   "cbets": 1082,
+   "opps": 1570,
+   "cbets": 1110,
    "pct": 70.7
   }
  },
@@ -52,77 +51,77 @@
   "live_mtt_low_mid": {
    "streams_done": 35,
    "hours_scraped": 159.64,
-   "hands_exported": 2909,
-   "hands_parsed_ok": 2909,
-   "headers_ok": 2909,
+   "hands_exported": 2950,
+   "hands_parsed_ok": 2950,
+   "headers_ok": 2950,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 18.22,
+   "hands_per_video_hour": 18.48,
    "streets": {
-    "flop": 1440,
-    "turn": 961,
-    "river": 632,
-    "preflop_only": 1469
+    "flop": 1476,
+    "turn": 994,
+    "river": 648,
+    "preflop_only": 1474
    },
    "vpip": {
-    "player_hands": 16521,
-    "vpip": 4616,
-    "pct": 27.9
+    "player_hands": 16783,
+    "vpip": 4711,
+    "pct": 28.1
    },
    "rfi": {
-    "opps": 9622,
-    "raises": 3502,
-    "pct": 36.4
+    "opps": 9743,
+    "raises": 3508,
+    "pct": 36.0
    },
    "threebet_vs_rfi": {
-    "opps": 6545,
-    "threebets": 462,
-    "pct": 7.1
+    "opps": 6570,
+    "threebets": 463,
+    "pct": 7.0
    },
    "flop_cbet": {
-    "opps": 1093,
-    "cbets": 772,
-    "pct": 70.6
+    "opps": 1098,
+    "cbets": 774,
+    "pct": 70.5
    }
   },
   "live_mtt_main": {
-   "streams_done": 2,
-   "hours_scraped": 10.83,
-   "hands_exported": 303,
-   "hands_parsed_ok": 303,
-   "headers_ok": 303,
+   "streams_done": 3,
+   "hours_scraped": 14.86,
+   "hands_exported": 390,
+   "hands_parsed_ok": 390,
+   "headers_ok": 390,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 27.98,
+   "hands_per_video_hour": 26.25,
    "streets": {
-    "preflop_only": 155,
-    "flop": 148,
-    "turn": 91,
-    "river": 62
+    "preflop_only": 210,
+    "flop": 180,
+    "turn": 116,
+    "river": 81
    },
    "vpip": {
-    "player_hands": 1050,
-    "vpip": 440,
-    "pct": 41.9
+    "player_hands": 1424,
+    "vpip": 552,
+    "pct": 38.8
    },
    "rfi": {
-    "opps": 728,
-    "raises": 378,
-    "pct": 51.9
+    "opps": 988,
+    "raises": 478,
+    "pct": 48.4
    },
    "threebet_vs_rfi": {
-    "opps": 389,
-    "threebets": 34,
-    "pct": 8.7
+    "opps": 507,
+    "threebets": 50,
+    "pct": 9.9
    },
    "flop_cbet": {
-    "opps": 140,
-    "cbets": 96,
-    "pct": 68.6
+    "opps": 174,
+    "cbets": 122,
+    "pct": 70.1
    }
   },
   "unknown_buyin": {
@@ -242,79 +241,79 @@
    }
   },
   "VenetianPokerLive": {
-   "streams_done": 5,
-   "hours_scraped": 27.64,
-   "hands_exported": 674,
-   "hands_parsed_ok": 674,
-   "headers_ok": 674,
+   "streams_done": 6,
+   "hours_scraped": 31.67,
+   "hands_exported": 761,
+   "hands_parsed_ok": 761,
+   "headers_ok": 761,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 24.38,
+   "hands_per_video_hour": 24.03,
    "streets": {
-    "preflop_only": 344,
-    "flop": 330,
-    "turn": 225,
-    "river": 152
+    "preflop_only": 399,
+    "flop": 362,
+    "turn": 250,
+    "river": 171
    },
    "vpip": {
-    "player_hands": 2505,
-    "vpip": 955,
-    "pct": 38.1
+    "player_hands": 2879,
+    "vpip": 1067,
+    "pct": 37.1
    },
    "rfi": {
-    "opps": 1711,
-    "raises": 806,
-    "pct": 47.1
+    "opps": 1971,
+    "raises": 906,
+    "pct": 46.0
    },
    "threebet_vs_rfi": {
-    "opps": 877,
-    "threebets": 85,
-    "pct": 9.7
+    "opps": 995,
+    "threebets": 101,
+    "pct": 10.2
    },
    "flop_cbet": {
-    "opps": 295,
-    "cbets": 197,
-    "pct": 66.8
+    "opps": 329,
+    "cbets": 223,
+    "pct": 67.8
    }
   },
   "bestbetLIVE": {
    "streams_done": 19,
    "hours_scraped": 107.78,
-   "hands_exported": 1934,
-   "hands_parsed_ok": 1934,
-   "headers_ok": 1934,
+   "hands_exported": 1975,
+   "hands_parsed_ok": 1975,
+   "headers_ok": 1975,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
    "hands_with_button_seat_0": 0,
    "hands_with_placeholder_blind_seat": 0,
-   "hands_per_video_hour": 17.94,
+   "hands_per_video_hour": 18.32,
    "streets": {
-    "preflop_only": 983,
-    "flop": 951,
-    "turn": 597,
-    "river": 312
+    "preflop_only": 988,
+    "flop": 987,
+    "turn": 630,
+    "river": 328
    },
    "vpip": {
-    "player_hands": 10884,
-    "vpip": 3036,
-    "pct": 27.9
+    "player_hands": 11146,
+    "vpip": 3131,
+    "pct": 28.1
    },
    "rfi": {
-    "opps": 6149,
-    "raises": 2156,
-    "pct": 35.1
+    "opps": 6270,
+    "raises": 2162,
+    "pct": 34.5
    },
    "threebet_vs_rfi": {
-    "opps": 4192,
-    "threebets": 262,
+    "opps": 4217,
+    "threebets": 263,
     "pct": 6.2
    },
    "flop_cbet": {
-    "opps": 735,
-    "cbets": 535,
-    "pct": 72.8
+    "opps": 740,
+    "cbets": 537,
+    "pct": 72.6
    }
   }
  },
@@ -1432,14 +1431,14 @@
    "tier": "live_mtt_low_mid",
    "title": "Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026",
    "hours": 2.96,
-   "hands_exported": 13,
-   "hands_parsed_ok": 13,
+   "hands_exported": 54,
+   "hands_parsed_ok": 54,
    "parser_crashes": 0,
    "hands_with_duplicate_cards": 0,
-   "vpip_pct": 38.3,
-   "rfi_pct": 6.2,
-   "threebet_pct": 0.0,
-   "flop_cbet_pct": 0.0,
+   "vpip_pct": 36.7,
+   "rfi_pct": 5.2,
+   "threebet_pct": 3.4,
+   "flop_cbet_pct": 28.6,
    "card_rank_counts": {
     "2": 1309,
     "3": 2091,
@@ -1586,6 +1585,38 @@
    "tch_rank_check": null
   },
   {
+   "seq": 41,
+   "video_id": "Vi2ehOlHR_I",
+   "channel": "VenetianPokerLive",
+   "tier": "live_mtt_main",
+   "title": "PGT Venetian High Roller Final Table Headlined by Shannon Shorr & Danny Wong",
+   "hours": 4.03,
+   "hands_exported": 87,
+   "hands_parsed_ok": 87,
+   "parser_crashes": 0,
+   "hands_with_duplicate_cards": 0,
+   "vpip_pct": 29.9,
+   "rfi_pct": 38.5,
+   "threebet_pct": 13.6,
+   "flop_cbet_pct": 76.5,
+   "card_rank_counts": {
+    "2": 1665,
+    "3": 2191,
+    "4": 1814,
+    "5": 1617,
+    "6": 1891,
+    "7": 2615,
+    "8": 2790,
+    "9": 2710,
+    "A": 3320,
+    "J": 4226,
+    "K": 4520,
+    "Q": 3205,
+    "T": 3102
+   },
+   "tch_rank_check": null
+  },
+  {
    "seq": 42,
    "video_id": "tXlFnoy6wrg",
    "channel": "VenetianPokerLive",
@@ -1651,9 +1682,9 @@
   }
  ],
  "failed": [],
- "total_streams_done": 42,
- "hours_scraped": 201.77,
- "hands_exported": 3853,
- "hands_parsed": 3853,
+ "total_streams_done": 43,
+ "hours_scraped": 205.8,
+ "hands_exported": 3981,
+ "hands_parsed": 3981,
  "duplicate_card_count": 0
 }

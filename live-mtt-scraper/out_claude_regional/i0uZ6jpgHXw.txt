@@ -1,4 +1,457 @@
-PokerStars Hand #i0uZ6jpgHXw-0001: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (200/400) - video 2341s
+PokerStars Hand #i0uZ6jpgHXw-0001: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 852s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: JAMES (20000 in chips)
+Seat 2: RODNEY (20000 in chips)
+Seat 3: JOCK (10000 in chips)
+Seat 4: ADAM (10000 in chips)
+Seat 5: GOE (20000 in chips)
+Seat 6: ROD (20000 in chips)
+Seat 7: JOSHUA (5000 in chips)
+Seat 8: WILL (10000 in chips)
+JOSHUA: posts small blind 100
+WILL: posts big blind 200
+*** HOLE CARDS ***
+Dealt to JAMES [8c 7h]
+Dealt to RODNEY [As Kh]
+Dealt to JOCK [Ks 3d]
+Dealt to ADAM [Ah Ad]
+Dealt to GOE [Jh 6d]
+Dealt to ROD [9c 5d]
+Dealt to JOSHUA [Qc 9h]
+Dealt to WILL [Ac 3c]
+JAMES: folds
+RODNEY: calls 200
+JOCK: folds
+ADAM: calls 200
+GOE: folds
+ROD: folds
+JOSHUA: calls 100
+WILL: raises 600 to 600
+RODNEY: calls 400
+ADAM: calls 400
+JOSHUA: calls 400
+*** FLOP *** [Js Td 4c]
+JOSHUA: checks
+WILL: checks
+RODNEY: checks
+ADAM: checks
+*** TURN *** [Js Td 4c] [4s]
+JOSHUA: checks
+WILL: checks
+RODNEY: bets 600
+ADAM: calls 600
+JOSHUA: calls 600
+WILL: folds
+JOSHUA: checks
+RODNEY: checks
+*** SUMMARY ***
+Board [Js Td 4c 4s]
+Seat 1: JAMES showed [8c 7h]
+Seat 2: RODNEY showed [As Kh]
+Seat 3: JOCK showed [Ks 3d]
+Seat 4: ADAM showed [Ah Ad]
+Seat 5: GOE showed [Jh 6d]
+Seat 6: ROD showed [9c 5d]
+Seat 7: JOSHUA showed [Qc 9h]
+Seat 8: WILL showed [Ac 3c]
+
+PokerStars Hand #i0uZ6jpgHXw-0002: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 961s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: RODNEY (18800 in chips)
+Seat 2: JOCK (10000 in chips)
+Seat 3: ADAM (13000 in chips)
+Seat 4: GOE (20000 in chips)
+Seat 5: ROD (20000 in chips)
+Seat 6: JOSHUA (3800 in chips)
+Seat 7: WILL (9400 in chips)
+Seat 8: JAMES (20000 in chips)
+WILL: posts small blind 100
+JAMES: posts big blind 200
+*** HOLE CARDS ***
+Dealt to ADAM [Td 9c]
+Dealt to ROD [Th 2s]
+Dealt to JOSHUA [9d 6s]
+Dealt to WILL [Ah Qh]
+Dealt to JAMES [8s 4d]
+RODNEY: folds
+JOCK: folds
+ADAM: folds
+GOE: folds
+ROD: folds
+JOSHUA: calls 200
+WILL: raises 600 to 600
+JAMES: folds
+JOSHUA: calls 400
+*** FLOP *** [7s 9s Kd]
+WILL: checks
+JOSHUA: bets 1000
+WILL: calls 1000
+*** TURN *** [7s 9s Kd] [3h]
+WILL: checks
+JOSHUA: bets 2000
+WILL: calls 2000
+*** SUMMARY ***
+Board [7s 9s Kd 3h]
+Seat 1: RODNEY
+Seat 2: JOCK
+Seat 3: ADAM showed [Td 9c]
+Seat 4: GOE
+Seat 5: ROD showed [Th 2s]
+Seat 6: JOSHUA showed [9d 6s]
+Seat 7: WILL showed [Ah Qh]
+Seat 8: JAMES showed [8s 4d]
+
+PokerStars Hand #i0uZ6jpgHXw-0003: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 1059s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: JOCK (10000 in chips)
+Seat 2: ADAM (13000 in chips)
+Seat 3: GOE (20000 in chips)
+Seat 4: ROD (20000 in chips)
+Seat 5: JOSHUA (7600 in chips)
+Seat 6: WILL (5800 in chips)
+Seat 7: JAMES (19800 in chips)
+Seat 8: RODNEY (18800 in chips)
+JAMES: posts small blind 100
+RODNEY: posts big blind 200
+*** HOLE CARDS ***
+Dealt to JOCK [4h 2c]
+Dealt to ADAM [7d 6c]
+Dealt to ROD [9h 7h]
+Dealt to JOSHUA [Qd 6h]
+Dealt to WILL [8d 4c]
+Dealt to JAMES [Kd 8c]
+Dealt to RODNEY [Jh Tc]
+JOCK: folds
+ADAM: folds
+GOE: folds
+ROD: calls 200
+JOSHUA: calls 200
+WILL: folds
+JAMES: calls 100
+RODNEY: checks
+*** FLOP *** [7c 5c Qs]
+JAMES: checks
+RODNEY: checks
+ROD: bets 600
+JOSHUA: raises 1500 to 1500
+JAMES: folds
+RODNEY: folds
+ROD: folds
+*** SUMMARY ***
+Board [7c 5c Qs]
+Seat 1: JOCK showed [4h 2c]
+Seat 2: ADAM showed [7d 6c]
+Seat 3: GOE
+Seat 4: ROD showed [9h 7h]
+Seat 5: JOSHUA showed [Qd 6h]
+Seat 6: WILL showed [8d 4c]
+Seat 7: JAMES showed [Kd 8c]
+Seat 8: RODNEY showed [Jh Tc]
+
+PokerStars Hand #i0uZ6jpgHXw-0004: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 1133s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: ADAM (13000 in chips)
+Seat 2: GOE (20000 in chips)
+Seat 3: ROD (19200 in chips)
+Seat 4: JOSHUA (8800 in chips)
+Seat 5: WILL (5800 in chips)
+Seat 6: JAMES (19600 in chips)
+Seat 7: RODNEY (18600 in chips)
+Seat 8: JOCK (10000 in chips)
+RODNEY: posts small blind 100
+JOCK: posts big blind 200
+*** HOLE CARDS ***
+Dealt to ADAM [8d 6h]
+Dealt to GOE [Kh 6c]
+Dealt to ROD [Jc Ts]
+Dealt to JOSHUA [3s 3c]
+Dealt to JAMES [Qc 4d]
+Dealt to RODNEY [Th 6s]
+Dealt to JOCK [Ks 5d]
+ADAM: folds
+GOE: folds
+ROD: calls 200
+JOSHUA: calls 200
+WILL: folds
+JAMES: folds
+RODNEY: calls 100
+JOCK: checks
+*** FLOP *** [9d Tc Kc]
+RODNEY: checks
+JOCK: bets 400
+ROD: calls 400
+JOSHUA: folds
+RODNEY: calls 400
+*** TURN *** [9d Tc Kc] [9h]
+RODNEY: checks
+JOCK: checks
+ROD: checks
+JOCK: bets 1000
+ROD: folds
+RODNEY: calls 1000
+*** RIVER *** [9d Tc Kc 9h] [Js]
+*** SUMMARY ***
+Board [9d Tc Kc 9h Js]
+Seat 1: ADAM showed [8d 6h]
+Seat 2: GOE showed [Kh 6c]
+Seat 3: ROD showed [Jc Ts]
+Seat 4: JOSHUA showed [3s 3c]
+Seat 5: WILL
+Seat 6: JAMES showed [Qc 4d]
+Seat 7: RODNEY showed [Th 6s]
+Seat 8: JOCK showed [Ks 5d]
+
+PokerStars Hand #i0uZ6jpgHXw-0005: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 1231s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: GOE (20000 in chips)
+Seat 2: ROD (18600 in chips)
+Seat 3: JOSHUA (8600 in chips)
+Seat 4: WILL (5800 in chips)
+Seat 5: JAMES (19600 in chips)
+Seat 6: RODNEY (17000 in chips)
+Seat 7: JOCK (12400 in chips)
+Seat 8: ADAM (13000 in chips)
+JOCK: posts small blind 100
+ADAM: posts big blind 200
+*** HOLE CARDS ***
+Dealt to GOE [5h 3c]
+Dealt to ROD [Td 8h]
+Dealt to JOSHUA [4d 2h]
+Dealt to WILL [Ah 6c]
+Dealt to JAMES [8s 4s]
+Dealt to RODNEY [Jd 4h]
+Dealt to JOCK [8c 3h]
+Dealt to ADAM [Qd 9c]
+GOE: folds
+ROD: folds
+JOSHUA: folds
+WILL: calls 200
+JAMES: calls 200
+RODNEY: folds
+JOCK: calls 100
+ADAM: checks
+*** FLOP *** [Js 8d Qc]
+JOCK: checks
+ADAM: bets 400
+WILL: folds
+JAMES: folds
+JOCK: calls 400
+*** TURN *** [Js 8d Qc] [As]
+JOCK: checks
+ADAM: bets 1000
+JOCK: folds
+*** RIVER *** [Js 8d Qc As] [Tc]
+*** SUMMARY ***
+Board [Js 8d Qc As Tc]
+Seat 1: GOE showed [5h 3c]
+Seat 2: ROD showed [Td 8h]
+Seat 3: JOSHUA showed [4d 2h]
+Seat 4: WILL showed [Ah 6c]
+Seat 5: JAMES showed [8s 4s]
+Seat 6: RODNEY showed [Jd 4h]
+Seat 7: JOCK showed [8c 3h]
+Seat 8: ADAM showed [Qd 9c]
+
+PokerStars Hand #i0uZ6jpgHXw-0006: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 1303s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: ROD (18600 in chips)
+Seat 2: JOSHUA (8600 in chips)
+Seat 3: WILL (5600 in chips)
+Seat 4: JAMES (19400 in chips)
+Seat 5: RODNEY (17000 in chips)
+Seat 6: JOCK (11800 in chips)
+Seat 7: ADAM (14000 in chips)
+Seat 8: GOE (20000 in chips)
+ADAM: posts small blind 100
+GOE: posts big blind 200
+*** HOLE CARDS ***
+Dealt to ROD [Qs Jc]
+Dealt to JOSHUA [Ah 7d]
+Dealt to JAMES [3s 2s]
+Dealt to RODNEY [4d 2h]
+Dealt to ADAM [Kc Ts]
+Dealt to GOE [Ks Qc]
+ROD: calls 200
+JOSHUA: calls 200
+WILL: folds
+JAMES: calls 200
+RODNEY: folds
+JOCK: folds
+ADAM: folds
+GOE: raises 1500 to 1500
+ROD: folds
+JOSHUA: folds
+JAMES: folds
+*** SUMMARY ***
+Seat 1: ROD showed [Qs Jc]
+Seat 2: JOSHUA showed [Ah 7d]
+Seat 3: WILL
+Seat 4: JAMES showed [3s 2s]
+Seat 5: RODNEY showed [4d 2h]
+Seat 6: JOCK
+Seat 7: ADAM showed [Kc Ts]
+Seat 8: GOE showed [Ks Qc]
+
+PokerStars Hand #i0uZ6jpgHXw-0007: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 1641s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: RODNEY (16400 in chips)
+Seat 2: JOCK (11800 in chips)
+Seat 3: ADAM (13700 in chips)
+Seat 4: GOE (20100 in chips)
+Seat 5: ROD (18600 in chips)
+Seat 6: JOSHUA (8000 in chips)
+Seat 7: WILL (6000 in chips)
+Seat 8: JAMES (20400 in chips)
+WILL: posts small blind 100
+JAMES: posts big blind 200
+*** HOLE CARDS ***
+Dealt to RODNEY [8s 8c]
+Dealt to ADAM [Ac 6d]
+Dealt to GOE [Qd 8h]
+Dealt to ROD [9h 2c]
+Dealt to JOSHUA [3s 3h]
+Dealt to WILL [Kc 7c]
+Dealt to JAMES [Th 7d]
+RODNEY: calls 200
+JOCK: folds
+ADAM: calls 200
+GOE: calls 200
+ROD: folds
+JOSHUA: calls 200
+WILL: calls 100
+JAMES: checks
+*** FLOP *** [Jh Jd 2s]
+WILL: checks
+JAMES: checks
+RODNEY: checks
+ADAM: checks
+GOE: checks
+JOSHUA: checks
+*** TURN *** [Jh Jd 2s] [5c]
+WILL: checks
+JAMES: checks
+RODNEY: bets 200
+ADAM: calls 200
+GOE: folds
+JOSHUA: calls 200
+WILL: folds
+JAMES: folds
+RODNEY: raises 700 to 700
+ADAM: folds
+JOSHUA: folds
+*** SUMMARY ***
+Board [Jh Jd 2s 5c]
+Seat 1: RODNEY showed [8s 8c]
+Seat 2: JOCK
+Seat 3: ADAM showed [Ac 6d]
+Seat 4: GOE showed [Qd 8h]
+Seat 5: ROD showed [9h 2c]
+Seat 6: JOSHUA showed [3s 3h]
+Seat 7: WILL showed [Kc 7c]
+Seat 8: JAMES showed [Th 7d]
+
+PokerStars Hand #i0uZ6jpgHXw-0008: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (100/200) - video 1730s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: JOCK (11800 in chips)
+Seat 2: ADAM (13300 in chips)
+Seat 3: GOE (19900 in chips)
+Seat 4: ROD (18600 in chips)
+Seat 5: JOSHUA (7600 in chips)
+Seat 6: WILL (5800 in chips)
+Seat 7: JAMES (20200 in chips)
+Seat 8: RODNEY (17800 in chips)
+JAMES: posts small blind 100
+RODNEY: posts big blind 200
+*** HOLE CARDS ***
+Dealt to JOCK [6c 5h]
+Dealt to GOE [Ts 4s]
+Dealt to ROD [Kc Tc]
+Dealt to JOSHUA [8d 3h]
+Dealt to JAMES [Qs 5c]
+Dealt to RODNEY [Ks Qc]
+JOCK: calls 200
+ADAM: folds
+GOE: calls 200
+ROD: calls 200
+JOSHUA: folds
+WILL: folds
+JAMES: calls 100
+RODNEY: checks
+*** FLOP *** [Jc 8c Kh]
+JAMES: checks
+RODNEY: bets 200
+JOCK: calls 200
+GOE: folds
+ROD: calls 200
+JAMES: folds
+*** TURN *** [Jc 8c Kh] [9d]
+RODNEY: bets 400
+JOCK: calls 400
+ROD: calls 400
+RODNEY: raises 1900 to 1900
+JOCK: folds
+ROD: calls 1500
+*** RIVER *** [Jc 8c Kh 9d] [Jh]
+*** SUMMARY ***
+Board [Jc 8c Kh 9d Jh]
+Seat 1: JOCK showed [6c 5h]
+Seat 2: ADAM
+Seat 3: GOE showed [Ts 4s]
+Seat 4: ROD showed [Kc Tc]
+Seat 5: JOSHUA showed [8d 3h]
+Seat 6: WILL
+Seat 7: JAMES showed [Qs 5c]
+Seat 8: RODNEY showed [Ks Qc]
+
+PokerStars Hand #i0uZ6jpgHXw-0009: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (200/400) - video 1838s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: ADAM (13300 in chips)
+Seat 2: GOE (19700 in chips)
+Seat 3: ROD (16300 in chips)
+Seat 4: JOSHUA (7600 in chips)
+Seat 5: WILL (5800 in chips)
+Seat 6: JAMES (20000 in chips)
+Seat 7: RODNEY (21300 in chips)
+Seat 8: JOCK (11000 in chips)
+RODNEY: posts small blind 200
+JOCK: posts big blind 400
+*** HOLE CARDS ***
+Dealt to ADAM [Js 5c]
+Dealt to GOE [7d 5s]
+Dealt to ROD [Qd 7s]
+Dealt to JOSHUA [6s 2d]
+Dealt to WILL [9c 3d]
+Dealt to JAMES [Kd 6h]
+Dealt to RODNEY [8s 6c]
+ADAM: folds
+GOE: folds
+ROD: folds
+JOSHUA: folds
+WILL: folds
+JAMES: folds
+RODNEY: calls 200
+JOCK: checks
+*** FLOP *** [9h Jd As]
+RODNEY: checks
+JOCK: checks
+*** TURN *** [9h Jd As] [3h]
+RODNEY: checks
+JOCK: checks
+*** RIVER *** [9h Jd As 3h] [4c]
+RODNEY: checks
+JOCK: checks
+*** SUMMARY ***
+Board [9h Jd As 3h 4c]
+Seat 1: ADAM showed [Js 5c]
+Seat 2: GOE showed [7d 5s]
+Seat 3: ROD showed [Qd 7s]
+Seat 4: JOSHUA showed [6s 2d]
+Seat 5: WILL showed [9c 3d]
+Seat 6: JAMES showed [Kd 6h]
+Seat 7: RODNEY showed [8s 6c]
+Seat 8: JOCK
+
+PokerStars Hand #i0uZ6jpgHXw-0010: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (200/400) - video 2341s
 Table 'bestbet_rungood' 9-max Seat #7 is the button
 Seat 1: WILL (4400 in chips)
 Seat 2: JAMES (18200 in chips)
@@ -9,7 +462,6 @@ Seat 6: ADAM (11100 in chips)
 Seat 7: GOE (12500 in chips)
 Seat 8: ROD (15900 in chips)
 Seat 9: JOSHUA (12900 in chips)
-JOSHUA: posts the ante 400
 ROD: posts small blind 200
 JOSHUA: posts big blind 400
 *** HOLE CARDS ***
@@ -53,63 +505,114 @@ Seat 7: GOE showed [Qh 5d]
 Seat 8: ROD showed [9c 3d]
 Seat 9: JOSHUA showed [6s 5c]
 
-PokerStars Hand #i0uZ6jpgHXw-0002: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (200/400) - video 2423s
+PokerStars Hand #i0uZ6jpgHXw-0011: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (200/400) - video 2547s
 Table 'bestbet_rungood' 9-max Seat #7 is the button
-Seat 1: JAMES (18200 in chips)
-Seat 2: PETER (20900 in chips)
-Seat 3: RODNEY (24700 in chips)
-Seat 4: JOCK (5300 in chips)
-Seat 5: ADAM (11100 in chips)
-Seat 6: GOE (12100 in chips)
-Seat 7: ROD (15500 in chips)
-Seat 8: JOSHUA (14100 in chips)
-Seat 9: WILL (4400 in chips)
-WILL: posts the ante 400
-JOSHUA: posts small blind 200
-WILL: posts big blind 400
+Seat 1: PETER (20000 in chips)
+Seat 2: RODNEY (23800 in chips)
+Seat 3: JOCK (4900 in chips)
+Seat 4: ADAM (10200 in chips)
+Seat 5: GOE (12100 in chips)
+Seat 6: ROD (15500 in chips)
+Seat 7: JOSHUA (17600 in chips)
+Seat 8: WILL (4000 in chips)
+Seat 9: JAMES (18200 in chips)
+WILL: posts small blind 200
+JAMES: posts big blind 400
 *** HOLE CARDS ***
-Dealt to PETER [Kd 9s]
-Dealt to RODNEY [As 3d]
-Dealt to JOCK [Ad 9d]
-Dealt to ADAM [Ac Qc]
-Dealt to GOE [8c 4s]
-Dealt to ROD [6h 2c]
-Dealt to JOSHUA [7c 5h]
-Dealt to WILL [Th 4d]
-JAMES: folds
-PETER: calls 400
-RODNEY: calls 400
-JOCK: calls 400
-ADAM: calls 400
-GOE: folds
-ROD: folds
-JOSHUA: calls 200
-WILL: checks
-*** FLOP *** [7h 3h 5c]
-JOSHUA: bets 500
-WILL: folds
-PETER: calls 500
-RODNEY: calls 500
-JOCK: folds
-ADAM: calls 500
-JOSHUA: raises 6000 to 6000
+Dealt to PETER [6c 2c]
+Dealt to RODNEY [Qh 6s]
+Dealt to JOCK [Ks 9d]
+Dealt to ADAM [7s 3d]
+Dealt to GOE [As 4s]
+Dealt to ROD [Qd Th]
+Dealt to JOSHUA [Ad 9h]
+Dealt to WILL [Qs 9s]
+Dealt to JAMES [Ah Jh]
 PETER: folds
 RODNEY: folds
+JOCK: folds
 ADAM: folds
-*** TURN *** [7h 3h 5c] [5d]
+GOE: calls 400
+ROD: calls 400
+JOSHUA: calls 400
+WILL: calls 200
+JAMES: checks
+*** FLOP *** [5d Td Qc]
+WILL: bets 1000
+JAMES: calls 1000
+GOE: folds
+ROD: raises 5000 to 5000
+JOSHUA: folds
+WILL: calls 2600 and is all-in
+JAMES: folds
+*** TURN *** [5d Td Qc] [Ac]
 *** SUMMARY ***
-Board [7h 3h 5c 5d]
-Seat 1: JAMES
-Seat 2: PETER showed [Kd 9s]
-Seat 3: RODNEY showed [As 3d]
-Seat 4: JOCK showed [Ad 9d]
-Seat 5: ADAM showed [Ac Qc]
-Seat 6: GOE showed [8c 4s]
-Seat 7: ROD showed [6h 2c]
-Seat 8: JOSHUA showed [7c 5h]
-Seat 9: WILL showed [Th 4d]
+Board [5d Td Qc Ac]
+Seat 1: PETER showed [6c 2c]
+Seat 2: RODNEY showed [Qh 6s]
+Seat 3: JOCK showed [Ks 9d]
+Seat 4: ADAM showed [7s 3d]
+Seat 5: GOE showed [As 4s]
+Seat 6: ROD showed [Qd Th]
+Seat 7: JOSHUA showed [Ad 9h]
+Seat 8: WILL showed [Qs 9s]
+Seat 9: JAMES showed [Ah Jh]
 
-PokerStars Hand #i0uZ6jpgHXw-0003: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (400/800) - video 3139s
+PokerStars Hand #i0uZ6jpgHXw-0013: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (400/800) - video 3019s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: ADAM (17000 in chips)
+Seat 2: GOE (11700 in chips)
+Seat 3: ROD (20100 in chips)
+Seat 4: JOSHUA (11800 in chips)
+Seat 5: JAMES (16600 in chips)
+Seat 6: PETER (16400 in chips)
+Seat 7: RODNEY (30400 in chips)
+Seat 8: JOCK (2300 in chips)
+RODNEY: posts small blind 400
+JOCK: posts big blind 800
+*** HOLE CARDS ***
+Dealt to ADAM [9d 6s]
+Dealt to GOE [Ts 9h]
+Dealt to ROD [Ks 8s]
+Dealt to JOSHUA [As 7s]
+Dealt to PETER [Qh 3c]
+Dealt to RODNEY [Td 9s]
+Dealt to JOCK [Ad Qc]
+ADAM: folds
+GOE: calls 800
+ROD: calls 800
+JOSHUA: calls 800
+JAMES: folds
+PETER: folds
+RODNEY: calls 400
+JOCK: checks
+*** FLOP *** [5h 4c Tc]
+RODNEY: checks
+JOCK: checks
+GOE: bets 1500
+ROD: folds
+JOSHUA: folds
+RODNEY: calls 1500
+JOCK: folds
+*** TURN *** [5h 4c Tc] [8d]
+RODNEY: checks
+GOE: bets 1500
+RODNEY: calls 1500
+*** RIVER *** [5h 4c Tc 8d] [3s]
+RODNEY: checks
+GOE: checks
+*** SUMMARY ***
+Board [5h 4c Tc 8d 3s]
+Seat 1: ADAM showed [9d 6s]
+Seat 2: GOE showed [Ts 9h]
+Seat 3: ROD showed [Ks 8s]
+Seat 4: JOSHUA showed [As 7s]
+Seat 5: JAMES
+Seat 6: PETER showed [Qh 3c]
+Seat 7: RODNEY showed [Td 9s]
+Seat 8: JOCK showed [Ad Qc]
+
+PokerStars Hand #i0uZ6jpgHXw-0014: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (400/800) - video 3139s
 Table 'bestbet_rungood' 9-max Seat #6 is the button
 Seat 1: GOE (12900 in chips)
 Seat 2: ROD (19300 in chips)
@@ -119,7 +622,6 @@ Seat 5: PETER (16400 in chips)
 Seat 6: RODNEY (31600 in chips)
 Seat 7: JOCK (9800 in chips)
 Seat 8: ADAM (17000 in chips)
-ADAM: posts the ante 800
 JOCK: posts small blind 400
 ADAM: posts big blind 800
 *** HOLE CARDS ***
@@ -164,7 +666,141 @@ Seat 6: RODNEY showed [Ad 4s]
 Seat 7: JOCK showed [5c 4d]
 Seat 8: ADAM showed [8h 7c]
 
-PokerStars Hand #i0uZ6jpgHXw-0004: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (800/1600) - video 4154s
+PokerStars Hand #i0uZ6jpgHXw-0015: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (800/1600) - video 3733s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: JAMES (15800 in chips)
+Seat 2: PETER (4100 in chips)
+Seat 3: RODNEY (31600 in chips)
+Seat 4: ADAM (5600 in chips)
+Seat 5: GOE (7700 in chips)
+Seat 6: ROD (70700 in chips)
+Seat 7: MATT (19800 in chips)
+ROD: posts small blind 800
+MATT: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to RODNEY [Kc Qd]
+Dealt to ADAM [Qc 3s]
+Dealt to GOE [Qh Td]
+Dealt to ROD [Jc Tc]
+Dealt to MATT [Qs 8c]
+JAMES: folds
+PETER: folds
+RODNEY: calls 1600
+ADAM: folds
+GOE: calls 1600
+ROD: calls 800
+MATT: checks
+*** FLOP *** [5c 7s Ad]
+ROD: checks
+MATT: checks
+RODNEY: checks
+GOE: checks
+*** SUMMARY ***
+Board [5c 7s Ad]
+Seat 1: JAMES
+Seat 2: PETER
+Seat 3: RODNEY showed [Kc Qd]
+Seat 4: ADAM showed [Qc 3s]
+Seat 5: GOE showed [Qh Td]
+Seat 6: ROD showed [Jc Tc]
+Seat 7: MATT showed [Qs 8c]
+
+PokerStars Hand #i0uZ6jpgHXw-0016: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (800/1600) - video 3820s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: PETER (4100 in chips)
+Seat 2: RODNEY (30000 in chips)
+Seat 3: ADAM (5600 in chips)
+Seat 4: GOE (6100 in chips)
+Seat 5: ROD (69100 in chips)
+Seat 6: MATT (24600 in chips)
+Seat 7: JAMES (15800 in chips)
+MATT: posts small blind 800
+JAMES: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to PETER [4c 3d]
+Dealt to RODNEY [7c 3h]
+Dealt to GOE [Jc 2s]
+Dealt to ROD [Ah Kd]
+Dealt to MATT [9d 7h]
+Dealt to JAMES [Ac 9s]
+PETER: folds
+RODNEY: folds
+ADAM: folds
+GOE: folds
+ROD: raises 3200 to 3200
+MATT: folds
+JAMES: folds
+*** SUMMARY ***
+Seat 1: PETER showed [4c 3d]
+Seat 2: RODNEY showed [7c 3h]
+Seat 3: ADAM
+Seat 4: GOE showed [Jc 2s]
+Seat 5: ROD showed [Ah Kd]
+Seat 6: MATT showed [9d 7h]
+Seat 7: JAMES showed [Ac 9s]
+
+PokerStars Hand #i0uZ6jpgHXw-0017: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (800/1600) - video 3881s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: RODNEY (30000 in chips)
+Seat 2: ADAM (5600 in chips)
+Seat 3: GOE (6100 in chips)
+Seat 4: ROD (65900 in chips)
+Seat 5: DOC (20000 in chips)
+Seat 6: MATT (23800 in chips)
+Seat 7: JAMES (19800 in chips)
+Seat 8: PETER (4100 in chips)
+JAMES: posts small blind 800
+PETER: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to RODNEY [As Td]
+Dealt to ADAM [Ah 5h]
+Dealt to GOE [Jc 9h]
+Dealt to ROD [Kh 3s]
+Dealt to DOC [9d 3d]
+Dealt to MATT [Jd 5d]
+Dealt to JAMES [Qc 9c]
+Dealt to PETER [Ks 2h]
+RODNEY: calls 1600
+ADAM: calls 1600
+GOE: calls 1600
+MATT: calls 1600
+JAMES: calls 800
+PETER: checks
+ROD: folds
+DOC: folds
+PETER: checks
+*** FLOP *** [Qh Kc 4c]
+JAMES: checks
+PETER: checks
+RODNEY: checks
+ADAM: checks
+GOE: checks
+MATT: checks
+*** TURN *** [Qh Kc 4c] [Js]
+JAMES: checks
+PETER: checks
+RODNEY: checks
+ADAM: checks
+GOE: bets 4500 and is all-in
+MATT: calls 4500
+JAMES: calls 4500
+PETER: folds
+RODNEY: raises 15000 to 15000
+ADAM: folds
+MATT: folds
+JAMES: folds
+*** SUMMARY ***
+Board [Qh Kc 4c Js]
+Seat 1: RODNEY showed [As Td]
+Seat 2: ADAM showed [Ah 5h]
+Seat 3: GOE showed [Jc 9h]
+Seat 4: ROD showed [Kh 3s]
+Seat 5: DOC showed [9d 3d]
+Seat 6: MATT showed [Jd 5d]
+Seat 7: JAMES showed [Qc 9c]
+Seat 8: PETER showed [Ks 2h]
+
+PokerStars Hand #i0uZ6jpgHXw-0019: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (800/1600) - video 4154s
 Table 'bestbet_rungood' 9-max Seat #5 is the button
 Seat 1: ROD (72100 in chips)
 Seat 2: DOC (16200 in chips)
@@ -173,7 +809,6 @@ Seat 4: JAMES (13700 in chips)
 Seat 5: PETER (1700 in chips)
 Seat 6: RODNEY (49900 in chips)
 Seat 7: ADAM (4000 in chips)
-ADAM: posts the ante 1600
 RODNEY: posts small blind 800
 ADAM: posts big blind 1600
 *** HOLE CARDS ***
@@ -221,7 +856,259 @@ Seat 5: PETER showed [9h 5h]
 Seat 6: RODNEY showed [7s 3c]
 Seat 7: ADAM showed [Jd 3s]
 
-PokerStars Hand #i0uZ6jpgHXw-0005: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5718s
+PokerStars Hand #i0uZ6jpgHXw-0020: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (800/1600) - video 4280s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: DOC (13000 in chips)
+Seat 2: MATT (14500 in chips)
+Seat 3: JAMES (13700 in chips)
+Seat 4: PETER (1700 in chips)
+Seat 5: RODNEY (59500 in chips)
+Seat 6: ADAM (2400 in chips)
+Seat 7: ROD (70500 in chips)
+ADAM: posts small blind 800
+ROD: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to DOC [As 4c]
+Dealt to JAMES [4s 3d]
+Dealt to PETER [Js 5c]
+Dealt to ADAM [Ad Tc]
+Dealt to ROD [Kh Qd]
+DOC: folds
+MATT: folds
+JAMES: folds
+PETER: folds
+RODNEY: folds
+ADAM: raises 2400 to 2400 and is all-in
+ROD: calls 800
+*** FLOP *** [5s 2d 2c]
+*** TURN *** [5s 2d 2c] [6s]
+*** RIVER *** [5s 2d 2c 6s] [6c]
+*** SUMMARY ***
+Board [5s 2d 2c 6s 6c]
+Seat 1: DOC showed [As 4c]
+Seat 2: MATT
+Seat 3: JAMES showed [4s 3d]
+Seat 4: PETER showed [Js 5c]
+Seat 5: RODNEY
+Seat 6: ADAM showed [Ad Tc]
+Seat 7: ROD showed [Kh Qd]
+
+PokerStars Hand #i0uZ6jpgHXw-0021: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (800/1600) - video 4447s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: MATT (14500 in chips)
+Seat 2: JAMES (13700 in chips)
+Seat 3: PETER (1700 in chips)
+Seat 4: RODNEY (59500 in chips)
+Seat 5: ADAM (4800 in chips)
+Seat 6: ROD (68100 in chips)
+Seat 7: DOC (13000 in chips)
+ROD: posts small blind 800
+DOC: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to MATT [7c 4c]
+Dealt to JAMES [Th 2h]
+Dealt to PETER [As 4s]
+Dealt to RODNEY [Qs 9h]
+Dealt to ADAM [Qh Ts]
+Dealt to ROD [Jc 7h]
+Dealt to DOC [Jh 6h]
+MATT: folds
+JAMES: folds
+PETER: folds
+RODNEY: calls 1600
+ADAM: raises 4800 to 4800 and is all-in
+ROD: folds
+DOC: folds
+RODNEY: calls 3200
+*** FLOP *** [9c Ad Ac]
+*** TURN *** [9c Ad Ac] [3d]
+*** RIVER *** [9c Ad Ac 3d] [Ah]
+*** SUMMARY ***
+Board [9c Ad Ac 3d Ah]
+Seat 1: MATT showed [7c 4c]
+Seat 2: JAMES showed [Th 2h]
+Seat 3: PETER showed [As 4s]
+Seat 4: RODNEY showed [Qs 9h]
+Seat 5: ADAM showed [Qh Ts]
+Seat 6: ROD showed [Jc 7h]
+Seat 7: DOC showed [Jh 6h]
+
+PokerStars Hand #i0uZ6jpgHXw-0022: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5221s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: JAMES (13000 in chips)
+Seat 2: PETER (7000 in chips)
+Seat 3: RODNEY (67000 in chips)
+Seat 4: MIKE (10000 in chips)
+Seat 5: TIMOTHY (10000 in chips)
+Seat 6: ROD (67500 in chips)
+Seat 7: DOC (26500 in chips)
+Seat 8: MATT (25000 in chips)
+DOC: posts small blind 1500
+MATT: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to PETER [7d 2c]
+Dealt to RODNEY [Js 3c]
+Dealt to TIMOTHY [Jc 4s]
+Dealt to ROD [Ad Td]
+Dealt to DOC [8d 5d]
+Dealt to MATT [Kd 4h]
+JAMES: folds
+PETER: folds
+RODNEY: folds
+MIKE: folds
+TIMOTHY: folds
+ROD: calls 3000
+DOC: calls 1500
+MATT: checks
+*** FLOP *** [Ac Kh 3d]
+DOC: checks
+MATT: checks
+ROD: bets 6000
+DOC: folds
+MATT: folds
+*** SUMMARY ***
+Board [Ac Kh 3d]
+Seat 1: JAMES
+Seat 2: PETER showed [7d 2c]
+Seat 3: RODNEY showed [Js 3c]
+Seat 4: MIKE
+Seat 5: TIMOTHY showed [Jc 4s]
+Seat 6: ROD showed [Ad Td]
+Seat 7: DOC showed [8d 5d]
+Seat 8: MATT showed [Kd 4h]
+
+PokerStars Hand #i0uZ6jpgHXw-0023: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5337s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: PETER (7000 in chips)
+Seat 2: RODNEY (67000 in chips)
+Seat 3: MIKE (10000 in chips)
+Seat 4: TIMOTHY (10000 in chips)
+Seat 5: ROD (73500 in chips)
+Seat 6: DOC (23500 in chips)
+Seat 7: MATT (22000 in chips)
+Seat 8: JAMES (13000 in chips)
+MATT: posts small blind 1500
+JAMES: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to PETER [3s 3c]
+Dealt to RODNEY [6c 4h]
+Dealt to MIKE [Kc 3h]
+Dealt to TIMOTHY [Qs Qd]
+Dealt to ROD [Qh 6d]
+Dealt to DOC [Qc 9s]
+Dealt to MATT [Js Tc]
+Dealt to JAMES [Jh 2d]
+PETER: raises 7000 to 7000 and is all-in
+RODNEY: folds
+MIKE: folds
+TIMOTHY: calls 7000
+ROD: folds
+DOC: folds
+MATT: folds
+JAMES: folds
+*** FLOP *** [7s 8c 9d]
+*** TURN *** [7s 8c 9d] [Jc]
+*** RIVER *** [7s 8c 9d Jc] [3d]
+*** SUMMARY ***
+Board [7s 8c 9d Jc 3d]
+Seat 1: PETER showed [3s 3c]
+Seat 2: RODNEY showed [6c 4h]
+Seat 3: MIKE showed [Kc 3h]
+Seat 4: TIMOTHY showed [Qs Qd]
+Seat 5: ROD showed [Qh 6d]
+Seat 6: DOC showed [Qc 9s]
+Seat 7: MATT showed [Js Tc]
+Seat 8: JAMES showed [Jh 2d]
+
+PokerStars Hand #i0uZ6jpgHXw-0024: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5412s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: RODNEY (67000 in chips)
+Seat 2: MIKE (10000 in chips)
+Seat 3: TIMOTHY (3000 in chips)
+Seat 4: ROD (73500 in chips)
+Seat 5: DOC (23500 in chips)
+Seat 6: MATT (20500 in chips)
+Seat 7: JAMES (10000 in chips)
+Seat 8: PETER (18500 in chips)
+JAMES: posts small blind 1500
+PETER: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to ROD [Ad 5s]
+Dealt to DOC [7s 6d]
+Dealt to MATT [8d 2h]
+Dealt to JAMES [Qh 7c]
+Dealt to PETER [6s 4d]
+RODNEY: folds
+MIKE: folds
+TIMOTHY: folds
+ROD: folds
+DOC: folds
+MATT: folds
+JAMES: calls 1500
+PETER: checks
+*** FLOP *** [Kc Kh Ts]
+JAMES: checks
+PETER: checks
+*** TURN *** [Kc Kh Ts] [Jc]
+JAMES: checks
+PETER: checks
+*** SUMMARY ***
+Board [Kc Kh Ts Jc]
+Seat 1: RODNEY
+Seat 2: MIKE
+Seat 3: TIMOTHY
+Seat 4: ROD showed [Ad 5s]
+Seat 5: DOC showed [7s 6d]
+Seat 6: MATT showed [8d 2h]
+Seat 7: JAMES showed [Qh 7c]
+Seat 8: PETER showed [6s 4d]
+
+PokerStars Hand #i0uZ6jpgHXw-0025: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5584s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: TIMOTHY (3000 in chips)
+Seat 2: ROD (73500 in chips)
+Seat 3: DOC (42000 in chips)
+Seat 4: MATT (20500 in chips)
+Seat 5: JAMES (13000 in chips)
+Seat 6: RODNEY (64000 in chips)
+Seat 7: MIKE (10000 in chips)
+RODNEY: posts small blind 1500
+MIKE: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to TIMOTHY [Ac Ks]
+Dealt to ROD [Jd 2d]
+Dealt to DOC [Qs 6s]
+Dealt to MATT [9h 3d]
+Dealt to JAMES [8d 2s]
+Dealt to RODNEY [Th 6d]
+Dealt to MIKE [Td Tc]
+TIMOTHY: calls 3000 and is all-in
+ROD: calls 3000
+DOC: calls 3000
+MATT: folds
+JAMES: folds
+RODNEY: calls 1500
+MIKE: checks
+*** FLOP *** [5c Qc 7s]
+RODNEY: checks
+MIKE: checks
+ROD: bets 6000
+DOC: raises 39000 to 39000 and is all-in
+RODNEY: folds
+MIKE: folds
+ROD: folds
+*** TURN *** [5c Qc 7s] [5d]
+*** SUMMARY ***
+Board [5c Qc 7s 5d]
+Seat 1: TIMOTHY showed [Ac Ks]
+Seat 2: ROD showed [Jd 2d]
+Seat 3: DOC showed [Qs 6s]
+Seat 4: MATT showed [9h 3d]
+Seat 5: JAMES showed [8d 2s]
+Seat 6: RODNEY showed [Th 6d]
+Seat 7: MIKE showed [Td Tc]
+
+PokerStars Hand #i0uZ6jpgHXw-0026: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5718s
 Table 'bestbet_rungood' 9-max Seat #4 is the button
 Seat 1: DOC (60000 in chips)
 Seat 2: MATT (20500 in chips)
@@ -229,7 +1116,6 @@ Seat 3: JAMES (13000 in chips)
 Seat 4: RODNEY (61000 in chips)
 Seat 5: MIKE (7000 in chips)
 Seat 6: ROD (64500 in chips)
-ROD: posts the ante 3000
 MIKE: posts small blind 1500
 ROD: posts big blind 3000
 *** HOLE CARDS ***
@@ -258,135 +1144,480 @@ Seat 4: RODNEY
 Seat 5: MIKE showed [Ts 7c]
 Seat 6: ROD showed [Kc Th]
 
-PokerStars Hand #i0uZ6jpgHXw-0006: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (3000/6000) - video 6281s
-Table 'bestbet_rungood' 9-max Seat #6 is the button
-Seat 1: MIKE (17000 in chips)
-Seat 2: CODY (21000 in chips)
-Seat 3: ROD (59000 in chips)
-Seat 4: DOC (52000 in chips)
-Seat 5: MATT (38000 in chips)
-Seat 6: JAMES (19000 in chips)
-Seat 7: RODNEY (71000 in chips)
-RODNEY: posts the ante 6000
-RODNEY: posts big blind 6000
+PokerStars Hand #i0uZ6jpgHXw-0027: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5773s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: MATT (20500 in chips)
+Seat 2: JAMES (10000 in chips)
+Seat 3: RODNEY (61000 in chips)
+Seat 4: MIKE (5500 in chips)
+Seat 5: ROD (61500 in chips)
+Seat 6: DOC (67500 in chips)
+ROD: posts small blind 1500
+DOC: posts big blind 3000
 *** HOLE CARDS ***
-Dealt to CODY [Ad 4s]
-Dealt to ROD [3h 3d]
-Dealt to DOC [7s 6d]
-Dealt to MATT [Th 5h]
-Dealt to JAMES [Ac Tc]
-Dealt to RODNEY [Qh 5c]
+Dealt to MATT [4d 2h]
+Dealt to JAMES [Ac 8h]
+Dealt to RODNEY [7d 3s]
+Dealt to MIKE [Jc 2s]
+Dealt to ROD [Qh 5s]
+Dealt to DOC [Kh 7s]
+MATT: folds
+JAMES: calls 3000
+RODNEY: calls 3000
+MIKE: folds
+ROD: calls 1500
+DOC: checks
+*** FLOP *** [3d Td Kd]
+ROD: checks
+DOC: bets 3000
+JAMES: calls 3000
+RODNEY: folds
+ROD: folds
+*** TURN *** [3d Td Kd] [As]
+DOC: checks
+JAMES: bets 4000 and is all-in
+DOC: calls 4000
+*** SUMMARY ***
+Board [3d Td Kd As]
+Seat 1: MATT showed [4d 2h]
+Seat 2: JAMES showed [Ac 8h]
+Seat 3: RODNEY showed [7d 3s]
+Seat 4: MIKE showed [Jc 2s]
+Seat 5: ROD showed [Qh 5s]
+Seat 6: DOC showed [Kh 7s]
+
+PokerStars Hand #i0uZ6jpgHXw-0028: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 5864s
+Table 'bestbet_rungood' 9-max Seat #4 is the button
+Seat 1: JAMES (26000 in chips)
+Seat 2: RODNEY (58000 in chips)
+Seat 3: MIKE (5500 in chips)
+Seat 4: ROD (58500 in chips)
+Seat 5: DOC (57500 in chips)
+Seat 6: MATT (20500 in chips)
+DOC: posts small blind 1500
+MATT: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to JAMES [3h 3c]
+Dealt to RODNEY [9h 6c]
+Dealt to MIKE [Qs Jh]
+Dealt to ROD [Ks 9d]
+Dealt to DOC [7c 6d]
+Dealt to MATT [Ad 8c]
+JAMES: calls 3000
+RODNEY: folds
+MIKE: calls 3000
+ROD: folds
+DOC: calls 1500
+MATT: checks
+*** FLOP *** [Kc 7d 2d]
+DOC: checks
+MATT: checks
+JAMES: checks
+MIKE: checks
+*** TURN *** [Kc 7d 2d] [Js]
+DOC: checks
+MATT: bets 5000
+JAMES: folds
+MIKE: calls 2500 and is all-in
+DOC: folds
+*** SUMMARY ***
+Board [Kc 7d 2d Js]
+Seat 1: JAMES showed [3h 3c]
+Seat 2: RODNEY showed [9h 6c]
+Seat 3: MIKE showed [Qs Jh]
+Seat 4: ROD showed [Ks 9d]
+Seat 5: DOC showed [7c 6d]
+Seat 6: MATT showed [Ad 8c]
+
+PokerStars Hand #i0uZ6jpgHXw-0029: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (1500/3000) - video 6081s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: RODNEY (43500 in chips)
+Seat 2: MIKE (17000 in chips)
+Seat 3: CODY (21000 in chips)
+Seat 4: ROD (58500 in chips)
+Seat 5: DOC (51500 in chips)
+Seat 6: MATT (38000 in chips)
+Seat 7: JAMES (20000 in chips)
+Seat 8: CAMERON (26000 in chips)
+JAMES: posts small blind 1500
+CAMERON: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to RODNEY [Qs Qd]
+Dealt to MIKE [As Ts]
+Dealt to ROD [Jd 6h]
+Dealt to DOC [Kd 4c]
+Dealt to MATT [Ks 3s]
+Dealt to JAMES [Qc 9c]
+Dealt to CAMERON [Js Jc]
+RODNEY: raises 8000 to 8000
 MIKE: folds
 CODY: folds
-ROD: raises 12000 to 12000
+ROD: folds
 DOC: folds
 MATT: folds
-JAMES: calls 12000
-RODNEY: folds
-*** FLOP *** [7d Jh Ts]
-ROD: checks
-JAMES: checks
-*** TURN *** [7d Jh Ts] [Qd]
-ROD: checks
-JAMES: checks
+JAMES: folds
+CAMERON: calls 5000
+*** FLOP *** [6d Th Ac]
+CAMERON: checks
+RODNEY: bets 10000
+CAMERON: calls 10000
+*** TURN *** [6d Th Ac] [Td]
+CAMERON: bets 4000
+RODNEY: raises 10000 to 10000
+CAMERON: calls 4000 and is all-in
+*** RIVER *** [6d Th Ac Td] [Ah]
 *** SUMMARY ***
-Board [7d Jh Ts Qd]
-Seat 1: MIKE
-Seat 2: CODY showed [Ad 4s]
-Seat 3: ROD showed [3h 3d]
-Seat 4: DOC showed [7s 6d]
-Seat 5: MATT showed [Th 5h]
-Seat 6: JAMES showed [Ac Tc]
-Seat 7: RODNEY showed [Qh 5c]
+Board [6d Th Ac Td Ah]
+Seat 1: RODNEY showed [Qs Qd]
+Seat 2: MIKE showed [As Ts]
+Seat 3: CODY
+Seat 4: ROD showed [Jd 6h]
+Seat 5: DOC showed [Kd 4c]
+Seat 6: MATT showed [Ks 3s]
+Seat 7: JAMES showed [Qc 9c]
+Seat 8: CAMERON showed [Js Jc]
 
-PokerStars Hand #i0uZ6jpgHXw-0007: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7049s
+PokerStars Hand #i0uZ6jpgHXw-0030: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (3000/6000) - video 6355s
 Table 'bestbet_rungood' 9-max Seat #5 is the button
-Seat 1: CHASE (37000 in chips)
-Seat 2: MIKE (5000 in chips)
-Seat 3: JESSE (229000 in chips)
-Seat 4: RILEY (101000 in chips)
-Seat 5: ROD (27000 in chips)
-Seat 6: DOC (36000 in chips)
-Seat 7: JAMES (51000 in chips)
-JAMES: posts the ante 10000
-DOC: posts small blind 5000
-JAMES: posts big blind 10000
+Seat 1: CODY (21000 in chips)
+Seat 2: ROD (47000 in chips)
+Seat 3: DOC (52000 in chips)
+Seat 4: MATT (38000 in chips)
+Seat 5: JAMES (37000 in chips)
+Seat 6: RODNEY (65000 in chips)
+Seat 7: MIKE (17000 in chips)
+RODNEY: posts small blind 3000
+MIKE: posts big blind 6000
 *** HOLE CARDS ***
-Dealt to CHASE [Td 6c]
-Dealt to MIKE [Ts 8s]
-Dealt to JESSE [Ad Kd]
-Dealt to RILEY [Ah 5h]
-Dealt to ROD [Ac Th]
-Dealt to DOC [9s 3c]
-Dealt to JAMES [Ks Kc]
-CHASE: folds
-MIKE: folds
-JESSE: calls 10000
-RILEY: folds
-ROD: calls 10000
+Dealt to CODY [Qd Jd]
+Dealt to ROD [Jc 2h]
+Dealt to DOC [Kc 8h]
+Dealt to MATT [9s 9h]
+Dealt to JAMES [7d 7c]
+Dealt to RODNEY [Ah Ts]
+Dealt to MIKE [Jh Td]
+CODY: calls 6000
+ROD: folds
 DOC: folds
-JAMES: raises 20000 to 20000
-JESSE: calls 10000
-ROD: raises 27000 to 27000 and is all-in
-JAMES: calls 7000
-JESSE: calls 7000
-*** FLOP *** [2s 8h Kh]
-JAMES: bets 10000
-JESSE: calls 10000
-JESSE: calls 11000
-*** TURN *** [2s 8h Kh] [Qs]
-JAMES: checks
-JESSE: checks
-*** RIVER *** [2s 8h Kh Qs] [2h]
+MATT: calls 6000
+JAMES: calls 6000
+RODNEY: calls 3000
+MIKE: checks
+*** FLOP *** [4d Tc Qc]
+RODNEY: bets 6000
+MIKE: folds
+CODY: calls 6000
+MATT: folds
+JAMES: folds
+*** TURN *** [4d Tc Qc] [Ac]
+RODNEY: bets 6000
+CODY: raises 9000 to 9000 and is all-in
+RODNEY: calls 3000
 *** SUMMARY ***
-Board [2s 8h Kh Qs 2h]
-Seat 1: CHASE showed [Td 6c]
-Seat 2: MIKE showed [Ts 8s]
-Seat 3: JESSE showed [Ad Kd]
-Seat 4: RILEY showed [Ah 5h]
-Seat 5: ROD showed [Ac Th]
-Seat 6: DOC showed [9s 3c]
-Seat 7: JAMES showed [Ks Kc]
+Board [4d Tc Qc Ac]
+Seat 1: CODY showed [Qd Jd]
+Seat 2: ROD showed [Jc 2h]
+Seat 3: DOC showed [Kc 8h]
+Seat 4: MATT showed [9s 9h]
+Seat 5: JAMES showed [7d 7c]
+Seat 6: RODNEY showed [Ah Ts]
+Seat 7: MIKE showed [Jh Td]
 
-PokerStars Hand #i0uZ6jpgHXw-0008: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7927s
-Table 'bestbet_rungood' 9-max Seat #4 is the button
-Seat 1: MIKE (15000 in chips)
-Seat 2: JESSE (169000 in chips)
-Seat 3: RILEY (49000 in chips)
-Seat 4: ROD (34000 in chips)
-Seat 5: JAMES (202000 in chips)
-Seat 6: CHASE (17000 in chips)
-CHASE: posts the ante 10000
+PokerStars Hand #i0uZ6jpgHXw-0031: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (3000/6000) - video 6728s
+Table 'bestbet_rungood' 9-max Seat #6 is the button
+Seat 1: DOC (52000 in chips)
+Seat 2: MATT (32000 in chips)
+Seat 3: JAMES (31000 in chips)
+Seat 4: CHASE (37000 in chips)
+Seat 5: RODNEY (92000 in chips)
+Seat 6: MIKE (5000 in chips)
+Seat 7: JESSE (128000 in chips)
+Seat 8: ROD (10000 in chips)
+JESSE: posts small blind 3000
+ROD: posts big blind 6000
+*** HOLE CARDS ***
+Dealt to DOC [Ac 2c]
+Dealt to MATT [Jh 8c]
+Dealt to JAMES [Ad Qs]
+Dealt to RODNEY [Ts 8h]
+Dealt to JESSE [Tc 9d]
+Dealt to ROD [As Qd]
+DOC: calls 6000
+MATT: calls 6000
+JAMES: calls 6000
+CHASE: folds
+RODNEY: calls 6000
+MIKE: folds
+JESSE: calls 3000
+ROD: raises 10000 to 10000 and is all-in
+DOC: calls 4000
+MATT: calls 4000
+JAMES: calls 4000
+RODNEY: calls 4000
+JESSE: calls 4000
+*** FLOP *** [8s Qc Kd]
+JESSE: checks
+DOC: checks
+MATT: checks
+JAMES: bets 21000 and is all-in
+RODNEY: folds
+JESSE: folds
+DOC: folds
+MATT: folds
+*** TURN *** [8s Qc Kd] [5h]
+*** RIVER *** [8s Qc Kd 5h] [4d]
+*** SUMMARY ***
+Board [8s Qc Kd 5h 4d]
+Seat 1: DOC showed [Ac 2c]
+Seat 2: MATT showed [Jh 8c]
+Seat 3: JAMES showed [Ad Qs]
+Seat 4: CHASE
+Seat 5: RODNEY showed [Ts 8h]
+Seat 6: MIKE
+Seat 7: JESSE showed [Tc 9d]
+Seat 8: ROD showed [As Qd]
+
+PokerStars Hand #i0uZ6jpgHXw-0032: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7202s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: MIKE (5000 in chips)
+Seat 2: JESSE (178000 in chips)
+Seat 3: RILEY (101000 in chips)
+Seat 4: ROD (7000 in chips)
+Seat 5: DOC (31000 in chips)
+Seat 6: JAMES (127000 in chips)
+Seat 7: CHASE (37000 in chips)
 JAMES: posts small blind 5000
 CHASE: posts big blind 10000
 *** HOLE CARDS ***
-Dealt to MIKE [Ah 8s]
-Dealt to JESSE [Qs Jc]
-Dealt to RILEY [9d 8c]
-Dealt to JAMES [9h 6s]
-Dealt to CHASE [Js 7d]
+Dealt to MIKE [5c 3h]
+Dealt to RILEY [7h 5d]
+Dealt to ROD [Td 6s]
+Dealt to DOC [6c 4h]
+Dealt to JAMES [Ad Kc]
+Dealt to CHASE [Ks 3s]
 MIKE: folds
-JESSE: calls 10000
+JESSE: folds
 RILEY: folds
 ROD: folds
+DOC: folds
 JAMES: calls 5000
 CHASE: checks
-*** FLOP *** [Qh 3h 4s]
+*** FLOP *** [8s 4d 2d]
 JAMES: checks
 CHASE: checks
-JESSE: checks
-CHASE: bets -3000
-CHASE: folds
+*** TURN *** [8s 4d 2d] [9c]
+JAMES: checks
+CHASE: bets 20000
+*** RIVER *** [8s 4d 2d 9c] [As]
 *** SUMMARY ***
-Board [Qh 3h 4s]
-Seat 1: MIKE showed [Ah 8s]
-Seat 2: JESSE showed [Qs Jc]
-Seat 3: RILEY showed [9d 8c]
-Seat 4: ROD
-Seat 5: JAMES showed [9h 6s]
-Seat 6: CHASE showed [Js 7d]
+Board [8s 4d 2d 9c As]
+Seat 1: MIKE showed [5c 3h]
+Seat 2: JESSE
+Seat 3: RILEY showed [7h 5d]
+Seat 4: ROD showed [Td 6s]
+Seat 5: DOC showed [6c 4h]
+Seat 6: JAMES showed [Ad Kc]
+Seat 7: CHASE showed [Ks 3s]
 
-PokerStars Hand #i0uZ6jpgHXw-0009: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (10000/20000) - video 8313s
+PokerStars Hand #i0uZ6jpgHXw-0034: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7442s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: RILEY (101000 in chips)
+Seat 2: ROD (6000 in chips)
+Seat 3: DOC (31000 in chips)
+Seat 4: JAMES (137000 in chips)
+Seat 5: CHASE (17000 in chips)
+Seat 6: MIKE (20000 in chips)
+Seat 7: JESSE (174000 in chips)
+MIKE: posts small blind 5000
+JESSE: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to RILEY [7s 2d]
+Dealt to ROD [2h 2c]
+Dealt to DOC [6c 2s]
+Dealt to JAMES [Qc 4h]
+Dealt to CHASE [Tc 9h]
+Dealt to MIKE [Kc 3d]
+Dealt to JESSE [Kd Jd]
+RILEY: folds
+ROD: folds
+DOC: folds
+JAMES: folds
+CHASE: folds
+MIKE: folds
+*** SUMMARY ***
+Seat 1: RILEY showed [7s 2d]
+Seat 2: ROD showed [2h 2c]
+Seat 3: DOC showed [6c 2s]
+Seat 4: JAMES showed [Qc 4h]
+Seat 5: CHASE showed [Tc 9h]
+Seat 6: MIKE showed [Kc 3d]
+Seat 7: JESSE showed [Kd Jd]
+
+PokerStars Hand #i0uZ6jpgHXw-0035: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7492s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: ROD (6000 in chips)
+Seat 2: DOC (31000 in chips)
+Seat 3: JAMES (137000 in chips)
+Seat 4: CHASE (17000 in chips)
+Seat 5: MIKE (15000 in chips)
+Seat 6: JESSE (179000 in chips)
+Seat 7: RILEY (101000 in chips)
+JESSE: posts small blind 5000
+RILEY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to JAMES [Kc Jh]
+Dealt to CHASE [Td 9c]
+Dealt to MIKE [9d 6h]
+Dealt to JESSE [Qh 3c]
+Dealt to RILEY [8c 4h]
+ROD: folds
+DOC: folds
+JAMES: calls 10000
+CHASE: folds
+MIKE: folds
+JESSE: calls 5000
+RILEY: checks
+*** FLOP *** [6d As 3h]
+JESSE: checks
+RILEY: checks
+JAMES: checks
+*** TURN *** [6d As 3h] [8s]
+JESSE: checks
+RILEY: checks
+JAMES: bets 20000
+JESSE: folds
+*** RIVER *** [6d As 3h 8s] [Ks]
+*** SUMMARY ***
+Board [6d As 3h 8s Ks]
+Seat 1: ROD
+Seat 2: DOC
+Seat 3: JAMES showed [Kc Jh]
+Seat 4: CHASE showed [Td 9c]
+Seat 5: MIKE showed [9d 6h]
+Seat 6: JESSE showed [Qh 3c]
+Seat 7: RILEY showed [8c 4h]
+
+PokerStars Hand #i0uZ6jpgHXw-0036: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7600s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: DOC (31000 in chips)
+Seat 2: JAMES (157000 in chips)
+Seat 3: CHASE (17000 in chips)
+Seat 4: MIKE (15000 in chips)
+Seat 5: JESSE (169000 in chips)
+Seat 6: RILEY (91000 in chips)
+Seat 7: ROD (6000 in chips)
+RILEY: posts small blind 5000
+ROD: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to DOC [3s 3d]
+Dealt to JAMES [Ad 7c]
+Dealt to CHASE [9h 8c]
+Dealt to MIKE [As 4d]
+Dealt to JESSE [Qd 8s]
+Dealt to RILEY [9d 3c]
+Dealt to ROD [Jc 7d]
+DOC: calls 10000
+DOC: raises 31000 to 31000 and is all-in
+JAMES: folds
+CHASE: folds
+MIKE: folds
+JESSE: folds
+RILEY: folds
+ROD: calls -4000
+*** FLOP *** [7h 6s 6d]
+*** TURN *** [7h 6s 6d] [Tc]
+*** SUMMARY ***
+Board [7h 6s 6d Tc]
+Seat 1: DOC showed [3s 3d]
+Seat 2: JAMES showed [Ad 7c]
+Seat 3: CHASE showed [9h 8c]
+Seat 4: MIKE showed [As 4d]
+Seat 5: JESSE showed [Qd 8s]
+Seat 6: RILEY showed [9d 3c]
+Seat 7: ROD showed [Jc 7d]
+
+PokerStars Hand #i0uZ6jpgHXw-0037: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7689s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: JAMES (157000 in chips)
+Seat 2: CHASE (17000 in chips)
+Seat 3: MIKE (15000 in chips)
+Seat 4: JESSE (169000 in chips)
+Seat 5: RILEY (86000 in chips)
+Seat 6: ROD (17000 in chips)
+Seat 7: DOC (25000 in chips)
+ROD: posts small blind 5000
+DOC: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to JAMES [5s 5h]
+Dealt to CHASE [Qs 4s]
+Dealt to MIKE [7d 2h]
+Dealt to JESSE [Qh 3s]
+Dealt to RILEY [Ad Kc]
+Dealt to ROD [6c 4c]
+Dealt to DOC [4h 2d]
+JAMES: calls 10000
+CHASE: folds
+MIKE: folds
+JESSE: folds
+RILEY: calls 10000
+ROD: folds
+DOC: checks
+*** FLOP *** [2c 3h Qc]
+DOC: checks
+JAMES: bets 10000
+RILEY: calls 10000
+DOC: raises 15000 to 15000 and is all-in
+JAMES: calls 5000
+RILEY: calls 5000
+*** TURN *** [2c 3h Qc] [3d]
+JAMES: bets 20000
+RILEY: folds
+*** SUMMARY ***
+Board [2c 3h Qc 3d]
+Seat 1: JAMES showed [5s 5h]
+Seat 2: CHASE showed [Qs 4s]
+Seat 3: MIKE showed [7d 2h]
+Seat 4: JESSE showed [Qh 3s]
+Seat 5: RILEY showed [Ad Kc]
+Seat 6: ROD showed [6c 4c]
+Seat 7: DOC showed [4h 2d]
+
+PokerStars Hand #i0uZ6jpgHXw-0038: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (5000/10000) - video 7814s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: CHASE (17000 in chips)
+Seat 2: MIKE (15000 in chips)
+Seat 3: JESSE (169000 in chips)
+Seat 4: RILEY (61000 in chips)
+Seat 5: ROD (12000 in chips)
+Seat 6: JAMES (212000 in chips)
+JAMES: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to CHASE [9d 5c]
+Dealt to MIKE [5d 3d]
+Dealt to JESSE [Js 7c]
+Dealt to RILEY [Jc 6d]
+Dealt to ROD [Qh Th]
+Dealt to JAMES [Td 3c]
+CHASE: folds
+MIKE: folds
+JESSE: folds
+RILEY: calls 10000
+ROD: raises 12000 to 12000 and is all-in
+JAMES: folds
+RILEY: calls 2000
+*** FLOP *** [9c 4c Kd]
+*** TURN *** [9c 4c Kd] [Qc]
+*** RIVER *** [9c 4c Kd Qc] [9s]
+*** SUMMARY ***
+Board [9c 4c Kd Qc 9s]
+Seat 1: CHASE showed [9d 5c]
+Seat 2: MIKE showed [5d 3d]
+Seat 3: JESSE showed [Js 7c]
+Seat 4: RILEY showed [Jc 6d]
+Seat 5: ROD showed [Qh Th]
+Seat 6: JAMES showed [Td 3c]
+
+PokerStars Hand #i0uZ6jpgHXw-0039: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (10000/20000) - video 8313s
 Table 'bestbet_rungood' 9-max Seat #5 is the button
 Seat 1: ROD (34000 in chips)
 Seat 2: DONNA (193000 in chips)
@@ -395,7 +1626,6 @@ Seat 4: JAMES (192000 in chips)
 Seat 5: BRANDON (66000 in chips)
 Seat 6: JESSE (189000 in chips)
 Seat 7: RILEY (71000 in chips)
-RILEY: posts the ante 20000
 JESSE: posts small blind 10000
 RILEY: posts big blind 20000
 *** HOLE CARDS ***
@@ -425,51 +1655,271 @@ Seat 5: BRANDON showed [Kc 5s]
 Seat 6: JESSE showed [Qh 6d]
 Seat 7: RILEY showed [9s 4c]
 
-PokerStars Hand #i0uZ6jpgHXw-0010: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (10000/20000) - video 8610s
-Table 'bestbet_rungood' 9-max Seat #3 is the button
-Seat 1: JESSE (209000 in chips)
-Seat 2: RILEY (41000 in chips)
-Seat 3: DONNA (293000 in chips)
-Seat 4: JENNIFER (97000 in chips)
-Seat 5: JAMES (192000 in chips)
-JAMES: posts the ante 20000
-JENNIFER: posts small blind 10000
-JAMES: posts big blind 20000
+PokerStars Hand #i0uZ6jpgHXw-0040: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (10000/20000) - video 8382s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: DONNA (193000 in chips)
+Seat 2: JENNIFER (87000 in chips)
+Seat 3: JAMES (192000 in chips)
+Seat 4: BRANDON (66000 in chips)
+Seat 5: JESSE (209000 in chips)
+Seat 6: RILEY (51000 in chips)
+Seat 7: ROD (34000 in chips)
+RILEY: posts small blind 10000
+ROD: posts big blind 20000
 *** HOLE CARDS ***
-Dealt to RILEY [Kc 9h]
-Dealt to JENNIFER [Qc Tc]
-Dealt to JAMES [Js 7c]
+Dealt to DONNA [Qs Td]
+Dealt to JENNIFER [7c 5h]
+Dealt to JAMES [Ad Qd]
+Dealt to JESSE [Ac 6c]
+Dealt to RILEY [7h 3s]
+Dealt to ROD [Jh Jd]
+DONNA: raises 45000 to 45000
+JENNIFER: folds
+JAMES: folds
+BRANDON: folds
 JESSE: folds
-RILEY: calls 20000
+RILEY: folds
+ROD: calls 14000 and is all-in
+*** FLOP *** [7s 9s 9d]
+*** TURN *** [7s 9s 9d] [Kh]
+*** RIVER *** [7s 9s 9d Kh] [Qc]
+*** SUMMARY ***
+Board [7s 9s 9d Kh Qc]
+Seat 1: DONNA showed [Qs Td]
+Seat 2: JENNIFER showed [7c 5h]
+Seat 3: JAMES showed [Ad Qd]
+Seat 4: BRANDON
+Seat 5: JESSE showed [Ac 6c]
+Seat 6: RILEY showed [7h 3s]
+Seat 7: ROD showed [Jh Jd]
+
+PokerStars Hand #i0uZ6jpgHXw-0041: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (10000/20000) - video 8464s
+Table 'bestbet_rungood' 9-max Seat #5 is the button
+Seat 1: JENNIFER (87000 in chips)
+Seat 2: JAMES (192000 in chips)
+Seat 3: BRANDON (66000 in chips)
+Seat 4: JESSE (209000 in chips)
+Seat 5: RILEY (41000 in chips)
+Seat 6: DONNA (237000 in chips)
+DONNA: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to JENNIFER [Th 2d]
+Dealt to JAMES [9s 4d]
+Dealt to BRANDON [Kc Jc]
+Dealt to RILEY [Tc 7h]
+Dealt to DONNA [Kd 7c]
+JENNIFER: folds
+JAMES: folds
+BRANDON: raises 40000 to 40000
+JESSE: folds
+RILEY: folds
 DONNA: calls 20000
-JENNIFER: calls 10000
-JAMES: checks
-*** FLOP *** [8d Ac Jd]
-JENNIFER: checks
-JAMES: bets 20000
+*** FLOP *** [8s 6d 9c]
+DONNA: checks
+BRANDON: checks
+*** TURN *** [8s 6d 9c] [5c]
+DONNA: bets 40000
+BRANDON: calls 26000 and is all-in
+*** SUMMARY ***
+Board [8s 6d 9c 5c]
+Seat 1: JENNIFER showed [Th 2d]
+Seat 2: JAMES showed [9s 4d]
+Seat 3: BRANDON showed [Kc Jc]
+Seat 4: JESSE
+Seat 5: RILEY showed [Tc 7h]
+Seat 6: DONNA showed [Kd 7c]
+
+PokerStars Hand #i0uZ6jpgHXw-0042: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (10000/20000) - video 8557s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: JAMES (192000 in chips)
+Seat 2: JESSE (209000 in chips)
+Seat 3: RILEY (41000 in chips)
+Seat 4: DONNA (303000 in chips)
+Seat 5: JENNIFER (87000 in chips)
+DONNA: posts small blind 10000
+JENNIFER: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to JESSE [Kc 4c]
+Dealt to RILEY [Ad 3s]
+Dealt to DONNA [7h 5d]
+Dealt to JENNIFER [5c 2c]
+JAMES: folds
+JESSE: folds
+RILEY: folds
+DONNA: folds
+*** SUMMARY ***
+Seat 1: JAMES
+Seat 2: JESSE showed [Kc 4c]
+Seat 3: RILEY showed [Ad 3s]
+Seat 4: DONNA showed [7h 5d]
+Seat 5: JENNIFER showed [5c 2c]
+
+PokerStars Hand #i0uZ6jpgHXw-0043: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (10000/20000) - video 8798s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: RILEY (21000 in chips)
+Seat 2: DONNA (273000 in chips)
+Seat 3: JENNIFER (197000 in chips)
+Seat 4: JAMES (132000 in chips)
+Seat 5: JESSE (209000 in chips)
+JAMES: posts small blind 10000
+JESSE: posts big blind 20000
+*** HOLE CARDS ***
+Dealt to RILEY [Jh 2c]
+Dealt to JENNIFER [Ac 2s]
+Dealt to JAMES [Kh Tc]
+Dealt to JESSE [Qh 8d]
 RILEY: folds
 DONNA: folds
 JENNIFER: calls 20000
+JAMES: calls 10000
+JESSE: checks
+*** FLOP *** [Td Kc 8c]
+JAMES: checks
+JESSE: checks
 JENNIFER: checks
-JAMES: raises 40000 to 40000
-JENNIFER: raises 57000 to 57000 and is all-in
-JAMES: folds
-*** TURN *** [8d Ac Jd] [9c]
 *** SUMMARY ***
-Board [8d Ac Jd 9c]
-Seat 1: JESSE
-Seat 2: RILEY showed [Kc 9h]
-Seat 3: DONNA
-Seat 4: JENNIFER showed [Qc Tc]
-Seat 5: JAMES showed [Js 7c]
+Board [Td Kc 8c]
+Seat 1: RILEY showed [Jh 2c]
+Seat 2: DONNA
+Seat 3: JENNIFER showed [Ac 2s]
+Seat 4: JAMES showed [Kh Tc]
+Seat 5: JESSE showed [Qh 8d]
 
-PokerStars Hand #i0uZ6jpgHXw-0012: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9371s
+PokerStars Hand #i0uZ6jpgHXw-0044: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 8958s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: JENNIFER (177000 in chips)
+Seat 2: JAMES (172000 in chips)
+Seat 3: JESSE (168000 in chips)
+Seat 4: RILEY (42000 in chips)
+Seat 5: DONNA (273000 in chips)
+RILEY: posts small blind 20000
+DONNA: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JENNIFER [9d 2h]
+Dealt to JESSE [Kh Ts]
+Dealt to RILEY [Tc 3s]
+Dealt to DONNA [6c 3d]
+JENNIFER: folds
+JAMES: folds
+JESSE: folds
+RILEY: raises 42000 to 42000 and is all-in
+DONNA: calls 2000
+*** FLOP *** [7h Td Ad]
+*** TURN *** [7h Td Ad] [3c]
+*** RIVER *** [7h Td Ad 3c] [Ah]
+*** SUMMARY ***
+Board [7h Td Ad 3c Ah]
+Seat 1: JENNIFER showed [9d 2h]
+Seat 2: JAMES
+Seat 3: JESSE showed [Kh Ts]
+Seat 4: RILEY showed [Tc 3s]
+Seat 5: DONNA showed [6c 3d]
+
+PokerStars Hand #i0uZ6jpgHXw-0045: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9043s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: JAMES (172000 in chips)
+Seat 2: JESSE (168000 in chips)
+Seat 3: RILEY (84000 in chips)
+Seat 4: DONNA (231000 in chips)
+Seat 5: JENNIFER (177000 in chips)
+DONNA: posts small blind 20000
+JENNIFER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JESSE [Ah Ad]
+Dealt to RILEY [4d 2s]
+Dealt to DONNA [7h 7c]
+Dealt to JENNIFER [Tc 5s]
+JAMES: folds
+JESSE: calls 40000
+RILEY: folds
+DONNA: raises 231000 to 231000 and is all-in
+JENNIFER: folds
+JESSE: calls 128000 and is all-in
+*** FLOP *** [7d 4c As]
+*** TURN *** [7d 4c As] [Th]
+*** RIVER *** [7d 4c As Th] [Qd]
+*** SUMMARY ***
+Board [7d 4c As Th Qd]
+Seat 1: JAMES
+Seat 2: JESSE showed [Ah Ad]
+Seat 3: RILEY showed [4d 2s]
+Seat 4: DONNA showed [7h 7c]
+Seat 5: JENNIFER showed [Tc 5s]
+
+PokerStars Hand #i0uZ6jpgHXw-0046: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9143s
+Table 'bestbet_rungood' 9-max Seat #3 is the button
+Seat 1: JESSE (376000 in chips)
+Seat 2: RILEY (84000 in chips)
+Seat 3: DONNA (63000 in chips)
+Seat 4: JENNIFER (137000 in chips)
+Seat 5: JAMES (172000 in chips)
+JENNIFER: posts small blind 20000
+JAMES: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JESSE [As Ts]
+Dealt to RILEY [Qc 7s]
+Dealt to DONNA [Qs Td]
+Dealt to JENNIFER [Kh 7h]
+Dealt to JAMES [7c 2c]
+JESSE: calls 40000
+RILEY: folds
+DONNA: calls 40000
+JENNIFER: calls 20000
+JAMES: checks
+*** FLOP *** [9d 3d Th]
+JENNIFER: checks
+JAMES: checks
+JESSE: bets 40000
+DONNA: calls 23000 and is all-in
+JENNIFER: folds
+JAMES: folds
+*** TURN *** [9d 3d Th] [6c]
+*** SUMMARY ***
+Board [9d 3d Th 6c]
+Seat 1: JESSE showed [As Ts]
+Seat 2: RILEY showed [Qc 7s]
+Seat 3: DONNA showed [Qs Td]
+Seat 4: JENNIFER showed [Kh 7h]
+Seat 5: JAMES showed [7c 2c]
+
+PokerStars Hand #i0uZ6jpgHXw-0047: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9252s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: RILEY (84000 in chips)
+Seat 2: JENNIFER (97000 in chips)
+Seat 3: JAMES (132000 in chips)
+Seat 4: JESSE (519000 in chips)
+JAMES: posts small blind 20000
+JESSE: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to RILEY [Kd 8s]
+Dealt to JENNIFER [7d 6h]
+Dealt to JAMES [Jc 5d]
+Dealt to JESSE [Js 8c]
+RILEY: calls 40000
+JENNIFER: folds
+JAMES: folds
+JESSE: checks
+*** FLOP *** [Ks Td 4d]
+JESSE: checks
+RILEY: checks
+*** TURN *** [Ks Td 4d] [9d]
+JESSE: checks
+RILEY: checks
+RILEY: bets 44000 and is all-in
+JESSE: calls 44000
+*** SUMMARY ***
+Board [Ks Td 4d 9d]
+Seat 1: RILEY showed [Kd 8s]
+Seat 2: JENNIFER showed [7d 6h]
+Seat 3: JAMES showed [Jc 5d]
+Seat 4: JESSE showed [Js 8c]
+
+PokerStars Hand #i0uZ6jpgHXw-0048: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9371s
 Table 'bestbet_rungood' 9-max Seat #2 is the button
 Seat 1: JENNIFER (97000 in chips)
 Seat 2: JAMES (112000 in chips)
 Seat 3: JESSE (435000 in chips)
 Seat 4: RILEY (188000 in chips)
-RILEY: posts the ante 40000
 JESSE: posts small blind 20000
 RILEY: posts big blind 40000
 *** HOLE CARDS ***
@@ -490,13 +1940,41 @@ Seat 2: JAMES showed [Qh 9d]
 Seat 3: JESSE showed [Tc 2d]
 Seat 4: RILEY showed [8c 2h]
 
-PokerStars Hand #i0uZ6jpgHXw-0014: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9626s
+PokerStars Hand #i0uZ6jpgHXw-0049: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9418s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JAMES (112000 in chips)
+Seat 2: JESSE (475000 in chips)
+Seat 3: RILEY (148000 in chips)
+Seat 4: JENNIFER (97000 in chips)
+RILEY: posts small blind 20000
+JENNIFER: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JAMES [Td 5h]
+Dealt to RILEY [Qc 6c]
+Dealt to JENNIFER [5d 5c]
+JAMES: folds
+JESSE: folds
+RILEY: calls 20000
+JENNIFER: checks
+*** FLOP *** [6s 7d Kd]
+RILEY: checks
+JENNIFER: checks
+*** TURN *** [6s 7d Kd] [Jd]
+RILEY: checks
+JENNIFER: checks
+*** SUMMARY ***
+Board [6s 7d Kd Jd]
+Seat 1: JAMES showed [Td 5h]
+Seat 2: JESSE
+Seat 3: RILEY showed [Qc 6c]
+Seat 4: JENNIFER showed [5d 5c]
+
+PokerStars Hand #i0uZ6jpgHXw-0051: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9626s
 Table 'bestbet_rungood' 9-max Seat #2 is the button
 Seat 1: RILEY (131000 in chips)
 Seat 2: JENNIFER (171000 in chips)
 Seat 3: JAMES (55000 in chips)
 Seat 4: JESSE (475000 in chips)
-JESSE: posts the ante 40000
 JAMES: posts small blind 20000
 JESSE: posts big blind 40000
 *** HOLE CARDS ***
@@ -522,11 +2000,128 @@ Seat 2: JENNIFER
 Seat 3: JAMES
 Seat 4: JESSE showed [Qs 9h]
 
-PokerStars Hand #i0uZ6jpgHXw-0015: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (40000/80000) - video 10319s
+PokerStars Hand #i0uZ6jpgHXw-0052: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (20000/40000) - video 9705s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JENNIFER (171000 in chips)
+Seat 2: JAMES (35000 in chips)
+Seat 3: JESSE (485000 in chips)
+Seat 4: RILEY (141000 in chips)
+JESSE: posts small blind 20000
+RILEY: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to JAMES [Ts 7h]
+Dealt to JESSE [Ac 6d]
+Dealt to RILEY [Ks 2s]
+JENNIFER: folds
+JAMES: folds
+JESSE: calls 20000
+RILEY: checks
+*** FLOP *** [8s 2d As]
+JESSE: bets 40000
+RILEY: calls 40000
+*** TURN *** [8s 2d As] [4h]
+JESSE: bets 405000 and is all-in
+RILEY: folds
+*** SUMMARY ***
+Board [8s 2d As 4h]
+Seat 1: JENNIFER
+Seat 2: JAMES showed [Ts 7h]
+Seat 3: JESSE showed [Ac 6d]
+Seat 4: RILEY showed [Ks 2s]
+
+PokerStars Hand #i0uZ6jpgHXw-0053: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (40000/80000) - video 9834s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JAMES (35000 in chips)
+Seat 2: JESSE (565000 in chips)
+Seat 3: RILEY (61000 in chips)
+Seat 4: JENNIFER (171000 in chips)
+RILEY: posts small blind 40000
+JENNIFER: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JAMES [9s 5c]
+Dealt to JESSE [Ah 8d]
+Dealt to RILEY [As Qd]
+Dealt to JENNIFER [7d 5d]
+JAMES: folds
+JESSE: folds
+RILEY: calls 21000 and is all-in
+JENNIFER: raises 171000 to 171000 and is all-in
+*** FLOP *** [Kh 4c Qc]
+*** TURN *** [Kh 4c Qc] [Jd]
+*** SUMMARY ***
+Board [Kh 4c Qc Jd]
+Seat 1: JAMES showed [9s 5c]
+Seat 2: JESSE showed [Ah 8d]
+Seat 3: RILEY showed [As Qd]
+Seat 4: JENNIFER showed [7d 5d]
+
+PokerStars Hand #i0uZ6jpgHXw-0054: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (40000/80000) - video 9926s
+Table 'bestbet_rungood' 9-max Seat #2 is the button
+Seat 1: JESSE (565000 in chips)
+Seat 2: RILEY (122000 in chips)
+Seat 3: JENNIFER (110000 in chips)
+Seat 4: JAMES (35000 in chips)
+JENNIFER: posts small blind 40000
+JAMES: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JESSE [Th 4d]
+Dealt to RILEY [Qh Td]
+Dealt to JENNIFER [9d 9c]
+Dealt to JAMES [9h 2c]
+JESSE: folds
+RILEY: raises 122000 to 122000 and is all-in
+JENNIFER: calls 70000
+JENNIFER: raises 110000 to 110000 and is all-in
+JAMES: calls -45000
+*** FLOP *** [Js Tc 6h]
+*** TURN *** [Js Tc 6h] [2d]
+*** RIVER *** [Js Tc 6h 2d] [Jc]
+*** SUMMARY ***
+Board [Js Tc 6h 2d Jc]
+Seat 1: JESSE showed [Th 4d]
+Seat 2: RILEY showed [Qh Td]
+Seat 3: JENNIFER showed [9d 9c]
+Seat 4: JAMES showed [9h 2c]
+
+PokerStars Hand #i0uZ6jpgHXw-0055: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (40000/80000) - video 10181s
 Table 'bestbet_rungood' 9-max Seat #1 is the button
 Seat 1: JESSE (565000 in chips)
 Seat 2: RILEY (267000 in chips)
-RILEY: posts the ante 80000
+JESSE: posts small blind 40000
+RILEY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to JESSE [Tc 6h]
+Dealt to RILEY [Ac 5s]
+JESSE: calls 40000
+RILEY: checks
+*** FLOP *** [8s 4h 9d]
+RILEY: checks
+JESSE: bets 485000 and is all-in
+RILEY: folds
+*** TURN *** [8s 4h 9d] [7c]
+*** SUMMARY ***
+Board [8s 4h 9d 7c]
+Seat 1: JESSE showed [Tc 6h]
+Seat 2: RILEY showed [Ac 5s]
+
+PokerStars Hand #i0uZ6jpgHXw-0056: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (40000/80000) - video 10259s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: RILEY (187000 in chips)
+Seat 2: JESSE (645000 in chips)
+RILEY: posts small blind 40000
+JESSE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RILEY [Js Jd]
+Dealt to JESSE [8h 2c]
+RILEY: raises 187000 to 187000 and is all-in
+*** SUMMARY ***
+Seat 1: RILEY showed [Js Jd]
+Seat 2: JESSE showed [8h 2c]
+
+PokerStars Hand #i0uZ6jpgHXw-0057: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (40000/80000) - video 10319s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: JESSE (565000 in chips)
+Seat 2: RILEY (267000 in chips)
 JESSE: posts small blind 40000
 RILEY: posts big blind 80000
 *** HOLE CARDS ***
@@ -541,4 +2136,26 @@ JESSE: folds
 Board [6d 9s Qs]
 Seat 1: JESSE showed [Td 3c]
 Seat 2: RILEY showed [Qc 6s]
+
+PokerStars Hand #i0uZ6jpgHXw-0058: Tournament #1, Jacksonville Icemen Zawyer Sports Foundation Charity Tournament | December 1, 2026 - Level I (40000/80000) - video 10417s
+Table 'bestbet_rungood' 9-max Seat #1 is the button
+Seat 1: RILEY (347000 in chips)
+Seat 2: JESSE (485000 in chips)
+RILEY: posts small blind 40000
+JESSE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RILEY [Qd 3h]
+Dealt to JESSE [7s 2d]
+RILEY: calls 40000
+JESSE: checks
+*** FLOP *** [5c 4s 5s]
+JESSE: checks
+RILEY: checks
+*** TURN *** [5c 4s 5s] [3s]
+JESSE: checks
+RILEY: bets 267000 and is all-in
+*** SUMMARY ***
+Board [5c 4s 5s 3s]
+Seat 1: RILEY showed [Qd 3h]
+Seat 2: JESSE showed [7s 2d]
 
