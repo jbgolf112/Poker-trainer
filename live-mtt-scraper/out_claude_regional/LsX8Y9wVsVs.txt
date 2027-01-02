@@ -1,0 +1,941 @@
+PokerStars Hand #LsX8Y9wVsVs-0001: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (100/200) - video 828s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: SNOWMAN (10000 in chips)
+Seat 2: SAWYER (5000 in chips)
+Seat 3: STACY (10000 in chips)
+Seat 4: MISTER GOLD (10000 in chips)
+Seat 5: GREG (10000 in chips)
+Seat 6: RICK (10000 in chips)
+Seat 7: JOANNA (5000 in chips)
+Seat 8: RYAN (10000 in chips)
+Seat 9: CW (10000 in chips)
+RYAN: posts small blind 100
+CW: posts big blind 200
+*** HOLE CARDS ***
+Dealt to SNOWMAN [3s 2d]
+Dealt to SAWYER [Kd 6h]
+Dealt to STACY [8s 5d]
+Dealt to MISTER GOLD [Ks 6s]
+Dealt to GREG [7c 5s]
+Dealt to RICK [Jh Ts]
+Dealt to JOANNA [Tc 4s]
+Dealt to RYAN [Ac 4h]
+Dealt to CW [Kh 9h]
+SNOWMAN: folds
+SAWYER: folds
+STACY: folds
+MISTER GOLD: calls 200
+GREG: folds
+RICK: calls 200
+JOANNA: calls 200
+RYAN: calls 100
+CW: raises 1200 to 1200
+MISTER GOLD: calls 1000
+RICK: folds
+JOANNA: calls 1000
+RYAN: calls 1000
+*** FLOP *** [5c Td Qh]
+RYAN: checks
+CW: checks
+MISTER GOLD: bets 500
+JOANNA: folds
+RYAN: raises 1000 to 1000
+CW: calls 1000
+MISTER GOLD: calls 500
+*** TURN *** [5c Td Qh] [4c]
+RYAN: checks
+CW: checks
+MISTER GOLD: checks
+CW: bets 2000
+MISTER GOLD: folds
+RYAN: calls 2000
+*** SUMMARY ***
+Board [5c Td Qh 4c]
+Seat 1: SNOWMAN showed [3s 2d]
+Seat 2: SAWYER showed [Kd 6h]
+Seat 3: STACY showed [8s 5d]
+Seat 4: MISTER GOLD showed [Ks 6s]
+Seat 5: GREG showed [7c 5s]
+Seat 6: RICK showed [Jh Ts]
+Seat 7: JOANNA showed [Tc 4s]
+Seat 8: RYAN showed [Ac 4h]
+Seat 9: CW showed [Kh 9h]
+
+PokerStars Hand #LsX8Y9wVsVs-0002: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (100/200) - video 1232s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: STACY (9800 in chips)
+Seat 2: MISTER GOLD (7600 in chips)
+Seat 3: GREG (9800 in chips)
+Seat 4: RICK (4000 in chips)
+Seat 5: JOANNA (800 in chips)
+Seat 6: RYAN (17800 in chips)
+Seat 7: CW (21000 in chips)
+Seat 8: SNOWMAN (9200 in chips)
+Seat 9: SAWYER (5000 in chips)
+SNOWMAN: posts small blind 100
+SAWYER: posts big blind 200
+*** HOLE CARDS ***
+Dealt to STACY [Th 6d]
+Dealt to MISTER GOLD [4s 3c]
+Dealt to GREG [Ac 7h]
+Dealt to RICK [5s 5d]
+Dealt to JOANNA [Jc 5h]
+Dealt to RYAN [6c 2h]
+Dealt to CW [Kh 3s]
+Dealt to SNOWMAN [9c 6s]
+Dealt to SAWYER [Jd 4h]
+STACY: folds
+MISTER GOLD: folds
+GREG: calls 200
+RICK: calls 200
+JOANNA: folds
+RYAN: calls 200
+CW: folds
+SNOWMAN: calls 100
+SAWYER: checks
+*** FLOP *** [Kd 3h 5c]
+SNOWMAN: checks
+SAWYER: checks
+GREG: checks
+RICK: bets 3800 and is all-in
+RYAN: calls 3800
+SNOWMAN: folds
+SAWYER: folds
+GREG: folds
+*** TURN *** [Kd 3h 5c] [As]
+*** RIVER *** [Kd 3h 5c As] [3d]
+*** SUMMARY ***
+Board [Kd 3h 5c As 3d]
+Seat 1: STACY showed [Th 6d]
+Seat 2: MISTER GOLD showed [4s 3c]
+Seat 3: GREG showed [Ac 7h]
+Seat 4: RICK showed [5s 5d]
+Seat 5: JOANNA showed [Jc 5h]
+Seat 6: RYAN showed [6c 2h]
+Seat 7: CW showed [Kh 3s]
+Seat 8: SNOWMAN showed [9c 6s]
+Seat 9: SAWYER showed [Jd 4h]
+
+PokerStars Hand #LsX8Y9wVsVs-0003: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (200/400) - video 1862s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: JOANNA (400 in chips)
+Seat 2: RYAN (13400 in chips)
+Seat 3: CW (19100 in chips)
+Seat 4: SNOWMAN (8300 in chips)
+Seat 5: SAWYER (4200 in chips)
+Seat 6: STACY (8000 in chips)
+Seat 7: MISTER GOLD (9300 in chips)
+Seat 8: GREG (9000 in chips)
+Seat 9: RICK (13300 in chips)
+GREG: posts small blind 200
+RICK: posts big blind 400
+*** HOLE CARDS ***
+Dealt to JOANNA [Kh 7h]
+Dealt to RYAN [2d 2c]
+Dealt to CW [6c 4h]
+Dealt to SNOWMAN [Kc Jc]
+Dealt to SAWYER [Jh Ts]
+Dealt to MISTER GOLD [6d 3d]
+Dealt to GREG [Ks Th]
+Dealt to RICK [9c 4d]
+JOANNA: calls 400 and is all-in
+RYAN: calls 400
+CW: folds
+SNOWMAN: raises 3000 to 3000
+SAWYER: calls 3000
+STACY: calls 3000
+MISTER GOLD: folds
+GREG: calls 2800
+RICK: folds
+RYAN: calls 2600
+*** FLOP *** [Ad As Qh]
+GREG: checks
+RYAN: checks
+SNOWMAN: bets 5300 and is all-in
+SAWYER: calls 1200 and is all-in
+STACY: calls 5000 and is all-in
+GREG: calls 5300
+RYAN: folds
+*** TURN *** [Ad As Qh] [8s]
+*** SUMMARY ***
+Board [Ad As Qh 8s]
+Seat 1: JOANNA showed [Kh 7h]
+Seat 2: RYAN showed [2d 2c]
+Seat 3: CW showed [6c 4h]
+Seat 4: SNOWMAN showed [Kc Jc]
+Seat 5: SAWYER showed [Jh Ts]
+Seat 6: STACY
+Seat 7: MISTER GOLD showed [6d 3d]
+Seat 8: GREG showed [Ks Th]
+Seat 9: RICK showed [9c 4d]
+
+PokerStars Hand #LsX8Y9wVsVs-0005: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (800/1600) - video 4562s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: CW (38000 in chips)
+Seat 2: SNOWMAN (55200 in chips)
+Seat 3: JOE (22600 in chips)
+Seat 4: STACY (35100 in chips)
+Seat 5: MISTER GOLD (26800 in chips)
+Seat 6: SANORA (19200 in chips)
+Seat 7: RICK (36300 in chips)
+Seat 8: STEVE (2600 in chips)
+RICK: posts small blind 800
+STEVE: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to STACY [6s 2s]
+Dealt to MISTER GOLD [9c 7s]
+Dealt to SANORA [8c 7d]
+Dealt to RICK [Ad 6d]
+Dealt to STEVE [8h 7h]
+CW: folds
+SNOWMAN: folds
+JOE: folds
+STACY: folds
+MISTER GOLD: folds
+SANORA: folds
+RICK: calls 800
+STEVE: raises 2600 to 2600 and is all-in
+RICK: calls 1000
+*** FLOP *** [5c 9s Jd]
+*** TURN *** [5c 9s Jd] [8d]
+*** SUMMARY ***
+Board [5c 9s Jd 8d]
+Seat 1: CW
+Seat 2: SNOWMAN
+Seat 3: JOE
+Seat 4: STACY showed [6s 2s]
+Seat 5: MISTER GOLD showed [9c 7s]
+Seat 6: SANORA showed [8c 7d]
+Seat 7: RICK showed [Ad 6d]
+Seat 8: STEVE showed [8h 7h]
+
+PokerStars Hand #LsX8Y9wVsVs-0006: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (800/1600) - video 4665s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: SNOWMAN (55200 in chips)
+Seat 2: JOE (22600 in chips)
+Seat 3: STACY (35100 in chips)
+Seat 4: MISTER GOLD (26800 in chips)
+Seat 5: SANORA (19200 in chips)
+Seat 6: RICK (33700 in chips)
+Seat 7: STEVE (5200 in chips)
+Seat 8: CW (38000 in chips)
+STEVE: posts small blind 800
+CW: posts big blind 1600
+*** HOLE CARDS ***
+Dealt to SNOWMAN [Qs 9h]
+Dealt to JOE [Ah Ts]
+Dealt to STACY [Jh 4c]
+Dealt to MISTER GOLD [Kd 4s]
+Dealt to SANORA [Td 6d]
+Dealt to RICK [6c 3h]
+Dealt to STEVE [Jc 5s]
+Dealt to CW [Ac 8d]
+SNOWMAN: calls 1600
+JOE: raises 5000 to 5000
+STACY: calls 5000
+MISTER GOLD: folds
+SANORA: folds
+RICK: folds
+STEVE: folds
+CW: folds
+SNOWMAN: folds
+*** FLOP *** [9d Jd 4h]
+JOE: checks
+STACY: bets 20000
+JOE: folds
+*** SUMMARY ***
+Board [9d Jd 4h]
+Seat 1: SNOWMAN showed [Qs 9h]
+Seat 2: JOE showed [Ah Ts]
+Seat 3: STACY showed [Jh 4c]
+Seat 4: MISTER GOLD showed [Kd 4s]
+Seat 5: SANORA showed [Td 6d]
+Seat 6: RICK showed [6c 3h]
+Seat 7: STEVE showed [Jc 5s]
+Seat 8: CW showed [Ac 8d]
+
+PokerStars Hand #LsX8Y9wVsVs-0008: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (1500/3000) - video 4965s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: STACY (36500 in chips)
+Seat 2: MISTER GOLD (45200 in chips)
+Seat 3: SANORA (19200 in chips)
+Seat 4: RICK (33700 in chips)
+Seat 5: STEVE (2800 in chips)
+Seat 6: CW (28800 in chips)
+Seat 7: SNOWMAN (52000 in chips)
+Seat 8: JOE (20600 in chips)
+SNOWMAN: posts small blind 1500
+JOE: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to STACY [Td 5h]
+Dealt to MISTER GOLD [Qc 8s]
+Dealt to SANORA [Kd 7c]
+Dealt to RICK [6c 4c]
+Dealt to STEVE [Ts 5s]
+Dealt to CW [8h 5d]
+Dealt to SNOWMAN [Th 4d]
+Dealt to JOE [Jc 9c]
+STACY: folds
+MISTER GOLD: folds
+SANORA: folds
+RICK: calls 3000
+STEVE: calls 2800 and is all-in
+CW: folds
+SNOWMAN: folds
+JOE: raises 20600 to 20600 and is all-in
+RICK: calls 17600
+*** FLOP *** [3s 6s 2h]
+*** TURN *** [3s 6s 2h] [3h]
+*** RIVER *** [3s 6s 2h 3h] [Tc]
+*** SUMMARY ***
+Board [3s 6s 2h 3h Tc]
+Seat 1: STACY showed [Td 5h]
+Seat 2: MISTER GOLD showed [Qc 8s]
+Seat 3: SANORA showed [Kd 7c]
+Seat 4: RICK showed [6c 4c]
+Seat 5: STEVE showed [Ts 5s]
+Seat 6: CW showed [8h 5d]
+Seat 7: SNOWMAN showed [Th 4d]
+Seat 8: JOE showed [Jc 9c]
+
+PokerStars Hand #LsX8Y9wVsVs-0010: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (1500/3000) - video 5400s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: SANORA (20400 in chips)
+Seat 2: RICK (40700 in chips)
+Seat 3: STEVE (35800 in chips)
+Seat 4: CW (28800 in chips)
+Seat 5: SNOWMAN (42500 in chips)
+Seat 6: MATTHEW (70000 in chips)
+Seat 7: STACY (26600 in chips)
+Seat 8: MISTER GOLD (45200 in chips)
+STACY: posts small blind 1500
+MISTER GOLD: posts big blind 3000
+*** HOLE CARDS ***
+Dealt to SANORA [Ac 7c]
+Dealt to STEVE [Ks Jc]
+Dealt to CW [Jd 4h]
+Dealt to SNOWMAN [9s 9h]
+Dealt to MATTHEW [Ah 3s]
+Dealt to STACY [Ad 4d]
+Dealt to MISTER GOLD [6c 2h]
+SANORA: raises 20400 to 20400 and is all-in
+RICK: folds
+STEVE: calls 20400
+CW: folds
+SNOWMAN: folds
+MATTHEW: folds
+STACY: folds
+MISTER GOLD: folds
+*** FLOP *** [Jh Td 8h]
+*** TURN *** [Jh Td 8h] [5d]
+*** RIVER *** [Jh Td 8h 5d] [Kc]
+*** SUMMARY ***
+Board [Jh Td 8h 5d Kc]
+Seat 1: SANORA showed [Ac 7c]
+Seat 2: RICK
+Seat 3: STEVE showed [Ks Jc]
+Seat 4: CW showed [Jd 4h]
+Seat 5: SNOWMAN showed [9s 9h]
+Seat 6: MATTHEW showed [Ah 3s]
+Seat 7: STACY showed [Ad 4d]
+Seat 8: MISTER GOLD showed [6c 2h]
+
+PokerStars Hand #LsX8Y9wVsVs-0011: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (5000/10000) - video 6931s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: MISTER GOLD (229800 in chips)
+Seat 2: ADAM (73500 in chips)
+Seat 3: ROBERT (53000 in chips)
+Seat 4: EDMUND (29000 in chips)
+Seat 5: ROB (14500 in chips)
+Seat 6: THOMAS (44000 in chips)
+Seat 7: SNOWMAN (48000 in chips)
+Seat 8: MATTHEW (20000 in chips)
+Seat 9: STACY (10000 in chips)
+MATTHEW: posts small blind 5000
+STACY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to MISTER GOLD [8d 5d]
+Dealt to SNOWMAN [4d 3c]
+Dealt to MATTHEW [Ac Qd]
+Dealt to STACY [Ad 2s]
+MISTER GOLD: calls 10000
+ADAM: folds
+ROBERT: folds
+EDMUND: folds
+ROB: folds
+THOMAS: folds
+SNOWMAN: folds
+MATTHEW: calls 5000
+MATTHEW: raises 20000 to 20000 and is all-in
+STACY: calls 0
+MISTER GOLD: calls 10000
+*** FLOP *** [2d 6h Kc]
+STACY: checks
+MISTER GOLD: checks
+*** TURN *** [2d 6h Kc] [Ts]
+STACY: checks
+MISTER GOLD: checks
+*** RIVER *** [2d 6h Kc Ts] [As]
+*** SUMMARY ***
+Board [2d 6h Kc Ts As]
+Seat 1: MISTER GOLD showed [8d 5d]
+Seat 2: ADAM
+Seat 3: ROBERT
+Seat 4: EDMUND
+Seat 5: ROB
+Seat 6: THOMAS
+Seat 7: SNOWMAN showed [4d 3c]
+Seat 8: MATTHEW showed [Ac Qd]
+Seat 9: STACY showed [Ad 2s]
+
+PokerStars Hand #LsX8Y9wVsVs-0012: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (5000/10000) - video 7032s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: ADAM (73500 in chips)
+Seat 2: ROBERT (53000 in chips)
+Seat 3: EDMUND (29000 in chips)
+Seat 4: ROB (14500 in chips)
+Seat 5: THOMAS (44000 in chips)
+Seat 6: SNOWMAN (48000 in chips)
+Seat 7: MATTHEW (20000 in chips)
+Seat 8: STACY (30000 in chips)
+Seat 9: MISTER GOLD (209800 in chips)
+STACY: posts small blind 5000
+MISTER GOLD: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to ADAM [6c 2h]
+Dealt to ROBERT [Js 5s]
+Dealt to ROB [Qs 8d]
+Dealt to THOMAS [9h 3h]
+Dealt to SNOWMAN [Kc 9d]
+Dealt to MATTHEW [4d 3d]
+Dealt to STACY [Th 6s]
+Dealt to MISTER GOLD [Ah 7c]
+ADAM: folds
+ROBERT: folds
+EDMUND: folds
+ROB: folds
+THOMAS: folds
+SNOWMAN: folds
+MATTHEW: raises 20000 to 20000 and is all-in
+STACY: folds
+MISTER GOLD: calls 10000
+*** FLOP *** [5c Ks 8h]
+*** TURN *** [5c Ks 8h] [Qd]
+*** RIVER *** [5c Ks 8h Qd] [7h]
+*** SUMMARY ***
+Board [5c Ks 8h Qd 7h]
+Seat 1: ADAM showed [6c 2h]
+Seat 2: ROBERT showed [Js 5s]
+Seat 3: EDMUND
+Seat 4: ROB showed [Qs 8d]
+Seat 5: THOMAS showed [9h 3h]
+Seat 6: SNOWMAN showed [Kc 9d]
+Seat 7: MATTHEW showed [4d 3d]
+Seat 8: STACY showed [Th 6s]
+Seat 9: MISTER GOLD showed [Ah 7c]
+
+PokerStars Hand #LsX8Y9wVsVs-0013: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (5000/10000) - video 7885s
+Table 'bestbet' 9-max Seat #7 is the button
+Seat 1: MISTER GOLD (283800 in chips)
+Seat 2: ADAM (58500 in chips)
+Seat 3: ROBERT (64000 in chips)
+Seat 4: EDMUND (169000 in chips)
+Seat 5: XAE (107000 in chips)
+Seat 6: THOMAS (94000 in chips)
+Seat 7: SNOWMAN (58000 in chips)
+Seat 8: AJ (98000 in chips)
+Seat 9: STACY (35000 in chips)
+AJ: posts small blind 5000
+STACY: posts big blind 10000
+*** HOLE CARDS ***
+Dealt to MISTER GOLD [Td 4h]
+Dealt to ADAM [9d 8c]
+Dealt to ROBERT [Ts 4s]
+Dealt to EDMUND [Qh Jd]
+Dealt to XAE [Qc 2c]
+Dealt to THOMAS [7h 3c]
+Dealt to SNOWMAN [Qs 9s]
+Dealt to AJ [Kh Kc]
+Dealt to STACY [Ks Js]
+MISTER GOLD: folds
+ADAM: folds
+ROBERT: folds
+EDMUND: raises 20000 to 20000
+XAE: calls 20000
+THOMAS: folds
+SNOWMAN: folds
+AJ: calls 15000
+STACY: raises 35000 to 35000 and is all-in
+EDMUND: calls 15000
+XAE: calls 15000
+AJ: calls 15000
+*** FLOP *** [5c 7c 2d]
+AJ: bets 20000
+EDMUND: folds
+XAE: calls 20000
+*** TURN *** [5c 7c 2d] [5s]
+AJ: bets 20000
+AJ: raises 43000 to 43000 and is all-in
+XAE: folds
+*** RIVER *** [5c 7c 2d 5s] [8h]
+*** SUMMARY ***
+Board [5c 7c 2d 5s 8h]
+Seat 1: MISTER GOLD showed [Td 4h]
+Seat 2: ADAM showed [9d 8c]
+Seat 3: ROBERT showed [Ts 4s]
+Seat 4: EDMUND showed [Qh Jd]
+Seat 5: XAE showed [Qc 2c]
+Seat 6: THOMAS showed [7h 3c]
+Seat 7: SNOWMAN showed [Qs 9s]
+Seat 8: AJ showed [Kh Kc]
+Seat 9: STACY showed [Ks Js]
+
+PokerStars Hand #LsX8Y9wVsVs-0014: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (20000/40000) - video 9229s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: THOMAS (55000 in chips)
+Seat 2: MISTER GOLD (175000 in chips)
+Seat 3: DANIEL (100000 in chips)
+Seat 4: JONATHAN (205000 in chips)
+Seat 5: XAE (140000 in chips)
+Seat 6: RAY (295000 in chips)
+Seat 7: DOM (350000 in chips)
+Seat 8: AJ (310000 in chips)
+DOM: posts small blind 20000
+AJ: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to THOMAS [7c 4s]
+Dealt to MISTER GOLD [Kh 3s]
+Dealt to DANIEL [6h 5h]
+Dealt to JONATHAN [Ad Ac]
+Dealt to XAE [Qs 9c]
+Dealt to RAY [7h 6c]
+Dealt to DOM [8s 3d]
+Dealt to AJ [Kc 3c]
+THOMAS: folds
+MISTER GOLD: folds
+DANIEL: calls 40000
+JONATHAN: raises 205000 to 205000 and is all-in
+XAE: folds
+RAY: folds
+DOM: folds
+AJ: folds
+DANIEL: folds
+*** SUMMARY ***
+Seat 1: THOMAS showed [7c 4s]
+Seat 2: MISTER GOLD showed [Kh 3s]
+Seat 3: DANIEL showed [6h 5h]
+Seat 4: JONATHAN showed [Ad Ac]
+Seat 5: XAE showed [Qs 9c]
+Seat 6: RAY showed [7h 6c]
+Seat 7: DOM showed [8s 3d]
+Seat 8: AJ showed [Kc 3c]
+
+PokerStars Hand #LsX8Y9wVsVs-0015: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (20000/40000) - video 9334s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: MISTER GOLD (175000 in chips)
+Seat 2: DANIEL (60000 in chips)
+Seat 3: JONATHAN (305000 in chips)
+Seat 4: XAE (140000 in chips)
+Seat 5: RAY (295000 in chips)
+Seat 6: DOM (330000 in chips)
+Seat 7: AJ (270000 in chips)
+Seat 8: THOMAS (55000 in chips)
+AJ: posts small blind 20000
+THOMAS: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to MISTER GOLD [Ac Qc]
+Dealt to DANIEL [6s 4s]
+Dealt to JONATHAN [3h 2d]
+Dealt to XAE [Tc 8s]
+Dealt to RAY [9d 8c]
+Dealt to AJ [Jc 4d]
+Dealt to THOMAS [7h 7c]
+MISTER GOLD: calls 40000
+DANIEL: folds
+JONATHAN: folds
+XAE: folds
+RAY: folds
+DOM: folds
+AJ: folds
+THOMAS: raises 55000 to 55000 and is all-in
+MISTER GOLD: calls 15000
+*** FLOP *** [Jh 3s Qd]
+*** TURN *** [Jh 3s Qd] [5c]
+*** RIVER *** [Jh 3s Qd 5c] [7s]
+*** SUMMARY ***
+Board [Jh 3s Qd 5c 7s]
+Seat 1: MISTER GOLD showed [Ac Qc]
+Seat 2: DANIEL showed [6s 4s]
+Seat 3: JONATHAN showed [3h 2d]
+Seat 4: XAE showed [Tc 8s]
+Seat 5: RAY showed [9d 8c]
+Seat 6: DOM
+Seat 7: AJ showed [Jc 4d]
+Seat 8: THOMAS showed [7h 7c]
+
+PokerStars Hand #LsX8Y9wVsVs-0016: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (20000/40000) - video 9454s
+Table 'bestbet' 9-max Seat #6 is the button
+Seat 1: DANIEL (60000 in chips)
+Seat 2: JONATHAN (305000 in chips)
+Seat 3: XAE (140000 in chips)
+Seat 4: RAY (295000 in chips)
+Seat 5: DOM (330000 in chips)
+Seat 6: AJ (250000 in chips)
+Seat 7: MISTER GOLD (250000 in chips)
+MISTER GOLD: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to DANIEL [7h 6d]
+Dealt to RAY [Jc 2h]
+Dealt to DOM [Qd 6h]
+Dealt to AJ [Ac 4s]
+Dealt to MISTER GOLD [Kh 8d]
+DANIEL: folds
+JONATHAN: folds
+XAE: calls 40000
+RAY: folds
+DOM: folds
+AJ: calls 40000
+MISTER GOLD: raises 80000 to 80000
+XAE: calls 40000
+AJ: calls 40000
+*** FLOP *** [Kd Qh Ts]
+MISTER GOLD: bets 170000 and is all-in
+XAE: calls 60000 and is all-in
+AJ: folds
+*** TURN *** [Kd Qh Ts] [Ks]
+*** SUMMARY ***
+Board [Kd Qh Ts Ks]
+Seat 1: DANIEL showed [7h 6d]
+Seat 2: JONATHAN
+Seat 3: XAE
+Seat 4: RAY showed [Jc 2h]
+Seat 5: DOM showed [Qd 6h]
+Seat 6: AJ showed [Ac 4s]
+Seat 7: MISTER GOLD showed [Kh 8d]
+
+PokerStars Hand #LsX8Y9wVsVs-0017: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (20000/40000) - video 9819s
+Table 'bestbet' 9-max Seat #5 is the button
+Seat 1: XAE (360000 in chips)
+Seat 2: RAY (295000 in chips)
+Seat 3: DOM (430000 in chips)
+Seat 4: AJ (170000 in chips)
+Seat 5: MISTER GOLD (70000 in chips)
+Seat 6: JONATHAN (305000 in chips)
+JONATHAN: posts big blind 40000
+*** HOLE CARDS ***
+Dealt to XAE [5h 2c]
+Dealt to RAY [6d 5s]
+Dealt to DOM [Jd Jc]
+Dealt to AJ [9h 2h]
+Dealt to MISTER GOLD [7h 7d]
+Dealt to JONATHAN [9s 7c]
+XAE: folds
+RAY: folds
+DOM: raises 80000 to 80000
+AJ: folds
+MISTER GOLD: calls 70000 and is all-in
+JONATHAN: calls 40000
+*** FLOP *** [8h Ad 5d]
+JONATHAN: bets 60000
+DOM: raises 160000 to 160000
+JONATHAN: folds
+*** TURN *** [8h Ad 5d] [4s]
+*** RIVER *** [8h Ad 5d 4s] [4d]
+*** SUMMARY ***
+Board [8h Ad 5d 4s 4d]
+Seat 1: XAE showed [5h 2c]
+Seat 2: RAY showed [6d 5s]
+Seat 3: DOM showed [Jd Jc]
+Seat 4: AJ showed [9h 2h]
+Seat 5: MISTER GOLD showed [7h 7d]
+Seat 6: JONATHAN showed [9s 7c]
+
+PokerStars Hand #LsX8Y9wVsVs-0018: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (40000/80000) - video 10330s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: AJ (170000 in chips)
+Seat 2: XAE (445000 in chips)
+Seat 3: RAY (455000 in chips)
+Seat 4: DOM (560000 in chips)
+RAY: posts small blind 40000
+DOM: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to AJ [7d 3c]
+Dealt to XAE [Ks 9s]
+Dealt to RAY [9c 6d]
+Dealt to DOM [Jc 2c]
+AJ: folds
+XAE: calls 80000
+RAY: folds
+DOM: raises 560000 to 560000 and is all-in
+XAE: calls 365000 and is all-in
+*** FLOP *** [9h 7c 2s]
+*** TURN *** [9h 7c 2s] [4s]
+*** RIVER *** [9h 7c 2s 4s] [6h]
+*** SUMMARY ***
+Board [9h 7c 2s 4s 6h]
+Seat 1: AJ showed [7d 3c]
+Seat 2: XAE showed [Ks 9s]
+Seat 3: RAY showed [9c 6d]
+Seat 4: DOM showed [Jc 2c]
+
+PokerStars Hand #LsX8Y9wVsVs-0020: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (40000/80000) - video 10707s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: RAY (535000 in chips)
+Seat 2: DOM (75000 in chips)
+Seat 3: AJ (130000 in chips)
+Seat 4: XAE (930000 in chips)
+AJ: posts small blind 40000
+XAE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RAY [8s 4s]
+Dealt to DOM [6c 2d]
+Dealt to AJ [Ah 5d]
+Dealt to XAE [Jh 8d]
+RAY: folds
+DOM: folds
+AJ: raises 130000 to 130000 and is all-in
+XAE: calls 50000
+*** FLOP *** [7h 9s Ac]
+*** TURN *** [7h 9s Ac] [8c]
+*** RIVER *** [7h 9s Ac 8c] [Qh]
+*** SUMMARY ***
+Board [7h 9s Ac 8c Qh]
+Seat 1: RAY showed [8s 4s]
+Seat 2: DOM showed [6c 2d]
+Seat 3: AJ showed [Ah 5d]
+Seat 4: XAE showed [Jh 8d]
+
+PokerStars Hand #LsX8Y9wVsVs-0021: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (40000/80000) - video 10813s
+Table 'bestbet' 9-max Seat #2 is the button
+Seat 1: DOM (75000 in chips)
+Seat 2: AJ (180000 in chips)
+Seat 3: XAE (800000 in chips)
+Seat 4: RAY (535000 in chips)
+XAE: posts small blind 40000
+RAY: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to DOM [Th 7d]
+Dealt to AJ [Qd 3d]
+Dealt to XAE [Qh Qc]
+Dealt to RAY [Qs 7c]
+DOM: folds
+AJ: raises 180000 to 180000 and is all-in
+XAE: calls 140000
+RAY: folds
+*** FLOP *** [Jd 5s 7s]
+*** TURN *** [Jd 5s 7s] [Kh]
+*** RIVER *** [Jd 5s 7s Kh] [Js]
+*** SUMMARY ***
+Board [Jd 5s 7s Kh Js]
+Seat 1: DOM showed [Th 7d]
+Seat 2: AJ showed [Qd 3d]
+Seat 3: XAE showed [Qh Qc]
+Seat 4: RAY showed [Qs 7c]
+
+PokerStars Hand #LsX8Y9wVsVs-0022: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (40000/80000) - video 10954s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: XAE (1060000 in chips)
+Seat 2: RAY (455000 in chips)
+Seat 3: DOM (75000 in chips)
+RAY: posts small blind 40000
+DOM: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to XAE [Th 6s]
+Dealt to DOM [Kd 2h]
+RAY: folds
+XAE: folds
+*** SUMMARY ***
+Seat 1: XAE showed [Th 6s]
+Seat 2: RAY
+Seat 3: DOM showed [Kd 2h]
+
+PokerStars Hand #LsX8Y9wVsVs-0024: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (40000/80000) - video 11059s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: RAY (380000 in chips)
+Seat 2: DOM (150000 in chips)
+Seat 3: XAE (1060000 in chips)
+DOM: posts small blind 40000
+XAE: posts big blind 80000
+*** HOLE CARDS ***
+Dealt to RAY [Ks 8c]
+Dealt to DOM [Ah Qs]
+Dealt to XAE [Qh 5c]
+RAY: folds
+DOM: calls 40000
+XAE: checks
+*** FLOP *** [Ad 9s 2c]
+DOM: bets 70000 and is all-in
+XAE: calls 70000
+*** TURN *** [Ad 9s 2c] [3s]
+*** RIVER *** [Ad 9s 2c 3s] [2h]
+*** SUMMARY ***
+Board [Ad 9s 2c 3s 2h]
+Seat 1: RAY showed [Ks 8c]
+Seat 2: DOM showed [Ah Qs]
+Seat 3: XAE showed [Qh 5c]
+
+PokerStars Hand #LsX8Y9wVsVs-0025: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (50000/100000) - video 11200s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: DOM (300000 in chips)
+Seat 2: XAE (910000 in chips)
+Seat 3: RAY (380000 in chips)
+XAE: posts small blind 50000
+RAY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DOM [Qs 5h]
+Dealt to XAE [Qd 3d]
+Dealt to RAY [Ts 6h]
+DOM: folds
+XAE: calls 50000
+RAY: checks
+*** FLOP *** [Jc 8d Ks]
+XAE: checks
+RAY: checks
+*** TURN *** [Jc 8d Ks] [Ac]
+XAE: checks
+RAY: checks
+*** RIVER *** [Jc 8d Ks Ac] [9h]
+*** SUMMARY ***
+Board [Jc 8d Ks Ac 9h]
+Seat 1: DOM showed [Qs 5h]
+Seat 2: XAE showed [Qd 3d]
+Seat 3: RAY showed [Ts 6h]
+
+PokerStars Hand #LsX8Y9wVsVs-0026: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (50000/100000) - video 11308s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: XAE (1010000 in chips)
+Seat 2: RAY (280000 in chips)
+Seat 3: DOM (300000 in chips)
+RAY: posts small blind 50000
+DOM: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to XAE [8s 2c]
+Dealt to DOM [6h 3c]
+XAE: folds
+RAY: calls 50000
+DOM: checks
+*** FLOP *** [Kc Qc Ah]
+RAY: checks
+DOM: checks
+*** TURN *** [Kc Qc Ah] [Jd]
+RAY: bets 100000
+DOM: folds
+*** SUMMARY ***
+Board [Kc Qc Ah Jd]
+Seat 1: XAE showed [8s 2c]
+Seat 2: RAY
+Seat 3: DOM showed [6h 3c]
+
+PokerStars Hand #LsX8Y9wVsVs-0027: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (50000/100000) - video 11428s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: RAY (380000 in chips)
+Seat 2: DOM (200000 in chips)
+Seat 3: XAE (1010000 in chips)
+DOM: posts small blind 50000
+XAE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to RAY [Th 5c]
+Dealt to DOM [9c 5s]
+Dealt to XAE [Kh 8h]
+RAY: folds
+DOM: folds
+*** SUMMARY ***
+Seat 1: RAY showed [Th 5c]
+Seat 2: DOM showed [9c 5s]
+Seat 3: XAE showed [Kh 8h]
+
+PokerStars Hand #LsX8Y9wVsVs-0028: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (50000/100000) - video 11478s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: DOM (150000 in chips)
+Seat 2: XAE (1060000 in chips)
+Seat 3: RAY (380000 in chips)
+XAE: posts small blind 50000
+RAY: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to DOM [8c 4s]
+Dealt to XAE [7h 6d]
+Dealt to RAY [7s 5s]
+DOM: folds
+XAE: calls 50000
+RAY: checks
+*** FLOP *** [Qc Qd Js]
+XAE: checks
+RAY: checks
+*** TURN *** [Qc Qd Js] [3c]
+XAE: checks
+RAY: bets 100000
+XAE: folds
+*** SUMMARY ***
+Board [Qc Qd Js 3c]
+Seat 1: DOM showed [8c 4s]
+Seat 2: XAE showed [7h 6d]
+Seat 3: RAY showed [7s 5s]
+
+PokerStars Hand #LsX8Y9wVsVs-0029: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (50000/100000) - video 11701s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: RAY (330000 in chips)
+Seat 2: DOM (450000 in chips)
+Seat 3: XAE (810000 in chips)
+DOM: posts small blind 50000
+XAE: posts big blind 100000
+*** HOLE CARDS ***
+Dealt to RAY [9c 5d]
+Dealt to DOM [Kc 8c]
+Dealt to XAE [8s 4d]
+RAY: folds
+DOM: calls 50000
+XAE: checks
+*** FLOP *** [Ah Ks Qs]
+DOM: bets 100000
+XAE: folds
+*** SUMMARY ***
+Board [Ah Ks Qs]
+Seat 1: RAY showed [9c 5d]
+Seat 2: DOM showed [Kc 8c]
+Seat 3: XAE showed [8s 4d]
+
+PokerStars Hand #LsX8Y9wVsVs-0030: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (75000/150000) - video 11795s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: DOM (550000 in chips)
+Seat 2: XAE (710000 in chips)
+Seat 3: RAY (330000 in chips)
+XAE: posts small blind 75000
+RAY: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to XAE [Ah 3c]
+Dealt to RAY [Qh 2d]
+DOM: calls 150000
+XAE: calls 75000
+RAY: checks
+*** FLOP *** [7h 3h 3d]
+XAE: checks
+RAY: checks
+DOM: bets 400000 and is all-in
+XAE: calls 400000
+RAY: folds
+*** TURN *** [7h 3h 3d] [9h]
+*** SUMMARY ***
+Board [7h 3h 3d 9h]
+Seat 1: DOM
+Seat 2: XAE showed [Ah 3c]
+Seat 3: RAY showed [Qh 2d]
+
+PokerStars Hand #LsX8Y9wVsVs-0031: Tournament #1, NEFBA Charity Poker Tournament | June 4, 2026 - Level I (75000/150000) - video 11980s
+Table 'bestbet' 9-max Seat #1 is the button
+Seat 1: RAY (180000 in chips)
+Seat 2: XAE (1410000 in chips)
+RAY: posts small blind 75000
+XAE: posts big blind 150000
+*** HOLE CARDS ***
+Dealt to RAY [Ac 4c]
+Dealt to XAE [Qc 2d]
+RAY: raises 180000 to 180000 and is all-in
+XAE: calls 30000
+*** FLOP *** [6h Js Jh]
+*** TURN *** [6h Js Jh] [Qs]
+*** RIVER *** [6h Js Jh Qs] [9h]
+*** SUMMARY ***
+Board [6h Js Jh Qs 9h]
+Seat 1: RAY showed [Ac 4c]
+Seat 2: XAE showed [Qc 2d]
+
